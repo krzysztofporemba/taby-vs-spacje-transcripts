@@ -1,0 +1,531 @@
+ -Dowiedziliśmy projekt robiony 100% AI-driven development ze wszystkimi regułami, o których mówiliśmy.
+ I to nie jakiś tam projekt typu, nie wiem, "Zróbmy sobie jakąś appkę wewnętrzną". Nie, nie, nie.
+ Prawdziwy projekt komercyjny.
+ Pełny zespół. No, to będzie z koło 5-6 osób.
+ -Sześć osób. No, a finalnie skończyliśmy z...
+ -Trzema etatami.
+ -To ten backlog, który budujecie na początku, to zróbcie go dwa, trzy razy większy niż normalnie robicie, nie?
+ -Dokładnie.
+ -Kiedyś się przyjmowało, że się tam robi na sprint do przodu, dwa sprinty do przodu i tak dalej. To jest zdecydowanie za mało.
+ Hej. Pamiętasz, że Adam i Andrzej mają newsletter?
+ Na effectivedelivery.io omawiają praktyki, które stosują najlepsi engineering-managerowie,
+ żeby zwiększyć efektywność zespołów od 20 do 40%.
+ Zobacz odcinek "Our first 100% AI-driven project" i zasubskrybuj newsletter, jak ci się spodoba.
+ Link do newslettera jest w opisie odcinka.
+ Słuchasz podcastu Tabby vs. Pacje od The Software House.
+ Miejsca, gdzie rozmawiamy o tym, co dzieje się w świecie developmentu i IT.
+ Usiądź wygodnie, zapnij pasy i bądź na bieżąco z tym, co napędza dzisiejszą technologię.
+ Witam wszystkich w kolejnym odcinku Tabby vs. Pacje. Adam Polak. Andrzej Wycaczański.
+ Na co dzień pracujemy w The Software House, gdzie budujemy fajne aplikacje dla naszych klientów.
+ No a po godzinach całą tą zdobytą wiedzę przekazujemy właśnie w tym podcastie.
+ No i dzisiaj będzie ciekawa wiedza, powiedziałbym wręcz doświadczenie.
+ No, to będzie takie chyba dobre podsumowanie tego, co się dzieje ostatnio na rynku i w naszej branży.
+ No, powiedziałbym, że to jest takie podsumowanie ostatniego roku.
+ Tak, tak. O, może tak, ja bym tu powiedział, że to jest takie... W końcu mamy sprawdzian
+ i zobaczymy, czego zdaliśmy.
+ O, dokładnie, dokładnie. To jest taki ultimate test tego, o co mówiliśmy przez ostatni rok,
+ bo moi drodzy, dowiedziliśmy projekt robiony 100% AI-driven development ze wszystkimi regułami,
+ o których mówiliśmy. I to nie jakiś tam projekt typu, nie wiem,
+ "Zróbmy sobie jakąś appkę wewnętrzną". Nie, nie, nie. Prawdziwy projekt komercyjny,
+ który nie był jakimś tam kródem, że "Zróbmy sobie prosty panelik", tylko naprawdę konkretna aplikacja,
+ konkretna architektura, branża medyczna. Czyli nie, że tam, nie wiem, możemy sobie coś odwalić,
+ tylko naprawdę wszystkie aspekty security, wszystkie aspekty jakości.
+ Problem dość poważny do rozwiązania, bo chodzi o system wspierający analitykę zysków,
+ strat przy produkcji leków. Generalnie chodzi o to, czy warto dany lek wyprodukować,
+ czy jednak nie, na podstawie szeregu różnych tam kroków, etapów, które ostatecznie mają dać
+ taki dodatkowy insight, czy jednak robimy taki lek, czy jednak po prostu porzucamy ten pomysł.
+ Nie jakaś tam aplikacja, nie wiem, kalkulator na front-endzie czy coś w tym stylu.
+ -Nie przerobiony Excel. O, może tak, bo to nie było co.
+ -Dokładnie. To nie jest przerobiony Excel, tylko dosłownie aplikacja, która musi się integrować
+ z całym ekosystemem przeróżnych narzędzi mikroserwisów analitycznych robiących analizę tego,
+ co zbieramy z pomocą AI-a, systemów raportowych, możliwość tak naprawdę zarządzania pełnym procesem
+ od A do Z, oczywiście wszystkimi uprawnieniami, tabele dostępu, permisiony. Wszystko to zrobione
+ dalej w architekturze takiej front-end, back-end, czyli wiecie osobno API, osobno SPA-ka i tak dalej.
+ Komunikacja oparta o kolejki. I tak mógłbym tutaj wymieniać i wymieniać o wiele więcej rzeczy.
+ Infrastruktura na ECS-ie, pełne kontenery, a nie jakieś tam, nie wiem, deploy na SuperBase'ie
+ czy coś w tym stylu. Naprawdę pełny system, pełna aplikacja taka end-to-end.
+ Mówiąc po młodzieżowemu, prawilna aplikacja, która działa i normalnie robilibyśmy ją pełnoprawnym
+ zespołem składającym się i z front-endów i back-end developerów z BA-em, QA-em i tak dalej.
+ - Pewnie nawet DevOps-ów byliśmy dorzucali. - Dokładnie.
+ - Normalnie ten zespół byłby ogromny. - No ale zrobiliśmy tutaj taki bet,
+ czy uda się to nasze całe doświadczenie, które zbieramy w firmie już od wielu miesięcy,
+ przekuć na właśnie sukces komercyjny. - Dokładnie. Że z jednej strony sukces komercyjny,
+ z drugiej strony zweryfikować, czy rzeczywiście to, co mówimy, że da się robić szybciej,
+ czy to jest prawda. - Dokładnie. No więc tak, weźmy sobie najpierw to, macie już mniej więcej
+ przedstawiony obraz w skali tej aplikacji, wiecie, co to za aplikacja, jaka była architektura
+ i tak dalej. No i teraz wyobraźcie sobie, jaki zespół byłby potrzebny, żeby zbudować
+ taką aplikację. Możecie strzelać w komentarzach, jak macie ochotę, jakimi osobami buduje się
+ i jak wygląda zespół, żeby zbudować pełnoprawną aplikację, nie? W waszym przypadku.
+ A u nas, Adam? - No, to jest dość ciekawe. - Deweloperów wymieni na końcu.
+ - Ale mam mówić, ten nowy zespół czy oryginalny zespół? - Zacznijmy od oryginalnego,
+ a potem powiemy, co się działo dalej. - No więc jakiś czas temu, do takiej skali
+ aplikacji, dosłownie po prostu stworzyliśmy sobie konkretny, powiedziałbym wręcz,
+ ustalony zespół, który to realizuje. Zazwyczaj mówimy tak o, wiecie, dwóch,
+ trzech, developerach, mix, front-end, back-end, trochę devopsa, tak w tej kombinacji
+ to byłoby pewnie tak na pół etatu po prostu, żeby tą infrastrukturę dobrze postawić,
+ w szczególności, że to nie może być jakiś tam wyklikany, tylko wiecie, terraformy
+ i tak dalej. Oczywiście musi być QA przy takiej wielkości zespołu na full time.
+ Dodatkowo będzie potrzebny BA, żeby zebrać całe wszystkie wymagania biznesowe
+ i tak dalej, i tak dalej. No i wiecie, dochodzą tutaj kolejne tak naprawdę role
+ typu project manager i tak dalej, i tak dalej. Więc realnie to taki zespół
+ developerski, przynajmniej od strony nazwijmy to samej implementacji,
+ to są co najmniej 3 osoby, a pełny zespół, no to będzie z koło 5-6 osób.
+ 6 osób, no jakieś 5,5 do 6 etatów. No, a finalnie skończyliśmy z?
+ Trzema etatami.
+ Trzema etatami, gdzie były 1 BA, 1 QA i cały 1 developer, nie?
+ I ten projekt zakończył się sukcesem, tak, dalej będę to powtarzać, żeby to było jasne.
+ To nie było tak, że i wcale nie było tak, że nie wiem, ktoś musiał robić nadgodziny,
+ żebyśmy tutaj, wiecie, ustalili baseline, gdzie jesteśmy. Nikt nie robił nadgodzin,
+ nikt nie musiał jakoś, wiecie, przesadnie się śpieszyć, nie?
+ Chociaż niektórzy powinni, do czego przejdziemy zaraz.
+ Do tego dojdziemy, do tego dojdziemy. Co więcej, niektórzy nawet mieli chwile odpoczynku.
+ No, ale dobra, żeby móc zbudować taki zespół, w sensie do takiego projektu,
+ tak minimalistyczny zespół, tak bym go nazwał, to na pewno potrzebowaliśmy jakiś stak narzędziowy,
+ który nie jest typowy przy takim właśnie normalnym zespole.
+ Tak, a czy trzeba tak zrozumieć jedną rzecz, żeby móc w ogóle ten projekt wystartować
+ w takiej postaci, to bardzo dużo rzeczy musieliśmy sobie przygotować wcześniej, nie?
+ Teraz nie chodzi o jakieś tam, wiecie, że nie wiem, jakieś komponenty budowaliśmy.
+ Nie, nie, nie, nie, nie. Chodzi tak naprawdę o całe magiczne flow AI-owe,
+ w jaki sposób tak naprawdę to będzie realizowane. Kiedyś tutaj wspominaliśmy o tym takim naszym,
+ nazwijmy to, frameworku, zestawie agentów Copilot Collections.
+ Pomiędzy ostatnim razem, a chwilą obecną, no to dość mocno to rozwinęliśmy do tego stopnia,
+ że po prostu jesteśmy na tyle pewni, że to dostarczy, że możemy po prostu,
+ mając dobrą specyfikację, odpalić i to sobie tam działa, nie?
+ Opowiemy wam o tym kiedyś.
+ Tak, kiedyś o tym opowiemy, ale generalnie po prostu, gdybyśmy nie mieli tego narzędzia,
+ to ten projekt nie byłby możliwy, nie? Albo przynajmniej byłby możliwy,
+ ale nie wyglądałby jeden do jeden tak samo, pewnie potrzebowałby trochę więcej czasu,
+ żeby ostatecznie móc to realnie dowieźć, nie? Więc powiedziałbym, że kluczem do osiągnięcia
+ tego punktu, tak naprawdę były dwa elementy. Jeden to posiadanie tego narzędzia.
+ Co prawda to narzędzie, żeby było śmieszne, ono mocno ewoluowało w trakcie tego projektu
+ właśnie ze względu na różne sytuacje, które miały miejsce.
+ A druga sprawa to też ludzie, którzy potrafią z takimi narzędziami pracować, nie?
+ Że to nie jest trochę takie, że, nie wiem, weźmiecie dowolnego dewelopera,
+ dowolnego inżyniera, wrzucicie do projektu z AI'em, powiecie używać, używaj AI'a
+ i on od razu będzie to używać efektywnie, tylko że jednak potrzebujemy ludzi,
+ którzy, nazwijmy to, potrafią pracować w tym mindset'ie, bo ten mindset jest inny, nie?
+ Pomimo, że proces może być ten sam, bo dalej, wiecie, robimy z krama, nie?
+ Dalej mamy wszystko technicznie, przynajmniej od strony takiej, wiecie, procesowej,
+ daily, retro i tak dalej. Wszystko wygląda tak samo. Na papierze to jest dokładnie taki sam
+ projekt jak każdy inny.
+ Które że deweloper ma całą armię agentów u swego boku.
+ Dokładnie, czyli oszukuję.
+ A was zapraszam, żebyście sobie skorzystali z tego Copilot Collection, zobaczycie,
+ o czym też mówimy. Możecie sobie przetestować, dać nam feedback, a właśnie
+ to nasze doświadczenie jest zebrane właśnie w tym framework'u.
+ Dokładnie.
+ Możecie korzystać, jak chcecie.
+ Jak najbardziej open source, polecam, jeżeli ktoś używa, to tam gwiazdkę dać,
+ zbieramy ostatnio. Natomiast jest sprawdzony w boju i to tak na bardzo boju, bo...
+ W bardzo dużej skali. U nas prawie każdy w firmie już musiał przetestować tylko
+ Pilot Collections. W wielu projektach z tego korzystamy na co dzień, więc...
+ Więc po prostu wiemy, że dowodzi, nie? No i przechodząc do tego, że to dowodzi, nie?
+ Bo cały czas tutaj tak mówimy, że udało nam się zrobić. No więc są takie,
+ rzeczy, które wiemy, że poszły nam dobrze. Są rzeczy, które na przykład wiemy,
+ że nie przewidzieliśmy tego, nie? I to, co zakładaliśmy na początku,
+ że będzie szybciej, no to rzeczywiście jest, bo skoro zespół, który,
+ deweloperski, który jest trzy razy mniejszy niż standardowy zespół,
+ dowiózł projekt w tym samym czasie, to znaczy, że na pewno jest szybciej, nie?
+ Zdecydowanie.
+ I to mówimy, nie wiecie, kiedyś się chwaliliśmy, że tam, nie wiem,
+ 30-40% szybciej. I tak kiedyś było, tak kiedyś było, w momencie,
+ jak używaliśmy Copilota jako taki support, jako chat, z którym sobie pogadaliśmy,
+ coś nam pomógł porozmawiać jakieś problemy, ale w momencie przerzucenia się na Copilot
+ Collections nasze i pracę agentową, to jest totalny game changer.
+ No to nagle to już nie jest 30-40%, to jest redukcja kilkukrotnie,
+ jak nie, w niektórych przypadkach, jak nie kilkunastu krotnie nawet.
+ Wszystko zależy od tego naprawdę zadania, od wielkości, od wielu takich czynników,
+ których do tej pory nie bierzecie, nikt nie był pod uwagę, nie, wiecie,
+ taka prosta rzecz. Jak bardzo jest opisany task, nie? Albo co, jak mały ten,
+ jaka granulacja zadania musi być. Kiedy zaczynaliśmy ten projekt,
+ to podchodziliśmy do niego taką standardową granulacją TSH, nie, czyli takie zadanie
+ takiej wielkości, żeby pojedyncza osoba była w stanie je w pełni zrozumieć
+ i dowieźć, nie? Czyli przykładowo, jeżeli, nie wiem, potrzebowalibyście zrobić
+ jakąś taką rozbudowaną funkcjonalność typu zarządzanie użytkownikami,
+ określenie ról, nadawanie dostępów per jakiejś moduły, nie, czyli taki typowy airbag,
+ to prawdopodobnie to byłby Epic rozdzielony na ileś zadań, nie?
+ I z ciekawych rzeczy, które nam wyszły w trakcie właśnie realizacji frameworka,
+ nie tylko w tym projekcie, to jest właśnie, że ta granulacja zadań obecnie,
+ no, ona musi się zmienić, nie, że ona zaczyna mieć znaczenie, nie, że jednak te zadania
+ mogą być trochę bardziej rozbudowane dla AI'a niż dla człowieka, nie musi być tego
+ podziału tak granularnego, można dawać więcej, a tym samym dostarczać szybciej.
+ Tak, bo człowiek patrzy na to zadanie na samym końcu, na tego pojedynczego task'a,
+ nie, on sobie gdzieś tam spojrzy na tego Epic'a, spojrzy sobie na to story,
+ co ma finalnie dowieźć, ale zrobi tą jedną, konkretną część, natomiast to jest błąd,
+ strzelając do AI'a tylko tym jednym taskiem, no bo on nie ma potem całego kontekstu z całej reszty,
+ nie, w sensie nie bierze tego za bardzo pod uwagę, on sobie zrzuci na to okiem i nara,
+ i tak on ma za zadanie wtedy dowieźć task'a, a jak mamy to opisane właśnie tak jak mówisz,
+ dużo szerzej, to to jest dla niego cały kontekst zadania, które on teraz analizuje
+ i wykonuje tak naprawdę.
+ To jest jeden punkt, nie, wyobraź sobie, że na przykładzie naszego Copilot Collections,
+ nie, za każdym razem jak realizujemy zadanie, jakiekolwiek, nie ważne jakiej wielkości,
+ nie, oczywiście jest tutaj gdzieś balans, nie, no to jeżeli zadanie jest bardzo mało,
+ nie ważne czy zadanie jest bardzo małe, czy jest bardzo duże, no to są konkretne etapy,
+ które są realizowane, budowanie kontekstu, czyli analizowanie co jest do zrobienia, nie,
+ rozkminianie jakim zespołem to analizować, nie, przygotowywanie planu, po tym jak ten plan jest,
+ nie ważne czy dla ogromnego zadania, czy bardzo małego, no to zespół zaczyna to realizować,
+ jest implementacja, po czym przechodzimy do fazy analizy, po każdej takiej fazie
+ implementacji są tworzone testy, są one odpalane, na końcu jest faza takiej,
+ nazwijmy to potwierdzenia, czyli takiego code review, znowu są odpalane testy, lintery,
+ wszystkie te rzeczy, przeprowadzane code review AI-owe, AI wraca z powrotem do tego
+ agenta implementującego, daje feedback, mówi co zmienić i tak dalej. No i problem,
+ jaki dochodzi z małymi zadaniami, jest taki, że ta faza implementacji trwa, nie wiem,
+ 3 minuty... - A cała otoczka 30. - A cała otoczka może nawet 30, może 10, może 15,
+ no ale okazuje się po prostu, że to się przestaje opłacać, nie w szczególności,
+ że ta otoczka, cały ten boilerplate dookoła, on po prostu jest. Jasne, jeżeli są proste,
+ bardzo proste zadania hotfixy, to ta otoczka nie musi być odpalana, no ale jeżeli mówimy
+ o story się, to na pewno będzie, nie, więc w którymś momencie tak naprawdę dochodzi
+ do takiego punktu, że stwierdzasz, że bardziej opłacalne to jest jednak to robić coś większego
+ naraz, a nie zadanie zmień kolor batona, nie? - Dokładnie. No tak, dlatego tutaj tak,
+ jak rozmawialiśmy już wcześniej, tak jak my to implementujemy, no to lecimy całymi
+ epikami po prostu, nie? - Tak. Natomiast to, co jest teraz... to, co jest najważniejsze,
+ to, co warto tutaj powiedzieć, nie, że to powoduje, że to jest znacząco szybsze, nie,
+ i to potwierdziliśmy sobie sami, nie, że rzeczywiście, jeżeli idziemy tym sposobem,
+ to to jest tak naprawdę lecisz po prostu całym epikiem, całym grubym storysem,
+ dostarczasz po prostu feature za featurem, back-end, front-end, devo, wszystko razem,
+ nie? Ale to, co jest... to, co też nas trochę zaskoczyło i ja, nie ukrywam,
+ byłem trochę zaskoczony, bo zakładałem, że robiąc tak szybko, będziemy tracić na jakości,
+ a wyszło nam, że ta jakość w takim ogólnym rozrachunku ogólnie jest albo taka sama,
+ albo nawet wyższa, jeżeli chodzi o ilość takich błędów, które mogą wystąpić, nie?
+ I z jednej strony to jest zaleta całego tego, nie wiem, harnesa dookoła, co mamy, nie,
+ czyli tych wszystkich tam quality gate'ów, weryfikacji też w sposobie, jakim, nie wiem,
+ agenci skille są u nas zbudowane, że tam są pewne, nazwijmy to, najczęściej występujące
+ problemy, z którymi się spotkaliśmy, zaszyte w agencie, żeby na to patrzał i od razu
+ to fixował, nie? Ale z drugiej strony to samo AI trochę inaczej po prostu do tego podchodzi
+ i sprawia, że takie typowe błędy albo typowe takie, nie wiem, aspekty UX-owe albo accessibility,
+ na które często QA może spojrzeć, samo rozwiązuje trochę tak proaktywnie, nazwijmy,
+ że pewne rzeczy typu, nie wiem, że jeżeli robisz dodawanie, to prawdopodobnie będziesz
+ potrzebował usuwanie, edycję i tak dalej. Jeżeli o czymś zapomnisz, to automatycznie
+ będzie uzupełnione. Jeżeli robisz jakieś, nie wiem, tagi, no to żeby to zarządzanie
+ tymi tagami też generalnie było, a nie tylko wyświetlanie ich, chyba że sam jasno
+ sprecyzujesz, że tego nie chcesz. Oczywiście są problemy z AI-em, np. mój ulubiony problem
+ ostatnio to jest, że niestety nie mamy skilla jeszcze do budowania ładnych UI-ów
+ i to jest dość duży minus, bo AI, jak mnie wybiera kolory batonów i fontów, to...
+ -Nie do końca jesteś zadowolony. -Oj, bardzo. Bardzo jestem niezadowolony,
+ szczególnie jak nie jestem w stanie odczytać, co piszę na tym batonie, bo kontrast jest
+ prawie zerowy. -Może to jest taka, wiesz, puszczenie oczka
+ przez AI-a do ciebie, hej! -Tak, żebym miał co robić ręcznie.
+ -Dokładnie, dokładnie. Nie zrobię do ciebie wszystkiego, chociaż kolory sobie sam.
+ -Wiesz, tak mamy na froncie od dwudziestu lat. -Mówisz, że AI dalej o was dba, żebyście...
+ Żeby było co robić. Natomiast generalnie, wiecie, zaskoczeniem jest, że jeżeli macie
+ dobrze ustawiony ten proces, to ta jakość jednak jest utrzymywana i to mówi o taką
+ jakość zarówno od strony funkcjonalności, jak i takie, nazwijmy to, spójności samego
+ kodu, nie? Przynajmniej nasza kombinacja agentów, którą sobie zastosowaliśmy,
+ ale też kombinacja promptów, które mieliśmy, sprawiała, że takiego długu technologicznego
+ to mieliśmy bardzo mało, a jak mieliśmy, to bardzo szybko byliśmy w stanie go na kolejnym
+ przejściu AI-a wyeliminować, po prostu dając konkretną listę rzeczy, że tutaj są rzeczy,
+ które nam się nie podobają, wyeliminuj. Tutaj jakaś duplikacja, wyeliminuj. Tutaj, nie wiem,
+ zerwanie z SRP, wyeliminuj wszystko, popraw to. -No ja on tutaj dodał właśnie, bo tak na początku
+ to brzmiało, że to wszystko się zrobi samo, co jest błędnym myśleniem przez niektórych ludzi,
+ duża grupa ludzi tak myśli, że to jednak robi się wszystko samo. No niestety nie, zawsze
+ po tym AI-u trzeba sprawdzić, trzeba sobie odpalić tę aplikację, najlepiej po każdym zadaniu,
+ który wykonał za nas AI, sprawdzić, czy wszystko działa, bo mimo jego dobrych kręci,
+ to czasami zapomina o niektórych rzeczach, ale nie zapomina o nich, bo chce o nich zapomnieć,
+ tylko po prostu by nie doprecyzowane, uznał, że można to zrobić później, robi jakieś tudusy
+ czasami na potem, nie wiem, nie wyświetli na przykład jakiejś danej w tabelce. Ja też
+ miałem takie przypadki. Dana była, ale akurat miał za hardkodowane tam, żeby na razie tego
+ nie wyświetlać, bo stwierdził, że zrobi to tam trzy piki później, jakby nie sobie coś tam jeszcze
+ poprawiał. No jednak chciałem mieć to już teraz, więc sprawdzanie go na bieżąco to jest
+ część tak naprawdę pracy. -Znaczy dokładnie tak jest i to też sprawia, że ta jakość jest
+ zaskakująco wyższa, bo po prostu od razu widzicie, co działa, co nie działa. Nawet jeżeli sobie
+ zrobicie test end-to-end, to i tak warto po prostu co jakiś czas tą apkę kliknąć,
+ zobaczyć po prostu jak ona wygląda. Nie mieliśmy, nie wiem, jakichś takich założeń w przypadku
+ tego projektu, że nie wiem, każde zadanie, które przekażemy do AI-a ma być 100% wykonane
+ od razu perfekcyjnie. Raczej założenie było takie, że jeżeli 70-80 pracy będzie wykonane
+ out of the box, to już jest wystarczający zysk. I myślę, że nigdy nie pójdziemy w kierunku,
+ że, że nie wiem, żeby apka była w pełni generowana promptem. Widzę po prostu, że podczas używania,
+ że to nie do końca jest realne do zrobienia. Natomiast jednocześnie to, co jest realne do zrobienia,
+ to uruchomienie właśnie tutaj zadania, dojście do pewnego punktu, przeklikanie,
+ zobaczenie, co wam się nie podoba, zrobienie takiego zbiorczego prompta w tej samej sesji,
+ punkt jeden, to źle działa, punkt dwa, to źle działa, punkt trzy, to źle działa i tak dalej,
+ wrzucenie całej tej listy bugów do AI-a, żeby poprawił. Raczej za pierwszym,
+ drugim razem nie macie bugów. -Ale dokładnie, ja się zgadzam. Ja miałem ostatnio taki przykład,
+ dodawałem aplikacje wygenerowane przez AI i tak dalej i jedne z rzeczy to było zarządzanie
+ użytkownikami. Ja na przykład miałem taką sytuację, że po dodaniu użytkownika on nie wracał
+ na listę użytkowników, tylko zostawał na tej stronie użytkownika. Dla niego było to okej.
+ Kolejna rzecz, jaka była, to stwierdziłem, że dobra, ale chciałbym, żeby ta aplikacja
+ by działała też w dwóch językach, nie tylko w angielskim, ale żeby miała też polski,
+ więc chciałbym od razu translację. Plus kilka małych bugów gdzieś tam wyłapałem
+ na tabelce i tak dalej. No i właśnie robię całego fixa, wrzucając mu te wszystkie rzeczy
+ i on za tą jedną komendą poprawił mi działanie dodawania użytkowników,
+ dodał mi translację do całego systemu, dodał przełącznik do zmiany translacji
+ do wyboru języka. Oczywiście automatycznie po rozpoznaniu przeglądarki też ten język
+ ustawił i tak dalej, i tak dalej, i tak dalej. Pozostali jakieś tam małe bugi,
+ ale robię sobie to wtedy w jednej paczce, nie? I to jest właśnie takie fajne podejście,
+ że my sprawdzamy to na bieżąco i ta naprawa tego czy dokonywanie zmian jest po prostu
+ zwykłą częścią działania tego całego procesu.
+ Dokładnie. I teraz wiesz, myślę, że też część osób może tutaj nam zarzucić,
+ że to działa tylko dlatego, że mamy projekt, gdzie mieliśmy jednego dewelopera,
+ nie? Że wiesz, że on ma tą swobodę taką, że może sobie po prostu dokładać,
+ robić kolejne rzeczy. To też nie do końca jest prawda, bo sprawdzaliśmy,
+ co by było, gdyby tych deweloperów było więcej. Pamiętajcie, że my dalej bazujemy
+ na dżizze, nie? Dalej bazujemy na jakimś task managmencie, a to znaczy,
+ że nasi deweloperzy dewelopują tylko te taski, które w danym momencie
+ są przypisane do nich, nie? No i teraz to powoduje, że to nie jest,
+ bo potrafi sobie wyobrazić ten problem taki, że podkradamy sobie zadania
+ albo, że ktoś zrobił coś i to uderza w kogoś innego. W sytuacji, gdybyśmy naprawdę
+ robili taki 100%-owy, nie wiem, vibe coding na przykład, nie? Jak vibe coduję ja,
+ no to rzeczywiście po prostu backlog mam w głowie, więc się nie przejmuję niczym,
+ nie? No, natomiast w momencie, kiedy jednak już mamy task management,
+ no to tak naprawdę to te taski określają nam pewne granice, odkąd, dokąd ktoś
+ powinien dane zadanie wykonać. No i tu pojawia się właśnie ta kwestia,
+ którą powiedziałem wcześniej. Te taski obecnie nie powinny być ani za małe,
+ ani za duże, nie? Że co to znaczy za duży task? Że gdybym na przykład wrzucił
+ 3 epiki w jednego taska, to to jest za dużo, nie? Ale mam taką teorię obecnie,
+ że gdyby wrzucić epika, który ma nawet 10, 12 storiesów, to prawdopodobnie AI by sobie
+ z tym poradziło, nie? - Ja miałem takie epiki i to działało. - O ile to nie jest coś,
+ co wymaga, wiecie, rozkminienia jakiegoś super skomplikowanego algorytmu w każdym
+ z możliwych tasków, to AI sobie raczej z tym poradzi, nie? Oczywiście to wymaga takiego
+ flow, spec driven development, żeby sobie przygotować plan, specyfikację,
+ mieć jakiegoś agenta, który to będzie wszystko koordynować, orkiestrować,
+ bo takie... To, o czym my mówimy, to tak w ogóle można też tutaj napomknąć,
+ my mówimy o flow, które na przykład potrafi bez przerwy działać przez godzinę półtorej,
+ nie? Wyobraźcie sobie, po prostu odpalacie zadanie w tle i ono sobie przez godzinę
+ półtorej siedzi w tle i się robi, nie? Nawet tam nie patrzymy, nic nie oglądamy,
+ jedyne co, to se patrzymy progressik, na którym stage jest, nie? I to jest flow,
+ o którym my tak naprawdę rozmawiamy tutaj, a nie takim flow, że, wiecie, siedzicie na tym
+ czacie i mu promptujecie, teraz dodaj entję, teraz dodaj model, tutaj zrób migrację,
+ nie, nie, nie. - Tam jest po prostu TSH implement, podajemy task as Jiri i on już robi
+ całą resztę, nie? - I się dzieje, nie? - Możemy pomijać nawet, zrobić ten bypass,
+ ta prówa i część odpowiedzi leci za nas. - Dokładnie, wchodzimy po prostu, my wchodzimy
+ w momencie, kiedy on kończy, ewentualnie, kiedy są pewne takie, nazwijmy to,
+ krytyczne quality gaity, które chcemy, żeby jednak, żebyśmy sami potwierdzili,
+ ale w większości przypadków wchodzimy po prostu po tym, jak już to jest zrobione
+ i weryfikujemy, czy to, co jest zrobione, to jest to, co ja chciałem, nie? Jeżeli to jest to,
+ co ja chciałem, to lecimy do następnego zadania. - Tak, a tutaj jeszcze dodał właśnie do tej pracy
+ takiej, w większym zespole, no to tak, nawet odpalając nasze co-pilot collections,
+ no to my zawsze tam mamy plan, mamy też w tym planie, który jest wygenerowany nawet przez
+ naszych agentów, jest opisana zależność wszystkich epików między sobą nawet, nie?
+ Więc to też nie jest tak, że każdy robi sobie co chce, tylko jednak ten plan jest
+ w repozytorium później i tak dalej, więc różne osoby mogą sobie to pobrać po prostu
+ i ich AI widzi dokładnie to samo, co inny AI. - Dokładnie.
+ - Więc są tasky, które mogą być robione równocześnie, no a wiadomo, będą też tasky,
+ które będą zależne od siebie, nie? I muszą być wykonywane w odpowiedniej kolejności,
+ bo zależności nas blokują. - No, natomiast wydaje mi się,
+ że to jest dobry moment, żeby wejść przejść z tego, co poszło dobrze do tego,
+ co zauważyliśmy, że poszło gorzej, nie? I to, wiecie, cały czas mówimy o tym,
+ że development szedł szybko, że tutaj całe tasky można było bardzo szybko
+ dowozić i tak dalej. Jedna rzecz, o której nie powiedzieliśmy w tym projekcie,
+ skupiliśmy się przynajmniej na starcie, tylko i wyłącznie na automatyzacji
+ AIM developmentu, nie? Bo założenie było takie, że OK, development zajmuje nam
+ zazwyczaj dużo czasu, to zetnijmy development, nie? No i wiecie,
+ założenie jest takie, że skoro dawniej ten sam team potrafił nadążać,
+ mając więcej developerów, to jak zmniejszymy ilość developerów,
+ to tym bardziej będzie nadążać, nie? Bo jakim cudem może mogłoby tak nie być, nie?
+ W sensie dawniej było 3 devów, teraz jest jeden, co może pójść nie tak?
+ No i okazuje się, że może, bo okazuje się, że to nie ilość ma znaczenie,
+ tylko nazwijmy to taki efektywność i szybkość dostarczania rzeczy, nie?
+ Pierwszy raz mieliśmy w projekcie sytuację, kiedy development był w stanie wysycić backlog.
+ To jest zaskakujący efekt szybkości, że jeżeli AI naprawdę wam przyspiesza pracę,
+ to backlog, o ile nie macie przyspieszonego też tworzenia i procesu weryfikacji,
+ to backlog zacznie wam się kurczyć. I to jest problem, bo w którymś momencie
+ dochodzi do tego, że skoro nie macie backlogu, to nie macie developmentu,
+ więc po co wam developer w projekcie, skoro nie ma co robić, nie?
+ Dokładnie, więc to jest to, o czym mówiłeś, że nawet niektórzy sobie w tym projekcie
+ odpoczywali, a niektórzy musieli podwieźć rękawy i pracować dwa razy szybciej.
+ No dokładnie, dokładnie tak było. Był taki moment, kiedy ilość zadań np.
+ w QA była znacząco powyżej normy, jak na ilość osób, którą mamy,
+ a ilość tasków backlogu była na tyle niska, albo tasków, które są opisane,
+ nie było na tyle niska, że było ryzyko i ostatecznie to się też zrealizowało,
+ że tak naprawdę nie było czego robić, bo potrzebowaliśmy tutaj czekać,
+ czy to na pewne decyzje klientów, bo to nie jest tylko tak, że nie wiem,
+ wiecie, że taski się długo opisuje. To są pewne decyzje, które trzeba podejmować.
+ Jeżeli nie ma pewnej decyzyjności po stronie, czy to klienta, czy np.
+ w waszej sytuacji, jeżeli wy jesteście decyzyjni, jeżeli nie ma tej decyzyjności,
+ to naturalnym jest, że będą opóźnienia. - To taka lekcja na przyszłość też dla was,
+ że jak już będziecie wdrażać sobie AI i robić projekty, czy to komercyjne,
+ czy nawet jakieś tam wewnętrzne, to ten backlog, który budujecie na początku,
+ to zróbcie go 2-3 razy większy niż normalnie robicie. Kiedyś się przyjmowało,
+ że się tam robi na sprint do przodu, 2 sprinty do przodu i tak dalej,
+ to jest zdecydowanie za mało. - To jest za mało. Szczególności,
+ jeżeli robicie zadania dalej po staremu, bo tutaj ta granulacja zadań też ma duże znaczenie.
+ Jeżeli te zadania są małe, to wierzcie mi, 2 sprinty do przodu zadaniami typu,
+ nie wiem, dodajmy ten komponent dodawania ról, a potem będziemy się zajmować dalej
+ tym, żeby tam przepisywać permisiony czy coś w tym stylu, to wierzcie mi,
+ to jest za mało. Te wszystkie rzeczy, całego tego airbucka da się zrobić w 1 dzień.
+ Wszystko front-end, back-end, DevOps, wszystkie gardy na end-pointach,
+ wszystko, co kiedyś myśleliście, że zajmie wam tydzień, dwa albo nawet więcej,
+ przy customowym oczywiście, to nie zajmie wam tyle.
+ O ile macie dobry set-up lokalnie zrobiony pod używanie AI-a, nie?
+ - No i to, co też wspominałeś, no na pewno tutaj właśnie ten brak decyzyjności już
+ przy rozwoju projektu, czyli tam, gdzie, nie wiem, czy to klient, czy product owner,
+ product manager, ktokolwiek tam będzie zarządzał tym projektem od tej strony takiej biznesowej,
+ no to te decyzje muszą po prostu zapadać dużo wcześniej, a nie dopiero jak jesteśmy
+ na jakimś tam etapie, nie? Bo to jest bardzo duży bottleneck wtedy.
+ Natomiast tutaj też warto powiedzieć jedną rzecz, nie? To, co AI nam dało pewną możliwość,
+ to, że nie jest tak, że wszystkie decyzje muszą być wyryte w kamieniu na dzień dobry.
+ Chodzi tylko o to, żeby jakaś wersja tych decyzji zapadła, bo potem modyfikować je tak,
+ żeby, nie wiem, coś tam dodać, jakieś pojedyncze rzeczy, coś leciutko zmienić to flow,
+ to wcale nie jest teraz problem. Po prostu, wiecie, opisujecie to flow nowe w zadaniu,
+ wrzucacie ze jajem, weryfikujecie i ta, nazwijmy to taka pętla feedbackowa,
+ ona znacząco się skróciła, nie? Gdzie wcześniej to, wiecie, ja sobie potrafiłem wyobrazić,
+ że jak ktoś w trakcie sprintu powiedział, że nagle jakieś zadanie musi się zmienić,
+ to wola Boga, cały sprint wywalony, nie? Koniec świata, nie dowieziemy, nie?
+ Gdzie teraz, jak ktoś tam, nie wiem, przyjdzie z biznesu i powie "ty, ale wiecie co?",
+ to troszkę inaczej by mogło działać, że tutaj... - No jednak nie będziemy sprzedawać,
+ tylko kupować. - No. - Okej. - Okej, okej, okej, spoko.
+ - Znaczy to jest... - To jutro będzie. - Tak. To jeszcze to, co robiliśmy też kiedyś,
+ testy i uważam, że to jest bardzo pomocna rzecz jeszcze na tym etapie planowania
+ i na etapie rozmów z klientem, robienie po prostu POC, które można zrobić bardzo szybko,
+ tak jak robiliśmy sobie testy też jednej aplikacji dla klienta, gdzie mieliśmy
+ specyfikację w PDF-ie, wrzuciliśmy ją tylko do AI-a i tam faktycznie nie musieliśmy
+ już patrzeć na tę jakość itd., ale mogliśmy sobie zrobić klikalną wersję tej aplikacji,
+ gdzie klient mógł sobie spojrzeć na to i stwierdzić "O, dobra, to jednak źle wymyśliłem,
+ to ja bym wolał tutaj, żeby to działało inaczej, to nam się nie spina biznesowo,
+ to tak, to tak, to tak", ale my wtedy już mamy feedback z działającej wersji
+ prototypowej aplikacji, nie? - Tak, dokładnie. Nadywamy to POC, nie?
+ Ale w praktyce to, wiecie, to jest wersja, na której my potem tak naprawdę możemy
+ kontynuować pracę. O ile wszystkie te rzeczy, które tam w takiej postaci, jak mamy,
+ są bliskie temu, co docelowo jest potrzebne, to tak naprawdę macie MVP-1.
+ - Dokładnie. - Albo wersję alpha, którą potem rozwijacie,
+ doprowadzacie do bety, do MVP i w suma sumarą macie gotowy produkt, nie?
+ I teraz to jest trochę taki mindset, który można powiedzieć, że my w tym projekcie
+ zastosowaliśmy. Zaczęliśmy po prostu iść w kierunku, że "OK, powiedzcie nam mniej więcej,
+ co chcecie, my to przelejemy jajem na backlog i zaimplementujemy", nie?
+ I zobaczymy, czy to jest to, co chcecie, nie? I nagle ten proces, wiecie, żmudny proces,
+ który kiedyś zajmował tygodnie, to teraz mówimy maksymalnie o dniach.
+ - No, to jest zmiana po prostu o 180 stopni. - Natomiast tutaj też warto powiedzieć,
+ że przez to, że mówimy o większej granulacji zadań, większej granulacji...
+ znaczy, mniejszej granulacji zadań, mniejszej granulacji feature'ów, nie?
+ Czyli takich po prostu bardziej konkretnych zadaniach, no to okazuje się, że code review
+ też będzie bardziej skomplikowane, nie? Bo, nie wiem, jak teraz byliście przyzwyczajeni,
+ że macie maksymalnie 10 plików w code review. Oczywiście wiem, że takich PR,
+ jak na pewno nie dostajecie, ale powiedzmy, że żyjemy w tym świecie utopijnym
+ 10 plików w code review, no to teraz to nie będzie 10, tylko to będzie o wiele więcej.
+ Szczególnie, że jednym z takich fajnych myków, żeby fajnie używać AI,
+ to jest pójście w kierunku monorepo, a to oznacza, że naturalnie i front-end,
+ i back-end, i DevOps, wszystko, wiecie, pojawia się w jednej PR-ce,
+ czyli trochę tego tam jest, nie? I to jest taki moment, kiedy zaczynacie też widzieć,
+ że te code review staje się takim dość żmudnym etapem, widzieliśmy to w tym projekcie,
+ nie podjęliśmy żadnych działań jeszcze wtedy, bo nie czuliśmy po prostu,
+ żeby to było aż tak, nie wiem, problematyczne, biorąc pod uwagę,
+ że i tak mieliśmy dużo czasu wolnego, więc można było to wykorzystać
+ dla code review, ale no generalnie to jest problem, nie? I jeżeli byście mieli np.
+ większy zespół, to o wiele większy zespół, to te code review w tym momencie zaczyna
+ być bolesne i to jest taki moment, kiedy zaczynacie się zastanawiać,
+ czy obecny sposób robienia code review albo jak to przebiega, że wiecie,
+ że to każdy review musi być wykonany, każdego, nieważne czy to jest jakaś
+ błahostka czy nie, że każda rzecz powinna być... Każdy review powinno być
+ przeprowadzone przez innego dewelopera, zaczyna to być trochę uporczywe, nie?
+ I zaczynasz myśleć, czy czasem to nie powinno podlegać jakiejś automatyzacji.
+ - Natomiast tego nie zrobiliśmy w tym projekcie. - No i tutaj właśnie pytanie,
+ kto powinien robić to review, nie? To jest... Czy na pewno zawsze to musi być inny
+ - deweloper? - No, natomiast wiecie, dużo rzeczy dało
+ nam do myślenia, generalnie właśnie po wykonaniu tego projektu bardzo dużo takich
+ przemyśleń się pojawiło też dotyczących innych projektów, jak realizować,
+ jak w ogóle te nasze SDLC powinno wyglądać, bo ewidentnie takie SDLC starego typu,
+ że wiecie, że są te przeróżne fazy od tam discovery poprzez development,
+ code review, utrzymanie i tak dalej, i tak dalej, no to w takiej oryginalnej postaci
+ to ono zaczyna być problematyczne, nie? Bo widać po prostu, że ono nie do końca
+ jest zrobione zmysłem AI, nie? Każdy próbuje wrzucać w różne miejsca to AI,
+ ale trochę nie rozumiemy jeszcze, jak to połączyć całościowo i prawdopodobnie
+ to będzie taki kolejny etap albo kolejny krok, który będziemy chcieli podjąć
+ wcześniej czy później my jako TSH, żeby sobie tutaj zmodyfikować nasze SDLC
+ pod takie AI first, SDLC, takie naprawdę AI first. I jest kilka rzeczy,
+ których w sumie część rzeczy nawet sobie już zrobiliśmy, przygotowaliśmy,
+ bo wiecie, jak zaczynaliśmy ten projekt, to jeszcze nie mieliśmy możliwości budowania
+ backlogów naszymi agentami AI-owymi. Ten projekt właśnie nam pokazał,
+ że to jest ta konieczność. - To jest potrzebne, tak.
+ - Więc w którymś momencie zaczęliśmy sobie budować po prostu naszego agenta BA,
+ który właśnie na podstawie materiałów, na podstawie jakichś tam wymagań,
+ transkrypcji, rozmów z klientem jest w stanie to tam pozbierać dokupy,
+ zbudować taki backlog podzielony, wiecie, na epiki, na storysy, ale takiej wielkości,
+ żeby właśnie móc to AI-owi od razu przekazać, nie?
+ - No i fajnie, bo nawet korzystając z tego narzędzia, no to możemy też sobie to od razu
+ pozmieniać sami, zweryfikować jeszcze przed implementacją, to jest bardzo,
+ bardzo fajne. Właśnie są opisane te wszystkie zależności, są opisane też
+ rzeczy, które są krytyczne, które są na istu HEF, są też rzeczy, które są opisane
+ na późniejszą implementację, żeby też to uwzględnić od razu przy implementacji
+ danych, danych zadań, więc jak najbardziej to jeszcze raz powiem,
+ co Pilot Collections by TSH. Także przetestujcie sobie, faktycznie to jest nasz open source,
+ który działa, no ja jestem pod wrażeniem po prostu, już kilka aplikacji też na tym
+ zrobiłem i no testujcie i dawajcie nam też feedback tak naprawdę do tego.
+ Taki główny tak naprawdę nasz feedback do tego całego projektu, no to jest to,
+ to co tak naprawdę wyciągnęliśmy tutaj do rozmowy, że jeżeli skupicie się tylko
+ na devie, na samej implementacji i automatyzacji pracy tam, to bardzo szybko odkryjecie,
+ że się zablokujecie i te, jedno to jest ta blokada na BA, to tutaj właśnie to też
+ można automatyzować. Są mega fajne sposoby na to, żeby to pomóc BA ją,
+ wyciągać tą wiedzę, zbierać ją i żeby tak naprawdę traktowali AI jako takiego
+ asystenta, który pewne rzeczy im przygotowywuje, a oni potem ostatecznie tylko
+ to tam, wiecie, dopieszczają, doprecyzowują, czego jeszcze brakuje i tak dalej i tak dalej
+ z uwzględnieniem wszystkich, nie wiem, standardów, które macie wewnętrznie.
+ Drugi obszar, no to jest oczywiście te quality assurance, code review, tego typu obszary.
+ No my obecnie idziemy w kierunku, gdzie celujemy w większą automatyzację z pomocą AI,
+ a nie do tego stopnia, żeby, wiecie, end-to-end testy były od razu pokrywane,
+ do tego stopnia, żeby mieć agentów specjalizujących się w generowaniu konkretnych
+ edge-case'ów dla danej branży, dla danej aplikacji, nie? Bo każda aplikacja jest
+ trochę inna. Są te genericzne rzeczy, które, powiedzmy, już mamy, ale są też takie rzeczy,
+ które nie są genericzne, nie? I chciałbyś, żeby...
+ - Są specyficzne dla danego rodzaju aplikacji, czy dla się branży.
+ - Chciałbyś, że jeżeli to jest fintech, to żeby jednak w konkretny sposób, nie wiem,
+ testowało wszystko, co związane z płatnościami i tak dalej i tak dalej. Albo jeżeli to jest
+ rynek arabski, to żeby brał pod uwagę wszystkie EID, tam wykorzystywane wszystkie
+ systemy, integracje wewnętrzne, nie? I tego typu tak naprawdę automatyzacje sprawiają,
+ że jeżeli to jest zawarte od razu w cały ten wasz framework, cały ten wasz setup,
+ to tych błędów potencjalnych, które mogą się pojawić, będzie znacząco mniej, nie?
+ I teraz tutaj wchodzimy tak naprawdę do takiego code review, że zaczynamy widzieć taką
+ konieczność, bym powiedział, od separowania, które rzeczy rzeczywiście my powinniśmy
+ weryfikować, nie? Bo potrafię sobie wyobrazić, że zespół pracujący efektywnie z AI-em
+ dostarcza 3-4 razy więcej PR-ek niż normalnie to robi. I to znaczy 3-4 razy więcej
+ code review potrzebnego, czyli 3-4 razy więcej czasu na code review. No i teraz możemy
+ w to inwestować, jasne, ale pytanie, czy naprawdę każda PR-ka wymaga code review
+ robionego np. przeze mnie albo przez Ciebie, nie? I to, z czym będziemy chcieli eksperymentować
+ my, to jest swego rodzaju, wiecie, sędzia pośrodku, który analizując, czego dotyczy dane
+ zadanie, czego dotyczy dany PR, jakich rzeczy tyka, jakich rzeczy zmienia, decyduje
+ człowiek AI, człowiek AI, człowiek automat, nie? Jeżeli automat, to będą, nie wiem,
+ jakieś tak konkretnie ustalone, proste rzeczy, jeżeli człowiek to np. wszystko, co jest
+ krytyczne od strony, nie wiem, płatności, jakichś tam krytycznych funkcjonalności, nie?
+ Które, jeżeli przestają działać, to jest, nie wiem, strata milionowa, nie? I to są oczywiście
+ takie wizje, reguły, jakie by mogły być, ale zaczynam po prostu widzieć, że kierunek,
+ w którym będziemy potrzebowali iść, to jest właśnie tutaj troszkę rozdzielenie tego aspektu
+ code review pomiędzy automaty i pomiędzy ludzi. I to może być kontrowersyjne, ale jednocześnie,
+ wiecie, mamy firmy, które chwalą się tym, że moment, kiedy coś wysłany jest commit
+ i przejdzie wszystkie testy end-to-end itd., to leci od razu na produkcję. - Dokładnie.
+ - Czym to się różni? - No a poza tym, no powiedzmy na szczerze, no, człowiek też może
+ nawalić przy tym code review. - No dokładnie. - Będzie ma gorszy dzień, trochę mu się nie będzie
+ chciało, po prostu kliknij a prów, nie? - Dokładnie tak jest, nie? Dlatego uważam,
+ że to jest coś, co warto eksperymentować, zobaczyć w praktyce, jak tylko będziemy mieli
+ jakieś wnioski z tych testów, to znowu podzielimy się w kolejnym projekcie.
+ No bo widzę, że wkraczamy już taki etap nie tylko, wiecie, teoretycznego mówienia o AI-u,
+ jak to może działać w jakichś zabawach w POC, projektach wewnętrznych, tylko naprawdę all-in,
+ projekty komercyjne, wykorzystywanie w realnych aplikacjach po to, żeby pokazywać,
+ że to naprawdę może działać. - No patrzcie na to, ja już tak ostatnio
+ z kimś rozmawiałem, już ja bym na to patrzył, jak kolejną warstwę po prostu nakładaną
+ na projekt programistyczny, tak jak kiedyś pojawia się SPA, jak u mnie na frontendzie,
+ no to było coś przełomowego. Część ludzi jeszcze pisała po staremu, a kolejne już
+ zaczynała w angularze, reaktach i tak dalej. I to jest kolejny taki element,
+ który się pojawia, bez którego za chwilę będziemy mogli wytwarzać oprogramowanie,
+ ale po prostu będziemy wolniejsi niż konkurencja. - No dokładnie.
+ Znaczy do niedawna jeszcze wiem, że wiele firm próbowało się bronić tym,
+ że ręcznie wykonany kod ma wyższą jakość. - Nie.
+ (śmiech) - Nie.
+ - Znaczy, okej, może tak być. - Rozumiem, że są te sytuacje,
+ są wszystkie opowieści, wiecie, o tym, jak to tam chyba niedawno była akcja,
+ że ktoś, odpalając kloda na produkcyjnej bazie danych...
+ - Tak, wysypał. - Zaorował całą bazę.
+ Gratuluję pomysłu, żeby odpalać na produkcyjnej bazie.
+ - To jest narzędzie, z którego ludzie też muszą się nauczyć korzystać, więc jakbyśmy dali,
+ wiesz, 10 lat temu komuś Nexta i byśmy mu nic nie powiedzieli, to też by nie wiedział,
+ co z nim robić, nie? - Dokładnie. To, że takie sytuacje się zdarzają,
+ to wiecie, ja na to patrzę bardziej z perspektywy, że kontrowersje to jest coś,
+ co ma bardzo fajne posłuch i każdy chce o tym czytać. Nikt nie powie o tym,
+ że w zeszłym tygodniu Zdzisiek wrzucił na produkcję krytyka, który wywalił system
+ na 2 tygodnie, bo kogo Zdzisiek interesuje? - Dokładnie, dokładnie.
+ - Natomiast 100% wiecie, to na tym etapie już uważam, to taki może fajny sygnał
+ dla wszystkich, prawdopodobnie te systemy będą się stawały coraz droższe,
+ limity będą coraz wyższe, przepraszam, coraz niższe. To znaczy, że wszystko będzie droższe.
+ I prawdopodobnie ten rok moim zdaniem może być jednym z ostatnich lat,
+ kiedy AI w takiej formie, jaką mamy obecnie, że jest tanie, dostępne,
+ że możemy się tym bawić, wykorzystywać na prawo i lewo, przynajmniej te takie AI cloudowe,
+ czyli wszystkie clody, kodeksy, copiloty, no kursor już przestał być mniej opłacalny,
+ to przestanie być naprawdę takie, że można sobie po prostu wgrać za 100 dolarów,
+ pobawić się przez miesiąc i naprawdę coś fajnego zbudować, więc jeżeli do tej pory
+ jeszcze nie bawiliście się tymi narzędziami, to jest prawdopodobnie jeden z ostatnich momentów,
+ żeby to zrobić. - Tak, znaczy potem też będziecie mogli, tylko będzie was to kosztowało
+ trochę więcej. - No tak, dokładnie, dokładnie. Więc mówię, jeżeli macie się uczyć,
+ to teraz. I myślę, że tym akcentem możemy skończyć, bo ten akcent uczenia się uderza
+ bezpośrednio w to, że trzeba się gdzieś nauczyć, żeby potem dowozić projekty...
+ - Dokładnie. - AI'em, komercyjnym.
+ Więc myślę, że to jest miły akcent, żeby zakończyć ten odcinek. Dzięki wielkie
+ i do usłyszenia.
+ Cześć!

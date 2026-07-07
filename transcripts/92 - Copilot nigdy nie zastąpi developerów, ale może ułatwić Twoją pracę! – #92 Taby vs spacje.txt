@@ -1,0 +1,466 @@
+ Dwa rodzaje osób. Jedni przeczytają i spróbują zrozumieć co tam na staku jest napisane i spróbują tutaj implementować u siebie tak jak powinno być.
+ A drudzy po prostu skopiują pierwszą odpowiedź, która ma najwięcej plusików.
+ Bo wiesz, bo my nie piszemy testów.
+ W sensie to się nagrało, ktoś kameruje.
+ Tylko Pilot ma taki feature. Tam jest kilka takich w testowych rozwiązaniach, że "przekonwertuj z jednego na drugi".
+ Przekonwertuj na ten gorszy język.
+ Oj, Michał by nas powiesił.
+ Pozdro Michał. On tego nie słucha, więc dosyć.
+ Witam wszystkich w kolejnym odcinku Taby vs Spacie. Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w TSH, a po godzinach co dzielimy się całą wiedzą, którą zdobywamy właśnie w tym podcastie.
+ Który nazywa się Taby vs Spacie.
+ Taby vs Spacie.
+ Tak, a nie inaczej.
+ Nie tak, a nie inaczej. Taby vs Spacie. Ja już się nauczyłem, teraz ty się musisz nauczyć.
+ Ja zawsze wiedziałem.
+ Tak, mówisz. Tutaj w serduszku.
+ No, ale jestem ciekaw czy znasz takie narzędzie.
+ Nie młotek, nie wiesz, nie jakieś tam...
+ Kombinerki.
+ O, to zaawansowane.
+ Zaawansowane, nie, nie, nie. To ja takich narzędzi nie mam.
+ Ja mam tylko klucze i tylko młotki.
+ I telefon do kogoś kto ci położy.
+ Dokładnie, to jest tak zwany telefon zaufania do taty.
+ No, no, git.
+ Najbardziej użyteczna rzecz.
+ Ale nie, jest takie narzędzie, które można powiedzieć tak trochę dynamicznie wparło na nasz rynek i w sumie nasza branża zaczęła mega mocno wykorzystywać.
+ Nazywa się internet.
+ O, nie kojarzę.
+ Tak na serio, copilot.
+ Copilot po polsku.
+ Copilot po polsku, dokładnie.
+ Zadajesz pytania i prowadzi cię gdzie tam masz dolecieć.
+ Dokładnie i leci z odpowiedzią do ciebie.
+ No i w sumie nawet spoko działa, nie?
+ Tak.
+ Copilot.
+ Copilot.
+ Może powinniśmy tą nazwę, wiesz, tak, tam, nie nazwę tylko definicję wrzucić na Wikipedia, żeby tam wszyscy widzieli.
+ O.
+ Wtedy będziemy sławni, nie?
+ Zróbmy to.
+ Powiedziane w tamym procesie.
+ Musimy to zrobić przed publikacją tego odcinka.
+ Spokojnie.
+ Myślę, że zdążymy.
+ No ale właśnie, nie?
+ Copilot.
+ Copilot, czyli narzędzie, które takie w sumie dobrze wytrenowane, AI programistyczne zrobione przez GitHuba, no, które...
+ Za którym stoi Microsoft.
+ Za którym stoi Microsoft, które sprawia, że w sumie, no, coraz mniej trzeba kodzić.
+ Tak.
+ No ale właśnie, wiesz, czym tak naprawdę Copilot jest, nie?
+ Bo wszyscy wiemy, że to jest takie właśnie dobrze wytrenowane AI.
+ To jest w sumie wszystko, co...
+ To jest spinach dla developerów.
+ Pan Spinach.
+ Pan Spinach.
+ W sumie to jest dobra analogia, no, zgadzam się, nie?
+ Szczególnie teraz, jak dodali taki feature, jak Copilot Charge, że jeszcze możesz sobie z nim pogadać, to już w ogóle tak naprawdę idziemy w tym kierunku.
+ Ale co ważne, narzędzie, które, no, podobnie jak Pan Spinach w Wordzie, no, albo ogólnie w narzędziach ofisowych, bezpośrednio integruje się z naszym IDE.
+ Najlepiej Visual Studio Code.
+ Jedynie z Visual Studio Code.
+ Powiedz sobie szczerze, w sensie, w innych można to zintegrować, ale nie działa to tak dobrze, jak z Visual Studio, nie?
+ No coś w tym jest.
+ Znaczy, ja to muszę przyznać, że próbowaliśmy instalować, przynajmniej teraz, bo to pewnie zmieni się z czasem.
+ Tak, na pewno.
+ Obecnie to jest w wersji preview, private preview, tak naprawdę, więc mało kto ma dostęp do pełnych funkcjonalności Copilota w JetBrainsach, czyli na przykład w IntelliJ, czy tam w PHP Stormie, czy generalnie w Stormach.
+ No, więc tu widać ogromną różnicę.
+ Chociażby brak tego Copilot Chata to jest dość...
+ Ja się zastanawiałem tylko właśnie, czy to w JetBrainsie trochę nie uderzy tak, że jednak ludzie się przesiądą na tego VS Code'a, właśnie tego Copilota, nie?
+ Ale wydaje mi się, że to akurat jest mocno powiązane z tym, co tak naprawdę Copilot nam daje, nie?
+ Bo to jest, ja zawsze będę mówić, że to jest właśnie taki fajny asystent, ale jednocześnie, że to jest takie narzędzie, które jeżeli nie wiesz jak używać i zaczniesz używać, to prawdopodobnie sobie zrobisz ała.
+ A jeżeli wiesz jak używać albo do czego można tak naprawdę, w jaki sposób można z nim współpracować, to wejdziesz na kompletnie inny poziom, nie?
+ To się zgadzam jak najbardziej.
+ Bo wiesz, jest kilka sposobów, z którymi takie, nie wiem, najczęstsze sposoby, w którym można Copilota wykorzystywać, właśnie chociażby ten asystent, nie?
+ Tylko to jest trochę inny asystent niż, nie wiem, można sobie to tak rozumieć, nie?
+ Bo to nie jest ktoś, kto zrobi coś stuprocentowo za nas.
+ Nie, dla mnie to jest mówię, dla mnie ten Copilot to jest taka gumowa kaczka, do której sobie pogadasz, ale ona da ci odpowiedź.
+ Ona cię naprowadzi na jakieś rozwiązanie, da ci jakieś podstawy do zbudowania czegoś, nie?
+ I zweryfikuje to, co już zrobiłeś.
+ Wiesz, to jest akurat o tyle fajne, bo sposób, w jaki Copilot działa, na przykład jak ja go wykorzystuję, to, wiesz, ja raczej nie bawię się w te feature, nie wiem, opiszę całą funkcjonalność, którą chcę, na 5 strona 4 i dostanę jakiś tam kod, nie?
+ Działa.
+ To, no, dokładnie, to nie do końca dobrze działa, nie?
+ Natomiast to, w jaki sposób ja go wykorzystuję, to, że jednak to jest takie coś, co myśli parę kroków za mnie do przodu.
+ Ja sobie piszę pewne rzeczy, które chcę, a to uzupełnia tam kolejne parę linii, nie?
+ I jak to jest dobrze wytrenowane, w szczególności teraz, bo nie wiem czy wiesz, ale Copilot do jakiegoś czasu zaczął patrzeć workspace'em, nie?
+ To znaczy, że nie tylko patrzy na ten aktualny plik, który ma, i tam, nie wiem, rzeczy, które może ciągnąć publicznie z innych repozytory.
+ Tylko na cały workspace.
+ Tylko patrzy na twój projekt, na twój workspace, nie?
+ Więc jeżeli masz pootwierany milion zakładek różnych plików, to on dosłownie z nich będzie ciągnąć inspiracje.
+ Działa to świetnie.
+ I to działa niesamowicie dobrze, nie?
+ Zgadzam się.
+ Że tak długo, jeżeli masz otwarte coś podobnego, co chcesz uzyskać, to będzie Ci podpowiadać kod, tak jakbyś Ty naprawdę go pisał.
+ Więc do takich powtarzalnych rzeczy to jest wow, po prostu, nie?
+ To tak przyśpiesza robotę, że to się nie da opisać.
+ Mega, nie? I to jest taki, powiedziałbym, use case, który ja najczęściej wykorzystuję, natomiast jest jeszcze jeden use case, który jest dość ciekawy.
+ Masz testy, unity, chcesz wygenerować z nich kod, albo w drugą stronę masz kod, chcesz wygenerować dla niego unity.
+ I o dziwo to nawet spoko działa.
+ Tą drugą stronę trochę gorzej, te generowanie tych testów, nie?
+ Tak, znaczy troszkę gorzej.
+ Ale działa.
+ Ale działa, nie?
+ Natomiast generowanie kodu na podstawie testów, tak długo, jeżeli jesteście w stanie to zweryfikować, pierwsza klasa.
+ Może to nie będzie najlepszej jakości kod, może będziecie zrefaktorować, ale na pewno będzie działać.
+ Więc to jest taki drugi use case, który ja dość popularnie, dość często widzę.
+ No ale po tym jak wdrożyli tego copilot czata, no to pojawił się też ten naturalnie ten kolejny use case, jakim jest dosłownie uzupełnianie pewnych braków wiedzy, której albo posiadasz minimalnie, albo potrzebujesz, nie wiem, rozszerzyć, a nie jesteś specjalistą, ale jesteś IT i wiesz o co zapytać, nie?
+ Tak, tak.
+ Nie wiem, jak teraz niedawno musiałem usiąść i robić coś na front-endzie, to zamiast szukać wszystkiego na...
+ To jedziesz na czacie.
+ Tak, no dosłownie, zamiast szukać...
+ Ale tam w ogóle też jest ta fajna opcja, że jak już coś napisałeś, może jakiś błąd, to pod tym prawym klawiszem po prostu masz od razu rozwiąż to przy pomocy copilaka, czy coś takiego, nie?
+ I on nie zawsze od razu ci rozwiązuje kod, tylko czasami ci właśnie da odpowiedź na czacie, to też jest spoko opcja, nie?
+ Że ci daje rozwinięcie tego błędu, który się tam pojawia. To jest bardzo fajne.
+ No i wiesz, no fakt, że ten czat też ma kontekst, no i to widać, że czuje kontekst, nie?
+ Że rozumie twój projekt o wiele bardziej niż to miało miejsce kiedyś, że może wręcz wskazać na podstawie tego pliku "zrób mi to i to".
+ Tak, no kiedyś to było tylko, wiesz, podpowiadanie kodu, nie? To było tylko takie "o, tab line" jeszcze było, nie?
+ Ale właśnie tab line został kupiony przez copilota, więc... No i to tak działało na początku, że tylko gdzieś tam podpowiadało ten kod i tyle, a teraz ta integracja z tym jest niesamowita, nie?
+ To jest taka fajna synergia i tutaj widać, że, wiesz, GitHub bardzo mocno inwestuje w te narzędzie, bo my akurat dostępu nie mamy do tego,
+ ale też na tapecie jest cały copilot for pull request bodajże, nie?
+ Czyli tak naprawdę narzędzie, które docelowo będzie pomagało ci w robieniu code review, analizowaniu, nie wiem, czy twój kod jest optymalny i tak dalej.
+ Co też może być jeszcze fajnym, fajniejszym narzędziem dla osób, które mają cały kod na GitHubie, bo to oczywiście tylko dla tych osób, nie?
+ Musisz mieć kod tam, nie możesz być na Bitbackecie albo gdzieś indziej, na żadnym innym Gitcie musi być GitHub, nie?
+ Więc będzie widać, że coraz więcej będzie takich narzędzi, które...
+ Per platforma będą działać.
+ Tak, tak, tak, dokładnie, że będą per platforma, nie?
+ Natomiast, wiesz, pytanie, my możemy tutaj dawać same takie przypadki użycia, ale czy to tak naprawdę działa, nie?
+ Dobra, no to ja zrobiłem taki test, że totalnie nie znam się na programowaniu, totalnie nie wiem, co chcę, znaczy wiem, jaką chcę zrobić appkę
+ i spróbowałem go copilota na przykład, poprosiłem go w pierw o skonfigurowanie środowiska pod React Native.
+ To jeszcze z czatem GPT robiłem.
+ Nie do końca to działało i później, jak przeszedłem już do pisania samej appki, to gdybym nie wiedział, co tam ma się dziać,
+ to błędy, które on mi wyrzucał, były dla mnie totalnie, wiesz, nie, nie, nie zrozumiałe, nie?
+ Gdzieś tam ciągle się pojawiał jakiś problem przy tym, co on generował.
+ Ja wiedziałem, co to jest za problem, ale dałem sobie właśnie ten case, że ok, nie wiem, co to jest, jestem osobą zieloną,
+ która próbuje zrobić aplikację od zera, bo to jest najczęstszy przypadek, gdzie ludzie myślą, że ok, mamy tego copilota, mamy czata GPT,
+ to ja w sumie nie muszę umieć programować i ja se tą appkę sam zrobię, nie, fuck you, wszyscy z IT, ja tu będę lepszy od was, nie?
+ No nie, tak to nie działa, tak to nie zadziała.
+ - Wiecie, ja się 100% zgadzam, nie, bo ja też próbowałem budować appkę, stwierdziłem, że ok, o ile backend tam jestem mocny,
+ to uzupełnię swoje kompetencje frontendowe copilotem, nie, że zamiast po prostu musieć, nie wiem, szukać kogoś,
+ uczyć się na nowo frontendu, to po prostu na bazie mojej wiedzy, którą już posiadam, jakąś tam frontendu,
+ przestarzałam, bo przestarzałam, ale coś tam posiadam, to, że będę w stanie przejść przez kolejne etapy.
+ Nie, i wiesz, pytam po prostu copilota o to i o to, no i nagle, wiesz, w którymś momencie setupuję sobie właśnie cały projekt riaktowy,
+ powiedział mi, jak, super, fajnie, potem mówię, że, nie wiem, będę potrzebować jakiegoś rutingu,
+ daję mi konkretną blipkę, którą mam zainstalować, zainstalował, super, fajnie, nie, i potem coś tam potrzebowałem zrobić,
+ chyba że chciałem, żeby pewne rzeczy były widoczne w URL-u, nie, że wiesz, jak dodajesz filtry, to jak je wykupujesz,
+ to żeby były zawsze w URL-u, nie, w query stringu, nie, no i wtedy dopiero się skapłem, że zaczął mi proponować rozwiązania,
+ które były dostępne w wersji 5 riakt routera, nie są dostępne w wersji 6, ja mam wersję 6, on tego nie wyczaił, że mam w wersję 6,
+ proponuje mi złe, w którymś momencie zacząłem widzieć bardzo dużo, wiesz, przekreślonych, słynnych napisów,
+ które oznaczałem, że coś jest "deprecated", nie, i teraz gdybym nie wiedział, że to jest to, albo gdybym nie wiedział, wiesz,
+ gdybym mu nie napisał "ty", ale ty mi dałeś wersję 6 wcześniej, a teraz dałeś mi rzeczy do 5, daj mi coś innego,
+ to by mi nie podpowiedział, że to jest...
+ Tak, bo byś nie wiedział, o co chodzi, nie?
+ Tak, dałbym mi szereg takich genericznych powodów, że to może być związane z tym i z tym, że to może być związane z tym i z tym, a jak te konkrety, nie?
+ Tak, ale powiem ci, ja miałem ten sam problem przy Nextie, w sensie też chodziło o routing, ale też sobie nie poradził,
+ po prostu on nie umiał tego routingu mi zrobić, nie? Te strony po prostu mi nie działały, bo architekturę sobie raz zbudował zupełnie inaczej,
+ a routing ustawił to zupełnie inaczej, nie? Nie działało to z tą architekturą, nie?
+ I to jest właśnie to, że pomimo, że on ma ten kontekst, to on często ten kontekst traci, teraz to my musimy tak naprawdę,
+ to ciągle po naszej stronie jest pilnowanie, żebyśmy dawali odpowiedni zestaw informacji,
+ żeby był w stanie nam na podstawie kontekstu, który my rozumiemy pracować dalej, nie?
+ Tak, tak.
+ I to jest to samo, co taki case, budowałem sobie swego czasu SQL-ki w copilocie i to działa spoko, pod warunkiem, że będziesz w bardzo specyficzny sposób je budować, nie?
+ Jeżeli powiem, jeżeli podam, wiesz, jakie dane mam w tabeli i powiem, co chcę uzyskać, to on stworzy SQL-kę, która prawdopodobnie nie będzie działać na moim silniku,
+ bo jeżeli nie powiem, że to jest postgres, to nie wyczai, że to jest postgres. Jeżeli nie powiem, że mam case sensitive nazwy, to nie wyczai i będzie nie będzie, nie będzie nazw dawać w, nazw kolum dawać w cudzysłowie, nie?
+ Będzie dużo takich smaczków, które, gdybym nie wiedział, jak działa SQL albo jak działają konkretne silniki, gdybym to dał jakiejś losowej osobie, która jest totalnie zielona z tego,
+ to prawdopodobnie by rozkminiała potem przez pół dnia albo tydzień, w jaki sposób tak naprawdę, co jest właściwie błędem, bo jak rzucałem te błędy, to w ogóle nie był w stanie sobie połączyć tego.
+ Ja miałem to samo przy generowaniu testów, gdzie on musiał sobie zmokować jakieś dane, żeby przetestować tam jakąś tabelę czy coś. Stary, jego to przerastało, nie?
+ Przebudowywał całe testy, jeszcze raz, jeszcze raz, jeszcze raz i nie zadziałało. Tam były dwie jakieś zmiany, już teraz nie pamiętam, co to było. Dwie rzeczy trzeba było zmienić, to działało, nie?
+ Ja wiedziałem, co tam trzeba zmienić, ale mówię, jak ktoś siedzi i liczy na to, że mu ten copilot napisze aplikację za niego, no way.
+ Z rozwiązaniem to jest niemożliwe, natomiast to, co jest fajne, to gdzie to się fajnie sprawdza, to właśnie, jeżeli potrzebujesz na przykład jakąś inspirację dostać, nie wiem, chcesz rozwiązać jakiś problem, nie chcę ci się od razu kminić nad rozwiązaniem,
+ tylko chcesz, żeby copilot ci powiedział, jak to rozwiązać, dostaniesz kod, który będzie pewnie totalnie do niczego, ale zobaczysz pewien schemat, jak to można rozwiązać, zrobisz sobie z tego refactor, będzie działać świetnie.
+ Tak, tu się zgodzę, tu się zgodzę. Takie szukanie pomysłów. Ja kiedyś pamiętam, miałem jakiś, miałem taki problem, że chciałem, żeby do pewnych rekordów w Postgresie, konkretny użytkownik miał dostęp tylko, nie?
+ I wiedziałem, czego szukać, że szukać coś w stylu takiego Row Level Access, nie? Wpisałem, czy coś takiego jest w Postgresie, dostałem info, że jest.
+ Na początku myślałem, że ściemnia, ale potem zacząłem się wczytywać, badać głębiej, głębiej i okazało się, że rzeczywiście to jest.
+ I teraz jakie było moje zdziwienie, że ja nigdy o tym nie wiedziałem, co więcej mega dużo osób w firmie nawet o tym nie wiedziało, że coś takiego jest, po czym teraz, jak wiem jak to robić, to to jest tak domyślnie, nie?
+ Jak widzę, że jest podobny problem, to mówię, no to sobie ustawcie tam na Postgresie to, to, to i to, nie?
+ No, no.
+ Ale w życiu bym na to nie wpadł, gdybym nie zapytał. Nawet gdy to szukałem w Google'u, to wcale to nie jest top level wynik, nie?
+ Ok, ok. No tak, tak już widzisz, no to jako, jako asystent rozszerzać twoją wiedzę i naprowadzać cię na coś, rewelacja.
+ Zastąpienie programisty?
+ Nie, nie. I to, wiesz, to też daje takie, powiedziałbym, aspekty, pewne ryzyka, nie?
+ Bo wiesz, i ja i ty, no jednak trochę doświadczenia mamy, więc mniej więcej tam wiemy, co może pójść nie tak.
+ I z jednej strony, wiesz, dajemy osobę totalnie zieloną, z drugiej strony dajemy osobę mega doświadczoną, nie?
+ I teraz to jest właśnie to, co ja mówię, nie?
+ Co, co mówiłem wcześniej, że Copilot to jest taki trochę obusieczny miecz, bo my jednak wiemy na co uważać, wiemy co wyrysikować, nie?
+ Natomiast im mniej doświadczony ktoś jest w używaniu tego narzędzia bądź totalnie w IT, tym bardziej może zacząć wykorzystywać rzeczy,
+ które Copilot tak na ślepo będzie mu po prostu wrzucać.
+ Tak, ale one wcale nie są dobre, nie?
+ I nie będzie w stanie tego zweryfikować, bo nie będzie wiedział jak, nie?
+ Więc tu trzeba sobie zrobić taki dobry nawyk, żeby jednak, jeżeli nie jesteśmy naprawdę mocno pewni, że to, co powiedział Copilot jest prawdziwe,
+ to jednak to weryfikować jeszcze jakimś dodatkowym źródłem.
+ Tak, ale wiesz, to będzie też pokazywało tych deweloperów, którzy jak z czasów przed Copilota szukali rozwiązania w necie i wstrafiali na Stack Overflow.
+ I kopiowali rozwiązanie.
+ Tak, to jest dwa rodzaje osób, nie?
+ Jedni przeczytają i spróbują zrozumieć, co tam na Stacku jest napisane i spróbują tutaj implementować u siebie tak, jak powinno być,
+ a drudzy po prostu skopiują pierwszą odpowiedź, która ma najwięcej tam, wiesz, plusików, nie?
+ Ale dokładnie tak jest, nie? Tylko wiesz, teraz na Copilocie minus jest taki, że nie widzisz innych odpowiedzi, widzisz tym jedną.
+ I teraz musisz podjąć decyzję w skończonym czasie, czy ona jest okej, czy nie, nie?
+ I teraz to, co ja zazwyczaj robię, to ja naprawdę przechodzę po prostu przez to, co zostanie zaproponowane,
+ patrzę tak mniej więcej, klikam ten tab, weryfikuję jeszcze raz, czy czasem idea mi czegoś nie zaznaczyło, że nie wiem.
+ To od razu nie będzie działać, bo jest deprikated czy coś, nie? Że są pewne niezgodności.
+ Patrząc na to, dopiero jakąś decyzję podejmuję, a już najlepszą rzeczą, którą można zrobić, to jest trochę pracochłonne,
+ ale ja jestem wielkim fanem takiego bardziej TDD approach w przypadku używania Copilota,
+ że pierw sobie napiszesz test, wiesz, jak to ma działać, nie piszesz kodu, całą implementację potem może ci wygenerować Copilot, okej,
+ ale przynajmniej wiesz, że testy przechodzą. Jeżeli testy przechodzą, to znaczy, że to, co wygenerował Copilot jest okej, nie?
+ I ja wtedy bardziej skupiam się na utrzymywaniu testów, żeby były wysokiej jakości, niż samego kodu, bo kod to sobie mogę przegenerować.
+ No tak, no tak.
+ A teraz to mówię, trzeba uważać, trzeba sobie trochę wyrobić taki system, że musicie mieć mechanizm, żeby być w stanie zweryfikować,
+ czy to, co robi Copilot rzeczywiście jest tym, co chcecie uzyskać, bo czasami w szczególności, jak wychodzimy w te takie rzeczy,
+ których normalnie nie wykorzystujemy, czyli coś, co wychodzi poza mój taki obszar, wiesz, specjalizacji, no to ciężko mi będzie to zweryfikować.
+ Mogę tylko na bazie takich, nie wiem, moich doświadczeń szerokich wnioskować, że zapewne to nie wygląda okej, nie?
+ Tak, tak, tak.
+ No, a teraz jest jeszcze jedna rzecz, która w pracy z Copilotem może być zawsze pomocna. To jest to, co powiedziałem na samym początku,
+ że mogę wpisać w stronę, pięć stron A4 opisu biznesowego problemu do rozwiązania i nie dostanę nic, nie?
+ Ale jednocześnie mogę was zapewnić, że z Copilotem da się zbudować Facebooka.
+ O, słyszałeś Mark?
+ Ale jest pewien warunek, musicie tego Facebooka rozbić na atomowe zadania, takie, wiesz, naprawdę iteracyjne podejście.
+ Nie, że będę miał stronę...
+ A co tam jest, to jest to zdjęcie, lubię to komentarz.
+ No, to teraz patrz, teraz powiem ci, co byś musiał zrobić, nie? Masz tą stronę główną, ten newsfeed, który masz, nie?
+ To musisz go rozbić, pierw na komponenty i moduły, czyli header, tutaj komponent newsa, taki bardzo atomik,
+ a potem to jeszcze rozbić na takie naprawdę atomowe user stories, nie?
+ Że teraz będziemy robić historię, nie wiem, teraz będziemy robili sekcję komentarzy, ona ma działać tak, robimy to, to, to, robi tak, tak, tak.
+ I dajesz do Copilota takie naprawdę małe imputy opisu po kolei, iteracyjnie, krok po kroku, co chcesz zrobić i to składasz ty sam,
+ ty jesteś klejem, a Copilot tylko dostarcza ci takie jakby, wiesz, fragmenty wycinki, wtedy to działa super.
+ I naprawdę zrobicie Facebooka w kilka dni, coś a la Facebooka w kilka dni, bez problemu, jedną osobą i front-end i back-end,
+ to jest wykonalne naprawdę, testowałem to na sobie, trzeba odpowiednio dużo coli mieć albo kawy, ale pomijając...
+ Tak, bo jak Adam mówi 3 dni, no to to znaczy, że siedział przy komputerze 36 godzin, to...
+ Tak, dokładnie, 3 dni to znaczy 3 dni, a nie jakieś tam, wiecie, 8 godzin dziennie.
+ Ale wymaga to naprawdę rozbicia takiego bardzo iteratywnego podejścia, nie, że naprawdę rozbicie wszystko na małe,
+ taki, powiedziałbym, zgodny z kram, taki backlog, co musicie zrobić, dobrze zrefinowany i podzielony na małe zadania.
+ No tak.
+ Jak to zrobisz, będzie fajnie.
+ A to można jeszcze, wiesz, czeta GPT poprosić, żebyś ten backlog przygotował.
+ I to jest ciekawe, bo właśnie w nowym Copilotie, jak zadasz mu takie bardzo skomplikowane zadanie,
+ to ci powie, okej, to żeby to zrobić, to musisz to zrobić takimi krokami, on podaje te kroki.
+ Te kroki są podane, nie?
+ Tylko sam się czasami gubi, czasami trzeba mu pomóc, żeby te kroki rozbić na osobne pytania, nie?
+ I wtedy to będzie tak naprawdę fajnie funkcjonować, nie?
+ No okej, dobra, a czy dużo, dużo robiłeś z tym Copilotem, a powiedz mi, robiłeś jakieś testy,
+ w zależności na przykład od języka programowania, w którym robisz, czy to nie ma znaczenia dla niego?
+ Dobra, to mogę wam powiedzieć jedną rzecz.
+ W Internetach najwięcej kodu, jaki jest, jest napisany w JSie i Tedkrypcie.
+ No tak.
+ I nie bez powodu Copilot w tych językach działa trochę lepiej.
+ Okej, właśnie to mnie zastanawiało, nie?
+ Natomiast, żeby nie było, jeżeli wyjdziesz od któregoś z języków...
+ Obecnie Copilot też idzie przez to, że AI jest dość popularne, to Python będzie bardzo mocny i Java też jest mocna, nie?
+ To są generalnie języki, które... Im bardziej popularny język, tym więcej...
+ Ale dotne też powinno być, chociaż dotne...
+ Tak, znaczy im bardziej, właśnie o tym chciałem powiedzieć, im bardziej popularny język, tym więcej ma elementów, z którego może się uczyć.
+ Z tego powodu PHP wcale może nie mieć najlepszej jakości kodu, bo dużo kodu PHPowego to Wordpress.
+ No tak.
+ Więc dużo rzeczy, których się mógł nauczyć są z Wordpressa, natomiast to nie znaczy, że musicie z tego korzystać, nie?
+ Bo to, na przykład jak my korzystamy...
+ Po prostu możecie zacząć pisać w JSie, no...
+ Dobre, dobre, dobre.
+ Jest też opcja, że możecie pisać w JSie i przekonwertować na PHPa.
+ Copilot ma taki feature. Tam jest kilka takich testowych rozwiązaniach, że przekonwertuj z jednego na drugi.
+ Przekonwertuj na ten gorszy język.
+ Oj, Michał by nas powiesił.
+ Pozdro Michał.
+ On tego nie słucha, więc dosyć.
+ Ale właśnie ta kwestia, o której powiedziałem, że Copilot może proponować rzeczy z tej publicznej wiedzy, ona jest ryzykowna.
+ Bo my na przykład z niej nie korzystamy. Ja z niej nie korzystam.
+ Ja mam to wyłączoną tą opcję automatycznie, żeby właśnie nie dostawać przypadkiem kodu, który nie jest mój.
+ Więc to, co my zazwyczaj robimy, to po wyłączeniu tej opcji Copilot będzie bazować tylko na workspace.
+ To znaczy, że będzie potrzebował trochę czasu, żeby się przyzwyczaić do innej struktur kodu i tak dalej.
+ Ale po pewnym czasie podpowiada to, jak ty kodzisz.
+ Tak i właśnie to jest case, o który też cię chciałem zapytać, bo wiem, że masz taki case, że już któryś raz robiłeś tą samą rzecz.
+ I to jest genialne, bo po prostu jak przygotowywałem się do takiego pewnego demka, żeby pokazać klientowi, jak działa Copilot,
+ no to oczywiście milion razy to samo sobie przećwiczyłem, żeby mieć pewność, że to działa.
+ Oczywiście potem w naszym CTO robię próbę i nie działa, więc na nowo musiałem to wyuczyć.
+ Bo po prostu przez tam trzy tygodnie w ogóle nie kodziłem, więc trochę mu się zapomniało.
+ No biedna.
+ Ale raz, dwa, potem zacząłem znowu to klepać i Copilot pamięta pewne paterny tego, w jaki sposób pewne rzeczy robicie.
+ I doszło do tego, że jak miałem właśnie napisane testy, to był jakiś tam prosty algorytm, który miał coś mapować na coś, coś tam zmieniać,
+ jakieś kilka warunków brzegowych, coś w tym stylu, to jak już doszło co do czego, to zacząłem pisać interfejs.
+ Nazwę interfejsu wyczaił po nazwie, pierw podpowiadał mi pojedyncze linie, że ok, nazwa interfejsu pewnie będzie taka, dokończ.
+ Ok, to pewnie będziesz poczuwać takie pole, takie pole, takie pole, takie pole, takie pole, takie pole, dokończ.
+ Tutaj pewnie będzie koniec. Ok, tak jest koniec.
+ Po czym, jak skończyłem ten pierwszy interfejs, coś było, a dobra, to teraz na bazie tego, prawdopodobnie będziesz potrzebować takie samo wyjście,
+ ale zgodne z tym, co ma być zmapowane, więc od razu ci dam całość. Nie, nie tam jedno mi, nie tylko pięć, nie?
+ Ok, mówisz, że jest ok, bo ja tak tylko klikałem taba wtedy, ewentualnie coś zmieniają, kliknąłem tego taba, ok, dobra, no to teraz co będziesz potrzebować?
+ Tam jest, że potrzebujesz funkcję do mapowania, no to zrobię ci tą funkcję, pewnie wejście i wyjście ma być takie, od razu.
+ I działa, nie? I po chwili tylko wchodzę w kod, jedną linię, jedną literkę napisałem i nagle mam całe rozwiązanie, dosłownie.
+ Po prostu od razu mi podpowiedział, ok, na bazie tych testów to będzie działać tak, nie? Ja tylko spojrzałem, ok, tu brakowało jednej rzeczy, zmieniłem, działa, nie?
+ Odpalam testy funkcji, wszystko śmiga, nie? No. Dużej to teraz opowiadałem niż kodziłem.
+ Serio, dużej opowiadałem niż to klepałem, bo jak klepałem kod to było tak, tab, tab, tab, tab, tab, koniec.
+ I mamy to, no właśnie, no właśnie. Dobra, a masz jeszcze jakieś inne, takie ciekawe przykłady?
+ No, akurat powiem ci mam dużo ciekawych, na przykład, bo teraz jesteśmy na etapie, gdzie trochę eksperymentujemy i wewnętrznie, i u niektórych klientów, którzy się z nami powiedzieli, że chcieliby to spróbować, nie? Więc zbieramy sobie taką bazę wiedzy, różnych ciekawych use case'ów.
+ Czyli na przykład mam historię jednego dewelopera, który dodał nową encję do projektu i zamiast generować migrację, tak jak wiesz, normalnie to robisz, nie wiem, jakimś hibernatem, entity, czy tam typorem, że wiesz, automatycznie to robi, to stworzył plik migracji i nazwał go w odpowiedni sposób.
+ A zaczął pisać kod i nagle Copilot sam wyłapał, że okej, dodałeś taką encję. Prawdopodobnie tych pól brakuje, więc ja ci je dodam, migracja będzie wyglądać tak i tak.
+ Jednocześnie wyczaił na podstawie, wiesz, całej reszty encji, jakie rzeczy będą się zmieniać, gdzie będą jakieś klucze obce, jak trzeba zrobić relacje, wszystko sobie to po prostu porobił.
+ Wyrzucił zarówno up i down, nie? Czyli jakbyś musiał robić, jak robisz migrację do góry, jakbyś musiał się cofnąć wersję, nie? I świetnie to działało.
+ Momentalnie po prostu nawet takie bardziej skomplikowane edge case'y wyłapał. Nie powiem, że zawsze bym to używał, ale powiem, że byłem zaskoczony, jak dobrze w porównaniu do takiej wiesz, typowej generacji SQL-ek z ORM-a to zadziałało.
+ Byłem mega zaskoczony.
+ No tak, no wiesz, tutaj nie możemy temu ufać w stu procentach, nie? Zawsze musimy ten kod sprawdzić, ale to, jak to ci jest w stanie przyspieszyć tą pracę, nie musisz tego robić, tylko właśnie zrobić review tego kodu i ewentualnie poprawić to tak, żeby było, żeby było ok.
+ Czyli znowu wracamy do tego, że musisz mieć tą wiedzę, żeby to zweryfikować i w razie czego po prostu to ponaprawiać, nie?
+ Wiesz, wszystko, co tutaj mówimy zawsze będzie wymagało wiedzy. Tego się nie da ominąć, nie? Te use case'y, o których ja będę mówić, to są wszystko use case'y, które wymagają, żeby osoba, która to odbiera, też żeby potrafiła zweryfikować, czy to ma sens, nie?
+ Na przykład jeden z naszych developerów miał świetny use case, gdzie zaczął tak naprawdę pisać hooka w reakcie, a wszystkie zależności to wyczaił mu już copilot, nie? Co tam ma podpinać, żeby ten hook rzeczywiście reagował tylko na to, co tak naprawdę potrzebuje.
+ Tam był jeden błąd bodajże, że podpiął też pod zależności jakiejś namespace T, który przez to, że był użyty w kodzie to myślał, że to też jest istotne, ale wystarczyło to usunąć i wszystko inne działa.
+ I wiesz, to jest niesamowite czasami, że wiesz, rzeczy, które normalnie wcześniej bym musiał pisać kodem albo iść do innego pliku, kliknąć, kopiuj wklej i wkleić, tak teraz wiesz, kontekstowo po prostu patrzę, ok, tab, koniec.
+ Tak, i to jest super, nie? Właśnie, że on Ci za Ciebie przeleci po tych innych plikach, sprawdzi w kontekście, dobra, tu, tu, tu, tu, tu, to będzie potrzebne, nie? Masz.
+ Ty jesteś w stanie zrobić to sam, nie? Zrobisz to po prostu, tylko zajmieć to nie wiem, trzy, pięć, osiem minut, a masz to od strzała, nie?
+ Właśnie to jest to, to jest to, nie? Że kopalot tak naprawdę, to jest cały czas to, co mówiłem, myśli parę kroków do przodu za Ciebie i po prostu Ty zamiast szukać czegoś, to po prostu dostajesz już pewne rzeczy, tak jak na tacy, nie?
+ Inny fajny przykład, ostatnio mega dużo właśnie jakichś takich ETL i procesów transformowania danych z jednego formatu na drugi robimy, nie?
+ I robimy to przy pomocy step functions, nie? Czyli budujemy takie w jamlach workflow, nie? Na początku musiałem cały ten step functions pisać samemu, natomiast wiesz, im dużej pisze w kopalocie z pomocą kopalota, tym częściej widzisz, że pierw zaczyna Ci podpowiadać pojedynczą linię, tak aby dokańczać, potem całą pierwszą linię.
+ Całą pierwszą linię, potem dwie linie, potem cały moduł, potem cały workflow, nie? I to naprawdę w którymś momencie wchodzi coś takiego, że tworzysz nazwę, piszesz pierwszy znak i klikasz tab. Im bardziej, im częściej wykorzystujesz, im bardziej robisz takie rzeczy, które są dość schematyczne.
+ I powtarzalne, tak.
+ Tym bardziej tak naprawdę.
+ No typowa krudowa aplikacja na przykład na froncie, no. Krudy, to to by po prostu tak przejechało, że już bardziej się nie da. Gdybyś miał robić jakieś komponenty reaktowe, kolejne tabelki czy coś w tym stylu.
+ To już będzie lecieć.
+ To jest moment, po prostu każdą implementację.
+ Tak, ale to testowałem właśnie, wiesz?
+ Tak, tak, tak, tak.
+ To testowałem w Nextie i tu robiłem tym opisem, nie? Że chcę tabele, która wyświetli takie i takie dane i będzie sortowanie po tym i po tym i do tego dojdą jeszcze filtry, nie? To jest po prostu moment, nie?
+ I to jest stworzone. Fakt, były tam jakieś rzeczy do poprawienia, ale było wszystko poukładane, wiesz? Nazwy, pól, wszystko, nie?
+ Wiesz, dla mnie na przykład to nie jest problem, że trzeba coś zmienić.
+ Tak, no?
+ Ja zakładam, że w tym będzie trzeba coś zmienić. Dla mnie dopóki większość tych rzeczy, które mi poda jest poprawne, powiedziałbym, nie wiem, na 50 linii okazuje się, że muszę zmienić tam, nie wiem, 5 słów, to to jest nic, nie?
+ U mnie tam w ogóle to było banalne, znaczy błąd, to był mój błąd, ja uważam, bo podając mu zestaw danych, jakie chcę, jeden typ pola numerycznego po prostu źle sobie gdzieś tam go sformatował, że to nie był właśnie jako numer, tylko jako tekst, czy coś tam, nie?
+ Czy w drugą stronę już nie pamiętam, nie? Ale tak? No to kurde, i wiesz, i od razu masz do TypeScripta wszystko otypowane.
+ Tak, ale to jest właśnie fajne, nie?
+ To jest, wiesz?
+ Robiłem taki eksperyment z takim, wiesz, typowym, starym JavaScriptem, nie? Wiesz, jeszcze, wiesz, pisany, że closury, wszystko mega istotne, nie żadne asynki, awaity, wiesz, to po staremu, nie? Callbacki, callback hell straszny, nie?
+ Zaznaczyłem całą taką funkcję, taki dość bardzo rozbudowany plik i powiedziałem, weź mi to zmienić na TypeScripta i zrefaktoruj, nie? Tam na nowe wersje, nie?
+ I pomimo, że niektóre rzeczy musiałem potem zmienić sam, tam to były naprawdę jakieś pierdoły, nie? Że gdzieś dało się wyciągnąć coś do awaita, a tego nie zrobił, nie?
+ To naprawdę całościowo i po pierwsze dodał typy poprawnie, po drugie, a wiem co, musiałem go pomęczyć, bo generalnie jak ten, jak powiesz Copilotowi, żeby zmienić coś na TS-a, to automatycznie wszystkie typy zrobić ci inline'em, nie?
+ Więc jak powiesz Ofen, że wyciągnij typy do interfejsów albo do typów, to to zrobi, ale domyśnia, jak tego nie zrobisz, to będą inline'y i to mnie wkurzało, więc dopiero...
+ Ale to wiesz, jak zobaczyłem, jaki kod dostałem, to tylko powiedziałem, okej, dobra, to wyciągnij jeszcze te typy, nie? I w następnej iteracji już te typy były na zewnątrz, nie?
+ I wiesz, chwila, nie? Zero po prostu jakiegoś tam, wiesz, męczenia się z czymś.
+ Jedyne co, to oczywiście wcześniej miałem testy, nie? I przez to, że miałem testy, to wiedziałem, że to będzie działać po tym, jak to zmienił, bo gdybym to po prostu powiedział na ślepo,
+ a nie miał pokrycia testowego, no to powiem wam, że to by było... No współczuję tym, którzy spróbują to wykorzystać, bo będą się potem męczyć.
+ Więcej czasu zajmie wam szukanie, co tak naprawdę jest powodem, że to nie działa, niż wygenerowanie po raz kolejny kodów Copilocie tam po napisaniu jednej dodatkowej linii do opisu.
+ No, podcast uczy, podcast bawi, trzeba pisać testy.
+ Dokładnie, testy. Akurat, właśnie to jest dla mnie ciekawe, bo moim zdaniem właśnie ten boom copilotowy może spowodować, że TDD będzie bardziej dostępne,
+ bo wiesz, jednak, no co by nie mówić, ja wiem, że wszyscy tam gadają, że testy to jest inwestycja, która się zwraca, bo pisanie testów broni nas przed kodem,
+ który będzie trzeba potem naprawiać, więc summa summarum w nieskończoności wyjdzie na plus, nie? No, ale bądźmy też realistami.
+ Pierw trzeba napisać te testy, potem trzeba napisać kod i teraz, jeżeli jesteśmy w stanie zrobić, że musisz napisać tylko jedną z tych części, a drugą wygenerować, to znaczy, że to jest przez to zysk.
+ Tak, no lepiej napisać testy, bo tu będziesz miał pewność, że to powinno działać.
+ Z dwojga złego lepiej napisać testy pierw, a potem kod copilotem wygenerować i go trochę zmienić, ale żeby nie było, robiłem też ten drugi przypadek.
+ I o ile to są unity, to działa dobrze. Ok. Tylko to muszą być naprawdę unity, nie? Takie naprawdę, naprawdę, naprawdę unity, nie integracyjne, nie end to end.
+ Podejrzewam, że testy takie front-endowe mogą gorzej działać. Trochę gorzej, no. Natomiast back-endowe takie, wiesz, nie wiem, masz jakiś mapper, nie?
+ Bo wiesz, bo my nie piszemy testów. W sensie... To nagrano. To się nagrało. To już jest nagrane. Też kameruje. Nie, żartuję, ale patrząc pod uwagę, no ta kultura pisania testów na front-endzie...
+ No jest inna. Jest inna, nie? I gdzieś tam nawet jak ciśniemy te testy, to i tak się potem kończy to na jakichś end to end testach.
+ Dokładnie. Znaczy, wiesz, u Was to raczej będzie taka hybryda, nie? I teraz, czy te testy end to end da się pisać copilotem?
+ No tu można zasmucić wszystkich, bo nie do końca się da.
+ Jeszcze. Ja bym opisał, że jeszcze.
+ Bo copilot w tym momencie nie jest w stanie wykminić selektorów. Dlatego najczęściej on zrobi Wam test, jeżeli dobrze napiszecie... Zrobiliśmy taki eksperyment.
+ Dobrze napisany user acceptance story, czy jak to się tam nazywa, nie? Jakie wejście, na jakie pole, jaki rezultat, wszystko z opisem takiej, wiesz, historyjka.
+ Wchodząc na tą stronę pod taki adres, wpisując to, to, to w takie pole, bla, bla, bla, powinienem dostać to i to.
+ Jeżeli dacie info, że chcecie, żeby to napisał w Cypressie bądź w Playwrightie albo w Puppeteerze, w czym chcesz tak naprawdę, on to zrobi i to zadziała.
+ Ale będziecie musieli sami wpisać selektory na 100%, bo selektorów Wam nie wyłapie, bo nie ma prawa, bo nie zna HTML-a.
+ Pomimo, że ma dostęp do składni reaktowej, to nie wyczai, jaki to będzie selektor, po prostu.
+ No ale można by mu na przykład zrobić jakiś tam, wiesz, data test i tak dalej, nie?
+ Tak, gdybyście zrobili tabelkę, jeszcze dodatkowo dorzucili w opisie, że to pole będzie miało takie ID, to pole będzie miało takie ID, to takie, wtedy to zrobi, nie?
+ Więc teraz to, co podejrzewam, że się wydarzy w Copilocie za jakiś czas, to, bo teraz to my musimy kminić nad tym promptem.
+ I to w ogóle prawdopodobnie się w czasie GPT w OpenAI wszędzie wydarzy za niedługo.
+ Po prostu będą narzędzia do tworzenia naprawdę dobrych promptów, takich ustandaryzowanych, jak to powinno wyglądać.
+ Na przykład dla testerów będzie jakiś standard, który wymusi, że jeżeli chcesz wygenerować testy end-to-end, to tutaj masz taką formatkę.
+ Tak, wypełnij ją.
+ Wypełnij. I jak to zrobisz, to będzie dobry test.
+ Tak, w tą stronę to na pewno też pójdzie, jeśli chodzi o te narzędzia AI-owe.
+ I tak samo będzie, nie wiem, jeżeli chcesz mieć dobrze zrobiony endpoint, to tu masz formatkę.
+ Jeżeli chcesz mieć dobrze zrobiony komponent reaktowy, to tu jest formatka. Uzupełniaj, jak pek, pek, pek klikasz, działa.
+ Ma sens.
+ Natomiast w tym momencie nie jesteśmy jeszcze tam, więc tak jak mówię, że jeżeli byście chcieli generować testy end-to-end, to działa.
+ Ale trzeba być bardzo specyficznym, bardzo szczegółowym, jeżeli chodzi o opisy.
+ Trzeba wiedzieć, co tam po prostu podać, żeby to dobrze śmigało.
+ Ale te testy end-to-end tak prosto się pisze, że może szybciej je napiszesz.
+ No, obecnie podejrzewam, że nawet, bo to jest właśnie ta różnica, nie?
+ Jak piszemy unita, to wiesz, to ja nie muszę rozkminić, jak ten unit ma działać.
+ Ja Copilot'a proszę, tu masz plik, tu masz funkcję, wygeneruj mi unity, nie?
+ Natomiast w end-to-end zazwyczaj będę musiał pierw wejść na tę stronę i ją przeklikać.
+ I teraz podejrzewam, że bardziej opłacałoby się wykorzystać narzędzie, które podpina się pod przeglądarkę i na bazie naszych kliknięć.
+ Już wyłapuje nam, jak te testy robić.
+ Można nagrywać sobie normalnie.
+ Tak, tak, tak. Właśnie o tym mówię, nie?
+ Playwright ma w ogóle wtyczkę do tego, do VS Code'a, gdzie sobie możesz nagrać po prostu całe te testy i on ci sam je wygeneruje.
+ Dokładnie. I wiesz, bardziej podejrzewam, że to jest lepszy kierunek, niż bawić się w "Hej, tutaj masz coś, wygeneruj mi coś".
+ Tak, tak, tak. Tą stronę to jest lepiej.
+ No chyba, że naprawdę masz tak świetnie opisane user stories, że bierzesz user story i na podstawie tego generujesz end-to-end.
+ I kod.
+ Tak. Jeżeli do tego dojdziesz, to...
+ To pijemy i będą królami świadom.
+ To powiedziałbym, że to jest ciekawy kierunek, w którym po prostu, że może w to powinny iść te testy, nie?
+ No.
+ Natomiast teraz to jeszcze nie jest możliwe, ale wszystko inne, co tak mówiłem, właśnie jako taki asystent, trochę generowanie dwukierunkowe, działa spoko.
+ To, co omijam, to czego ja w ogóle nie robię, to jest właśnie ten case opisywania, że nie jest tak, że mam jedną stronę już gotową, nie?
+ Albo kod, albo testy, tylko że, wiesz, próbuję opisać wszystko i wygenerować i jedną, i drugą stronę.
+ Ja próbowałem to zrobić, no to nie, to jeszcze nie jest ten etap, w moim zdaniem.
+ To myślę, że dużo nam brakuje do tego, ale podejrzewam, że kiedyś...
+ Znaczy, wiesz, ja potrafię zrozumieć, dlaczego to jest trudne, bo za każdym razem, jak muszę to opisywać, to widzę po prostu, jak bardzo szczegółowo muszę to opisywać.
+ I jak ja to opisuję, to w którymś momencie dochodzę do wniosku, że szybciej to bym sobie napisał testy i wygenerował kod.
+ Tak.
+ Niż opisywał każdy edge case, który tutaj ma być, bo to dosłownie trzeba każdy edge case opisać, nie?
+ Tak, tak, tak. Może, wiesz, może faktycznie będzie tak, że napiszesz kawałek i on cię dopyta.
+ Ej, słuchaj, a to? Ej, a od?
+ No tak, wtedy byś symulował takiego trochę BA, nie?
+ Tak.
+ Ale wiesz, mój przykład.
+ Jak testowałem właśnie generowanie całej apki Copilotem, to wziąłem na warsztat generowanie grafiki.
+ I teraz, pierwszy minus, tylko full HD.
+ Więc na mojej retinie te full HD to wygląda jak rozpikselowane 640 na 480 w czasach, kiedy wszyscy mieliśmy monitory full HD.
+ No, więc trochę słabo, ale musiałem być tak szczegółowy tego, co chcę dostać.
+ Naprawdę, wiesz, każdy detal opisać, nie? Że jeżeli coś było dla mnie istotne, to muszę to opisać.
+ Tak, muszę to opisać, dokładnie.
+ No wiesz, on się nie domyśli, nie? No to jest dokładnie ta sama zasada, nie? Musisz mu pokazać, powiedzieć wszystko, co ty chcesz i potrzebujesz.
+ Ale sprzedam wam jeszcze jeden tip.
+ Jak generujecie grafiki w czacie GPT albo w Copilocie, to zawsze na samym końcu, w promptie, poproście, żeby go wam podał seed ID.
+ To jest idx, na bazie którego, który został wygenerowany po tym, jak wygenerował dany obrazek.
+ I teraz, jeżeli macie to ID i będziecie chcieli, żebym wam wygenerował po raz kolejny coś w podobnym stylu, to podajecie to ID też.
+ Aaaa.
+ I wtedy zachowa styl. Nad tym się działem trochę.
+ Okej, fajny tip.
+ Bo normalnie za każdym razem Copilot i czat GPT generuje to jakby coś kompletnie od nowa.
+ Możecie powiedzieć, że to ma być podobne, on tego nie wyczai.
+ Po prostu da wam coś, co będzie mu się wydawało podobnie, ale to nie będzie to samo.
+ Jeżeli dacie ID, a jeżeli wygenerujecie sobie, nie wiem, 15 różnych wersji obrazka i konkretną chcecie wybrać, to podajecie konkretny ID tego czegoś.
+ Jeżeli podacie to, to następne obrazki będą zgodne z tym konkretnym czymś.
+ Okej. O, fajne. Dobry tip.
+ To jest najbardziej użyteczne w grafice, w kodzie mniej, ale w grafice naprawdę się przydaje.
+ Natomiast wygenerowanie pełnego UI'a czatem GPT jest jednak jeszcze trochę trudne.
+ Zazwyczaj te grafiki, które on robi, to są takie, powiedziałbym, grafiki inspiracyjne.
+ Tak, tak.
+ I na przykład wolałbym czasami, żeby mi, no Copilot nie może wygenerować SVG, nie może wygenerować, nie wiem, pliku jakiegoś, figmy czy coś.
+ Teraz dopóki tego nie może zrobić, no to to niestety nie jest do końca.
+ Tak, no wiesz co, jak gdzieś tam designerzy też do tego podchodzą, no to faktycznie odbierą to jako inspiracje,
+ narzucają sobie to na figmy i na bazie tego co mają wygenerowane, tego całego UI'a, tworzą swoje elementy.
+ No ale to też im mega przyśpiesza prace, mają inspiracje, mają kolorystykę, mają wszystko co potrzebują, listę elementów, nie?
+ Wiesz, to jest to co mówię, wiesz, jako inspiracja to to jest super.
+ Dla mnie jako usera takiego nie designowego to super by było, gdyby na przykład mógł mi od razu wygenerować tą firmę, a potem z tej firmy sobie wygeneruje komponenty, nie?
+ Tak, tak. I na bazie tych komponentów wygeneruje sobie backend.
+ No dokładnie, więc jeszcze nie jestem, cała ta ścieżka w pełni jeszcze nie jest możliwa.
+ No ale jak mówiliśmy w odcinku o trendach na przyszły rok, w sumie na ten rok, to myślę, że to jest kierunek.
+ Ludzie jeszcze się pojawi to na pewno, tak.
+ Nie dla każdej aplikacji, ale dla wielu okaże się, że to jest taki trend, w którym będziemy szli.
+ Tak, wiesz, dla mnie to fajnie by było, jak ja mu daję nawet już całego UI kit'a i mówię mu, z tego UI kit'a poskładaj mi takie i takie komponenty.
+ I wiesz, żeby on już miał, żeby on nie musiał generować nowych komponentów do firmy, tylko już dostanie ten firmowy plik, ma te wszystkie elementy opisane w firmie i wygeneruje mi te wszystkie rzeczy,
+ które potrzebuję, poukłada to i ja już sobie potknie, że kolejne, ja im generuję kolejne rzeczy.
+ Nie, dokładnie, wiesz, tutaj masz klocki, ja teraz potrzebuję widoku, który będzie UI friendly dla analityka, który będzie chciał robić takie i takie rzeczy.
+ Tak, co mu jest tam potrzebne.
+ Co jest potrzebne wrzuć mi, nie.
+ I ok, i teraz, no jeżeli do tego dojdziemy, to będzie ekstra, no na razie ewidentnie tam nie jesteśmy, nie.
+ Ale to jest kwestia czasu najprawdopodobniej.
+ Natomiast, no ja mogę powiedzieć tak, wiecie, naprawdę polecam osobom, które jeszcze nie miały czasu albo możliwości pobawić się Copilotem, żeby jednak się pobawić.
+ Tak, on jest 30 dni za darmo, tylko nie róbcie mojego błędu, bo na przykład ja co miesiąc płacę, mimo tego, że rzadko kiedy z niego korzystam, więc pamiętajcie, żeby sobie go wyłączyć, jeżeli wam się nie spodoba.
+ Ale obstawiam, że jak kodzicie na co dzień, to zostaniecie z nami.
+ Znaczy, jeżeli kodzicie na co dzień, to naprawdę odpalacie go w tle i zapominacie o nim, a przypomnijcie sobie w momencie, kiedy tracicie do niego dostęp, bo nie wiem, nie opłaci wam się abonament, nie, subskrypcja.
+ Bo podłączyliście kartę z rewoluta, na której nie ma pieniędzy.
+ I wtedy momentalnie to zobaczycie. Ja to zobaczyłem, jak nagle wiesz, byłem przyzwyczajony, że jak buduję właśnie te workflowy do ETL-a w konkretny sposób, nagle tak muszę dużo klepać i tak.
+ Co jest? Copilot się popsuł.
+ To nie, patrzę na dole, taki czerwony znaczek Copilota nie ma i tak.
+ Nie ma kasy, nie ma Copilota.
+ Wydajność -200%. Wtedy wiecie, możecie 4 godziny, dobra, nieważne.
+ O nie, to tak nie działa, to tak nie działa.
+ Natomiast nie, tak naprawdę generalnie fajnie potestować sobie te narzędzia.
+ Prócz Copilota jest coś od Amazona Code Whisperer, jednak z naszych testów wynika, że Copilot to jednak jest tu, cała reszta jest gdzieś tu.
+ Ja myślę, że Copilot dalej będzie w YouTube Prime, ale pojawią się właśnie takie towarzyszące rzeczy, które będą go jeszcze gdzieś tam boostować i wspierać.
+ Na 100% tak będzie, natomiast tak jak mówię, na razie automatyzacja Copilota.
+ Tak jest.
+ Myślę, że na tym możemy zakończyć ten dzisiejszy odcinek.
+ Jeszcze raz dzięki wielkim wszystkim za bycie z nami tutaj do samego końca.
+ No i co? Do usłyszenia.
+ Cześć!

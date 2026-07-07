@@ -1,0 +1,196 @@
+ - Witam wszystkich w kolejnym odcinku Taby vs Spacie. Adam Polak, VP of Technology w The Software House.
+ - Andrzej Wysoczański, szef dział Frontend w The Software House.
+ - Andrzej, jedna rzecz, która jest w każdej aplikacji, którą budujemy to...
+ - CSSy.
+ - Myślałem, że jednak coś innego. Powiedzmy coś, co nie wiąże się z tapetą?
+ - No to powiedziałbym, że JavaScript, ale na pewno chodzi tu o dane.
+ - Tak, będzie mi dane, będzie też tobie dane, ale tak, chodzi o bazy danych, chodzi o tak naprawdę jakieś systemy przechowywania informacji.
+ I to jest temat, o którym w ogóle jeszcze nie poruszaliśmy, o którym nie rozmawialiśmy.
+ I myślę, że fajnie tak naprawdę w końcu wskoczyć tutaj i rzucić trochę takiego naszego doświadczenia o tym, z jakimi bazami pracujemy,
+ ale też, które bazy w jakich sytuacjach mogą się sprawdzać, jak z nimi pracować, co można wykorzystywać, jakie narzędzia są przydatne.
+ I zebrać to tak naprawdę w taki jeden fajny odcinek o tym, jakie bazy danych są obecnie najbardziej popularne.
+ - Ja od razu ci powiem, że najbardziej popularny będzie MongoDB.
+ - Prawdopodobnie tak, dojdziemy do tego. Myślałem na początku, że powiesz Excel, ale ok.
+ - Ok, zgadzam się. Excel.
+ - Wiesz, odkąd wszystkie spreadsheety stały się online'owe, to nie jest problem, żeby teraz z nich wyciągać dane i w nich przechowywać.
+ Więc jeszcze wspomnisz moje słowa Excel Driven Development, to będzie trend.
+ Mam nadzieję, że nie, ale coś takiego by mogło być.
+ No ale dobra, wróćmy może do samego początku, do korzeni. Musimy wejść od samego początku.
+ Bazy relacyjne, myślę, że to jest coś, co każdy z nas wcześniej czy później spotka bądź spotkał i na pewno będzie tak naprawdę miał z nimi do czynienia.
+ Bo pomimo popularności, tak jak powiedziałeś Mongo, które jest popularne, to myślę, że większość osób jednak,
+ biorąc całokształt deweloperów, czyli wszystkich, którzy tak naprawdę mają do czynienia z bazami,
+ to raczej widziała w pierwszej kolejności właśnie jakiegoś Postgresa czy MySQL'a.
+ - Tak, ja też się zgadzam z tym jak najbardziej to, że powiedziałem, że Mongo jest najbardziej popularne, bo jest popularne.
+ Ono się pojawia wszędzie, ale niekoniecznie jest to zawsze pierwszy wybór albo ostateczny wybór tak naprawdę w naszych aplikacjach.
+ No właśnie, bo Mongo naprawiało albo miało naprawić pewne problemy baz relacyjnych. I czym tak naprawdę takie bazy relacyjne się charakteryzują?
+ - No to już mamy relacje między danymi, czyli między tabelami. Możemy sobie to w jakiś sposób wiązać, odwoływać się, nie wiem,
+ użytkownikiem do zdjęcia czy cokolwiek innego, do zapisanych gdzieś tam informacji.
+ - Wiesz, jak ja myślę bazę relacyjna, to pierwsze co myślę to SQL, a jak myślę SQL i myślę relacje, to pierwsza moja myślą to są joiner.
+ I gdyby mi ktoś teraz powiedział, opisz bazę relacyjną, opisz SQL'a dwoma słowami, to bym powiedział left join.
+ - Typowy backendowiec właśnie.
+ - Ej, SQL jest fajny, bo wrzucasz sobie wszystko w tabelki. W sumie nie interesuje Cię do końca, jak te dane się łączą.
+ Dodajesz sobie potem klucze. Nie musisz się interesować tym, jak te dane wyciągniesz. Data Access Paterny to w sumie, jest taki flow, taka technika,
+ że zanim zaczniesz projektować bazę danych, to powinieneś zrozumieć Data Access Patern, czyli co tak naprawdę chcesz wyciągać z tej bazy, żeby to było optymalne.
+ No ale czy SQL mi w tym pomaga, w sensie czy SQL mi zachęca mnie do tego, żebym to robił? No tak szczerze to nie, bo na upartego dowolną rzecz
+ mogę wyciągnąć skończoną ilością subqueries i left joinów. - No a teraz jeszcze przy czacie GPT wrzucasz mu tylko tabele i mówisz "dobra, chcę to i to". Ok, masz to zapytanie.
+ - To niestety sprawdziłem. Na papierze działa, a przynajmniej tak na pierwsze rzut oka, ale potem się okazuje, że im bardziej wchodzisz takie skomplikowane zapytania
+ typowo właśnie subqueries i tak dalej, to już sobie trochę nie radzi. - Poczekamy na wersję piątą, będzie lepiej.
+ - W sumie tak, tutaj dajemy marker, jak sprawdzić czy GPT radzi sobie z zaawansowanymi zapytaniami SQL w wersji piątej.
+ - Ale tak jest, rzeczywiście tak jest, że NoSQL czyli bazy relacyjne tak naprawdę były robione z myślą o tym, żeby reprezentować jakieś n-cie,
+ jakieś modele w trochę takim odseparowanym podejściu, wiecie takie połączenie tabelka rekord, tabelka kolumny, rekordy, wiersze jak zwał tak zwał i potem jakoś to magicznie łączyć.
+ To jest spoko, jeżeli mówimy o takim reprezentowaniu danych pod na przykład finanse, pod pewną analitykę, to działa wtedy. Nie wiem czy wiesz o tym, ale SQL tak naprawdę był w pierwszej kolejności robiony z myślą o finansistach.
+ - To w ogóle nie był system robiony z myślą o aplikacjach webowych, tak szczerze. Zresztą dużo rzeczy nie było robione z myślą o aplikacjach webowych.
+ - Ale dla Was script był robiony po to, żeby właśnie strony były ładniejsze. Także widzisz, kork został.
+ - Ale to dobrze, że powiedziałaś ładniejsze, bo gdybyś powiedział wydajniejsze i szybsze, to wtedy...
+ - Nie biorę tego.
+ - Dokładnie, nie biorę tego.
+ - Chyba nagrywaliśmy kiedyś odcinek o tym. Tak mi się wydaje, że...
+ - Wydaje mi się, że był taki odcinek. No ale właśnie wróćmy do tych baz relacyjnych, takie typowe zastosowania.
+ - Dla mnie to jest ciekawe, bo ja widzę bazy relacyjne dosłownie wszędzie. Nawet tam, gdzie prawdopodobnie nie powinno ich być, to i tak tam są.
+ - Tak, bazy relacyjne są wszędzie, począwszy od WordPressa po każdą jedną aplikację, z którą mamy styczność później.
+ - To dla mnie pokazuje prawdziwą popularność, ale to się też wiąże z takimi dwoma skrótami. Nie wiem czy słyszałeś kiedyś. OLTP i OLAP.
+ - No rozwin te skróty, będzie łatwiej.
+ - Rozwinąć jest o wiele trudniej. Natomiast w dużym uproszczeniu, jeden z tych skrótów, OLTP, tyczy się budowania systemów transakcyjnych.
+ Czyli to chodzi o to, żeby baza wspierała takie operacje jak transakcje, żeby wspierała spójność danych, żeby pozwalała w łatwy sposób robić takie operacje jak dodaj rekord, usuń rekord, zaktualizuj, pobierz.
+ Takie typowe operacje kurdowe. Ale jednocześnie, żeby była w pełni spójna, żeby pod żadnym pozorem nie dało się zrobić takiej sytuacji, że masz pięć wersji rekordu i każda jest inna.
+ Pomimo, że reprezentują tą samą informację, to właśnie chodzi o to, żeby była ta spójność. Dlatego w wielu bazach relacyjnych masz ten koncept denormalizacji. Są te poziomy reprezentacji i rozbijania danych na mniejsze tabele.
+ Zamiast mieć jedną taką ogromną tabelkę, to budujesz tabele dla userów, tabele dla dostępu dla userów i tak dalej, i tak dalej. I jest porządek. Dokładnie. Jest porządek, chyba Ordnung, to się chyba tak nazywa po niemiecku.
+ Jak najbardziej wszystko tu ładnie poukładane. I to jest OLTP. Bardzo dużo baz danych jest zrobione z myślą o tym, żeby były takimi OLTP, online transaction processing, coś w tym stylu.
+ I są robione właśnie pod to, żeby takie aplikacje budować. Większość naszych aplikacji, albo waszych aplikacji, które budujecie, jeżeli robimy jakąś aplikację typu formularz, jakiś panel do zarządzania czymś, to jest OLTP. Na 100%.
+ Druga grupa baz danych, drugi podział, to są bazy tak zwane OLAP. I to jest coś, co często się nazywa też kostką. To jest baza, której głównym celem wcale nie do końca jest spójność danych.
+ Jej głównym tak naprawdę zastosowaniem jest umiejętność przetwarzania w wydajnym, w szybkim czasie, a może nawet nie szybkim, generalnie w jakimś tam czasie dużej ilości danych pod analitykę.
+ Czyli zebranie tego do kupy, przeanalizowanie, przeprocesowanie rekordów i kiedyś tam wyplucie tego wyniku, że nie wiem, wasze revenue wynosi tyle i tyle.
+ Czyli to by można było gdzieś tam w data warehouse itd. w takich rzeczach stosować?
+ Dokładnie. Bardzo często takie bazy, które może nie mają relacji, ale są SQLowe bardzo często, typu Redshift, takie bazy pod Big Data właśnie będą OLAP.
+ Ale Postgres i MySQL są dość ciekawymi bazami danych pod tym względem. Tak samo SQL Server.
+ Bo pomimo, że nie są to bazy typowo OLAPowe, to często mogą być używane jako OLAP.
+ I przynajmniej w takich mniejszych systemach. I to pokazuje pewną dla mnie taką elastyczność tego rozwiązań.
+ Największa wada Postgresa i MySQLa to jest jednak to, że w którymś momencie, jeżeli mamy źle rozplanowany model, to on jest bardzo niewydajny pod odczyt.
+ Im więcej left joinów trzeba zrobić, a denormalizacja mówi nam, że rozbijajcie na tabelki.
+ To im więcej tak naprawdę joinów będziemy mieli w naszym zapytaniu, im więcej jakiś subqueries będziemy robić, tym wolniej to zapytanie działa.
+ A im wolniej działa zapytanie, tym wolniej ładuje się frontend. Im wolniej ładuje się frontend, tym niższe mamy accessibility i mamy niższy skor na Lighthouse.
+ I znowu wina backendu.
+ Dosłownie dochodzimy do etapu, że użytkownicy krzyczą na frontend, że frontend słabo działa. Frontend idzie do backendu i mówi, że backend słabo działa.
+ A backend idzie do bazy danych i mówi, czemu tak wolno działasz? Weź się napraw.
+ Za dużo joinów.
+ Wtedy pierwsza myśl jest taka, że zeskalujmy to. Niestety bazy relacyjne postgres, MySQL, one nie do końca są robione z myślą o skalowaniu horyzontalnym, one raczej są robione z myślą o skalowaniu wertykalnym.
+ Czyli więcej ramów, więcej maszyn, więcej mocniejsze maszyny, mocniejszy procesor, więcej pamięci, więcej przestrzeni.
+ Da się robić coś takiego jak read repliki, czyli takie, nazwijmy to, wersje bazy danych tylko do odczytu, ale to nie do końca jest to, co rozumiemy przez skalowanie horyzontalne tej bazy danych.
+ Dalej ta główna baza danych, która przetwarza najwięcej rzeczy, no to sorry, ale ona będzie tylko, to jest takie pudełko, które możemy robić, że tylko tam nie wiem, to się robi coraz większe, coraz większe.
+ I tu wchodziły bazy NoSQLowe. Właśnie, chciałem zapytać, czy to jest ten moment, gdzie ten NoSQL ma jakąkolwiek przewagę tak naprawdę.
+ Dokładnie, ale zanim to przejdzie, zanim wrócimy do tego, to teraz ja cię zagnę skrótem, jak się tłumaczy NoSQL?
+ Ty, wiesz, że się nigdy nad tym nie zastanawiałem?
+ Bo to jest ciekawe, ja się o tym dowiedziałem niedawno, ja zawsze byłem pewien, że to znaczy NoSQL, a wiesz, że jest druga definicja?
+ Not only SQL. To znaczy, że pewne bazy NoSQLowe mają SQLa i to jest prawda, bo SQL jako język jest możliwy do wyciągania pewnych rzeczy w swojej takiej uproszczonej postaci
+ z niektórych baz NoSQLowych.
+ A, to jest jakaś ściema, bo wtedy oby było duże.
+ Wikipedia mówi inaczej, więc...
+ Młamią.
+ Andrzej, jesteś fanem czatu GPT, weź tam kiedyś napisz, zapytaj się, jak się tłumaczy NoSQL, zobaczymy, jak czat GPT nam powie, że to jest not only SQL, to tak jest.
+ No dobra, zamówiłeś mnie.
+ Chyba, że mu powiesz, że tak nie jest, to wtedy cię przeprosi i powie, że tak nie jest.
+ No ale właśnie, mamy bazy NoSQLowe, bazy, które z założenia nie działają na relacjach. Fakt, że...
+ Zapytałem czat GPT i niestety oznacza not only SQL.
+ Widzisz, mówiłem, czat GPT się nie myli, chyba, że się myli.
+ Chyba, że ja teraz mu powiem, że to jest nieprawda i on mnie przeprosi.
+ No ale dobra, wróćmy do tematu. Not only SQL, bazy NoSQLowe, to są bazy, które z założenia nie myślą o relacjach, albo nie powinniśmy w nich myśleć o relacjach.
+ To są bazy, które bardzo często w ogóle są zrobione z myślą o tym, żeby super szybko odczytywać dane.
+ Że ten problem miały rozwiązać. To są też bazy, które bardzo często wykorzystuje się w takich rozwiązaniach bardzo specyficznych.
+ Jak myślisz wyszukiwanie, to jaką bazę myślisz?
+ Elastic Search.
+ Dokładnie, ale serio tak jest. Ja, jeżeli teraz, dawniej, kiedy myślałem o wyszukiwaniu, to myślałem Postgres.
+ Ale obecnie, jak myślę wyszukiwanie, w szczególności takie wyszukiwanie w sklepie zaawansowane, jakieś odległości Lewensteina, jakieś fuzziness, coś w tym stylu.
+ Takie zaawansowane case, gdzie popełniasz błąd w literówce, jakąś literówkę robisz w opisie produktu, a jednak dostajesz ten produkt, który ostatecznie potrzebujesz.
+ I moja pierwsza myśl to nie jest Postgres, to jest Elastic Search, Open Search, Algolia, coś w tym stylu.
+ I od razu też myślę, że to będzie moja baza do wyszukiwania, po to, żeby to było bardziej przystępne dla użytkowników.
+ Kiedy myślę, że chcę przechowywać JSON-y tak bardzo szybko, jakieś takie pełne struktury, to pomimo, że wiem, że Postgres ma JSON-B, wiem, że Maria, MySQL też idą w tym kierunku, albo już to mają, to moja pierwsza myśl to jednak będzie MongoDB.
+ Jak mam przechowywać jakieś takie całe ogromne obiekty, w szczególności jeżeli mają jakiś taki ograniczony czas życia, że coś, co wiem, że nie będzie rosło w nieskończoność.
+ Tam są konkretne limity zazwyczaj w bazach NoSQL-owych, które warto śledzić. To jest zazwyczaj taka liczba, jakiej wielkości maksymalnie może być ten konkretny dokument,
+ czyli jeden wielki zbiór informacji na temat tego konkretnego rekordu, to jeżeli to pilnujemy, to jesteśmy w stanie przechowywać wszystko, co potrzebujemy na już.
+ I to powoduje, że to jest super szybkie, bo tam, gdzie bazy SQL-owe raczej zakładają, że nie powinno być duplikacji, że duplikacja jest zła, że jeżeli jakaś informacja
+ na temat tego samego rekordu pojawia się w dwóch miejscach i musimy ją wpisywać osobno, to prawdopodobnie to nie powinno mieć miejsca i powinniśmy wykorzystywać relacje,
+ bo tam NoSQL-owe, a raczej techniki budowania danych w oparciu o te bazy, budowania tak naprawdę systemów, mówią, że duplikacja jest spoko, że powinniśmy patrzeć na to, gdzie te dane będą wykorzystane
+ i sprawiać, żeby jak najwydajniej móc te bazy, jak najwydajniej móc tak naprawdę tę informację otrzymać.
+ No dobra Adam, ale rozumiem ten koncept, wszystko ok, a jeśli chodzi o update'owanie danych, w relacjach masz fajne to, że tu sobie wskazujesz przy tych zdjęciach czy przy artykule, że autorem jest gość, który ma ID numer jeden
+ i wszystkie dane na temat autora numer jeden są w tabeli autorów o ID numer jeden i teraz w NoSQL-u z tego co mówisz powinniśmy w całe te dane zapisywać sobie przy tym zdjęciu, poście czy przy czymkolwiek innym, a jak z update'em?
+ No i to jest właśnie, no niestety, ale to jest utrudnione, to jest ten koszt, taki koszt kompromis trochę, decyzja, że albo chcemy mieć super szybko dostęp do tych danych, albo chcemy je super szybko zapisywać.
+ To jest też często powód, dla którego wiele systemów opartych o czy to o Mongo, czy o DynamoDB jest eventual consistent, nie, czyli ma to po pewnym czasie wszystkie dane są spójne, czyli w praktyce może być sytuacja, przykład z blogiem, który powiedziałeś, nie wiesz, mamy piękną stronę, u góry mamy napis informacji o autorze, na dole jakieś powiązane strony z tym konkretnym blogiem, nie.
+ Jest duże prawdopodobieństwo, że może być moment, który będzie trwać, nie wiem, sekundę, dwie, kiedy te dane nie będą do końca poprawne, nie, że wiesz, autor zmienił swój opis, że już nie wiem, nie ma tam Adam Polak, który jest VP of Technology w The Software House, tylko jest Adam Polak, który jest, nie wiem, head of Node.js, nie.
+ I przez jakiś moment rzeczywiście może być ta sytuacja, że te dane są niespójne. To też powoduje, że taki aktualizacja tych danych jest bardziej skomplikowana, bo ona jest bardziej na programistach, to my musimy wiedzieć, my musimy sobie zbudować ten naprawdę system, który pozwala nam te dane w prosty sposób zaktualizować.
+ To nie jest tak, że w NoSQL-ach nie da się zrobić relacji. Mongo, DynamoDB jak najbardziej wspierają takie rozwiązania, da się to zrobić, natomiast główne pytanie raczej brzmi, czy to jest optymalne i czy to powinno tak działać, nie, bo modelowanie relacyjnej bazy danych w NoSQL-u, bo to tak naprawdę o czymś takim trochę mówimy,
+ najczęściej będzie powodować do tego, że to nie będzie ani bardziej optymalne, prawdopodobnie lepiej to zrobić w bazie relacyjnej wtedy, bo będzie działać lepiej i będzie, bo ona jest do tego stworzona, a jednocześnie nie będziemy wykorzystywać wszystkich takich fajnych możliwości, wydajności tego konkretnego systemu baz danych, którego, które aktualnie mamy.
+ Ok, czy to w tym momencie, to jest takie pytanie mi się nasuwa, czy w momencie jak musimy robić relacje w bazie NoSQL, nie powinniśmy się zastanowić czy nie powinniśmy jednak korzystać z relacyjnej bazy danych?
+ Nie, właśnie to w ogóle nie jest ten koncept, musimy się zastanowić, czy sposób w jaki modelujemy te relacje jest optymalny, bo my jak weźmy relacje, to pierwsze co wchodzi nam w głowę primary key i foreign key, od razu jest takie, że to musi być, tu musi być idik i tu musi być idik i te idiki muszą się łączyć i potem jak robię zapytanie, to muszę powiedzieć,
+ weź to wyciągnij mi wszystko z idika takiego, połącz to, tak to widzimy, tak to widzimy, bo tak zostaliśmy nauczeni, przez co się zostaliśmy tak nauczeni, to mamy pewien taki błąd poznawczy, tak bym to nazwał, jest kompletnie inny koncept, który jest totalnie przeciwstawny do tego co powiedziałem teraz w bazach relacyjnych, rozbijasz nam inną tabelek.
+ Single table design, to jest przewodni koncept DynamoDB i to jest tak hardkorowy koncept dla takich typowych osób pracujących na co dzień z SQL, że przejście na to, to tak naprawdę wymaga zaorania swojej wiedzy na temat SQL i dopiero potem nauczenia się DynamoDB na takim optymalnym poziomie i to widzimy po prostu wśród naszych deweloperów, widzimy wśród osób, które pracują z DynamoDB,
+ i to naprawdę mega długo zajmuje zrozumienie, jak system, który do tej pory separowałem na 50 różnych tabelek, mam wrzucić do jednej tabelki, bo dosłownie o tym mówimy, masz jedną tabelkę, nic więcej, jak to teraz zrobić?
+ No, próbuję sobie to zwizualizować i standardowo widzę, wiesz, pulpit z Windowsa, który ma setki ikon i chce to i to. Tak, tylko widzisz, ty teraz mówisz taką prostą rzecz, chce to, chce to, chce to, a teraz wyobraź sobie, że chcesz wszystko to, co ma ikonkę, która jest nie wiem, czerwonym rodzikiem,
+ o, na przykład, i teraz pierwsza myśl, select wszystko z ikonek, where color = czerwony, ekstra, powodzenia, tak tego nie zrobisz, bo w bazie relacyjnej tak by to wyglądało,
+ w bazie no SQL-owej albo w bazie bardziej zaawansowanej relacyjnej bądź single table design, to ja bym raczej kombinował coś innego, kombinował bym, ok, jak zrobić, żebym jednym zapytaniem, takim nieskomplikowanym, dostał dosłownie, ej, daj mi, jak strzelę pod to, to dostanę wszystkie te obiekty, które mnie interesują.
+ I teraz, jak masz jedną wielką, ogromną tabelkę, to raczej w przypadku Mongo pewnie byś kombinował mieć jakąś magiczną kolekcję, która ma jakiś tam kluczyk, ewentualnie jakieś zaawansowane filtry robić. Ten przykład akurat jest prosty, bo tutaj filtr jest, wiesz, po jednym polu, kolorze, to podejrzewam, że jeżeli sobie to zamodeluje w odpowiedni sposób, to to będzie mega proste.
+ Dajmy, że tam jest pięć zmiennych, że jest kolor, kształt i tak dalej, nie? Na przykład, nie? I teraz wiesz, w DynamoDB sposób, jak byś to zamodelował, to byś sobie stworzył pewien klucz, który pozwala ci tak jakby zgrupować po czymś te dane, nie? I technicznie, jakbyś po tym kluczu odpytał, to byś dostał wszystkie te informacje. Robisz tak naprawdę pewną duplikację i specjalnie robisz tą duplikację, że dana ikonka może się pojawić w 50 różnych miejscach, nie?
+ Ale dzięki temu będziesz miał na zawołanie odpowiedź. Będziesz tak naprawdę od razu dostaniesz odpowiedź, jak poprosisz, ej, daj mi wszystkie ikonki, które są takie i takie. To jest powód, dla którego DynamoDB jest uważany za jedną z najszybszych baz danych do odczytu.
+ Bo koncept, który wykorzystujesz tam, wymusza na tobie myślenie właśnie o tym, w jaki sposób chcesz się dobrać do danych. To jest ten data access pattern, o którym mówiłem, nie? MongoDB przez długi, długi czas również operowało na data access patternach.
+ Obecnie, kiedy dodali relacje, to powiedziałbym, że to jest taki kompromis, bo jasne, ludzie trochę zaczynają odchodzić do tego data access patternu i raczej wychodzą z założenia, że skoro mamy relacje, to w sumie jestem w stanie zrobić skończoną ilość subqueries i left jobs.
+ Jak już ustaliliśmy, to jest not only SQL, widzisz? Dobra, ale ok, kumam. A teraz mam takie inne pytanie, może trochę przewrotne. A czy możemy zrobić aplikację, która będzie korzystała z dobrodziejstw i jednej bazy danych i drugiej bazy danych i jakoś to ze sobą połączyć?
+ Czy jak wybieram sobie to, to już jest cyrograf, czesiek, czapka?
+ I właśnie to jest moim zdaniem najfajniejsza rzecz, nie? Bo ja jestem wielkim orędownikiem tego, żeby wykorzystywać odpowiednią bazę do odpowiednich zastosowań. To nie jest tak, że musisz mieć cały system oparty o, nie wiem, postgresa, tylko dlatego, że zdecydowałeś się na niego na samym początku.
+ Powiem więcej. Dobre, skalowalne, wysoce, wydajne systemy zazwyczaj wykorzystują więcej niż jedną bazę danych. Do, na przykład, nie wiem, jako takie główne źródło prawdy możesz mieć postgresa.
+ Możemy mieć nawet jakiegoś event store jako główne źródło prawdy, ale potem, jak przychodzi na przykład do wyszukiwania danych, jakichś systemów, wiesz, takich zaawansowanych wyszukiwarek, takich, które nie wiem, widzisz na Allegro albo na jakichś sklepach, które budujesz, to większość tych systemów wcale nie działa na postgresie.
+ Zazwyczaj te wyszukiwania będą robione albo na jakimś elastic searchu, albo na jakimś open searchu, w sumie to jedno i to samo, albo jakaś Algolia. Będzie taki system, który jest wyspecjalizowany pod to, nie wiem.
+ I żeby to zrobić, to tak naprawdę łączyć ze sobą te bazy. Masz jedno źródło prawdy i za każdym razem, jak robisz jakąś operację, to na przykład, wiesz, wyrzucasz architektonicznie jakiś event, który po pewnym czasie wrzuca jakąś informację do tej drugiej bazy.
+ Jest taka synchronizacja asynchroniczna.
+ O, właśnie o tą synchronizację chciałem dopytać. Ok, no.
+ Wiesz, ani jedna z tych baz, czy to postgres, który będzie w aplikacji, czy to elastic search, dobra, elastic search może już bardziej, ale generalnie te bazy raczej nie są bazami, które ostatecznie będziemy chcieli wykorzystywać do analityki.
+ Więc może się skończyć, że w ogóle będziesz miał osobnego jeszcze postgresa, albo Redshift, albo BigQuery, cokolwiek tam chcesz, albo Snowflake'a w ogóle postawionego obok, do którego będziesz znowu wysyłać część danych, które posiadasz, albo będziesz w ogóle łączyć ze sobą bazy danych jeden do jeden i robić taką swego rodzaju synchronizację.
+ Są narzędzia, jest coś takiego jak np. DMS, Database Migration Service na AWS. To jest system, który jak sobie postawić, to jest tak naprawdę taka słynna EC2, która z jednej strony łączy się do jednej bazy, z drugiej strony łączy się do drugiej bazy i w czasie rzeczywistym wyłapuje, że jak się zmieni tutaj coś w jednej bazie, to automatycznie przerzucam do drugiej.
+ I da się zrobić w ogóle takie połączenia, takie integracje, żeby to w ogóle na takim poziomie.
+ A dałoby się zrobić wtedy to, co pytałem parę minut temu, żeby tego autora z automatu update'ować w Mongo, w tych wszystkich wpisach?
+ Wiesz, co chodzi np. autorów miałbym w Postgresie, strzelam teraz, a wszystkie wpisy te, które wyświetlam użytkownikom, miałbym w Dynamo, w Mongo, w czymkolwiek?
+ No ale to patrz, to teraz wrzucę Ci taki mygo, o którym wiele osób może nie wie. Mongo ma świetny system eventowy, podobnie jak DynamoDB, ma streamy, można się podpiąć pod streamy, które łapią, to jest tak zwany change update.
+ I za każdym razem, jak coś zmieniasz, to wiesz dokładnie, co zostało zmienione, w jakiej tabeli, po co.
+ Teraz na podstawie tego, budujesz sobie tak jakby subskrybery, które Ci reagują na te zmiany i robisz cokolwiek. I najczęściej właśnie systemy oparte np. o DynamoDB. DynamoDB, świetna baza danych, super system, totalnie nie nadający się do systemów wyszukiwania.
+ DynamoDB jest świetną bazą danych jako, gdybyście mieli na przykład robić DDD, to to jest świetna baza danych do trzymania agregatów, do trzymania stanu NC, do trzymania takiego bycia takim źródłem prawdy.
+ Ale niech pojawi się tutaj ktoś, kto mi powie, że potrafi zrobić zaawansowaną wyszukiwarkę po wszystkich możliwych polach w DynamoDB.
+ Jeżeli tak jest, to proszę o kontakt, bo potrzebuję konsultacji. Natomiast zazwyczaj w sposób w jaki to się robi, to podpina się pod stream. Robi się po prostu stream i jednocześnie albo tworzy się inną bazę danych, która będzie wykorzystywana tylko i wyłącznie do tego wyszukiwania, do takiej reprezentowania tych danych do odczytu.
+ Albo, jeżeli to nie jest aż tak rozbudowane wyszukiwanie, to można próbować robić jakiś tak zwany GSI, Global Secondary Index i obracać trochę tą tabelkę, ale względem innych zapytań.
+ W Mongo to będzie działać inaczej, ale w Mongo ma o wiele bardziej rozbudowany silnik wyszukiwania i budowania query i po czym możemy przeszukiwać. Natomiast pamiętajmy, że Mongo również ma właśnie ten change stream, który pozwoli nam reagować właśnie na te zmiany i budować jakieś tam inne widoki na zawołanie za każdym razem jak coś zmieni.
+ No dobra, a jak przy tym jesteśmy jeszcze, no to mów.
+ Wiesz, jeszcze mamy jedną opcję, bo w Postgresie też mamy takie fajne bajerki, nazywają się Triggery, że jak zmienimy coś, to możemy wykonać szereg innych operacji, które się wykonają na zawołanie gdzieś indziej.
+ No dobra właśnie, ale teraz tak, a od strony takiej bardziej programistycznej i dodawania tych rzeczy do tych baz danych, no to są tam jakieś ORM i tak dalej. Najpopularniejsze?
+ Najpopularniejszy ORM? Znaczy myślę, że zależy od tego, o jakim języku mówimy. Kojarzę, że jest Doctrine, jest NTT, jest Hibernate. W JSie szczerze podejrzewam, że to będzie albo Sequelize, albo to będzie TypeORM obecnie.
+ Jeden z tych dwóch. Wiem też, że jest Prisma, natomiast nie uważam, że Prisma jest aż tak popularna produkcyjnie i to jest, wiecie, to jest powiązane z wieloma punktami, m.in. z tym, że drugi czy tam trzeci najpopularniejszy framework JSowy na świecie domyśnie mawgianego TypeORM.
+ Ups. Więc naturalnym jest wyborem, że ludzie używają takie rozwiązanie, a nie inne. Jednak tutaj trochę marketing gra rolę. Natomiast ORMy to jedno. Są też ODMy i to są dla odmiany systemy stworzone pod bazy NoSQLowe.
+ Takim ODMM chyba najpopularniejszym jest Mongoose pod MongoDB. I to widać, że te biblioteki są używane. Ja nie jestem hejterem tych bibliotek, uważam, że one są spoko, natomiast jednocześnie rozumiem ich ograniczenia.
+ Na przykład w miejscach, gdzie miałbym generować jakieś zaawansowane raporty, wiesz, gdzie muszę robić różne SQLki, joiny i tak dalej, albo bym wolał używać query-buildera, jakiegoś, wiesz, konexa, slonika, coś w tym stylu, po prostu coś, co mi tylko te query ładnie kodem poskłada, albo bym wolał zbudować po prostu samemu SQLkę.
+ Bo niestety, ale żaden z tych ORMów nie jest aż tak optymalny, żeby zastąpić nam możliwość zbudowania optymalnego query samemu. Może za niedługo ChatGPT i Copilot będą w stanie to robić.
+ No dobra, to jeszcze jedna warstwa, która się też pojawia w tych zewnętrznych serwisach - Hasura.
+ I to dla mnie jest prawdziwa, wiesz, to jest dla mnie prawdziwy ewenement, nie, bo ja generalnie jestem wielkim fanem tego, że jeżeli potrzebujecie tylko dobierać się do danych, nic skomplikowanego, wiecie, robicie prawdziwego kruda, nie, to o wiele lepszym rozwiązaniem prawdopodobnie będą narzędzia typu PostGraphile, PostGrest, Hasura, czyli właśnie takie trochę powiedziałbym BFF-y, nie, że to wystawia wam gotowe API
+ na podstawie tabelek, które macie, nie. Jeżeli macie tabelkę users, to automatycznie dostajecie tam pełnego resta, GraphQL-a, czy cokolwiek chcecie na dane do tych tabelek.
+ I działa to fajnie, jest to wysoce skalowalne, chyba wszystkie te rozwiązania można sobie schostować samemu, w razie czego on-premise, na pewno PostGraphile, na pewno PostGrest. Wynajmniej mi się, że Hasura też ma wersję dokerową, którą po prostu można sobie postawić.
+ Jakieś tam, wiesz, chyba wielkie koszty tak naprawdę, jeśli chodzi o gotowe rozwiązanie. Hasura raczej jest tania, nie, i po prostu działa, i to są ciekawe rzeczy, żeby się zastanowić, że spoko, jeżeli chcecie po prostu zbudować system, wiecie, taki typowy CRM, nazwijmy to, nie, to prawdopodobnie wbudowałbym głowoparciu o Hasurę, albo właśnie inne tego typu rozwiązania.
+ Inne tego typu rozwiązania niż kombinował w tym momencie, przynajmniej w tej podstawowej wersji, w szczególności jeżeli wam zależy nad takim MVP, żeby sprawdzić szybko, czy to działa, nie, to raczej bym na waszym miejscu budował to w oparciu o takie rozwiązania.
+ I wtedy w ogóle nawet nie ma znaczenia jaką bazę użyjecie, aczkolwiek w przypadku Hasury będzie miało, bo Hasura wspiera na razie tylko Postgresa, SQL Server i BigQuery bodajże, i dopiero mają w planach dodanie innych baz danych. Tam Mongo też jest gdzieś na Roadmapie.
+ Tak, jest specjalna strona Hasury, tam parę jeszcze jest innych opcji, ale tak, i są w planach Mongo, Oracle i MySQL zaraz też wejdziemy.
+ Natomiast, wiesz, to co ja myślę, że najważniejsze jednak jest tutaj wyciągnąć z tej całej naszej dyskusji, to, żeby wiedzieć, które bazy są do czego, nie, wiesz, jak myślisz o wyszukiwaniu polokalizacji, to prawdopodobnie Postgres,
+ albo Elastic. Jak myślisz o takim przechowywaniu, nie wiem, JSON-ów, dokumentów, zależy ci bardzo na szybkości odczytu, to pewnie bym się zastanowił nad MySQL, albo MongoDB, nad Dynamo.
+ Natomiast wziąłbym pod uwagę, że prawdopodobnie będę musiał zmienić trochę mindset swojego budowania danych, nie, że to nie będą już typowe relacje, tylko będzie jakaś tam forma duplikacji.
+ Jest w ogóle jeszcze jeden temat, jeszcze jeden typ bazy, albo może nawet nie typ, bardziej bym powiedział konkurent, Redis. Wiele osób nie wie, ale Redis wydał cały taki zestaw różnego rodzaju typ baz danych.
+ Na przykład to nie jest już tylko Redis, ten Redis, którego my znamy, wiecie, taki typowy cache. To jest jedno z rozwiązań, ale jest Redis do przechowywania, działający jak Elasticsearch, jest Redis działający jak praktycznie Mongo, jest Redis do wyszukiwania współrzędnych.
+ I to jest chyba 20 różnych serwisów, które można sobie postawić, które pod spodem używają Redisa, czyli są szybkie, są wydajne, mają też teraz dodaną perzystencję.
+ I tak naprawdę są dostępne dla każdego, kto ma nawet podstawową wersję Redisa na Elastic Cache na AWS, bo to jest kwestia po prostu odpalenia jednego magicznego plug-ina. Działa to ciekawie, eksperymentowaliśmy, jest to wydajne.
+ Jedynym powodem, dla którego teraz bym tego nie stosował jeszcze, to tak naprawdę głównie jest community, bo bazy raczej bym wybierał względem community, a nie względem takiego naszego trochę widzimisie, bo to jest zbyt istotny klocek każdego systemu.
+ Często gdzieś tam właśnie pomijany albo brany, ok, baza danych to baza danych, a jednak to są właśnie te dane, to z tego ta aplikacja czerpie najwięcej.
+ Większość problemów wydajnościowych APEC to jest problem, że za długo zajmuje nam od przeddanych. I jeżeli tu macie problem, no to będzie najtrudniej wyeliminować w pewnym momencie.
+ Bo jeżeli się okaże, że na starcie musicie, wiecie, robić mi 50 left joinów tylko po to, żeby wyciągnąć informacje potrzebne na tą jedną stronę, to nie zawsze rozwiązaniem jest ok, to zamiast zrobić jedno zapytanie restowe, to zróbmy ich 10, bo okaże się, że wtedy fajnie baza będzie mniej, tam będzie szybciej zwracać wyniki, ale score na lighthouseie dalej będzie do niczego.
+ Więc tu trzeba naprawdę rozumieć w jaki sposób budować systemy, żeby ten, w jaki sposób wykorzystywać różne bazy danych po to, żeby właśnie te informacje były praktycznie dostępne od ręki.
+ Jakieś widoki, materialized views, duplikacja danych to naprawdę jest ok, tylko trzeba to robić świadomie i trzeba wiedzieć po prostu w których przypadkach to ma sens.
+ Super, dużo wiedzy na temat baz danych na pewno, ja jestem ciekawy też z jakich baz danych korzystają nasi słuchacze, także zapraszam do pisania w komentarzach. Ja od razu będę obstawiał jak zawsze, że będzie dużo mongo.
+ Z racji tego, że jest to wszędzie hypowane, w każdym tutorialu, przynajmniej na froncie, w sensie jak już idziesz z frontu gdzieś tam odpalić sobie Expressa, Nesta czy coś to najszybsza opcja i bezpłatna to jest mongo.
+ Obstawiam, że masz rację, że najczęściej będzie pojawiać się mongo. Na drugim miejscu obstawiam, że będzie Postgres, ewentualnie SQL Server będzie wysoko. To jest takie moje założenie troszkę, że tak obstawiam. Mam wrażenie, że wysoko będzie też Elastic.
+ O, ciekawe. Natomiast to co mnie najbardziej ciekawi, to czy będą bardziej egzotyczne bazy danych, rozwiązania typu Cassandra, rozwiązania pod data warehouse, to mnie interesuje czy pojawią się tutaj.
+ Piszcie w komentarzach, piszcie na naszym Discordzie tsch.io/programowanko, piszcie na LinkedInie, gdziekolwiek tak naprawdę możecie. Dla nas to będzie bardzo istotna wiedza i przydatna tak naprawdę informacja.
+ Właśnie w kontekście chociażby tego, żeby sobie przeanalizować te inne systemy, z których na przykład nie pracowaliśmy do tej pory.
+ No i co? Standardowo. Suby, lajki, komentarze, nie wiem co tam się jeszcze robi, łapki w górę, nie wiem.
+ Dokładnie. Każdy taki feedback, który od was dostajemy jest dla nas o tyle wartościowy, że potem możemy po prostu na spokojnie go przeanalizować i poprawić jeszcze bardziej treści i w sumie jakość tego podcastu.
+ Co? Ja myślę, że to tyle na dzisiaj. Dzięki wielkie za wysłuchanie nas i do usłyszenia.

@@ -1,0 +1,1027 @@
+ za 15 minut będziesz się rozwijać w AWS-ie, to znaczy, że od tego momentu jesteś mistrzem AWS-a.
+ Jak Neo, wiesz, podpięliśmy ten...
+ - Mów do mnie jak chcesz.
+ - Bo jest wiele organizacji, przepraszam, które przychodzą i mówią "słuchaj, bo czujemy, żebyś był teraz właśnie ekspertem chmurze".
+ - Żebyś się nauczył przechować. - No, ale ja tego nie czuję na przykład.
+ - Słuchaj, myślę, że się poczuję, że lepiej na bezrobociu.
+ [śmiech]
+ No nie, poważnie były takie sytuacje, słyszałem o tym, że to słyszałem i miałem tego sytuację.
+ - Dwa minusy dają plus, pamiętaj.
+ - Dobrze, to jak będę miał dwa wydatki, to mnie nie zwrócicie, dobrze rozumiem?
+ - Nie, to znaczy, że jeżeli w następujących po sobie miesiącach jest minus, to znaczy, że jest za plus.
+ Tak powinno wejść.
+ - Ja myślę, że już nie jeden księgowy za to siedzi.
+ [śmiech]
+ [muzyka]
+ [muzyka]
+ - Witam wszystkich w kolejnym odcinku Taby vs. Spacie. Adam Polak.
+ - Andrzej Wsteczański. - Na co dzień pracujemy w The Software House,
+ gdzie pomagamy naszym klientom budować fajne aplikacje webowe,
+ a po godzinach dzielimy się całą zdobytą wiedzą właśnie w tym podcastie.
+ Andrzej, rozwój.
+ - Tak, rozwój.
+ - Dokładnie, rozwój to jest dzisiejszy temat, to jest coś, co interesuje praktycznie każdego dewelopera.
+ Ja na początku myślałem, że będziemy rozmawiać o czymś innym.
+ Rozwój Katowice pozdrawiam.
+ - Ja chciałem zapytać, czy o tym rozwoju mówisz.
+ - Wiesz, Andrzej, rozwój zawsze w sercu. Ja mieszkam bardzo blisko...
+ - Blisko rozwoju. - Blisko rozwoju.
+ Dlatego jest bardzo ważnym punktem w moim, wiesz, w moim życiu, nie?
+ - Mam tyle żartów na temat rozwoju.
+ - To proszę. - Nie, nie, nie, leczmy dalej, bo nas ściągnął potem z tego YouTube'a.
+ - No właśnie, ale to, o czym tak naprawdę dzisiaj chcemy porozmawiać,
+ to w jaki sposób, jak wygląda rozwój w takiej większej organizacji, nie?
+ Bo wiesz, jednym z naszych zadań, no co by nie ukrywać, moim i twoim,
+ jest również odpowiadanie, ustalanie pewnych kierunków rozwoju zarówno całej firmy,
+ ale również poszczególnych, indywidualnych deweloperów, nie?
+ I okazuje się, że są do tego bardzo różne podejścia,
+ różne techniki, które można wykorzystywać.
+ - No tak, jak byśmy rozmawiali sami ze sobą o tym, to byłaby to rozmowa bardzo podobna,
+ bo jednak pracujemy w tej samej firmie.
+ - Dlatego, wiesz, to może by było ciekawe, nie?
+ Andrzej, co sądzisz o rozwoju w twojej firmie?
+ - O, sądzę, że jest bardzo fajny. - Dokładnie.
+ I na tym kończymy odcinek, ale nie.
+ Z tego powodu mamy dzisiaj gościa specjalnego.
+ Jest z nami Tomek Buszewski, team leader w SciRf Szarku.
+ Tomek, miło nam cię gościć.
+ Mam nadzieję, że będziesz tak samo uśmiechnięty za jakieś 30-40 minut,
+ tak jak jesteś w tym momencie.
+ - Nie jestem uśmiechnięty.
+ - To mam nadzieję, że po 30 minutach już będziesz.
+ Natomiast fajnie, że do nas dołączyłeś, nie?
+ Duże doświadczenie z zarządzaniem despołów
+ i między innymi właśnie ten temat rozwoju się na pewno pojawia, nie?
+ Zanim wejdziemy do niego, trochę o sobie.
+ Faktycznie w mojej pracy rozwój programu listu jest moim, myślę, że głównym zadaniem.
+ Ponieważ rozwój jednostki bardzo przekłada się na rozwój całej organizacji,
+ a co za tym idzie na sukces biznesowy, sukces technologiczny i tak dalej.
+ Więc faktycznie to jest coś, nad czym się skupiam
+ i nad czym pracuję właściwie od początku bycia lidem, bycie liderem.
+ Dla mnie na przykład to jest taki temat związany z bardzo dużą odpowiedzialnością, nie?
+ Bo, wiesz, każdy z nas w jakiś sposób się rozwija, nie?
+ Nie wiem, ja oglądam różne filmiki na YouTubie.
+ - Na Twitchu pewnie.
+ - Tak, na Twitchu i daję Euro gąbki wszystkim streamerom, nie? Dokładnie.
+ No ale, wiesz, dużo, jedni robią w taki sposób, nie?
+ Nie wiem, coś tam praktykują, sobie po godzinach coś kodzą, nie?
+ Andrzej pewnie ma jeszcze inne techniki.
+ No, wiesz co, ja ostatnio też wróciłem trochę do kodowania,
+ bo pojawił się Next 14 i stwierdziłem, że zrobię to tak jak za dawnych czasów.
+ Zrobię sobie po prostu jakiś mini projekt w tym, żeby poznać tę technologię.
+ To jest to, ale tak, filmy na YouTubie, bo ja Twitcha nie używam,
+ bo jestem po prostu boomerem i ja nie wiem, jak to działa.
+ Tak, to już potwierdziliśmy, dlatego jeżeli słucha nas ktoś z Twitcha,
+ to z chęcią pogadamy sobie w podcastie, żeby Andrzej zrozumiał, jak to działa.
+ Tak, nie da uczyć.
+ Więc tak, na pewno oglądam jakieś rzeczy technologiczne na YouTubie,
+ ale też oprócz tego rozwoju takiego technologicznego,
+ ciągle gdzieś potrzebujemy tego rozwoju do zarządzania,
+ więc ja też czytam jakieś książki na temat rozwoju i jak zarządzać zespołem.
+ Książka o rozwoju. Jak rozwijać...
+ Zespół.
+ Nie no, jest trochę tych pozycji, także można też czerpać wiedzę z książek,
+ czyli to w taki bardziej oldschoolowy sposób, a nie tylko w internecie.
+ Ale chociaż e-booki.
+ No, powiem ci nie, nawet zwykłe książki staram się też kupować papierowe
+ i dzisiaj jadąc pociągiem też czytałem książkę papierową
+ i ludzie na mnie dziwnie patrzyli, zastanawiają się dlaczego.
+ Może było nakłate coś takiego dziwnego.
+ Może.
+ Andrzej, co czytałeś?
+ No dobra.
+ Rozumiem.
+ Nie, akurat czytałem dawno temu w Warszawie, także polecam.
+ Jestem gdzieś na którejś tam stronie, więc...
+ Jeszcze nie przeczytałem, ale już jest fajnie.
+ Ale świetna rekomendacja.
+ Tak, tak, bardzo fajne książki.
+ Jest ok.
+ Andrzej, mistrz rekomendacji.
+ No a Tomek, u ciebie.
+ Właściwie mój rozwój się trochę zmienia,
+ bo kiedy byłem programistą, nawet jeżeli zaczynam jako lead,
+ moje odpowiedzialności to były głównie jednak,
+ czy może nie głównie, ale w dużej mierze to było programowanie,
+ więc wtedy faktycznie praktyka jest konieczna.
+ Wtedy też w filmie na YouTube jest masa naprawdę dobrych materiałów,
+ które są myślę, że nawet lepsze niż płatne kursy.
+ Możesz dosłownie wybrać, nie wiem, kogoś, kto ma fajny akcent,
+ albo mówi, że nas bardziej lub mniej ciekawią.
+ Ale też w tej chwili głównie jednak staram się rozwijać,
+ jako nazwijmy to, jako menadżer.
+ Więc tutaj oczywiście są książki, jest dużo blogów,
+ staram się słuchać kilku podcastów,
+ ale jednak powiedziałbym, że głównym źródłem
+ mojego rozwoju w tej kwestii jest praktyka.
+ To znaczy częsty feedback od ludzi, z którymi pracuję.
+ To brzmi jak takie testowanie na produkcji.
+ No tak, oczywiście, że tak.
+ Tak to działa, nie?
+ Oczywiście, że tak, ale wiecie, problem jest taki,
+ że większość materiałów o zarządzaniu dotyczy zarządzaniem wielkim zespołami.
+ Masz 20-30 osób i musisz sobie je pogrupować jakoś tam, nie wiem,
+ do szufladek czy do czegoś.
+ Mieliśmy takie szkolenie w pracy, że podzielcie sobie osoby na 4 szuflady
+ i trzymajcie tych ludzi w tych szufladach i sobie tam z nimi redajcie,
+ tak jak się gada z osobą A, z osobą B i tak dalej.
+ Ja mam zawsze małe zespoły, więc moje podejście jest bardziej indywidualne.
+ Po prostu nie za bardzo wierzę w to, że każda osoba idealnie czy nawet nieidealnie
+ wejdzie do jakiejś tam szuflady, której potem będę mówił.
+ Nie no, ja widziałem ten, bo nie wiem, czy widzieliście na YouTube,
+ jest taki fajny filmik, jak wygląda praca testera
+ i jest taka kulka z tymi, wiecie, kształtami, co się wkłada.
+ No i zawsze kwadrat.
+ Tak, no widziałem, że kwadrat pasuje wszędzie.
+ No ja się tutaj zgodzę, ale właśnie jeszcze wiesz, to szufladkowanie tak naprawdę,
+ one też, jeżeli ktoś już idzie tą metodą, to ona też musi być dobrze monitorowana,
+ bo ta osoba też jakieś życiowe zdarzenia mogą wpływać na to,
+ jak ona się zachowuje w danym momencie.
+ Jej rozwój technologiczny i wtedy pilnowanie tego, żeby ona zawsze była
+ w tej odpowiedniej szufladzie, też będzie problematyczne.
+ Ja też wolę takie podejście indywidualne niż grupowanie tych...
+ Pytanie, czy ta osoba i czy ty chcesz, żeby ona zawsze była w tej szufladzie.
+ Ludzie mogą się jakoś tam zmieniać, więc wiesz, ktoś może nagle się zacząć
+ ze schematu wyłamywać.
+ Tak, tak, właśnie o tym mówię, nie, że ty, twoim zadaniem będzie pilnowanie tego,
+ żeby ta osoba była w odpowiedniej szufladzie w danym momencie, nie,
+ bo w tym półroczu może być w szufladzie A, a w następnym będzie w szufladzie C, nie?
+ I właśnie to dla mnie jest takim punktem różnice pomiędzy takim rozwojem naszym,
+ jak my się rozwijamy indywidualnie na nasze własne potrzeby,
+ kontra rozwój całej organizacji, o czym właśnie w sumie Tomek zacząłeś mówić, nie,
+ że w przypadku organizacji to jest trochę bardziej skomplikowane, nie,
+ bo z jednej strony właśnie, wiesz, możemy mieć taką formę i próbujemy wszystkich
+ przecisnąć, nie, że tam ma wyjść gwiazdka albo kółeczko zawsze, nie,
+ a jednak okazuje się, że to powoduje, że albo A, stracimy jakieś tam brzegi gdzieś,
+ albo coś po prostu nagle nie będzie tak fajnie pasować, nie,
+ i tych praktyk, które się stosuje, tych narzędzi, które właśnie menedżerów posiada
+ po to, żeby ten konkretnym sposobem rozwoju dla konkretnej jednostki,
+ konkretnego developera, konkretnej osoby zarządzać, no jest wiele, nie,
+ bo dla mnie z tego, co ja tu słyszę, trzeba śledzić, monitorować trochę,
+ co w danym momencie dla danej osoby jest istotne, nie,
+ i kiedyś, kiedyś bardzo często właśnie pytaliśmy menedżerów,
+ hej, czy wy rozmawiacie ze swoimi ludźmi, czy tylko nimi tak zarządzacie, wiecie,
+ plansza, normalnie szachy, nie, i gramy, nie, tu ty idziesz, tu ty tu,
+ zero rozmowy, nie, i wydaje mi się, że coraz częściej obecnie właśnie widzimy
+ wręcz stosowanie prawie całych takich frameworków, nie, że zaczynamy czymś,
+ co my u nas wewnętrznie w TSH nazywamy po prostu takie spotkanie weekly,
+ spotkanie jeden na jeden, raz na jakiś czas, takie mierzenie pulsu trochę, nie,
+ sprawdzanie, okej, jak się czujemy, i wiecie, na tym spotkaniu często poruszamy
+ właśnie jakieś tematy związane, okej, rozwój, jak się czujesz,
+ jak to, co jest dla ciebie istotne, jaki kierunek w tym momencie jest,
+ jest dla ciebie istotny. I ciekawi mnie, czy miałeś podobne doświadczenia.
+ Tak, właściwie moje one on one'y, które ja prowadzę, zaczęły się od tego,
+ że nie miałem ich za bardzo z moimi przełożonymi. Zawsze czułem się tak
+ trochę właśnie zarządzany, a nie, nie czułem, że mamy, nie wiem, wspólną
+ płaszczyznę do rozmów. Więc kiedy już zacząłem mieć w pewnym miejscu one on one'y,
+ one'y były bardzo takie, powiedzmy, suche. Spotykaliśmy się właściwie tylko,
+ żeby pogadać, jak mi idzie praca. Więc ja staram się zawsze wychodzić
+ na one on one, żeby to osoba, która do mnie przychodzi, przynosiła swój temat.
+ Więc właściwie zawsze zaczynam od pytania, czy było ostatnio coś, co,
+ o czym chciałbyś pogadać. Fajnego, niefajnego, obojętnie. I to jakoś tam
+ czasami spiraluje, nie wiem, czy jest to słowo w polsku.
+ - Ale trudne, ale fajne. - Fajne, nie?
+ - Fajne. - Zostawiamy.
+ - Mi się podoba. - Można nazwać w ogóle spiralowanie ten odcinek.
+ Ok, to brzmi dziwnie. Dobrze, ale ten temat, przeważnie gdzieś to tam pójdzie,
+ w jakaś stronę. Ale jeżeli nie, no bo czasami po prostu się mówi, no nie no,
+ jest luźny tydzień, luźny czas, nic się nie dzieje. To mam jeszcze kilka takich
+ dodatkowych pytań. Jedno z nich właśnie jest o tym, gdzie chciałbyś pójść.
+ Jak się teraz czujesz, czy jest coś, czego chciałbyś, nie wiem, uczyć,
+ czy jest coś, czego chciałbyś, no ogólnie to chciałbyś dalej robić.
+ - Andrzej, gdzie się widzisz za 5 lat? - Ja tu.
+ - No trudno, nie. - Trudno, straciłem.
+ - Bardziej chodzi mi o to, że założyłem, że są dwie grupy ludzi, programistów.
+ Jedna z nich wie, co chce robić i ma idealny plan, chciałbym być
+ seniorem, potem architektem, potem kimś tam i chciałbym w końcu być head of whatever.
+ A druga mówi, właściwie to nie wiem. - Ale ja się zgadzam, totalnie.
+ Wiesz, że są ludzie, którzy od razu mają swój plan, to 5 lat do przodu
+ powiedzą ci mniej więcej to, to. Oczywiście, jak w międzyczasie wyjdzie nowa technologia,
+ to oni sobie to zaktualizują, ale oni wiedzą, czego chcą się uczyć.
+ Po czym przychodzi grupa osób, które totalnie tak naprawdę,
+ no w sumie to ja nie wiem, czego, nie wiem, co jest teraz potrzebne.
+ - Póki co jest okej, nie? - Teraz jest okej.
+ - Go with the flow. - Tak, tylko właśnie tutaj podkreślmy,
+ że to nie są osoby, którym nie zależy na rozwoju i tak dalej,
+ tylko one po prostu nie mają tego pomysłu, nie?
+ - Nie wiem, czy to było tym jeszcze, wiesz. - Tak, normalnie.
+ - Najczęściej widzę to w juniorach, w midach, w osobach, które dopiero, nie wiem,
+ mają tam parę lat do świadczenia i właściwie nie wiedzą jeszcze, gdzie można pójść.
+ Ja też kiedyś nie wiedziałem, że jest takie stanowisko, jak architekt do oprogramowania.
+ - Architekt to budynki chyba robi, a nie programy. - Chyba tak.
+ - I okno jednokolorowe. - Jest dwukolorowe.
+ - Myślę też, że w wielu, w wielu firmach, w szczególności jak wchodzą te nowe kompetencje jakieś,
+ nie wiem, teraz wiesz, temat open AI, generative AI, nie?
+ To nagle nikt nie jest tak oficjalnie, wiesz, poinformowany albo to nie jest takie,
+ to jest taka trochę strefa szara, czy ja mogę się w tym kierunku rozwijać?
+ W sensie, czy to jest jakiś kierunek, gdzie my w ogóle chcemy iść, nie?
+ I nagle często ludzie, często deweloperzy, w ogóle pracownicy w ogóle nie myślą o tym,
+ że to może być interesujący kierunek, żeby w to iść i dopiero jak im powiesz,
+ że no i wiecie, my teraz idziemy trochę w tym kierunku,
+ więc jeżeli ktoś by był zainteresowany, to zapraszamy, pogadajmy, nie?
+ I nagle wtedy, wiesz, jest rzut, no wiesz co, to ja może w sumie to byłbym zainteresowany czymś takim,
+ a z czym to się będzie wiązać, nie?
+ I to jest drugie takie dość popularne pytanie, a jak to będzie wyglądać taki rozwój?
+ - Jak będzie szedł, dokładnie, ale jeszcze wracając do tych nowych technologii,
+ to jest dość ryzykowne, bo może być tak, że ktoś się po prostu zachłyśnie nowym techiem,
+ że powie "wow, to jest super, to zmienia w ogóle bostet rzeczy i ja chcę się w tym szkolić",
+ a za rok technologia przestaje być.
+ - To jest zazwyczaj. - To jest języko.
+ - No właśnie, tutaj właśnie jest to, żeby to właśnie często widzę u młodych programiców,
+ że chcą na taki hype train wskoczyć, że kurde, robimy to teraz, na GitHubie, na YouTube,
+ to wszystko jest niepopularne, ale robimy.
+ Właśnie w takiej sytuacji według mnie warto jest taką osobę troszkę ostudzić,
+ nie, że zabronić, w sposób, że może za chwilę, czekajmy, żeby to się po prostu jeszcze trochę uleżało.
+ - Dlatego my mamy takie podejście u nas, że są tematy, które uruchamiamy odpowiednio,
+ jak już widzimy po prostu, że tak ogólnofirmowo, że to będzie kierunek, gdzie pójdziemy
+ i wtedy rozkręcamy całą maszynę, a są tematy, które są na tyle świeże,
+ że np. przydzielamy to jakiejś tam jednej, kilku osobom, żeby zrobiły jakieś takie POC,
+ wybadały, żebyśmy coś tam mieli, jakieś takie, wiesz, fundamenty już rozeznane,
+ ale żeby w to iść tak brnąć o wiele mocniej, no to jednak sobie poczekamy, nie,
+ żeby to właśnie się ustabilizowało, ja się zgadzam, z jednej strony musimy mieć właśnie takie,
+ przydaje się mieć takie rozeznanie po prostu w nowościach,
+ ale z drugiej strony, żeby naprawdę postawić sobie, dać sobie rękę uciąć za te nowości,
+ no to potrzebujemy trochę więcej danych, nie?
+ - No i to jest właśnie to, co teraz mówicie, to jest ten rozwój pracowników
+ musi iść w parze z rozwojem technologicznym firmy, nie?
+ To musi korelować ze sobą, bez sensu, wiesz, żeby deweloperzy uczyli się czegoś,
+ czego firma w ogóle nie będzie wykorzystywać, nie?
+ - Ja bym powiedział, że to jest nie tylko związane z rozwojem technologicznym,
+ to jest generalnie z rozwojem firmy, nie? - Tak.
+ - Bo pewne obszary rozwoju mogą się wiązać, nie wiem,
+ z pewnym zmianą nastawienia do biznesu, nie?
+ Na przykład inwestowanie w jakieś kompetencje miękkie, może albo, nie wiem,
+ będziemy wchodzić na rynek przykładowo, nie wiem, niemiecki i to znaczy,
+ że może się pojawić, że ok, będziemy częściej pracować z kienetami niemieckimi,
+ to może powinniśmy się poduczyć niemieckiego, nie?
+ Że te rzeczy mogą wychodzić poza technologię.
+ Natomiast chodzi o to, że one będą bardzo często, te kierunki,
+ w którym będzie najbardziej oczekiwany ten konkretny rozwój,
+ no to będą powiązane z tym, gdzie dana firma ma zamiar zmierzać, nie?
+ I więc na to bym się troszkę nastawił, nie?
+ Natomiast do tego, żeby właśnie wyłapać trochę wszystkie te możliwości,
+ no to zawsze są te spotkania one on one, tak bym to nazwał, nie?
+ - No tak, oczywiście. - I to jest punkt wejścia.
+ - To jest punkt wejścia, ale to jest też punkt, w którym jakby trzymamy rękę na pulsie.
+ Wiesz, spotykamy się raz na tydzień, na dwa tygodnie.
+ Ja osobiście nie pytam za dwa tygodnie, jak ci idzie twój rozwój.
+ - Dokładnie, po co? Nie ma sensu. - Jak to idzie.
+ Ale wiesz, raz na nie, miesiąc, dwa miesiące, i jak to wygląda.
+ Może chcesz to robić oficjalnie, może wejdziemy na jakieś KPI,
+ może wejdziemy na jakieś inne obowiązki,
+ ale to wszystko musi być też obopólne.
+ Nie można przyjść i powiedzieć, słuchaj, ja bym chciał,
+ żebyś ty teraz był lidem tego podprojektu i w sumie to masz i rób.
+ - Nie, to nie zadziała. - Nie zadziała.
+ Ktoś musi powiedzieć, słuchaj, ja czuję, że chciałbym robić więcej,
+ że już dotykam sufitu, więc chciałbym pójść gdzieś dalej.
+ I wtedy moim obowiązkiem jest znalezienie dla tej osoby miejsca.
+ Zobaczenie, OK, ten gościu jest świetnym deweloperem,
+ myślę, że by się sprawdził jako architekt.
+ Ta osoba jest świetna jako, nie wiem, świetnie sobie radzi z projektami,
+ może pójdziemy bardziej w zarządzanie projektowe.
+ Więc to wszystko jest jakby w mojej, w moich rękach,
+ ale też muszę to robić z rozmysłem, żeby nie wsadzić kogoś na zbyt dużą odpowiedzialność.
+ To musi wchodzić gładko, ale jednocześnie to nie może być takie mamienie,
+ że się ci daj klamy, że dostaniesz tutaj nowe obowiązki,
+ a może za parę lat będzie awant, jak się sprawdzisz.
+ To jest, to co mówisz, to jest właśnie fajna rzecz, nie, że wiesz, z jednej strony...
+ - Oczywiście, że fajna rzecz. - Ty musisz robić...
+ - Tomek mówi tylko fajne rzeczy. - Tomek mówi tylko fajne rzeczy, dokładnie.
+ Z jednej strony musimy, wiesz, naszą rolą,
+ rolą właśnie takich lidów, menedżerów, liderów jest trochę rozumieć,
+ co da na osoba chce robić, wyczuć, ale też wyczuć pewien potencjał.
+ Bo czasami to jest, wiecie, czasami to jest trochę sprzedanie tego,
+ że ktoś może się nie czuć naprawdę pewny,
+ ale my jednocześnie mamy takie przeczucie, że będziesz w tym świetny,
+ tylko że trzeba to trochę tak pokazać.
+ No, ale to jest właśnie ta relacja, którą musimy z tym deweloperem, nie?
+ Musisz go trochę lepiej znać, widzieć, jak on pracuje i wyłapać te rzeczy, nie?
+ Po miesiącu wjechać i powiedzieć, słuchaj, mam dla ciebie świetną ofertę,
+ to przejmiesz sobie tutaj ten projekt.
+ Tylko trzeba mieć konkretną, nazwijmy to, relację z tym kimś.
+ Taką naprawdę, że się rozumiecie, że się znacie, że sobie ufacie.
+ No, dokładnie.
+ Wiesz, relacja jedno, a potem, że jeżeli to wychodzi od nas, to też trochę wizję, plan,
+ jak to tak naprawdę będzie wyglądać.
+ Gdybyś do mnie przyszedł i powiedział mi, wiesz, że no, to od teraz będziesz tech lead'em tego projektu,
+ to ja powiem OK, ale...
+ No to świetnie, słuchaj, to widzimy się za tydzień.
+ Tak, ale jak to będzie wyglądać, nie?
+ W sensie, czym to się wiąże, nie? Po kolei, nie?
+ Ogarniesz, daj spokojnie.
+ Ogarniesz, będzie tak, zobaczysz.
+ Wiesz, ja na YouTube'ie wygooglaję.
+ Wierzę w ciebie.
+ Odpal się tego, odpal się Twitcha tam.
+ Gościu śpij.
+ To nie ten stream, tylko ten inny, gdzie jednak pracuje.
+ Ale nie, naprawdę, jest tak, że wiele osób i to nie jest nic, wiesz, zaskakującego po prostu, nie?
+ Próbujmy się tego, że jak dostajemy superfajną propozycję i nie jest ona dla nas jasna,
+ no to zapytajmy się, OK, jak to będzie wyglądać, żeby było, wiesz, żeby jednak był właśnie ustalony pewne, nie wiem, ramy, sposób,
+ jak to, nie wiem, będzie wprowadzane, bo to nie jest tak, że, nie wiem, chociażby właśnie kwestia, nie wiem, przekazania projektu,
+ że jednego dnia w sumie do tej godziny jesteś w tym projekcie, a w następnym już jesteś w nowym, nie?
+ Wychodzisz z tego pokoju jako lead'y właśnie.
+ I wszystko się zmieniło, 180 stopni niby, nie? A okazuje się, że, no kurczę, no tak nie działa po prostu, nie?
+ To jest tak, jakbym ci, nie wiem, powiedział, no to teraz za 15 minut będziesz się rozwijać w, nie wiem, AWS-ie.
+ To znaczy, że od tego momentu jesteś mistrzem AWS-a.
+ Jak Neo, wiesz, podpięliśmy ten...
+ Mów do mnie jak chcesz.
+ [śmiech]
+ Nie, oczywiście, jakby, wiecie, to taka decyzja nie może być spontaniczna. Nie może być, że "ej, co mnie ten gość mi się nadaje,
+ to ja mam z nim jutro mita, to mu powiem". To musi być zbudowane.
+ Ale nie wydaje się wam, że właśnie na takim poziomie już menedżerskim raczej rzadko się zdarzają takie strzały,
+ że nie są aż tak bardzo przemyślane?
+ Rzadko? Znaczy, ja mogę powiedzieć, że rzadko, ale według mnie nie rzadko.
+ Nie, słuchajcie, dotykamy tutaj bardzo ważnej kwestii,
+ bo mam wrażenie, że wielu menedżerów jest menedżerami tylko dlatego, że nie było co z nimi zrobić.
+ Ktoś był, nie wiem, programistą i nagle "słuchajcie, trzeba mu go awansować, bo siedzi, bo zaraz sobie pójdzie,
+ no to dajmy mu lida i niech liduje".
+ Ale coś w tym jest.
+ Będzie podwyżka, będzie git.
+ Ale ja się zgadzam. Coś w tym jest i prawdopodobnie to ma o wiele bardziej destruktywne,
+ rezultat o wiele bardziej destruktywny, niż nam się wydaje, że nagle kogoś po prostu tak dla jaj sobie awansujemy.
+ Nie że dla jaj, tylko że masz spód potrzeby wynikające.
+ Masz tylko jedną ścieżkę rozwoju. Senior, lid, menedżer i tak dalej.
+ I nie ma tutaj sprawdzenia kompetencji miękkich.
+ Więc ja znam naprawdę sporo menedżerów, którzy kompletnie nie rozumieją tego,
+ że na przykład moja wydajność jest skorelowana z moim samym poczuciem.
+ Że to, czy ja chcę się rozwijać, jest połączone z tym, czy firma daje mi do tego środki.
+ I oni w ogóle, wiesz, przychodzą i mówią "słuchaj, rób, rób, rób, rób" i potem zobaczy, nie?
+ I to jest, wiesz, to jest management, który ja bardzo często widywałem.
+ I właśnie, wiesz, tu wchodzimy w kolejne narzędzia, moim zdaniem,
+ które są niezbędne po to, żeby właściwie móc w tym rozwoju gadać, nie?
+ Bo to, co zaczęliśmy chwilkę wcześniej, nie?
+ Że, wiesz, to musi być jakiś plan.
+ Czy spotkałeś się może kiedyś, parę lat temu napotkałem na coś, co wprowadzało u siebie Cirque du Soleil.
+ Cała rozpisana matryca kompetencji, taka, wiesz, to jest po prostu tabelka, nie?
+ Bo tak, żeby to zwizualizować naszym słuchaczom, nie?
+ To jest tabelka, która w kolumnach pionowych ma opisane role, nie?
+ Że tam na przykład, nie wiem, junior, senior, tak dalej i tak dalej, wszystko.
+ Natomiast w wierszach są konkretne takie, nie wiem, obszary, że, nie wiem, obszar komunikacji, obszar znajomości,
+ nie wiem, jakieś rzeczy związanych z chmurą, AWS-em.
+ W zależności od firmy to są kompletnie inne rzeczy, nie?
+ I rozpisane potem w danym przecięciu, co jest oczekiwane od danej osoby na takim poziomie.
+ To nie znaczy, że, nie wiem, żeby, bo to jest też ciekawy myk,
+ że musisz obowiązkowo mieć odhaczone wszystkie te, wszystkie kwadraciki, żeby, nie wiem, być na stanowisku seniora, nie?
+ Natomiast to jest zrobione po to, abyś mógł tak spojrzeć, jak wygląda twój, taki cały kształt rozwojowy w kontekście tej firmy w danym momencie, nie?
+ To jest spoko, ale to jest też bardzo ryzykowde,
+ bo widziałem, że wiele razy takie matrycy są używane do ewaluacji pracowników.
+ Ktoś się spotyka, np. wiesz, menadżer, który jest dwa stopnie nad tobą, ma z tobą mita, nie wiem, CT opowiedzmy
+ i słuchaj, tutaj mamy takie, taką matrycy, sobie z tobą przejrzymy
+ i ja obejrzałem twoje ostatnie pięć komitów i według mnie ty się na tego nie nadajesz.
+ Więc są też takie sytuacje.
+ Więc według mnie to jest bardziej jako referencja, żeby pokazać komuś, powiedz, słuchaj...
+ - Do tego dążymy. - Chciałbym, żebyś się temu przyjrzał.
+ Ty chcesz awansować, więc mamy mniej więcej takie wymagania.
+ - Dokładnie. - Na seniora chcielibyśmy to, to i tamto.
+ W naszej firmie, w innej może być inaczej.
+ - Dokładnie. - Ale u nas jest, jest tak.
+ W sposób w jaki np., bo my to wprowadziliśmy i wprowadziliśmy to dlatego, że wcześniej dosłownie mieliśmy wręcz czeklistę, nie?
+ - Tak. - I wtedy ludzie przychodzili, ty, zrobimy to, to i to, dawaj kasy.
+ Wyobraź sobie, pięć, pięć artykułów, trzy coś, jakieś tam, nie wiem, wystąpienia, pięć, no tak źle nie było, pięć PR-ek, nie?
+ Wiecie, tego typu tematy czeklista, pyk, pyk, pyk, odhaczam, optymalizujemy pod to, dziękuję, na razie, nie?
+ I dany poziom na pewno ma, nie?
+ Jeżeli bym się uparł, to podejrzewam, że byłbym w stanie tą czeklistę odhaczyć w ciągu trzech miesięcy od juniora do seniora, nie?
+ - Tak. - Nie ma problemu, nie?
+ Tylko trzeba to zoptymalizować w tym kierunku, nie?
+ - Wtedy trzeba dodać punkt pierwszy, doświadczenie i liczba. - Nie, wtedy dodajesz kolejne stanowisko, w sensie w strukturze, nie?
+ - Junior, to jest też fajny temat, stanowiska w strukturze.
+ - Ale właśnie, wiesz, odeszliśmy od tego na rzecz bardziej rozpisanych kompetencji, materii z kompetencji, ale nie po to, żeby wykorzystywać to właśnie jako element takiej ewaluacji, rozmowy okresowej, w rozumieniu takim, że bierzemy komity, wszystko, tylko bardziej po to, żeby, patrz, tu mamy rzeczy i teraz wybierzmy sobie może jeden, dwa jakieś obszary, które nas interesują,
+ w których widzimy, że jest przestrzeń do rozwoju, które chcemy wzmocnić, nie?
+ I pogadajmy o tym, co naszym zdaniem jest możliwe i zastanowimy się, wiesz, jak to, jak do tego podejść, jak możemy to mierzyć, jakie środki od nas są potrzebne jako firmy, jakie środki ty jesteś w stanie zainwestować na takiej zasadzie, nie?
+ Żeby zobaczyć po prostu, co jest i jak jesteśmy w stanie zbudować taką, wiesz, drogę trochę, jak będzie ta podróż wyglądać z punktu, nie wiem, z poziomu jeden na poziom dwa, na poziom trzy, nie?
+ Ale to jest też trudna rzecz, bo jednocześnie możesz powiedzieć, że według mnie ty nadajesz się na poziom kolejny i chciałbym skupić się na tym i na tamtym, ale ten ktoś powie, nie, ja nie chcę iść w stronę deweloperki, ja chcę pójść w stronę managementu.
+ I dlatego robimy coś takiego, że to jest rozmowa, nie? My, ja patrzę ze swojej perspektywy, deweloper patrzy ze swojej, wybieramy sobie różne opcje, gadamy i na tej podstawie potem właśnie, wiesz, jest konsensus, ok, idziemy w tym albo w tym. To nie jest tak, że, nie wiem, ja nagle wymuszę, że ktoś się ma rozwijać w chmurze, pomimo, że nie chcę, nie?
+ No właśnie, ale to jest bardzo ważne, że o tym wiesz, bo jest wiele organizacji, przepraszam, które przychodzą i mówią, słuchaj, bo czujemy, żebyś był teraz właśnie ekspertem w chmurze.
+ Żebyś się nauczył czachować.
+ No ale ja tego nie czuję na przykład.
+ Słuchaj, myślę, że się poczujesz lepiej na bezrobociu. Bo nie, bo właśnie były takie sytuacje, słyszałem o tym, że to słyszałem i miałem tego sytuację, że ktoś przychodzi i mówi, no musisz teraz się tego nauczyć, no chcesz, nie chcesz, trudno, musisz, bo odszedł gościu i, no, musimy to załatać.
+ No.
+ Więc, no, to od razu sprawia, że czujesz się po prostu jak narzędzie. Czujesz się jak łata. Ktoś potrzebuje kompetencji, więc zamiast zatrudnić kolejną osobę, bo ktoś odszedł, więc jest pakat.
+ To zbudujemy kompetencję sobie wewnątrz firmy.
+ No dopchniemy, nie?
+ Tak.
+ Wyobraźmy trzy osoby, niech one się tam szkolą. I to też się kończy kiepsko wtedy.
+ No tak, wiadomo.
+ Znaczy jest dużo takich rzeczy, powiedziałbym właśnie, rozwojowych, często właśnie powiązanych z daną firmą, które są istotne z punktu widzenia biznesowego, nie?
+ I dlatego wiele osób ten naprawdę pcha, żeby w tych kierunkach się rozwijać.
+ Natomiast prawdą jest, że jeżeli tego nie czujesz, to osiągniesz pewien poziom kompetencji, powiedzmy, nie wiem, tam jakiś taki średnia coś w tym stylu.
+ No właśnie.
+ I nie pójdziesz wyżej.
+ Nie pójdziesz wyżej.
+ Bo po prostu nie chcesz, bo się to nie jara, nie?
+ Więc, wiesz, jedno to jest wyrównanie do jakiegoś tam, nie wiem, baseline'u, tak bym to nazwał, a drugie to zastanowienie się, OK, czy to jest mój kierunek, nie?
+ Bo, nie wiem, chociażby właśnie słynna ścieżka menedżerska, nie?
+ W którymś momencie to widać po prostu, że ktoś, nie wiem, może być świetnym deweloperem, nie?
+ Ale on nie chce iść dalej, nie?
+ Jakbym chciał, to bym mógł z niego zrobić, wiesz, kosmicznego, kurde, hakera, nie?
+ Ale on nie chce tego robić, nie?
+ Ale widzi, że chce się rozwijać miękko i pomimo, że, nie wiem, mógłbym naciskać, to ja jednak mówię, OK, dobra, widzę, że jednak to jest ta inna ścieżka.
+ No to rozwijajmy te kompetencje, które będą takim bardziej leadership'em, tu, tu, tu.
+ Zastanówmy się, jak to, to, to wzmocnić, nie?
+ Taką twoją pozycję i pewność siebie w tych obszarach, a tamte ulejmy, nie?
+ I to jest tak naprawdę, w tym momencie taki trochę fork głównej ścieżki, nie?
+ Główna ścieżka dla każdego developera to będziesz klepać kod i senior lead i tak idziemy sobie dalej, nie?
+ A tu nagle robimy OK, jesteś senior dev'em i odchodzisz, tak nagle przeskakujesz na ścieżkę tam, nie wiem, przyszły, engineering manager czy coś w tym stylu, nie?
+ Tak, ale to jest ważne, żeby nie dawać jakiś obietnic typu, wiesz, teraz damy ci nowe obowiązki, a jak w firmie się otworzy wakat, to będziesz wbony pod uwagę.
+ Nie, nie, nie, to jest strzał w kolanów, to jest najgorsze, co można zrobić.
+ No nie, to jest w ogóle takie mamienie kogoś, by być bajerami.
+ Według mnie, jeżeli chcesz kogoś promować, to idź, powiedz, słuchaj, chciałbym dać ci awans, mamy do zrobienia to i tamto, umówmy się na KPI na niej.
+ Dokładnie.
+ Osiągamy miesiące, osiągamy, idziemy wyżej.
+ To mnie właśnie ciekawi, bo to pojęcie już tutaj padało kilka razy, nie? KPI, OKR, jak zwał, tak zwał, generalnie jakieś miary, mierzenia naszych takich, no nazwijmy to celów rozwojowych, gdzie idziemy na tej ścieżce, nie?
+ Ja nie ukrywam, nam trochę zajęło, żeby takie coś wprowadzić, nie? Żeby w ogóle, wiesz, wszyscy myśleli trochę w tym kontekście OK.
+ Jedno to jest postawić sobie cel, że, nie wiem, będę ekspertem DDD, a drugie to jak to efektywnie zmierzyć, że naprawdę tym ekspertem jesteś, nie?
+ Co się ma wydarzyć, jakie punkty mają, bo równie dobrze mógłbym powiedzieć, że przeczytam te trzy książki kolorowe, nie?
+ "Pełna tęcza" i "Jestem ekspertem", nie? - A może zostać ekspertem od piłki nożnej, nie? - Może zostać.
+ - I teraz... - Wystarczy być w trakcie książki, to jest to.
+ - To jest to. - Daję pierwszy tom, pierwszy jakoś dział, to znaczy...
+ - No, ja już wiem. - Akurat było o mundialu, więc słuchajcie, ja wiem, co robić, to jedziemy.
+ - Ale Żydutka na mundial nie wzięli? - A dlaczego ty mówisz?
+ - Andrzej ma już swoją fazę. - Nie, do drugiego rozdziału się nie doszedłeś.
+ - Okej. Nie, ale tak poważnie, to można mieć jakieś założenia, jakieś cele,
+ ale tak naprawdę to nie jest ważne, że ktoś to osiągnie, tylko czy będzie w tym konsekwentny.
+ Bo, wiesz, to jest trochę jako okres próbny w pracy.
+ Ja mogę być idealnie punktualny, miły, mogę być produktywny przez trzy miesiące,
+ ale potem, jak już mi powiedzą, dobra, masz tu stałą mowę, to nie musi mi się już chcieć, nie?
+ Dobra, już luz, już mnie już kupili. Tak samo tutaj, ja mogę przez trzy miesiące być,
+ naprawdę szkolić się w kierunku DDD, wprowadzać te wszystkie pomysły, te wszystkie słowniki, te wszystkie pierdoły,
+ ale w końcu powiem, dobra, mnie to nie obchodzi, mam ten awans, ja już mogę się tutaj olać ten temat.
+ Więc najważniejsze jest to, żeby to było konsekwentne, żeby to było cały czas.
+ Więc myślę, że to jest ta, nazwijmy to, ten sposób mierzenia tego.
+ Czy to faktycznie się sprawdza cały czas? Dlatego nie jestem przeciwny, dawany takich wielkich celów,
+ że, wiesz, no coś, no to osiągniesz to za pół roku i zobaczymy wtedy.
+ Bardziej sugerowałbym stopniowe, jakby ulepszanie, nazwijmy to, ale też konsekwentne,
+ że jak już ktoś wchodzi o ten stopień wyżej, no to na nim zostaje, potem może iść jeszcze wyżej,
+ ale to właśnie nie mogą być duże stopnie, to nie może być właśnie skok.
+ Czyli bardziej takie rozbicie tego ogromnego celu, które tam jest mega long term na jakieś takie...
+ No takie short termy, tak, tak, tak, dokładnie.
+ Ok, to nie wiem, zacznijmy od tego, ok, potem zróbmy to, nie wiem, potem wdrużmy to DDD w tym projekcie na przykład,
+ albo tutaj zmenturujmy to, nie, takie rzeczy, które są szybko osiągalne w jakimś tam skończonym interwale.
+ Tak, bo wtedy też taka osoba mi, że ok, moje starania się coś dają.
+ Nie, że za pół roku Tomek zauważy albo nie zauważy, jakby nie mu się chciało, tylko faktycznie ok,
+ raz na dwa tygodnie, czy raz na miesiąc mamy check-in i mogę pokazać, że ok, idzie mi to,
+ że jest to stabilne i możemy wtedy iść dalej.
+ Tak, ale tu masz też jeszcze jedną rzecz do tego, to jest fajne, u nas też to stosujemy,
+ że ta osoba też ci daje feedback, czy faktycznie czuje ten temat i czy to jest dla niej, nie?
+ Czy to działa.
+ Czy to działa, bo wtedy...
+ Po pół roku to już pół roku spaliłeś, gratuluję.
+ Tak, ale właśnie to jest to, że u nas były już takie przypadki, że nie wiem,
+ właśnie ktoś był awansowany na ścieżkę menedżerską i robiliśmy sobie takie okresy próbne,
+ czy ta osoba w ogóle czuje, że to jest rola dla niej, nie?
+ My czujemy, że to jest rola dla tej osoby, a ta osoba czuje, ale ma pewne wątpliwości,
+ bo jednak, wiesz, trochę odejdę od tej technologii, trochę będę bardziej zarządzać ludźmi,
+ więc robimy takie właśnie okresy przejściowe, z których zawsze można się wycofać, nie?
+ Tak, żeby tutaj, wiesz, też upewnić, technicznie to zawsze się można wycofać, nie?
+ Tak, tak, tak.
+ Ale nie, nie, bo tu to...
+ Nie, nie, nie, nie, naprawdę, wiesz, my akurat mamy takie podejście,
+ że technicznie to w dowolnym momencie, nawet jak już będziesz tym menedżerem, to dalej, nie?
+ Natomiast tu rzeczywiście chodzi o taki prawdziwy okres, powiedziałbym, próbny,
+ że my uważamy, że dasz radę, będziemy cię wspierać, dajemy ci konkretną ścieżkę,
+ jednocześnie wolimy, żebyś ty zobaczył, czy to jest na ciebie, nie?
+ Ale to jest właśnie to, że my cię wspieramy, jesteśmy tam, według nas, idealnie.
+ I zobaczymy, jak ty teraz ty się z tym poczujesz.
+ Bo najgorsze jest taki okres próbny, że wiesz, wysz kogoś na głęboką wodę,
+ i mówisz, no to według mnie dasz sobie radę.
+ Pływaj.
+ No, i pływaj, nie, i handluj z tym.
+ I potem, wiesz, po miesiącu widzisz, że ta osoba, nie wiem, schudła 15 kilo i jest, wiesz, jest nieprzytomna.
+ I klapysz w oblezach.
+ I jak?
+ Fajnie było.
+ Fajnie było.
+ Idziemy w to?
+ Jeszcze raz?
+ Nadajesz się.
+ Ale jak to odchodzisz?
+ Nie, także tutaj właśnie to, to wsparcie, to jest bardzo ważna rzecz.
+ Ale to poczucie dla tej osoby, żeby ona miała pewność, że, czy to na pewno jest dla niej,
+ i czy daje jej to fan z pracy, nie?
+ To musi się stawać.
+ Żeby tego nie zgubić, nie?
+ Wiesz, ja mogę być pewny wielu rzeczy, ale no, nigdy nie jestem czyjeś w głowie.
+ Tak, tak, dokładnie.
+ No i też ktoś może myśleć, że ok, faktycznie to się wydaje fajne ze zewnątrz.
+ Bycie tym lidem, kurde, to wygląda super.
+ A potem ktoś zostaje tym lidem i mówi, jacie, ile, ile to jest dodatkowej roboty,
+ ile to jest chodzenia, biznesu, gadania.
+ Tyle razy, ile widziałem właśnie tą sytuację.
+ I to nie tylko, wiesz, team lead, tylko, nie wiem, nagle, nagle, nie wiem, ktoś zostaje architektem, nie?
+ I z zewnątrz to myślał, że będzie robić coś, a nagle okazuje się, że nie widział całej tej warstwy pod spodem, która też jest, nie?
+ Bo wiesz, widzi te osoby z zewnątrz, nie, że one przychodzą, czy na jakieś takie spotkanie doradzają.
+ Tak, tak zrobimy, ja jestem pewny swojego i tak, ale nie widzi tego, że tam trzeba dwa tygodnie ślęczeć i robić piłkę, nie?
+ Dwa tygodnie przed, dwa tygodnie po, tutaj miliony jakichś rzeczy, tu jeszcze co chwilę ktoś do ciebie przychodzi, żeby się podpytać, ok, jak to dokładnie zrobić.
+ I jeszcze, za tą odpowiedzialność.
+ I jeszcze, jeszcze ci mówią na końcu, no i wiesz, jak tam coś się będzie, jak ci się będzie sypać, nie?
+ To tutaj jest twój podpis, więc jak coś, to tam masz wejść i pomóc tym, żeby to tam wyprostować, nie?
+ No, a to nie jest tylko taka praca, że przychodzisz, tu rozrysujesz...
+ Wiesz, że sobie na whiteboardie i wychodzisz, nie?
+ Nie?
+ Nie?
+ Propora na CS-a.
+ O kurde, to ja nie chcę.
+ No, ale to jest właśnie to, że ta osoba się musi przekonać, a może powie, kurde, ja chcę.
+ Tak, tak.
+ To mi się podoba to, że ja teraz muszę, nie będę teraz łaził na, nie wiem, na jakieś spotkanie o produkcie, tylko będę siedział dwa tygodnie przy, nie wiem, przy biurku i wymyślał najbardziej optymalne rozwiązanie.
+ Bardziej optymalne rozwiązanie dla tego problemu.
+ No i potem na końcu, wiesz, tak siedzisz, biała kartka myślisz i budujesz jeden box, nazywasz go SPA i drugi, nazywasz go API.
+ Jest.
+ A potem, wiesz, idziesz na kawę i tak do ciebie wraca, kurde, a ja chcę to API na GQL zamienię.
+ Ale to będzie grube, nie?
+ To będzie grube, dobra, nie mamy takich ludzi w firmie, nie mamy tej technologii, ale...
+ Ale to by siadło, nie?
+ Ja jestem architektem i ja wiem, co mówię.
+ [śmiech]
+ Tak, pozdrawiamy architektów.
+ [śmiech]
+ No dobra, bo mamy, mamy tą opcję teraz namawiania albo oferowania ludziom tego rozwoju.
+ A jakie narzędzia możemy tutaj zastosować?
+ Co stosujesz, żeby tym osobom właśnie dać ten rozwój?
+ Powiedz mi o tym w rozmowie technologicznym.
+ Wiesz co, w moim doświadczeniu najbardziej działa dawanie ownershipu.
+ Wtedy takie osoby czują się bardziej doceniane i też czują, wiesz, że to jest ambicjonalne trochę.
+ Że OK, firma, czy tam nie wiem, czy mój przełożony liczy na mnie, więc faktycznie muszę się tutaj...
+ Wykazać.
+ Wykazać, wdrapać się na tę górę.
+ Jednocześnie zawsze staram się, żeby, wiesz, być tam dla tej osoby.
+ Mówić, że słuchaj, jak masz takie, jak pytania, problemy, walky, kiedy trzeba.
+ Dobra.
+ Obojętnie kiedy.
+ No i, wiesz, ostatnia rzecz, to jest tak naprawdę to, że firma może nam...
+ Nie musi, ale może nam, no nie wiem, dać jakieś kursy, jakieś szkolenie.
+ No właśnie, to jest takie wsparcie, nie?
+ Tak.
+ Wiesz, mam budżet szkoleniowy.
+ Nie chcesz, to nie musisz.
+ Ja go sobie potem wypłacę i sobie go wezmę.
+ Ale jak już musisz, to już trudno.
+ To już to kup.
+ Kursy.
+ Jak będziesz wypłacać ten budżet, to wy nas zaprosi.
+ Zadzwon.
+ My z Andrzejem tak, wiesz...
+ Tak.
+ A, przecież my nawet nie jesteśmy kolegami, no zapomniałem.
+ Ale spokojnie, pomożemy, pomożemy ci go wykorzystać.
+ Rozdyskutować.
+ To jest fajna chnajpa.
+ Jak właśnie tak opowiadałeś, nie?
+ Że, wiesz, tutaj dawaniu takiego ownershipu, nie?
+ Andrzej, wiesz, wyobraź sobie, tutaj, wiesz, siadasz tak, nie?
+ I jest Simba.
+ Widzisz całą tą polanę, to może być twoje kiedyś.
+ Tylko muszę zdechnąć.
+ Tak wygląda przekazanie roli heda z jednego do drugiego?
+ No, to już wszystko, wiesz.
+ Ja z tego tutaj zrobię szybkiego szere, ale ja mam zaraz kolejne spotkanie.
+ Ja tylko chcę luknić na to repo.
+ No.
+ I się widzimy w grudniu.
+ Nara.
+ Do zobaczenia.
+ Jakbyś miał jakieś pytania, to na LinkedInie.
+ No.
+ Wiesz, żeby znaleźć.
+ Tam ci pomoże ktoś inny.
+ Nie, ale ownership, akurat to, że ten ktoś poczuje, że to, nie wiem, że to jest coś jego, że może o to zadbać, to jak najbardziej to zawsze działa, nie?
+ Że jeżeli, że to nie jest takie, no, że w sumie to nie będziesz mógł za to odpowiadać, ale będziesz mógł tam coś zrobić.
+ W sumie to nie będziesz miał, to nie będzie twoje, ale i tak masz, tak musisz się tego nauczyć.
+ No to nie, to, to, to, to jest takie, wiesz, głupiego robota.
+ Dopiero jak ktoś faktycznie jest odpowiedzialny za konkretny, nie wiem, za konkretny epik.
+ Słuchaj, chciałbym, żebyś, wiesz, widzę, że dajesz radę, żebyś dowiedzł ten epik, nie wiem, wziął sobie tutaj to, to, to, to, to czego potrzebujesz.
+ Super sprawa.
+ Natomiast to, co jest istotne, to zawsze będzie ten, te wsparcie z zewnątrz, nie?
+ Takie podział, wsparcie, może nie z zewnątrz, wsparcie, wsparcie menedżerskie, wsparcie, wsparcie firmy, różne mechanizmy, nie?
+ Ty mówisz budżet rozwojowy, to mogą być właśnie dobrze jakieś kursy w tym tematyce, że jeżeli, jeżeli powiesz mi, że wiesz co, ja w tym momencie nie mamy żadnych materiałów edukacyjnych,
+ zacznijmy może od tego, że weź, poszukaj, co może ci się przydać, przyjdź do mnie, powiedz mi co potrzebujesz, ja ci to załatwię, nie?
+ Albo nie, no jeżeli to będzie, że nie wiem, do zrobienia tego, do osiągnięcia tego, tego, tego poziomu potrzebuję tam czerwone Ferrari, nie?
+ To, to może być trudne.
+ To nie, bo ja jestem, ja jestem pierwszy w kolejce sobie.
+ Dokładnie, jest hierarchia, nie? Po Ferrari jest hierarchia.
+ Tutaj masz, masz Pandę i... multiple.
+ Nie, no nie chcemy ludzi, wiesz, z firm wypychać, nie? Multiplą.
+ To nie racja, trochę siara, nie? Że tak...
+ Przestańcie, zaraz to będą Yangtimery te multiple także.
+ Znałem, znałem typa co, co mi znalazło, że starego Merce i ciągnął, że Oldtimer, Oldtimer jak siadał to szurował dupą po asfalcie.
+ No ale wiecie, tych mechanizmów tak naprawdę wspierania jest multum, nie? To mogą być kursy, to mogą być szkolenia, to mogą być, nie wiem, jakieś książki, materiały edukacyjne.
+ Nawet mentoring wewnątrz.
+ Fajnie jak ja to wychodzę od tej osoby, mówię, słuchaj, ja bym w sumie wziął taki kurs, który, wiesz, wpasowuje się mniej więcej w to i ja mam braki, więc ja bym chce to wziął.
+ Bo to znaczy, że ten ktoś tak naprawdę właśnie panuje nad tym, że, okej, nad tym kierunkiem rozwoju, który, który idzie, nie?
+ Że to nie jest narzucone, nie? Że to nie jest tak, że ja mówię, okej.
+ To teraz tak, pierwszy masz przeczytać to, potem to, potem to, tu zrobimy test.
+ Tak, to jest bez sensu.
+ Widzimy się z HR-em, elo.
+ I potem, wiesz, widzimy się na tym, na spotkaniu tak jeden na jeden, tu stoper w ręku, tutaj masz karteczkę, okej, 50 pytań, 20 minut, czas, rozwiązuj.
+ No, zresztą to, powiem tak, ja się nie bandę z tego śmienia, bo ja to robiłem.
+ Czekaj, czekaj, czekaj.
+ Trzymałeś stoper czy drugopis, bo to jest...
+ Rozwiązywałeś przyjaciół.
+ Żebyśmy potem nie musieli wycinać tej okulacji, powiem, że rozwiązywałem.
+ Nie, nie, tak serio, to żartuję, bo to były kiedyś, były kiedyś takie rekrutacje, jak chodziłem tam parnaście lat temu, że, wiesz, dostawałem kartkę i, wiesz, ten kod przeczytaj.
+ A, to też tam było, też tam było.
+ Możliwe, możliwe.
+ Nie, też tam byłem, tutaj masz zadanie, tutaj masz swoje IDF w postaci białej kartki.
+ Tak, i rób.
+ Okej, dobra, ja rekrutując się do TSH kodziłem na whiteboardzie.
+ A, to słyszałem słynne zadanie z wycentrowaniem...
+ Z wycentrowaniem Diva, tak.
+ Ale to znaczy, że miałeś taki duży ekran po prostu.
+ Tak, po prostu.
+ Tak wygląda praca front-endów.
+ Tak, duży ekran.
+ To było w tamtych czasach, wiesz, taki odpowiednik full HD.
+ No.
+ Albo nawet 4K w sumie.
+ Prawie VR.
+ Prawie VR, dokładnie.
+ No to był VR stary, miałeś tylko tę tablicę i wszystko wiesz, ręce wszystko widać.
+ Ale to, nie, to teraz jakby weźmiemy ten temat, to musimy powiedzieć, nie?
+ I w jaki sposób wyliczyłeś środek tej tablicy?
+ No narysowałem kwadrat na środku i zmierzyłem gąbką po prostu.
+ Dobra.
+ No powiem ci tak, jakbym ja cię rekrutował, to bym cię nie wziął.
+ Bo to jest sprytno, dokładnie.
+ Nie, w ogóle rekrutacja to jest inny, głęboki temat i ostatnio mamy takie cyrki w pracy, że szkoda gadać.
+ Dlatego nie wchodzimy w rekrutację, bo tak, bo to jest bardzo szerokie.
+ Natomiast wróćmy do rozwoju, nie?
+ Wróćmy do rozwoju, no bo owner ship jedno, nie?
+ No ale tu Andrzej w sumie zahaczył o ciekawy temat, czyli, no, że czasami trzeba coś sprzedać, nie?
+ I to zazwyczaj są ten magiczny temat potrzeby indywidualne, konkretne, że ja chcę iść w Pythona.
+ Cała firma nie jest Pythonowa i raczej nigdy nie będzie, potrzeby firmy są inne.
+ I co wtedy?
+ Przykro mnie, ale mnie to nie obchodzi.
+ No wtedy chyba nie jesteśmy w stanie.
+ Tak poważnie.
+ To zależy od tego, jak bardzo to odbiega od profilu firmy.
+ Bo jeżeli faktycznie, wiesz, ktoś chce się uczyć Pythona, gdzie cała firma jest w Java.
+ To mam na myśli taki kres.
+ To będzie to faktycznie problem, no.
+ Możemy pomyśleć o, wiesz, o jakiejś, nie wiem, pet projekcie, mikroservisie, czymśkolwiek, co będzie miało tę technologię.
+ Ale z punktu widzenia firmy, to jest bardzo duże ryzyko.
+ Bo robiąc cokolwiek, to musisz to potem utrzymać, zarządzać, monitorować i tak dalej.
+ Ktoś to musi robić.
+ Tamten gość sobie powie, że w sumie fajnie mam ten skill spotkania, to idę teraz do Python.
+ Do firmy, którą lubię pamiętać.
+ I zostajesz trochę z tym softem w nosniku, tak nieładnie powiedzmy.
+ Ale z drugiej strony, jak komuś powiesz, wiesz co, no sorry, no nie.
+ To też trochę zabijesz wtedy w tej osobie jakikolwiek zapał, powiedzmy.
+ No ale zawsze możesz powiedzieć, no nie, ale zróbmy może to, to, to i to. Może to by było dla ciebie ciekawe, nie?
+ No właśnie.
+ Dlaczego chcesz tego Pythona, nie?
+ Jakiś półśrodek.
+ Dlaczego chcesz Pythona? Bo chcę rozwiązywać takie, takie problemy.
+ Bo on jest dobrze płatny, no.
+ No to może chcesz coś innego.
+ To trudno.
+ Pieniądze to nie wszystko.
+ Nie, oczywiście. Trzeba zawsze szukać jakiegoś kompromisu.
+ Nigdy nie będzie tak, że wszyscy będziemy zadowoleni w stu procentach.
+ Że biznes będzie, będzie super, my będziemy super i każdy będzie szedł w swoją stronę.
+ Ale tam gdzieś tam się spotkamy kiedyś tam na końcu.
+ No bo, no bo, no bo nie.
+ Zawsze jednak biznes dyktuje to, to, to czego potrzebujemy, a my jako ten inżynieria musimy te problemy rozwiązywać.
+ A my musimy je rozwiązywać w taki sposób, że były to, były to akceptowalne dla tego biznesu.
+ Więc no zawsze możemy szukać jakiegoś kompromisu.
+ Chcesz Pythona, ok, bo, bo co? Bo ci się podoba składnia?
+ No to jest trochę mały powód, no do, do, do wprowadzenia nowego stosku technologicznego do, do, do firmy.
+ Może dlatego, że ci się podoba, nie wiem, społeczność.
+ No wtedy, wtedy to naprawdę ciężko jest, jest, jest, jest na to znaleźć jedną, jedną regułę.
+ Niestety czasami będzie tak, że ktoś powie, no ale mnie na tym naprawdę zależy.
+ I nie będziemy mogli nic zrobić.
+ No bo, wiesz, nigdy nie jest tak, że na, na każdy problem rozwiązaniem jest w naszych rękach.
+ Ktoś powie, no słuchaj, w takich sytuacji ja odchodzę.
+ No mam ofertę, żebym miał mniej halsu, ale lepszą technologię.
+ Wiesz, ja nie, ja nie będę ukrywać. Mieliśmy sytuację, mieliśmy osoby, które na przykład od nas odeszły.
+ No bo w danym momencie my w ogóle nie chcieliśmy iść w ten profil, w tym kierunku mnie i to, to się będzie zdarzać.
+ No to trzeba, to nie jest tak, że tutaj, to jest wiesz, bardziej taki tip dla innych menadżerów, nie?
+ Żeby, że to nie jest tak, że zawsze to jest możliwe, że, nie wiem, będzie nagniecie wszystkie zasady tylko po to,
+ żeby ta jedna osoba, nie wiem, rozwijała się w golangu pomimo, że nie macie nic i nigdy nie użyjecie tego golanga.
+ Tylko po to, żeby, żeby jednak zadowolić tą konkretną osobę, nie?
+ Że tu raczej trzeba jednak patrzeć na to trochę taki przez pryzmat biznesowy, jaką to będzie miało wartość.
+ Tak, niestety, niestety.
+ No niestety, no taka jest rzeczywistość, że trzeba jednak patrzeć po prostu na ten pryzmat trochę biznesowy,
+ czy to rzeczywiście będzie, będzie wartościowe w jakiś sposób, jak to możemy wykorzystać, czy możemy to wykorzystać.
+ Jeżeli odhaczymy sobie ileś punktów, które mówią, nie będziemy tego mogli wykorzystać, nie będzie miał to wartości,
+ nie, nic nam to nie da, no to, to, to wchodzimy właśnie w ten tryb, OK, to co możemy innego zaoferować?
+ Co jest fajne? Gdzie jest kompromis?
+ Jeszcze może być taka sytuacja, jak ktoś przyjdzie z gotowym pomysłem, nie?
+ Słuchajcie, bo ja widzę u nas w firmie przestrzeń na to, na to i na to i to moglibyśmy zrobić w takiej i w takiej technologii
+ i ja jestem gotów w tej technologii się nauczyć, nie?
+ I wtedy musimy od trochę innego, od innej strony na to popatrzeć, nie?
+ Czy biznesowo to się spina i faktycznie ten gość ma super pomysł i pomóżmy go zrealizować
+ i może nawet zatrudnimy kogoś jeszcze z tej technologii, żeby pracowali gdzieś tam ramię w ramię i się rozwijali, nie?
+ Bo taki case też może być, nie?
+ No nawet taki case niedawno mieliśmy w firmie, że uznaliśmy, że ej, w sumie fajnie byłoby wprowadzić GraphQL
+ jako pośrednią wersję API i teraz szukamy do tego ludzi.
+ Więc to się zdarza, ale to musi mieć pokrycie biznesowe.
+ Tak, tak, tak.
+ I wiesz, ktoś przychodzi z POC i mówi, zrobiłem nie wiem w wolnej chwili czy tam przez weekend
+ i jeżeli to faktycznie ma sens, no to wiesz, blokowanie to jest głupota.
+ To działamy, nie?
+ Tak, tak.
+ No właśnie, bo to jest też trochę odpowiedź dla tych developerów, którzy przyjdą i powiedzą,
+ że chcieliby się rozwijać w technologii, której my nie robimy, nie?
+ No to dajcie powód, nie? Dajcie pomysł, gdzie to wykorzystamy, nie?
+ Gdyby tego nie było, gdyby takie rzeczy się nie działy, to wszystkie firmy dalej miałyby
+ C i nie wiem, fortana.
+ Dokładnie, tak, tak, tak.
+ Zawsze ktoś musi wprowadzić te nowe rzeczy, potem ktoś jeszcze musi to kupić.
+ Wiesz, no o i to jest dobre stwierdzenie, nie?
+ To jest coś, co ja bym po prostu tutaj zapisał na kartce, dał lajki, dał suby specjalnie Tomkowi,
+ bo to, że to trzeba kupić, nie?
+ To albo bardziej troszkę też sprzedać, nie?
+ Pokazać po prostu tą konkretną wartość, to moim zdaniem jest taki kwindesencja, nie?
+ Bo tu nie chodzi o to, że jeżeli, nie wiem, otworzysz sobie cały start technologiczny twojej firmy
+ i nie znajdziesz tam tego kloska, który cię najbardziej interesuje,
+ to że to znaczy, że ten klocek nigdy się tam nie pojawi, nie?
+ Ten klocek się może tam pojawić, tylko ktoś musi tak, aby go tam wprowadzić
+ i ktoś musi to dobrze sprzedać, nie?
+ Jeżeli to ma naprawdę sens, nie?
+ Bo start technologiczny nie jest zamrożony w większości firmy.
+ On jest, powiedziałbym więcej, on jest żywy akurat, nie?
+ Że to co chwila się coś nowego pojawia, nie? My w TSH jeszcze parę miesięcy,
+ parę lat temu tak naprawdę w życiu byśmy nie powiedzieli, że będziemy robić Java,
+ teraz robimy Java, nie?
+ Ileś tam lat temu nie byliśmy serverlessowi,
+ teraz robimy serverlessy na prawo i lewo, nie?
+ I to wszystko po prostu jest ruchome non stop praktycznie, nie?
+ Trzeba się dostosowywać po prostu do trendów, do technologii i tak dalej, nie?
+ Tak, tak, bo to jest bardzo ważne też przy zatrudnianiu.
+ Tak, tak.
+ Nie wiem, kiedyś zadzwonili do mnie i mówili, mamy Java 8
+ i my Pana doszkolimy, my Pana dopłacimy, tylko że Pan przyszedł.
+ I no, ale będzie to podbijać? Nie.
+ Więc tak naprawdę to nie jest interesująca oferta dla kogoś,
+ kto chce się rozwijać jako programnista.
+ Tak.
+ Jeżeli soft ma 10 lat.
+ Więc też musimy na to patrzeć i też biznesowo,
+ bo jeżeli będziemy mieli swój stos i swoją technologię zamrożoną,
+ czy właściwie nawet bardzo wolno rozwijającą się,
+ to prędzej czy później deweloperzy albo odejdą do innych firm,
+ albo będzie trzeba ich przepłacać.
+ Tak, i to uderzy w firmę prędzej czy później.
+ Ja pamiętam ostatnie lata życia Flasha.
+ To był piękny okres.
+ To był okres, kiedy deweloperzy Flasha, czyli ActionScript,
+ byli najlepiej opłacalnymi dywami.
+ Opłacalnymi dywami, tak.
+ Bo za każdym razem okazało się, że mamy soft,
+ wtedy chyba też był Flash i Flex.
+ I to było to samo, ten sam język.
+ Mega dużo rzeczy we Flexie,
+ które trzeba utrzymać tak do samego końca.
+ Nikt tego już nie chciał robić.
+ Więc tak naprawdę na konkretny kontrakt,
+ deweloper, ActionScript.
+ OK, dziękuję.
+ I tam były wtedy stawki, jakie są dzisiaj, nie?
+ Tak, tam były stawki takie, jakie są dzisiaj,
+ za jakiegoś data inżyniera, coś w tym stylu.
+ 4, 5, 6 miesięcy kontrakt, żebyś utrzymał to
+ i jeszcze może skonsultował z teamem,
+ który to aktualnie przepisuje, nie?
+ Tak, to już za chwilkę potrzymał, dokładnie.
+ No i kupujesz mieszkanie.
+ Tak to działa.
+ Ale takie rzeczy niestety nadal się dzieją,
+ bo nadal są firmy, które mówią,
+ nie, wiecie co, mamy to, co mamy, to jakoś tam działa.
+ No, dokładamy do tego wora faktycznie,
+ ten wór już pęka, ale póki co jeszcze nie pęka,
+ to może jeszcze za dwa lata nie pęknie.
+ I potem... Może to kalkulują jakoś, wiesz,
+ na zasadzie takie, robią sobie jakieś analizy,
+ ile będzie kosztowała modernizacja tego wszystkiego
+ i mają jakiś budżet, jak długo możemy to utrzymać?
+ Nie wiem, może. Ja, wiesz, mam doświadczenie
+ bardziej zmniejszych firm, gdzie wiem,
+ że takich rzeczy się nie po prostu nie robi
+ i po prostu wiesz, że lecimy biznes full steam ahead,
+ a potem się okazuje, że technologia blokuje biznes
+ do tego stopnia, że biznes właściwie musi stanąć,
+ nie ma możliwości, wiesz, sensownego systemat,
+ nie ma możliwości sensownego delivery,
+ bo wszyscy po prostu, wiesz, nie chcą nawet w tym kodzie siedzieć.
+ No tak, tak.
+ Dokładnie tak jest, nie?
+ No teraz, wiesz...
+ Złote czasy maintenanceu.
+ [śmiech]
+ Tak, najbardziej opłacalnym dealem w tej branży
+ to jest maintenance, technologii, które...
+ W szczególności technologii, które za chwilę umrą
+ albo są bardzo niszowe.
+ Ja czytałem jakiś artykuł, to było lata temu,
+ z '95 albo '94 roku, właśnie o tym, jak zachować pracę
+ i to nie były żarty, to był artykuł,
+ jak zapewnić sobie zatrudnienie jako programnista.
+ I tam w ogóle były prace typu "miej zeszyt"
+ i sobie w tym zeszycie tłumacz swoje rzeczy,
+ nazywać zmienne ABC itd.
+ I potem "miej swój zeszyt", taki swój kapownik,
+ gdzie będziesz miał napisane, że zmienna A oznacza to,
+ zmienna B tamto.
+ Używaj w ogóle jakichś numerów z kosmosu, wszystko.
+ Tak, żeby to rozszyfrować.
+ Ale tak, ale to brzmi jak ten.
+ To brzmi jak typowy kod napisany w C+ int A int B.
+ Tak, tak, tak, tak.
+ Żebyś tylko ty wiedział, żeby był niezastąpiony.
+ I potem, wiesz, potem właśnie przychodzi taki ziomek, nie?
+ Sześć dych na karku.
+ Mówię, no ja to napisałem 15 lat temu, tak jest.
+ O co tu chodzi?
+ Czekaj, czekaj, bo mam w domu ten notes, to ci powiem ci jutro.
+ [śmiech]
+ I widzisz, i teraz magiczne pytanie, nie?
+ Mamy, możemy się szybko rozwijać, możemy robić ten maintenance.
+ To po co właściwie mamy się rozwijać?
+ Czy to ma sens?
+ To zależy od osoby, tak naprawdę.
+ Bo znam deweloperów, którzy mówią "nie, mi już wystarczy".
+ Ja zarabiam tyle, ile zarabiam, jest ok.
+ A motywacja tak naprawdę jest każdego inna.
+ Ktoś chce być po prostu bardzo mądry.
+ Chce znać matę technologii, żeby został trochę dla siebie.
+ Ktoś mówi "okej, ja chcę się przyczynić do rozwoju naszej firmy".
+ Chce być po prostu bardziej przydatny.
+ Ktoś mówi "okej, ja chcę mieć więcej hajsu".
+ Chce znać, nie wiem, AWS, GPC, to wszystko.
+ Żeby móc krzyknąć sobie 40 koła na rękę.
+ Więc to, czy chcemy się rozwijać, to jest kwestia indywidualna.
+ I moim zadaniem jako menadżera jest pomóc tej osobie
+ nawet nie żeby się rozwijała tak do końca tylko w interesie firmy,
+ tylko żeby się rozwijała tak, jak ona chce.
+ Żeby też była szczęśliwa.
+ Bo to jest coś, co jest bardzo często pomijane,
+ że osoby szczęśliwe w pracy są bardziej wydajne.
+ Ja nawet miałem jakiś problem z tym problemem, że jeden z menadżerów mówił,
+ że nie, tamto, że ty jesteś smutny, to wiesz, co z tego.
+ Masz tikety, to rób.
+ Więc to jest według mnie też kluczowe.
+ Czyli takie znajdowanie, praca, rozwój,
+ że za tym musi być jakaś satysfakcja.
+ Musi być, koniecznie.
+ Jeżeli nie ma tej satysfakcji, to w sumie...
+ To musi być duża kasa.
+ No myślę, że nawet to, w którymś momencie, może się złamać.
+ Właśnie nawet to, wiesz.
+ Dostałeś podwyżkę, okej, 2-3 miesiące, wow, super, nie?
+ I koło.
+ A potem, no to już jest, no okej, no dostaję ile dostaję,
+ ale jakby to nie blokuje tego smrodu,
+ który mam z tego, wiesz, tego legacy, z tego spaghetti,
+ z tego syfu, który tam leży w tym repo.
+ Tak naprawdę wychodzi na to, że, wiecie, żeby ten rozwój miał sens,
+ no to on naprawdę za nim musi coś iść, związanego, coś więcej.
+ Coś, co tak naprawdę sprawi, że, nie wiem, będzie lepiej dla nas,
+ będziemy bardziej zadowoleni z naszej pracy,
+ a nie takie, wiecie, narzucone, że masz się rozwijać,
+ bo ja tak powiedziałem, nie?
+ To musi wychodzić od tej osoby, która właśnie chce albo nie chce się rozwijać.
+ I wiesz, dla mnie na przykład, jeżeli ktoś się nie chce rozwijać,
+ to jasne, to jest okej.
+ Moim zadaniem jako menadżera będzie pokazanie, okej,
+ że rozwijanie się też może być wyraźnie czego fajne.
+ Jak będziesz kiedyś gotowy na to, że będziesz chciał,
+ to tutaj są takie różne opcje, możemy sobie o tym pogadać, nie?
+ - Ale to musisz chcieć. - Ale to musisz chcieć, nie?
+ Jeżeli nie chcesz, spoko, to okej.
+ Wiesz, to jest bardzo nieładno, co powiem,
+ ale zawsze są zadania dla ludzi, którzy są potem mniej ambitni.
+ I to też ktoś musi robić, bo jak będziesz, wiesz,
+ rzucał seniorów na zmianę kopii,
+ to oni w końcu ci powiedzą, wiesz co, sam sobie zmieniaj kopii.
+ I żeby było śmieszniej, to ja się zgadzam,
+ że to dużo czasu, wiesz, to zajęło, żeby to zrozumieć,
+ ale naprawdę, nie? Nie trzeba każdego pchać,
+ że wszyscy muszą być, wiesz, od linijki rozwinięci na takim samym poziomie.
+ Nie każdy musi być super seniorem.
+ Są projekty, które naprawdę są dla osób mega ambitnych,
+ wymagają, wiesz, nauczenia się nowej technologii co tydzień, co dwa,
+ bo tak to wygląda, nie?
+ Jakiś, wiesz, coś mega innowacyjnego,
+ co podąża mocno za wszystkimi trendami.
+ I są projekty, gdzie to jest...
+ Zatrzymało się tam, nie wiem, na 3 lat temu,
+ jak trzeba coś podbić, to podbijamy...
+ Nawet nie chodzi o to, ale nawet jak robisz nowe rzeczy,
+ nie każdy landing page musi stać na serwer lesowym,
+ nie wiem, nextie, jumpstaku, czymkolwiek.
+ Ale dokładnie, nie? I wiesz, mówię,
+ są projekty, które będą po prostu stać na czymś,
+ to, wiesz, jest stałe i nie będziemy musieli nikogo zmuszać,
+ żeby, nie wiem, nauczył się najnowszej wersji nexta, nie?
+ - Tak, i działa. - Bo tam zaorali wszystko.
+ - Tak, i działa. - Działa, działa, przynosi, wartość przynosi.
+ - Tak, tak. - Jeżeli masz tego WordPressa,
+ to nie będzie na tym WordPressie trudno.
+ - Zarabia hajs, zarabia okej, nie?
+ Z drugiej strony, wiesz, są super zajawkowicze,
+ którzy powiedzą, no dobra, to zrobmy to na supabejzie, nie?
+ Bo postawmy to na, nie wiem,
+ na jakimś seksi nowym frameworku, który wyszedł.
+ I w ogóle zrobmy to wszystko potem,
+ nie stawiajmy tego na node'zie, tylko odpalajmy to na banie, nie?
+ Bo będzie spoko, nie?
+ Bo będzie 50 razy szybsze. Ten landing page wtedy to będzie...
+ - Takie to. - Takie to.
+ - Dwa buildy w roku to naprawdę przejdą szybciej.
+ - No ale tutaj... - To API zwracające jeden item,
+ to będzie 5 milisekund normalnie.
+ Tylko musi być na SSD, bo to jest lokalne.
+ Ale tutaj uderzyłeś w taki, troszkę bym powiedział,
+ ważki temat, bo z jednej strony tak, będą tacy zajawkowicze,
+ z drugiej, czy to się faktycznie musi dziać,
+ faktycznie musisz zawsze dostosować technologię do wyzwania.
+ Bo to jest właściwie tak, że to biznes ci dyktuje,
+ jakiego techu będziesz potrzebował.
+ Możesz sobie robić landingi na naprawdę mega wygrzanej technologii.
+ Możesz tam stawać właśnie, wiesz, Kubernetesa,
+ możesz sobie, wiesz, robić dystrybucje ruchu super świetnie,
+ tylko po co? Landing może być statyczny.
+ - Ja się zatrzymałem na tym, że landing jest statyczny.
+ Najbardziej skomplikowaną rzeczą, jaką mam, to jest chyba landing oparty na...
+ i teraz wszyscy front-endowcy mnie zniszczą, mam landing,
+ który bazuje na Gatsbim, wrzucam go sobie na Netlify'a.
+ - A za czym mają cię zniszczyć? - I działa.
+ - Spoko rozwiązanie. - Gatsby już nie jest popularne.
+ - Dlatego mówię, że nie jest popularne, ale... - Nie jest popularne, ale działa.
+ - Ale działa, jest szybkie. - Ja się zatrzymałem Gatsbiego
+ i jest mi głupio po prostu. - Czyli wszyscy mamy Gatsbiego.
+ - Wszyscy mamy Gatsbiego, wszyscy się wtedy szajs wpakowaliśmy,
+ a byłem w ogóle early adapter'em Gatsbiego i teraz jest mi głupio.
+ - Głupio, nie głupio. Działa, działa. Ostatecznie to jest static HTML.
+ - Nie działa, właśnie u mnie nie działa. - OK.
+ - To jest jakaś stara wersja i on potrzebuje jakiegoś Pythona 2 na macu,
+ to nie chce działać, nie chce się dokeryzować, bawić się z tym,
+ więc uznałem, że dobra, w sumie i tak, na mój osłonęg nie wchodzi.
+ - Czyli rozwiązałeś problem w inny sposób. - To jest właśnie...
+ - Problem to nie problem. - Jeżeli nie wiecie jak rozwiązać problem,
+ to wystarczy zaorać. - Co zaorać? - Nie, to nie ruszać, nie?
+ To się zbudowało tam w 2022 roku i się trzyma. - Działa?
+ - Działa, działa. - Trzeba zamiast niego szajmu.
+ - Trzeba, ale nie trzeba. - Ale nie trzeba tak bardzo.
+ - Wokół tego budujecie taką kopułę, nie? Nie tykać, nalepka.
+ - Nie, do tego trzeba zbudować sobie potem jakoś ideologię.
+ Ja mam brutalizm na stronie. Ona tak wygląda,
+ bo to jest właśnie odniesienie do modernistów, do postmodernistów.
+ - To jest dobre. Ta technologia będzie odzierciedlać aktualny status.
+ - Ty nie rozumiesz. - Dlatego tu będzie PHP.
+ - Dobra, myślę, że wchodzimy grubo.
+ Natomiast wydaje mi się, że dzisiaj już dużo fajnych rzeczy powiedzieliśmy.
+ Jest natomiast jedno pytanie, które jest totalnie odcięte od naszego rozwoju,
+ aczkolwiek, jeżeli jesteśmy w stanie je połączyć, to będzie super.
+ Ten podcast nazywa się Tabu vs. Spację. - Tak?
+ - No nie? Zaskoczenie, nie? Ja ostatnio powiedziałem,
+ że ten podcast nazywa się tak jak się nazywa, to wszyscy się zaskoczyli.
+ - Tak, tak.
+ - Ten podcast naprawdę nazywa się Tabu vs. Spację i to ma bardzo konkretny powód.
+ Dzielimy się albo na tych, co używają Tabu, albo na tych, co używają Spację.
+ Okazuje się, że też są niektórzy, którzy myślą, że używają Tabu,
+ a używają tak naprawdę Spacji. Gdzie w tym jesteś?
+ - W G, że głównie Spacie. I w Confluencie, bo teraz tam pracuję.
+ - W sumie racja. - I co? Tu zotkało?
+ - Ja się spodziewałem jakichś wymysłów na tym, że mam takie i takie idee,
+ tutaj skonfigurowane, tutaj klikam tab, ale pod spodem Spacja.
+ - Tak jest, mam tylko pod język. W TypeScriptie mam chyba dwie Spacje na tab,
+ w Pythonie mam cztery Spacje na tab. No jest spoko i to się jakoś tam kręci.
+ - Ja się zgadzam, ale co mi... - Jak się tylko konfig ustala tak naprawdę,
+ żeby było per projekt. - Widzisz, menedżerowie,
+ gila, jakieś spreadsheety, wszystko. - Właśnie, z kim zapytasz? Excel?
+ I co tu zamenażysz bez Excela? - Wiesz co, to mam to nad kursorkiem, nie?
+ Ja mam małe Excely, a my tylko, wiesz, pisana moja wypłata i wydatki.
+ - O, to duże Excel, chodzi o mną wydać. (śmiech)
+ - Tylko, wiesz, tylko minusa nie widzicie.
+ - Dwa minusy dają plus, pamiętaj. - No dobrze, to jak będę miał dwa wydatki,
+ to mnie nie zwrócicie, dobrze rozumiem? - Nie, to znaczy, że jeżeli w dwóch
+ następujących po sobie miesiącach jest minus, to znaczy, że jest za plus.
+ - Tak powinno wejść. - Wiesz co, ja myślę,
+ że już nie jeden księgowy za to siedzi. (śmiech)
+ - Może zaraz będzie posada, wiesz, na Narodowym Banku Polskim.
+ - To ja pójdę, tak? - Na kuliaszczą, proszę. (śmiech)
+ - Dobra, panowie, myślę, że tym akcentem możemy powoli kończyć.
+ Tomek, wielkie dzięki za te wszystkie wywody na temat rozwoju.
+ - Wywody, no cóż. - No dobra, miło. - Przemyślenia.
+ - Podzielenie się wiedzy. - Podzielenie się wiedzą, dokładnie.
+ Andrzej tutaj mistrz kompromisu. - Skrócie wywody. (śmiech)
+ - Nie, jak najbardziej, wiesz, ja się czuję, że jest to fajna wartościowa wiedza
+ nie tylko dla menedżerów, ale też właśnie dla deweloperów,
+ dla osób po prostu pracujących, żeby widzieć, jakie są możliwości.
+ Coś, co myślę, że niewiele się o tym mówi jednak. - Niewiele się o tym mówi
+ i niewiele się tego tak naprawdę robi, więc myślę, że im więcej ludzie wiedzą,
+ czego wymagać od swoich przełożonych, tym lepiej.
+ - Właśnie ja mam nadzieję, że to będzie też dla wielu osób trochę taki punkt,
+ żeby właśnie pójść do swoich przełożonych i pokazać "Ej, bo tutaj mówi coś takiego".
+ - Tak się gadali, może to jednak jest wartościowe i próbować to wykorzystać,
+ może nawet wdrożyć do firmy jako jakiś taki standard, coś w tym stylu.
+ - Fajne na cele rozwojowe. (śmiech)
+ - Dajmy komuś na cele rozwojowe, żeby to jako ownership miał. (śmiech)
+ - Konieczne, konieczne.
+ - Tym akcentem myślę, że w takim razie możemy kończyć.
+ Jeszcze raz dzięki wielkie i co? Do usłyszenia. - Dziękuję.
+ - Cześć. - Cześć.

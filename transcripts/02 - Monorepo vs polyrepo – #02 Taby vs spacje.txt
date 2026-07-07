@@ -1,0 +1,213 @@
+ Witam Cię w podcaście "Tabby vs. Spacie".
+ Miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim.
+ Dzielimy się wiedzą i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef dział Frontend w The Software House.
+ Dobre. Andrzej, ostatni projekt, który stworzyłeś.
+ Jakiego rodzaju miał repo?
+ Polirepo.
+ Polirepo.
+ I właśnie o tym chciałbym dzisiaj pogadać.
+ Polirepo kontra monorepo.
+ Jak te różne sposoby strukturyzowania repozytoriów,
+ te różne sposoby tworzenia projektów wpływają na sam sposób
+ dewelopowania, na możliwości, które nam dają.
+ No i również na problemy i zalety, które tak naprawdę ze sobą przynoszą.
+ OK, Adamie. A takie pierwsze pytanie.
+ Jak miałbyś powiedzieć, czym się różni monorepo od polirepo?
+ No to myślę, że takim najprostszym sposobem opisu.
+ Można sobie powiedzieć, że w przypadku polirepo mamy jedno repozytorium
+ per jakiś wycinek.
+ Na przykład osobne repo dla API, osobne repo dla Frontend dla SPA,
+ osobne repo dla testów automatycznych i w ogóle osobne repo
+ per każdy taki, nazwijmy to, większy moduł w aplikacji,
+ który posiadamy.
+ W przypadku monorepo, próbujemy to wszystko scalić.
+ Spróbujemy to wszystko mieć w jednym repozytorium tak,
+ żeby mieć to odseparowane co najwyżej jakimiś osobnymi katalogami.
+ Tak, żeby po prostu móc za jednym razem tak naprawdę zaciągnąć wszystko,
+ co do tej pory stworzyliśmy.
+ Właśnie, powiedziałaś, że musimy zaciągnąć wszystko,
+ co do tej pory stworzyliśmy.
+ Czy to brzmi fajnie, czy nie do końca?
+ Bo ja tu już od razu mam w głowie gigabajty danych, które będą lecieć.
+ Tak, dokładnie, ja też mam w głowie gigabajty danych
+ i to jest mocno zależne od projektu, w którym jesteśmy.
+ Bo wyobraź sobie, że jesteś małym zespołem, jesteś małą firmą, nie wiem,
+ 4, 5, 6 osób i budujesz aplikację, która jednak jest duża.
+ Nie masz możliwości wyskalowania się na kilka zespołów,
+ nie masz możliwości wyskalowania się na ogromne teamy.
+ A potrzebujesz jednocześnie dewelopować front-end,
+ jednocześnie dewelopować back-end, chcesz mieć wysoką jakość kodu,
+ utrzymywać testy automatyczne.
+ No i okazuje się, że wchodzicie w pewne aspekty niezwiązane,
+ nie wiem, stricte z budowaniem API, czy tylko na przykład jakąś analitykę,
+ przetwarzanie danych, jakieś big data.
+ To powoduje, że gdybym miał tak naprawdę przeskakiwać
+ do każdego repoz osobno i komitować kod,
+ przechodzić osobny proces pull-requestów w tym konkretnym repozytorium,
+ no to powstaje taki ogromny narzut czasowy.
+ I taki mały zespół prawdopodobnie będzie miał problem,
+ żeby przeskakiwać pomiędzy tymi różnymi PR-kami.
+ Dla odmiany, jeżeli weźmiemy pod uwagę duży team,
+ to gdybyśmy to wszystko upchali do tak naprawdę jednego repozytorium,
+ zatracimy pewne informacje, nie?
+ Bo okaże się, że w tym samym momencie, nie wiem,
+ 5-6 osób komituje na tej samej części kodu.
+ To będzie powodować, że naturalnie będziemy mieli konflikty.
+ Te konflikty będzie trzeba rozwiązywać.
+ To dla odmiany powoduje i często to widziałem w wielu projektach.
+ Nazwijmy to pewne polityczne aspekty developmentu,
+ czyli co zrobić, żebyśmy zmerżowali się przed nimi.
+ - No, dokładnie.
+ No, to jest taka rzecz, która od razu, jak już usłyszałem,
+ te wielokomitów, to hmm.
+ - Natomiast oba te problemy, właśnie nazwijmy to skali zarządzania,
+ no, tak jak mówię, są bardzo mocno zależne od tego,
+ w jakim projekcie będziemy pracować, nie?
+ Bo, tak jak mówię, monorepo bardzo fajnie sprawdza się
+ w przypadku mniejszych teamów.
+ Teamów, które bardzo często są prawdopodobnie bardziej full-stackowe.
+ - O, właśnie, to było moje pytanie.
+ - Dokładnie, nie?
+ Bardziej full-stackowe, bardziej podchodzą w taki kierunek,
+ powiedziałbym, pełna kultura, devo-wzbiorę,
+ w pełną odpowiedzialność za to, co tworzę, za cały proces od A do Z.
+ Bo to pozwala tym zespołom pracować wydajnie.
+ Co by nie mówić, nie?
+ Wydajność w monorepo w wielu przypadkach będzie lepsza.
+ - OK, a jakie ryzyka może to nieść, powiedzmy, no, mamy ten mały zespół,
+ albo powiedzmy, mamy zespół średniej wielkości.
+ I nie każdy jest tym full-stackiem, nie każdy jest zaznajomiony z technologią kolegi, tak?
+ Z przytom z backendu przez frontu.
+ Jak to wtedy wygląda, jeśli chodzi na przykład o zarządzanie bibliotekami,
+ z których korzystamy, czy właśnie różne pulli-questy do różnych części aplikacji.
+ Jak to się ma dla takiego właśnie mniej doświadczonego dewelopera?
+ - I to też jest ciekawym aspektem, bo zauważ, no, pewnie byłeś kiedyś w projekcie,
+ który miał, nie wiem, 5, 6 repozytorów.
+ Jak często aktualizowaliście w nich paczki?
+ - No tak.
+ - Dokładnie, ja też pamiętam moje projekty.
+ Pamiętam, że te repozytoria, w których bywaliśmy często, miały wszystko praktycznie up-to-date,
+ nie wiem, bo potrzebowaliśmy to aktualizować.
+ Natomiast te repozytoria, w których bywaliśmy rzadko,
+ które po prostu działały, okazywało się, że po pewnym czasie były tak bardzo w plecy z wersjami,
+ że na podbicie paczek potrzebowaliśmy dwóch, trzech dni.
+ Bo testy, bo sprawdzenia, czy to wszystko działa, a w takich, nie wiem,
+ najbardziej skrajnych sytuacjach to wręcz przepisanie całego kodu,
+ bo okazuje się, że to, co już używamy jest tak stare, że totalnie się z tym nie da nic zrobić.
+ I to jest problem polirepo.
+ To jest problem tak naprawdę posiadania wielu repozytoriów i w przypadku takiego,
+ wbrew temu, co się może wydawać, w przypadku takiego początkującego dewelopera,
+ który może nie zna wszystkich tych technologii, które są w tym monorepo,
+ prawdopodobnie monorepo będzie bardziej przyjazne, bo monorepo narzuca pewne konwencje.
+ Powoduje, że staramy się jednak utrzymywać te same wersje paczek w obrębie całego repozytorium.
+ Mamy te same reguły programowania, nie?
+ Na przykład możemy, w naszym przypadku najczęściej jest to, nie wiem,
+ jakaś aplikacja front-endowa, jakieś testy end-to-end i do tego dochodzą jeszcze back-endy.
+ My, akurat, jesteśmy najczęściej w tej, mamy tą zaletę, że budujemy to w obrębie jednej technologii,
+ w sensie mamy się jednego języka, nie?
+ Tak.
+ Natomiast nic nie stoi na przeszkodzie, żeby to mieszać, nic nie stoi na przeszkodzie,
+ żeby tutaj wprowadzić, nie wiem, na back-endie PHP-a, na front-endzie JS-a,
+ a testy automatyczne pisać w Selenium, w Java.
+ Jak najbardziej jest to, wszystko jest tak naprawdę możliwe.
+ Plus jest tego taki, że możemy sobie, jeżeli mamy, tak jak w naszym przypadku,
+ wspólnioną, powiedzmy, technologię, możemy mieć ustalone te same reguły programowania
+ na każdej z tych warstw, nie?
+ Możemy to wspólnić, że na przykład ESLint, czyli nasz linter, sprawdzanie takie semantyczne kodu,
+ jest po prostu taki sam, że reguły nawet formatowania są dokładnie takie same.
+ To daje monorepo.
+ Monorepo może się okazać, że w jednym piszemy camel case'em, w innym zmienne powinny być snake case'em,
+ a jeszcze gdzieś indziej to w ogóle zmienne powinny być jakoś nazywane...
+ W ogóle nie ma zmiennych.
+ O, w ogóle nie ma zmiennych, dokładnie.
+ Zakaz.
+ Dobra, no, wiesz, co ja tu widzę, jeszcze ten chyba aspekt taki edukacyjny,
+ w momencie, gdy faktycznie pracujemy w tej jednej technologii, a nawet wielu,
+ że możemy zobaczyć, co się dzieje po tej drugiej stronie, tak naprawdę, to też może być faktycznie dobra rzecz.
+ Ale okej, zrobiliśmy ten kod, coś już napisaliśmy, no i przydałoby się to zbudować, zdeployować.
+ No i co teraz?
+ Wiedziałem, że o to uderzysz i tak od razu rzucę takim wiedzą, którą raczej jest dość popularna,
+ ale domyślam się, że wielu może o tym nie wiedzieć.
+ Nie bez powodu firmy takie jak Google, Facebook, Uber mają kompletnie osobny team,
+ który zajmuje się ich CI/CD.
+ I to są firmy, które są największymi zwolennikami monorepo.
+ To nie jest przypadek.
+ No chyba nie pracuje sześć osób, tak jak w naszym przykładowym projekcie.
+ Nie, nie ma tutaj nawet co dyskutować. Prostota stawiania CI/CD per repozytorium jest o wiele wyższa niż zrobienie tego samego na monorepo.
+ I to głównie wynika z tego, że narzędzia, które zazwyczaj stosujemy są kompletnie nieprzystosowane jeszcze do tego podejścia.
+ Wszystkie takie popularne, nazwijmy to CI/CD, GitHub Actions, GitLab CI, Bitbucket Pipelines, wydaje mi się, że nawet Circle CI,
+ które jest dość wysoko na liście, totalnie nie mają narzędzi, które wspierają taki development,
+ że na przykład w łatwy sposób potrafią wyłapać, że jeżeli zmiana była tylko w tym i w tym miejscu, to odpalamy tylko i takie CI.
+ Że jeżeli chcę mieć deploy tylko konkretnego serwisu, to w jakiś sposób to będą w stanie wyłapać.
+ Oczywiście są możliwości prefiksowania pewnych rzeczy, są możliwości zdefiniowania, że na przykład na taki i taki katalog, jeżeli była zmiana, to masz też odpalić takie i takie aspekty, takie i takie joby.
+ Jednak wiesz, to powoduje, że te pliki definiujące, te jamle zazwyczaj po prostu są ogromne.
+ I to, jak trudne jest zbudować dobry build, dobre CI/CD na Monorepo, pokazuje sam fakt, że są firmy, które reklamują się, że ich rozwiązanie jest szyte na miarę pod Monorepo.
+ W taki sposób kiedyś trafiłem na Semaphore CI, które właśnie ma, powiedzmy, taki UI do budowania CI opartych o Monorepo, natomiast one mają też wadę.
+ Okazuje się, że te rozwiązania na przykład są tylko na Github'a.
+ Ok, właśnie, bo to było też moje pytanie. No bo rozumiem, jak mamy wielki projekt, to opuszczenie tam Gitloga czy Gitblame'a, który leci po wszystkich plikach, no może być dość uciążliwe.
+ No właśnie to jest pytanie o narzędzia stricte pod Monorepo, nie? Czy właśnie ten Semaphore CI, czy...
+ Jest Semaphore CI, jest też takiego rozwiązania jak Garden.io, to są ciekawe narzędzia, które moim zdaniem wcześniej czy później będą bardzo popularne.
+ Jeżeli tak naprawdę ten trend się utrzyma i ten trend Monorepo, który w sumie wydaje mi się, że chyba jest rosnący z tego, co pamiętam, rzeczywiście będzie dalej wskazywać, że to będzie popularne.
+ Zresztą, no nie ukrywajmy, zarówno Facebook, zarówno Uber, jak i Google, nawet swoje narzędzia open source'ują.
+ Google bodajże ma Bejzela, nie wiem jak, nie pamiętam jak się nazywa rozwiązanie od Facebooka, natomiast wiem, że to też jest open source i wiem, że też jest możliwość, że możesz to sam postawić cały ten CI lokalnie, oczywiście musisz go hostować i tak dalej, i tak dalej, nie?
+ Natomiast jest on stworzony właśnie po to, żeby rozwiązywać pewne problemy tego świata.
+ Okej, i tu powiedziałaś właśnie ciekawą rzecz, musisz sobie to postawić lokalnie, hostować albo użyć jakichś rozwiązań, podejrzewam, że płatnych, jakie są różnice w kosztach, jeśli chodzi o Monorepo a Polirepo, czy to też ma jakiekolwiek odzwierciedlenie?
+ Znaczy, kiedyś podejrzewam, że to było wiele bardziej widoczne niż obecnie. Nasz CTO Marek kiedyś podżycił nam taki temat, dlaczego my jako TSH przeszliśmy na Bitbucket Pipelines.
+ I to jest dobry temat, nie, bo obecnie wszystkie CI mają ten sam model, płaci się technicznie za użytkowników i płaci się za minuty uruchomienia CI.
+ To są dwa główne mierniki. Natomiast kiedyś, i wiele osób tutaj może tego nie pamiętać, kiedyś płaciło się za ilość repozytorium i teraz wyobraźcie sobie, że jesteście takim software house'em, nie?
+ No to tych repozytoriów możecie mieć całkiem sporo.
+ Tak, my robimy repo na wszystko. Repo na bootcamp, repo na jakieś testy, repo na coś innego. I teraz większość tych repozytorów jest stworzona i po prostu będzie sobie leżała.
+ Nie potrzebujemy ich usuwać, nawet nie jest to dla nas wartościowe, żeby usuwać.
+ Tak, albo też historyczna repozytoria dla klientów, których obsługiwaliśmy.
+ Na przykład. I nagle okazuje się, że za każde z tych repozytorów musimy płacić. I to jest na przykład powód, dla którego w pewnym momencie dużo osób jednak rezygnowało z GitHuba i przechodziło na GitLab CI, bo tam tak naprawdę ten model pricingowy był kompletnie inny.
+ I tutaj to jest też powód, dla którego część firm prawdopodobnie kiedyś w przeszłości, bo teraz to już nie ma znaczenia, ale kiedyś w przeszłości mogła rzeczywiście pójść w monorepo, bo zamiast mieć wiele repozytoriów, to mogłeś mieć jedno.
+ Jedno, za które będziesz tylko płacił, niezależnie od rozmiaru, a całą tą nadwyżkę, ten zysk w suma sumagą inwestowałeś w zespół, który ci ogarnia CI.
+ Ok, dobra. I teraz mamy taką sytuację, bo to jest rzecz, którą też bym chciał poruszyć. W monorepo możemy sobie dzielić te nasze aplikacje tak naprawdę, czy serwisy, czy to co tam będzie, na katalogi i tak dalej.
+ Przy polirepo tak naprawdę będziemy mieć osobne repozytoria. Możemy sobie je wrzucić w jeden projekt na GitHubie, czy cokolwiek innego, więc możemy to też w jakiś tam sposób zorganizować.
+ Myślę, że chyba łatwiej też by się zarządzało uprawnieniami do tych repozytoriów niż do samych katalogów, ale nie wiem, tak mi się tylko wydaje.
+ Tak, to akurat jest prawda. Trzeba mówić prosto, jeżeli chcemy mieć bardzo granularną strukturę dostępów, to monorepo to nie jest rozwiązanie.
+ Ok, ok. To było moje kolejne pytanie, jeśli chodzi o te wszystkie kwestie bezpieczeństwa, dostępu do plików i zabezpieczenie się przed niepożądanymi gdzieś tam zdarzeniami, nawet nie celowymi, tylko jakiegoś dewelopera, który potrzebował coś zmienić i rozsypał inną zupełnie część aplikacji.
+ To jest bardzo taki, powiedziałbym, konkretny przypadek, konkretny case, kiedy o wiele lepszym rozwiązaniem tak naprawdę jest albo zrobienie kilku repozytoriów, które z każdej z nich jest monorepo i wydzielać to pewnymi domenami, pewnymi odpowiedzialnościami, bo zazwyczaj, wiesz, jak masz back-end, to w sumie fajniej, żeby ten team back-endowy widział, co się dzieje na front-endzie w obrębie tego samego projektu.
+ Co innego, jeżeli ten back-end jest bardzo odseparowany od tego frontu. Wtedy rzeczywiście może lepiej mieć rzeczywiście osobna repozytoria zamiast monorepo. Natomiast w wielu przypadkach to właśnie te permissiony są powodem, dla którego powinniśmy w pewnym stopniu separować od siebie repozytoria. To jest prawdopodobnie najlepszy wykładnik tutaj.
+ Ok. Dobre, ma to sens dla mnie. A powiedz mi teraz taką rzecz, jeśli jesteśmy przy monorepo, to jak zarządzać tymi wszystkimi katalogami? Jak to wszystko sobie ogarnąć? Czy do tego mamy jakieś narzędzia?
+ Dobra, więc tych sposobów jest kilka. I teraz, żeby było śmiesznie, nie wszystkie z nich tak osobiście z doświadczenia widzę, że są używane w sposób taki, nazwijmy to w pełni poprawny. Co rozumiemy przez poprawny, bo przykładowo jest takie narzędzie Learna.
+ Tak jest. I świetne narzędzie, naprawdę świetna lipka. Niestety bardzo często wiązana z tym, że to jest narzędzie do monorepo projektów, a nie monorepo bibliotek.
+ Fajnym miejscem, gdzie Learna na przykład się sprawdza jest, wydaje mi się, że nowy Angular jest właśnie na Learnie oparty. Wydaje mi się, że bardzo wiele bibliotek, bardzo wiele takich frameworków, open source'owych projektów, które my potem wykorzystujemy, devolupując, właśnie bazują na Learnie.
+ Wiesz, czemu bazują na Learnie? Bo Learna po prostu bardzo fajnie usprawnia możliwość publikowania paczek do MPMA. W pełni niezależnie, osobne wersjonowanie i tak dalej, i tak dalej. Wszystko to po prostu powoduje, nawet sposób, z jakim idea z jaką Learna była tworzona, to było właśnie zarządzanie bardziej pakietami niż zarządzanie takim strictem monorepo, monorepo.
+ Ok, dobra. No a co się może zdarzyć takiego, jak sobie wezmę taką Learnę, wrzucę sobie ją na back-end, gdzie mam dokery i tak dalej.
+ No właśnie, te dokery są tu problemem. Mieliśmy dwa projekty i to tak z ręką na sercu mogę mówić. Dwa projekty, gdzie Learna po prostu pokazała ogromny narzut i to był narzut rzędu 70-80% czasu,
+ czy to odpalania comment, czy jakieś tam transpilowania, jeżeli tak naprawdę mieliśmy tam np. TypeScripta, że wszystko zajmowało więcej.
+ Pomimo, że powinno zajmować krócej. Jeżeli bym to odpalił bez Learny, kompletnie bez Learny, to jak najbardziej miałoby to sens.
+ Przepraszam, nie bez Learny. Jeżeli bym to odpalił bez dokera, to wszystko miałoby sens. Natomiast odpaliliśmy to po prostu z dokerem, bo musieliśmy, bo to było najlepsze rozwiązanie.
+ Mieliśmy konkretne potrzeby. Mieliśmy paczki, które wymagają wgrania binarek, więc musimy być niezależnie od systemu operacyjnego. I właśnie wtedy, jeżeli zamierzacie konteneryzować swoją aplikację i tutaj najważniejszy punkt,
+ dewelopować na dokerze, czyli tak naprawdę wasze środowisko lokalne też jest na kontenerach, to prawdopodobnie Learna nie jest najlepszym rozwiązaniem. Prawdopodobnie o wiele lepszym w tym momencie będzie
+ albo MPM Workspaces, albo Yarn Workspaces, ewentualnie coś podobnego, ale bez tego dodatkowego narzędzia.
+ To podsumowując te nasze zmagania polirepo i monorepo, poznaliśmy trochę różnic w całej tej architekturze, repozytorium, problemy z jakimi możemy się spotkać.
+ I powiedz mi Adam teraz, jak miałbyś setupować swój kolejny projekt, to w którym kierunku byś poszedł?
+ Tak, teraz powinienem powiedzieć, co to zależy, nie? Oczywiście. Natomiast tak nie powiem. Po wielu przejściach z monorepo, z polirepo, mam już pewną wyrobioną opinię i osobiście, jeżeli mówimy o projekcie,
+ który naprawdę nie jest taką dwu, trzyosobową aplikacją do zrobienia po prostu na szybko, to szedłbym w polirepo. I szedłem w polirepo właśnie głównie ze względu na to, że późniejsze utrzymanie, pomimo że mogą być te problemy z paczkami i tak dalej i tak dalej, to po prostu będzie przyjemniejsze od tej strony CI/CD.
+ Nie będzie wymagana zewnętrzna pomoc, nie będziemy potrzebować dodatkowych bibliotek, będziemy mieli wszystko bardziej odseparowane. To też będzie powodować, że prawdopodobieństwo zrobienia takich twardych zależności, bo to jest jeden z tych powodów, dla których monorepo jest czasami ryzykowne, możemy zrobić po prostu bardzo łatwo zależności, które jeżeli dojdzie co do czego i będziemy chcieli którąś z tych aplikacji wydzielić, no to okaże się, że będzie to wymagało o wiele większego nakładu pracy niż się wydaje.
+ Dobra, a teraz popatrzmy na to trochę z innej strony, a jeżeli już podjęliśmy decyzję, że idziemy w monorepo, czy jesteśmy się w stanie z tego jakoś wycofać albo w drugą stronę? Czy jeżeli mamy polirepo, jesteśmy w stanie wdrożyć monorepo po czasie?
+ Wydaje mi się, że o wiele łatwiej jest wdrożyć monorepo z polirepo, bo technicznie tak jak powiedzieliśmy na samym początku, jest to, monorepo to jest nic innego jak polirepo, tylko bez osobnych repozytoriów. Każdy repo to osobny katalog, więc skopiuję sobie je, powrzucam, dodam jakiś plik organizujący, jakiś makefile może, jakiś package.json, jeżeli to jest aplikacja w pełni node'owa do zorganizowania komend.
+ Ok, czyli lepiej jest jednak zaczynać z polirepo.
+ Natomiast w drugim kierunku może być to właśnie o wiele bardziej brutalne, bo okaże się, że tu mamy pewne zależności, tutaj będziemy musieli jakieś paczki połączyć, tu będziemy musieli coś powydzielać do osobnych repozytoriów.
+ Inną rzecz, inną stronę, nie wiem czy nie potracimy gdzieś historii tego repozytorium, bo tutaj czy będziemy w stanie tego łatwo poprzenosić i tak dalej, to też jest kolejny aspekt.
+ No jak najbardziej, historia repo po prostu będzie trudna do wyłapania, dlatego mówię, pomimo że są projekty, gdzie jestem wielkim fanem monorepo, to osobiście jednak jestem większym fanem wydzielenia.
+ Głównie, głównym powodem jest to, że w tym momencie te narzędzia, które posiadamy, moim zdaniem są jeszcze niezbyt dojrzałe, bądź może doświadczenie takie ogólno-dewoloperskie, może community powiedzmy, jeszcze nie jest w tym miejscu, żeby w pełni wykorzystać te możliwości monorepo.
+ Ok, dobra, no to co, mamy werdyk, tak?
+ Tak, mamy werdyk.
+ 1.0 dla poli repo i na tym możemy zakończyć dzisiejszy odcinek.
+ Ej, hola, hola, a żart?
+ A tak, Adam, ja oczywiście przygotowałem dla Ciebie żart. Jaki język jest najczęściej używany przez programistów?
+ To jest akurat bardzo proste pytanie, wszyscy wiedzą, że jest to JavaScript.
+ Wulgarny.
+ [śmiech] I tym wulgarnym elementem chcielibyśmy zakończyć dzisiejszy odcinek. Standardowo prosimy Was o suby, donate, łapki w górę, komentarze, dokładnie.
+ Piszcie do nas na LinkedInie, ale też możecie wysyłać pomysły, możecie wysyłać recenzje na taby wersus spacje@tsh.io. Do usłyszenia.
+ Dzięki, cześć.
+ [muzyka]

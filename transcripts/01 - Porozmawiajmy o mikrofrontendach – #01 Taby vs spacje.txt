@@ -1,0 +1,219 @@
+ Witam Cię w podcaście "Tabby vs. Spacie",
+ miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Dzisiaj w "Tabby vs. Spacie" zabierzemy Was w podróż po świecie front-endu
+ i świecie architektury, bo będziemy rozmawiać o mikro front-endach.
+ W tę podróż zabiorę Was ja, Adam Polak, VP of Technology w firmie The Software House
+ oraz Andrzej Wysoczański, head of front-end The Software House.
+ No dobra, Andrzej, to jak to w ogóle jest z tymi mikro front-endami?
+ Co to jest? Bo słyszymy o tym u wszystkich klientów praktycznie,
+ słyszymy dookoła, każdy o tym mówi, no ale o co chodzi?
+ Tak.
+ Dobra, to tak w skrócie i w jak najłatwiejszy sposób, żeby to przedstawić.
+ Mikro fronty to takie trochę mikroserwisy na front-endzie.
+ Albo takie małe frontendziki.
+ Albo takie małe frontendziki.
+ Można to powiedzieć w taki sposób.
+ Potrzebujemy inaczej, co charakteryzuje mikro fronty.
+ I to jest to, że możemy dołączać poszczególne małe aplikacje do jednej dużej aplikacji.
+ Czyli mamy aplikację hostującą, która poprzez jakiś framework, rozwiązanie pobiera mniejsze
+ aplikacje, które są niezależne od siebie i wyświetla je u siebie, u siebie na UI-u.
+ Czyli na przykład weźmy sobie jakiś sklep internetowy.
+ Nie wiem, header, koszyk, miejsce z reklamami.
+ Każdy z tych komponentów może być niezależną aplikacją budowaną przez niezależny, niezależny
+ zespół programistów i wyświetlany w tej naszej aplikacji hostującej, którą jest w tym
+ przypadku sklep internetowy.
+ No i właśnie powiedziałeś sklep internetowy, nie?
+ Bo z tego co wiem, to jest to bardzo popularne rozwiązanie właśnie wśród wielu głównych
+ marek zajmujących się właśnie takim e-komersem.
+ Przykładowo Zalando, tak, praktycznie cały system ma postawiony na swoim autorskim
+ rozwiązaniu Mozaik.
+ Dokładnie. I powiem ci, że dużo firm robi te rozwiązanie swoje, customowe i oczywiście
+ niektóre te rozwiązania udostępniają, tak jak Zalando właśnie udostępnia tego Mozaika.
+ I to jest plus i minus, że to udostępniają, bo jednak nie jest to w żaden sposób
+ ustandaryzowane, tylko tak naprawdę firmy tworzące sobie to wybierają jak ten model
+ mikrofrontu w danym przypadku będzie, będzie działał.
+ No i właśnie, to może pogadajmy trochę o narzędziach, bo jest Mozaik, jest szereg
+ innych rozwiązań.
+ No mamy na przykład webpacka z module federation w wersji piątej.
+ Ja kiedyś też pamiętam, że bardzo popularne na front-endzie było mówienie, że tym takim
+ rozwiązaniem, które pozwoli nam czy to spółdzielić kod, czy w ogóle całe systemy,
+ to miały być web komponenty swego czasu.
+ Tak. Teraz też jest rozwiązanie, oprócz samych web komponentów, też są, bodajże open
+ komponent, który jest stworzony do budowania właśnie architektury mikrofrontowej.
+ No tych rozwiązań jest naprawdę, naprawdę dużo.
+ Jest też single SPA, które jest stricte, stricte stworzone pod, pod budowanie mikrofrontów.
+ A czy jest coś takiego, co, co najbardziej się wyróżnia, coś, co, nie wiem, nazwijmy
+ pewnym, że gdybym miał budować mikrofronty, to prawdopodobnie w pierwszej kolejności
+ spojrzałbym na to rozwiązanie.
+ Ja bym, ja bym szedł webpacka w tym przypadku.
+ Ok. Czyli webpack, czyli module federation.
+ Webpacka, dokładnie.
+ Tak. Wydaje mi się, że to jest najbardziej ustandaryzowane na dzień dzisiejszy.
+ Przewidywalne narzędzie i łatwe to jest zaimplementowanie.
+ Wydaje mi się też, że znane przez deweloperów mimo wszystko, nie?
+ Tak. Dokładnie.
+ Bo jednak webpack jest pewnym standardem, webpack jest pewnym narzędziem, który
+ praktycznie w każdym projekcie front-endowym jest, prawda?
+ Tam wiem, że są, są już próby jego wyeliminowania.
+ Ale tak, tutaj powiem Ci, my też w firmie robiliśmy mikrofronty, też robiliśmy
+ research i też na ten webpack wyszedł najlepiej.
+ No jest on naprawdę, naprawdę dobrze udokumentowany na dzień dzisiejszy i można
+ to w bardzo łatwy sposób użyć.
+ Czyli tą najprostszą taką architekturę, gdzie będziemy mieć aplikację hostującą.
+ W Twojej stronie skonfigurujemy sobie tego webpacka i te aplikacje klientów tak naprawdę.
+ Też tam skonfigurujemy tego webpacka, możemy sobie wydzielać poszczególne komponenty
+ nawet z jednej dużej aplikacji i hostować je dla, dla tej aplikacji hostującej,
+ która sobie będzie je pobierać.
+ Wiadomo, to jest w takim dużym skrócie, tam zawsze jest potrzebna jakaś szyna danych.
+ Są też potrzebne, wiesz, izolacja styli, konfiguracja routingu.
+ No tych rzeczy dookoła dookoła jest dość sporo, ale tak dla dla dewelopera stricte
+ na froncie, który miałby to robić.
+ Czasami to jest w ogóle nawet niezauważalne.
+ Powiem Ci właśnie, że jak tak opisujesz cały ten ekosystem, to ja osobiście jestem
+ trochę przerażony, bo patrząc na to ze świata back-endu, gdzie mikroserwisy w którymś
+ momencie stały się standardem, to wiem na przykład, że na front-endzie wy obowiązkowo,
+ na mikrofrontach musicie wykorzystywać komunikację opartą o eventy.
+ Czyli tak naprawdę cała ta komunikacja opiera się właśnie na jakąś szynę, jest to istotne,
+ jest prawdopodobnie budowanie jakichś kontraktów, dokumentacje tego, jakie eventy w ogóle
+ są dostępne w całym systemie, żeby inni mogli na nie reagować i tak dalej.
+ I to mnie zastanawia, bo dla mnie na przykład, jak słyszę system oparty o eventy, jakieś
+ message brokery, to od razu mam przed oczami, że to jest bardziej back-end niż front-end.
+ I zastanawiam się, jak wtedy w takiej sytuacji konstruujemy teamy, bo mówisz, że są po te
+ pojedyncze aplikacje, te małe klocki, które budujemy, ale jest też ta główna aplikacja,
+ która to hostuje, jak ja to słyszę, to to jest back-end.
+ No, słyszysz to co chcesz, słyszę, ja to.
+ Oczywiście, że tak jest.
+ Znaczy, wiesz co, musimy wziąć pod uwagę, że to nie jest też tak trywialne i łatwe rozwiązanie.
+ Jeżeli ta aplikacja będzie rosnąć, naprawdę potrzebujemy jakiegoś architekta po stronie frontu,
+ który będzie nad tym wszystkim czuwał i który będzie w stanie to od tej strony architektonicznej
+ mocno ogarnąć. Dlatego mówię, komponując taki zespół, na pewno będzie nam potrzebny architekt,
+ odpowiedzialny za całą tą architekturę na froncie dotyczącą mikrofrontu.
+ Zespoły deweloperskie muszą mieć podstawową wiedzę, muszą mieć na uwadze, że to będzie gdzieś tam hostowane i tak dalej,
+ co ułatwi później uniknąć pewnych błędów, które mogą się zdarzyć.
+ I przy prostych aplikacjach nie widzę tu dużych zagrożeń, czyli typu zczekujemy jakiś jeden komponent z jednej aplikacji do drugiej,
+ albo udostępniamy na zewnątrz jakiś jeden komponent z naszej aplikacji, typu formularz kontaktowy, dla przykładu.
+ I każdy może sobie pobrać ten formularz i udostępnić w swojej aplikacji.
+ On jest wyizolowany, ma swoje style, ma swój stan, nie łączy się z tą aplikacją, to już w ogóle jest prosta rzecz.
+ A jeżeli przychodzą jakieś zmiany, no to one przychodzą też live i to jest plus i minus, no to może też być dużym zagrożeniem.
+ To jest też dobre pytanie, czy na pewno przychodzą live, bo cała, wszystkie komponenty pochodzą z aplikacji hostującej, prawda?
+ To znaczy, że ta aplikacja jest wystawiona na największy ruch, ze wszystkich tych systemów ona musi być najbardziej skalowalna.
+ I jestem ciekaw, czy stosujemy wtedy jakiś caching, tak żeby za każdym razem nie musieć na nowo renderować tego komponentu?
+ No i to już teraz tak, to dobry przykład. Jeżeli ten komponent jest takim komponentem live, że on się często zmienia, no to wiadomo, ten caching będzie nam tylko utrudniał życie.
+ Ale tak, w przypadku, gdy komponent jest stały, powiedzmy, to jest to header, footer, cokolwiek, coś co zmieniamy, nie wiem, raz na rok, raz na dwa lata, to jak najbardziej to może być skaszowane.
+ Tylko pytanie, czy w tym momencie my potrzebujemy tam zapinać ten mikrofront?
+ Nie, jeżeli to jest komponent, którego my nie zmieniamy praktycznie w ogóle.
+ I to jest bardzo dobre pytanie, to jest bardzo dobre pytanie, natomiast wrócę do mojego wcześniejszego stwierdzenia, jak słyszę caching i po stronie serwera, to to jest back-end.
+ Tak, tak, ja wiem, ale... No tak, nazwijmy to...
+ To jest ten słynny back-end front-endu.
+ Tak, dokładnie, back-end front-endu, tak.
+ Okej, no ale tak jak sobie gadamy, to właśnie widzę bardzo dużo takich spójności pomiędzy mikroservisami i pomiędzy mikrofrontendami.
+ Podejrzewam, że nawet tak ideowo widzę, że to wszystko działa w bardzo podobny sposób i zastanawiam się, jakie będą tutaj problemy w takim razie.
+ Bo to ta wizja wykorzystywania mikrofrontendu, że wiele teamów odseparowanych, każdy ma swoją część, za którą dba i tak dalej, ona jest świetna.
+ Tak, znaczy tam jest dużo świetnych rzeczy, framework agnostic, każdy team może pracować w innym frameworku, nikogo nic nie obchodzi.
+ No tak, ale tu masz rację, co będzie za dwa lata, co będzie za trzy lata, jeżeli będziemy mieć, powiedzmy, duży sklep internetowy, który pobiera 20, 30, 50 komponentów z innych malutkich mikrofrontendowych aplikacji.
+ I każda z tych aplikacji używa innego frameworka, w innej wersji i kto nad tym będzie panował, to może być dość duży problem.
+ Patrząc tak, naprawdę mocno, mocno trzeba się zastanowić, kiedy tych mikrofrontów używać.
+ Na pewno są przypadki, gdzie te mikrofronty sprawdzają się idealnie.
+ Na przykład, wiesz co, wydzielanie części aplikacji, którą udostępniesz na zewnątrz typu, nie wiem, in post na przykład, mógłby wydzielać sobie mapę swoich paczkomatów.
+ Mam lepszy przykład. Z swego czasu bardzo popularnym rozwiązaniem było, że jest firma, która na przykład, nie wiem, pozwala ci wyszukiwać loty i chciałaby tę wyszukiwarkę udostępnić na stronie innej firmy.
+ Dokładnie. Idealny przykład dla mnie.
+ Idealny przykład, bo wtedy tak, firma, która udostępnia tą wyszukiwarkę, czy to lotów, czy właśnie gdzieś tam paczkomatów, czegokolwiek, to ona panuje nad tym komponentem.
+ Czyli każda zmiana powinna działać się live też w każdej aplikacji, która pobiera tą wyszukiwarkę.
+ Wiadomo, trzeba tam zrobić całą procedurę informowania, podnoszenia wersji, update'u itd., bo komuś się może coś wysypać, ale w momencie, jak ty potrzebujesz dokonać jakichś zmian, czy to wizualnych, chociaż to akurat można sobie wyseparować, czy pobierania danych, no to wszyscy zostają update.
+ To jest idealny przykład.
+ To teraz mam jeszcze jeden, taki ciekawy edge case. Pamiętam, że kiedyś mieliśmy podobnego klienta, podobny właśnie przypadek, który teraz opisałem, oczywiście z tym jest, że wyciągam coś, co znamy, ale pamiętam, że tam była taka sytuacja, czy jak hostujemy ten komponent u innego klienta, to czy my mamy wpływ na to, jak on będzie wyglądać, możemy na przykład pewne style albo wygląd w jakiś sposób modyfikować.
+ Czy to na przykład, nie wiem, zależy od tego, w jaki sposób jest wystawiany ten komponent?
+ Zależy od tego, w jaki sposób jest to wystawiane.
+ Pamiętajmy też, że nawet iframe może być mikrofrontem. Tych sposobów osadzenia innej aplikacji jest naprawdę bardzo, bardzo dużo, więc jest opcja, że możemy przyblokować to stylowanie, te style'e będą wyizolowane.
+ Jednakże wiesz, to jest frontem. Zawsze możemy to gdzieś sobie próbować nadpisać i tak dalej.
+ No tak, ostatecznie wszystko jest w jednej przeglądarce, więc technicznie mamy możliwość dobrania się do HTML'a, do styli i tutaj jakiejś modyfikacji.
+ Tak, tak, także wiesz, nie jesteśmy w stanie tego zabezpieczyć gdzieś tam w 100%, ale tak, my możemy decydować, jak to będzie wyglądać.
+ No, mówię, brzmi to fajnie, natomiast to co mówię, to co mnie tak na pewno mocno zainteresowało, to są właśnie te wszystkie ryzyka, bo pamiętam jak rozpoczął się boom na mikroserwisy.
+ Wszyscy zaczęli tworzyć, rozbijać swoje aplikacje na mniejsze, tutaj rozdzielać na różne podserwisy.
+ I dopóki w tych systemach, dopóki w tym danym, w danej części aplikacji był zespół, który aktualizował biblioteki, który wszystko uczymywał, było fajnie.
+ Natomiast w którymś momencie dochodzimy do momentu, kiedy mamy 15, 20 różnych serwisów, z czego aktywnie developujemy 6 i one są w najnowszej wersji framework'a i mają najnowsze wersje bibliotek.
+ A im starsza, im rzadziej coś tykaliśmy, tym bardziej było zapuszczone.
+ No tak, to jest na pewno bolączka w tym przypadku. No wiadomo, to będzie wyizolowane i tak dalej, to sobie będzie działać, ale jeżeli nie będzie update'owane, no to będziemy mieć tam dużo problemów.
+ Znaczy możemy mieć dużo problemów. Taką rzeczą też może być na przykład złe wyizolowanie aplikacji, która jest umieszczana u Ciebie i wyobraź sobie, że coś tam się z niej zepsuło i Tobie wywala się cała aplikacja przez jeden niezależny komponent, który na przykład wyświetla reklamę albo coś takiego.
+ I wiesz, Tobie leży cały biznes, bo jeden komponent gdzieś tam został zepsuty, a był pobierany live, został źle wyizolowany i masz problem u siebie. Także tak, tych problemów i tak jak mówisz, utrzymanie tego jest dość dużym wyzwaniem.
+ Dlatego brzmi mi to trochę na rozwiązanie dla większej skali mimo wszystko, że jednak wymaga takiego dojrzałego procesu, dość dużego zespołu, żeby tak naprawdę cały ten temat móc opanować i móc w pełni wykorzystać jego potencjał.
+ Tak, tak i to musi być świadoma decyzja. To jest naprawdę super rozwiązanie. Ja będę bronił tego rozwiązania, ale w odpowiednim momencie i dla odpowiednich projektów.
+ Czyli duży projekt, nad którym pracuje bardzo dużo deweloperów, który musi być skalowany i musi być… no tutaj masz tą dużą przewagę, że możesz szybko tworzyć duży projekt, bo możesz mieć na przykład 20 zespołów trzyosobowych na froncie i oni mogą pracować niezależnie od siebie.
+ To jest super, super wydajność wtedy. Czyli duże projekty z dużą liczbą ludzi. Nie szedłbym tutaj aż tak mocno w ten framework agnostic, bo to może przysporzyć w późniejszym czasie trochę problemów.
+ To jest też właśnie ciekawy temat, bo pamiętam właśnie znowu, wrócimy do świata mikroservisów. To był ogromny hit. Mikroservis per technologia, że w końcu możemy mieć odpowiednią technologię do danego problemu. Wszystko fajnie.
+ Potem dochodzimy do momentu utrzymania i okazuje się, że nie mamy odpowiedniej dużej ilości deweloperów Go, nie mamy tych deweloperów Pythona, nie mamy deweloperów Java. A ktoś jednak musi te serwisy utrzymać, bo coś tam uległo zmianie.
+ Powiem Ci tak, ten framework agnostic dla mnie jest bardzo dobrym rozwiązaniem. W momencie jak stwierdzasz nagle, technologia w której piszemy tę aplikację jest już w pasej.
+ Myślałem, że powiesz, że w momencie kiedy na froncie powstaje nowe framework.
+ No właśnie o to mi chodziło.
+ Czyli już jutro startujemy.
+ No ale możemy wziąć przykład właśnie, wiesz, ktoś ma aplikację w jakimś starym frameworku, w starej wersji Angular 1.
+ No powiedzmy. I teraz tak, masz już dość sporą aplikację, chciałbyś zacząć pisać nowe rzeczy w reakcie, no ale nie możesz sobie pozwolić na to, żeby to od razu wszystko przepisać, zrefaktorować itd.
+ Więc te mikrofronty i ten framework agnostic w tym przypadku, to the rescue, tak, przychodzi nam na ratunek tak naprawdę, bo możemy nową część już zacząć pisać, dzielić sobie stan z tą starą częścią aplikacji i sukcesywnie to przepisywać.
+ Wtedy framework agnostic, super sprawa.
+ Teraz właśnie pytanie, jak to potem przechowywać, jak to trzymać, bo jest świetna książka, którą napisał Luca Mezzalira.
+ Tak, znamy Lukę.
+ Tak, to jest dla osób, którzy nie wiedzą, to jest tak naprawdę taki guru mikrofrontendu, można powiedzieć.
+ I w niej jest opisanych kilka podejść, że z jednej strony możemy iść w kierunku monorepo, z drugiej strony możemy iść w kierunku polirepo.
+ I jak ty tak naprawdę to widzisz, jak my to widzimy?
+ No i to jest też gruby temat tak naprawdę.
+ Zasięg w IT zależy.
+ To zależy.
+ Przy multirepo na pewno będzie trudniej w późniejszym etapie.
+ To musimy sobie zdać z tego sprawę, że utrzymywanie dużej liczby repozytoriów stanowi zawsze problem.
+ W szczególności jeżeli nie dewelopujemy aktywnie tych aplikacji, to właśnie to prowadzi do tego zapuszczenia w którymś momencie w wersji bardzo przestarzałych.
+ Dokładnie, dokładnie. A jeszcze jeżeli firma nie ma swojego inhouse'owego zespołu, wszystko zleca do różnych podwykonawców,
+ to w pewnym momencie może się obudzić za 3 lata, za 4 lata, części podwykonawców już nie ma, a ma 50 repozytoriów z różnymi aplikacjami i nie do końca każdy wie co tam się dzieje.
+ Wiesz, wszystko działa, ale nie do końca są w stanie nad tym zapanować.
+ Natomiast przy monorepo na początku będzie spoko, ale później dochodzimy do całego CI i zacznie się pojawiać mały problem.
+ Nie powiedziałbym, że mały.
+ Na początku będzie mały, ale myślę, że będzie po prostu jak kula śniegu, nie? Tu będzie ten efekt.
+ To jest właśnie ciekawe, bo polecam generalnie wszystkim książkę O'Reilly, mikrofrontendy, naprawdę fajnie poczytać.
+ Tam właśnie dowiemy się, że w przypadku mikrofrontendów bardzo popularne jest monorepo, natomiast to ma pewien koszt, bo to jest tak naprawdę przeniesienie, to co teraz Andrzej powiedział,
+ że przeniesienie kosztu utrzymania pewnego CI, tak naprawdę z developerów, wręcz na kompletnie osobny zespół.
+ Bo firmy typu Google, Uber mają wręcz osobne teamy, które zajmują się samym CI.
+ Właśnie po to, żeby to monorepo było skalowalne, żeby te wszystkie procesy im fajnie funkcjonowały.
+ Dokładnie. Adam, to jest wiesz, zawsze na początku wszystko jest łatwe, proste, miłe i przyjemne, nie?
+ Ale jeżeli już popatrzymy na to przez skalę, jak to może urosnąć, gdzie faktycznie mamy bardzo dużą apkę, to...
+ I to jest właśnie to, o czym chciałbym teraz pogadać dalej, nie? Bo to samo pamiętam było z mikroserwisami, naprawdę.
+ Czy ty chcesz powiedzieć, że frontend nie uczy się na błędach back-endu, czy...
+ Nie, wcale. Naprawdę nie chcę tego powiedzieć. Natomiast...
+ Po prostu my to zrobimy tak, jak powinno być to zrobione.
+ Tak, dokładnie. Dokładnie tak będzie. Na to liczę.
+ Bo dokładnie tak samo było na back-endie. Zaczynaliśmy wszyscy, że o, mikroserwisy, the next big thing rozwiąże nam wszystkie problemy.
+ A potem okazało się, że to jest zastępowanie dużych problemów, jakimiś serią mniejszych, które potem składają się znowu dość duży.
+ I w którymś momencie na back-endie wyszedł ten trend, że nie idziemy od razu w mikroserwisy, tylko robimy pewną warstwę pośrednią.
+ To znaczy, że zaczynamy z tak zwanym modularnym monolitem, czyli aplikacją, która jest gotowa w pewnym stopniu na wydzielenie w przyszłości na mikroserwisy.
+ Ale właśnie po to, żeby ten development w tym wczesnym etapie był wydajny i żebyśmy nie tracili czasu na konfigurowanie jakichś dodatkowych narzędzi,
+ to zaczynamy czymś mniejszym, czymś w takiej postaci, a potem przygotowujemy już infrastrukturę, architekturę po to, żeby właśnie pójść dalej.
+ Tak i to jest bardzo dobry krok. Nie wiem czy ktoś buduje aplikację front-endową i od razu zaczyna z grubej rury, żeby lecieć w te mikrofronty.
+ Zawsze można to dodać. To nie jest rzecz, której nie możemy sobie zrobić później. Widzimy, że potrzebujemy się skalować, potrzebujemy wydzielać osobne zespoły do pracy nad poszczególnymi komponentami.
+ Super. Możemy robić mikrofronty, możemy zrobić sobie bibliotekę komponentów, możemy robić bibliotekę do NPM-a.
+ Więc tych rozwiązań jest bardzo dużo. Jak zawsze to zależy, ale myślę, że jakbyśmy zaczynali od zera, to nie jest dobre rozwiązanie na dzień dobry. Chyba, że od razu zaczynamy z grubej rury, mamy 300 deweloperów i robimy dużą aplikację, to ok, zastanowimy się nad architekturą, żeby oni mogli pracować.
+ Podejrzewam, że 300 deweloperów i jeszcze osobę, która ma na tyle duże doświadczenie z mikrofront-endami, żeby tak naprawdę wziąć to na swoje barki, poprowadzić ten team, żeby sobie nie strzelił w kolano.
+ I tak naprawdę wtedy to prawdopodobnie naprawdę ma sens, bo sama wizja, sposób, jaki to może funkcjonować naprawdę jest fajny i firmy jak Zalando, firmy jak na przykład Allegro, chyba nawet Amazon też pokazują, że tak nawet Spotify ma mikrofront.
+ Tak, nawet Spotify ma i pokazują, że jak najbardziej po prostu to funkcjonuje i to może działać, tylko pytanie, jaki sztab ludzi, jaki sztab doświadczeń, jaka wiedza tak naprawdę za tym idzie, żeby to było naprawdę wartościowe.
+ Ale zobacz, akurat te firmy, które wymieniliśmy, ja bym tu dołożył jeszcze Dazą od Luki właśnie, gdzie on budował te mikrofronty. To są firmy, które po prostu potrzebowały skalowalności i oni stworzyli sobie całą architekturę od Zena i oni wymyślali ten trend, oni sobie to budowali.
+ I to wyszło z ich potrzeb, a nie z takiego wiesz, o są mikrofronty, super, fajnie robimy.
+ Chcesz mi powiedzieć, że nie mogę sobie tak po prostu wystartować startupu z mikrofrontendami, mikroserwisami, dorzucić do tego chmurę i jeszcze blockchain.
+ Możesz, ale nie kupię udziału w twojej firmie.
+ Nie wierzysz we mnie.
+ Dobra, to werdykt. Mikrofrontendy hot or not?
+ Ale oczywiście, że hot. Jeżeli masz biznes, który musi się skalować i przede wszystkim biznes, który stać na te mikrofrontendy, bo to jest wiadomo koszt utrzymania kolejnych ludzi odpowiedzialnych za architekturę, za CI w przypadku Monorepo.
+ Także super rozwiązanie dla dużych firm, dla firm z dużą liczbą programistów, które muszą się bardzo skalować.
+ Jeśli masz mały projekt, mało programistów i mało pieniędzy, tak jak twój startup.
+ Właśnie czekałem, aż ktoś powie startup.
+ To wtedy może być to dość problematyczne i może po prostu spowodować, że ci się nie uda.
+ I tym miłym akcentem chciałbym zakończyć ten dzisiejszy podcast. Bardzo dziękujemy, że z nami wytrzymaliście do końca.
+ Super, tak. Jesteśmy bardzo wdzięczni. Mamy dla was świetny dowcip na koniec.
+ Tak, dokładnie. Andrzej ma dowcip.
+ Co mówi informatyk, jak dostanie pendrive na urodziny?
+ Nie mam pojęcia.
+ Dzięki za pamięć.
+ Więc to było naprawdę suche, ale mimo to prosimy was o zostawianie komentarzy, recenzji, ocen.
+ Wszystko, zaszalejcie sobie.
+ Dokładnie. Potrzebujemy od was informacji, co zrobić, żeby ten podcast był jeszcze lepszy. Do usłyszenia.
+ Cześć.

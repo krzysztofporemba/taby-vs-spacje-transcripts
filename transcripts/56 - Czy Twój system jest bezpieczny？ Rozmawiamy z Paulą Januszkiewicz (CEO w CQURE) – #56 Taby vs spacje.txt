@@ -1,0 +1,760 @@
+ W tym odcinku porozmawiamy o cyberbezpieczeństwie.
+ Na początku porozmawiamy o tym czym tak naprawdę jest incydent bezpieczeństwa oraz
+ jakie są najpopularniejsze rodzaje ataków z którymi możemy się spotkać.
+ Następnie będzie o tym jak wygląda proces
+ reagowania na tego typu ataki oraz co zrobić żeby się przed nimi bronić.
+ Na końcu opowiemy o tym jak wygląda praca
+ specjalisty incident response, jakie umiejętności miękkie i techniczne musi
+ nadać oraz jak zacząć swoją przygodę właśnie w tej branży.
+ Zapraszam.
+ Witam wszystkich w kolejnym odcinku Tab wersus spacie Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House gdzie
+ pomagamy naszym klientom tworzyć aplikacje a po godzinach nagrywamy właśnie ten
+ podcast po to żeby dzielić się ciekawą wiedzą z naszymi gośćmi ale również
+ wiedzą którą zdobyliśmy w projektach.
+ Andrzej wiesz co dzisiaj będzie?
+ Wiem i totalnie się na tym nie znam więc nie zadawaj mi żadnych trudnych pytań.
+ Nie nie nie spokojnie ja specjalnie przed tym
+ odcinkiem zapytałem czy oglądałeś mój ulubiony film Hakerzy z Angeliną Jolie.
+ Tak tylko Adam ten film ma prawie 20 lat.
+ Dlatego właśnie go wyciągam bo tutaj wiesz ten podcast ma moc sprawimy że wszyscy go
+ znowu obejrzą to jest jest na jakiejś platformie zapewne jest na jakiejś platformie
+ streamingowej nie sprawdzałem tego ale mam nadzieję że słuchacze to zrobią.
+ Mam nadzieję że to zrobią bo tam jest taka
+ piękna scena i to jest dla mnie punkt wejścia do dzisiejszego tematu.
+ Że wiesz tak jest taki piękny moment
+ kiedy atakują taką ogromną korporację nie atakują ją i wiesz tej korporacji jest
+ taka panika że tutaj atakują nas ze wszystkich stron i nagle widać takiego gościa
+ czarna peleryna prawie jak Neo z Matrixa ale to nie ten aktor żeby nie było
+ wjeżdża na deskorolce i on jest tym szefem bezpieczeństwa.
+ On tak naprawdę siada i tutaj widać jak normalnie wiesz Apple Vision Pro 2.0
+ wychodzą jakieś budynki serwery wirtualne i on tak lata tutaj porusza się i szuka
+ gdzie jest ten incydent i dzisiaj dzisiaj to zweryfikujemy czy naprawdę tak wygląda
+ ta praca bo od tego może zależeć mój kierunek rozwoju w przyszłości.
+ Mamy dzisiaj gościa jest z nami Paula Januszkiewicz CEO w firmie Secure.
+ Wszystko się zgadza.
+ Czyli możemy zakończyć odcinek idealnie parę minut taki odcinek ja lubię
+ ale jednak musimy dać coś coś naszym słuchaczom żeby jednak poczuli się że tutaj
+ jakaś większa wartość też się pojawia więc Paula.
+ Po pierwsze miło nam cię gościć.
+ Fajnie że odpowiedziałaś na naszą wkośbę.
+ Mam nadzieję że po tym odcinku dalej będziesz taka szczęśliwa.
+ Myślę że tak na pewno.
+ Wiesz nasza wiedza na security kończy się na zainstalowaniu mks vir i koniec.
+ I w filmie Hakerzy z Angelinem.
+ Więc trochę w tej wiedzy mamy żeby nie było tak.
+ Natomiast tak dzisiaj temat
+ incydenty incident response ale zanim do tego dojdziemy trochę o sobie trochę o tym
+ czym się zajmujesz czym się zajmuje security.
+ Już już oczywiście wszystko wyjaśniam.
+ Od czego to zacząć. Może trochę najpierw o sobie
+ generalnie w cyberbezpieczeństwie jestem już tyle ile ma film Hakerzy z Angeliną Jolie
+ czyli prawie 20 lat.
+ Pytanie czy jeździsz na deskorolce.
+ Z tych deskorolek to chyba w dzisiejszych czasach zostały tylko rolki to bardziej takie
+ jabłkowo instagramowe. Ale jest szansa że to ten film zainspirował Paulę.
+ Zgadza się. Szansa jest ale nie chcemy poznać czy to jest prawda.
+ Ale czekaj czekaj bo w sumie dobre pytanie.
+ Kiedyś mi się ten film podobał a dzisiaj
+ przede wszystkim z upływem czasu i też trochę patrząc na dosyć przerysowany
+ wizerunek Angeliny i Hakerów na deskorolkach.
+ Jednak uważam że to było może nie do końca takie super.
+ Ja dalej wierzę że można hakować z budki telefonicznej.
+ Tak jak może laptopa w wódce telefonicznej no to.
+ W sumie mieli laptopa.
+ Coś tam mieli.
+ To był czas przemieszczenia się z PC-tami na szalkach.
+ Tak dokładnie. No dobra Paula.
+ To 20 lat w tej branży.
+ Tak 20 lat w tej branży dokładnie.
+ Z samą firmę Secure założyłam 15 lat temu
+ i na początku byłam sama. Dzisiaj mamy zespół praktycznie 50
+ osobowy w różnych lokalizacjach na świecie.
+ Jesteśmy w Warszawie w której dzisiaj jesteśmy.
+ Mały piękny widok. Tak jest tak jest.
+ Jak najbardziej ale też np.
+ właśnie w Nowym Jorku w Dubaju Szwajcarii też.
+ Więc generalnie trochę się rozrośliśmy.
+ Taki naturalny wzrost bym powiedziała bo de facto nikt tego w ten sposób nie
+ zainteresował. Jak się zakłada firma człowiek nie myśli ale będę tu ale będę tam.
+ Może trochę myśli ale też pewne rzeczy są dyktowane
+ opportunizmem.
+ Sytuacjonizmem.
+ Ale jakkolwiek to brzmi niemniej jednak
+ no tak to tak to wygląda.
+ Ciekawe bo świadczeństwo to jest coś czym się pasjonuje i w sumie nie przestaje.
+ Zawsze to był temat który był w moich zainteresowaniach.
+ Swierdziłam w pewnym momencie że to przekonwertuje jednak na pracę zawodową.
+ I ja wyrosłam na samych pentestach.
+ No a teraz trochę mimo wszystko skierowałam się w stronę tego incident response
+ i ogólnie Forensik czyli informatyki śledczej.
+ Aczkolwiek wolę w sumie określenie Forensik jakoś tak mi bardziej bardziej tutaj
+ pasuje bo to się mniej kojarzy z takimi sytuacjami kiedy faktycznie trzeba zebrać
+ te dowody i dostarczyć je załóż mnie gdzieś tam do sądu tak żeby ktoś to
+ analizował bardziej to służy takim potrzebom biznesowym typu ktoś się gdzieś
+ włamuje i faktycznie chcemy wiedzieć co tam się wydarzyło
+ żeby po prostu móc adekwatnie zareagować.
+ Więc jakby to jest taka moja podstawa.
+ A jeżeli chodzi o nas jako samych jako takich
+ no to zajmujemy się konsultingiem z cyberbezpieczeństwa
+ czyli właśnie customowe pentesty incident response
+ też ogólnie consulting z architektury mamy w ogóle cały dział edukacyjny który nam się
+ rozrózuł w latach i mamy też oczywiście dział research gdzie piszemy własne narzędzia.
+ To tak jak to wszystko usłyszałem to
+ czy mam laptopa trochę bliżej i telefon też.
+ Nie no to wszystko to kwestia zaufania które
+ jest niepopularne w cyberbezpieczeństwie ale jednak musi gdzieś wystąpić.
+ Właśnie ja niedawno słyszałem że tutaj wszędzie powinno być zero trust a nie zaufanie.
+ Przyszliśmy. Jest rzeczy gdziekolwiek.
+ Ja się teraz czuję że to był test po prostu.
+ I teraz Andrzej pytanie czy wiesz czy ktoś odhacza jakieś check boxy.
+ Dokładnie rzeczy gdziekolwiek są ale żeby nie było my też testujemy.
+ My testujemy te.
+ Jak łatwo jest wejść do budynków.
+ U was jest tak poziom.
+ Dzięki.
+ Myślę że jakoś byśmy przeszli.
+ Ale nie mamy znaliśmy.
+ Znaczy byliśmy u gości którzy mieli
+ słabszą ochronę.
+ To dzięki dzięki.
+ To dobrze.
+ No dobra ale właśnie.
+ Incydenty bo to jest taki to jest nazwa którą jak ja pierwszy raz usłyszałem to tak
+ trochę podejrzewałem co to jest ale w sumie to nie jest to dla mnie coś co
+ podejrzewam że dla wielu naszych słuchaczy coś co jest tak na 100 procent jasne o czym
+ tak naprawdę mówimy i jak byś mogła nam przybliżyć właśnie co to właściwie jest o
+ czym tak naprawdę gadamy tutaj.
+ Incydent generalnie skłonnie z teorią jest
+ wynażeniem które w efekcie powoduje jakieś uszkodzenia bądź też zmierza do tego.
+ Czyli jeżeli np.
+ mamy sytuację w której jesteśmy atakowani a jeszcze żaden tzw.
+ harm nie wystąpił to to też to użył uznajemy za incydent czyli wszelkie
+ sytuacje w których jesteśmy atakowani i tego jest widzimy tego efekt bądź też nie i
+ można na ten incydent w jakiś określony sposób zareagować są różne praktyki
+ reagowania na incydenty różne normy standardy i ogólnie też dobre praktyki
+ no i zadaniem reagować osoby czy zespołu
+ która reaguje na incydent jest zmniejszenie jego działania.
+ Bądź też kompletne.
+ Mam pytanie tak specjalnie sobie powtórzyłem cały film.
+ Ciekawa jestem tak.
+ Czy jedną z technik jest wyłączyć prąd w całym budynku.
+ A dobre dobre pytanie.
+ Czasami tak się zdarza tak że czasami tak się zdarza np.
+ był taki atak w Stanach na kolonial pipeline czyli generalnie na ruro gazociąg gdzie faktycznie
+ zostali zaatakowani przez jedną z grup w efekcie został zapodany ransomware.
+ Ich dane zostały zaszyfrowane musieli płacić okup i faktycznie było tak że mniej więcej
+ godzinę musieli po prostu wyłączyć całą infrastrukturę żeby zaprzestać
+ rozprzestrzenianiu się zagrożenia.
+ Andrzej się śmiał z tego filmu a ja tutaj coraz więcej spokojnie zobaczycie w ciągu
+ najbliższych 30 minut potwierdza że ten film jednak ma na faktach.
+ Dobra ale właśnie powiedziałaś fajną rzecz że zaatakowany przez pewną grupę.
+ A czy was secure z racji tego co robicie też jesteście narażeni na ataki takich grup
+ które raczej za takimi firmami jak wy nie przepadają.
+ Ok ciekawe to ojąłeś pytanie czemu mieliby nie przepadać.
+ No nie no jakby bo co się tam wydarza że zabezpieczamy infrastrukturę też w sumie
+ nie nie nadeptujemy nikomu na na odcisk więc więc tutaj nie ma jakichś takich
+ wydajemy się personalnych ujęć ale oczywiście samo zajmowanie się bezpieczeństwem
+ powoduje jakieś reakcje i my jesteśmy atakowani codziennie widzimy to w naszych
+ systemach analizujemy to też są to bardzo ciekawe sytuacje bo zawsze też można
+ wykorzystać to jako okazję do uczenia się czyli czyli pokażcie pokażcie coś
+ ciekawego nowego patrzymy przeglądamy logi więc jakby to się dzieje ciągle i dobrze
+ też takie rzeczy widzieć bo sami na sobie się uczycie potem możecie to oferować
+ klientom oczywiście też jak najbardziej korzystacie na tym jak najbardziej też też
+ jest to jeden z procesów które które u nas ma miejsce.
+ To żadnym pozorem nie zachęcamy nikogo do atakowania.
+ Nawet o to chodzi tylko po prostu wszystko jest kwestią technologii odpowiedniej
+ technologii która jest w stanie odpowiedzieć na dane zagrożenia rozpoznać wzorce ataków
+ sklasyfikować je jakoś odpowiednio zaalarmować czy to nas czy to klienta jakby do
+ tego ja słyszę wzorce procesy i tak dalej to od razu mam w głowie.
+ OK też.
+ Czy używacie jakiegoś AI oczywiście do security.
+ Jak najbardziej i to jest generalnie przyszłość rozpoznawania zagrożeń tak jakby
+ mamy wiele sytuacji wiele kropek które możemy połączyć w trakcie ataku.
+ A tak może się wykonywać wolno i też np.
+ na tym ogólnie polegają red teaming'owe działania które właśnie są rozciągnięte w
+ czasie po to żeby tych kropek nie można było tak łatwo połączyć i do tego zmierzamy.
+ Ja uważam że AI właśnie w kontekście rozpoznawania zagrożeń to jest przyszłość
+ i do tego poniekąd świat zmierza tak mamy rozwiązania które już są AI powered
+ nie do końca też w sumie wszyscy o tym mówią jeszcze ale tak naprawdę większość z
+ nas korzysta z AI takiego bądź też innego.
+ Znaczy ja się stuprocentowo zgadzam że to widać że to coraz bardziej wchodzi
+ w różnych serwisach w w postaci różnych narzędzi.
+ Też fajną rzecz powiedziała że właśnie was atakują
+ i to daje mi tak domyślenia że jaka w ogóle na świecie jest skala takich ataków.
+ Jak często to są jakieś liczby które to
+ potrafią określić jak często jakie to potem to jest koszt.
+ I wiesz jak tak naprawdę jak to wpływa na takie codzienne życie nasze.
+ To też zależy wiesz z jakich korzystamy danych wejściowych ale jak sobie zobaczymy na
+ różne statystyki ja na przykład bardzo lubię czytać raporty które są wyprodukowane
+ przez FBI ale też przez Verizon. To są takie właśnie obrazowe dane które
+ bazują faktycznie na dosyć dużej próbie.
+ Zwłaszcza w kontekście FBI i FBI powiedział że po pandemii ilość ataków
+ wzrosła o 300 procent Interpol mówił że tam było 569 procent bodajże a dzieje się też
+ między innymi dlatego że jest to bardzo lukratywny biznes który polega na tym że
+ tak nawet będziemy sobie randowo randomowo skanować organizacje i faktycznie komuś
+ się gdzieś uda dosyć. No to jakby nie robi mi różnicy kogo ja
+ szyfruje tak poniekąd tylko jako Hagerowi tylko po prostu faktycznie te dane będą
+ zaszewrowane pobierane jest okup. No i jest to po prostu czysty biznes.
+ To jest najpopularniejsza.
+ Najpopularniejszą w ogóle metodą ataku jako taką pierwszą to jest oczywiście social
+ engineering widziane jako fishing czyli po prostu wysyłane masowe kampanie mailowe
+ które w przyszłości będą AI powered więc będą trochę bardziej dostosowane do naszych
+ kontekstów. To też jest taka ciekawostka. Właśnie to było moje kolejne pytanie.
+ Czy druga strona też nie używa AI.
+ Jak najbardziej.
+ Prawdopodobnie jest wyścig zbrojeń.
+ Dokładnie tak to wygląda.
+ Na szczęście mówimy po polsku więc polski język jest trudny i
+ mimo że mamy gpt w różnych edycjach to jednak nie jest to jeszcze idealne.
+ Co oczywiście wszyscy widzimy jak wygląda rozwój i ten polski będzie w pewnym momencie
+ zakładam że prawie idealny i nie będzie stanowiło dla Hager znikąd napisanie maila
+ który ma sens po polsku i rozsłanie tego do polskich firm.
+ Dobra to jak się przed tym bronić.
+ Właśnie to jest pytanie bo ok strach ma wielkie oczy.
+ Niemniej jednak czym się różni ten e-mail od tak naprawdę jakiegoś maila który jest
+ źle napisany jest lepiej po prostu napisany i to wszystko.
+ Ale to co on ze sobą niesie to jest ten kontekst ja to zawsze nazywam cyber security
+ kontekst czyli musimy po prostu rozpoznać co nas otacza czy ta sytuacja w ogóle
+ jest taka w którą możemy wątpić i często mimo wszystko jest tak że możemy w nią
+ wątpić ludzie ze sobą funkcjonują.
+ Mamy jakieś specjalne odzywki specjalny język jakim się komunikujemy.
+ No i faktycznie jeżeli ktoś miałby się kogoś potrzeć to musiałby zrozumieć ten styl.
+ A każdy ma swój styl.
+ Czasami te maile mogą być faktycznie
+ genericzne ale jak już na przykład ktoś się chce potrzebować pod jakiegoś szefa kogoś
+ tam to wiadomo że ten szef ma jakiś styl i trzeba by po prostu zreplikować ten styl.
+ Co znowuż jeszcze patrząc w dalszą przyszłość wydaje mi się że będzie miało
+ miejsce ale tutaj znowu co dalej może się wydarzyć.
+ No właśnie jak powiedziała że zreplikować styl to od razu pojawił mi się mój
+ w sumie nasz pomysł że ktoś nam już powiedział że
+ prawdopodobnie jesteśmy w stanie nagrać podcast z nami bez nas.
+ Właśnie będzie bardzo ciekawy czas takie
+ wasze dwa awatary.
+ Wszystko wskazuje na to że patrząc na ilość
+ serialu który jest z nami nagrany w sieci ilość głosu i tak dalej obraz.
+ To prawdopodobnie gdybyśmy zaprzęgli
+ deepfake'a i descripta to bez problemu.
+ Mieliśmy bardzo ciekawy epizod w zespole
+ stosunkowo niedawno właśnie w kontekście generowania deepfake'ów żeby po prostu
+ zobaczyć jak to wygląda pod kątem technologicznym i
+ no super jakby mamy deepfakes i nazwaliśmy to chipfakes czyli
+ proste generowanie właśnie deepfake'ów w aplikacji
+ które generuje na przykład filmik który nie jest najlepszej jakości.
+ Niemniej jednak właśnie to też trochę ratuje tą sytuację.
+ Myślę że więcej będziemy mieć do czynienia jednak z chipfakes niż z deepfakes które
+ wymagają poświęcenia większej ilości czasu.
+ Ma to sens. Ja jeszcze kiedyś chyba już rozmawialiśmy o tym z kimś na podcastie ale
+ nie słyszałem taki sposób zabezpieczania się przed tym wśród rodziny albo gdzieś
+ że jak jest coś niepewnego to żeby mieć jakieś takie rodzinne hasło bezpieczeństwa.
+ Tak że dzwoni do siebie "hej babciu postarczamy jakie to mogą być hasło".
+ I jak babcia jest już jakaś niespokojna no dobra w nosiu ale jakie jest hasło.
+ No i wtedy muszą mieć hasło.
+ Dobrze.
+ Dla mnie to jest tak abstrakcyjne.
+ No "Cześć babciu podaj hasło".
+ Wiesz co, to wybija właśnie całą procedurę
+ naciągania ludzi gdzieś tam też telefony.
+ No ale z drugiej strony banki też teraz mają tą procedurę autoryzacji że masz prawo
+ poprosić tą drugą stronę właśnie o podanie hasła do którego ona ma dostęp
+ które jest jakieś słowa klucz które wpisałeś w system i to ma sens.
+ I patrząc na to ile razy wiesz byłem na przykład poproszony przez bank o podanie
+ telefonicznie numeru PESEL to za każdym razem jest taki moment zawahania.
+ A czemu mam to robić?
+ I czy ty w ogóle jesteś osobą która
+ która dzwoni naprawdę z banku bo poczucie pod numer telefonu to już teraz nie jest problem.
+ Ale powiem ci że ja to generalnie nie jestem fanem
+ odbierania w ogóle telefonów z numerów których nie mam zapisanych.
+ Ze względu na nagrywanie głosu.
+ Więc to jest jedno z takich tutaj.
+ Jak nagrywamy swój głos tak jak lubiłem go publicznie.
+ Niemniej jednak trochę zmniejszając szansę nagrania głosu właśnie przez tego typu
+ postaci no to nie odbieram.
+ 56 odcinków każdy po godzinę znajmniej 56 godzin.
+ Prawdopodobnie więcej materiał jest.
+ Musimy ogłosić konkurs na nagranie najlepszego odcinka.
+ Nie nie nie nie nie nie nie. Nie róbmy tego.
+ To było ciekawe.
+ Aż mnie kusi.
+ To było ciekawe.
+ Ale zostawmy sobie to na przyszłość.
+ No właśnie. Dobra załóżmy że ktoś nas atakuje.
+ I tam właśnie powiedziałaś na początku że tu przeglądanie logów.
+ Jak w ogóle wygląda taki proces.
+ Po pierwsze wyłapania że w ogóle atakowani jesteśmy a po drugie już potem reagowania na to
+ jak naprawdę się dzieje czasem w ogóle ten proces nie wygląda.
+ Czyli ktoś na przykład jest zaatakowany jest efekt w postaci
+ zaszyfrowanych danych komponentów infrastruktury.
+ Klient się orientuje że się faktycznie to
+ wydarzyło no i przychodzi po prostu czas na recovery gdzieś tam w miarę możliwości
+ znalezienia tego pacjenta zero czyli dowiedzenia się w ogóle skąd ten atak
+ przyszedł to jest zawsze ciekawa informacja ale nie zawsze to jest takie proste tak jak
+ mamy do czynienia z infrastrukturą która ma kilka tysięcy stacji klienckich
+ albo jeszcze większa i faktycznie dane
+ nie są idealnie logowane i nie ma jakiegoś centralnego systemu
+ monitorującego nie mają na przykład z konfigurowanymi regułami które znajdowałoby
+ wszystkie informacje które są tak naprawdę potrzebne w forensyku czyli jakie procesy
+ w ogóle były uruchomione to taka podstawa podstaw jak możemy sobie to nałożyć na
+ timeline jak zbudować ten timeline w oparciu o co jak w ogóle wyglądały
+ transakcje na dysku więc to są takie rzeczy
+ które nie zawsze albo bardzo często nie jest możliwe uzyskanie ich
+ i czasami po prostu musimy ręcznie przeszukiwać niektóre hosty.
+ Oczywiście odpowiednio to sobie automatyzując
+ niemniej tak nie korzystają z jakiegoś centralnego miejsca gdzie możemy zrobić
+ dmery i zadać to pytanie więc dobrze dobre wykrywanie tego typu rzeczy
+ musi się wiązać z wdrożonym uchwędnią systemem który ma skonfigurowane właśnie
+ zasady które będą takie rzeczy wykrywać mówiąc wprost.
+ I tu mam pytanie bo jak już rozmawialiśmy też przed odcinkiem ludzie siedzielą na
+ osoby które nie robią backupu znaczy które robią backup albo które będą robić
+ backup i jakie jest podejście firm do security czy raczej jest takie że
+ przecież nikt nas nie napadnie czy jednak jest ta świadomość dużo większa i się
+ zabezpieczają zanim ktoś się do nich włamie.
+ Jest raczej świadomość większa bo kiedyś kiedyś to było tak że faktycznie te ataki
+ były czymś takim relatywnie nowym i słyszało się o nich częściej.
+ Teraz oczywiście nadal się o nich słyszy
+ ale zwykle jest tak że jeżeli mamy do czynienia z jakąś organizacją po ataku
+ no to fakt że w ogóle to się wydarzyło świadczy o tym że tam nie do końca wszystko
+ grało tak jak powinno i ogólnie firmy starają się coraz bardziej świadome.
+ Nie jest tak źle aczkolwiek niedawno
+ mieliśmy taką sytuację faktycznie że klient był z całości
+ to nazywamy smasht by ransomware czyli w ogóle tam się nic nie dało zrobić i oni
+ mówią no super ale my nie mamy również adekwatnie tutaj działających back up'ów żeby
+ odtworzyć infrastrukturę do tej funkcjonalności która wcześniej była.
+ Ale no cóż możemy zrobić no i faktycznie weszli w negocjacje zapłacili połowę tej kwoty
+ która była podana do zapłaty jako ransom odzyskali te dane więc też taka ciekawostka
+ bo to nie zawsze oczywiście jak wiadomo jest możliwe.
+ No i wrócili z powrotem do tej
+ funkcjonalności mniej więcej którą mieli. Czy jest zaufanie w takiej infrastrukturze.
+ No nie ale znowu ja jestem ogromnym fanem
+ myślenia o infrastrukturze jako że ona jest atakowana albo w trakcie ataku w danym
+ momencie i to jest to jakby popularne stwierdzenie assume the breach.
+ Czyli po prostu robimy wszystko tak żeby że uznajemy że hakierzy faktycznie są tam
+ atakujący jest i i logujemy się w taki a nie inny sposób.
+ No faktycznie mamy dobrze wdrożone monitorowanie.
+ Gdzieś tam mamy ten white listing więc
+ jedna część to ten cały securing czyli przygotowanie się przed atakiem.
+ Ale jeżeli założymy że ktoś już w naszej
+ infrastrukturze jest to też musimy się zachowywać w ten sposób.
+ Takie podejście.
+ Ja wrócę do mojego głównego tematu jakim jest
+ spokojnie i ja tu jestem po to żeby sprawdzać
+ czy rzeczywiście elementy które były w moim ulubionym filmie są poprawne.
+ Dalej nie usłyszałem o deskorolce ale ciągle mam nadzieję.
+ Znajdziemy tę magiczną szafę gdzie otwierasz masz deskorolkę.
+ Chciałabym żeby tak było.
+ Na pewno mają deskolotki wiesz deskolotka.
+ Ale Andrzej coś innego usłyszałem że
+ potem trzeba manualnie chodzić po serwerach
+ błukać jakieś tutaj rzeczy śladów i tak dalej.
+ Tam to było.
+ Kolejna kolejny punkt odchaczam już powoli powoli cała lista będzie będzie gotowa.
+ Ale właśnie wiesz tak
+ powiedziałaś że że jest większa świadomość
+ że coraz częściej te firmy zaczynają pewne praktyki wdrażać a jest jakaś taka
+ lista rzeczy które ty byś np. zalecała że to są najlepsze praktyki
+ które jeżeli macie coś wdrożyć to zacznijcie od tego.
+ Tak zawsze taka lista oczywiście tam funkcjonuje i ja bym powiedziała że jeżeli
+ od czegoś trzeba zacząć to od whitelistingu czyli generalnie
+ w wycięciu wszystkiego czego nie znamy żeby to właśnie nam się nie uruchamiało w
+ infrastrukturze no i oczywiście gdzieś tam w parze z tym idzie wiadomo jakiś
+ system i drowy x drowy właśnie z podłożem i żeby rozpoznawać zagrożenia.
+ I to jest taki taki dobry start.
+ Gdzieś tam do tego dochodzi kolejna warstwa
+ pod tytułem anty exploitation czyli wykrywanie właśnie wszelkiego rodzaju
+ technik exploitation i bazując też na tym skonfigurowanie po prostu sieciowości
+ czyli zezwolenie nawet nie w kontekście ruchu co w kontekście procesów w jakiś
+ sposób w ogóle dane procesy powinny się komunikować po sieci czyli np.
+ jeżeli mamy nie wiem ołtlok no to wiadomo że ołtlok się łączy z internetem ale np.
+ już nie albo PowerShell nie albo CMD nie więc teraz jakby domyślnie jest wszystko
+ zezwalamy na wychodzenie.
+ Oczywiście to może być jakiś określony typ ruchu niemniej jednak procesowo
+ w kontekście procesów technicznych
+ pozwalamy faktycznie na taką komunikację i to jest jakby fajne podejście do
+ zmniejszenia ryzyka wystąpienia w komunikacji np.
+ jakiegoś ransomware z siecią i jest to by the way taka ciekawostka.
+ Jedną z zdarzeń które u naszego klienta
+ zatrzymało a tak i ten ransomware był wszędzie już to słownie taka cienka linia
+ i to w ogóle było takie ekscytujące na maksa i tylko firewall zaklasyfikował ten ruch
+ jako właśnie podejrzane i dzięki temu tylko i wyłącznie ransomware nie
+ wystartował w całej organizacji.
+ No to był fajny fajny brzmi fajnie.
+ No właśnie a jest coś takiego
+ nie wiem macie jakiś czas na reakcję jest jakaś taka ale jest jakieś takie wiesz
+ złota godzina albo coś w tym stylu że wtedy jesteśmy w stanie wszystko zatrzymać
+ czy czy to po prostu nie jest to już jak się zaczyna dziać to już jest koniec.
+ Różnie różnie tak naprawdę też zależy od takich możliwości operacyjno technicznych
+ klienta i faktycznie jak ktoś zauważy że się dzieje incydent no to od razu też w
+ zależności od umów jakie mamy albo też po prostu kontaktuje się z nami i my robimy
+ co w naszej mocy żeby jak najszybciej odpowiedzieć na tego typu wystąpienie.
+ No i to jest tak jak już się jest w tej
+ infrastrukturze już jestem pierwszy kol z zespołem i uzgadniamy plan działania.
+ No to ważne jest to co w ogóle mamy do dyspozycji.
+ Czy my możemy na przykład nie wiem wyciąć ten ransomware faktycznie wszystko
+ wyczyścić tylko paroma kliknięciami jak już zrozumiemy na czym on polega.
+ Czyli AOC z Indicator of the Compromise ustalimy sobie to i czyścimy czy faktycznie
+ trzeba podchodzić do tego w trochę mniej zautomatyzowany sposób i wtedy nam się to
+ rozstręga w czasie więc jakby nie ma infrastruktury idealnej raczej tam gdzie
+ mają incydenty. Jest parę rzeczy które mogłoby być
+ zdecydowanie zrobione lepiej i często nawet zaraz po incydencie rzeczy są od razu
+ wdrażane i faktycznie widać widać poprawę coś o tym wiemy.
+ Coś o tym wiemy kiedy się wdraża backupy.
+ Musi być triger, musi być jakiś właśnie motywator.
+ Tak był bardzo dobry motywator.
+ Ale w ogóle najgorsze jest to że te
+ motywatory są w organizacjach bardzo drogie i są dużo droższe niż w ogóle samo takie
+ proaktywne podejście do incydentu i za każdym razem tak jest.
+ I generalnie średni taki czas do
+ pełnego recovery to oczywiście zależy jakie
+ tutaj dane ale np. ze statystyk FBI o wy właśnie to jest 80 dni.
+ Więc 80 dni zajmuje organizacji żeby
+ faktycznie otworzyć się do tej pełnej operacyjności.
+ Ktoś mógłby powiedzieć ale nam to zajmuje szybciej.
+ Super średnia jednak jest mniej więcej taka i faktycznie tak to widzimy.
+ I ok ok firma może pracować i nawet po tygodniu.
+ Natomiast mówimy tutaj o pełnej operacyjności.
+ Wszystkie dane tak żeby odzyskać te wszystkie możliwości.
+ To też zależy od skali i od
+ stopnia jakiejś automatyzacji czy w ogóle co było backupowane co nie było.
+ Ja się nie dziwię że to jest 80 dni tak szczerze.
+ Tak to już się zgadzam 100 procent.
+ Brzmi realnie tak jak najbardziej realne.
+ W tym 80 dniu i tak jeszcze a jeszcze jeszcze to.
+ A właśnie wydaje mi się że największym problemem jest to że zazwyczaj
+ dopóki coś działa to się nie interesujemy co tam jest w którymś momencie nagle
+ przychodzi ktoś do nas jakiegoś kompletnie innego działa mówi ale to też znikło.
+ Jak to odzyskamy.
+ W ogóle wiecie że w jednym z takich
+ prezydentów których wspieraliśmy naszego klienta to też taka taka klisza i story
+ trochę ale miało wszystko dosyć ciekawe.
+ To w ogóle była fabryka albo sieć fabryk na całym świecie.
+ Bardzo duża organizacja.
+ Okazuje się że naprawdę najistotniejszym zasobem do odzyskania był print server.
+ Bo bez niego nie mógł ruszyć produkcja.
+ Bo print server zarządzał drukowaniem etykiet które były gdzieś tam naklejone na
+ produkty i w ogóle można było produkować produkty tylko etykiet nie było.
+ Więc wszyscy byli absolutnie zjeżdżani.
+ Jak wygląda priorytetyzacja odtwarzania co też jest istotnym zagadnieniem w
+ organizacji no i przyszedł w końcu ten dział najbardziej zrytowany.
+ Gdzie jest nasz print server tak jakby my chcemy to teraz tu.
+ No i oczywiście otworzyliśmy to.
+ No i efekt był super.
+ Wszyscy byli zadowoleni produkcja ruszyła.
+ Najważniejszym systemem na pewno byłby system do worklopów.
+ Albo do tam zamawiania lunchy.
+ To też to są to są kluczowe systemy funkcjonowanie.
+ Tak bez tego nie ma nie ma opcji.
+ Ok dobra a teraz dla takiego zwykłego
+ uzera jak my z Adamem.
+ Niestety zwykłymi uzerami ale ale niech będzie.
+ Dla gości z IT.
+ Pamiętaj przeszliśmy tutorial już.
+ I no to dla zwykłych ludzi nie takich jak my.
+ Dla mojej babci.
+ OK OK dobra.
+ To muszę zadać to pytanie.
+ Które komputery są bezpieczne.
+ Windowsy czy Macie.
+ O nie no proszę.
+ Nie nie nie mamy całego wieczoru.
+ Ale nie tak wiesz kupuję kompa.
+ Stawiam go o mamie.
+ Ojej ojej.
+ Ciężko mi odpowiedzieć na prawdę na to pytanie.
+ Tak naprawdę może inaczej zależy to też od funkcjonalności tak jakby co komu
+ potrzeba tak ogólnie ogólnie też też ogólna odpowiedź.
+ Dzisiejszych czasach jakkolwiek to nie zawrzyje platformowe zabezpieczenia
+ systemów już są całkiem niezłe.
+ Więc więc to jest fajnie oglądać.
+ Wcześniej nie było paru rzeczy albo też i na tym poziomie wbudowanych.
+ Oczywiście wiadomo że nie jest idealnie ale dla takiego użytkownika końcowego
+ liczy się funkcjonalność i łatwość platform dostępność platformowego bezpieczeństwa.
+ Więc tutaj dzisiaj myślę że po tym kątem jest ok.
+ Andrzej tu próbuje wywołać wojnę.
+ Nie nie nie chciałem zadać następne pytanie.
+ Ja dokładnie widzę jaki był twój cel i nie na to nie pozwolimy.
+ Warto instalować antywirusa.
+ Nie w ogóle po co komu antywirusa.
+ Zależy jakiego.
+ Ale generalnie warto zwrócić uwagę.
+ Przede wszystkim tak już w kontekście organizacji na te rozwiązania które są
+ idiarowe exierowe czyli wspierane trochę przez AI gdzieś tam pod spodem i
+ łączące grobki mówiąc wprost jakby klasyczny antywirus.
+ W sumie to nawet się trochę ze sobą zgadzam.
+ Że może niekoniecznie tutaj znajduje już zastosowanie.
+ No na pewno potrzebujemy trochę bardziej zaoficowanego podejścia.
+ Super super to chciałem usłyszeć.
+ Andrzej teraz wraca do domu otwiera kompa sprawdza ok.
+ Klasyczny antywirus usuwam szukam szukam dalej.
+ Nie ja się zatrzymam na tym etapie.
+ Andrzej lepiej nie lepiej tylko tylko nie skazuję Windowsa.
+ Andrzej nie ma Windowsa.
+ Moje dzieci mają dzieci by tam po prostu.
+ Jak no jakbyś dzieciom usunął Windowsa to raczej byś miał krzyki.
+ Nie bardziej myśli jakiego antywirusu.
+ Albo poszli by do taty i zapytaliby się.
+ Tato zainstaluj Windowsa bo to jest twoje główne zadanie jako programisty jako taty.
+ Jako osoby w rodzinie.
+ Dokładnie pan od komputerów.
+ Jedno to są incydenty ale jak w ogóle wygląda to co mnie ciekawi to wiesz.
+ Jestem pewien że co najmniej część osób może być zainteresowane.
+ Na przykład ja ciągle zbieram te powody.
+ Jak wygląda w ogóle taka praca w Incident Response i w ogóle zaczął mnie interesować jak
+ zacząć bo jakoś ta ścieżka gdzieś tam w którymś miejscu musi się rozpocząć.
+ Dobre dobre. Przede wszystkim praca jest
+ stresująca nie nie nazwałam tego tak.
+ Będzie tak stresująca jak się domy stresować.
+ Tutaj pali się serwer atakują nas.
+ Nie nieważne.
+ Musisz to szybko odblokować.
+ Spokojnie, spokojnie damy radę.
+ Właśnie i stąd też trzeba przede wszystkim znaleźć ten dystans do danej sytuacji
+ ale też potraktować z ogromnym priorytetem
+ priorytet klienta i być tam i być tam duszem i niekoniecznie zawsze ciałem ale
+ zdecydowanie duszą i zaangażować się w
+ pracę razem z zespołem do Incident Response Team do wspomagania incidentu
+ żeby faktycznie ten incident i reagowanie na ten incident było tutaj jak najbardziej
+ załagodzone i działające przede wszystkim.
+ To takie ogólne stwierdzenie.
+ Niemniej jednak ta praca jest bardzo
+ wymagająca bo jest tam przede wszystkim dużo ogólnie pojętego stresu.
+ Dużo adrenaliny na pewno.
+ Często wiąże się to z nieprzespanymi nocami i jedna to tak pikuś.
+ Więc może to być nie wiem cztery.
+ Macie jakiś miernik ilości wypitych kaw albo coli.
+ Nie ale wiesz co mamy miernik taki ostatnio
+ na incydencie było że Teamsy nam się kreszowały po 32 godzinnych spotkaniach.
+ Jakiś taki pattern ciekawy wystąpił.
+ To to jest to jest ciekawa metryka.
+ Kreszowały się po 32 godzinach to nie był koniec spotkania.
+ Nie nie nie nie dokładnie tak to było dużo tych spotkań.
+ Tak tak tak więc był taki moment że jak
+ już widzieliśmy że dobiega do 32 godziny spotkanie.
+ Tak tak to mówię o zaraz będzie coś się działo.
+ Czterdziesta minuta koniec.
+ Wszyscy się minutę wcześniej wszyscy się wychodzą i wchodzą.
+ No to Teamsy mają nogę 32 godziny.
+ Nie wiem czy to jest jakiś wiecie oficjalny limit czy czy nie ale to było to właśnie
+ taki insight wydarzenia.
+ Mam nadzieję, że ktoś z Microsoftu z teamu Teamsy nas słucha i odpowiada na to pytanie.
+ To nie zmienia faktu że 32 godziny spotkania i dobre narzędzia do realizacji tego.
+ Dokładnie.
+ Ale wiesz mamy mamy możliwość wysyłania sobie różnych plików tutaj więc jakby
+ Teamsy zawsze robią dobrą robotę właśnie w kontekście takich teamowych incidentalnych spotkań.
+ No ale to jest fajne. Dobra a
+ i musicie jeździć często do klienta na miejsce.
+ Zdarza się. Zdarza się jakby w czasie pandemii to
+ było typowe wyzwanie i są takie sytuacje że faktycznie to jest konieczne.
+ Nie zawsze bo bo jakby online wsparcie dzisiaj zwłaszcza że się do tego
+ przyzwyczailiśmy ma sens ale mieliśmy taki incident właśnie w czasie pandemii i to
+ było bardzo ciekawe jako też i teamwork że musieliśmy faktycznie jechać do klienta
+ bo też tam wszyscy przestali funkcjonować i musieliśmy mieć dosłownie papiery
+ rządowe z naszego z ich rządu.
+ Pozwolenia jakieś w ogóle rozmawiamy z jakimiś urzędami miast że w danym regionie my się
+ pojawimy i nie będziemy przechodzić kwarantanny i tak dalej.
+ Więc tak tych pozwoleń to był taki plik papierów które musimy ogarnąć po prostu
+ było praca do dzień i noc właśnie nad ogarnianiem tego tych wszystkich papierologii
+ powiedzmy żeby w ogóle tam musiał pojechać. Wybrałam sobie potem wjeżdżasz na lotnisko i tutaj
+ proszę ten dokument ta karteczka. Dokładnie. Teraz ten. A tutaj pozwolenie jest tak.
+ Tu był jeszcze czas przeszczepienny więc tym bardziej nie było wiadomo co chodzi. I teraz Andrzej Wola sobie zebrali taki plik dokumentów i tam nagle tak przeglądają jest jest jest a tu brakuje pieczątki. Nie jedzie pan. Dokładnie. A kto tutaj pozwolił na to.
+ Ok. Dobra. No to słownie tak to wyglądało. No i pojechaliśmy i wszystko było w porządku.
+ Ale oczywiście wiadomo na miejscu też ograniczona ekipa wszyscy wiadomo w maskach to
+ był taki był obowiązek więc jakoś daliśmy radę jakby takie sytuacje też się zdarzają.
+ Team Black Ops nagle wchodzi tutaj sprzęt laptopy.
+ Oczywiście powolnienie.
+ Musi być. Wszystkim stricają w oczy żeby zapomnieli że tu byli.
+ No ale właśnie jedno to jest takie nastawienie na klienta
+ radzenie sobie z tym stresem. A jak to wyglądało w takiej wiedzy stricte technicznej.
+ Co tak naprawdę jest potrzebne w tej branży.
+ Przede wszystkim potrzebne jest kilka obszarów ale tak technicznie technicznie
+ przede wszystkim umiejętność zidentyfikowania zagrożenia i wszystko co się z tym wiąże.
+ Czyli jeżeli np.
+ mamy faktycznie ransomware o którym rozmawialiśmy
+ albo jakiś innego typu malware który gdzieś tam jest uruchomiony na stacjach.
+ W jakiś sposób ukrywa się.
+ No to bardzo ważna jest wiedza przede wszystkim systemowa żeby móc rozpoznać i
+ wyszukać albo przejść przez te wszystkie techniki które ten kod faktycznie może
+ korzystywać no i faktycznie znaleźć oznaczyć sklasyfikować przeanalizować
+ zajrzeć do środka jeśli to jest możliwe w miarę szybkim czasie dowiedzieć w ogóle co
+ to jest rozłożyć na czynniki pierwsze. Dlatego też teamwork jest tutaj bardzo
+ kluczowy bo są pewne etapy gdzie faktycznie ktoś może symutanicznie pracować
+ nad np. analizą malware podczas gdy inni starają się znaleźć większą ilość tych
+ indicators of compromise żeby potem móc np.
+ napisać krypt zrobić query w zależności od naszych możliwości po stronie klienta i
+ faktycznie ten to zagrożenie usunąć czyli ta cała faza która się ładnie nazywa
+ containment czyli wychodzi też na to że jakieś takie umiejętności programistyczne
+ pisanie z kryptów też są dość istotne bardzo bardzo nawet bym powiedziała bo zawsze
+ jest konieczność z automatyzowania czegoś i faktycznie
+ rzadko się zdarza że jak ktoś ma w pełni
+ skonfigurowany system to taki występują oczywiście mogą.
+ Niemniej jednak to też nie jest taka sytuacja że że kompletnie nie można
+ niczego z automatyzować. Byliśmy też w takiej sytuacji ale są bardzo rzadko
+ występują i zawsze ten skryt faktycznie gdzieś tam puszczony pomaga naprawić i tak
+ dalej. Są też jakieś nie wiem kursy szkolenia które przygotowują w ogóle do
+ tej pracy bo my to mamy bootcampy.
+ Są są nie wiem czy tutaj akurat możecie o naszym ale my w związku z tym że
+ faktycznie
+ bardzo często ta umiejętność gdzieś tam jej nie ma i mamy do czynienia z incident
+ response team które to są ludzie którzy są po prostu wyznaczeni do reagowania na
+ incident się okazuje że na przykład autentycznie mało osób albo wręcz nikt nie
+ musi zebrać dobrze dowódów. Więc jakby tego skilla naprawdę brakuje.
+ I kiedyś były właśnie takie też statystyki robione przez swoją drogą Marka
+iego gdzie oni mówili że około 77 procent organizacji w ogóle nie jest dobrze
+ przygotowana do incydentu i nie ma napisanych incidentem sponsor planów co
+ oznacza że nawet jak przychodzi nowy do zespołu nie ma możliwości nauczenia się
+ jak to wygląda w danej organizacji i to jest często dostosowane pod daną
+ organizacje są pewne genericzne rzeczy ale mimo wszystko jakby ta charakterystyka
+ tutaj też ma znaczenie więc jakby ten skill jest dosyć rzadko niestety spotykany
+ i powinien częściej. My napisaliśmy też takie szkolenie
+ ale też takie szkolenie są dostępne na rynku nie jest ich dużo.
+ Dlatego myślę że warto tutaj to promować
+ że na tym etapie jeżeli ktoś z słuchaczy jest zainteresowany taką ścieżką kariery to
+ myślę że śmiało tutaj można atakować firmę
+ uderzać do firmy.
+ Od razu to stwierdziłem że tak jest spokojnie ale tak jak mówiłem że to jak
+ najbardziej jest wartościowe też tutaj taka na tym etapie do naszych słuchaczy
+ właśnie dodatkowa taka informacja że to są właśnie treści którymi tak naprawdę
+ lubimy się z wami dzielić i dlatego bardzo docenimy.
+ Jeżeli to jest coś wartościowego to tam
+ kliknijcie ten magiczny dzwoneczek o jest subskrypcja tak bo to są.
+ Dzięki temu będziemy tak naprawdę mogli tutaj jeszcze fajniejszych gości zapraszać i
+ właśnie mówić o takich treściach dostarczać tutaj taką fajną merytorykę.
+ Dalej nie słyszałem o deskorolce.
+ Ja mam jeszcze jedno bardzo ważne pytanie ono musi tu paść.
+ Czy zatrudniacie hakerów?
+ No legalnych tak.
+ No tak tak bo to jakby ja to widzę z filmów wiesz że ktoś się włamał do banku.
+ Ja to nie jestem fanem w ogóle takich wiecie wyidealizowanych
+ albo wręcz gdzieś tam odjechany w jakąś stronę obrazów hakera.
+ Czyli ta deskorolka to właśnie mówię no dla mnie to bardziej rolka
+ ale w dzisiejszych czasach jakby ten wygląd oczywiście nie ma znaczenia tak jakby
+ fajnie jest gdzieś tam coś przypisać ale jak najbardziej w kontekście skili zatrudniamy.
+ Czyli jak ktoś ci na pulpiciu umieści swojej CV to ma pracę.
+ Ciekawe to by jak to się zrobiło mój dzień.
+ No nie wiem właśnie nie wiem.
+ Nie wiem czy bym chciała.
+ To by było ciekawe zadanie rekrutacyjne tak powiem.
+ To by było zdecydowanie ciekawe zdanie ale nie wiem czy by mnie to przekonało.
+ To jest taki chyba olbrzywiony romantyzm.
+ Andrzej ale wiesz tak naklejenie ikonki na ekran to się nie liczy.
+ To nie jest to samo.
+ Ale tego typu zadania rekrutacyjne myślę że w tych w filmach by to przeszło.
+ Tak swoją drogą taka ciekawa zapełnienie związana z branżą historia bo mi się tak trochę
+ skojarzyło bo to jest taki podobny typ romantyzmu.
+ Usłyszałam kiedyś taką historię że dziewczyna jechała samochodem i widziała w innym samochodzie
+ przystojnego gościa więc w niego wyjechała.
+ No właśnie.
+ Więc to jest podobny romantyzm umieszczania ziwi na czymś po picie żeby uzyskać pracę.
+ Nie kupuje. Prawdopodobnie numer telefonu dostała.
+ Tak tak było.
+ Swoją drogą dzisiaj są małżeństwem więc jakby koniec tej historii.
+ Zadziałało zadziałało.
+ No tak tak.
+ To jest ekstremalne podejście.
+ Ale nie zachęcamy.
+ My mamy w sumie jeszcze jedno bardzo skomplikowane pytanie.
+ To jest pytanie na które czekają od samego początku.
+ Andrzej też ja nie wiem jak ty na nie odpowiesz ale zaraz zobaczymy.
+ Dawajcie chętnie tam jest spacie.
+ To jest nazwa tego podcastu.
+ A to znaczy że musimy też rozwiązać tutaj odwieczną wojnę albo ją uruchomić jeszcze
+ albo jeszcze bardziej podgrzać.
+ Jak to u was wygląda w bezpieczeństwie tablicz spacie tablicz spacie.
+ Tak swoją drogą przed podcastem
+ zapytałam parę osób czy są tym tablicz tym spacie i tym jest bardzo podzielone.
+ Ale jeśli osobiście nie spytacie to ja bym powiedziała że spacie niektórzy
+ może taby bo na przykład
+ naciskanie tabu uzupełnia zjem dilety w power shellu i polecenia generalnie i
+ wspomaga pracę a ja bym powiedziała że spacie.
+ Dlatego że jestem ogromnym fanem dystansu do
+ rzeczy które się dzieją w cyberbezpieczeństwie.
+ I tylko spokój może nas uratować.
+ Zwłaszcza w incidentach więc jak zachowamy ten space i spojrzymy na to.
+ Czekałem na to połączenie.
+ Nie no to jest.
+ I spojrzymy na to z nieco większego dystansu to jesteśmy w stanie złapać czystszy
+ obraz danej sytuacji wersus taby czyli gdzieś tam przemy do przodu.
+ Robimy rzeczy szybciej ja wolę jednak mieć trochę większy dystans.
+ Jestem ukoncentrowany.
+ Proszę.
+ Poziom kreatywności rośnie z każdym odcinkiem.
+ Ja jestem gotów po prostu wywalić tabulator w ogóle na koniec roku.
+ Naprawdę robimy taki miks wszystkich odpowiedzi.
+ Połączymy potem zrobimy głosowanie.
+ Ja myślę że to będzie naprawdę na wysokiej pozycji.
+ Super.
+ To podsumowując nie ma dyskorole są rolki.
+ Tak ale zatrudniacie legalnych.
+ Tak myślę że można tak to nazwać.
+ Nie ale tak na serio.
+ Tego co ja tak naprawdę najbardziej wyciągnąłem to że warto już przed tak naprawdę atakiem
+ zabezpieczyć się przygotować pewne wdrożyć najlepsze praktyki zminimalizować chociażby to
+ które aplikacje mają dostęp do sieci jeżeli tego nie potrzebują na przykład
+ i w ogóle zacząć myśleć o tym temacie związanym z reagowaniem na incidenty.
+ Z drugiej strony jeżeli jesteście osobami które chcą wejść w tę branżę to
+ widzę tutaj pewne powiązanie połączenie tak naprawdę do naszej branży takich szeroko pojętego i.t.
+ mimo Wszystko
+ takie customer centricity i nastawienie na klienta zrozumienie jego potrzeb.
+ Potem tak naprawdę mamy te całe umiejętności techniczne.
+ Okazuje się że właśnie umiejętność pisania skryptów znajomość systemów jak one
+ funkcjonują no i jeżeli chcecie się tutaj naprawdę dobrze nauczyć jak to robić wejść w takie
+ zbudować sobie fundamenty no to secure.
+ Bardzo dziękujemy.
+ A też z drugiej strony fajnie jak przed naszym podcastem zapytałeś czy jesteśmy gotowi.
+ No i w sumie większość osób odpowiada "ja jestem urodzony gotowy".
+ Chciałabym to samo słyszeć od organizacji w kontekście odpowiadania na incidenty.
+ Stąd też się w ogóle nazywa to readiness więc takie dziarskie podejście do tematów
+ fajnie byłoby widzieć również w tym środowisku biznesowym.
+ Dla organizacji to fajną rzecz jeszcze powiedziałaś że wdrożenie tych zabezpieczeń
+ często jest tańsze niż po tym przeleczenie.
+ Andrzej czyli to jest ten moment że teraz będziemy za każdym razem jak ten jak
+ będziemy gadać z jakimś gościem to będziemy zadawać pytanie czy są gotowi.
+ I tutaj jest podtekst.
+ Tak naprawdę chodzi o incidenty.
+ Podobnie będę dzisiaj dzwonić słuchaj oni nie mają.
+ Nie były gotowi, nie były gotowi, wrzuciliśmy pliki na półkę.
+ Andrzej wrzucił CV.
+ To jest już taki symbol.
+ Andrzej pierw w biurko teraz CV dobrze ci idzie.
+ Damy radę.
+ Paula dzięki wielkie za ten odcinek z nami.
+ Kawał fajnej wiedzy którą mam nadzieję że teraz nasi słuchacze też wykorzystają.
+ Zabezpieczą swoje komputery na pewno.
+ I usunął antywirusa tego normalnego.
+ Najpierw wybory.
+ Wielkie dzięki.
+ Mam nadzieję że pytanie które zadałem na
+ samej początku że dalej czy dalej będzie szczęśliwa po tym odcinku.
+ Oczywiście bardzo, nawet bardziej.
+ Czyli to najlepsza rekomendacja.
+ Będziemy ten będziemy zbierać polecenia na koniec.
+ To co na zakończenie.
+ Jeszcze raz dla wszystkich naszych słuchaczy jeżeli będziecie mieli jakieś
+ pytania to śmiało możecie pisać do nas na podcast małpa tsch.
+ Możecie też pisać na naszym dyskordzie
+ tsch programu wanko.
+ No ale jeżeli są jakiekolwiek takie pytania
+ techniczne to myślę że śmiało tutaj można pisać do Pauli.
+ Można.
+ Nie wiem jaki jest najlepszy
+ najlepszy sposób komunikacji z tobą.
+ Myślę że info od secure kropka.pl.
+ W sumie cały zespół gdzieś tam będzie słuchał więc wszystko jest dobrze.
+ Ja mam jeszcze jedną rzecz powiedzieć.
+ Mieliśmy pozdrowić Marcina.
+ Teraz przez to przechodzimy.
+ Bo od jakiegoś czasu Marcin robi
+ transkrypcję wszystkich naszych odcinków więc to jest osoba która słucha wszystkich
+ odcinków od A do Z i bardzo gorąco Marcina pozdrawiamy.
+ Pozdrawiamy Marcina.
+ Tutaj kawał roboty też słowa współczucia.
+ My to tylko nagrywamy.
+ My tylko nagrywamy.
+ My tylko nagrywamy i potem jestem zaskoczony jakie szorty widzę na YouTube.
+ Tu też będę ciekaw co nasz montażysta przygotuje.
+ Pozdrawiam też Chrisa.
+ Jak najbardziej pozdrawiamy.
+ To co.
+ Myślę że na tym możemy zakończyć odcinek.
+ Dzięki wielkie wszystkim i co do usłyszenia.
+ Dzięki dzięki do usłyszenia.
+ Cześć.

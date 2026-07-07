@@ -1,0 +1,680 @@
+ Co jeszcze bierzemy pod pod pod uwagę w estimacjach jakość.
+ Jakość to będzie tak dokładnie jakość to będzie jak jak zaczniemy już implementować na razie tylko
+ estimujemy. Na 15 osób miałem 15 różnych estimacji.
+ Kto bym powyślał.
+ Teraz żeby było śmieszniej. Rozrzut w zależności od tego czy to jest back-end czy front-end potrafił być od tam 30 dni do 92.
+ To jeżeli jest design to czy to są jakieś mock-upy wireframy czy prawdziwy taki high fidelity.
+ I czy możemy użyć materiala.
+ Tak a na końcu jest czy możemy użyć materiala.
+ [Muzyka]
+ Witam wszystkich w kolejnym odcinku Tab wersus spacie Adam Polak Andrzej Wysoczański na co dzień pomagamy naszym klientom tworzyć fajne aplikacje webowe i cloud native a po godzinach dzielimy się całą zdobytą wiedzą właśnie w tym podcastie.
+ Andrzej dzisiaj będzie coś z czym zajmujemy się tak myślę parę razy w miesięcy miesiącu spokojnie obstawiam jakiś kontrowersyjny temat bardzo kontrowersyjny nasz ulubiony.
+ Myślę że też temat który jest swego rodzaju nemesis dla większości deweloperów a mianowicie estimacje.
+ No to będzie to będzie dobry dobry temat.
+ Jeżeli miałbym wskazać jedną rzecz w IT której myślę że szczerze nienawidzą wszyscy to odpowiedź na pytanie ile to zajmie.
+ To zależy.
+ To zależy. Możemy kończyć odcinek dziękuję.
+ No ale tak tak jak powiedziałaś no estimacje to jest temat z którym każdy się spotka i każdy musi mieć na to jakieś dobre rozwiązanie jak do tego podejść.
+ Prawda jest taka wcześniej czy później każdego z nas ktoś zapytał OK dobra ile to zajmie i jak bardzo to jest skomplikowane to będzie tydzień dwa tygodnie roboty miesiąc rok.
+ No i tutaj pozdrawiamy wszystkich którzy nie mają asertywności i dają sobie wmówić te estimacje przez osobę pytającą bo takie rzeczy.
+ Jest tak często że tutaj jednak trzeba sobie wyrobić swoją swoją rodzaju barierę żeby powiedzieć nie że OK żeby potrzebuję trochę czasu żeby to rozkminić.
+ Bo dzisiaj sprzedamy wam trochę takich tipów jak my do tego podchodzimy jak z Andrzejem tak naprawdę przez lata estimowaliśmy projekty.
+ Jak też nasze osoby naszych pracowników wyczulamy jak do tego podchodzić bo okazuje się że to nie jest taki prosta rzecz.
+ Tak a o finalnie zawsze ktoś was z tego rozliczy.
+ No tak finalnie ostatecznie jest właśnie ten moment sprawdza bo przecież przez lata byliśmy nauczeni że że tak naprawdę to jest estimacja nie no to to jest.
+ Powiedzenie jakiejś magicznej cyferki która ostatecznie ma być w jakiś sposób mierzalna ile nam coś zajmie.
+ Wiem że jeżeli patrzymy z punktu widzenia takiego skrama to bardzo często mówi się że estimacja przynajmniej na przykład w story pointach to jest takie porównanie skomplikowania różnych rzeczy.
+ Technicznie jeżeli wiecie w ciągu dziesięciu lat budowaliście 100 aplikacji bo to zbudowaliście setkę różnych feature'ów to powinniście być w stanie porównać czy coś jest łatwiejsze czy trudniejsze od.
+ To jest coś co bardzo często lubię taką nazwę jak są klienci zagraniczni to jest to standardowe pytanie daj mi taki educated guess.
+ To jest bazowanie tak naprawdę w naszym doświadczeniu i estimowanie przez porównanie do rzeczy które już zrobiliśmy.
+ Tak kiedyś widziałem takie ciekawe wytłumaczenie to było o story pointach ale myślę że to można odnieść do każdej estimacji.
+ Nieważne do tego w czym będziemy estimować bo to mogą być story point to mogą być koszulki dni godziny cokolwiek sobie wybierzecie tak naprawdę ostatecznie to będzie działać.
+ Była taka fajna animacja porównanie do tego czy jakiej rasy ten pies jest że wiesz jak wygląda nie wiem ciłała wiesz jak wygląda golden retriever wiesz jak wygląda owczarek i dostajesz zdjęcie psa to teraz czy to jest bardziej czułała czy to jest bardziej golden retriever i tak porównuje sobie mniej więcej i na przykład wiesz ile ten pies nie wiem biega w ciągu dnia nie że ten biega trzy dni ten 10 dni ten 15 dni.
+ I teraz na podstawie wyglądu tego psa określa ok.
+ Prawdopodobnie będzie chciał biegać koło 15 dni bo wygląda trochę jak ten i ten.
+ I to jest estimacja dokładnie w dużym uproszczeniu.
+ Natomiast to tak jak powiedzieliśmy estimować można w różne sposoby.
+ Można brać różne różne rzeczy. Jedne są powiedziałby łatwiejsze do ustalenia tej ostatecznej wartości inne trudniejsze jeszcze do tych typów estimacji wydaje mi się że najpopularniejsze są te story pointy i czas i bardzo często się zdarza tak że te story pointy i tak są przeliczane na czas tak no to mega często widziałem po prostu że ktoś mówi że to zajmie pięć story pointów i potem jest magiczne pytanie OK a ile to będzie w dniach.
+ No i teraz wiecie tutaj taka myślę że tip numer jeden coś co jest prawdziwym wyzwaniem są dwa rodzaje z tematy są estimacje które robicie przed rozpoczęciem projektu i wtedy musicie powiedzieć tak naprawdę ile to mniej więcej zajmie wtedy story pointy mało kogo interesują o ile nie macie stałego zespołu który to będzie robić którego velocity znacie bo dla mnie to jest super powiedzieć mi że to zajmie 500 story pointów wasz zespół ma tam velocity.
+ 20 na sprint dzielę sobie 500 na 20 i dostaję ilość sprintów które to zajmie sprint jest dwa tygodnie pyk pyk pyk wychodzi mniej więcej na kiedy to będzie prawdziwym problemem jest jeżeli ten zespół się zmienia to wtedy te story pointy możecie ze schować do kieszeni tak możecie mi nawet powiedzieć że to zajmie 500 story pointów a ja wam powiem to jakie macie velocity wy odbijecie piłeczkę w sumie przekonamy się po pierwszych dwóch tygodniach albo pierwszym miesiącu albo dwóch miesiącach no to powiem no dobra ale ja potrzebuję teraz wiedzieć ile to zajmie tak.
+ Na kiedy będę mieć gotowy projekt plus minus i tu okazuje się że wtedy możemy się rozbić bardzo szybko drugi rodzaj estimacji to jest jak już właśnie jesteśmy w projekcie dochodzą nowe feature wtedy już znacie pewne swoje wartości znacie swoje velocity więc mówienie w story pointach w koszulkach spoko to ma sens wtedy wtedy ma sens bo wtedy da się to zamienić na jakąś mierzalną wartość bo to o to jednak chodzi wiem że jest taki ruch który mówi no estimate.
+ Powiedziałbym fajnie jak to się mówi that's cute tak więc tak fajne ale sorry w takim realnym życiu firmy może nie produktowej bo w firmach produktowych może być trochę luźniej pod tym pod tym względem chociaż też nie wydaje mi się ale w firmach takich usługowych jak software house nie to to nie przejdzie.
+ No tutaj wiecie za każdym razem rozliczamy wszystko tak każdą godzinę tak naprawdę rozliczamy czy każdy dzień czy każdy miesiąc po prostu klienci za to płacą tak dokładnie wiesz każda godzina to jest to jest kasa i zresztą w firmie produktowej dokładnie tak samo to się przelicza jeżeli nam coś zajmuje dłużej to tak naprawdę więcej za to płacimy bo w firmie produktowej wasza firma jest waszym klientem tak jakby na to
+ spojrzeć tak realnie zespół to jest pewna grupa osób pewien mikro software house który ma dostarczyć taki taki produkt no i potem już zależy tak naprawdę od te osób które gdzieś tam tym wszystkim zarządzają ale wróćmy może do tych estimacji no ale właśnie ja myślę że my cały czas mówimy o estimacjach bo właśnie w którymś momencie dochodziłem do takiego magicznego punktu to jak to wyestymować co tak naprawdę brać pod uwagę no właśnie i co tak naprawdę pod uwagę bo
+ z mojej strony jeśli chodzi o rzeczy frontowe zawsze i najważniejsze pytanie które pada czy jest design.
+ Po paru latach pracowania z frontami też się nauczyłem że są dwa pytania pierwsze czy jest design jeżeli go nie ma no to wtedy możemy to jakoś wyestymować ale to będzie takie na ślepo strzelenie drugie to jeżeli jest design to czy to są jakieś mukapy wireframy czy prawdziwy taki high fidelity i czy możemy użyć materiala.
+ od tego wiele zależy.
+ No ale tych złożonych złożoności tak naprawdę do wyceny jest bardzo, bardzo dużo.
+ Tak, design jest jednym z tych punktów i to też ten słynny punkt, czy na samym końcu,
+ jeżeli nie ma designu, to kto będzie go tworzyć?
+ Tak i czy będzie powstawał zanim zaczniemy kodzić, czy będziemy pracować równocześnie?
+ Dokładnie. Czy to będzie tak, że my już klapiemy koda, tu jednocześnie powstaje design, on jeszcze ma
+ być akceptowany przez klienta i może być odrzucony, czy to jednak jest sytuacja, kiedy
+ mamy pierw design, mamy jakiś taki rozbieg, wchodzi zespół i już mamy jakieś komponenty
+ zaimplementowane, to ma ogromne znaczenie.
+ To powiem z doświadczenia, że fajnie, jak jest minimum dwa sprinty design przed
+ developmentem, bo to jest czas, gdzie jesteśmy w stanie sobie pracować równolegle już
+ wtedy, doganiać się, ale musimy pamiętać, że ten design bardzo często narzuca nie tylko
+ pracę na froncie, ale również na back-endzie, bo to design, przez który rozumie klient
+ najczęściej projekt, przez to jak coś wygląda, narzuca nam funkcjonalności i narzuca to
+ w jaki sposób dane, dane feature'y mają działać tak naprawdę.
+ Tak i to jest istotne, bo to się trochę łączy z drugim punktem, bardzo podobałem, że
+ najbardziej istotnym właśnie feature'y, czyli scope, czyli co tak naprawdę mamy tutaj
+ zrobić. I znowu, są różne poziomy, jeżeli mamy scope bardzo dokładny, wiesz, w pięknej
+ user stories, to będziemy w stanie wyszacować to o wiele dokładniej niż w sytuacji, kiedy
+ ktoś przyjdzie i powie...
+ To ma być tabelka.
+ Zróbcie Facebooka.
+ Zróbcie Facebooka, na wczoraj, no i tak, no dobra, ale co z tego Facebooka?
+ To możemy założyć, że jakiś tam social, social media portal i to jest taka pewna, pewne
+ doświadczenie, że wtedy właśnie na bazie tego, co budowaliście wcześniej wyciągacie
+ pewne wnioski, nie? To jest pewien kontekst i ten kontekst zaczynamy teraz budować.
+ Mamy kontekst designu, mamy kontekst scopu, co tak naprawdę tutaj będzie się
+ podstawiać, jakiej funkcjonalności, każde z tych funkcjonalności będzie miało wpływ na
+ ostateczną estimację.
+ Tak, tu dodałeś też fajną właśnie rzecz, im więcej my wiemy o tym, o każdym z tych
+ feature'ów, tym lepiej, bo tak jak mówię, ja się tu śmieję, że tabelka, ale to tabelka
+ może mieć, wiesz, tylko wyświetlanie danych, a może się nagle tam pojawić jakiś inline
+ edit.
+ Wiecie, prosty przykład, nie?
+ Może być tabelka taka, która, nie wiem, będzie miała paginację w normalny sposób
+ robioną, 20 elementów na stronę, może 100, może 250, powiedzmy, to już jest dużo,
+ OK, nie? No ale nagle się może okazać, że teraz tak, ta tabelka, po pierwsze ma mieć
+ to okienkowanie, tę wirtualizację, że tak naprawdę to doładowywanie to nie ma być na
+ paginacji, tylko ja od razu mam widzieć całą tą tabelkę, tylko sobie tak scrollować,
+ ale nie widzieć jej całej, tylko ona się doładowywuje.
+ Może się nagle okazać, że ta tabelka w ogóle ma być RWD.
+ Tak, i tak naprawdę to ma być Excel Online.
+ Tak, i tak naprawdę to ma być Excel Online, nie? I teraz wiecie, tabelka, fajnie
+ powiedziane, nagle okazuje się, że dochodzimy do czegoś innego, więc na różnych etapach,
+ tak naprawdę waszej wiedzy, wasza estimacja będzie trochę inna i warto zawsze gdzieś
+ sobie trzymać to, co tak naprawdę było brane pod uwagę, co my w tej estimacji
+ zawieraliśmy.
+ Tak, to jest bardzo ważne tip numer dwa chyba.
+ Na każdym etapie, pamiętajcie, żeby wiedzieć, czy zakładaliście, że to jest
+ zwyczajna tabelka, czy już braliście pod uwagę, że to jest Excel.
+ Tak, i właśnie dodanie zwykłego, krótkiego opisu.
+ Dwa zdania naprawdę, co bierzemy pod uwagę i że to zajmie tyle, jeżeli to będzie taka
+ i taka tabelka z wykorzystaniem tego i tego.
+ Teraz to, co my teraz będziemy tutaj dawać, to właśnie są wszystkie te jeżeli, bo
+ mając już scope, mając już design, będą takie rzeczy bardziej, powiedzmy, trochę
+ techniczne, które też będą wpływać na estimację.
+ Z naszego doświadczenia na przykład widzimy, że zewnętrzne integracje potrafią bardzo
+ mocno wpłynąć na to, jaka będzie ostatecznie końcowa estimacja.
+ A w szczególności dokumentacja tych zewnętrznych integracji.
+ A o dokumentacji dość mocno rozmawialiśmy w odcinku z open source'em.
+ Tak, i tutaj wiesz, świetny przykład.
+ Inaczej wygląda integracja ze stripe'em, świetna dokumentacja, a inaczej z jakąś
+ libką, której jedyna dokumentacja to będą testy jednostkowe w kodzie, nie?
+ A musi działać.
+ A musi działać.
+ I teraz to jest jedna rzecz dokumentacja, a druga rzecz tak naprawdę popularność tych
+ libek, z którymi się integrujemy, bo ze stripe'em to myślę, że połowa naszych
+ developerów się już kiedyś integrowała, a jak to będzie jakaś egzotyczna lipka,
+ która jeszcze nie ma dokumentacji, no to będzie bardzo trudne, żeby to szybko,
+ szybko wyestymować i poprawnie.
+ Więc zanim usłyszycie, że to jest jakaś tam prosta integracja z czymś, to naprawdę
+ sobie zweryfikujcie dokumentację tej integracji.
+ Nie chodzi o to, czy nie chodzi nawet o feature'y, czy to jest realnie do zrobienia,
+ bo to oczywiście też trzeba gdzieś zweryfikować na jakimś etapie, nie?
+ Ale chociażby, czy w razie czego będziecie w stanie znaleźć odpowiedź lub jeżeli
+ nie macie dokumentacji, to takie proste pytanie, czy będziemy mieli kontakt do
+ kogoś z tej firmy, żeby nam odpowiadał na pytania w momencie, kiedy tam będziemy
+ mieli problemy, bo to jest drugie rozwiązanie dość popularne.
+ Mieliśmy kilka takich projektów, gdzie na przykład, wiesz, nie mogliśmy mieć
+ dokumentacji, bo ta biblioteka dopiero co powstawała, serio tak było, ale
+ jednocześnie mieliśmy kontakt do twórców i tak naprawdę robili pewne rzeczy pod nas.
+ Więc tak naprawdę mieliśmy kontrolę nad tym, jak i w jaki sposób coś będzie działać,
+ jak będzie zaimplementowane.
+ No, czyli tak jak mówisz, warto sprawdzić te zewnętrzne integracje.
+ Jak już jesteśmy przy kodzie, to bardzo istotne też jest, no wielu myślą, może
+ śmieszyć, nie, ale jednak jest ogromna różnica między estimowaniem aplikacji,
+ która będzie Green Fieldem, którą będziemy prawdopodobnie budować od zera z niskim
+ takim narzutem technologicznym, takie długu technologicznego, kontra, kiedy
+ okazuje się, że będziemy musieli budować albo integrować się, grzebać w jakiejś
+ legacji, nie. - To jest bardzo duża różnica.
+ - Legacji to może być brzydka nazwa tu, bardziej bym powiedział, pracować na
+ istniejącym już kodzie kontra, niż pracować na kodzie, który jest budowany od zera, nie.
+ I w zależności od tego, jaki ten kod jest, to może się okazać, że to będzie łatwiejsze
+ bądź trudniejsze, dlatego często fajnym krokiem jest zobaczyć, z czym tak naprawdę
+ będziemy walczyć. - Tak, zrobić review tego kodu i wiesz, no zawsze praca z kodem,
+ którego nie znamy, zawsze będzie dodawać nam pewnego rodzaju narzut tak naprawdę w
+ tych naszych estimacjach, bo no nawet jeżeli mamy zrobić jakiś feature, który korzysta
+ wiesz z pięciu elementów w tym systemie, w którym się mamy odnaleźć, no to my jeszcze
+ nie wiemy, jak to działa, nie. Nie do końca wiemy, na jakie problemy możemy trafić.
+ - Wiesz, jedno to są aspekty biznesowe tej appki, nie, a drugie to są aspekty
+ technologiczne, nie, żeby chociaż wiedzieć, czy narzędzia, z którymi tam będziemy
+ pracować, to są narzędzia, które znamy, nie, albo to są narzędzia, które są dalej
+ wspierane, nie, to są, czy ten framework to jest coś, co dalej ma support, czy
+ na przykład trzy lata temu został wiesz, porzucony i teraz tu wchodzimy znowu wiesz,
+ taką decyzję, bym powiedział, połączoną, nie, po pierwsze, czy mamy kompetencje w czym?
+ - Tak. - To, czy mamy kompetencje, będzie wpływać
+ bezpośrednio na to, czy może, jak coś wyestymujemy, bo jeżeli musimy się czegoś
+ nauczyć w trakcie, no to prawdopodobnie będziemy potrzebowali więcej czasu na to,
+ żeby to wykonać. Jeżeli jest to biblioteka, która już jest przestarzała, która już jest
+ niewykorzystowana, nie ma supportu, no to to też będzie wpływać, bo prawdopodobnie
+ musimy wtedy podjąć taką trudną decyzję, czy przepisujemy to, czy wykorzystujemy inne
+ narzędzie, czy będziemy z tym tak naprawdę dalej grać. Nieważne, którą, w którym
+ kierunku pójdziemy, jak ten kontekst sobie uzupełnimy, to będzie miało wpływ na,
+ na ostateczny czas wykonania danego, zaimplementowania danego feature'a, nie?
+ - Tak, ja tutaj jeszcze bym dodał taką rzecz, że to często się zdarza, że robimy coś
+ takiego, jak... Estymujemy tą pracę w tym kodzie zestawem i czasami robimy coś
+ takiego, jak, okej, to zajmie x czasu, ale gdybyśmy poświęcili, nie wiem, dwa sprinty
+ na refactor, to wtedy uzyskamy to, że kolejne rzeczy będziemy robić dużo, dużo
+ szybciej. I bardzo często zdarza się tak, że klientom przedstawiamy tą, tą opcję,
+ hej, kliencie, dobra, zrobimy refactor, poświęcimy na to, nie wiem, dwa sprinty,
+ trzy sprinty, ale za to całość będzie, nie wiem, o miesiąc zrobiona szybciej, nie?
+ Niż jakbyśmy zostali dalej w tej, w tej wersji, którą teraz masz.
+ - A teraz pamiętajcie, że jeżeli wychodzimy z taką propozycją, to musicie być pewni,
+ że naprawdę to tyle zajmie. - Tak, tak, to musicie być, bo z tego to was już na pewno
+ rozlicza. - Że tak naprawdę jest taki moment, nie?
+ Że kiedy zmieniasz piaskownicę na swoją, no to wtedy tak naprawdę musisz być
+ pewien, że wiesz, co mówisz, nie? Że jeżeli tam będą fajniejsze zabawki i będziemy
+ się mogli bawić lepiej, to bądźmy pewni, że potem, jak nie powiemy, że nam brakuje
+ grabek i tego, i wiaderka, nie? - Tak, to jest bardzo trudne ćwiczenie.
+ Powiedzmy sobie szczerze, to nie jest właśnie tak, że he, abyśmy to zrefaktorowali,
+ to zrobimy to szybciej. Nie, nie, nie, to musi być naprawdę zrobione tak, co do
+ po prostu minuty, jak się da, ile czasu my na tym zaoszczędzimy.
+ - Wiesz, bo to się wiąże z tym punktem, o którym powiedziałem wcześniej.
+ Znajomość narzędzi, nie? Że zmieniamy tak naprawdę o 180 środowiskom.
+ Mówimy, że odchodzimy od narzędzi, których nie znamy, na narzędzia, które znamy.
+ Więc naturalnie to powinno dać nam boost, że powinniśmy być w stanie szybciej to robić.
+ To jest powód, dla którego wiele, w przypadku wielu estimacji tak naprawdę rozmawiamy
+ o tym, ok, a czy możemy na przykład, czy będziemy wykorzystywać taki i taki
+ framework? Jeżeli tak, to to zajmie szybciej niż w tym i w tym, bo mamy taki i taki
+ zestaw skilli doświadczonych ludzi. Mamy te know-how w firmie, nie?
+ - Nie możemy to robić, tak.
+ - To nie mówię tylko o nas, tylko to właśnie mówię, że nawet w firmie produktowej, nie?
+ Jeżeli cała wasza firma siedzi w, nie wiem, PHP-ie na przykład, a nagle wrzucacie do
+ staka coś, co będzie robione w Pythonie, to musicie być pewni, że albo bierzecie pod
+ uwagę, że to zajmie dłużej, bo będzie trzeba się nauczyć tego Pytona, albo że macie
+ naprawdę jakieś asy w rękawie, że nagle cały zespół, który to będzie
+ dewolopować przez ostatnie n miesięcy potajemnie uczył się Pytona, nie?
+ - Albo syn prezesa zna Pytona i już tutaj pracuje.
+ - Tak też może być, nie? No, ale wiesz, to są ważne rzeczy, tak bym powiedział, nie?
+ Bo to są rzeczy, które będą wpływać bezpośrednio właśnie na tą estymkę.
+ Takich ciekawych rzeczy, które też często, to pytanie bardzo często pada właśnie, jak
+ już ktoś wyestymuje, a my nagle wchodzimy, robimy pewną analizę tych estimacji i nagle
+ pada taki cudny punkt, "Ej, a my czy...", bo to jest aplikacja, która już istnieje i
+ robimy nową wersję, nie? No, no, no. Będziemy przenosić dane?
+ - O, ho, ho, ho, ho. No tak, a co? Zresztą to kopi wklej.
+ - No, ta appka tam ma tylko, nie wiem, 2 TB danych, co to jest, nie?
+ - Tak, no migracja danych to czasami może być dość duży temat.
+ - Powiedziałbym bardzo duży, w zależności od wielkości aplikacji.
+ Jeżeli mówimy o czymś małym, no to OK. Bardzo często możemy sobie pozwolić na to,
+ że, nie wiem, puścić to ponownie, jeżeli coś tam się wywaliło, nie?
+ Natomiast wyobraźcie sobie, że macie do zmigrowania parę TB danych i gdzieś tam
+ w 60% okazało się, że nie obsługujecie jakiejś przypadku i się wywala.
+ I ta migracja leciała od półtorej dnia.
+ - Ups.
+ - OK, porzucamy deploy, opóźnij się o dwa dni.
+ - No tak, i często nie jest to brane pod uwagę, a wymagane czasami jest nawet
+ specjalny zespół migracyjny, który będzie robił tylko to.
+ - Może być taka sytuacja, jeżeli to jest naprawdę rozbudowane.
+ Mieliśmy przypadek, gdzie migrowaliśmy praktycznie cały portal taki
+ aukcyjno-sprzedażowy, który istniał od dziesięciu lat, nie?
+ I mieliśmy naprawdę do tego kompletnie osobny zespół, który jedyne co myślał,
+ to jak zmigrować tamte dane z tamtych tabelek do naszej nowej skimy, nie?
+ Siedzieliśmy nad tym, gruba robota, a i tak na samym końcu właśnie była sytuacja,
+ gdzie jakiś przypadek nie był obsłużony i trzeba było to ponowić, nie?
+ Plus jest taki, że zaimplementowaliśmy sobie takie iteracyjne podejście,
+ że po prostu mogliśmy albo zacząć od miejsca, w którym się wywaliło,
+ albo puścić naprawdę od zera, nie?
+ I przez to, że mogliśmy zacząć od miejsca, w którym się wywaliło,
+ bo wiedzieliśmy, że wszystkie poprzednie rzeczy są OK,
+ no to nie zajęło nam to tyle czasu, nie?
+ Ale wyobraź sobie, że musimy to puścić naprawdę od zera.
+ Nie, nie wyobrażam sobie tego.
+ To by była masaczka, nie?
+ No i teraz widzicie, to trzeba też brać pod uwagę w estimacjach,
+ że jeżeli migrujemy dane, to to nie jest kwestia tam przenieść bazę z A do B,
+ no chyba, że przenosicie 1 do 1 skimę, co też jest OK, nie?
+ Ale jeżeli tego nie robicie, to zapewniam was, że to może być projekt sam w sobie
+ przy odpowiedniej, dłużej skali aplikacji, którą przenosicie, nie?
+ I teraz, jest taka jedna rzecz, która myślę, że zaboli wielu deweloperów teraz.
+ Co jeszcze bierzemy pod uwagę w estimacjach?
+ Jakość.
+ Jakość to będzie.
+ Tak, dokładnie.
+ Jakość to będzie, jak zaczniemy już implementować.
+ Na razie tylko estimujemy.
+ Jakość to jest bardzo ciekawy temat, nie?
+ Bo bardzo często, jak estimujemy, to zakładamy, że to, wiesz,
+ musi być 90% pokrycie testami, musi być...
+ Wszystkie dobre praktyki.
+ Wszystkie dobre praktyki, wszystkie wzorce projektowe i tak dalej.
+ Natomiast prawda jest taka, że ostateczna jakość to jest pewien kompromis.
+ I ten kompromis będzie zależeć do wielu czynników.
+ On może zależeć od tego, czy to jest aplikacja,
+ czy to, co dewelopujemy, to będzie jakieś MVP, czy to będzie jakiś POC,
+ który tak naprawdę ma tylko wykazać, że coś ma działać,
+ albo jakaś wizja ma się sprawdzić i potem do kosza i budujemy coś innego.
+ Ale może się ukazać też, że to jest tak naprawdę duża aplikacja,
+ którą musimy zadewolopować,
+ ale mamy jakiś bardzo konkretny deadline biznesowy,
+ który musimy spełnić, nie?
+ I to, jaki poziom jakości sobie zdefiniujemy,
+ będzie miał ogromny wpływ na to, ile to ostatecznie zajmie, nie?
+ Bo przy 90-procentowym pokryciu testami
+ trzeba będzie odpowiednio więcej tych testów pisać, nie?
+ - No tak.
+ - Prawdopodobnie nie będziemy mogli pewnych rzeczy wykorzystać, nie?
+ I podejścia będą inne, wzorce projektowe inne, architektura będzie inna.
+ Prawdopodobnie trochę w wielu przypadkach może być bardziej skomplikowana, nie?
+ Co jednocześnie też będzie wpływać na wydajność dewelopmentu.
+ I teraz to jest takie pytanie, które trzeba sobie w którymś momencie jednak odpowiedzieć.
+ Co celujemy, nie?
+ Co jest takim balansem między dostarczaniem,
+ a tak naprawdę tą jakością dewelopmentu, jakością wytwarzonego kodu, nie?
+ I na tej podstawie zakładać, jakie to będą estimacje.
+ - Tak, ja się zgadzam jak najbardziej.
+ I faktem na pewno część deweloperów nie będzie z tego zadowolona, że nie wiem.
+ Hej, słuchajcie, tu jest szybki deadline.
+ Klientowi bardzo zależy, żeby przetestować to rozwiązanie.
+ Trudno, później będziemy to orać, będziemy pisać jeszcze raz, bla, bla, bla, nieważne.
+ Mamy to dowieźć na wtedy i wtedy, nie?
+ Jeżeli trzeba ściąć testy, jeżeli trzeba ściąć jakość, macie to zrobić, nie?
+ I często deweloperzy są wtedy bardzo, bardzo oburzeni,
+ bo nie do końca chcą w takim systemie pracować.
+ - Bo prawda jest taka, bo to jest ryzykowne, nie?
+ Powiedzmy wprost, nie?
+ To ścinanie rogów w wielu aspektach jest ryzykowne.
+ Dlatego szukamy takiego balansu, gdzie to jest...
+ nie jest aż tak ryzykowne, żeby, nie wiem,
+ każda zmiana powodowała, że będziemy się trząść przed deployem,
+ ale jednocześnie nie jesteśmy w sytuacji, gdzie będziemy robić nadmiarowe testy,
+ tylko po to, żeby mieć odpowiedni poziom pokrycia, nie?
+ - Tak, ja bym tutaj dodał jeszcze, że to jest bardzo dobry moment wtedy do rozmowy
+ o scope'ie, bo jeżeli my już widzimy, że ten scope'ie jest dość duży
+ i będzie wymagał bardzo słabej jakości tak naprawdę,
+ to warto wtedy przejść z jakości na scope,
+ bo może, hej, może ten feature, gdybyśmy zrobili trochę później, to będzie okej,
+ albo ten byśmy trochę uprościli, to będzie okej.
+ - Wiecie, to jest też dobry moment, żeby się zastanowić nad tym,
+ czy na pewno musimy coś implementować, czy nie możemy użyć czegoś gotowego.
+ Taki ciekawy przykład, wiecie, zaimplementowanie takiego typowego logowania, nie?
+ Typu, wiesz, hasło, username, do tego jakieś tam sociale,
+ powiedzmy, nie wiem, logowanie przez Facebooka, reset hasła,
+ jakaś adminka po stronie administratora, co tam jeszcze jest popularne?
+ Tworzenie konta, tak?
+ Wiecie, to trochę zajmie.
+ To są rzeczy, które spokojnie potrafią zająć ze dwa tygodnie dwóch członków zespołu.
+ Im bardziej skomplikowane, im bardziej rozbudowane, tym gorzej.
+ Może lepiej skorzystać z jakiegoś Auth0, z jakiegoś Cognito w pierwszym etapie, na przykład.
+ Nie celować w ogromną kastomizację i mieć to na przykład zrobione w parę dni, nie?
+ To są takie kompromisy, które warto rozważać właśnie w tym momencie,
+ kiedy widzicie, że coś bardzo możliwe, że dałoby się wykorzystać coś innego,
+ może to nie jest idealne, może nas to ograniczyć, rozumieć te ograniczenia,
+ ale jednocześnie być w stanie zredukować ten czas, ile coś tak naprawdę realnie nam zajmie.
+ Tak, no i tu wracamy znowu do tego samego tematu, co już mówiliśmy wcześniej.
+ Jeżeli mamy zadanie ściąć jak najbardziej ten czas realizacji,
+ to warto opisywać, w jaki sposób dany feature będzie zrobiony, nie?
+ Bo znowu, bo to jest kontekst, nie?
+ To jest coś, co tylko wy tak naprawdę, estimując, w tym momencie wiecie.
+ I to będzie istotne, bardzo istotne, dojdziemy do tego za chwilę, dlaczego,
+ ale bez tego w którymś momencie możecie się łatwo przewrócić, nie?
+ Dobra, co jeszcze warto wziąć pod uwagę?
+ Mamy już trochę tych rzeczy, na pewno nie rozmawialiśmy nic o tych częściach
+ serwerowych, infrastrukturze i tak dalej.
+ Infra to jest zawsze ciekawy temat, bo okazuje się od tego, jakie podejście zastosujemy,
+ co tak naprawdę tutaj będziemy wykorzystywać, no to może to zająć chwilę,
+ a może to zająć więcej, nie?
+ Wiecie, przykładowo, jeżeli byście mieli wyklikiwać infrę dla jednego środowiska,
+ to okaże się, że to prawdopodobnie będzie mega szybkie, nie?
+ Ale jeżeli macie pisać już terraformy, to wstępnie to będzie zajmie więcej,
+ ale long term, jeżeli byśmy teraz to mieli powtarzać dla 5, 10, 15 środowisk,
+ to będzie o wiele lepsze, o wiele łatwiejsze, nie?
+ I teraz zrozumienie o tym, że w ogóle ta infra jest częścią
+ estymacji i że ktoś ją musi postawić, to jest dość istotny punkt,
+ bo bardzo często widziałem coś takiego, że developerzy estymowali,
+ że ile zajmie zaimplementowanie apki, super,
+ i zapominali o tych częściach oguchomów, które dla mnie są właśnie takim aspektem,
+ na przykład testowanie, nie?
+ Przez testowanie nie mam na myśli unitów, ani tam functional testów, nie?
+ Automatu, mam na myśli naprawdę testowanie tej aplikacji, taki quality assurance.
+ I często zapominają o tym aspekcie infra, że trzeba mieć infra, żeby to zdeployować, nie?
+ No, ale przecież to na devie jest, więc...
+ U mnie działa, ale najwyżej z mojego kompa puścimy.
+ No, a produkcja niech tam leci, będzie spoko.
+ Mam tego nowego maczka, M1, nie, da radę.
+ Więc ta infra powiedziałbym, że jest takim bardzo znaczącym punktem.
+ I bardzo często zapominają.
+ I bardzo często zapominają.
+ To notorycznie widzimy, że jest to pomijane.
+ No, i trzeba pamiętać właśnie, że to jest w głowie mieć...
+ Projekt będzie gotowy, jak to będzie dostępne online.
+ Tak, jak będzie dostępne online dla użytkowników, będą mogli to...
+ I sprawdźcie sobie, jakie kroki są potrzebne, żeby to się zadziałało.
+ Tak, tak, można właśnie wyjść od końca i wracać do samego początku,
+ ok, gdzie teraz jesteśmy, nie, i to będzie działać.
+ Ale jest taka jedna rzecz, o której naprawdę wszyscy notorycznie, moim zdaniem, zapominamy.
+ A jest w każdym projekcie.
+ Nieważne, czy jesteśmy w firmie produktowej, czy nie.
+ I zastanówcie się kiedyś, czy naprawdę kodzicie 8 godzin.
+ Czy czasami na przykład lubicie sobie pogadać.
+ Bo wiele zespołów, jak próbuję estimować, to zakłada, że to, co jest w estimacji,
+ to jest naprawdę czas, ile to zajmie.
+ Tak naprawdę ile to zajmie.
+ To może tam być jakąś górką, ale ile to zajmie.
+ A prawda jest taka, że raczej nikt nie kodzi 8 godzin.
+ I to jest nie... Szczególnie jeżeli korzystacie z jakichś frameworków typu Scrum,
+ na pewno macie spotkania, na pewno macie daily,
+ na pewno macie jakieś refinementy, na pewno macie jakieś spotkania projektowe.
+ - Planningi, retro, cokolwiek, nie? - Cokolwiek.
+ - To wszystko... - Z dzwonka z klientem.
+ Dokładnie, z dzwonka z klientem, żeby coś wytłumaczyć.
+ Z dzwonka z innym devem, żeby mu w czymś pomóc.
+ To wszystko to jest narzut, nie?
+ To znaczy, że na pewno nie kodzicie 8 godzin na dzień,
+ więc jeżeli wasze estimacje biorą to pod uwagę, to od razu jesteście straceni.
+ I to jest taka słynna opowieść, tego mnie nauczył nasz COO,
+ czym się różni effort od duration.
+ [śmiech]
+ I to akurat jest istotne pod względem estymacji, nie?
+ Effort to jest wszystko to, co mówi, ile to realnie zajmie, nie?
+ I teraz przykładowo mogę wam powiedzieć, że...
+ Załóżmy, że postawienie jakiejś aplikacji zajmuje mi 40 godzin, nie?
+ To jest effort, nie?
+ Tyle potrzebuję, tak jakbym siedział ciągiem, że to mi zajmie 40 godzin.
+ Natomiast wiem, że nie będę siedział ciągiem.
+ Wiem, że będę miał spotkania, nie?
+ W Scramie, jak sobie tak policzycie w dwutygodniowym sprintie,
+ to wyjdzie wam, że to jest jakieś tam 10%, około 10% spokojnie.
+ Może być więcej, ale chyba nie będzie więcej niż tam 15-20%, coś koło tego, nie?
+ Natomiast średnio wychodzi, że to jest 10%, nie?
+ To znaczy, że tak naprawdę to nie jest już 40 godzin, tylko tak realnie to to jest 44%, co nie?
+ Mhm.
+ Teraz, to oznacza, że w tym momencie to już nie zajmuje nam, jak podzielimy sobie to na 8 godzin dnia pracy, nie?
+ To nie zajmuje nam już 5 dni, tylko tak naprawdę duration to będzie raczej 6.
+ Jeżeli doliczymy jeszcze jakieś inne przerwy, które mamy, typu obiad, tego typu rzeczy,
+ no to może się okazać, że to tak naprawdę jest 7, nie?
+ I to jest dość istotne, żeby rozumieć czym się różni effort or duration,
+ że jak podajecie estimację, w szczególności jeżeli robicie estimację w dniach,
+ to żeby rozumieć, że ostatecznie mnie jako odbiorcę biznesowego, jako klienta,
+ to raczej będzie interesować na kiedy to będzie, a nie ile to zajmie.
+ Tak, tak.
+ I to jest różnica, nie?
+ I jeżeli robicie na przykład estimacje punktowe, to bardzo często wasze velocity, jak już je znacie,
+ to będzie tą wartość dobrze odzwierciedlać, bo velocity będzie mówiło, ile realnie technicznie to zajęło.
+ Tak, ile punktów jesteśmy, ile, no.
+ Więc technicznie macie to wbite od razu w wasze estymki, że wiecie, że macie velocity na poziomie 20,
+ to znaczy, że w ciągu tygodnia, w ciągu jednego sprintu tyle punktów jesteśmy w stanie dowieźć,
+ czyli to tam są te przerwy, nie?
+ Gorzej, jeżeli w trakcie, kiedy robiliście mierzenie velocity, to akurat nie robiliście żadnych przerw.
+ Ups.
+ To wtedy, dlatego warto swoje velocity cały jakiś czas obserwować.
+ Pamiętaj, im niższe velocity, tym lepiej dla was.
+ Tego nie sprzedawajmy?
+ Nie, nie, żartuję.
+ Nie, prawda jest taka, że velocity trzeba mierzyć tak cały jakiś czas, nie?
+ No i ono musi być realne, no powiedzmy sobie szczerze, bo to się ciągle będzie rozjeżdżać,
+ jeżeli faktycznie źle zmierzymy, bo w danym tygodniu, nie wiem,
+ nie mieliśmy żadnych spotkań, bo PM był na urlopie, bo klienta nie było,
+ a deweloperzy stwierdzili, że nie chce im się spotykać i nie potrzebowali,
+ nie mieli takiej potrzeby i zwiększył się velocity,
+ no to to będzie miało oddziaływanie na kolejne sprinty, nie?
+ Dlatego w przypadku, jeżeli robicie,
+ opieracie się właśnie na punktach, na koszulkach,
+ to dobrze, żebyście mieli świadomość, kiedy robiliście mierzenie velocity,
+ czy były jakieś odejścia od takiej standardowej normy, którą macie,
+ bo to będzie miało wpływ na to, ile to zajmie,
+ czyli na duration, znaczy na kiedy to będzie, przepraszam,
+ nie ile to zajmie, bo ile to zajmie, to dalej będzie tyle samo,
+ to zajmie 20 story pointów.
+ - No tak. - No.
+ Tylko, że nagle się okaże, że to nie będzie za tydzień, tylko za dwa,
+ bo okazuje się, że nasze velocity jest przekłamane, nie?
+ I powiedziałbym, że to jest chyba trzeci, najważniejszy,
+ tak bym to nazwał, punkt pod uwagę w estimacjach.
+ - Tak, tak.
+ - Jest jeszcze jedna taka dość istotna rzecz,
+ którą zazwyczaj bierzemy pod uwagę na samym końcu
+ i to jest bardziej powiązane z, powiedziałbym, firmami typu jak my, nie?
+ Firmami typu usługowymi, ale w sumie też produktowymi,
+ bo bardzo często projekty albo pewne rzeczy, które estimujemy
+ mogą być robione na długo przed tym, jak coś wystartuje, nie?
+ I estimując zakładacie pewien zespół.
+ Natomiast może się ostatecznie okazać, że ten zespół będzie trochę inny, nie?
+ Że, nie wiem, na przykład...
+ - Miał być dwóch seniorów i dwóch deweloperów.
+ - Miał być dwóch seniorów, ostatecznie będziemy to robić
+ seniorem, juniorem i dwoma deweloperami, nie?
+ I teraz to jest dobrze zweryfikować sobie przed takim startem projektu,
+ jak ta zmiana wpłynie ostatecznie na dostarczanie, nie?
+ Bo jeżeli, na przykład, estimowaliśmy, że będzie trzech dewów,
+ a nagrywamy trzech seniorów, to prawdopodobnie jest szansa,
+ że ten projekt dojedzie szybciej, nie?
+ Czyli ta duration będzie tak naprawdę krótsza.
+ Natomiast może być przeciwną sytuację, nie?
+ Może być przeciwną stronę, że...
+ - Miał być trzech seniorów, a jest jeden senior i dwóch juniorów.
+ - Tak. I teraz, jaki to będzie miało wpływ?
+ I to jest coś, co też warto, żeby sobie spojrzeć,
+ jak startujecie projekt, jak estimujecie go,
+ nawet w firmach produktowych, wasz team też może się zmieniać.
+ W przypadku firm, które estimują w punktach,
+ to od razu velocity tak naprawdę jest nieznane.
+ I teraz wiem, że można tutaj próbować wróżyć, nie?
+ Że jakie to velocity będzie po zmianie jednego członka zespołu.
+ Ale prawdopodobnie to wam nic dobrego z tego nie wyjdzie, nie?
+ - Tak, no wiadomo.
+ To też nie jest powiedziane, że jak damy juniorów, to będzie wolniej, nie?
+ - Tak. - Tego nie wiemy.
+ Po prostu musicie dopasować sobie te estymacje pod ten zespół.
+ - Tak. I to właśnie zależy od momentu, kiedy tak naprawdę te estymacje robicie, nie?
+ No i to wszystko, co teraz powiedzieliśmy, to jest kontekst.
+ - To już mniej więcej wiemy, co robimy.
+ - Mniej więcej wiemy, co robimy.
+ Więc teraz może odpowiem, jak w takim razie my naprawdę estimujemy.
+ - OK. OK.
+ - To będzie ciekawe doświadczenie.
+ Taka najciekawsza rzecz, którą mogę powiedzieć na początku,
+ i to jest właśnie powiązane z kontekstem.
+ Zrobiliśmy kiedyś taki eksperyment.
+ Wzięliśmy dokładnie tak samo opisany projekt, wiecie, taką tabelkę z rzeczami.
+ Daliśmy to około 10-15 osobom w TSH.
+ Wszyscy mieli dokładnie te same rzeczy tam wpisane,
+ ale nie było żadnej osoby, która w pewnym stopniu panowała nad tym, jakie są ustalenia.
+ Po prostu każdy, tak jak to zrozumiał, tak jak sobie wczytał, miał to wyestymować, nie?
+ Na 15 osób miałem 15 różnych estymacji.
+ - Uuuu! - Kto by pomyślał?
+ - Teraz żeby było śmieszniej.
+ Rozrzut, w zależności od tego, czy to jest back-end czy front-end,
+ potrafił być od tam 30 dni do 92.
+ - No dość sporo.
+ - I teraz, czy to znaczy, że ktoś się pomylił?
+ Prawda jest taka, że nie.
+ Bo wszystko zależy od tego, jaki kontekst sobie założyliśmy.
+ I teraz, to mówimy w takim kontekście dość istotnym,
+ bo wiele firm ma taką praktykę, że projekt estymuje jakiś architekt,
+ bardzo często my z Andrzejem estymowaliśmy projekty, czasami nasi team menedżerowie,
+ bardzo często ten projekt jest estymowany na bardzo wczesnym etapie,
+ żeby znać tak zwany ballpark, nie?
+ Czyli ile to mniej więcej może zająć, nie?
+ - Takie pi razy drzwi. - Tak, takie pi razy drzwi.
+ No ale potem ktoś inny to będzie implementować.
+ I teraz, częstą praktyką, którą się spotkałem,
+ to jest, że dajemy temu zespołowi ten sam projekt,
+ czyli to samo, co dostał architekt na przykład,
+ albo ta osoba, która je estymowała, i oni sami je estymują.
+ - Taką reestymację na początku. - Taką reestymację robią, dokładnie, nie?
+ Pomysł świetny, problem w tym, że bez znajomości kontekstu pewnych ustaleń,
+ które tutaj właśnie mówiliśmy, że, nie wiem, pewne decyzje np. spisywać,
+ czy mieć gdzieś zawarte, to ten zespół wyestymuje ten projekt,
+ ale według swoich ustaleń, według swojego kontekstu, nie?
+ Czyli np. założenie było, że będziemy mieli jakość na poziomie 100% pokrycia testami,
+ zespół wyestymuje, że eee, po co tam testy, nie?
+ - No, damy radę bez. - Damy radę bez, nie?
+ I nagle jesteśmy na etapie totalnego rozjazdu, nie?
+ Gdzieś, nie wiem, eestymacja architekta zajęła więcej,
+ eestymacja zespółu mniej, ale może być też na odwrót, nie?
+ - I teraz kto ma rację? No wszyscy mają. - Wszyscy mają rację.
+ - Wszyscy mają rację, bo każdy ma swój kontekst, tak? - Każdy ma swój kontekst.
+ Więc to, co my np. lubimy robić, to jest taki pierwszy, najważniejszy, bym powiedział, punkt,
+ to jeżeli robimy reestymację, to zawsze robimy je z tą osobą, która oryginalnie estymowała.
+ To jest osoba, która zna kontekst, to jest osoba, która tak naprawdę wie,
+ co się kryje pod konkretnymi punktami i to jest takie, my to nazywamy trochę
+ - challenge'owanie eestymacji, nie? - Tak, dokładnie. Ja się zgadzam,
+ to jest bardzo dobra, bardzo dobra rzecz, bo to jest wiesz, głupi przykład nawet z tym
+ logowaniem, tak? Klient np. zabroni używać jakichś zewnętrznych serwisów
+ do autoryzacji i architekt, który to eestymował, o tym wiedział i dał tam, nie wiem,
+ 10 dni na całą tą autoryzację, po czym przychodzi zespół, przestań, przecież użyjemy
+ czegoś gotowego, zrobimy to w dwa dni. - No, dokładnie, nie? A nagle się okazuje,
+ że to jest niemożliwe, nie? I teraz wyobraźcie sobie, że pójdzie ta eestymacja gdzieś,
+ to już jest klepnięte, nie? I nagle trzeba się z tego wycofywać. To jest straszne.
+ Nie chcę nikomu z was polecać tego, żebyście musieli to przeżyć,
+ nieważne, firma produktowa, firma czy software house, naprawdę warto na samym końcu
+ zweryfikować sobie eestymacje z developerami, ale tak, żeby jednocześnie była osoba,
+ która oryginalnie to eestymował, nie? To, co my zakładamy zawsze w eestymacjach,
+ to, że pracujemy w scramie, nie? I to znaczy, że my od razu bierzemy pod uwagę,
+ że ten zespół nie będzie codzić ciągiem 8 godzin, nie? - Tak, bo są to wszystkie
+ spotkania. Chociażby nawet, wiesz, każdy dzień jest daily, tak? Niech do tego dojdzie jakieś,
+ nie wiem, techniczne weekly, bo czasami też tak sobie zespoły robią. Zawsze masz jakiś
+ planning, refinement, retro i tak dalej, więc faktycznie to 10% czasu na te sprinty
+ zawsze gdzieś tam wypada. - Więc to zawsze bierzemy pod uwagę. I analogicznie,
+ mało kiedy estimujemy pod najlepszych developerów w firmie, zazwyczaj szukamy
+ takiej średniej i estimujemy pod tego średniaka, czyli średniego seniora,
+ średniego juniora, średniego developera, bo to nam pozwala w razie czego...
+ - Maneurować. - Maneurować ludźmi, nie?
+ - Tak, i ważne właśnie, żeby to jeszcze patrzeć, jaki ma być skład zespołu,
+ nie mówię tutaj osobowo, tylko właśnie poziomowo, z jakim takim mniej więcej velocity
+ ktoś tutaj przyjdzie. - Tak, i to jest coś, co u nas tak naprawdę architekci bądź osoby,
+ które estimują, na samym końcu tak naprawdę pada do nich takie magiczne pytanie,
+ OK, jaki skład proponujesz, nie? I my tak naprawdę już na etapie estimacji
+ mniej więcej widzimy, że OK, ten projekt na przykład tutaj, nie wiem, będzie
+ skomplikowana, architektura mikroserwisowa oparta o eventy, wiemy, że potrzebujemy
+ seniora na back-endzie, nie? Tu, nie wiem, będziemy budować jakieś mikrofronty,
+ musimy mieć kogoś z mikrofrontami... - Kto jeszcze to ogarnie, nie?
+ - Kto to ogarnie lub ten architekt będzie musiał mieć tą wiedzę, żeby na pewno
+ to ogarnąć bądź musi być tam osoba, która to po prostu ogarnie, nie? I takie
+ zebranie, powiedziałbym, najbardziej kluczowych aspektów technologicznych,
+ technicznych jest mega istotne tu, bo potem trzeba po prostu dobrać sobie pewien
+ skład, bo tak jak powiedzieliśmy na początku, nie? Jeżeli nie mamy tego, no to trzeba
+ założyć, że ten zespół będzie się musiał tego nauczyć, co może być w przypadku
+ większego skomplikowania, no dość dużym buforem niestety.
+ - Tak, ale czasami są takie przypadki, że na przykład wchodziliśmy w projekt,
+ gdzie zespół faktycznie musiał się nauczyć jakiegoś rozwiązania, ale poszło im to tak
+ sprawnie, tak im siadła jakaś tam nowa biblioteka czy technologia czy cokolwiek,
+ że dowozili projekty przed czasem, nie? - Tak, natomiast tak czy siak nie można o tym
+ zapomnieć. - Tak, tak, tak, ale pamiętajmy, że dowiezienie czegoś przed czasem jest
+ tak samo nieodpowiednią estymacją tak naprawdę, nie? - Jest, tak.
+ - Wiesz, wiesz, że to jest bardziej pozytywne, no, możemy się cieszyć, dowiedzieliśmy coś
+ szybciej, ale w tym momencie wiemy, że okej, ale estymacje to, żeśmy zrobili źle.
+ - Tak, wiemy, że estymacja była niepoprawna, natomiast, no, efekt powiedziałbym był bardziej
+ radosny, nie? Jeżeli ktoś się pisał na to, że to zajmie tyle i tyle, a nagle jest
+ wcześniej, no to spoko. - OK, to jest plus, ale mówię, ale estymacja była zła.
+ - No chyba, że masz już zaplanowane kampanie marketingowe na tamten czas, a okazało się,
+ że dwa miesiące wcześniej kończymy i nie możesz przesunąć terminu.
+ - Tak, i nie masz co robić zespółem. - Tak, i wtedy jest tak, OK.
+ Więc to jest, to jest tak naprawdę kolejny punkt, który my na bieżąco bierzemy pod uwagę.
+ Jest też sposób, w jaki my estymujemy. Przez to, że zrobiliśmy tyle, no, dość dużo
+ projektów, to w wielu aspektach jesteśmy w stanie sobie to porównać do czegoś innego.
+ Po prostu można powiedzieć, że chyba zrobiliśmy już projekt z każdej możliwej branży.
+ Praktycznie zaimplementowaliśmy wszystko łącznie z bankami, więc już wiemy mniej więcej,
+ ile zajmie zrobienie takiej i takiej rzeczy, nie. I na tej podstawie, zbierając całe to
+ doświadczenie w firmie, które mamy, to my naprawdę estimujemy przez porównanie, nie.
+ - Tak, jak najbardziej. I tak jak wszędzie mogą się zdarzyć jakieś błędy i niedomówienia,
+ dlatego tak ważny jest ten kontekst i spisywanie tych informacji, jakie były założenia do
+ podjęcia takiej, a nie innej decyzji, do tej estimacji, do tego akurat konkretnego
+ feature'a powiedzmy, nie.
+ - No, bo wiecie, ten przykład z tym logowaniem to jest naprawdę najlepszy przykład tutaj,
+ nie. Ale był też przykład z tabelkami swego czasu, nie, że tabelka może oznaczać coś
+ kompletnie innego, nie.
+ - Oj, zupełnie, to jest studnia bez dna.
+ - To jest bardzo istotne, żeby na przykład gdzieś oznaczyć, żeby na przykład ten
+ architekt albo ktoś wiedział, kto będzie potem na spotkaniu z zespołem "Hej, tu nie
+ kombinujcie, bo ta tabelka w ogóle nie ma być jak WD. Ta tabelka to ma być taki
+ chamski material design, wyciągnięta 1 do 1, jedyne co to zmieniamy kolorki".
+ - I koniec, i to zostaje.
+ - Paginacja w normalny sposób, tyle, nic innego. Co najwyżej kolumny dojdą, nie,
+ ale to wiecie, to tam dodajecie pyk, pyk, pyk i koniec, nie.
+ - Tak, i to jest ważna rzecz, bo teraz zespół na planingu z klientem, czy z
+ produktownerem, musi wiedzieć, co on ma powiedzieć, bo wtedy przyjdzie taki ktoś i
+ powie "Hej, hej, ale dobra, ja bym tak chciał jeszcze, żebym miał taki inline edit
+ w tej tabelce, żebym mógł sobie to od razu zmieniać". I w sumie nie chciał mi tej
+ paginacji "Zróbcie mi to takie, wiesz, zwirtualizowane, żeby to się doczytywało",
+ nie. I wtedy zespół powie "Ok, bo klient tak chciał, bo produktowner tak chciał",
+ ale "Hej, wystymowaliśmy to w zupełnie inny sposób".
+ - To jest to, co my nazywamy asertywnością tak naprawdę, że pamiętajcie,
+ co estymowaliście i w sytuacji zmiennych wymagań od razu uruchamiamy tryb "Ok,
+ możemy to zrobić, ale musimy to przeestymować" lub wersja druga "Ok,
+ możemy to zrobić, ale prawdopodobnie to znaczy, że czegoś innego nie dowieziemy,
+ będzie trzeba to ściąć". No i teraz pytanie, czy zmienia się deadline, nie.
+ Takie najważniejsza rzecz chyba, którą wam zawsze tutaj będziemy powtarzać,
+ każdy projekt ma deadline. - Każdy. - Nie ma projektu bez deadline.
+ Pytanie, czy o nim wiecie, czy nie. - Tak. No, to jest kolejny temat.
+ Ja myślę, że to dziś porozmawiamy jeszcze w jakimś innym odcinku o całym
+ zarządzaniu projektem, o roadmapach i o tym, jak to wygląda od tej strony
+ takiego właśnie zarządzania projektem.
+ Zaprosimy sobie jakiegoś PM-a albo kogoś od nas z firmy i zgrilujemy go tutaj.
+ - Może my powinniśmy się nie nazywać tab wersus spacje, tylko jakiś coś z roaster.
+ - No w sumie. - Nie, ale serio.
+ Każdy projekt ma deadline i dlatego warto sobie, kiedy są zmienne wymagania,
+ to naprawdę zastanowić, OK, czy to, jak to ponownie wyszacować i od razu jaki to
+ będzie miało wpływ na deadline. Jeżeli się okaże, że deadline jest nieprzesuwalny,
+ no to wtedy automatycznie rozmawiamy znowu o skołpie, nie.
+ No są też inne możliwości, tutaj nie powiem na głos jakie, ale to możecie się
+ domyślić sami, nie, ale to też chodzi o to, żeby to, jeżeli się na to piszemy,
+ to żeby wszyscy byli świadomi, że się na to piszemy, nie.
+ Bo to wiesz, równie dobrze możemy powiedzieć, OK, dobra, możemy też ściąć jakość gdzieś,
+ nie, rozwiązanie jest multum, bardziej chodzi o to, żeby świadomie podjąć
+ konkretną decyzję w tym momencie. - Tak, no i trzeba zarządzić tym po prostu
+ tak naprawdę w odpowiedni sposób. - Tak, to jest tak zwane zarządzanie
+ zmianą, nie. I to jest mega otwarty temat, jak tak naprawdę to robić.
+ No i teraz to dla nas jest chyba, powiedziałbym, ostatni punkt, który my tutaj
+ często, który teraz poruszaliśmy. Mianowicie, jak zrobicie wszystkie te punkty,
+ w sensie, jak już wyestymujemy projekt, to naszym zadaniem potem jest pilnowanie,
+ czy my naprawdę idziemy zgodnie z czasem. I to jest to, co z Andrzejem powiedzieliśmy
+ na samym początku. Możemy estymować w punktach, w koszulkach, nas ostatecznie
+ będzie interesować, czy suma sumarom to będzie...
+ - Czyli 7 grudnia będzie ten projekt dowieziony. - Tak, dokładnie, nie.
+ Więc możecie nawet wewnętrznie już potem w projekcie estymować sobie, nie wiem,
+ na paluszkach, nie. - No, co chcecie.
+ - Dla nas ostatecznie będziemy patrzeć na pewną road mapę, na pewien timeline
+ i analizować, czy te zadania, które były tak naprawdę tutaj do zrealizowania,
+ czy one naprawdę idą w takim tempie, że na tego 7 grudnia ten projekt będzie, nie.
+ - No, wystarczy dowieźć, nie. - Wystarczy dowieźć.
+ - No, będzie git. - Nie no, tak jak mówimy,
+ estymacje to jest trudny temat, nie. - Tak, i każdy bez znaczenia na jakim
+ poziomie doświadczenia jest tak naprawdę, każdy się z tym styka i...
+ I mówię, pierwsze estymacje z przed startem projektu, ale potem tak naprawdę co sprint
+ te estymacje się pojawiają, jest reestymacja i tak dalej, więc każdego to dotknie.
+ - Natomiast tak jak mówimy, nie, warto pamiętać o tych rzeczach,
+ które na tą estymację wpływają i na tej podstawie podejmować te decyzje, nie.
+ I teraz to jest istotne, żebyście rozumieli kontekst, bo, wiesz,
+ tutaj mówimy o projektach przed, ale jest piękna sytuacja, piękny przykład
+ tej samej sytuacji w projekcie, który już trwa. Jesteś na urlopie miesięcznym,
+ wracasz, dostajesz taska, widzisz, że masz zrobić endpoint, jakiś tam pagina,
+ wyzwacający takie i takie dane, super. Patrzysz na estymkę 1 w story pointach,
+ myślisz, kurde, to w życiu nie zajmie 1, ale i tak go robię, nie.
+ Po czym okazuje się, że pod spodem był kontekst, wiesz co, ten endpoint, to tym CMS-em
+ trzeba walnąć. Tam trzeba tylko wpisać jedną rzecz i tyle.
+ - No tak, dokładnie. Znaczy, bardzo dużo rzeczy, o których tutaj powiedzieliśmy,
+ to się i tak przekłada na codzienny projekt, nie. Zawsze musimy znać te same założenia.
+ Na projekcie jest o tyle łatwiej, że powiedzmy, mamy już opisane zadania,
+ czego powinniśmy mieć albo opisujemy w trakcie na jakimś refinementsie.
+ I prawdopodobnie macie więc, jesteście na tym etapie zbierania danych o projekcie,
+ że macie ich bardzo dużo i wszystko jest bardzo szczegółowe.
+ Prawdopodobnie, jeżeli idziecie z cramem, no to wasze definition of ready będzie
+ określać, że ten zadanie musi być opisane, muszą być wszystkie informacje, nie.
+ Gdzie my bardzo często tutaj mówimy o sytuacji, kiedy jeszcze nie mamy tych
+ wszystkich informacji, to jest tak zwany ten educated guess, że na bazie trochę naszych
+ doświadczeń, tego co może być wymagane, przewidujemy trochę, ile to tak naprawdę zajmie, nie.
+ I dopiero potem w trakcie zbieramy kolejne informacje, które wpływają na tą estimację.
+ Ona może być niższa, może być wyższa, ale bardzo często też wtedy już myślimy
+ w pewnym kontekście, jak sprawić, żeby to się jednak zamykało w tym konkretnym
+ obszarze czasowym, a nie, żeby nagle, wiecie, wyleciało nam w kosmos.
+ Tak, no i od razu, jak widzicie jakiś rozjazd, to zgłaszać, rozmawiać, reestymować i działać.
+ Dokładnie.
+ A nie zamieść to pod dywan i martwić się potem na koniec deadline'u, że oj, oj, nie dowiedzi.
+ Dokładnie. Asertywność, słowo klucz dzisiejszego...
+ I komunikacja.
+ I komunikacja i myślę, że tym możemy tak naprawdę tutaj zakończyć.
+ W razie pytań, śmiało możecie uderzać do mnie i do Andrzeja.
+ Nasz LinkedIn jest dla was.
+ LinkedIn, Discord, TSH.io/programowanko, Mail, Podcast, Małpa TSH.io.
+ Komentarze na YouTubie też są wasze.
+ Jeżeli się coś pojawi, śmiało będziemy odpisywać.
+ No to co? To chyba do następnego, nie?
+ Myślę, że tak. Dzięki wielkie i do usłyszenia.
+ Cześć.

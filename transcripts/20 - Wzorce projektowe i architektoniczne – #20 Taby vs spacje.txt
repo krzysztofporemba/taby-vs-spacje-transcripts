@@ -1,0 +1,239 @@
+ Witam Cię w podcaście "Tabby vs. Spacje",
+ miejscu, gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać, co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacje".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef dział frontend w The Software House.
+ Ostatnio mnie naszła taka rozk mina, że IT się zmienia,
+ co chwilę, wiesz, nowe technologie, nowe obszary, blockchain, data science, nie?
+ - Wszystko takie. - Frameworki na froncie.
+ Frameworki na froncie, tak. Nie wiem, jak tam ten...
+ - Jest ta stronka dalej, jak dużo czasu minęło? - Tak, dalej jest.
+ Ale powiem Ci, trochę się ostatnio spokoiło.
+ Czyli mówisz, że cyfra "K" już powyżej 0.
+ [śmiech]
+ - Czyli jednak nie. - Okej.
+ [śmiech]
+ Natomiast jest jedna rzecz, która w IT jest z nami od dawien dawna, nie?
+ Wzorce projektowe i wzorce architektoniczne.
+ To jest coś, co jest, powiedziałbym, takim typowym dinozaurem, nie?
+ Cały czas jest z nami, praktycznie w niezmienionej postaci.
+ I to, o czym dzisiaj chciałbym pogadać, to czy to wzorce dalej mają sens, nie?
+ Czy dalej jest jakieś takie miejsce, że, albo w ogóle powód, żeby się ich uczyć,
+ żeby je poznawać, żeby je, no, w sumie wykorzystywać.
+ Czy one w ogóle są potrzebne, czy one w ogóle są dla nas, no, użyteczne, nie?
+ Dobra, no ale to może faktycznie zacznijmy od tego, czym te wzorce w ogóle są.
+ Bo młodzi programiści mogą nawet nie wiedzieć czasami, że jest coś takiego jak wzorzec projektowy.
+ - Tak, dowiedzieliśmy się dzisiaj, chwilę przed tym nagraniem, nie? - Dokładnie.
+ Że nawet starsi programiści, w sumie młodzi programiści, starsi programiści, jak byli młodymi programistami,
+ okazuje się, że mogą nie wiedzieć, że coś takiego było, bo tego często na studiach nawet tego nie uczą.
+ Dokładnie. Dla mnie taką najprostszą definicją wzorca projektowego będzie wymyślenie sposobu
+ na rozwiązanie jakiegoś problemu, tylko to rozwiązanie musi być na tyle genericzne,
+ żebyś mógł to stosować później w innych projektach, w innych nawet językach programowania,
+ ale żebyś zawsze rozwiązywał ten sam problem. To będzie taka najprostsza definicja dla mnie.
+ No, ja na to patrzę trochę, wiesz, z takiej punktu widzenia algorytmów, nie?
+ Że, wiesz, jak na przykład mamy zrobić sortowanie, to gdzieś tam na studiach albo w liceum nauczyłem się,
+ że jesteś taki jak quick sort, jakieś sortowanie bąbelkowe, przez wstawianie jakiś milion różnych algorytmów
+ i w sumie mogę sobie wybrać jeden z nich, żeby rozwiązać ten problem, że chcę posortować, nie?
+ Tak, dokładnie.
+ Jak patrzę na wzorce projektowe, to znowu mam milion dziwacznych nazw, nie?
+ Jakieś tam fabryki, obserwatory, publish, subscriber, command, no, ogromną rzeczę tak naprawdę możliwości,
+ ale to, co tak naprawdę powinienem wiedzieć, to nie jak się ten wzorzec nazywa,
+ tylko wiedzieć, że okej, jak mam taki problem, to powinienem wykorzystać coś takiego
+ albo że mogę wykorzystać coś takiego.
+ O, dokładnie. To jest bardzo ważna rzecz, bo teoria teorią, ale no jednak programiści muszą rozwiązywać pewnego rodzaju problemy,
+ z którymi się spotykają w swoich aplikacjach.
+ Natomiast właśnie, wiesz, gdyby sobie zbudować taką książkę, taką magiczną księgę, nie?
+ Która zawiera, nie wiem, problem, rozwiązanie, to prawdopodobnie tam znalazłoby się dokładnie wzorce projektowe, nie?
+ Tak, no, ale wtedy Google by zrobiło swoje AI i już byśmy nie mieli pracy.
+ Potem wchodzisz w takie coś i jak zbudować wyszukiwarkę i tutaj, wiesz, lista, to, to, to, to, to.
+ Poskładaj to z klocków, dziękuję. Na razie wchodzimy w no-code.
+ [śmiech] Tak, o, dokładnie, no, to jest dobry przykład.
+ No ale właśnie, to tak z naszego doświadczenia, kiedy ostatni raz wykorzystałeś świadomie?
+ Bo ja bym chciał odseparować od siebie to nieświadome wykorzystanie wzorców, bo do tego dojdziemy zaraz, nie?
+ Tak.
+ W ilu sytuacjach wzorce wykorzystujemy, a nawet o tym nie wiemy, a kiedy świadomie to zrobiłeś?
+ Ok, dobra, ale tutaj patrząc tak, że na froncie, w reakcie, React ma dużo jakichś swoich też wzorców, czy to nawet jakieś providery w kontekście,
+ czy custom hooki też są wzorcem projektowym, więc tak, świadomie je wykorzystuję robiąc coś w reakcie, nie?
+ Więc, ale jeśli miałbym się tak skupić i że świadomie, nie wiem, zrobiłem jakiegoś Observera albo jakąś fabrykę itd.
+ ostatnimi czasy, nie wiem, nie przypominam sobie, wiesz, na pewno to robiłem, mając już jeszcze jakieś lata doświadczenia,
+ ale nawet się nad tym nie zastanawiam, czy to jest jakiś wzorzec projektowy, nie?
+ To powiem ci, ja mam trochę inne doświadczenie na back-endzie, głównie przez to, że po prostu są pewne aspekty, taki, nie wiem, taki głupi przykład, nie?
+ Bardzo często budujemy systemy, które wymagają jakiejś konfiguracji, konfiguracji zależnej od konkretnego providera, od konkretnego klienta, nie?
+ Możecie sobie to tak zwizualizować, że mamy klienta, który, mamy system, który wymaga wysyłki maili,
+ to klient dostarcza nam odpowiednie tam kredensiale, dostępy i też sam definiuje, jakiego systemu mailowego będzie wykorzystywał,
+ czy to będzie jakiś tam zbudowany na serwerze SMTP, czy to będzie jakiś MailJet, SendGrid, MailChimp, cokolwiek, jakiś taki zewnętrzny provider, nie?
+ I teraz bardzo często, jak widzimy taki problem, to co najpopularniejsze rozwiązanie, if A to B, nie?
+ Albo switch.
+ Albo switch, tak, switch to seniorzy, nie?
+ Switch to seniorzy, juniorzy i regularzy, czy tam mediorzy, to oczywiście to muszą być ify, to wszyscy znają już to rozgraniczenie, nie?
+ Natomiast jest jeszcze poziom wyżej, nie? Poziom wyżej to jest właśnie zastosowanie pewnych wzorców projektowych, na przykład wykorzystanie strategii do tego, nie?
+ Schowanie to za wspólnym interfejsem, za jakąś taką wspólną logiką, a następnie budowanie, dodawanie kolejnych integracji,
+ które, no, będą mniej kosztowne tak naprawdę dla nas po każdej kolejnej, nie?
+ I teraz, gdybym tylko znał wzorzec, teoretycznie wzorzec, że jest coś takiego jak strategia, no to nie wiem, czy bym wiedział, kiedy to wykorzystać.
+ Natomiast przez to, że miałem pewną sytuację, kiedy, pewną konkretną sytuację zachowanie i wiedziałem, że w takich konkretnych, takich wytycznych,
+ powinnam wrócić do tego wzorca, to po prostu już wiem teraz tak na przyszłość, że ok, za każdym razem, jak jest coś takiego, to rozważam ten wzorzec.
+ To nie jest tak, że go używam automatycznie, tylko go rozważam, nie?
+ To właśnie to trzeba dobierać narzędzia do danego problemu, nie? To jest ważne.
+ I teraz idąc dalej, jest inny ciekawy wzorzec projektowy w sumie, który bardzo często na back-endzie się wykorzystuje.
+ Zamiast tak, za każdym razem wrzucać SQL-ki w kontroler czy tam w serwis, nie?
+ To jest taki słynny wzorzec na R, Repository, który praktycznie każdy ORM obecnie posiada, nie?
+ Ok.
+ Który nie jest tylko i wyłącznie do ORM-ów, tak żeby było śmieszniej, nie?
+ Że równie dobrze to można wszystko schować za Repozytorium. Wszystko, co jest związane z dostępem do danych.
+ Ale to jest pewien wzorzec, który właśnie jest zbudowany po to, żeby zamknąć w jakimś jednym miejscu dostęp do danych na wszelki wypadek,
+ że gdybyśmy mieli zmienić sposób w jaki one są przechowywane, to zmienimy sobie to wszystko w tym jednym miejscu,
+ a nie, że w każdym kontrolerze teraz będziemy szukać SQL-ek po to, żeby to wykorzystywać.
+ I tu widać taką pewną ewolucję, u nas przynajmniej, na back-endzie, że wraz z takim doświadczeniem programistów,
+ właśnie ilość tych takich rozwiązań związanych ze wzorcami, ich wykorzystania znacznie rośnie, nie?
+ Że coraz częściej je widzisz w kodzie.
+ Ma to sens, ma to sens. Wiesz co, jeśli chodzi o front, no to tutaj tak naprawdę, no ja się mogę tutaj najbardziej skupić na tym reakcie,
+ bo tam jest dużo takich wzorców typu na przykład Compound Components, który gdzieś tam pozwala przekazywać te propsy już z poziomu komponentów,
+ nie ma tego prop drillingu, czy wiesz, czy custom hooki, konteksty z providerami, no tego jest cała, cała masa.
+ Ale ja bym tutaj jeszcze dodał do tego to, co na początku mówiliśmy o tych wzorcach projektowych,
+ czy my zawsze je świadomie używamy i czy wiemy, że one są, nie?
+ Bo dla mnie to jest taki przykład, jak nie wiem, mam do odkręcenia śrubę i powiedzmy jestem zielony, nie?
+ To dobrze by było wiedzieć, że do tego można użyć na przykład, nie wiem, klucz jakiś, tak, żeby sobie to odkręcić,
+ a nie koniecznie młotek albo kombinerki, nie?
+ Więc ta świadomość, wydaje mi się, że każdy sobie powinien te wzorce chociaż przeczytać teoretycznie,
+ żeby wiedzieć o ich istnieniu, żeby chociaż trochę mu świtało w podejściu do rozwiązywania tego problemu, nie?
+ Ciekawą historię właśnie, kiedy fakt, że wiedzieliśmy, jak pewna rzecz jest zbudowana i pozwolił nam tak naprawdę dostarczyć pewne rozwiązanie,
+ mogę tutaj przytoczyć, swego czasu pewnie wielu z nas, wielu frontendowców kojarzy taką bibliotekę jak Redux.
+ Ja nie słyszałem, pierwsze słyszę.
+ Więc Redux to jest taka biblioteka do zarządzania stanem, aplikacji, ciekawa rzecz, często łączona.
+ Muszę sprawdzić, wygoogluję to sobie.
+ Tak, sprawdź sobie. Często jest wykorzystywana, do niedawna przynajmniej, była wykorzystywana takimi siangularami, Vue, Reactami, takie mało popularne frameworki.
+ Okej, okej.
+ Taka nisza, nie?
+ No rozumiem, dokładnie mało kto zna.
+ I to jest ciekawe, bo przez długi czas był taki hype, nie, swego czasu, że praktycznie każda aplikacja frontendowa, nawet jak tego nie potrzebowała, to miała Redux.
+ No tak, wiem, przerabialiśmy to.
+ I biblioteka sama w sobie była super, natomiast miała jedną wadę, w którymś momencie przestała działać na IE8.
+ My niestety mieliśmy pewnego klienta, gdzie musieliśmy wspierać IE8, musieliśmy go wspierać ze względu na takie aspekty biznesowe.
+ Po prostu tamten rynek przynosił bardzo dużo kasy, a tam na konkretnym rynku, no niestety, ludzie wykorzystywali IE8, nie?
+ Dziwne, mają pieniądze i korzystają z IE8.
+ No bywa, nie?
+ I teraz okazuje się, że trzeba zbudować własnego Reduxa.
+ I wchodzisz tak naprawdę w ten moment, kiedy zastanawiasz się, jak to działa, nie?
+ I okazuje się, że tak naprawdę Redux to jest połączenie dwóch bardzo popularnych wzorców na frontendzie.
+ Obserwera, który jest praktycznie wszędzie. Wszystkie listenery, które robicie, to jest Observer.
+ Tak, to jest Observer.
+ I Publish Subscribera, czyli takiego bardziej broadcastu, uzależnionego od topiku, a nie od tego, że na konkretny komponent chce nasłuchiwać coś w ten styl.
+ Że bardziej eventy, a nie notyfikacje, bo to jest taka pewna różnica.
+ I fakt, że wiedzieliśmy to, pozwoliło nam bardzo szybko tak naprawdę to zbudować, nie?
+ Bo ok, dobra, no to zbudujmy taką mini Reduxa, nie?
+ Oczywiście nie mieliśmy wszystkich możliwych feature'ów.
+ Tam Redux pod spodem ma mega dużo optymalizacji od strony takiej wyłapywania różnic, co się zmieniło tak naprawdę, takich diff'ów.
+ Nie mieliśmy tego, bo nie potrzebowaliśmy też na takim poziomie, nie?
+ No tak, na tym poziomie to.
+ Ale pozwoliło nam to zbudować po prostu pewną taką szynę danych, nie?
+ Która działała na IE8.
+ Która działała na IE8, nie? I to był wielki sukces, bo pozwoliło nam to w sumie dewelopować szybciej, lepiej i no tak naprawdę dostarczyć konkretną wartość biznesową.
+ Tutaj podkreślmy, że jeszcze, że wtedy Kontekst nie był dostępny w internecie.
+ Nie, no nie, to było tak ohoho, lat temu, wydaje mi się, że z siedem, nie?
+ Wtedy nikt nawet nie myślał o tym, żeby w reakcie był Kontekst.
+ [śmiech]
+ Ani Huki, więc to trochę inny świat.
+ Natomiast, wiesz, tak samo jak spojrzymy na przykład na Angulara.
+ Angular w moment, kiedy przechodził z wersji 1.0 na wersję 2 i wyżej, nie?
+ Teraz tam nie wiem, która jest w wersji, ale na pewno jest dwucyferkowa już w tym momencie.
+ To, to przez to, że wykorzystują Ericsa, to bardzo dużo właśnie takich wzorców behawioralno-komunikacyjnych wykorzystują, nie?
+ Właśnie Observery znowu, bo tam jest całe Observables, PubSuby, które tutaj się często będą nazywane Subjectami.
+ Cała tak naprawdę sposób działania formularzy, o ile pamiętam, w Angularze, bazuje właśnie na konkretnych wzorcach projektowych.
+ I nie musimy tego tym wiedzieć. Wiemy po prostu, że to tam jest.
+ Natomiast ta wiedza, jeżeli wiesz jak to działa, wiesz czym to jest, mimo wszystko pozwala ci wejść głębiej i zrozumieć.
+ Tak, to otwiera trochę to myślenie, nie?
+ Tak, pozwala właśnie lepiej wykorzystać to, co tak naprawdę masz dostępne pod spodem, nie?
+ I wydaje mi się, że tutaj warto podkreślić pewną różnicę, bo są dwie grupy wzorców, takie naprawdę, nie?
+ Są wzorce projektowe, o których my tu mówimy, o tych takich, wiesz, podstawowych takich, nazwijmy to, building blockach.
+ I są wzorce architektoniczne, nie? Czyli to, jak budujemy całe aplikacje, nie?
+ I na razie tak naprawdę posiłkujemy się, mówimy tylko o wzorcach projektowych, natomiast z drugiej strony mamy wzorce architektoniczne, nie?
+ Jakieś właśnie MVP, MVP, MVP, jest to lepszy wzór.
+ Generalnie tych MV gwiazdka to jest dużo, nie?
+ Ale wiesz, co tutaj faktycznie przy wzorcach mogli zastosować skrót MVP, most valuable pattern?
+ Z tego, co pamiętam, to jest wersja MVC, która zamiast view ma presenter, tylko właśnie nie pamiętam, jaki był tam końcówką, nie?
+ No, ale właśnie jest tych wzorców kilka, nie? I kilka, nawet kilkanaście, nie?
+ I między innymi microservice to też jest wzorzec architektoniczny, nie?
+ CQRS to jest wzorzec architektoniczny, nie? Wszystkie heksagonale i tak dalej i to też jakieś pipe'em filters.
+ To są rzeczy, które jeżeli wiesz, co one rozwiązują, jakie problemy, to jeżeli znasz problem, to wiesz, co zastosowujesz.
+ To dokładnie tego zastosujesz.
+ Natomiast co? Wydaje mi się, że sama znajomość tych wzorców, fakt, że to przeczytaliśmy, raczej nic nie daje.
+ Nic?
+ No w sensie wiesz co? Daje ci to to, że wiesz, że gdzieś tam już ktoś się zmierzył z tymi problemami i jak to przeczytasz i coś ci w tej głowie zostanie, to może być ci po prostu łatwiej, nie?
+ Wiesz czego mi brakuje? Kiedyś znalazłem taką stronkę, jak się uczyłem Ramdy.
+ Ramda to jest ten taki lodarz funkcyjny, tak najłatwiej to chyba porównać, nie? I oni kiedyś zrobili taką ciekawą stronkę, że mówiłeś co chcesz zrobić, że chce wyciągnąć takie i takie dane i podawali ci rozwiązania, nie?
+ Prawie jak Copilot.
+ Dokładnie, prawie jak Copilot. To ja potrzebuję, moim zdaniem potrzebuję czegoś takiego za wzorców projektowych, nie? Że wiesz, mam problem, że chcę zrobić to i to, a to ci mówi użyj tego wzorca, nie?
+ Że z drugiej strony, żeby to tak naprawdę podchodziło.
+ No to było spoko.
+ To jest ciekawy temat, że liczę, że kiedyś ktoś na to wpadnie i kiedyś ktoś to pociągnie i to zrobi, nie? Że od tej drugiej strony podejść do wzorców, bo...
+ No to też było spoko.
+ To jest opisane bardzo często w tych kursach wszystkich, nie? Że kiedy taki wzorzec wykorzystywali, ale teraz, żeby to...
+ Żeby w drugą stronę, no hej, słuchajcie, mam taki problem, dajcie mi wzorzec, nie?
+ A teraz zawsze możesz zapytać kolegi w pracy.
+ No bo wiesz, bo to wzorce, no co, one są z nami od lat, one się praktycznie nie zmieniają. Wiele w IT, mimo wszystko poza technologią, tak od spodu, od takiej implementacji to aż tak się nie zmieniło, nie?
+ Więc te wzorce na razie wychodzi na to, że one są dalej brzydeczne.
+ No tak, to jest trochę, nie wiem, jak wzor matematyczny, tak? Wiesz, tam rozwiązywanie jakiegoś problemu. Wiesz, to też na przykład ułatwia pracę w zespołach typu, nie wiem, nie musisz komuś tłumaczyć, żeby nasłuchiwał czegoś tam.
+ Zrób tam Observera, nie?
+ No, na przykład.
+ Wiesz, i już wszyscy wiedzą, co mają robić, tak? Każdy po prostu to łapie w mig, nie?
+ Ja nie raz widziałem właśnie na Code Review, jak chłopaki brali, robi review, widzą, że tutaj ktoś robi jakąś dziwną rzecz i mówią, że zamiast bawić się, budować coś takiego, wykorzystaj ten i ten wzorzec.
+ Tak.
+ I tutaj link do wzorca, nie?
+ O.
+ Bo to na pewno ci tutaj pomoże, nie? I to jest też ciekawy sposób na edukację. Natomiast żeby to wiedzieć, żeby to zauważać, to pierw trzeba rozumieć, po co ten wzorzec jest, nie?
+ Więc tak jak mówię, teoria teorią, niestety tutaj potrzebna jest coś trochę praktyka i takie zrozumienie realne, kiedy dany wzorzec wykorzystać.
+ Natomiast pomijając ten fakt, wydaje mi się, że, wydaje mi się, że są chyba jakieś takie wzorce, które, na przykład my byśmy rekomendowali, że niezależnie od tego, czy będziecie je wykorzystywać kiedyś, czy nie, to prawdopodobnie i tak będziecie i może warto je poznać, nie?
+ Warto je poznać.
+ No dobra, a tutaj jeszcze jedna ważna rzecz, tu już troszeczkę chyba o tym zaczęliśmy mówić, ale wzorce projektowe kontra właśnie wszystkie frameworki, język i programowania i tak dalej, to się raczej przenika, nie?
+ Właśnie to jest fajny temat, nie? Bo wzorce projektowe dla mnie to jest taka wiedza, coś jak programowanie obiektowe, nie?
+ Że nie ważne w jakim języku to jest, to składnia się zmieni, ale idea jest dokładnie ta sama, nie?
+ I na back-end'zie wszystkie języki, javascript, typescript, java, dwa razy musiałem powiedzieć tak, jakoś mi przeszło przez gardło, phap, dotnet, nie? Tak naprawdę wszystkie główne języki pisania back-end'u mają praktycznie te same wzorce, tam się nic nie zmienia.
+ No i to jest właśnie może rzecz, od której też się powinno uczyć tego programowania tutaj dla tych młodszych kolegów, że faktycznie poznając te wzorce otwierają się trochę oczy na to co tam się dzieje i potem już wybór języka to jest tylko tak naprawdę nauka tej składni tego wszystkiego.
+ No dokładnie tak jest, nie? Że jeżeli nauczycie się pewnych wzorców, zachowań, kiedy je wykorzystywać, no to potem tak naprawdę tylko chodzi o to, żeby sobie to przetłumaczyć z jednego na drugie.
+ Ba, jest świetna książka, niestety zapomniałem autora i do końca tak naprawdę jej nazwy, natomiast wiem, że jest książka, która dokładnie skupia się na wzorcach projektowych i zamiast używać języka programowania używa takiego pseudojęzyka,
+ takiego metajęzyka, żeby bardziej opisać co to ma zrobić właśnie po to, żeby nie robić problemów ze zrozumieniem tego jak ten wzorzec ma funkcjonować, jak ta implementacja ma wyglądać dla osób, które nie znają danego języka,
+ tylko żeby się skupić bardziej na tym jak to powinno być zaimplementowane od strony takiej teoretycznej, a ty sobie to potem przetłumacz na swój własny język.
+ Podajesz ten, damy na pewno w opisie tą książkę, bo teraz tak na szybko nie sprawdzimy.
+ Podamy, za dwa komentarze będziemy, w trzecim dodamy ten link do książki.
+ No ale właśnie, to skoro mówimy ludziom, że fajnie, żeby się tych wzorców uczyli, to jakie wzorce byśmy im proponowali, żeby się nauczyli, które uważamy, że są takie naprawdę wartościowe?
+ No wiesz co, ja bym leciał tymi podstawowymi najpierw, czyli te Obserwery, Fabryki, to co jest takie podstawy podstaw, nawet jak sobie wpiszesz w Google wzorce projektowe,
+ to będziesz na to, nie wiem, 5-8 podstawowych wzorców, ale później, w zależności od technologii, mimo wszystko szedłbym w te wzorce już danego framework'a,
+ a to z racji tego, żeby nie pisać po omacku, tylko właśnie wyrobić sobie tę naukę, pracy z dokumentacją, pracy z wzorcami i to na pewno będzie owocować w każdej technologii, w której będziecie pracować.
+ Że nie będziecie pisać od razu, wiesz, na pałę, jak to tam leci i nie wiadomo co, tylko ok, mam takie coś do napisania, to sprawdzę czy ten framework ma jakieś wzorce na to.
+ No ja w tą stronę bym szedł. Ja na pewno bym polecał właśnie Fabryki, czyli Factory, Observer, Pub/Sub, Strategy, Pattern, możliwe, że Builder.
+ Na pewno warto też znać nielubianego przez wszystkich, ale jednak dość użytecznego Singleton'a. I nie chodzi o whisky, ale whisky się może przydać do tego wzorca.
+ Raczej whisky się może przydać w momencie, kiedy przeczytamy, że to jest antypater. Ale mimo wszystko też warto go znać, bo jednak są sytuacje, kiedy ten wzorzec jest wykorzystywany i jest bardzo dobrze wykorzystywany.
+ Więc też warto rozumieć, które to są sytuacje, w których momentach tak naprawdę jednak akurat to warto wykorzystywać.
+ Tak i ja bym jeszcze tutaj dodał, że jesteśmy w takim miejscu w świecie programowania i technologii, że pojawia się bardzo dużo aplikacji, które trzeba po prostu refaktorować, odświeżać, przepisywać.
+ I znajomość wzorców często pomaga w analizie kodu, który dostajemy.
+ Tak, dokładnie. Są też o tym książki, refaktoryzacja do wzorców projektowych. Warto sobie poszukać i bardzo dużo osób właśnie o tym mówi, jak do tego podejść.
+ I to właśnie na tym między innymi też polega w ogóle Code Review, że jednym z celów jest zobaczenie, że ten kod, który ma 50 linii, można zastąpić czymś, co zajmuje o wiele mniej.
+ I jest bardziej skalowalne, bardziej rozwijalne w wielu aspektach, bo wzorcy tak naprawdę są myślą jednak o utrzymywaniu rozwijalności, a nie po to, żeby, nie wiem.
+ Tak, to jest jeden w ogóle tam zasad wzorców, że nie można go zmieniać, ale można do niego dokładać jakieś tam kolejne elementy.
+ No to akurat jest jedna z zasad solidu, naszych ulubionych pięciu literek.
+ Ale wzorcy mają też tą zasadę gdzieś tam zastosowaną.
+ No i co, do co robimy te wzorce czy nie?
+ No, ja jako back-endowiec mogę powiedzieć tylko, back-endowiec i osoba, która tutaj zajmuje się trochę data science, że jednak te wzorce się pojawiają i się przydają.
+ I bardzo, bardzo widać różnicę właśnie pomiędzy deweloperem, który te wzorce tylko zna teoretycznie, a deweloperem, który potrafi je wykorzystywać.
+ Że dostaną ten sam problem i jedna osoba go rozwiąże w ciągu jednego dnia, a drugiej to zajmie 5 dni, a w międzyczasie wymyśli wzorzec projektowy.
+ No, dokładnie. Także warto posiąść wiedzę na temat wzorców, poczytać parę razy, może coś tam w głowie zostanie, spróbować to zastosować.
+ W komentarzach albo w opisie dodamy parę linków do ciekawych książek, które warto po prostu przeczytać z tego zakresu.
+ No i tak jak Andrzej powiedział, wzorce to jest taki fundament, który naprawdę warto sobie tutaj trochę czasu poświęcić, pobawić się nimi, poużywać, zobaczyć gdzie tak naprawdę możemy je wykorzystać w aplikacji.
+ Myślę, że wasz kod, wasz zespół wam za to podziękuję ostatecznie.
+ Albo was nienawidzą, bo nie będą wiedzieć, co się dzieje.
+ No to wtedy będziecie mieli okazję, żeby ich nauczyć nowej rzeczy, co jest znowu bonusem.
+ Więc co, dzięki wielkie za ten odcinek, do usłyszenia następnym razem.
+ Standardowo przypominamy, że jeżeli macie jakieś do nas pytania, to możecie słuchać na podcast@tsh.io.
+ Albo dołączyć do nas na Discordzie, tsh.io/programowanko.
+ Tak, dokładnie.
+ Możecie nas też złapać na Linkedinie.
+ Tak, na Linkedinie. No i standardowo też komentarze pod suby, okejki, co tam się jeszcze daje.
+ Zachęcamy, bardzo nam to pomaga do budowania tak naprawdę jeszcze lepszego, tworzenia jeszcze lepszego contentu.
+ Tak, i podsyłajcie pomysły tematów.
+ Dokładnie. Dzięki wielkie i do usłyszenia.
+ Dzięki, cześć.
+ Napisy stworzone przez społeczność Amara.org

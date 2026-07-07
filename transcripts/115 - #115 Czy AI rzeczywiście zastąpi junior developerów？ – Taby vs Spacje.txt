@@ -1,0 +1,261 @@
+ [muzyka]
+ Witam wszystkich w kolejnym odcinku Taby versus Spacie. Adam Polak, Andrzej Wysoczański.
+ Na co dzień w TSH, gdzie budujemy fajne appki webowe, a po godzinach staramy się przelać tutaj całą wiedzę,
+ którą zdobywamy w projektach, które na co dzień robimy. Dzisiaj będzie dość interesujący odcinek, jak zawsze.
+ No ten powinien być interesujący dla dużej grupy odbiorców. Też tak myślę, bo no jest taki pewien trend,
+ pewna zmiana, którą ostatnio zauważamy i tyczy się takiego postrzegania albo bardziej nastawienia rynku do rekrutacji juniorów
+ kontra seniorów. Tak. No jak myślicie, no juniorzy łatwo teraz nie mają. No, znaczy ja myślę, że otwarcie możemy
+ powiedzieć, my jako tutaj firma, która jednak dość dużo rekrutuje. Ostatnimi czasy nie mamy rekrutacji na juniorów.
+ No tak. I nie jesteśmy jedyni. No ale dlaczego? Dlaczego tak się dzieje? No właśnie, nie? I to wydaje mi się,
+ że to jest o wiele głębszy temat i o wiele trudniejszy do zbadania niż się wydaje, nie? Bo to nie jest tylko taka
+ prosta zmiana, że a po prostu nie rekrutujemy juniorów, bo po co? Bo nie. Bo teraz będziemy chcemy tylko seniorów.
+ Tak. To jest o wiele bardziej skomplikowane. Wiąże się z całą sytuacją rynkową, ale też wiąże się z tym tak naprawdę,
+ jak wygląda typowa praca dewelopera w firmie, jak to tak naprawdę jest przekonwertowane, nazwijmy to na wartość taką
+ biznesową. Tutaj ja bym tylko jeszcze dodał, że na pewno będziemy dużo mieć odniesień do firm takich jak nasze,
+ czyli pośredników poniekąd dla firm produktowych oraz bezpośredniów dla firm produktowych, bo finalnie nawet osoba,
+ która przychodzi do pracy do nas, do software house'u, no to finalnie trafia do jakiejś firmy, która ma swój produkt,
+ ma swój projekt i tak dalej.
+ Dokładnie, nie? My tak naprawdę mamy tutaj trochę, nazwałbym to pogląd z dwóch stron, zarówno od stron od naszych klientów,
+ czyli od firm produktowych, jak i od nas bezpośrednio jako firmy, która realizuje produkty, projekty dla tychże
+ właśnie firm. No dobra, ale wydaje mi się, że to od czego warto zacząć, to takie, mieliśmy kiedyś taki fajny odcinek,
+ kim jest senior i teraz czym tak naprawdę taki senior się charakteryzuje i co powoduje, że klienci generalnie takie osoby
+ bardzo cenią?
+ No to wiesz co, przede wszystkim są to osoby, na których możesz polegać, które mają bardzo duże doświadczenie,
+ jeszcze świetnie jak się trafi senior, który ma doświadczenie w danym branży, są to osoby, nad którymi nie musisz siedzieć,
+ bo są bardzo samodzielni i możesz im naprawdę powierzyć kawał projektu.
+ Wiesz, ja bym też powiedział, że bardzo duża część seniorów, nie mówię, że wszyscy, ale bardzo duża część seniorów to są osoby,
+ które już tam z, no mają doświadczenie, z niejednego pieca chleb jadły.
+ Dokładnie, tego nie brakowało, dziękuję Andrzeju, ale dokładnie tak jest, to znaczy, że mają ekspozycję na więcej technologii niż jedną.
+ Bardzo często, nie wiem, jak na przykład szukamy nołdowców, to prawie zawsze to gdzieś tam w przeszłości mieli PHPa, nie?
+ Jak szukamy, nie wiem, dotnetowców, to może się okazać, że robili jakąś javę, coś w tym stylu.
+ Jak szukamy pythonowców, to też się okazuje, że tutaj...
+ - Już mniej doświadczenia w czymś innym. - W innych językach tak naprawdę robili.
+ I to się, to, to, to doświadczenie tak naprawdę się tylko, ono tylko narasta, nie?
+ I ten pogląd seniorów właśnie na to, jak różne języki działają, jakie mają plusy, minusy, jak w różnych językach się programuje,
+ powoduje, że te osoby mają trochę inne spojrzenie na to, jak się kodzi, nie wiem, inne spojrzenie na to, czy jest sens robić TDD,
+ czy jest sens robić DDD, czy jest sens robić BDD, wiecie, wszystkie te trzy skrótowce nagle mają...
+ Najczęściej to są osoby, które mają bardzo pragmatyczne podejście do tego, tak że to nazwał, nie?
+ I to jest w cenie, bo to sprawia, że ta elastyczność tak naprawdę często przekształca się szybko w efektywność, wydajność.
+ Dokładnie, tak, tak. No czyli szybkość dowożenia. Im szybciej dowozimy, tym mniejszy koszt wyprodukowania danej aplikacji.
+ Często też tego typu osoby mniej patrzą na to, jak bardzo odpicowany musi być kod,
+ bardziej na to, jak bardzo istotne jest, żeby dowieźć wartość biznesową na samym końcu, nie?
+ I to jest właśnie ten taki inny mindset, bym powiedział, nie?
+ Jak ja wchodziłem do IT, no to pamiętam, no tu wszędzie muszą być ładnie posegregowane interfejsy, solidy,
+ wszystkie jakieś tam TDD, nie TDD, pięknie to musi być zrobione, tona mikroservisów, nie?
+ Teraz po dwudziestu latach, to jestem na etapie, na którym nagle jestem w punkcie, gdzie mikroservisy to takie meh.
+ Nie przesadzajmy, to nie jest tu potrzebne.
+ Nie przesadzajmy, zacznijmy od czegoś prostego. Te pisanie kodu, meh, jeżeli da się zrobić jakimś no code'em,
+ połączyć coś, żeby tego kodu nie było, super, mniej maintenance'u, łatwiejsza robota.
+ No, ale dobra, no to czemu tak nie było wcześniej? Czemu wcześniej nagle, o, nie rekrutujemy aż tak tylu seniorów?
+ To, i tu myślę, że fajnie jest zrozumieć też, jak się buduje kulturę firmy, nie?
+ Bo moim zdaniem bardzo mocno to jest ze sobą powiązane, nie?
+ Jeżeli rekrutujesz osoby z zewnątrz, to to jest tak jakby, tak brzydko to opisując, ale to jest tak naprawdę
+ ściąganie sobie obcego organizmu do twojego ekosystemu, tak naprawdę w pewnym stopniu
+ albo się bronisz, albo po prostu przekształcasz, albo jakimś cudem po prostu znajdujesz pozytywne strony obu kultur,
+ które miały, nie wiem, który ta osoba do tej pory pracowała, do której przychodzi i jakoś to łączysz.
+ No, ale generalnie, jeżeli chcesz wychować kogoś naprawdę w mindset'cie takiej swojej firmy,
+ to najlepszą osobą do tego, do ukształtowania, okazuje się, że jest junior, nie?
+ Dokładnie, dokładnie.
+ Bo często takie osoby przychodzą na bardzo wczesnym etapie kariery, nie?
+ Jeszcze nie miały, nie są, nazwijmy to, spaczone pewnymi, pewnymi utartymi standardami.
+ Jeżeli na przykład, wiecie, to się tak wydaje proste, że przychodzi senior z firmy A do firmy B
+ i że to jest takie płynne przejście, że od razu tak naprawdę ten ktoś wchodzi i zaczyna kodzić.
+ I technicznie w wielu przypadkach tak jest, nie mówię, że tak nie jest, nie?
+ Ale też w wielu się okazuje, że taka osoba jest przyzwyczajona, w szczególności jeżeli ktoś był, nie wiem,
+ pięć, dziesięć lat w jakiejś firmie, jest przyzwyczajony do bardzo konkretnych rzeczy
+ i teraz przerzucasz go do innego ekosystemu, gdzie nagle w oryginale nigdy nie musiał pisać testów jednostkowych,
+ a teraz mówimy pięćdziesiąt procent w kółtkowym racz, nie?
+ O kurde, co tu się odwaliło, nie?
+ Przecież macie juniora, który tu za mnie napisze.
+ Dla odmian, albo właśnie coś takiego, nie?
+ Że w poprzedniej firmie miał od tego po prostu osoby, które właśnie juniorów,
+ które można było kształcić w taki sposób, żeby te testy pisali, a w tej nowej nie.
+ I teraz okazuje się, że właśnie taki junior, który jeszcze jest, nazwijmy taką, no fajną plasteliną,
+ nie? To tutaj można uformować, nie?
+ Dać pewien mindset, zbudować pewien taki punkt widzenia, nie?
+ No tak, ja się z tym jak najbardziej zgadzam.
+ Dodałbym jeszcze aspekty tego, co się, jak wyglądał rynek tak naprawdę i dostępność ludzi jeszcze jakiś czas temu,
+ versus jak to wygląda teraz.
+ No powiedzmy sobie szczerze, jeszcze z dwa lata temu zatrudnienie seniora, to był wysiłek.
+ To był duży wysiłek, żeby znaleźć taką osobę, która będzie dostępna na rynku pracy.
+ Dostępna, mówimy dostępna za trzy miesiące.
+ Tak, tak.
+ Nie mówimy dostępna na już.
+ Dostępna za trzy miesiące, bo akurat gdzieś pracuje, ale nie do końca jest zadowolony ze swojej pracy.
+ I nawet wtedy prawdopodobnie spotkacie się z takim, pamiętam, że spotykaliśmy się i wszystkie firmy się spotykały,
+ że pomimo, że ta osoba chce do was przyjść, no to oczywiście firma, w której jest obecnie, będzie walczyć o to.
+ Myśmy przecież walczyli.
+ Nieraz.
+ Nieraz o naszych ludzi.
+ No i to widać po prostu, że to było strasznie trudne, nie?
+ O wiele łatwiejsze było, okej, to znajdźmy juniorów.
+ I nauczmy ich.
+ Których nauczymy, sprawimy, żeby dość szybko zrobimy taki proces, zbudujemy taką szkołę wręcz,
+ że w ciągu roku taki junior po przejściu przez kilka naszych projektów, naszych podejs, jakichś bootcampów,
+ tak naprawdę jest midem, nie?
+ I to jak najbardziej miało sens.
+ Praktycznie każda firma, którą znam, w którymś momencie miała po prostu programy, które są po to, żeby szkolić ludzi, nie?
+ Tak, tak.
+ Oczywiście to też wiesz, wiąże się z tym, bo myślę, że my byliśmy trochę firmą, jesteśmy dość specyficzną jednak firmą.
+ Nie, mieliśmy wszystkie te tematy związane z bootcampami, że uczyliśmy tak naprawdę ludzi, jak chodzić, wszystko, nie?
+ Tak, cały mentoring i tak dalej, wszystko, od A do Z, no.
+ W wielu przypadkach to wygląda troszkę inaczej, po prostu taki junior przechodzi do firmy, dostaje obok seniora,
+ albo bardziej bym powiedział ten senior.
+ Dostaje juniora.
+ I od tego momentu tak naprawdę wszystko, czego ten senior nie chce robić, czyli na przykład pisanie testów, jakieś proste end pointy,
+ coś w tym stylu, to wrzuca na tego juniora, on sobie tam zbiera, stopniowo uczy się, zdobywa te doświadczenia,
+ aż w końcu w którymś momencie jest tam wrzucany, że od tego momentu jesteś tam już deweloperem, nie? Midem, nie?
+ I on wtedy mówi "Aaa, dobra, już mi się nie chce u was pracować, idę dalej".
+ No i właśnie, nie? Że to jest taki największy, powiedziałbym, największy ból tej strategii, którą, największy problem, nie? Że nawet my, nie?
+ Mieliśmy retencja wśród osób, które, nie wiem, zaczynają pracę w danej firmie, to raczej jest bardzo niska wartość, nie?
+ I to myślę, że nie ma nawet co drążyć, dlaczego tak jest, po prostu, wiecie, każdy w którymś momencie chce zobaczyć, jak wygląda trawa u sąsiada.
+ No dokładnie, dokładnie. I to jest normalne, to jest normalne, to, wiesz, zaczynasz pracę, przychodzisz, to jest, powiedzmy,
+ dla juniora to może być często pierwsza praca, ewentualnie druga, bo gdzieś wcześniej miał jakieś praktyki, staże i tak dalej.
+ No i kurczę, no, jest okej, wszystko ci się podoba, ale no, nie zobaczyłeś, jak jest gdzieś indziej, nie? Nie wiesz, czy to wszędzie tak jest.
+ Znaczy, wiesz, będąc szczerze, ja nawet bym zalecał takiej osobie pójść gdzieś indziej, zobaczyć, czy gdzieś indziej też ci się podoba, nie?
+ Bo może być inaczej, nie? Ale pamiętam, rozmawialiśmy o tym kiedyś właśnie, o takim podejściu, żeby nie zatrudniać się od razu w firmie swoich marzeń, nie?
+ Czyli chciałbym pracować w firmie X, jestem juniorem, to żeby pójść najpierw gdzieś indziej, a żeby to X było drugą albo nawet trzecią pracą,
+ żeby już mieć to doświadczenie zebrane gdzieś indziej, żeby zobaczyć, jak jest w innych firmach. Znaczy, bo wtedy też będziesz w stanie zweryfikować, czy ta firma twoich marzeń rzeczywiście jest firmą twoich marzeń,
+ czy tylko ci się wydawała, nie? Bo nagle jak to porównasz z czymś innym, to może się okazać, że to po prostu były różowe okulary, które cały czas nosiłeś,
+ ktoś ci naopowiadał albo, nie wiem, tak dobry marketing mieli, nie? I to jest naturalne jak najbardziej. Natomiast z punktu widzenia firm, no to to jest niestety to ryzyko, które się podejmuje.
+ I przez lata właśnie przez to, że, nie wiem, koszt znalezienia dobrego seniora był tak duży, to to ryzyko było jak najbardziej warte świeczki, nie? Warte gry, nie?
+ Bo to była, powiedziałbym, wręcz jedyna opcja, którą miało się na rynku, żeby mieć dobry zestaw ludzi, dobry zespół, taki rokujący na przyszłość, nie?
+ No to może wtedy tak porównać właśnie, że kiedyś to się mówiło, że, wiesz, wyrzucasz swoje CV na ulicę i już wszystkie firmy się rzucają po prostu w pięć minut, masz nową pracę.
+ No teraz jest trochę na odwrót, że to firma rzuca ogłoszenie o pracę i na to miejsce przychodzi x tam kandydatów, nie? Co kiedyś było nie do pomyślenia.
+ No to wiesz, bo to też myślę, że trochę rozkład tego się zmienił. Kiedyś rekrutacje, pamiętam, wiesz, były ciągłe, nie?
+ Cały czas była otwarta rekrutacja, ludzie mogli wrzucać CV-ki albo cały czas się szukało ludzi. Teraz jest tak, że moment, kiedy jest potrzeba, pojawia się oferta, pojawia się rekrutacja.
+ Ale to nie jest rekrutacja na dziesięć osób, piętnaście osób. To jest...
+ Jedna, dwie.
+ Jedna, dwie, trzy. Coś w tym stylu, nie? I tak naprawdę zbierasz grupę osób, które ci się podobają i potem wybierasz, okej, ten, ten, ten, ten, ten.
+ Więc tak naprawdę, wiecie, te realia związane z rekrutacją tak mocno wpłynęły na obecną sytuację rynkową, ale nie tylko ta rekrutacja na to wpłynęła,
+ że w obecnej sytuacji, skoro możemy znaleźć midów, możemy znaleźć seniorów, praktycznie w każdej technologii, która istnieje, to trochę po co kształcić juniorów.
+ I brać to ryzyko na siebie.
+ - I brać to ryzyko na siebie, dokładnie. - Że ta osoba może się zwolnić, że ta osoba może się nie sprawdzić, bo takie, takie ryzyko też zawsze istnieje.
+ Gdzie różnica w koszcie zatrudnienia takiego mida a juniora jest naprawdę nie aż tak wielka, nie?
+ No, w sumie racja, nie? Mid, junior, okazuje się, że właśnie ten koszt tutaj jest trochę, wcale nie jest już aż tak zróżnicowany, jak się wydawało, nie?
+ Że te wartości jednak się bardzo zbliżyły do siebie, co powoduje, że bardziej nam się opłaca tak naprawdę szukać midów.
+ Dokładnie. I to nawet patrząc też z perspektywy firmy produktowej, bo tak jak mówię, my jesteśmy firmą, która gdzieś tam dalej angażuje tych ludzi do zewnętrznych klientów,
+ no ale nawet firma produktowa, która przelicza tak naprawdę już sobie efektywność każdego dewelopera, no to jeżeli taki mid jest w stanie zrobić, strzelam teraz, 2, 3, 5 razy więcej niż junior w tym samym czasie,
+ to jego wynagrodzenie nie jest o tyle większe. No, dokładnie. I teraz wchodzimy w czasy obecne, kiedy, wiecie, te 2, 3 razy więcej to było tak naprawdę 2, 3 lata temu,
+ kiedy nikt z nas nie miał swojego super asystenta tam padawana w formie AI'a i innych systemów, nie? I teraz tak naprawdę ten stół, myślę, że dość mocno wywrócił, wywróciło
+ i prawdopodobnie jeszcze bardziej wywróci właśnie AI, nie? Takie, wiecie, takie ciekawe przykłady, nie? AI w rękach dobrego seniora, dobrego mida, to jest coś,
+ co tak naprawdę odblokowuje tą osobę na wszystkich możliwych warstwach, nie? Że to nie jest, że jesteś back-endem i nie zrobisz front-endu, nie zrobisz jakichś devopsów, zrobisz.
+ Z AI'em zrobisz to jeszcze łatwiej, może to nie będzie super perfect, ale na pewno to zrobisz, nie? Nie wiem, potrzebujesz zbudować prototyp jakiejś aplikacji,
+ jakiś szybki POC. AI, no-cody, podpinasz, nie wiem, chat GPT, podpinasz sobie jakieś lovable, builder I/O, kursora. W rękach osób, które wiedzą, jak te narzędzia działają,
+ które mają też doświadczenie, bo teraz o co chodzi, to nie jest tylko kwestia napisania kodu. Żadne AI, jeżeli ktoś mi powie, że AI w rękach osoby biznesowej działa tak samo dobrze,
+ jak w rękach programisty, to go wyśmieję, bo tak nie jest. Ostatecznie trzeba potrafić połączyć pewne klocki ze sobą, ostatecznie się trzeba pewien kod zweryfikować,
+ ale w rękach tak naprawdę dobrego dewelopera, który ma już doświadczenie, który budował przeróżne aplikacje, czyli właśnie midi, seniorzy, to jest tak kosmiczne narzędzie,
+ że coś, co, nie wiem, zajmuje wam tydzień, żeby postawić jakiś prototyp, nie wiem, aplikacji, która jest panelem usera, panelem użytkowników,
+ jakiś dashboardem, zbiera dane z jakichś tam serwisów, coś, co zajmuje wam tydzień, jeżeli wiecie co używać, to zrobicie to w jeden dzień.
+ Tak, ja się zgadzam i właśnie dobrze podkreśliłeś to doświadczenie i wiedza, bo ktoś mógłby zaraz zrozumieć, no okej, no ale to junior też może tak samo szybko to zrobić z tym AI-em.
+ No właśnie nie, właśnie juniorowi brakuje tej wiedzy i doświadczenia, o ile nauczy się nawet tych narzędzi, no to jednak tam jest bardzo, bardzo ważny aspekt,
+ żeby wiedzieć te nuances.
+ Taka ostateczna jakość tego rozwiązania, wiecie, poskładanie z klocków AI-owych rozwiązania, dowolnego rozwiązania, to zrobi to każdy, tylko jaką to będzie miało jakość ostatecznie,
+ czy to będzie potem rozwijalne, możemy założyć, że każde rozwiązanie AI-owe ma być wyrzucone do kosza, natomiast tak nie jest.
+ Prawda jest taka, że bardzo duża część kodu AI-owego jest wykorzystywana w projektach, które są stabilne, które są rozwojowe, w których normalnie dodajemy kolejne feature'y.
+ I chodzi o to, żeby ten kod, który będzie na samym końcu przeszedł jeszcze przez jedną warstwę, właśnie takiego seniora mida, który można powiedzieć dostosowywuje go tak,
+ żeby pasował do wszystkich takich konwencji, które mamy w projekcie, żeby był utrzymywalny, był testowalny.
+ I tak naprawdę to sprawia, że wartość tych osób i tych narzędzi w rękach tych osób tylko rośnie.
+ No ja bym tylko tak właśnie, jeżeli ten developer jest w stanie sam to napisać, to on będzie wiedział, jakich narzędzi i jak użyć tego AI-a, żeby sobie tą pracę przyśpieszyć.
+ Jeżeli ten developer nie ma zielonego pojęcia, jak to napisać, czyli idźmy tutaj tym tropem tego juniora, no to on nie będzie wiedział, jak skonstruować te połączenia wszystkie w tym AI-u.
+ Jemu zabraknie w pewnym momencie tej wiedzy i doświadczenia.
+ Wiesz, teraz spójrz sobie na to w perspektywie tych rzeczy, o których mówiliśmy, że dawniej w wielu firmach, czy to produktowych, czy takich jak my,
+ dawało się seniorowi juniora, żeby ten, nie wiem, napisał za niego testy, napisał jakieś endpoints, pewne jakieś takie rzeczy.
+ No spoko, tylko że teraz to ja jestem w stanie, nie wiem, odpalić Copilot edits, wrzucić przykładowe endpointy, które już mam zrobione i napisać editsowi,
+ ok, to teraz zrobię endpoint taki i taki, który będzie się komunikować z tym i z tym, napisać po prostu prompta w, nie wiem, 30 sekund, kliknąć enter,
+ on mi to wygeneruje, sprawdzić czy to działa, zrobić PRK.
+ I nie musisz jeszcze mu tłumaczyć, uczyć i tak dalej.
+ Jeśli jeszcze potem mu powiem, że zapomniałeś dodać testów, to mi to zrobi, w ciągu 15, 20, 30 sekund.
+ Tak i ja nie mówię, że to jest idealny świat, bo w tym wszystkim jest trochę taki paradoks, żeby, że możemy się, my jako firmy IT,
+ możemy się trochę w tym zatracić, bo zaprzestając szkolenia tych juniorów, możemy się obudzić z ręką w nosniku za 10 lat, bo nie będziemy mieli następców.
+ No dokładnie.
+ To jest to ryzyko, które gdzieś tam się pojawia, aczkolwiek wydaje mi się, że to, co musi się stać teraz, to musi zostać zweryfikowana wartość tych osób,
+ które dopiero zaczynają pracę w IT.
+ Moim zdaniem to, co się, to, co bym zakładał, że się wydarzy, to trochę zmieni się sposób wprowadzania nowych osób do IT,
+ ale też oczywiście oczekiwań względem tego, co one muszą prezentować na starcie, nie?
+ Tak.
+ To jest zmiana trochę, kolejna już zmiana nazwałbym to oczekiwań, czego uczycie się, nie wiem, na studiach kontra, co rynek wymaga, nie?
+ My jesteśmy w czasie, gdzie od strony takiego rynku to już nie wymagamy znajomości gita, dalej wymagamy oczywiście, nie?
+ Tak, ale to jest oczywista, oczywiste.
+ Dobra, tu mówisz o uczelniach, pamiętaj.
+ No właśnie.
+ Że, wiec, znajomość gita, że, nie wiem, macie jakiś projekt na githubie, który tam zrobiliście, jakieś wstępne znajomości wzorców projektowych,
+ umiejętność programowania jakiś tam w języku, bla, bla, bla, nie?
+ I znajomość tego, SQL-a, nie? Albo w sumie zeszliśmy już, wydaje mi się, że rynek już przeszedł z SQL-a, teraz trzeba znać ORM-a.
+ No tak.
+ Więc jesteśmy już trochę niżej, nie? No, teraz już nie chodzi tylko o to, tylko tak naprawdę też chodzi o to, żebyś potrafił bardzo dobrze używać te narzędzia AI-owe, nie?
+ Żebyś rozumiał po prostu, wchodząc na rynek, tak naprawdę, żebyś już potrafił korzystać, nie wiem, z kursora, copilota, kojarzył ten ekosystem narzędzi wszystkich, które są,
+ potrafił korzystać z czatu GPT. I to nie chodzi o to, żeby się zapytać czatu GPT, jak rozwiązać jakiś problem, tylko tak efektywnie, wiecie, wykorzystywać go do robienia konkretnych rzeczy, nie?
+ Na przykład wykorzystywać czat GPT do pisania niektórych SQL-ek, jeżeli nie potraficie, nie wiecie jak to zrobić, nie?
+ Natomiast różnica między, i teraz to jest taki ciekawy myk, różnica między seniorem a juniorem w kontekście korzystania z narzędzi AI, nie?
+ Nie szukamy osób, rynek nie będzie szukać osób, które wykorzystują AI do zrobienia 100% roboty, bez zrozumienia tego, co tak naprawdę ostatecznie dostają.
+ Rynek będzie szukać osób, które wykorzystują AI po to, żeby zwiększyć swoją efektywność, wydajność.
+ Ale też jednocześnie, żeby rozumieć, co tak naprawdę ostatecznie to AI wypluwa, nie? Jeżeli ktoś dostał SQL-kę, która rozwiąże cały problem biznesowy,
+ ale potem okazuje się, że nie potrafi jej utrzymać, bo nie wie tak naprawdę, co ona tutaj zrobiła, nie wiem, tutaj jakieś okienka, time series potworzyło i tak dalej.
+ Jeżeli nie potraficie potem tego odszyfrować, to tak naprawdę to dalej jest bezwartościowe, nie?
+ Tak. No, to jest właśnie to, o czym też wcześniej mówiłem. My musimy rozumieć, co robimy, nie? Bo to nie przynosi żadnej wartości, no bo jeżeli my nie potra...
+ To jest, wiesz, jeżeli potrafię coś sam napisać, ale z AI-em mogę zrobić to 10, 20, 50 razy szybciej, to jest wartość.
+ Jeżeli nie potrafię tego napisać, to ja nie zrozumiem tego, co to AI do mnie mówi, ale OK, kopiuj w krej i działa. To nie jest wartość dla firmy, ani dla klienta.
+ A ja bym tutaj jeszcze się zastanowił nad taką rzeczą. To jest to, co ci mówiłem właśnie przed tym, jak nagrywaliśmy. Wiesz, jak my zaczynaliśmy pracę w IT te 15, 20 lat temu,
+ więc my jesteśmy starzy, Adam. To programista to nie był nikt wyjątkowy, to nie był nikt taki, wiesz, że to nie była jakaś taka praca, gdzie zarabiałeś 3, 5, 10 razy tyle,
+ co, nie wiem, pani księgowa, pani w administracji i tak dalej. Po prostu zarabiałeś podobnie. Na dzień dzisiejszy stawki juniorów to jest jakiś kosmos w dalszym ciągu, nie?
+ No ta różnica junior, mid jest na tyle mała, że tak naprawdę bardziej mi się opłaca wziąć mida.
+ A wartość tego juniora dla firmy jest powiedzmy sobie szczerze znikoma, a wręcz czasami przez pierwsze miesiące stanowi tylko i wyłącznie koszt.
+ Czyli tak jest i teraz ja wiem, że to jest bardzo kontrowersyjne to, co teraz mówimy, nie? Ale prawdopodobnie rynek zweryfikuje wartość juniorów, żeby stawki juniorów były niższe, nie?
+ Że raczej nie będzie sytuacji, że skoro w podobnej cenie tam w różnicy, nie wiem, jednego, dwóch tysięcy mogę mieć mida albo juniora.
+ Który już ma, nie wiem, rok, półtorej roku doświadczenia. To ten junior nie ma szans, po prostu nie ma szans być zatrudniony.
+ I to będzie powód, że te stawki juniorskie zajdą niżej. Wrócimy, moim zdaniem wrócimy do sytuacji, która była właśnie tam 15-20 lat temu, że ten entry level to naprawdę był entry level.
+ Tak. I że tak naprawdę twoim punktem wejścia jest uczenie się naprawdę. Przed tym odcinkiem trafiłem na ciekawego mema.
+ Tam nie pamiętam dokładnie co było napisane, ale w dużym uprężczeniu informacja, że wszyscy tutaj tech guy'e, nie?
+ Że nie jesteście wyjątkowi, tylko jesteście nowoczesnymi pracownikami fabryk.
+ Tak, ale dokładnie to jest kwintesencja tego. Nawet miałem taką ostatni rozmowę, żeby wytłumaczyć pewnej osobie, że słuchaj, jaki jest sens naszej pracy w ogóle?
+ Stary, to nie ma sensu. To nie doszukuj się sensu. Ty jesteś po prostu pracownikiem. Ty wytwarzasz coś, co ktoś chce zapłacić. Ty nie zmieniasz świata na lepsze, nie?
+ Ta praca nie jest czymś wyjątkowym. Okej, ja nie chcę tutaj nikomu umniejszać i tak dalej, bo wiadomo, są projekty, które faktycznie mają bardzo duży wpływ na świat, bardzo duży wpływ na zdrowie i tak dalej, inne rzeczy.
+ Ale 95% aplikacji, które robimy, to jest po prostu coś, co daje komuś endorfiny i ktoś chce za to zapłacić.
+ Czekaj, czekaj. My mamy ogromny wpływ na świat. To, jak bardzo niezoptymalizowane są nasze aplikacje, powoduje, że na świecie potrzebne jest więcej serwerów, więcej energii, więcej elektroniki.
+ To ma sens, ale wiesz, właśnie doszukiwanie się tutaj często gęsto, no nie wiem, ktoś pisze aplikacje do klikania sobie czegoś.
+ Nie, bądźmy szczerzy, typowy krót nie zmienia świat. No dokładnie, dokładnie. I myślę, że im szybciej sobie to uświadomimy, tym lepiej.
+ Prawda jest taka, że obecnie, wiem, że z tego co wiem, to dalej jest niedobór programistów tak ogólnoświatowo, temu też jest to ja i tak naprawdę pchane w IT bardzo mocno.
+ No, ale prawda jest taka, że im bardziej aspekty AI będą się rozwijać, tym pierwszą grupą tak naprawdę, która moim zdaniem dostanie najbardziej taki strzał z AI, no to są oczywiście jurorzy,
+ ale kolejną, to tak naprawdę będą wszystkie osoby, które po prostu generują kod, nie? Które, wiesz, jedyne co to takie coding monkey, tak to nazwijmy, nie?
+ Że to będzie kolejna grupa do zastąpienia i jeżeli AI kiedykolwiek dojdzie do jakiego poziomu, że będzie miał tak szeroki kontekst biznesowy,
+ żeby wszystko ze sobą ładnie, pięknie połączyć, to dopiero wtedy seniorzy i architekci tego typu osoby tak naprawdę dostaną, nie?
+ Natomiast, no, jeżeli patrzymy w kontekście tego junior, mid, senior, to bez jakichś zmian takich właśnie, które sprawią, że juniorzy będą bardziej konkurencyjni w stosunku do mida z AI-em,
+ jeżeli to się nie zmieni, to naprawdę będzie ciężko tutaj znaleźć po prostu przestrzeń.
+ Tak, no i wiesz co, tak naprawdę ci juniorzy mają tutaj kilka miejsc, gdzie mogliby się wyróżniać. No już, okej, no ta stawka to jest rzecz oczywista, ale bardzo dobry język obcy,
+ czy to będzie w naszej branży, mieszkając w Polsce, najlepiej znać angielski. Mieć właśnie dobrą tą komunikację z klientem, być otwartym na rozmowy,
+ czyli te skille miękkie, bo to są rzeczy, których juniorom bardzo często brakuje, nie? I nabrać tego doświadczenia, zrobić kilka takich jakiś nawet małych projektów,
+ nawet pro bono, cokolwiek. Ja nie chcę mówić tutaj "O, zrobię ci do, zrób mi do portfolio, będziesz miał" i tak dalej. Nie, nie, nie, nie, nie.
+ Zróbcie coś nawet na uczelni, zróbcie coś dla siebie, cokolwiek. Znajdźcie jakieś NGO i zróbcie dla nich coś, co prawdopodobnie potrzebują.
+ Pamiętam, była cała taka lista akcji związanych z aplikacjami pod wojnę z Ukrainą, wszystko ogólnodostępne, jakie systemy można by zbudować, nie?
+ Tak, tak. Wiecie, to wiem, że to może dziwnie brzmieć, nie? Żeby ktoś po prostu, nie wiem, stworzył coś, ale prawda jest taka, że jeżeli sposób, w jaki my patrzymy na na przykład na CV-ki, to w przypadku juniora, jedyne na co mogę patrzeć, co wyróżnia takie osoby,
+ to jest "O, ktoś zrobił fajny projekt", "O, i ten projekt jest dobrze zrobiony", "O, ten kod wygląda spoko", nie?
+ Zresztą tak naprawdę szukamy ludzi, z którymi da się fajnie pogadać i widać w nich tą pasję do tego programowania, to jest najważniejsze.
+ A jak jeszcze są bardzo, bo, że nie, że zrobili tylko back-end, tylko zrobili tak naprawdę całość tego systemu, nie? Tam front-end, back-end, deployowali to, to dla mnie to już są perełki, nie?
+ Natomiast, żeby nie było, tak samo patrzyliśmy kiedyś, teraz pierwsze moje pytanie, "Hej, korzystasz z AI? Jak wykorzystujesz AI? Jakie narzędzia wykorzystywałeś?
+ Jak dobrze je znasz, nie? W jaki sposób wygląda twój, nie wiem, taki workspace typowy, podejście do pracy, nie?
+ Jeżeli ktoś mi powie na tym etapie, będąc juniorem, że "Nie, nie korzystałem", "Nie, nigdy nie używałem", "Słyszałem, ale się nie bawiłem", to dla mnie ta osoba nie ma sensu.
+ Musi, tak naprawdę, no ja mówię, dla mnie to jest powrót do przeszłości, nie? To jest powrót do przeszłości, trzeba, będzie się wykazać tą pasją i wiedzą nawet teoretyczną,
+ która kiedyś była bardziej weryfikowana niż teraz, nie? Że "Ok, dobra, no przyjmiemy cię do firmy, tylko no, gdzie jest ta wartość?", nie?
+ Skończyły się po prostu te czasy, gdzie bierzemy kogoś, gdzie my go dopiero będziemy uczyć, nie?
+ No, dokładnie tak będzie, nie? I to będzie trudne, to jest, to będzie na pewno trudny okres.
+ Ale ja myślę, że jak ktoś chce wejść w ten świat...
+ To dalej wejdzie.
+ To dalej wejdzie, jeżeli czuje do tego pasję, czerpie z tego radość, to takie osoby znajdą tę pracę, nie?
+ Tak, natomiast prawdopodobnie ta ratyfikacja będzie odwleczona w czasie, nie? To nie będzie takie el do rado, jak było do tej pory...
+ El do rado się skończyło, żartu nie było.
+ Że jeszcze będąc na studiach, zostawało się juniorem, a kończąc studia to już byłeś seniorem.
+ Tak, i już fajna kasa wpadała, no to to się trochę skończyło.
+ To na sto procent ujagnie zmianie, no.
+ Natomiast myślę, że to, co dzisiaj tutaj powiedzieliśmy, to są może ciężkie rzeczy, ciężkie informacje dla wielu.
+ Ale mam nadzieję, że pomogą naszym słuchaczom, szczególności właśnie juniorom, żeby zrozumieć po prostu, co teraz, na czym powinni się teraz skupić.
+ Jak ten rynek wygląda tak naprawdę.
+ Teraz wygląda tak od strony takich osób, które naprawdę w tym siedzą, a nie od strony tego, co tam, nie wiem, piszą na Onecie czy w innych portalach.
+ No, dokładnie. Także nie, ja bym się nie poddawał, bo to nie jest tak, że ta droga do IT jest zamknięta, broń Boże.
+ Nie, broń Boże, IT będzie się trzymać, będą nowe projekty, będzie miejsce dla dobrych osób, tak bym to określił.
+ Tak, tak. Nie szukałbym pracy mając zerowe doświadczenie, o.
+ I nie przenosiłbym się do IT tylko dlatego, że słyszałem, że się fajnie zarabia, bo prawdopodobnie to nie zadziała.
+ Nie szukajmy pracy z perspektywy pieniędzy, tylko z perspektywy właśnie tej pasji do tego programowania.
+ Tak, tak, dokładnie, dokładnie. I myślę, że tym aspektem możemy zakończyć ten odcinek.
+ odcinek.
+ Trzymajcie się, na razie.

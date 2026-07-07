@@ -1,0 +1,488 @@
+ W tym odcinku porozmawiamy o function as a service.
+ Na początku opowiemy o tym, czym tak naprawdę jest to rozwiązanie,
+ a następnie przejdziemy przez wady i zalety.
+ W kolejnej części skupimy się na tym, kiedy i w jakich sytuacjach warto zastanowić się nad wykorzystaniem rozwiązań fasowych,
+ by na samym końcu odpowiedzieć na pytanie, czy chcąc tworzyć funkcję, musimy zamknąć się na chmurę.
+ Zapraszam!
+ Witam wszystkich w kolejnym odcinku Tab w Versus Facie.
+ - Adam Polak. - Andrzej Soczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy budować fajne aplikacje cloudowe,
+ a po godzinach z całą wiedzę, którą zdobywamy, przekazujemy w tym podcastie.
+ Dzisiaj wracamy do tematu, który w sumie poruszyliśmy jakiś czas temu.
+ Pamiętasz, opowiadaliśmy trochę o chmurze, o infrastructure as a service, o container as a service?
+ I był taki ciekawy punkt - function as a service.
+ Pamiętam, bardzo ciekawy temat.
+ Temat ciekawy. Wtedy tylko poruszyliśmy go tak minimalnie, mniej więcej wiesz, co to jest, tak plus minus.
+ - Tak, żebym ja zrozumiał, co to jest. - Tak, dokładnie.
+ Dokładnie, żeby front-endowcy zrozumieli, jak to działa.
+ No ale tym razem, Andrzej, niestety musimy wejść głębiej.
+ No, ja Ci w tym nie pomogę.
+ Mam nadzieję, że jesteś gotowy na to, że będziemy musieli o tym rozmawiać,
+ ale tak, spodziewałem się, że mi w tym nie pomożesz.
+ Spodziewałem się, dlatego stwierdziłem, że sięgnę po pomoc.
+ Tak? I co dla nas przygotowałeś?
+ Tak, dlatego dzisiaj zaprosiłem do tego odcinka Alicję Grosz, CTO w Scrumjet.
+ Dzień dobry.
+ Alicja, super, że na nas dołączyłaś. W końcu będę miał kogoś na poziomie do porozmawiania o chmurze.
+ 1-0. Zanotowane. Ten emotional damage.
+ Alicja, fajnie, że do nas dołączyłaś.
+ No i mnie, i Andrzeja, myślę, że nasi słuchacze już po tych plus, minus sześćdziesięciu odcinkach kojarzą.
+ Dlatego na start może fajnie powiedzieć coś o Tobie, ale też o firmie,
+ gdzie robicie fajne rzeczy i fajnie to przekazać też innym.
+ To mój background jest w tej chwili w cloud computing, ale wcześniej zajmowałam się AI-em.
+ Jeszcze dawno, dawno za czasów kochane networks i tego typu single neurons.
+ Natomiast z Akademii studiowałam w Kanadzie i w Anglii. Z Akademii przeniosłam się do Izraela
+ i tam zdecydowałam się skupić tylko na startupach małych, średnich i większych.
+ I tam byłam odpowiedzialna za takie rozproszone systemy, które przetwarzały bardzo dużą ilość danych.
+ To były głównie dane tekstowe, różne publikacje, social media, z dark webu najróżniejsze.
+ O, dark web.
+ Ogromne, sporo. Był jeden ze startupów, w którym pracowałam, bardzo ciekawy, Vocative,
+ którego celem było wyłapywanie danych właśnie zanim się pojawią w mainstream media, głównie z dark webu.
+ Więc tamte wyzwania w tych startupach, to były głównie wyzwania związane ze skalowaniem.
+ Bo danych była masa. Cały czas harvestowaliśmy dane i trzeba było je gdzieś trzymać, trzeba było je przetwarzać,
+ trzeba było je kategorizować i to był taki AIs, NLP, ale już wtedy się pojawiły elementy Clouda, mocne.
+ I używaliśmy dużych providerów, różnych usług cloudowych, serverless, w tym functional service właśnie.
+ I tam pierwszy raz wtedy bardziej interesowało mnie NLP i ten cutting edge of NLP, mniej sam FAS,
+ ale już wtedy pojawiły się takie pierwsze frustracje związane z FAS, różne frustracje.
+ Dla mnie jako inżyniera to były pewne ograniczenia, które tam istniały, a ponieważ ja się zajmowałam AI-em,
+ to bardzo często, no wtedy to jeszcze było przed LLM, ale były różne modele takie semantyczne, wielkie,
+ które trzeba było ładować, te biblioteki Stanford, NLP i te podobne biblioteki, które też były bardzo duże.
+ I już pierwsze ograniczenia związane z rozmiarem... - Właśnie jak tak opowiadasz, to od razu tak sobie myślę,
+ ha, to już wiem o czym dzisiaj będziemy rozmawiać. No ale właśnie, wiesz, jedno to tak naprawdę twoje doświadczenie,
+ no ale teraz obecnie scrumjet. - I jak to się stało, jak to się stało?
+ Z Izraela wróciłam z powodów prywatnych do Polski i myślałam co dalej robić.
+ I wtedy napisał do mnie nasz CEO, Michał Czapraczki, z takim pomysłem rozwinięcia Function Assessor.
+ Wtedy to było takie... Function Assessor. I teraz robimy znacznie więcej.
+ Ja byłam zaintrygowana tym, dlatego że już się oglądałam za pracą w Polsce i to było bardzo mało R&D,
+ takich prawdziwych, innowacyjnych R&D diptychowych. Rozważałam pracę w korporacjach, ale nic mnie nie zainteresowało.
+ Jak Michał się do mnie odezwał, to pomyślałam sobie, że wow, że to jest taki start-up na miarę izraelskich marzeń.
+ Tak jak są w Izraelu, nikt się nie boi wielkich wyzwań. I pójmą, że wydawało mi się, no nie będę kłańczyć,
+ wydawało mi się to szaleństwem nawet, konkurować z Amazonem, AWS. Wydawało mi się, że to jest coś po prostu niesamowitego.
+ Nawet tutaj nie, nie... Przeznam się, że na początku Michał, byłabym przekonać, żeby wykorzystać jakiś OpenFast czy coś i na tym bazować,
+ ale szybko mi wyjaśnił swój zamysł i dlaczego to nie zadziała. No i jak poznałam, mieliśmy kilka rozmów.
+ Na pierwszej rozmowie naprawdę zakochałam się w tej wizji, bo ona pasowała do tego, do moich doświadczeń z FAST,
+ czyli tego, czego mi brakowało. To dobrze ze mną rezonowało. A dodatkowo, później jeszcze Michał mu powiedział o zespole,
+ który już stworzył, takim pierwszym. I to były osoby, które, no niesamowici hakerzy tacy, którzy programują na Amigę, jeszcze robią animacje,
+ takie demo-scena i tak dalej. Jeżeli ktoś nie zna, to zachęcam, żeby sprawdzić, co to jest. Więc takie osoby, które bardzo dobrze znają się na zarządzaniu
+ pamięcią, takich low-level programming, osoby, które wcześniej i w wojsku pracowały, znają się na embedded systems, niskopoziomowe języki programowalnie.
+ - Brzmi to jak drużyna A. - Tak, ale chciałem powiedzieć, wiesz co? Dokładnie, czyli ten scrumgec powstał po prostu z szalonego pomysłu,
+ z grupą mega-inteligentnych szaleńców, którzy uwierzyli w ten pomysł. - Tak, to prawda. - Super, to prawda. - No wiesz, tak się stało.
+ - Ja znam bardzo mało osób, które programowały na Amigę. - No, na Amigę to tak jak grałem. - Tak, też grałem. Od tego się zaczęła moja przygoda z komputerami.
+ - Super, super, no brzmi ekstra. No dobra, i co robicie teraz fajnego w tym scrumgecie? - Teraz tak, wypuściliśmy pod koniec zeszłego roku nasz pierwszy produkt.
+ To jest taki stricte fasowy produkt, czyli ułatwiamy wdrożenie, uchamianie i zarządzanie swoimi programami na naszych murze.
+ To jest scrumgec native, natomiast niedawno wypuściliśmy kolejny produkt, który jest naprawdę dla nas takim game changer'em, jestem bardzo podekstrowana nim,
+ bo jest to coś w rodzaju IoT Edge, który pozwala uchamiać nasz runtime engine na swoich serwerach, czy na swoich nawet mikroprocesorach.
+ I wpiąć nasz engine do naszej chmury i przesyłać w bardzo prosty sposób dane, czyli można sobie stworzyć taki cały ekosystem,
+ który jest rozproszony na różnych chmurach, czy różnych w ogóle devices i mieć taki out of the box, jeszcze w tym data streaming i kolejkowanie,
+ a la kawka, my nie korzystamy z żadnego gotowego rozwiązania, wszystko napisaliśmy sami, ale daje to ogromne możliwości.
+ To brzmi jak takie fajne narzędzie, w szczególności teraz, kiedy jednak wszystkie firmy zaczynają, powiedziałbym w końcu odkryły,
+ jak bardzo istotne jest zbieranie swoich danych, agregowanie ich, a suma sumarom okazuje się, że te dane za dzisiaj są porozrzucane po setkach,
+ dziesiątkach różnych serwisów, różnych systemów, trzeba to jakoś po prostu jakimś cudem zebrać, no i tu teraz, jeżeli jesteśmy w stanie wykorzystać coś lekkiego,
+ postawić to sobie we wszystkich miejscach i sprawić, żeby ta synchronizacja była praktycznie w czasie rzeczywistym, no to to jest super rozwiązanie.
+ Tak, tak, to idzie razem z trendem datamesh i wszystkie raporty wskazują na to, że coraz więcej danych będzie składowanych na urządzeniach brzegowych,
+ nawet 75% danych w najbliższych latach będzie składowane głównie na urządzeniach brzegowych, a nie w centralnych data warehouses czy datalake'ach czy innego typu rzeczach.
+ Zobaczymy jak to się rozwinie, ale na pewno będzie taka potrzeba, żeby pewne obliczenia robić na edge'u, chociażby na przykład w zastosowaniach takich AI'owych,
+ tak, gdzie ta inferencja jest potrzebna, decyzja związana z inferencją jest potrzebna jak najbliżej miejsca, gdzie ona powinna być zastosowana.
+ Więc tutaj jest bardzo, bardzo dużo, bardzo duże pole do rozwoju tego produktu technologicznie przede wszystkim.
+ Jedno to dane, ale naszym dzisiejszym tematem tak naprawdę jest ten magiczny fuzz. Myślę, że dla większości naszych słuchaczy w tym momencie, jak ktoś słyszy fuzz, to pierwsza myśl to jest taka "hm, to będą lambdy".
+ Patrzę na Andrzeja, Andrzej jest moją tą, wiesz... Ja jestem ekspertem od humoru, okej? Tak, ja nie chciałem powiedzieć ekspertem, chciałem po prostu powiedzieć tą, jak to się mówi, tą moją próbką, tak, żeby na pewno sprawdzać, czy na pewno jesteś w stanie pacjentem zero.
+ Więc jeżeli mówię fuzz i patrzę na Andrzeja, to Andrzej jest... Tak, lambdy.
+ No więc Andrzej jest tutaj dobrym punktem odniesienia. No ale właśnie, Alicja, no skoro ja się na tym nie znam, wytłumacz mi czym to tak naprawdę ten fuzz jest i do czego ja tego mogę wykorzystać?
+ To jest, fuzz jest właściwie częścią serverless. To jest taka główna część serverless, najbardziej popularne rozwiązanie wydaje mi się w całym serverless, które umożliwia Ci uruchomienie Twojego programu gdzieś w chmurze, tak żebyś się nie musiał martwić o infrastrukturę, o zarządzanie nią, o bezpieczeństwo, o które mówiliśmy przed tym zdaniem z rozpoczęćmy program.
+ To jest idealne rozwiązanie dla mnie. Niczym się nie muszę martwić, napiszę sobie program i on w prostu działa, tak, w chmurze z czasem, właściwie przeważnie jest to w reakcji na jakieś na przykład eventy czy requesty, czy typy requesty, natomiast cała, cała, cała zasada jest taka, że jest to raz bardzo wygodne do, nie tylko do różnych piłek,
+ do POS-owienia, czyli proof of concept, ale też w sytuacjach, kiedy ma się zastosowania na przykład jakieś schedule, jobs, tak, które z jakiś czas, cały czas, z jakiś czas się uchamiają, może niekoniecznie ciągle, w sytuacjach, kiedy na przykład ma się, być może, właściwie już zgubiłam wątek, ale co jest takim clue tego?
+ To jest, że płaci się za czas, tak, w którym działa twój program i jeżeli jest dobrze przemyślana decyzja o tym, czy wdrożyć coś na faz, to rzeczywiście ten cost benefit jest bardzo duży.
+ To jest coś popularne, właściwie wiele osób, to jest sposób w ogóle, w jaki przez drugi czas sprzedawano lambdy, że to jest tak naprawdę tańsza alternatywa do budowania aplikacji skonteneryzowanych, które potem ostatecznie i tak musisz wrzucić na serwerek, który niezależnie od tego, czy akurat ta aplikacja jest używana, czy nie, to i tak będzie za niego płacić, i tak on będzie chodzić, w sumie może być bezczynny, ale co tam, nie?
+ Dobra. Już zapłaciłem, już jest skończone. Ale jedno i drugie, mówicie o tym jakie to jest super, ale ja nie wierzę, że to rozwiązanie nie ma wad.
+ Jezu Ania, my tu sprzedajemy, a ty demotywujesz nas. Nie, ja was nie chcę zdemotywować, ja bym chciał wiedzieć, że nie ma rzeczy idealnej. Na to powinieneś uważać, to prawda. Nie nazywajmy tego wadami, tylko niedoskronnościami.
+ To fakt, że wszystko ma swoje zastosowanie, ma mocne i słabe strony, i w przypadku FAS-ów, znam wiele historii, zresztą również z mojego doświadczenia, gdzie cała platforma była zaprojektowana pod FAS-y, były wykorzystywane różne pipeline, funkcje były triggerowane, to wszystko pięknie działało, bardzo szybko, bardzo się fajnie skalowało,
+ i to jest to o czym miałam powiedzieć, długa część, czyli jak się ma jakiś serwis, który trzeba skalować, to są bardzo dobre, bo to jest out of the box. Natomiast wracając do tego o co pytałeś, to bardzo często zdarza się tak, że ciężko jest oszacować koszty związane z lambdą i często te koszty w pewnych sytuacjach znacznie przewyższają zaprojektowanie swojego rozwiązania mikrosawisowego jakoś okonteneryzowanego
+ i nawet utrzymanie, i zatrudnienie devopsów czy security ingenierów, którzy by tym zarządzali. W poprzednich filmach, startupach, w których pracowałam, mieliśmy właśnie świetnie zaprojektowane architektonicznie rozwiązania pod FAS-y, natomiast w pewnym momencie one zaczynały kosztować tyle, że raz,
+ że trzeba było je przepisać właśnie na jakiś tam docker-container, wtedy to było. W ogóle bardzo często zdarzało się tak, że nie zostawały podjęte decyzje o tym, żeby na przykład wykorzystać open FAS, czy jedno…
+ Wiele osób, my tu mówimy cały czas lambda, lambda, lambda, ale prawda jest taka, że FAS jako FAS to jest coś szerszego. Jeżeli weźmiemy całą największą trójkę obecnych providerów, AWS ma lambdy, ok, najpopularniejsze, ale mamy też Cloud Functions na GCP, mamy Azure Functions na Azureze i mamy też cały szereg rozwiązań, że jeżeli nie chcecie się zamknąć na jakiegoś providera, to SK Native chyba obecnie najbardziej popularny jest.
+ SK Native, a drugi chyba na liście właśnie jest open FAS, nie, jeżeli spojrzymy tak pod względem popularności i community, nie, i to są po prostu samodzielnie hostujecie sobie to gdzieś u siebie, musicie oczywiście w tym wtedy zarządzać, więc to jest ten minus, nie, ale macie rozwiązanie, które w sumie sami decydujecie jak dobrze się będzie skalować i płacicie w sumie za te zasoby, które wykorzystujecie, ale to jest bardzo fajna rzecz, którą powiedziałeś właśnie o tym, że ta cena, ten koszt serverlessa jest ciężki do oszacenia.
+ To jest tak, to jest, i później zrozumieć czasem ten pricing i to, co przyjdzie w rakunku, to jest, ja myślę, że powinien być, wiesz, osobny podcast tu zrobiony z wytłumaczenia, jak działa pricing, właśnie, Andrzej, my możemy zrobić po prostu, to nie będzie podcast, to będzie nagranie takie na YouTube, zrobimy taką lekcję matematyki, będziemy uczyć wszystkich liczyć kosztów.
+ Użyjemy koszt tych mury, a na końcu i tak powiemy, że to zależy, ale dobra, zapraszamy do tego Alicję, przebieramy się w takie białe kitle, stajemy przed tablicą i tam to robimy.
+ Tak, i w ogóle tak, żeby poprawiać cały jakiś czas.
+ Dexter Laboratory to będzie takie, no.
+ Zadanie pierwsze, oblicz koszt tych mury, jeżeli...
+ Ja chcę, żeby matury z powrotem były mocne matematycznie i mi się wydaje, że to jest dobry punkt zapoczępienia, żeby tego zaczniemy.
+ To by było zadanie, które by nikt nie zaliczył.
+ I tak, no, ale właśnie koszty to jest jedna rzecz, te koszty bardzo ciężko ocenić, a kolejne rzeczy to są różne ograniczenia wynikające ze specyfiki tego serwisu,
+ czyli to jest dobre do takich lekkich, lekkich obliczeń.
+ Właśnie to mnie zaskoczyło też, jak opowiadałaś, że tutaj faz i przetwarzanie tam gigabajtów danych, nie?
+ Dla mnie, na przykład od strony osoby, która coś takiego, powiedzmy, musiała projektować, to pamiętam, jaki to był problem, jak bardzo trzeba było właśnie po względem tych ograniczeń na lambdach w szczególności ten system zaprojektować,
+ bo przetwarzanie iluś tam gigabajtów czy nawet terabajtów danych jedną lambdom jest niewykonalne praktycznie, to czas od razu się ograniczy, te 15 minut, które tam jest.
+ To jest ciężko o tym zarządzać.
+ Dokładnie, nie? I nagle się okazuje, że ten rozwiązanie, które, powiedzmy, normalnie, to mógłbym sobie, nie wiem, odpalić jakiś kontener, niech on se tam lata przez pół dnia.
+ Tak.
+ Nie, i nie chce robić, to na lambdach to musiałem zaprojektować cały system, który gdzieś tutaj to dzieli na jakieś paczki, tutaj to rozbija na jakieś kolejki, taki geuje milion lamp, tylko po to, żeby to przetworzyć, nie?
+ No tak. To jest tak, że to jest właśnie ten element, z którym ja się mocno zetknęłam, czyli czas, na przykład, działania.
+ Ja miałam system, który był systemem NLP, który między innymi wykonywał pewne klasyfikacje, "information retrieval" itd., rzucałam jakieś, tak, "requesty", które miałem głównie tekst.
+ Natomiast czasem ciężko było przewidzieć, ile to będzie działać, ile będzie zajmowało przetworzenie tego tekstu.
+ No i nie jest to wdzięczne, jeżeli trzeba się liczyć z tym, że tak może polecieć "timeout", że "requestów" będzie za dużo, różne tego typu rzeczy, ale tak, raz, czas, działania.
+ Czyli w sytuacjach, kiedy mamy jakieś obliczenia wymagające dłuższego czasu, czy w sytuacjach, kiedy na przykład potrzebujemy więcej pamięci, co też jest, jeżeli chodzi o AI, jak wiemy.
+ Teraz to już trochę ta sytuacja wygląda inaczej, są GPU, service dedykowane.
+ Ale kiedyś ta ilość RAM-u była bardzo ważna, to jeżeli chodzi o cloudowe fasy, to jest często ograniczenie, plus nawet takie rzeczy, które wydawałoby się, że są, no, może mniej ważne, ale rozmiary, tak, zwykle paczki.
+ Czyli jaki język w programowaniu obsługiwany, to już jest trochę inna specyfika. No i jeszcze jedna rzecz, której trzeba pamiętać, jak się bierze pod uwagę migrację do jakiegoś dużego providera.
+ I jeżeli się jest filmą, która jest mała lub średnia, to żeby sobie zmienić te ograniczenia fasowe tam, czyli na przykład wydłużyć czas, albo więcej RAM-u mieć, to trzeba być klientem, który jest dość widoczny dla tego dużego providera.
+ Trzeba im zostawić kilka milionów dolarów zwykle rocznie, żeby im się opłacało rozmawiać na ten temat i elastycznie się dostosować do naszych wymagań.
+ Czyli bardzo często jeżeli się jest właśnie taką filmą, którą my targetujemy, czyli małą lub średnią, to to zabawa z takimi dużym providerami zwykle zaczyna się tak, że filmy mają jakieś credit points, to już wszyscy mają, tak, i sobie na tym jadą i eksperymentują, jest bardzo fajnie, ale w pewnym momencie się orientują, że one się skończą i to już całkiem szybko i teraz to dalej i wyliczają te koszta, które też niełatwo jest wyliczyć i się zaczyna szukanie rozwiązań.
+ To jest ciekawa lekcja, którą w ogóle kiedyś mieliśmy właśnie rozmawiając z AWS-em, że za każdym razem, jak rozmawiamy z naszymi klientami, to mówimy im, że możemy załatwić wam te kredyty, ale nie traktujcie ich, jakby to było gratis i że wasza chmura będzie działać tam po wsze czasy za darmo, bo bądźcie świadomi po prostu, że to jest budżet i taki i taki rachunek, patrzcie na te rachunki, bo w którymś momencie się obudzicie i...
+ Jednego miesiąca płaciłem 0, a drugiego miesiąca nagle okazuje się, że masz 4 tysiące dolarów w rachunku tylko dlatego, że tam używałeś największych możliwych instancji, konfigurowałeś sobie to tak, że "o co, bo mam, nigdy nie...", działa super, a potem się budzimy w ogromnych problemach.
+ Koszty dla mnie to jest na przykład, jeżeli jesteśmy przy FAS-ie, to koszty to jest jedno, nie? Limity czasów działania to jest drugie, ale wiesz, my na przykład bardzo często wykorzystujemy FAS-y, duża część rzeczy, których my budujemy, no to są API, nie?
+ I to jest fajne do momentu, kiedy to API nie musi naprawdę szybko zwracać odpowiedzi, nie? Praktycznie każdy system, który znamy, każdy FAS ma coś takiego jak cold start, nie?
+ I to jest cena za to, że nie płacimy za to, że ta funkcja po prostu w danym momencie nie jest używana, nie? Po prostu jej nie ma, nie? I ona, żeby się wybudzić, no to potrzebuje tam trochę czasu, nie?
+ I jak zaczynałem pracę z Lambdami, no to trochę tak byłem przyzwyczajony, że taką normą odpowiedzi, czasu odpowiedzi w moim API, czy to lokalnie, czy, nie wiem, zhostowanym, nawet na jakim najtańszym DigitalOcean, no to te 100 milisekund to tak na spokojnie byłem w stanie osiągnąć.
+ Znaczy, przechodzę na Lambdy, odpalam pierwszy raz tą funkcję i to moje zdziwienie, że miałem wyniki, które sięgały czasami koło jednej sekundy i tak, hmm, i teraz sobie tak wyobrażam, nie?
+ Zbuduję na tym sklep i za każdym razem, wyobraź sobie jak potrzebujesz, wiesz, szukać produktu. Musisz rano wstać i otworzyć po prostu sklep, rozgrzać Lambdy, żeby były dla innych, wiesz.
+ A żebyś wiedział, że znam ludzi, którzy robili takie triki, że właściwie robili taki schedule job, że co jakiś czas...
+ Tak, warm up, takie requesty po warm up, no to jest, ale to, że to w ogóle musi się dziać, powiedz.
+ Naprawdę, znam po prostu systemy, które strzelają pod te end pointy tak cyklicznie, właśnie po to, żeby działały szybciej.
+ Tak, tak, no u nas na przykład taką charakterystyczną rzeczą jest to, że można mieć takie long running, lambdas, już to nazwijmy lambdas, czyli to uchomiony program może działać tyle, ile chcemy.
+ Nie ma żadnego ograniczenia. I on wtedy zachowuje swój stan, czyli na przykład takie architektury, o których mówiłeś, które co jakiś czas pobierają z jakiegoś API, jakiegoś systemu i muszą synchronizować dane, czy robią jakiś mapping.
+ Mapping po prostu odpowiedzi z API i aktualizacji innego systemu, CRM, czy cokolwiek. To idealnie się u nas sprawdzają. Wdrożenie, ostatnio jedna z film, która robiła poce z nami, powiedziała, że wdrożenie u nas, na naszą platformę, zajęło im krócej,
+ niż skończenie o zeznania co do innych. Znaczy po prostu robienie analizy takiej googlowej, kto jest jeszcze, więc to jest parę dni.
+ Tak, no to jest parę dni, też potem wiesz, bo takie proste POC na małą skalę to zrobić na dowolnym fasie, to to jest super, co by nie mówić.
+ Tak, to jest cały ekosystem. Tak, to jest sekunda, bierzesz, odpalasz, nie wiem, na lambdach jakiś serverless framework, tu dodajesz kod. I masz.
+ No tak, masz. Kiedyś robiłem ten wyścig, pokazywałem, wiesz, jak szybko jestem w stanie wystawić pełni zdeployowany, pięknie działający produkcyjnie endpoint na lambdach kontra, ile to zajmie tam, nie wiem, chłopakom, żeby postawić expresa, skonteneryzować go,
+ wszystko opakować, przygotować deploy. No, to w momencie, kiedy oni byli na etapie setupowania, wiesz, tam tej całej otoczki, nie, no to ja już poszedłem sobie robić kawę, bo już miałem to dawne zdeployowane, nie, no. Tam, wiesz, piszesz serverless deploy, dziękuję, na razie.
+ I śmiga, postawiło się ładnie zrobione, nie? Jak na froncie. Prawie jak na froncie, tylko jak wersela używa się. No, dokładnie. Ale, ale naprawdę, w którymś momencie okazuje się, że jak wychodzimy z tej, z tej, z tej takiej bańki prostoty, że budujemy jednak coś, co właśnie wymaga przemyśleń, wzięcia pod uwagę tych wszystkich ograniczeń, no to samo to powoduje, że tak, nie wiem,
+ pewnie parę godzin będę potrzebować, jeżeli jestem dobry w tym, będę potrzebować na to, żeby przemyśleć architektura, a kolejne parę godzin, żeby ją potem zaimplementować, nie? Gdzie, gdyby ten punkt ominąć, ten, ten limit czasowy, tak naprawdę, samo to, to powoduje, że wracamy do tego punktu, wrzucam, co potrzebuję, piszę ten kod, który przetwarzam, dziękuję, działa, nie?
+ Tak, i mamy jeszcze dodatkowo możliwość właśnie budowania takich pipeline'ów, mamy takie swoje topics, to jest, można powiedzieć, można połączyć dwa swoje programy, jeden program produkuje dane, inny program potrzebuje tych danych, czy może więcej niż jeden, może być więcej niż jeden, producer i więcej niż jeden konsumer, można je sobie wygodnie łączyć i nazywać, nazywać te topiki, jak się chce, tak? I to się ładnie skaluje i jest bardzo łatwe.
+ Bardzo łatwo się pisze kod, nasze rozwiązanie i zachęcam wszystkich do, do sprawdzenia samemu, nie uwierzenia mi. Mamy, nasz runtime engine taki bazowy, jest open source, więc dużo, że ktoś jest zainteresowany tym, jak to jest skonstruowane w środku, to mam nadzieję, że jeszcze poznawiamy za chwilę, ale show me the code, tak? To zapraszam na transform hub, na github'a.
+ I dlaczego to mówiłam? Dlatego, że właśnie tam można między innymi zobaczyć, jak ten mechanizm tych topików jest zaimplementowany, więc jest to bardzo wygodna, wygodne narzędzie, żeby zrobić bardzo szybki post, tak? Czyli nie trzeba się, u nas mamy dobrą dokumentację, jesteśmy dumni z tego, że to, że to rozwiązanie jest zrobione tak naprawdę z myślą o junior programmers, tak? Każdy, oczywiście.
+ Wiemy, że senior sobie zawsze poradzi ze wszystkim, to nie jest, to nie jest trudne zrobić coś dla seniora, natomiast trudno jest zrobić coś takiego, co osoba, która na przykład, nie interesuje się tak bardzo programowaniem, jest data scientist, tak?
+ I ich ekspertyza jest zupełnie gdzie indziej, na przykład trenują jakiś model i dlaczego oni mają się w ogóle zajmować czymś, co ich nie interesuje i rozkminiać, nie wiem, jakieś kontenaryzacje, czy uczyć się tak teraz, jak nawet jakiś message queues i tak dalej?
+ Dlaczego mają to robić, jeżeli mogą się skupić na tym, co lubią robić i co robią najlepiej i po prostu napisać funkcję, którą potrzebują, ewentualnie jakoś otagować, na przykład produkuje jakieś dane na jakiś temat i tyle.
+ I mogą sobie to nawet odpalić, nie muszą tego robić na sześć chmurzy, mogą to sobie odpalić u siebie na swoim laptopie z GPU albo na serwerze.
+ I teraz wracamy do kolejnego punktu, kolejnego minusa, który teraz mi się przypomniało, jak powiedziałaś o tym, takich standardowych, nazwijmy to, rozwiązań serverlessowych, opartych o dużych providerów.
+ Development lokalny, to jest coś, co praktycznie nie istnieje, albo inaczej, wszyscy mówią, że istnieje, ale istnieje tylko w tych prostych przypadkach, jak potrzebują zrobić już coś bardziej zaawansowanego, spiąć się z tymi wszystkimi systemami powodzenia.
+ Tak, tak i to jest coś, właśnie, to jest coś, co wydaje mi się, że teraz następuje taka coraz węższa specjalizacja, oczywiście to nie jest żaden, nie powiedziałam żadnej nowości tutaj, ale w high tech szczególnie to widać.
+ I o tyle, ten development lokalny, to jest dla mnie taka specyfika, że na pewno to jest taki old school, latach dziewięćdziesiątech, wtedy był jeden pan od informatyki, po prostu on tam wszystko robił, no a teraz już te specjalizacje są tak niszczowe, nawet w ramach AI jak się sporzy, ja pamiętam jak było w latach dziewięćdziesiątych, a teraz to jeżeli ktoś się zna na video processing, to jest zupełnie inna działka niż np. NLP.
+ I tak samo się zrobiło też w cloudzie, to są wąskie specjalizacje, ale jest potrzeba tego, żeby łączyć te usługi, żeby one miały dostępność wysoką, żeby były niezawodne i tak dalej i tak dalej i to jest właśnie rola takich rozwiązań, jak nasze, nie tylko nasze, żeby to ułatwić.
+ Ja się zgadzam, że właśnie, jeżeli lambdy, powiedzmy lambdy, serverlessy, są w miarę proste dla juniorów, o ile, nie wiem, powiem im, że wystaw tam, nie wiem, proste endpoint, problemem, naprawdę problemem jest potem zrozumienie tych wszystkich kruczków, które tam są pod spodem poukrywane, taki trik, o którym ja się dowiedziałem dopiero niedawno,
+ że jest powód, dla którego w wielu przypadkach, o wiele bardziej się umpłaca podbić lambdy, żeby od razu tam wykorzystywały 1 czy 2 gigabajty, bo pod spodem automatycznie skaluje się wykorzystanie możliwości procesora, czyli okaże się, że to zajmuje mniej, pomimo, że technicznie płacimy więcej, ale realnie wyjdzie na to, że zapłacimy mniej, bo zajmuje mniej, bo w miłym czasu to zajmuje. I witamy w świecie, lambd.
+ Inna matematyka, do tej matematyki wracamy.
+ To jest właśnie ta wiedza, którą tutaj sprzedajemy, więc jeżeli ktoś chce więcej, to może zapłacić mniej, to musi zapłacić więcej.
+ Dokładnie, tak, jeżeli chcecie płacić mniej, musicie płacić więcej i ostatecznie będziecie płacić mniej.
+ Politycy powinni się uczyć.
+ To jest wiedza, którą sprzedajemy w tym podcastie, najbardziej wartościowa wiedza. Dla tej wiedzy, jestem pewien, że powinniście kliknąć tutaj suba, dać dzwoneczek.
+ Tylko u nas.
+ Płac więcej, płacząc mniej.
+ Piękne hasło.
+ O, jeszcze jakiś bakuje Ferrari.
+ Andrzej, kiedyś, kiedyś, jeżeli zajmiemy się polityką, to to będzie nasze hasło wydarcze.
+ Ja widzę cię, że w roli prezesa NDP, to już mamy dla ciebie pisane.
+ To wasza palatia też będzie? Taps vs Spaces.
+ O, od razu piękna nazwa. Ej, nie no, to wszystko tu wymyślone już.
+ Albo będą dwie, bo chcieliście rozbić jeden Taps, jeden Spaces, no bo to są takie kolasy.
+ Pierwszy musimy być razem, potem się rozbiją, a potem się znowu złożymy.
+ Potem stworzymy polską partię przyjaciół kleratury.
+ O, te dobre nazwy ostatnio masz.
+ No ja powiem ci, ale sobie.
+ Andrzej, ty w marketingu powinieneś pracować.
+ Ja myślę, że nie ma dla mnie miejsca w marketingu.
+ Mowę ci odjęło.
+ Nie, no, teraz już zamilkłem.
+ Nie, bo cały czas w głowie mam po prostu tę obawę, że znowu będziesz musiał składać biurko.
+ A, okej, okej, znowu w to pisałem.
+ O, nic, nie chcesz wracać do tej historii.
+ Ja bym bardzo chęć nie wrócił, ale spokojnie podeślemy wam.
+ Dobrze, poproszę. Chcę to zobaczyć.
+ Tutaj montażysta, mam nadzieję, że będzie ten wycinek z momentu, kiedy Andrzej opowiada o biurku.
+ Czy to jest takie file compilation?
+ Nie, nie, ojej, nic takiego nie stało.
+ Połowa ludzi się ze mnie śmiała.
+ No wiesz, pierwszy dzień w pracy, ja byłem dość zestresowany.
+ Zkręcam to biurko i nie zauważyłem podkładek pod śrubki.
+ To ty byłeś tą osobą, Jezu.
+ Przewierciłem śruby na drugą stronę.
+ Ja się cieszę, że jednak z nami zostałeś, bo było bardzo ryzykownie, że już by cię nie było w którymś momencie.
+ CTO jechał kupić mi nowy blat. Pierwszy dzień, naprawdę, pierwszy dzień.
+ O tym do tego wrócimy po odcinku, ale no właśnie, fasy.
+ Dużo też fajnych rzeczy powiedziałaś, między innymi wrzuciłaś taką perełkę, kod.
+ I że jesteście z tego dumni i że z chęcią do tego wrócimy.
+ I ja teraz wykorzystuję kartę Jokera, wracamy, to jest to Uno Reverse.
+ Dosłownie Uno Reverse, no właśnie, zbudować takie coś, zbudować taki system, który pozwala odpalać funkcje.
+ Kiedyś używałem K-Native, używałem Open Fasa, nigdy się nie interesowałem jak to jest zrobione.
+ Ale jednocześnie mam z tyłu głowy, że na pewno to nie jest coś, co jest takie, nie wiem, super trywialne do zbudowania, nie?
+ Dlatego mamy tam naszą dużdżmę A.
+ Właśnie w tym stanu chciałem powiedzieć grupę szaleńców, którzy potrafią programować.
+ Tak zacząłem, jak Elicja opowiadała, że tutaj mają kogoś, kto programuje niskopoziomowo, tutaj tak mówię, no fajne rzeczy tam będą w środku.
+ Tak się, taką zajawkę z tym niskopoziomowym programowaniem zarzuciłam, ale to się dzieje w tej chwili u nas na mikroprocesorach głównie.
+ I tematy właśnie odpalania, bo to jest też coś, co można skontestować trochę z cloudem, tak?
+ Czyli w sytuacji, kiedy ma się jakieś mikroprocesory z tych mniejszych, które mają organiczną ilość pamięci, to też potrzebujemy uruchomić tam jakieś programy, tak?
+ Często zabezpieczone z sensorów i tak dalej. I tutaj, żeby odchudzić jeszcze nasze rozwiązanie, które w tej chwili, nasze STH, czyli ten taki Base Variant Time Engine, on zajmuje około 50 mega pamięci.
+ Natomiast robimy takie dedykowane rozwiązanie na właśnie mikroprocesowy.
+ Będzie już szefek architektów, jeszcze w tej chwili nie zdradzę, które.
+ Natomiast nasza platforma, tak dość nietypowo, bo tutaj mówimy o językach programowania, jest napisana w większości na node, co jest tutaj, co się powinno zaskoczyć.
+ Tak, ja jestem zaskoczony, bo jak się myśli właśnie takie coś niskopoziomowe, to ja tutaj, wiesz, jakieś tam, nie wiem, Rusty, C, C+, a tu nagle node i tak.
+ No, widzicie, ale zrobić takie rzeczy na node, dlaczego? Dlatego, że nasz CEO, Michał, on napisał bardzo popularny framework do data streamingu, takiej data processing z wykorzystaniem node'a.
+ A on się nazywa Scrumjet i bardzo zależało mu na tym, żeby to było związanie fasowe, które właśnie jest z data streamingiem i które ma przez to w sobie pewne mechanizmy, które są fantastyczne w node'ie.
+ Czyli na przykład backpressure, czyli takie jakby automatyczne control data flow, tego, że dane są, lecą tymi strumieniami wtedy, kiedy są konsumowane, jeżeli nie są, to leci pauza i tak dalej.
+ Jest dużo takich mechanizmów, które wykorzystujemy, zarówno w STH, czyli w naszym open source'owym rozwiązaniu.
+ My generalnie to, jak możecie zobaczyć, to open source'owe rozwiązanie jest zaimplementowane naprawdę tak from scratch, wszystko.
+ Nawet mamy swój własny HTTP server, więc mamy swój własny protokół.
+ Ale to jak to? Nie ma ekspresy.
+ I tu wszyscy tutaj jest zawód wszystkich developerów node'a. Nie ma ekspresy.
+ Nie, polecam zero HTTP, którego używamy, bo spodem jest bardzo, bardzo lightweight, super szybki serwer, więc polecam sprawdzić.
+ Natomiast też robimy dużo takich myków, że tak to powiem potocznie, związanych z połączeniami i z miksowaniem strumieni, które idą tymi połączeniami.
+ Poza STH, który jest naszym bazową technologią do odpalania programów użytkownika, w tej chwili w node'zie i w Pythonie i C++ nadchodzi właśnie, mamy jeszcze całą otoczkę, która nie jest open source, która też jest w node'zie, też z wykorzystaniem właśnie frameworków streamingowych.
+ Mamy ekwiwalent tego frameworku streamingowego, dlatego na node'zie, który jest ultra szybki w Pythonie, swój własny, ale też jest open source.
+ I mamy wersję tego frameworku również w C++. Mamy to i poza tym mamy jeszcze właśnie cały taki system do zarządzania, który też jest oparty na node'zie.
+ Mamy programy użytkownika, można odpalać, jeżeli się chce korzystać tylko z rozwiązania naszego open source'owego, to można sobie uruchomić swój program, albo po prostu jako proces, nie skonteneryzowany, można uruchomić w Docker kontenerze, a można uruchomić w podzie, Kubernetes podzie.
+ Więc mamy takie trzy mode pracy. Jeszcze w tej chwili rozwijamy taki feature pozwalający na uruchomienie programów, które są ML'owe, czyli potrzebują, już będą miały obrazy z przeinstalowanymi populanymi bibliotekami, jak TensorFlow i tak dalej, bo są bardzo ciężkie.
+ I jeszcze dodatkowy właśnie taki adapter do uruchamiania własnych programów na mikroprocesorach. I to jest właśnie ten temat C++ bardzo ciekawy.
+ Mamy swój protokół specjalny, którego wykorzystujemy do komunikacji między naszymi serwisami, który jest open source też.
+ No wow. Ilość takich narzędzi, rzeczy, które nie brzmi to jak taka typowa API, które sobie stawia aż kolejnego reszta, więc powiem tylko tyle, że jeżeli interesuje kogokolwiek taka tematyka,
+ jak chce zbudować coś innego niż typowy apka HTTP tutaj SPA plus jakieś API, no to prawdopodobnie jesteście fajnym wyborem.
+ Tak jak nasz Michał Sijo mówi często, że najbardziej popularną ikonką u nas na snaku jest Mindblown. Ale ja miałem parę razy dzisiaj, jak to opowiadasz, więc w ogóle mnie to nie dziwi.
+ Jest naprawdę bardzo dużo tematów. Ja wcześniej wydawałam się, no ja też jestem przede wszystkim inżynierem, jestem programistą, poza tym, że byłam w AI'u w Java, to może być kontrowersyjne.
+ No wiesz. Jesteście toleancyjni. No Java, JavaScript, to różnica. Wszyscy wiedzą, że JavaScript to jest ta nowsza Java.
+ Jak to było, Java jest to JavaScript, Car jest to Carpet. Tego nie znałem, ale w końcu jak mamy kolejną nowość w tym podcastie, ja zawsze będę mówił, że JavaScript to taka nowsza Java,
+ bo jest kreep dodany.
+ Ta Java się zmienia, słyszałam i teraz ta nowa nowa odsłona będzie już tak w tą stronę Java z kreepu szła.
+ Ale tak jest, ale tak jest. To jest w ogóle ciekawe, bo wiesz, jak JS, dużo tak historycznie JS teraz dużo rzeczy wyciągnął na przykład z dotnetu, że cała składnia awaity i tak dalej.
+ To tak naprawdę u nich była pierw, ale widać, że te języki zaczynają się mocno przeplatać, że jedni kradną od jednych, pożyczają, pożyczają.
+ Znajdują punkty wspólne, żeby łatwiej można było migrować między językami.
+ Tak i potem mówią, że oni byli pierwsi, a tak naprawdę gdzie indziej to było od pięciu lat.
+ Pięknie powiedziane, może jednak powinieneś być marketingu albo prawnikiem.
+ Andrzej to już mówił, jego przyszłością jest partia TAB-y wersus Spacie, będzie odpowiedzialny za marketing ewidentnie i za kampanię.
+ Czym kupicie waszych odbiorców?
+ Tym, że robimy serverless. Serverless dla wszystkich.
+ Tego w tym kraju brakowałem.
+ Robiłeś większe podatki, żebyście płacili mniej.
+ Dokładnie Andrzej, to jest dobre. Idąc naszą złotą myślą "płać więcej, żeby płacić mniej", to będą podatki większe, ale będziesz płacić mniej ostatecznie.
+ Kupuję to.
+ Ale ja bym tu jeszcze wrócił do tego, co opowiadałaś. Widać, że po prostu ten wasz pociąg z szaleńcami tak naprawdę leci cały czas.
+ To jest tak jak "fixing back on production", jak ten mam z tym pociągiem i to się stawiam przed tym.
+ Ale fajnie widać, że w ogóle się nie zatrzymujecie.
+ Chciałabym, żebyśmy się zatrzymali, ale nie ma czasu.
+ Nie, nie ma czasu, właśnie. Fajnie, fajnie, że to się ciągle rozwija, że idziecie ciągle do przodu, to wygląda naprawdę super i rzecz, o której tu mówiłaś, to naprawdę mózg rozwalony to jest.
+ Jest dużo ciekawych aspektów związanych, bo spytałeś się o technologię stricte, są jeszcze ciekawe aspekty dotyczące tego, na przykład, kiedy startupem, bo jesteśmy startupem, nie zapominajmy.
+ Bardzo mało osób. Ja mogę tutaj mówić o technologiach, ale my nie mamy tak dużego zespołu jak AWS.
+ My mamy kilkanaście osób, z tego "strict dev" to jest kilka osób, więc to jest naprawdę ciężko nie tylko rozwinąć to jedno, ale utrzymać później.
+ Natomiast są jeszcze takie tematy wokoło, bo raz to jest runtime engine i jakieś zarządzanie tym wszystkim,
+ ale dwa to jest, nie wiem, payments, czyli czy zrobić swój własny serwis do payments, czy skorzystać z zewnętrznego, autoryzacja też, czy to zrobić in-house, czy zakorzystać.
+ To są bardzo takie trudne tematy, na które nie ma odpowiedzi i bardzo ciekawe.
+ Znaczy, może odpowiedzieć, zapytaj.
+ Andrzej, nasza skarwnica wiedzy, taki nasz odpowiednik czatu GPT.
+ Niestety jestem tylko Andrzejem, nie mogę ci udzielić odpowiedzi na to pytanie.
+ Myślę, że Andrzej też jest dobry w takich...
+ Już skupiłeś się kredyty, tak?
+ Dobre, dobre.
+ Nie, myślę, że Andrzej też nie będzie miał problemu, żeby odpowiednio tam halucynować.
+ Nieważne jakie pytanie, to na pewno odpowie.
+ W najgorszym wypadku opowie, że...
+ To jest jako przedstawiciel pati, to jest bardzo dobre skill.
+ W najgorszym wypadku powie, że...
+ No przepraszam, pomyliłem się.
+ Tak jak czat GPT.
+ [śmiech]
+ Ja jestem tylko człowiekiem.
+ Ty będziesz mógł to odpowiedzieć przynajmniej.
+ Ty będziesz mógł to odpowiedzieć przynajmniej.
+ [śmiech]
+ No ale właśnie.
+ Jeszcze wracając do głównego, podsumowując sobie tak na samym końcu.
+ Gdybyś miała wskazać takie obszary, gdzie twoim zdaniem właśnie FAS
+ najfajniej się sprawdza, to co można tak naprawdę...
+ Do jakich rzeczy najlepiej się sprawdza, żeby je budować?
+ To co by to było?
+ Na pewno systemy, gdzie wymagana jest duża skalowalność,
+ taka elastyczność i sytuacje, w których nie chcemy sami je rozwijać.
+ Jeżeli nie jest naszym IP, byłoby szaleństwem.
+ Sytuacje, w których właśnie takie scheduled jobs,
+ czyli mamy co jakiś czas na przykład jakieś apoty czy obliczamy.
+ Na przykład nawet w zastosowaniach maszyn landingowych.
+ Kumulujemy jakieś dane co jakiś czas
+ i później odpalamy i dotrenowywujemy model na GPU.
+ Różne, o których mówiliśmy.
+ Na przykład taka synchronizacja cały czas.
+ Mamy różne systemy, chcemy cały czas synchronizować dane w tych systemach.
+ Teraz to uchamiamy, to działa.
+ Nie musimy się martwić o to.
+ Czy serwer jest zapaczowany, czy tam nic się nie wywaliło.
+ To po prostu działa dla nas.
+ Na pewno trzeba dobrze przemyśleć to, co jest produktem.
+ Produktem nie jest kod, tylko to, co oferujemy naszym klientom.
+ Jakiekolwiek rozwiązanie nie wybierzemy.
+ To jest oczywiste, że trzeba to przetestować.
+ Po prostu dobrze.
+ Jeżeli chodzi o zastosowania, w których na przykład Scrumgecie sprawdzi się dobrze.
+ To jest właśnie takie, kiedy nie jesteśmy bounded to one cloud.
+ Mamy na przykład systemy w różnych lokalizacjach.
+ Mamy jeszcze swoje serwery, czy swoje devices, na których też coś chcemy uruchomić.
+ I chcemy, żeby te dane automatycznie znalazły się w innym miejscu.
+ Po drugiej stronie świata.
+ To wszystko też można osiągnąć.
+ Można to jakoś połączyć w inny sposób.
+ Na przykład mówiliśmy o OpenFancy.
+ Można połączyć w inny sposób.
+ Natomiast patrząc z perspektywy, że mówimy o różnych chmurach, różnych miejscach.
+ To od razu wchodzi...
+ Ja przed oczami mam koszty.
+ Bo wiem, ile będzie tak naprawdę potem kosztować budowanie jakichś bezpiecznych połączeń.
+ Z jedną siecią, a drugą. Jakichś great wayów i tak dalej.
+ I to się da zrobić.
+ Tylko pytanie, jak głęboki jest twój portfel.
+ Tak. I jaki jest fokus.
+ Mi się wydaje, że dzisiaj ten postęp technologiczny jest tak szybki.
+ Zobaczmy nawet na właśnie już w tej chwili GPT jest synonimem z AI.
+ To jest coś strasznego się stało, ale dobrze.
+ Ale jak i tam z tygodnia na tydzień, codziennie wychodzi artykuł, który zmienia świat.
+ I ja jestem pewna, że świat za rok będzie wyglądał zupełnie inaczej.
+ Także programistyczny świat.
+ Już teraz w tej chwili co GPT 4 potrafić zrobić jest całkiem niezłe.
+ Ale tak, to jest niesamowite.
+ 2002, końcówka.
+ Myślę, że nikt się nie spodziewał, że nagle wyskoczy tutaj taki grać, taki chat GPT.
+ I nagle wszyscy...
+ My z Andrzejem wielokrotnie powtarzamy, że
+ czas spędzony przez nas obecnie na Google'u spadł znacznie.
+ Bo wolimy zadawać pytania do modelu 4.
+ Jesteśmy dumnymi klientami, subskrybentami usługi w wersji płatnej.
+ Tylko dlatego, że nam oszczędza czas.
+ I nie wiem jak ją wyłączyć.
+ Już teraz AI jest podłączone do sieci.
+ To był błąd nasz. Humanity już nie ma odwrotu.
+ Nie, mi się wydaje, że to jest, ale właśnie to pokazuje to, że nie można się rozpraszać.
+ Trzeba być bardzo skupionym na tym, zdecydować się co się robi najlepiej.
+ I skupić się na tym tylko.
+ No i tu między innymi też właśnie takie...
+ Fakt, że nie musisz myśleć o tych wszystkich klockach dookoła.
+ W przypadku Fasa pokazuje, że to jest ogromna wartość.
+ Bo ostatecznie, co, ja tylko napiszę ten kod, spędzę nad tym chwilę czasu.
+ Cała reszta pyk, pyk, pyk już jest zdeployowane, działa.
+ Może być wykorzystane na produkcji.
+ My lubimy mówić taki...
+ Tutaj taką ładną opowieść, że każdy kod jest bezwartościowy, o ile nie jest uruchomiony na produkcji.
+ Amen.
+ Tak jest.
+ Więc nie ma znaczenia, że tam coś klepiemy.
+ Mamy to na branczu, a potem będziemy dwa miesiące czekać, żeby postawić infrę czy coś.
+ Jeżeli to nie działa, jeżeli nie jest produkcyjne, to znaczy, że jest bezwartościowy.
+ Tak, taki kod, który leży kilka miesięcy, to już nie jest kod do wykorzystania naprawdę.
+ Tak szybko wychodzą już update czy aktualizowanie.
+ Dokładnie.
+ Teraz kojarzy, że jesteśmy przy kodzie.
+ Ja jestem dobry w znajdowaniu dobrych punktów wejścia.
+ Nasz podcast nazywa się Tabby vs. Pacje.
+ No dobra, to nauczyłeś.
+ Dziękuję.
+ Pracowałem na to 60 odcinków, żeby w końcu to powiedzieć.
+ Tabby vs. Pacje, odwieczna wojna.
+ Tutaj dostaliśmy mały sneak peek, że możemy być zaskoczeni.
+ Możesz się być zaskoczeni, bo już teraz się okaże, czy ja w ogóle wiem.
+ To jest do mnie osobiście pytanie, czy do Scrum Jetta?
+ Możemy to protraktować na dwóch poziomach.
+ Natomiast jeżeli to może zagrozić twojemu bezpieczeństwu w Scrum Jettcie,
+ to możemy powiedzieć, że to jest tylko twoja osobista decyzja.
+ Światek, może zmienić mój objaw taki czarny.
+ Zmultowany głos.
+ Nie wiem, jak to powiedzieć.
+ Od razu do trzeciego używałam Tapsów.
+ Tak, Tapsy.
+ Ja Tapsy, ale już dawno.
+ Głównie obie code review.
+ Więc zaraz wyjdzie, że ja nie wiem, co mamy w kodzie.
+ Ale nie, Tapsy głównie.
+ Tak jak Richard z Silicon Valley.
+ Natomiast moja osobista opinia jest taka, że za rok,
+ widząc to, co ChartGBT potrafi wyprodukować w C++, nawet,
+ bardzo optymalizacyjne, takie niszowe algorytmy,
+ myślę, że za rok, właśnie tak jak powiedziałam, świat będzie wyglądał zupełnie inaczej.
+ I po prostu to, co ChartGBT trzeba się zapytać, czy Taps, czy Spaces.
+ Tego nie próbowaliśmy.
+ Tego nie próbowaliśmy.
+ To jest dobre.
+ Czyli musimy, na naszej kompilacji dodamy też ChartGBT na samym końcu.
+ Zobaczmy, kto wygra.
+ Iwona, Aleksa, teraz już nie ma Iwony.
+ Teraz jest Aleksa.
+ Co się stało z Iwoną?
+ Iwona jest w teamie Aleksa.
+ Serio, Amazon całą tą firmę wchłonął.
+ I obecnie tak naprawdę Aleksa jest rozwijana w dużą część tego,
+ co tam się udało osiągnąć, jest w AWS.
+ Good for them.
+ Jeżeli słucha nas ktoś z teamu Aleksa czy Iwona,
+ możecie śmiało do nas napisać.
+ Z chęcią porozmawiamy.
+ O Iwonie i o Aleksie.
+ Dokładnie.
+ Zapraszcie je do studia.
+ Właśnie tak, ale to jest...
+ Właśnie próbujemy.
+ Bo fajnie, może wtedy przyjdą.
+ Musimy dostać dobre opinie i tak dalej.
+ Liczymy na to, że ktoś się trafi.
+ Jest bardzo miło.
+ Zapraszam, Iwona i Aleksa.
+ Wiesz, dlaczego mamy trzy kamery?
+ Bo wtedy widać tylko jedną, a pozostałych tam nie widać z boku.
+ Nie widać tych osób, które tak teraz na ciebie patrzą.
+ Bo tutaj słuchacze nie wiedzą, że tu jest przecież cała arena.
+ Tutaj słuchacze i ludzie nie widzą tak naprawdę,
+ że teraz wokół ciebie tutaj wszyscy patrzą,
+ że na pewno masz powiedzieć dobrą opinię.
+ Krzesły spod elektryczne.
+ To akurat w kamerze widać.
+ Więc to odpada, ale są inne sposoby.
+ Alicja, dzięki wielkie za...
+ Dziękuję wam za przemiłą rozmowę.
+ Ja też bardzo dziękuję nie tylko za to, że było miło,
+ ale też za to, że było bardzo fajnie, merytorycznie.
+ Patrzę na moją grupę kontrolną.
+ Jest OK.
+ Pacjent żyje.
+ Nauczył się czegoś nowego.
+ Zaproszę Cię, Alicja, jak będziemy rozmawiać o front-endzie.
+ Chcecie nauczyć CSS-ów?
+ Tak, wreszcie.
+ Idealnie.
+ Mamy już goście.
+ To jest moja pięta chilesowa.
+ Ty mnie nauczysz ten Nika, jak liczyć te opłaty za Clouda,
+ ja cię nauczę, jak robić CSS-y.
+ To już mamy dwa odcinki.
+ Pierwszy będzie o tym, jak to będą działania matematyczne,
+ a drugi to będą lekcje z plastyki.
+ Czuję się urażony.
+ Będziemy CSS-y robić.
+ Wiedziałem, że coś zaskoczyłem.
+ Tak było bardzo miło, bardzo mi się podobało.
+ Dla naszych słuchaczy standardowo,
+ jeżeli macie jakieś pytania, czy to doczuczące fasa,
+ czy działania scramjeta,
+ ja wiem, że Wy macie swojego dyskorda otwartego.
+ Tak jest.
+ Więc na pewno wszystkich zapraszamy na tego dyskorda.
+ Zapraszamy też na naszego tsch.io/programowanko.
+ Można też pisać do nas maile na podcast@tsch.io.
+ No i oczywiście my z Andrzejem
+ jesteśmy dostępni cały czas na LinkedInie,
+ ale myślę, że jeżeli są pytania związane właśnie z scramjetem,
+ to myślę, że tutaj Alicja też z chęcią odpowie.
+ Myślę, że to tak naprawdę wszystko w dzisiejszym odcinku,
+ co chcieliśmy przekazać.
+ Mam nadzieję, że ten odcinek podobał się naszym słuchaczom
+ i jeżeli są jakieś pytania, to standardowo też komentarze.
+ Nie bójcie się zostawiać.
+ My z chęcią odpowiemy, a jeżeli nie znamy odpowiedzi,
+ to zrobimy redirect do Alicji.
+ Tak, nie boimy się wykorzystywać wszystkich możliwości.
+ Delegacja do podstawa.
+ Dokładnie, tak.
+ Pięć lat jestem headem i tego się nauczyłem.
+ Gdyby nie to, to nie moglibyśmy nagrywać tego podcastu.
+ Tak by było, dokładnie.
+ Pozdrawiamy wszystkich naszych team menadżerów.
+ Robicie dobrą robotę.
+ W czwartek wracam.
+ Myślę, że tym miłym akcentem Andrzej możemy zakończyć.
+ Tak jest.
+ Jeszcze raz wielkie dzięki.
+ - Dzięki i do usłyszenia. - Dziękuję.
+ - Cześć. - Cześć.

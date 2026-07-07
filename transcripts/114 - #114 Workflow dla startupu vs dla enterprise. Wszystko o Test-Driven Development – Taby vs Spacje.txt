@@ -1,0 +1,195 @@
+ [muzyka]
+ Witam wszystkich w kolejnym odcinku Taby vs Spacie. Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy budować fajne aplikacje,
+ a po godzinach całą zdobytą naszą wiedzą dzielimy się właśnie w tym podcastie.
+ Andrzej, dzisiaj rzucimy taki temat, który no myślę, że będzie trochę kontrowersyjny dla wielu.
+ No, spodziewam się, że bardzo kontrowersyjny.
+ No, kojarzę przez lata, jak tam, nie wiem, 10 lat temu przechodziłem do TSH,
+ to jednak taki temat TDD, Test Driven Development, był bardzo, bardzo popularny.
+ Pamiętam, że na każdej konferencji musiały być jakieś prezentacje o tym, jak to robić,
+ jak do tego podejść, jak to wygląda, jakie to ma benefity. Niektórzy starali się powiedzieć o jakichś wadach,
+ ale mam wrażenie, że w całym takim naszym świecie IT od jakiegoś czasu to TDD jest trochę traktowane
+ jak takie rozwiązanie wszystkich problemów w projekcie. Jeżeli coś jest nie tak z jakością, TDD.
+ Dobra, ale czy to faktycznie jest aż takie fajne? Wiesz, ja patrzę trochę z perspektywy, może nie tyle,
+ że front-endowej, patrzę z perspektywy całej aplikacji.
+ Myślę, możesz patrzeć z perspektywy front-endowej. Tam to jest w ogóle bez sensu. Tam jest dziki zachód.
+ Tak, tam jest dziki zachód. Oczywiście da się zrobić TDD na front-endzie, no ale powiedzmy sobie szczerze,
+ że jest to dużo, dużo rzadsze rozwiązanie niż w części back-endowej, nawet ze względu, wiesz,
+ testowanie jakichś dynamicznych komponentów przed ich stworzeniem, no trochę bez sensu.
+ To są te aplikacje jednostkowe, integracyjne jak najbardziej na froncie, no ale jednak to TDD to jest święty
+ real back-endu, a nie frontu. Wiesz, generalna idea, no wydaje mi się, że jest dość spoko, bo to jest, wiesz,
+ takie powiedzenie "pierw napisz testy, potem zrób implementację tego, co napisałeś, żeby od razu na bieżąco
+ widzieć, co działa, co nie działa i tak dalej", nie? I to ma pewne swoje wady, żeby nie było.
+ Jak na przykład... - Pewne? Ja tu widzę bardzo dużo wad. - Przepraszam, chciałem powiedzieć zalety.
+ - No właśnie. - Ma swoje pewne zalety. I wiesz, ja na przykład nie będę ukrywać, nie?
+ Wydaje mi się, że jeżeli ktoś zaczyna programować, to akurat TDD może być spoko,
+ bo to uczy pewnego sposobu programowania i teraz nie chodzi mi o to, żeby najpierw zaimplementować testy,
+ a potem kodzić. Chodzi mi bardziej o projektowanie pewnych rzeczy po to, żeby potem były łatwo testowali, nie?
+ Bo żeby tak naprawdę napisać pierw testy, to po pierwsze trzeba mieć wizję tego, co chcesz uzyskać, nie?
+ A po drugie, jak potem te testy będziesz pisać, no to żeby nie robić tutaj jakiś tam szpagatów i wymyślać po prostu
+ kosmicznych rzeczy na około wszystko, no to te połączenia pomiędzy, czy to klasami, czy jakimiś funkcjami,
+ one muszą być na tyle luźne, że zaczynasz sam korzystać z pewnych patternów, które sprawiają, że te aplikacje są
+ mniej ze sobą, wiesz, połączone, w sensie ten kod jest mniej taki ze sobą zbity, raczej jest rozdzielony,
+ pewne rzeczy możesz podmieniać, wiesz, dependency, injection i te sprawy nagle wchodzą, nie?
+ I zaczynasz po prostu rozszerzać swoją taką wiedzę, mniej więcej uczysz się w jaki sposób pisać coś w fajny sposób, nie?
+ Taki, który będzie skalowalny, utrzymywalny i tak dalej, i tak dalej, nie?
+ No natomiast, nie ukrywam, no to ma pewną wadę, nie? Żeby, trzeba poświęcić dość dużo czasu na to,
+ żeby ten kod wyglądał tak, jak wygląda, nie? Żeby te testy działały tak, jak mają działać, a inna sprawa, nie?
+ W szczególności, jeżeli masz aplikację, która jest dość dynamiczna, wiem, wiem, na przykład w jakimś startupie,
+ gdybym miał pisać kod TDD w startupie, to za każdym razem bym się wkurzał.
+ Tak, to jest zabójstwo, znaczy dla mnie to TDD to jest taki trochę killer efektywności, bo ja nie mówię,
+ że to jest złe, ale właśnie to, co podajesz, ten startup jest super przykładem, czyli bardzo dynamiczne,
+ bardzo dynamicznie zmieniające się wymagania też czasami, nie? Ilość czasu potrzebna wtedy na implementację tych testów
+ przed kodem, nawet na jakieś prototypowanie i tak dalej, to jest po prostu bardzo, bardzo kosztowne i to jest duży narzut czasu
+ i trochę, trochę mimo wszystko zabija tą kreatywność, która przy tych projektach dynamicznych i startupowych
+ jest wręcz wskazana. Teraz patrz, bo ty mówisz, że to jest kosztowne i że zabija efektywność. Wiesz, jakie są najbardziej
+ popularne tezy wszystkich osób broniących TDD, że ten koszt zwróci ci się później, bo będziesz miał mniej błędów
+ i że ta efektywność jest wyższa w późniejszym w długoterminowej fazie, nie? I tu się zgodzę, jeżeli mamy projekt,
+ który jest bardzo długoterminowy, który ma bardzo dobrze ustrukturyzowaną nawet road mapę, wszyscy wiedzą,
+ co mają robić, tam nie ma tej dynamiki, tego dynamizmu, będzie to jakiś duży moloch korporacyjny albo wiesz,
+ nie wiem, aplikacja jakaś medyczna, gdzieś, gdzie mamy bardzo, musimy być zabezpieczeni z każdej strony, super.
+ TDD extra w estymacjach wyjdzie w dłuższej perspektywie czasu, to będzie ok, ale jeżeli robimy coś od zera,
+ to są jakieś małe aplikacje albo właśnie bardzo dynamiczne, zmieniające się wymagania, to to TDD jest trochę taką kulą
+ u nogi, ale nie mówię też, że testy są złe. Podejście TDD jest złe w tym przypadku, ale powinniśmy pisać testy
+ do już tych części aplikacji, które są stabilne i działają.
+ To właśnie mi się podoba, że mówimy o stabilnych częściach, to jest dokładnie to samo, co kiedyś pamiętam,
+ mieliśmy fajny taki odcinek o tym, jak podchodzi do testowania, było mowa o end-to-end i wiesz, to podejście,
+ że od razu pokrywać wszystko end-to-end, po czym się okazuje, że interfejs się zmienia raz na tydzień
+ i wszystkie te end-to-end się wywalają, bo prawdopodobnie nie uda wam się stworzyć w taki sposób testów,
+ żeby one były totalnie nieśmiertelne. Takie testy, żeby było śmieszniej, da się zrobić na te części,
+ które są jakimiś algorytmami, które są stałe, raczej niezmienne, raczej nie będziecie robili tam dużych modyfikacji,
+ kontra kod takiej aplikacji flow biznesowych, które na wczesnym etapie projektu zapewniam was, że o ile to nie jest crude,
+ typu wiesz, dodajcie sobie kolejny wiersz do tabelki czy coś, czego prawdopodobnie nie ma sensu testować w taki sposób,
+ to będzie wam się w startupach zmieniać co chwilę. I to tak potrafa pewnie przez kilka miesięcy, może nawet lat,
+ tak naprawdę będziecie chcieli mieć kompletnie inne podejście do testowania takiej aplikacji, inną strategię,
+ niż rzucenie się na TDD. Natomiast ja też zauważyłem coś innego, że trochę takie realne sprawdzenie,
+ jak to wygląda u nas. Ja myślę, że mniej więcej od 6-7 lat praktycznie nie używam TDD.
+ Praktycznie moje aplikacje są otestowane, mają testy, ale praktycznie od 6-7 lat prawdopodobnie nie używam TDD w takim stopniu.
+ Może raz na jakiś czas, jak muszę zrobić jakiś algorytm, który nie wiem, ma coś policzyć i chcę mieć pewność,
+ że mam wszystkie edge cases na samym początku i dopiero potem klepię ten kod, to spoko, ale praktycznie we wszystkich,
+ nie wiem, aplikacjach typu Endpoint, typu jakieś systemy robiące jakieś operacje biznesowe,
+ nie będące data engineeringiem, bo jeżeli mówimy o jakimś ETL-u, transformacja z jednego setu na drugi,
+ to akurat tutaj TDD ma sens, wiesz co dostaniesz na wejściu, wiesz co dostaniesz na wejściu, z góry ustalone wymagania,
+ super, fajnie, zróbcie sobie TDD. I tam może nawet i to używam, ale w większości projektów, w których byłem,
+ przestałem używać TDD w momencie, kiedy zdobyłem tą wiedzę, w jaki sposób budować systemy,
+ które naturalnie same w sobie po prostu stają się testowalne. I po prostu wiem, że na dowolnym etapie
+ będę w stanie te testy wykorzystać. To jest nic innego jak pewna wiedza, nazwijmy to architektoniczna,
+ wykorzystywanie pewnych patternów, które wiecie po prostu, że robią taki trochę decoupling od różnych części systemu,
+ dzięki czemu możemy testować pewne rzeczy w izolacji, wiemy w jaki sposób potem ostatecznie będziemy, nie wiem,
+ podchodzić do testowania aplikacji. Często wydaje mi się, że TDD, jeżeli mam, to jest na tym etapie takim testowania
+ funkcjonalnego end pointów, czyli że wiem co mam dostać, wiem co mam wyrzucić do front-endu w konkretnej sytuacji.
+ Totalnie nie interesuje mnie co się dzieje w środku, tylko że na końcu ma być odpowiedź taka i taka.
+ Jeżeli tak będzie, jest okej.
+ No i to ma sens dla mnie, ale Adam, wiadomo w jakich czasach żyjemy. I powiedz mi z twojej perspektywy TDD w dobie AI.
+ Znam kilka osób, które testowało podejście, że pierw testy piszą, potem z tego generują kod i znam dość o wiele więcej osób,
+ które działają w drugą stronę. Mają kod, wygeneruj mi testy. I z takich moich doświadczeń to drugie działa lepiej niż to pierwsze,
+ czyli generowanie kodu z testów działa gorzej niż generowanie testów z kodu.
+ Czyli piszemy kod, a testy generujemy.
+ Tak. I praktycznie większość takich przypadków osób, które ja kojarzę, też u nas w firmie jak sprawdzałem,
+ jak specjalnie przed tym odcinkiem zrobiłem dość szybką ankietę, to większość działa w drugą stronę właśnie.
+ Czyli pierw pisze kod, mają już kod, potem chcą, żeby ten kod, nazwijmy to, zamrozić.
+ Bo dla mnie napisanie testów to jest zamrożenie. Tak będzie. Od tego momentu tak jest.
+ Więc w moment, kiedy chcą to zamrozić, piszą, mówią, okej, wygeneruj mi testy, weryfikują, czy te testy zawierają to, co oni by dali.
+ I zamiast, jak sobie to tak kiedyś liczyli, że napisanie testów zajęłoby im godzinę, dwie, coś w tym stylu,
+ albo nawet pół dnia dla czegoś bardziej skomplikowanego, to pięć minut.
+ No i to jest super podejście, nie? Ale dobry punkt, który powiedziałeś i to też warto mieć na uwadze,
+ generując te testy, zawsze sprawdźmy, czy jest tam wszystko, co sami byśmy zrobili.
+ Bo mogą być jakieś niuanse, jakieś, wiesz, rzeczy z logiki biznesowej, które, edge-case'y, które nie zostały wyłapane przez tego AI'a.
+ Wiesz, generalnie z roku na rok, z miesiąca na miesiąc te AI stają się coraz lepsze. Zgadzam się.
+ Ale dalej kontekst, który ma, jest na tyle wąski i bardzo często nie ma, mając sam kod, nie mając jakiegoś takiego głębszego kontekstu,
+ jakie są procesy biznesowe i tak dalej, nie wiem, nakarmić, musiałbyś chyba nakarmić AI diagramami przepływu stanu w jakimś arcytektonicznym i tak dalej,
+ żeby ostatecznie tak naprawdę było w stanie też biznesowy kontekst zrozumieć, dlaczego coś ma działać w taki, a nie inny sposób, nie?
+ AI bazuje tylko na tym kodzie, który masz w repozytorium, nie? Jeżeli są jakieś reguły albo zasady, które są nie napisane w formie kodu, to nie ma prawa o tym wiedzieć.
+ I okazuje się, że pewne rzeczy, które potem stosujemy, pewne podejścia, które mamy w aplikacjach, no to one tak naprawdę wynikają, nie wiem, z tego,
+ co jest w dzirze, nie? Tego, co jest w jakimś tam, nie wiem, w tasku opisanym albo czegoś, co wszyscy członkowie zespołu wiedzą, ale nigdzie nie jest spisane, po prostu, nie?
+ A co gorsza na pewno nie jest w repo, więc AI, jak będzie generować testy, to zrobi wszystko na podstawie takiego common sense, nazwijmy to, nie?
+ Ale nie rozkmini tych rzeczy, bo nie ma jak, nie? I teraz dopóki jesteśmy w tym punkcie, to moim zdaniem nawet takie generowanie testów, nawet takie podejście TDD,
+ bo wiesz, tak się nie można by zrobić TDD na AI. Powiedzieć "AI, wygeneruj mi pierw testy, a potem wygeneruj kod". Ale właśnie dopóki nie będzie tego, tej wiedzy, takiej szerokiej, bardzo szerokiego kontekstu,
+ to AI nie będzie w stanie zrobić tych testów.
+ Ja już widzę kolejny pomysł na nasz biznes, Adam, po prostu zrobimy asystenta AI, który będzie w tym projekcie od samego początku i będzie tam w roli analityka biznesowego, PIOSA,
+ inżyniernik, menadżera i potem jeszcze będzie ci generować testy, mając całą wiedzę na temat projektu.
+ Myślę, że powoli idziemy w tym kierunku. Kontekst staje się coraz szerszy, nie? Coraz więcej można do niego wrzucić. To dalej jest za małe, żeby być w stanie tak na jeden rzut przeanalizować całą ogromną aplikację.
+ Ale nie bez powodu właśnie w tych takich mniejszych systemach typu pod prototypowanie, jakieś takie start-upy, coś w tym stylu, te aplikacje, które dawniej bym powiedział, że wiesz, dalibyśmy jakiemuś tam juniorowi do zrobienia,
+ bo to jest szybka, prosta appka, nie bez powodu teraz te appki generuje się jakimś, nie wiem, Lovaboo, Builder.io, Boltem, siedząc jakiś deweloper bierze po prostu kursora i wyklikuje, dosłownie wyklikuje, wypisuje, o, tak bym to nazwał, nie?
+ Albo, nie wiem, jakiś V0, coś w tym stylu i widać po prostu tą zmianę, nie? I te systemy, żeby było śmiesznie, część z nich ma podejście, że pozwala ci wygenerować testy.
+ Tylko, że właśnie to działa tak, że pierw generują kod, a potem sobie dodają testy, nie? I raczej nie widzę w tej dobie takiego AI'a, podejścia TDD, bo założenie jest takie, nie?
+ Wyobraź sobie, TDD miało rozwiązać ten problem, że ludzie tworzyli aplikacje, które są totalnie nietestowalne, nie? Czyli, nie wiem.
+ Wszyscy pewnie pamiętamy, albo ci co nie pamiętają, to sobie sprawdźcie legacy PHP, zrozumiecie o co chodzi przez nietestowalność, nie?
+ Masz jeden wielki plik, index PHP, trochę HTML, trochę PHP, powciepywane wszystko, jakieś include, nie include i testuj.
+ I ja chciałem zauważyć, że największymi orędownikami i osobami, które bardzo chcą korzystać z TDD, to są deweloperzy PHP.
+ Nie tylko, to jest też Java, ale to wszystkie te języki są podobne. Java, .NET i PHP. Jak dla mnie to już jest, wiesz, ta sama rzecz.
+ Patrząc na to, jak ten kod wygląda, ten poziom obiektowości, to jest jedno i to samo, tylko trochę inny flavor.
+ Zero dynamiki, chłopaki, musisz mieć trochę więcej luzu po prostu.
+ Tak, chłopaki nie płaczą.
+ Myślę, że właśnie te języki, które są bardziej startupowe, tak bym to powiedział, nie ukrywajmy, Python, Node, Ruby, wszystko to, to są startupy raczej.
+ W którymś momencie oczywiście przechodzi to również w Enterprise i tak dalej, ale jeżeli szukasz po prostu czegoś, jakieś firmy, która będzie robiła,
+ która buduje startup, to raczej znajdziesz te technologie niż inne.
+ I teraz, niedawno byłem w jednym startupie, dalej w nim jestem, żeby było ciekawiej, w ciągu ostatniego półtorej roku mieliśmy cztery pivoty.
+ I teraz te pivoty wiążą się z tym, że to nie jest tylko zmiana, że funkcjonalność będzie troszkę inaczej działać.
+ To jest obrócenie praktycznie całego czasami business value, całego planu tej aplikacji.
+ I teraz gdybym za każdym razem, jak jestem pivot, przy okazji miał zmieniać 10 różnych testów, to nie byłbym w stanie w ciągu tygodnia zrobić takiego pivota pod prototyp.
+ I myślę, że to jest istotne, żeby zrozumieć, czy TDD jest takim naprawdę świętym gralem developmentu, to trzeba sobie pierwot powiedzieć,
+ czy wszystkie aplikacje wymagają takiego samego poziomu skomplikowania.
+ Bo jeżeli uznacie, że tak, to prawdopodobnie spotkacie się z takim momentem, kiedy się zablokujecie w którymś momencie.
+ To też nie jest tak, że nie robimy TDD, to już nie możemy go później dodać. Każda aplikacja, jak przechodzi, może przejść już ten tryb Enterprise,
+ gdzie już jest stabilna, działa i tak dalej, dodajemy tylko jakieś nowe feature, nie robimy już tych pivotów.
+ To nie ma nic przeciwko temu, żeby zacząć stosować to TDD na późniejszym etapie.
+ - Dokładnie, to jest coś takiego jak cykl życia aplikacji. Pierw robisz jakiś tam prototyp, potem MVP, rozwijasz to MVP,
+ a w którymś momencie dochodzisz do takiej wersji stabilnej, gdzie to już jest tak naprawdę dokładanie kolejnych feature'ów w różny sposób.
+ I teraz tak naprawdę, jak jesteś w momencie, kiedy już masz jakąś taką utartą grupę feature'ów, które są stałe,
+ to prawdopodobnie od tego momentu możesz zacząć robić po prostu TDD i to będzie zdrowe.
+ Podejrzewam też, że gdybym miał robić modernizację, wiesz, przepisanie całej jakiejś aplikacji z jednej technologii na drugiej,
+ na drugą, to pewnie też bym poszedł w TDD. Czemu? Bo przepisujemy jeden do jeden feature'y. My wiemy, jak to ma działać.
+ Wiemy dokładnie, jaki jest case. Wszystko jest opisane.
+ - I to jest przypadek, gdzie to będzie bardzo pomocne, bo przepisując to, unikniemy tych błędów, które mogliśmy gdzieś tam napomnieć.
+ I wtedy wiesz, wiesz jak to ma działać albo zakładasz jak to ma działać, piszesz sobie test, przepisujesz funkcjonalność,
+ idziesz do następnej i tak powtarzasz ten proces. Tylko że to jest właśnie proces dla aplikacji, które już mają bardzo...
+ - Unormowane. - Unormowane, wiesz, zabetonowane po prostu reguły biznesowe.
+ Natomiast jeżeli potrzebujesz coś, co jest zwinne, co się będzie często zmieniać, to najbardziej kontrowersyjna opinia, jaką mogę powiedzieć,
+ to jest olej testy. Olej testy automatyczne, rób manualne, więcej manualnych i po prostu w tej fazie szybkiego wzrostu
+ lepiej w tym kierunku iść, niż bawić się po prostu, stracić czas na pisanie testów i bawienie się w potem ich naprawianie
+ za każdym razem, jak musisz coś zmienić. Nie zdziwię się, jak w którymś momencie osoby, które by miały testy w startupie,
+ bardzo dynamicznym, usuną te testy albo wyłączą ich sprawdzanie, bo po prostu okaże się, że więcej czasu spędzacie
+ na pisanie testu albo naprawianie testów, to jest najgorsze, nie na pisanie, naprawianie testów niż na dewolopowanie feature'ów,
+ to znaczy, że jest źle. - No więc testy ok, ale z głową.
+ - O i bardzo z głową. Natomiast dalej bym tutaj podzielił trochę, że jest pewna grupa osób, w szczególności osoby,
+ które wchodzą dopiero do IT, osoby, które czują, że nie są w stanie jeszcze tworzyć skalowalnego, testowalnego
+ oprogramowania. Na naszych uczelniach wydaje mi się, że jeszcze nie uczą, jak testować aplikacje albo jak pisać aplikacje,
+ które są potem możliwe do przetestowania, to prawdopodobnie tym osobom bym proponował, żeby zanim zaczną klepać kod,
+ żeby sobie te testy jednak napisały. - Tak, bo to jest właśnie, to TDD narzuca pewne rygory przy tworzeniu tego kodu.
+ To jest bardzo dobre dla początkujących programistów i uważam, że bardzo dobra rada Adamie.
+ - Znaczy, tak, wiesz, ja zauważyłem... - Bo wiesz, oni się muszą zamknąć wtedy w tych ramach i zadziałać, nauczyć się, a potem...
+ - Tak, a potem możesz to olać, bo to ci wejdzie w krew, nie? To jest to, dlaczego, jak zapytacie prawdopodobnie większość takich,
+ nie wiem, naprawdę doświadczonych, nie seniorów z nazwy, ani nie seniorów z wieku, tylko seniorów naprawdę z doświadczenia,
+ jak ich zapytacie, czy używają TDD, to prawdopodobnie większość wam powie, że nie.
+ I teraz nie powie wam nie dlatego, że tego nie lubi, tylko dlatego, że na tym etapie, jak spojrzycie na ich kod i czy on jest testowalny
+ i czy generalnie ich aplikacje działają, to wyjdzie wam, że działają, działają poprawnie, są otestowane po fakcie, co prawda, ale są.
+ No i generalnie ten kod nigdy nie ma problemu, żeby był testowalny, nie?
+ Natomiast różnica wygląda trochę inaczej. Jak weźmiecie sobie statystycznego, początkującego programista,
+ który dopiero co wchodzi do IT, dacie mu do zrobienia coś, to o ile jakimś cudem ta osoba, nie wiem, nie przeczytała
+ jakiś tam kilku książek, artykułów o tym, jak pisać aplikacje, żeby były testowalne, to okaże się, że dostaniecie coś, co będzie działać,
+ prawdopodobnie będzie działać, żeby było śmieszniej, ale w którymś momencie, jak dojdziemy do etapu, że chcemy zamrozić to
+ i chcemy to otestować, to się okaże, że jesteśmy bardzo zablokowani, bardzo zablokowani. Bo po prostu aplikacja, ja nie wiem,
+ żeby przetestować jakiś moduł, to tak naprawdę, wiecie, musicie tworzyć na nowo jakieś moduły, bo nie wiem, używacie tam singletonów
+ czy coś w tym stylu i okazuje się, że to już jest po prostu tak tragiczne do testowania, że trzeba to przepisać, nie?
+ Oczywiście takie rzeczy pewnie powinny wyjść w Code Review, no ale znowu, mówimy o startupach. Często w startupach to jest tak dynamiczne,
+ że to Code Review, to tak naprawdę proces developmentu sprowadza się do trunk-based development, wszystko trafia do mastera
+ i Code Review to się robi na żywo, jak się wchodzi po prostu w dany plik i widzisz, patrzysz i o jacie, kto panu tak...
+ No ja nie robię tego testa, ja nie robię tego testa.
+ Dlatego mówię, tak wracając tutaj do tego sedna, nie używałbym TDD wszędzie. Uważam, że to jest po prostu przeroz formy nad treścią.
+ Uważam, że jeżeli, wiecie, idziecie na konferencję i ktoś wam mówi, że macie używać TDD wszędzie, to was okłamuję.
+ Coś musi z tego mieć. Może sprzedaje jakieś kursy.
+ Albo książki. Natomiast używałbym TDD tam, gdzie naprawdę to ma sens, czyli właśnie przepisywanie aplikacji,
+ już bardzo stabilne systemy, gdzie po prostu wiecie, że jak napiszecie ten test, to za tydzień nie będziecie znowu tam wchodzić
+ i go całego orać od nowa, bo się zmieniły wymagania biznesowe. Zaskoczenia.
+ To jest śmieszne, ale to się bardzo często zdarza w takich dynamicznych aplikacjach na początkowej fazie każdej aplikacji.
+ Tutaj ja bym dodał jeszcze, że to, co Adam powiedział, to jest super, ale fakt faktem, żeby znać tą metodologię,
+ też jest bardzo istotny i to też, co Adam mówił, żeby ci początkujący adepci programowania jednak to TDD sobie wykorzystali.
+ Więc poznanie tego, nauczenie się pisania tych testów, na pewno wam się wszystkim przyda. Ale czy TDD to must have?
+ Myślę, że w obecnych czasach i w przyszłości, patrząc na to, jak wygląda sytuacja w rozwoju AI-ów, myślę, że damy sobie radę bez.
+ No i ja myślę, że tym optymistycznym akcentem...
+ Bardzo optymistycznym.
+ ...pewnie większość z was się ucieszy, że jednak te testy będą coraz łatwiejsze do tworzenia. Możemy chyba powoli kończyć.
+ Myślę, że możemy kończyć, więc tutaj na zakończenie używajcie TDD ze zdrowym rozsądkiem i myślę, że to jest podsumowanie tego odcinka.
+ I co? Dzięki wielkie i do usłyszenia.
+ Cześć.

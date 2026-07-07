@@ -1,0 +1,255 @@
+ To w jakim my kierunku teraz idziemy wszyscy, no to po prostu będziemy mieli bardzo hybrydowe teamy na sto procent, nie?
+ Będą na pewno teamy złożone z normalnych deweloperów, programistów i będą teamy, które mają pod spodem agentów do jakichś tam rzeczy.
+ To jest taki skill, który obecnie bardzo często staramy się weryfikować, czyli taki ownership, nie?
+ I widzimy po naszych klientach, że również to badają.
+ Świat AI-owy ma bardzo duży wpływ na to, jakie skille też poszukujemy, nie?
+ I myślę, że tutaj nasza opinia może być dość istotna, bo jednak jesteśmy jedną z tych firm, która bardzo mocno rekrutuje.
+ Poczytałem o dwóch ciekawych trendach, które będą miały miejsce w tym roku.
+ Pierwsza rzecz to jest tzw. Agentic FinTech, Agentic Finance.
+ Drugie i to mnie zaskoczyło.
+ Hej, pamiętasz, że Adam i Andrzej mają newsletter? Na EffectiveDelivery.io omawiają praktyki, które stosują najlepsi engineering-managerowie, żeby zwiększyć efektywność zespołów od 20% do 40%.
+ Zobacz odcinek "Our First 100% AI Driven Project" i zasubskrybuj newsletter, jak Ci się spodoba.
+ Link do newslettera jest w opisie odcinka.
+ Słuchasz podcastu "Taby vs. Spacie" od The Software House. Miejsca, gdzie rozmawiamy o tym, co dzieje się w świecie developmentu i IT.
+ Usiądź wygodnie, zapnij pasy i bądź na bieżąco z tym, co napędza dzisiejszą technologię.
+ Witam wszystkich w kolejnym odcinku "Taby vs. Spacie". Adam Polak. Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy naszym klientom budować fajne aplikacje, a po godzinach to doświadczenie przelewamy na Was właśnie w tym podcastie.
+ No i dzisiaj będzie dużo o doświadczeniu.
+ Tak, no ostatnio trochę porozmawialiśmy o takiej technologicznej i technicznej stronie AI'a, ale to też niesie za sobą pewnego rodzaju zmiany na rynku pracy, bym powiedział.
+ No i myślę, że bardzo duże, bo to, co widzę, jaki wpływ tak naprawdę cały ten świat AI'owy ma obecnie na to, jak wyobrażamy sobie development aplikacji w przyszłości, no to ma bardzo duży wpływ na to, jakie skile też poszukujemy.
+ I myślę, że tutaj nasze zdanie, nasza opinia może być dość istotna, bo jednak jesteśmy jedną z tych firm, która bardzo mocno rekrutuje.
+ Tak i też sprawdzamy te skile związane z AI'em i umiejętności takie, które są przydatne w dzisiejszym świecie programistów tak naprawdę.
+ No dokładnie, bo właśnie myślę, że to jest fajny punkt, żeby pogadać. Ja teraz troszkę w mniejszym stopniu uczestniczę w rekrutacjach, bo bardziej skupiam się właśnie na tych takich osobach związanych z architekturą, architektach, w sumie osobami, które tworzą systemy AI.
+ No ale odmiany, Andrzej, ty jesteś najbardziej hands on z rekrutacją wszelkich developerów.
+ No my rekrutujemy teraz, no powiem ci, ja jestem cały czas w szoku, ile tych rekrutacji mamy i nie tylko jakichś tam naszych, że tak powiem, core'owych technologii, ale bardzo dużo takich rzeczy, których mamy trochę mniej.
+ Ale mimo wszystko rozwijamy się w nich typu Java, typu .NET, pojawiają nam się coraz większe projekty z tą technologią.
+ Też tu inwestujemy i też rekrutujemy pod to ludzi.
+ No i wiecie, kiedyś na przykład jak rekrutowaliśmy, no to praktycznie wszystkie te technologie, o których tutaj mówimy, Java, .NET, technologie backendowe, technologie frontendowe, powiedzmy one miały swoją taką no konkretną specyfikę rzeczy, o które pytasz.
+ Nie wiem, jakieś rzeczy architektoniczne, jakieś rzeczy dotyczące frameworka, jakieś rzeczy związane z mindsetem.
+ No więc lata tak naprawdę moglibyśmy mieć dokładnie ten sam scenariusz powtarzany non stop i po prostu się tego trzymać.
+ Dziesięć lat myślę, że spokojnie mogliśmy to robić.
+ I trochę tak było, te pytania były tylko modifikowane pod obecne frameworki w danej technologii.
+ Bo jednak te zasady działania, zasady programowania, te wszystkie, wiesz, ta codzienność tak naprawdę wyglądała tak samo.
+ Ok, zmienia się framework, najpierw był Angular na froncie, potem się pojawił React, jakiś Vue itd. itd.
+ Ale zasady były z grubsza te same.
+ No dokładnie, i wiesz, i wszystko byłoby spoko, gdyby nie te chłopaki ze jajami i nagle musimy wszystko zmieniać.
+ No i trzeba pracować.
+ Było fajnie, a teraz już nie jest fajnie.
+ No ale coś w tym jest generalnie, bo wiecie, od jakiegoś czasu widzę, i to myślę, że to jest taka pierwsza rzecz, gdybyśmy mieli wam, wiecie, wskazać.
+ Takie top skilli, na które my obecnie zwracamy uwagę, na które widzimy, że będą dla nas istotne w najbliższych latach,
+ jeżeli chodzi o takiego, nie wiem, wymarzonego developera TSH.
+ Bo oczywiście wszystkie te pozostałe rzeczy dalej pozostają, dalej mówimy o umiejętnościach technologicznych, architektonicznych.
+ Ale są rzeczy, które widzę, że zaczęliśmy dodatkowo badać od jakiegoś czasu, właśnie od momentu, kiedy sami zaczęliśmy podnosić nasz poziom takiego wykorzystania AI'a w TSH,
+ co sami zaczęliśmy pytać również o te tematy, między innymi też na podstawie projektów, które zaczęliśmy budować, zaczęliśmy o pewne rzeczy podpytywać związane z takimi trendami branżowymi.
+ Czy ktoś ma już w tym doświadczenie? Czy ktoś może się tym interesuje właśnie po to, żeby mieć pewien taki, jak to się nazywa, przewagę konkurencyjną?
+ Bo widzimy po prostu, że to są takie nowe wartości na rynku, które jeszcze nie są na tyle wyeksponowane, ale już widzimy, że będą istotne.
+ No i żeby to była jasność. Te stare rzeczy wszystkie dostają.
+ O tak, oczywiście.
+ Po prostu dokładamy nowe, żebyście sobie źle nie zrozumieli, że stare idą do kosza.
+ Nie no, dalej trzeba znać wzorce architektoniczne, sorry. To, że masz AI'a, który ci je podpowie, to jest co innego.
+ Ale musisz wiedzieć, o co zapytać.
+ Bo jeden z tych skilli właśnie, znowu że od tego skillu zaczniemy, to jest praca ogólnie z agentami i jak to funkcjonuje, że nie oczekujemy teraz od osoby.
+ Kiedyś na przykład jak pytałem, czy wykorzystujesz Copilot'a, to jak ktoś mi powiedział, no tam tak, ale używam go jako tam autocomplete, albo czasami jakiegoś prompta napiszę,
+ no to jak już ktoś pisał prompta i tam czatował, to było wow.
+ No my mieliśmy live coding na froncie i przychodzili ludzie i się pytali, czy mogą zrobić to zadanie z użyciem czata GPT.
+ Na początku byliśmy tacy kurcze, no nie, nie bardzo, ale potem stwierdziliśmy, dobra, no to rób.
+ No i faktycznie robili te zadania z czatem GPT, który wtedy jeszcze działał tak sobie, ale też prosiliśmy tych ludzi, żeby nam wyjaśnili to, co ten czat GPT wygenerował.
+ No i czasem się udawało to wyjaśnić, a czasem po prostu nie mieli zielonego pojęcia, nie.
+ Bo wystarczyło poprosić agenta, żeby ci wytłumaczył, dlaczego tak robisz.
+ Dokładnie, dodaj komentarzy do kodów, które pisałeś.
+ Ale wiesz, haha, hihi, ale to jest między innymi właśnie dość istotne moim zdaniem skill, umiejętność wykorzystywania tych narzędzi i sposób, jakiego wykorzystujesz, nie.
+ To może, bo jeżeli to jest autopilot, to tak, sorry, ale to jest nic w tym momencie, nie.
+ Im bardziej idziesz w kierunku, że jesteś w stanie tworzyć własnych agentów, dodawać własne skille, własne prompty, że rozumiesz, jak to działa, tym na nas robisz większe wrażenie, nie.
+ Że od razu jest takie, ooo, tutaj mamy specjalistę, nie.
+ Jak ktoś na przykład przychodzi teraz do nas i powie, że, nie wiem, testował Kursora, Kiro, ale ostatecznie został, nie wiem, w Copilocie albo w Cloud Codzie, bo widzi, że, nie wiem, Agent Teams fajnie działają i ci agenci ze sobą gadają, to od razu jest inna rozmowa, niż jak ktoś przyjdzie i powie, nie, nie, AI, to nie dla mnie.
+ No, coś tam sobie popatrzyłem w tym Copilocie, ale to nie działa.
+ Tu jest kompletnie inny mindset, poziom rozmowy, od razu pojawia się parafka, fajnie, super punkt, duża wartość.
+ No i fajne są też dyskusje na przykład, co jest tańsze, co jest droższe po tym, to jest też bardzo ciekawe.
+ To też ciekawa dyskusja zawsze.
+ I dlaczego używamy tego, a nie tamtego?
+ Dokładnie tak.
+ Wtedy już wiesz, jak już wchodzi ten motyw po prostu rozmawiania o rachunku, to już wiesz, że ktoś korzystał z tego na tyle,
+ Tak.
+ Że w pewnym momencie go to zabolało finansowo i szuka tańszego rozwiązania.
+ A jak jeszcze Ci mówi, że no zacząłem korzystać z opusa, ale strasznie drogi i przesiadłem na sonet, to już jesteś takim.
+ [śmiech]
+ Czuje Cię, rozumiem.
+ No, no.
+ Także są takie punkty, które gdzieś tam pozwalają uwiarygodnić, że ta osoba jednak z tego jaja korzysta, nie?
+ Ale z tym punktem jest kolejna umiejętność, którą technicznie można powiedzieć, że też weryfikowaliście właśnie podczas, już wcześniej, podczas tej rozmowy z czatem GPT, nie?
+ Że to, co my też potrzebujemy, to nie są osoby i to jest dość istotny skill.
+ Nie chodzi o to, żeby ktoś ślepo wierzył w to, co dostarcza AI.
+ I taka umiejętność, która staje się coraz bardziej bezcenna, to jest taka umiejętność wierzenia w to, że to jest ok, ale i tak weryfikowania, nie?
+ Czyli, że zanim coś tak naprawdę powiem, że to jest dobre i że to działa, to sam to sprawdzę, nie?
+ Wiecie, odpalacie tą mapkę, przeklikacie, przetestujecie.
+ Sam zobaczę, poczytam, czy testy, które wygenerowały są sensowne.
+ Jeżeli robicie spec driven development, no to sprawdzacie plan, sprawdzacie plan, sprawdzacie specyfikacje, wygenerowany kod, nie?
+ Nawet, jeżeli macie agenta do code review, to i tak sprawdzacie, co ten agent wam tam wypluł na końcu.
+ Co jest złe, co nie jest złe, żeby jednak rozumieć w pewnym stopniu, co właściwie się tutaj dzieje, nie?
+ I też taka umiejętność i to jest ciekawy skill, który zawsze był wartościowy, taki skill debugowania, nie?
+ Bo wiecie, agent wam coś zrobi, okaże się, że to nie działa.
+ No i wy teraz musicie rozkminić, przejść przez ten jego kod i tak, ha, to dlatego nie działa, weź sobie zmień to, nie?
+ I będzie ci działać, nie?
+ I to jest trudne, to jest bardzo trudne do zdobycia umiejętności. To jest coś, co wiele osób zdobywa latami i uważam, że wiele osób nigdy tej umiejętności też nie zdobędzie.
+ To jest tak naprawdę, jakby to ładnie powiedzieć, umiejętność pracy z kodem zastanym i szybkim wchodzeniem w niego.
+ I tu się też przydaje umiejętność korzystania z ideę, z którą korzystamy właśnie, umiejętność zatrzymania tej aplikacji w odpowiednim momencie, wyświetlenia sobie tych bugów.
+ I powiem ci, często deweloperzy nawet nie wiedzą, że takie narzędzia mają wbudowanych idee, nie?
+ Do takiego bardziej głębokiego debugowania tego kodu, nie?
+ Więc to jest taki skill, który jest bardzo przydatny jeszcze w dobie tego kodu, który jest właśnie generowany przez agenta, to jest must have.
+ Znaczy, wiecie, generalnie to, co warto sobie taki nawyk wyrobić, nie? Że nawet jak vibe kodujecie coś, nawet jak korzystacie z jakiegoś tam AI Assistant developmentu, to że po każdym tej operacji
+ wy musicie mieć jakiś punkt, jakąś pewność, że wiecie, co tam ostatecznie jest wygenerowane, nie?
+ I to oznacza, że na przykład co jakiś czas wchodzicie jednak w ten kod, analizujecie go, możecie go dalej analizować z agentem.
+ Powiedz mi, gdzie jest to, powiedz mi, gdzie jest to, powiedz mi, dlaczego tak to zrobiłeś, nie?
+ Możecie czytać specyfikacje, jeżeli macie, ale summa summarum chodzi o to, żeby ten nawyk sobie wyrobić, żeby to nie było takie ślepe, bo po prostu klikanie zrób to, okej, zrobiłeś, działa, lecimy dalej.
+ Bo bardzo szybko dojdziecie do momentu, kiedy zrobicie świetny software zapewne, nie? Ale jak coś pójdzie w nim nie tak, to kompletnie nie będziecie wiedzieli, gdzie jesteście, nie?
+ I to, co tak naprawdę będzie istotne za jakiś czas, to jest umiejętność rozumienia kodu, który był napisany przez kogoś innego.
+ I wiecie, że nawet teraz macie ten sam przypadek. Jeżeli pracujecie w zespole, to wierzcie mi, code review robiony komuś, kto robi jakiś feature, niczym nie różni się od code review robionego jakiemuś agentowi.
+ Dokładnie.
+ Traktujcie po prostu agenta jak kolejnego dewelopera i analizujcie, co tam robi, żeby wiedzieć ostatecznie, okej, mniej więcej takie rzeczy wrzucają. Jeżeli byście się postawili w rolę typowego architekta techlida, to wierzcie mi, ci ludzie nie piszą kodu, a wiedzą, co w tym kodzie jest.
+ No tak, tak, tak, dokładnie. I tu jest jeszcze taki aspekt, że pamiętajcie, że ten wasz kolega, który napisał ten kod, on się wam nie będzie tłumaczył potem, dlaczego go tak napisał, a nie inaczej, a tak naprawdę to jest to samo, jakby się zwolił z pracy po prostu po powierzchni, bo dowiozłem, nara, nie?
+ Zapewne każdy miał kiedyś taką sytuację.
+ I to wy faktycznie zostajecie z tym i bierzecie za to odpowiedzialność, jesteście trochę takim mentorem i liderem każdego agenta, z którego korzystacie, nie? Czyli tak jakbyście mieli, nie wiem, pod sobą rzesze juniorów, których mentorujecie, z którymi pracujecie na co dzień, zlecacie im jakieś zadanie i tak dalej, później sprawdzacie, jak oni to zrobili, zrobili super, zrobili źle, poprawiacie.
+ Ja bym generalnie uważał z tym takim stwierdzeniem, że macie rzesze juniorów, bo to tak jakby pokazuje.
+ No dobra.
+ To nie chodzi nawet, to generalnie nie jest ten kierunek, nie? To w jakim my kierunku teraz idziemy wszyscy, no to po prostu będziemy mieli bardzo hybrydowe teamy na sto procent, nie?
+ Będą na pewno teamy złożone z normalnych developerów, programistów i będą teamy, które mają pod spodem agentów do jakichś tam rzeczy, nie?
+ I ta praca taka hybrydowa, to będzie standard i ona wymaga takiej świadomości, że te code review, umiejętność czytania kodu, umiejętność przechodzenia przez cudzy kod i rozumieniu, co się w nim dzieje, będzie jeszcze bardziej krytyczna niż kiedykolwiek to miało znaczenie.
+ Bo technicznie to może wyglądać tak, że pracujesz w aplikacji, w której każdy developer robi coś przez 7 dni i potem znika, nie?
+ Dokładnie.
+ To jest trochę takie podejście, nie?
+ Tak, tak, tak.
+ Są oczywiście do tego techniki, żeby to usprawnić, możecie sobie te rozkminy tego agenta zapisywać, żeby mieć więcej dokumentacji.
+ Jest wiele różnych podejść, które to mogą usprawnić, natomiast sam fakt, że ktoś będzie musiał o tym pamiętać i mieć tą umiejętność pracy w takim środowisku, to będzie nabierać coraz więcej, większej wagi.
+ I tak samo ogromną wagę w tym poprzednim punkcie, co mówiliśmy, praca z agentami, to właśnie będzie miało też takie umiejętność pracy z wieloma agentami równocześnie. To jeszcze nie wchodzi jako taką, powiedziałbym, mainstream.
+ Na razie większość z nas to tak robi jednego taska, jednym agentem, ale powoli już są takie pierwsze oznaki, że za niedługo to będzie można sobie dwa taski na raz puścić w tle i niech one się robią.
+ No tak, tak.
+ I na końcu ty jako ten lider zespołu dajesz parafkę, to przechodzi, to nie.
+ No myślę, że to też trochę jeszcze będzie, na pewno będzie to cały czas ewoluować, na pewno to się będzie jeszcze zmieniać. Za chwilę to będziesz, wiesz, oznaczał sobie taski w girze, który agent ma ci zrobić tego taska.
+ A to już widziałem.
+ Ale wiesz, potem tylko puścisz i to będzie leciało przez tydzień samo. Ty tylko będziesz siedział i robił code review każdego.
+ Każdy z nas zostanie tech leadem.
+ Dokładnie, dokładnie.
+ No, ale wiesz, za tym znowu niesie się ta odpowiedzialność, bo jednak to nie ten AI bierze odpowiedzialność za ten code, który wytworzył, tylko ty jako ten reviewer bierzesz odpowiedzialność za to, że to przepuściłeś.
+ I to się trochę zmienia i to sobie muszą ludzie uświadomić, że to jednak jest ok, skorzystając z tego narzędzia, żeby to stworzyć, ale ja sobą biorę całą odpowiedzialność za to zadanie.
+ I nie będę potem mógł zwalić "A, bo to AI tak wygenerowało". No dobra, wygenerowało, to czemu nie sprawdziłeś?
+ To jest taki skill, który obecnie bardzo często staramy się weryfikować, czyli taki ownership.
+ Tak.
+ I widzimy po naszych klientach, że również to badają i wiecie, to w różny sposób można tak naprawdę analizować, chociażby pytając o to, kiedy było takie, jakie było ostatnie zadanie, jakie było ostatni feature, za który wziąłeś taką end to end odpowiedzialność i jak do tego podszedłeś.
+ I teraz co to znaczy end to end?
+ Jeżeli patrzycie na to w kontekście, że to jest back-end, to jest front-end, to nie do końca jest end to end.
+ No nie, nie. Macie dowieźć wartość. Ja już wiele razy rozmawialiśmy o tym w różnych odcinkach, bo faktycznie ta wartość musi być dowieziona.
+ Klienta to nie interesuje czy to jest front-end czy to jest back-end. On chce mieć tę funkcjonalność zrobioną od A do Z.
+ No i to, co jeszcze i my weryfikujemy i też weryfikują nasi klienci, to często jest takie odejście trochę od tej technologii na rzecz bardziej tego umiejętności rozwiązywania właśnie problemów biznesowych.
+ Czyli dostajesz jakiś problem biznesowy i jak byś go rozwiązał, bo to jak ty go napiszesz, to na dzień dzisiejszy jest dla klienta mało istotne.
+ Bo wiemy, że nawet przy pomocy AI'a jesteś w stanie to napisać w taki czy inny sposób i ta jakość tego kodu jest coraz lepsza, ale ten mindset, umiejętność rozwiązywania problemów biznesowych to jest mega istotne.
+ I wiecie tutaj nie chodzi tylko o to, żeby powiedzieć no to po prostu napiszemy API, tylko dosłownie tak naprawdę wejść głębiej. Co właściwie jest tym problemem?
+ Jakie są opcje, żeby to rozwiązać? Która z nich, jakie są trade-offy? Bo wiecie nie ma czegoś takiego, że jest opcja idealna.
+ Każda opcja to jest stosunek za i przeciw i ostatecznie tak naprawdę trzeba podjąć decyzję na podstawie aktualnej sytuacji projektu, aktualnych oczekiwań biznesowych.
+ Która z tych opcji nam z jakiejś drzwi pozostawi zamknięta, która jednak pozwoli nam w razie czego z pewnych rzeczy wyjść.
+ Czyli na tej podstawie tak naprawdę rozwiązujecie konkretny problem i taki podejście do tego w taki sposób, a nie takie czekanie na to, żeby ktoś wam dał ładnie opisanego taska, to jest coś czego duża grupa klientów z którymi teraz pracujemy oczekują.
+ Tak, a to jest też takie podchwytliwe. My raczej tego nie stosujemy, ale widziałem, że nasi klienci, którzy wyrekrykują naszych ludzi robią też takie rzeczy, że dają ci tego taska ładnie opisanego, ale rozwiązanie, które jest tam zastosowane niekoniecznie jest optymalne do danego problemu biznesowego czy do danego projektu.
+ I właśnie oczekują twojej wiedzy i twojego doświadczenia, żebyś to wyłapał, że no ale wiecie co, tutaj zrobimy tą funkcjonalność, tylko wydaje mi się, że można by ją zrobić lepiej i bardziej efektywnie w tym przypadku.
+ Więc to jest nam potrzebne, ta wiedza, ta umiejętność dobierania odpowiednich rozwiązań do danego problemu, bo to trochę nam to kuleje powiedzmy sobie szczerze u programistów, którzy jak mają już opisanego taska to po prostu biorą, lecą, nie zastanawiają się nawet nad tym, czy to jest ok.
+ I tu mamy tą odpowiedzialność z dwóch stron. Jedna strona to jest to wzięcie, zrobienie tego review rzeczy wygenerowanych przez AI, a druga rzecz to jest przeanalizowanie tego taska, czy on jest na pewno dobrze zaplanowany.
+ Także na to bym bardzo mocno zwrócił uwagę w dzisiejszych czasach.
+ Wiecie, nawet, bo to brzmi trochę tak jakbyśmy mówili, że musisz być mega doświadczony, żeby taki punkt spełnić. Trochę tak jest, ale trochę też tak nie jest. Żyjemy w świecie, gdzie o pewne rzeczy można podpytać AI'a.
+ Natomiast to, o czym my też mówimy, to jeżeli podpytacie AI'a i zaproponuje wam coś, czego nie znacie, to w dobrym interesie każdego z nas jest potem wejście głębiej, co właściwie to AI zaproponowało i zweryfikowanie, co to właściwie jest.
+ Wiecie, przykładowo jak ja ostatnio dość mocno wchodzę w jakieś tematy fintechowe, jak pojawiają się jakieś słówka, których nie wiem co to jest, to automatycznie dopytuję dalej, zaczynam wchodzić głębiej, co to właściwie jest.
+ Jak pojawiają się jakieś architektury, rozwiązania, których do tej pory nie znałem, chodzi o to, żeby mieć taki chęć zweryfikowania, pogłębienia tej swojej wiedzy po to, żeby zweryfikować to, czy to co zwraca mi AI jest naprawdę wartościowe.
+ Dokładnie i nawet to, co powiedziałeś jest super, to dopytywanie AI'a o te rozwiązania i tutaj już ta wiedza powinna być na zasadzie takiej, że ok ja wiem cały projekt tak działa.
+ I rozwiązanie A niesie ze sobą takie konsekwencje, rozwiązanie B takie konsekwencje i to po mojej stronie powinny być dobór tego rozwiązania, które będzie najlepiej się sprawdzało w naszym projekcie.
+ No dokładnie nie, bo pamiętajcie te modele, które dalej wykorzystujemy one dalej są bardzo łatwe do nakłonienia, żeby przyznać ci rację i powiedzieć, że tak Andrzej masz bardzo super, że to zauważyłeś, masz rację, świetny pomysł brawo.
+ No dokładnie, dokładnie. Natomiast powiedziałaś jeszcze jedną ciekawą rzecz, że nawet jeżeli masz dobrze opisanego task'a, no i teraz tutaj bym wrócił trochę do tego paradygmatu, w jaki sposób my sobie wyobrażamy, że development za chwilę może wyglądać.
+ Myślę, że coraz więcej to będzie taka praca właśnie z agentem i okazuje się, że sposób komunikowania się z nim, taka precyzja jeżeli chodzi o specyfikację, opisywanie co chcesz osiągnąć, też zaczyna być dość istotny.
+ I to, co tak naprawdę widzimy, to, że coraz bardziej taka umiejętność jasnego precyzowania wymagań, jasnego precyzowania opisywania tak naprawdę swoim językiem, co my chcemy osiągnąć, jak to chcemy osiągnąć, zaczyna mieć duże znaczenie.
+ To się dalej wiąże z tą pracą z agentami, ale widzimy na przykład, że kompletnie inaczej wygląda sytuacja, mam taki fajny przykład z jednego projektu, gdzie wykorzystujemy bardzo mocno AI do developowania front-endu.
+ Jak ostatnio gadałem właśnie z naszym dev'em, to już Prozmi powiedział, że on zaczął modyfikować trochę taska, że na przykład tutaj dorzuca linka do swaggera, tutaj dorzuca linki do figmy w tych taskach, tutaj dorzuca jakieś tam specyfikacje typu
+ rozpisane modele, struktury danych, jak mają wyglądać i tak dalej, właśnie po to, żeby potem, jak ten task jest brany przez agenta do implementacji, to żeby on miał te takie szczegóły.
+ Żeby miał większy kontekst tego taska, nie?
+ Tak. I dawniej mieli to gdzieś. Pomimo, że im to było potrzebne, to mieli to gdzieś.
+ Tak, bo sobie sami sprawdzili i tak dalej, zapytali kolegi, nie? A teraz ten kolega nikogo nie zapyta.
+ Dokładnie. Ten kolega to wymyśli i to jest gorsze.
+ I pamiętajcie też, że na przykład jeżeli to nie zespół deweloperski tworzy tasky, tylko robi to ktoś inny, to ktoś inny też może je tworzyć przy pomocy AI'a.
+ Więc to też jest takie, weryfikujmy tą pracę z każdej strony.
+ Dokładnie tak jest, nie? I tyle razy myślę, że ktoś może tutaj zrobić taką metrykę, ile razy powiedzieliśmy dzisiaj chyba kilku słowo weryfikować, weryfikuję.
+ Myślę, że to będzie clue tego odcinka.
+ Chyba tak. Ta dociekliwość, weryfikacja, sprawdzanie wszystkiego po trzy razy, branie tej odpowiedzialności, to są takie skille, które są mega, mega potrzebne teraz.
+ No właśnie, ale ja bym też przeszedł do paru takich rzeczy, powiedziałbym bardziej technicznych, bo tutaj mogą być też ciekawe tematy.
+ Bo już w zeszłym roku mówiliśmy, że rok 2025 to prawdopodobnie będzie rok tam agentowy budowania rozwiązań AI'owych.
+ Tuż przed tym odcinkiem poczytałem o dwóch ciekawych trendach, które będą miały miejsce w tym roku.
+ Pierwsza rzecz to jest tzw. agentik fintech, agentik finance, wykorzystywanie agentów do opłatności, tematy związane ze stablecoinami i tak naprawdę transferów pieniężnych w obrębie czy to jakiegoś tam, nie wiem, czata GPT czy innych rozwiązań.
+ Drugie, i to mnie zaskoczyło, bardzo dużo firm produktowych API First, czyli wiecie, możecie sobie tutaj wrzucić np. nie wiem, jakiegoś Stripe'a, film, które dają rozwiązania dla deweloperów do budowania software'u, nie wiem.
+ Czasami np. przyczytałem o Camundzie, że też to zrobiła. Zaczynają budować rozwiązania typu MCP ze swoją dokumentacją po to, żeby agenci łatwiej mogli to wykorzystywać.
+ I widzę po prostu taki kontekst, bo te agentik fintech bardzo często to też są MCP-ki. Mam taką teorię, że jednym z umiejętności takich technicznych, o których warto myśleć i o których warto się interesować to właśnie sposób budowania już nie tylko takich, wiecie, prostych systemów typu zbuduję sobie chatbota.
+ To jest bardzo dobrze już rozpykane. Natomiast budowanie agenta, budowanie MCP-ka, czyli w jaki sposób udostępnić swoje API, żeby mogło komunikować się, żeby inny zewnętrzny agent mógł je wykorzystywać, to wszystko jest ciągle przed nami.
+ I wiedza taka techniczna z tego obszaru, generalnie interesowanie się tymi tak, powiedziałbym, takimi produktami trochę LLM-owo agentowymi, jeżeli szukacie jakiejś takiej niszy technologicznej, która ma dalej względnie prosty próg wejścia, taki niski próg wejścia, to to jest właśnie to.
+ Bo to jest ciągle nowe, to jest świeże. Nie trzeba dużo wiedzy, żeby być up to date. Co jakiś czas jest reset, więc szanse się wyrównują.
+ Ups.
+ To też jest spoko.
+ No to trzeba po prostu lubić klimat start-upowy.
+ Dokładnie, dokładnie, tak bym to powiedział, że budzi się jednego dnia i okazuje się, że stolik wywrócamy, budujemy od nowa.
+ Jednak idziemy w innym kierunku, bo to, co wymyśliliśmy w zeszłym tygodniu, to nie będzie kasy z tego.
+ Proszę Państwa, pivot.
+ Tak. Także tak, tak. No to jest te wszystkie właśnie rzeczy AI-owe, to są mocno, mocno poglądane ze start-upami.
+ Wiecie, tutaj taki ciekawy kierunek, który też widzimy, to jest nie tylko, wchodzimy w taki okres, kiedy nie będą się liczyć już tylko dla nas takiej perspektywy osób rekrutujących.
+ Nie chodzi już tylko, żebyście wiedzieli, że jest OpenAI, Clot, Gemini, tylko że też istnieją modele i to jest ciekawe dla nas umiejętność, na przykład konkretnie do nas, do TSH.
+ Jeżeli macie doświadczenie z pracy z modelami self-hosted i budowaniem systemów LLM self-hosted, biorąc pod uwagę na to, w jakim kierunku trochę branża zmierza.
+ Są rynki typu Saudi, gdzie ten data residency jest mega istotny. Rynek europejski również staje się taki trochę zamknięty, coraz rzadziej w tych większych firmach.
+ Jest chęć korzystania z OpenAI, Gemini, a generalnie nawet nie chodzi o to, że one muszą być self-hosted, tylko że z amerykańskich rozwiązań.
+ Wiele wskazuje na to, że konkurencyjną umiejętnością, skillem, na który będziemy zwracać uwagę w najbliższych miesiącach latach, to będzie umiejętność pracy z LLM-ami, które nie są od hyperskalerów, tylko że właśnie rozwiązania self-hosted,
+ budowanie ich na mniejszych rozwiązaniach. Wszyscy znamy LLM-y. Jest też coś takiego, co się nazywa SLM, small language model, które można uruchamiać na przykład na telefonach.
+ To są tematy, które coraz mocniej widzimy, że wchodzą na taki mainstream i to są jednocześnie rzeczy, o których jeżeli idziecie na przykład w kierunku właśnie takiego AI inżyniera, w kierunku może kogoś zajmującego się bardziej machine learningiem, to to są tematy, którymi warto się już interesować, bo o tym też będzie dużo na rekrutacjach.
+ To na pewno. Ale tu powiedziałaś też o bardzo ważnej rzeczy, którą też warto mieć gdzieś zawsze z tyłu głowy, no i właśnie o tej Unii Europejskiej, czyli te AI takie dla rządów i tak dalej, plus regulacje wszystkie w Unii, bo to też nas będzie dotykało coraz bardziej.
+ To jest właśnie taki ciekawy punkt, że samo to, że potrafimy używać AI, albo że chcemy go robić w produkcie, za chwilę przestanie mieć aż takie znaczenie, bo to co tak naprawdę wchodzi od tego roku tak na bardzo mocno wchodzi, to są konkretne regulacje w Unii Europejskiej, tak zwane AI Art.
+ I to tak naprawdę będzie szereg tematów, które każda aplikacja w zależności od poziomu, który musi spełnić, będzie musiała mieć zaimplementowane. Jeżeli wiecie, rozumiecie, że coś takiego jest, rozumiecie jak takie rzeczy budować, to i będzie wartość, że od razu tak naprawdę nie wiem, przychodzicie do firmy i ktoś rzuca temat, że będziemy chcieli zaimplementować sobie bota do płatności, a wy tak naprawdę macie takie rozwiązanie.
+ A wy tak naprawdę macie tą wiedzę, że hola, hola, hola, tutaj AI Art musi wejść i że to oznacza, że musimy mieć audit log, to oznacza, że musimy mieć monitoring promptów, to oznacza, że musimy w dowolnym momencie być w stanie odpowiedzieć audytorom o co AI zaproponowało użytkownikowi i dlaczego tak zrobiło.
+ Tak, logowanie tych wszystkich decyzji i tak dalej i transparentność tego wszystkiego.
+ I samo to, w szczególności właśnie, znowu tak to powiem, na tych stanowiskach takich blisko tworzenia systemów LLMowych, agentowych, AI engineeringowych, to będzie dość popularne pytanie.
+ W szczególności dla firm, które są w Europie, pracują w Europie, prawdopodobnie w mniejszym stopniu dla firm ze Stanów, ich to raczej nie będzie interesować.
+ Natomiast tak długo, jeżeli jesteście po prostu na rynku europejskim, to też jest dość istotna wartość.
+ I to też niesie za sobą kolejny temat, kolejny taki obszar, który widzimy, że umiejętność, która może być wartościowa, to jest takie rozumienie szeroko pojęte security aplikacji.
+ I wiecie, przez security aplikacji mam na myśli nie tylko to, że potraficie, że jesteście naudowcami skonfigurować Helmeta, albo że wiecie czym są Corsy.
+ Ople Corsy?
+ Dokładnie, dokładnie.
+ Chodzi tak naprawdę też o takie rozumienie możliwych wektorów ataku i w jaki sposób aplikacja powinna być przed tym zabezpieczona.
+ Wchodzimy w świat, kiedy AI również, MCP, również będą kolejnym wektorem, z którym można zaatakować aplikację, a to oznacza, że musimy wiedzieć jak się tutaj zabezpieczyć.
+ Wchodzimy w etap, gdzie coraz częściej padają informacje, że nie wiem, jakiś app i jakaś aplikacja została zaatakowana przez hakerów z różnych krajów.
+ I okazuje się, że coraz bardziej istotne staje się posiadanie tej pewności, że to, co implementujemy naprawdę jest zabezpieczone.
+ I można tutaj dyskutować, że każda firma powinna mieć teraz nie wiem, swój SecOps, swój Red, Blue, Team.
+ Ale nie ma.
+ Ale nie ma. Realnie są takie, że nie ma, więc umiejętność, że jesteś w stanie takie skile zaprezentować na rozmowie, to jest bardzo wartościowe.
+ Umiejętności w jaki sposób zabezpieczać aplikację, to pytanie się dość często pojawia obecnie.
+ Bardzo często widzę, że na rozmowach pytamy, no patrz, masz tu takie API, co zrobić, żeby je zabezpieczyć?
+ Jeżeli im bardziej genericzne odpowiedzi ktoś będzie dawać, tym bardziej widzimy, że to nie jest ten poziom wiedzy, który charakteryzuje kogoś, kto jest takim nie wiem, może nie ekspertem, ale bardziej zainteresowany w temacie.
+ Bo powiedzenie, że tutaj będziemy robić logowanie przez JWT, jeszcze mi 10 lat temu może bym powiedział, wow. Teraz to jest tak, OK, a coś jeszcze?
+ Może jakaś tam, nie wiem, na infrze jakieś zabezpieczenia, może tutaj jakieś dodatkowe zabezpieczenia, nie wiem, na hasła jakieś zabezpieczenia, na endpointy, jakieś pomysły.
+ Jest tego trochę i naprawdę warto, wiecie, tutaj tak otwarcie spojrzeć i przygotować się na to, że w ciągu najbliższych lat ten rynek trochę się zmieni.
+ Dalej będę powtarzać, że stary development nie zniknie, tak samo jak Delphi nie zniknęło z rynku, tak samo jak Rehab dalej jest na rynku.
+ Dla mnie to jest naprawdę, ja bym to nazwał kolejną taką warstwą abstrakcji po prostu w całym tym świecie programowania.
+ I po prostu musimy się jej teraz nauczyć, jak z niej korzystać, jak z tym współpracować na co dzień.
+ I tu są te same wszystkie aspekty, które dotykały nas zawsze, bo to samo, czy to security, czy jakaś wydajność, czy sprawdzanie tego kodu itd., to było zawsze, na każdej warstwie, którą robiliśmy.
+ I teraz tak naprawdę na tym front-endzie, na tym back-endzie na to wchodzi kolejna warstwa, która ma dokładnie te same problemy, które mieliśmy zawsze, plus kilka nowych.
+ Dokładnie tak jest i mam wrażenie po prostu, że fakt, że teraz posiadamy, wchodzi ta warstwa taka jajowa, to trochę multiplikuje wiele z tych problemów, które mieliśmy wcześniej.
+ Bo jak wcześniej, wiecie, wyskalować zespół z pięciu do dwudziestu osób kiedyś było ciężko, tak teraz technicznie, jeżeli macie pięć osób i każdy z nich odpali sobie czterech agentów...
+ To już macie dwadzieścia.
+ To już macie dwadzieścia pięć.
+ Tak, no o tak.
+ Bo ta piątka też coś robi.
+ Naivne.
+ To macie pomiędzy dwadzieścia, a dwadzieścia pięć osób.
+ Na to mogę się zgodzić.
+ Wiecie, to wcale nie jest takie zaskakujące, żeby to tak działało, natomiast to powoduje, że problemy nagle się pojawiają bardzo mocno.
+ Do tego stopnia dam wam taki sneak peek, przygotowujemy taką serię na temat projektu 100% robionego takim nowym podejściem AI'owym i ilość ciekawych rzeczy, które nam wyszły przy tym właśnie przez to, że zaczęliśmy stosować AI to jest kosmos.
+ Od tego, że wydajność jest za duża dewelopmentu, co powoduje, że wiecie, wszystkie inne rzeczy są problemem.
+ Code review, ilość tasków, quality assurance.
+ I wyobraźcie sobie, że pracujecie w tym nowym świecie i że nic nie macie uporządkowanego.
+ Nikt nie wie, jak z tym pracować, każdy robi po umacku trochę. Jaki z tego będzie chaos?
+ Więc te skille, co tutaj mówimy, właśnie pracy i porządkowania i takie dopieszczania tego, obecnie jak słyszymy, że ktoś potrafi takie rzeczy robić, to jego wartość bardzo rośnie.
+ I myślę, że tym akcentem możemy domknąć dzisiejszy odcinek. Gdybyście w ogóle mieli jakieś pytania, to śmiało zachęcam pisać do mnie, do Andrzeja na LinkedIn, zostawiać komentarze, staramy się na bieżąco odpisywać.
+ Można też wysyłać na maila podkaz@tsh.io. Natomiast widzę, że ostatnio komunikacja peer-to-peer stała się bardziej popularna.
+ A jakbyście szukali pracy, to my ciągle mamy jakieś ogłoszenia aktywne. Nie powiem wam teraz jakie, bo to się zmienia bardzo dynamicznie. Raz jest back-end, raz jest front-end, raz jest QA, raz jest coś innego.
+ Ale wszystkie nasze ogłoszenia są zawsze dostępne online, czy to na naszej stronie, czy na portalach z pracą. No już teraz nawet nie wiem na których tak naprawdę.
+ Myślę mi się, że technicznie chyba jesteśmy najczęściej na JustJoin. Na JustJoin zawsze jesteśmy, a nie wiem czy gdzieś jeszcze.
+ Więc wystarczy, że tam wpisywacie te schały. Ewentualnie można uderzyć do mnie, do Andrzeja i my jesteśmy up to date. Tak, tak, tak. Także też zapraszamy, jakbyście szukali pracy.
+ Już wiecie, jakich skilli będziemy szukać, więc może być wam trochę łatwiej. Chyba, że to wszystko, co tu powiedzieliśmy, to jest właśnie na odwód.
+ Ale tak nie jest, spokojnie. Więc dzięki wielkie i do usłyszenia. Cześć.

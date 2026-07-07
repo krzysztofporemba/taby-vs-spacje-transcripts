@@ -1,0 +1,178 @@
+ Witam Cię w podcaście "Tabby vs. Spacie",
+ miejscu, gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef dział frontend w The Software House.
+ Andrzej, ostatnio nas mocno tutaj rozpieszczają wszystkie nowinki technologiczne,
+ które się pojawiają.
+ Co, niedawno wyszła wersja produkcyjna copilota, tak.
+ Wszyscy tutaj skaczemy z radości.
+ Albo i nie.
+ Nie no, spokojnie, ja już patrzę w ekrany na rekrutacjach, aby na pewno ktoś sam rozwiązuje nasze zadanie,
+ czy robi to za niego sztuczna inteligencja.
+ Tak, ale wiesz, teraz wszyscy płaczą, bo wcześniej był copilot za darmo, a teraz trzeba będzie płacić.
+ No, jest tak, chyba że jesteś studentem, da się to obejść.
+ Da się to obejść.
+ Ale czekaj, wystarczy legitymacja podbita, nie?
+ Tak, wystarczy legitymacja podbita.
+ Czyli trzeba się zapisać...
+ 5 złoty bierzesz, podbijasz starą legitymację i...
+ Tak, ewentualnie idziesz, się zapisujesz na studia i po prostu na nie nie chodzisz.
+ Okej, no to jest taniej niż...
+ Oczywiście do tego nie zachęcam, nie, ale jest to też opcja.
+ Pamiętajcie, trzeba mieć też tam chyba konkretny wiek, żeby w to się łapać.
+ Nie działa dla każdego, dla nas Andrzej już nie zadziała niestety.
+ No dla mnie na pewno.
+ No, ale dobra, copilot copilotem, ale ostatnio pojawiła się też inna ciekawa nowinka, mianowicie Code Spaces.
+ Uuuu, czyli dewelopowanie w chmurze.
+ Dokładnie, dewelopowanie w chmurze, ale nie z użyciem chmury, tylko dosłownie w chmurze.
+ Że tak naprawdę to nie korzystamy z jakichś tam, nie wiem, wiecie, zewnętrznych usług czy coś w tym stylu, tylko piszemy kod i uruchamiamy wszystko gdzieś.
+ Gdzieś, patrząc z perspektywy front-endowej brzmi jak coś niefajnego.
+ O, ja myślę, że z wielu perspektyw to brzmi kontrowersyjnie, co najmniej.
+ No bo co, porównajmy sobie w ogóle jak teraz wygląda taki typowy nasz development, nie, bo zastanowimy się od czego w ogóle wychodzimy.
+ Ja jestem back-endowcem, nie, to znaczy, że jak setupuje środowisko lokalne, to mam Docker Compose'a, milion różnych serwisów postawionych.
+ Jak odpalam mój, tą piękną komendę Docker Compose app, to przy odpowiednio rozbudowanym systemie odpalam tak naprawdę silnik rakietowy mojego Maca bądź komputera.
+ No właśnie, ale to czekaj, no bo skoro odpadasz silnik rakietowy, to może jak to odpalisz na maszynie zdalnej, to czy będziesz potrzebował rakietę, żeby to uruchomić?
+ Nie, no myślę, że nie, natomiast chociaż to jest też dobre pytanie, mój laptop rzeczywiście musi mieć kosmiczną wydajność, tak powiem.
+ Ja słyszałem dzisiaj jego wiatraki nawet jak podłączyłeś do niego dwa mikrofony, więc...
+ No widzisz, no dwa mikrofony zbierają już dość dużo moc, no ale dobra, cały ten setup lokalny, to właśnie są wszystkie te pliki, to wymaga po prostu konkretnej maszyny, jakiejś mocy.
+ A tutaj nagle ktoś do nas przychodzi i nam mówi, że wiecie co panowie, będziecie sobie to mogli robić na takim... pamiętasz, kiedyś były takie netbooki, to się chyba nazywało.
+ To miało tam 10 cali czy coś w tym stylu i taki procesor jak atom czy coś.
+ Mam gdzieś taki w garażu jeszcze.
+ Tak i mi mówią, że na tym będę mógł odpalić całe środowisko deweloperskie, 20 mikroserwisów i to będzie działać.
+ No teoretycznie będzie, bo tak naprawdę potrzebujesz tylko wyświetlić to, co się dzieje na tym serwerze, nie masz tego ruchamiało u siebie, nie?
+ No właśnie, bo jak to działa tak w praktyce?
+ No w praktyce tam jest kilka podejść, no ale takim najprostszym jest to, że dewelopujesz tak naprawdę na maszynie wirtualnej, która sobie gdzieś tam stoi, tak?
+ Która jest skonfigurowana, ma już ustawione wszystko, co potrzebujesz, te twoje dokery, niedokery czy na froncie olbrzymi katalog, wiesz, node modules.
+ Node modules, czarna dziura.
+ Ja myślę, że to jest chyba najdroższy element w tych wszystkich rzeczach, chociaż wiesz co, oni mogliby to, wiesz, shareować po tych wszystkich maszynach, nie kasować za to, nie.
+ Dobra, no tak, więc pracujesz sobie na maszynie wirtualnej, kodzisz albo przez przeglądarkę albo przez jakieś plug-iny w swoim IDE, no i tutaj chyba nie ma jakichś problemów, patrząc na to tak.
+ Dla mnie to brzmi jak coś, co znałem pod nazwą thin client, czyli taki cienki klient, czyli że w praktyce mam specjalnie dla mnie stworzoną maszynkę, na której stawiam po prostu całe środowisko, łączę się do niej przez jakieś tam SSH, rysyńki czy inne zabawki i w summa summarum kodu nie odpalam sobie u siebie.
+ Tylko właśnie na jakimś zewnętrznym systemie, na jakiejś osobnej instancji i tak dalej i tak dalej.
+ No i dla mnie brzmi OK pod warunkiem szybkiego odświeżania, bo to jeszcze może pewnie czasami stanowić jakiś problem. W przypadku dywelupowania frontów, jak ja chcę zobaczyć, jak mi się coś tam zmienia na szybko w CSS-ach i tak dalej, to się musi zsynchronizować z serwerem zewnętrznym, przebudować, wyświetlić. Może to będzie pół sekundy, może to będzie sekunda, ale jeżeli takich odświeżeń będę mieć kilkaset w ciągu dnia, no to już ten czas może gdzieś tam.
+ - Powoli uciekać, nie? - Znaczy ja bym to trochę podzielił na takie, wiesz, dwa obszary, korzyści i wady, nie? Bo korzyści, bez wątpienia są takie, że OK, nie musisz za każdym razem myśleć, czy ta aplikacja na pewno u ciebie będzie działać poprawnie.
+ - Tak. - Bo i w dodatku jeżeli się okaże, że masz projekt, który nie wymaga aż takich zasobów, to w praktyce możesz sobie zeskalować łatwo te zasoby w dół, nie? Bo większość, teraz jak, wiesz, połączymy te dwa światy, serverless i chmurę publiczną z cloud developmentem i nagle okazuje się, że możesz płacić, masz tą elastyczność zmiany wielkości instancji w góra, dół.
+ My zazwyczaj mówimy o skalowaniu w górę, nie? Ale tak naprawdę można też to zeskalować wtedy w dół i płacić mniej, nie?
+ - No i to mnie przekonuje. Kolejną rzeczą z plusów, którą tu widzę, na pewno onboarding nowych, nowych developerów w projekcie, nie? - Na pewno.
+ - Czy to przychodzących do firmy, czy dołączających do projektu. No w przypadku frontu, OK, to jest przeważnie proste. No ale w przypadku back-endu, tak jak ty mówisz, że o tutaj do carry, tu coś, tu coś, tu baza, bla, bla, bla, bla, bla, no to w tym momencie...
+ - Hej, podlądź się do tej maszyny, nie? - W tym momencie tak by to wyglądało, można by było za tą osobę wszystko wcześniej postawić, przygotować cały setup, tak naprawdę, wiesz, jak mamy terraformy, to tak naprawdę jest chwila, pyk, stawiasz, działa, nie?
+ - I powiem ci, to jest jeden z argumentów, jak robiłem gdzieś tam, przeglądałem oferty dostępnych platform do takiego cloud developmentu, to jest zawsze jeden z argumentów, który oni przytaczają, nie?
+ - Tak, szybki onboarding nowych developerów. - Tak. Natomiast wiesz, ja bym to też tak trochę z innego punktu widzenia na to spojrzał, kiedy to naprawdę będzie szybsze, nie? Bo to sprzedajemy to na zasadzie, że ta instancja jest gotowa, pod warunkiem, że ta instancja jest gotowa, to będzie szybsze, bo w każdej innej sytuacji tak naprawdę ten course będzie dokładnie taki sam, nie? Bo jeżeli, wiesz, ja tak trochę w złym świetle rzuciłem tego Docker Compose'a, prawda, jest taka, że w większości przypadków to jest...
+ - Pobierz repo, skopiuj dwa pliki, Docker Compose app działa, koniec, nie? To jest nasz onboarding dopiero. - Ale tak, tylko tu unikasz problemów środowiskowych, czyli ktoś nie będzie miał czegoś u siebie na kompie, nie wiem, będzie musiał tego samego Dockera zainstalować, coś mu się wysypie, coś tam, coś tam, nie?
+ - Znaczne. Tu ominiemy to, natomiast też pytanie, wiesz, ile realnie to zajmuje, nie? - No tak. - Ja na przykład, z naszego doświadczenia wiemy, że ten onboarding, takie wgranie wszystkiego, setupowanie, no to ile jest? Jeden dzień, coś koło tego, nie?
+ - Ok, no to jest jeden dzień, ale powiedz mi, gdybyś był bardzo dużą firmą i miałbyś wnięciu deweloperów... - Co innego, właśnie, co innego, gdybyśmy spojrzeli na skalę, nie? I wtedy ta korzyść zaczyna się naprawdę opłacać, nie? Naprawdę zaczyna wychodzić na takie naprowadzenie jako coś bardzo istotnego, nie?
+ No ale dobra, korzyści korzyściami, ale też pytanie, czy mamy jakieś wady, bo dla mnie jest taka jedna dość bardzo istotna teraz, w szczególności w czasach, kiedy wszyscy kochamy nasz remote i pracę w pełni zdalną, w szczególności z jakichś super wysp kanarijskich...
+ - Oj, oj, wiedziałem, że do tego udało. - Pali bądź innych maledivów. - Tak, ale ja chcę kodzić w samolocie. - No może nie w samolocie, aczkolwiek ostatnio widziałem, że Wi-Fi też już jest dostępne.
+ No jest to na pewno pewnego rodzaju problem, myślę, że dość znaczny, ale z drugiej strony, jak chcesz działać bez dostępu do Internetu? Przecież developerzy, jak nie mają Internetu, to ty tak nic nie robisz.
+ No jest tak, nie? Natomiast bardziej mi chodzi i to jest coś, czego się obawiam, coś, co ty powiedziałaś na początku, że może być wadą właśnie dla front-endowców, tak samo dla back-endowców, mianowicie ten czas synchronizacji.
+ Bo jak jesteśmy na slaku i wiesz, piszemy ze sobą, to w sumie nie ma dla mnie znaczenia, czy to tą wiadomość dostaniesz w sekundę, czy dwie później, nie? Totalnie, kiedyś ją dostaniesz, okej, to nie jest problem.
+ Natomiast będzie dla mnie problemem, jeżeli kod, który piszę, zrobię save, wejdę na preview, zobaczę, że nie działa, okazuje się, że to się jeszcze nie synchronizowało, ale o tym nie wiem, więc mówię, kurde, nie działa i zaczynam go naprawiać jeszcze zanim tak naprawdę on rzeczywiście został uruchomiony, nie?
+ To jest coś, czego się obawiam, bo czasami takie sytuacje następują na środowisku lokalnym nawet, gdzie wiesz, niby nie mamy żadnego opóźnienia, zero latency, wszystko tak naprawdę dzieje się na już, a co dopiero, kiedy jeszcze musimy przejść tą ścieżkę pomiędzy moim komputerem, a tą instancją gdzieś tam, nie?
+ No dobra, jest to duża wada, nie? W sensie może być to duża wada, w zależności od tego, jaki dostęp mamy do tego internetu i tak dalej, no jest to problematyczne, nie ukrywajmy.
+ Mieszkamy w dużym mieście, to to nie jest problem, jeżeli pracujemy z dużego miasta to nie jest problem, nie? Ale no mamy pewne powiedzmy rozeznanie na rynku, widzimy, że jest ogromna różnica w jakości połączenia pomiędzy ludźmi, którzy pracują właśnie z jakiejś aglomeracji miejskich kontra z ludźmi, którzy nie mają dostępu do światłowodu i pracują na LTE, nie?
+ Tak, albo na przykład siedzą w górach, nie? To jest, góry są chyba najbardziej takim krytycznym miejscem obecnie, nie? A duże osoby właśnie wyjechało sobie w Bieszczady, jak to się mówi i pracuje stamtąd w tym momencie, nie?
+ No tak, czyli no nie jest to rozwiązanie dla wszystkich albo po prostu trzeba zrobić takie, jak zrobił Elon w Tesli i powiedzieć, jeżeli chcesz tu pracować, to pracujecie z biura i koniec.
+ No tak nie robimy. Ale Tesla używa też cloud developmentu, przerzuci się na cloud developmentu. Przykładów użycia cloud developmentu jest o wiele więcej, nie?
+ Bo to pokazuje, że to ma sens, natomiast są pewne ryzyka, o których trzeba być świadom, że jak do tego podejść, bo prócz Tesli praktycznie całe... Cała śmietanka technologiczna.
+ Jest ten tzw. fang, to wszyscy tak naprawdę mają... Facebook, Google, Tesla, Slack, GitHub, Netflix. Wszystkie te firmy jak najbardziej albo dalej stosują, albo przynajmniej kiedyś stosowały takie podejście, bo tego nie jesteśmy w stanie zweryfikować, nie?
+ Natomiast widać też, że to powoli przychodzi do takiego, co? Tzw. mainstreamu, nie? Bo tych serwisów, które oferują taki development, jest coraz więcej, nie?
+ My mówimy o Codespaces, nie? Ale jest też Gitpod. JetBrains w ogóle uruchamia całe IDE, którego elementem, corem jest taki serwis JetBrains Spaces i mówię tutaj tak naprawdę o fleet, nie?
+ Fleet, które z założenia ma być najlepszym edytorem JetBrainsa ever, który ma ubić wszystkie Intellije, WebStormy, PHP Stormy i tak dalej, i tak dalej.
+ Wszyscy mają się przenieść po prostu na fleet i jego core'ową funkcjonalnością, która jest sprzedawana, jest integracja właśnie ze Spaces.
+ Nie będziesz mógł sobie developować online. Ale dobra, no, może to nie jest po prostu jeszcze idealne rozwiązanie, ale historia pokazuje, że to, co używają duzi gracze, jeżeli dobrze się sprawdza,
+ zaczyna być skalowane, że tak powiem, w dół dla mniejszych graczy, bo okej, to dzisiejsze rozwiązanie na pewno nie jest tanie, nie?
+ Na pewno nie jest tanie.
+ Bo o cenach jeszcze nie rozmawialiśmy.
+ Ale sprawdziliśmy z ciekawości ceny i wyszło nam, że gdybyśmy korzystali tak naprawdę mocno z Codespaces, to cena miesięczna będzie przebijać cenę miesięcznej raty.
+ Za MacBooka Pro.
+ M1.
+ M1 max w 32GB.
+ W jednej z mocniejszych konfiguracji.
+ Także no, nie jest to chyba, ale może ktoś ma jakieś projekty nie wymagające tak mocnego sprzętu, ale to może sobie kupić wtedy ERA.
+ No tak, my zakładamy tutaj właśnie, że ta cena jest z jakimś super możliwy, super sprzętem, nie?
+ Natomiast spójrzmy też na to obiektywnie. Nie każdy projekt wymaga M1 maxa po to, żeby działać.
+ Jeżeli, nie wiem, robimy jakieś mniejsze aplikacje nieoparte o microservice i kupujemy M1 maxa tylko po to, żeby je postawić, to prawdopodobnie chyba powinniśmy pomyśleć nad optymalizacją.
+ Tak. Także tak, no ta cena na chwilę obecną, okej, ale są tam też jakieś wersje darmowe, są wersje za 40 dolarów itd.
+ Ja myślę, że tak średnio można by przyjąć, że dla takiego, dla małej firmy lub małego zespołu deweloperskiego te 30-50 dolarów miesięcznie coś byśmy tam już ugrali i moglibyśmy korzystać z tego dewelopowania.
+ Myślę, że tak, to jest też fajna cena, wiesz, za taką cenę można kupić już nawet sobie niezłą EC2, która w większości przypadków też w razie czego by nam prawdopodobnie wystarczyła do czegoś takiego, nie?
+ Natomiast tu cały czas mówimy o sytuacji, nie, której IDE jednak mamy u siebie, nie? A są rozwiązania, które idą jeszcze dalej, rozwiązania, które wręcz wyciągają całe środowisko deweloperskie łącznie z kodem i IDE w chmurę.
+ Przykładowo AWS ma coś takiego, wszyscy, którzy dewelopują Lambdy na pewno wiedzą, że Lambdy można uruchomić i zmienić kod bezpośrednio w przeglądarce. I to jest nic innego jak środowisko, które jest zwane Cloud9.
+ I to tak naprawdę jest system, który pod spodem, i to jest właśnie ciekawe jak to działa, pod spodem uruchamia ci EC2, na której masz postawioną IDE. To IDE to może być dowolne IDE, które znamy, ale zazwyczaj jest wersja, która mocno wygląda jak Visual Studio Code.
+ I co, kodzisz tak naprawdę bezpośrednio stamtąd, to synchronizuje się z tą EC2, odpala ci cały kod, wszystko, co tam chcesz. Tak, i działa. I takiego związani jest więcej, na pewno.
+ Tak, te rozwiązania, o których też wcześniej mówiliśmy, one pozwalają ci kodzić ze swojego edytora, ale też dają ci właśnie taki edytor online gdzieś tam w przeglądarce, możesz sobie po prostu tak działać.
+ Integrujesz to od razu z GitHubem, GitLabem, czym tam potrzebujesz, bla, bla, bla. No, dobra. A znajdźmy może jeszcze jakieś takie zastosowanie, skoro duże firmy z tego korzystają, typu Facebook, Google itd.
+ No coś w tym musi być, dlaczego oni z tego korzystają? Wiesz, wydaje mi się, że tutaj jednak jest mowa głównie o skali, bo nawet najsilniejsza maszyna, którą sobie postawisz, nie da rady postawić pewnych usług.
+ I ja nawet tutaj nie będę mówił o tym, że, wiecie, że jest duża potrzeba, nie wiem, wiele mikroserwisów, ale najczęściej to do tego się sprowadza, że gdybyś miał na przykład zasymulować komunikację ze wszystkimi serwisami dookoła, to byś musiał je postawić wszystkie.
+ I to powoduje, już samo to powoduje, że to jest trochę problematyczne, nie? I w summa summarum kończymy z czymś takim, że lokalnie mamy coś postawione, a i tak musimy się łączyć z serwisami, które są na zewnątrz online, nie?
+ To co prawda zabija często dyskusje o tym, że testy powinny być możliwe do odpalenia tylko i wyłącznie lokalnie, nie?
+ Ale, ale wiesz, jeszcze największy plus dewelopowania w chmurze - zbijamy argument "u mnie działa", nie?
+ No, dokładnie, tak.
+ Jeżeli działa u mnie, to działa wszędzie, bo w końcu korzystamy z tych samych maszyn, nie?
+ Jeżeli zadziała tam, to na pewno będzie działać wszędzie, nie?
+ Tak.
+ I generalnie ja się nie dziwię, że duże firmy, które mają rozbudowane architektury, które mają serwisy, które lepiej testować na dużej ilości danych i zamiast na przykład lokalnie ściągać sobie 100 GB danych tylko po to, żeby mieć odpowiedni zestaw informacji,
+ wolą tak naprawdę postawić ci środowisko indywidualne albo może trochę współdzielone jeżeli chodzi o niektóre serwisy, z którym ty po prostu się tylko łączysz i dewelopujesz tak jakby względem niego, nie?
+ No, ja myślę, że wiesz, ci duzi gracze też raczej szyją sobie to na miarę, te rozwiązania, nie?
+ Natomiast, tak żeby tak życzyć, taki ciekawy myk. My współpracujemy z firmą i robimy projekt w oparciu o narzędzie, które między innymi służy do czegoś takiego, czyli do setupowania takich środowisk indywidualnych wręcz, synchronizacji, że właśnie lokalnie masz tylko kod, a na zewnątrz jest cała otoczka infrastrukturalna, to się normalnie synchronizuje.
+ Technicznie to wygląda tak, że jak dewelopujemy backend, to się czujemy jakbyśmy mieli podpiętego webpacka z hot reloadem, nie? Dosłownie, serio. I to się nazywa garden.io.
+ I to jest rozwiązanie, które dla odmiany w pewnym stopniu opakowywuje Kubernetesa, nie? Bo podejrzewam, że większość tych graczy dużych prawdopodobnie ma całe to rozwiązanie właśnie oparte o Kubernetes, a nie wiesz, o jakieś tam proste rzeczy.
+ Proste rzeczy, nie? No dobra, no to w takim razie, czy twoim zdaniem to jest rozwiązanie na dzisiejsze czasy, czy...
+ Znaczy, moim zdaniem teraz to ma jeszcze jeden powód, dla którego to jest rozwiązanie na te czasy, nie? No my nie jesteśmy ogromną firmą, ale jesteśmy odpowiednio dużą firmą, nie?
+ I pamiętam, jak ostatnio robiliśmy zamówienie chyba na 100 MAC-ów i były problemy z dostarczeniem tych MAC-ów, nie? I dla odmiany postawienie EC2, ja w ogóle się nie zastanawiam tym, czy to będzie dostarczone, po prostu klikam "yes", nie?
+ I to jest po stronie Amazona, Microsoftu, Googla, żeby zapewnić te moce obliczeniowe, które są potrzebne, nie?
+ A właśnie, bo tutaj wspomniałeś jeszcze o fajnej rzeczy, moce obliczeniowe, cena, za co oni tak naprawdę chcą nas kasować, bo nie wydaje mi się, że do końca to jest moc obliczeniowa.
+ To jest bardzo ciekawe zazwyczaj podane, bo mało kiedy... No powiedzmy sobie szczerze, te serwery, na których to stoi, nie są tylko dla was, nie?
+ No tak.
+ To też może powodować pewne aspekty obawy związane z aspektami prawnymi, natomiast jeżeli, spokojnie, jeżeli używacie chmury publicznej, to w firmie to na pewno nie macie się czym obawiać, bo już na pewno tą historię przeszliście z tym, że mój kod jest uruchamiany gdzieś indziej, a nie u mnie na serwerze, nie?
+ Natomiast mało która firma, albo przynajmniej żadna z tych usług, które przejrzeliśmy, a przejrzeliśmy kilka, to nie miała cennika tak jakby za instancję, tylko raczej za tak zwane kredyty.
+ My, ty bierzesz sobie, nie wiem, tysiąc kredytów miesięcznie i ty tak naprawdę jak bierzesz, jak wynajmujesz taki serwerek, to płacisz, masz konkretna cena za godzinę za dany typ serwerka w kredytach i tak naprawdę to jest taka wartość wymienna, nie?
+ Tak i jak używasz, to się kredyty kończą, jak nie używasz, to zostają, ale nie przechodzą następny miesiąc, ale mniej płacisz i tak dalej.
+ Coś w tym stylu, coś w tym stylu, nie?
+ No ale jeszcze dochodzi chyba jeden aspekt storage'u tam, nie? Czyli powierzchni na wykorzystanie.
+ Tak i to jest, to jest, to jest, w tych usługach, które analizowaliśmy, czyli Codespaces, Gitpod, Spaces, powiem tak, tu jest, pod wieloma aspektami ta przestrzeń może być problemem.
+ W sensie, jeżeli próbujecie robić system, który naprawdę wymaga ogromnych dumpów bazy, przez ogromne mamy na myśli dumpy na poziomie 30-40 giga, to się może okazać, że…
+ Że braknie wam miejsca.
+ Że wam braknie miejsca, bo zazwyczaj ta przestrzeń była pomiędzy 20-60 gigabajtów, natomiast pamiętajmy, że od tego, to nie jest tak jak w labku, że 256 giga, ale 50% zabiera system, nie?
+ [śmiech]
+ Tylko to jest realnie przestrzeń, którą macie dostępną, więc to trochę inaczej tak naprawdę funkcjonuje, nie?
+ Ale dobrą rzecz powiedzieć, bo tam, tak samo jak tam weźmy np. maszynę, która ma 16 giga RAM-u, to i tak masz więcej niż u siebie, bo nie odpalasz tam chroma, nie?
+ Tak, tak, tak. Technicznie i tak masz więcej i tak, bo nie odpalasz tam chroma, no.
+ Więc tych aspektów jest naprawdę dużo i to jest fajne. To jest coś, co podejrzewam, że w kolejnych latach, patrząc na wysyp ilość tych usług, które nagle się pojawiły, to jest coś, co prawdopodobnie będzie tylko mocniej rosnąć.
+ I że ten trend, szczególnie patrząc na to, jak pogłębia się obecnie, no wiemy to, zapaść związana z dostępnością sprzętu, to...
+ A może oni to zrobili celowo, wiesz, co chodzi?
+ Może tak, może to jest właśnie sposób na przekonanie. Jak tylko Apple, wiesz, wyda taką usługę, to będziemy pewni, że to chodzi.
+ Tak, to mórbę to, no.
+ [śmiech]
+ No dobra, no moim zdaniem usługa super. Niekoniecznie dla wszystkich na dzisiaj, ale wydaje mi się, że to będzie szło w dobrym kierunku i będzie się rozwijało tak, żeby nie było to mega opłacane dla dużych graczy,
+ ale każdy jeden nawet pojedynczy freelancer będzie w stanie sobie z tego korzystać.
+ Freelancer, też bardzo często widziałem, że warsztaty online są prowadzone właśnie z pomocą takich systemów, że masz postawione swoje środowisko od razu, zrobione pod Ciebie, nie?
+ Tak, żeby ono było na tyle laboratoryjne.
+ Tak, żeby nic się nie wysypało.
+ Tak, żeby się nic nie wysypało, dokładnie.
+ I nie będziesz tracił czasu, żeby podchodzić do każdego uczestnika i mu pomagać.
+ Tak, dokładnie.
+ Nie, no jest to na pewno fajne rozwiązanie. Widziałem taki fajny wpis, ktoś tam robił jakiś predictions, że za 10 lat wszyscy będziemy z tego korzystać,
+ na co poleciał tylko jeden komentarz od Dana Abramowa, który napisał 5.
+ [śmiech]
+ I tym tak naprawdę myślę, że aspekty możemy spokojnie zakończyć. Ja się totalnie z tym zgadzam, że myślę, że to nie jest 10 lat, myślę, że to jest o wiele, o wiele szybciej.
+ Tak.
+ Już teraz widzimy, że to się pojawia, już teraz widzimy, że to wchodzi.
+ Taki typowy lokalny development, to jasne, jest pewien mindset, który trzeba przebić, nie? Że trzeba odpalać coś na zewnętrznym serwerku.
+ Ale stary, wszyscy ktoś już zrobią tak, że po prostu będziesz to odpalał jednym klikiem i nic ci nie będzie obchodzić.
+ Tak, natomiast moim zdaniem user experience to będzie to, co pokona po prostu wszystkie obawy. Inna sprawa, że nawet już samo podejście,
+ dewelopowanie funkcji serverless, ono jest bardzo mocno, bardzo mocno idzie w tym kierunku, żeby nie robić tego lokalnie, tylko właśnie bezpośrednio na chmurze.
+ Co tym bardziej tak naprawdę jeszcze wymusza, że to będą osoby, które będą chciały odejść właśnie od tego stawiania środowiska bezpośrednio.
+ Każda kolejna nowa technologia będzie po prostu komplikować uruchomianie tego lokalnie, będziemy boostować dewelopowanie chmurze.
+ To co? To teraz idziemy, kupujemy sobie poda na Gitpodzie i zaczynamy kodzić.
+ Tak, ale to weźmy sobie wersję free i zrobimy otwarte reprezentorium.
+ Dokładnie. I tym miłym akcentem kończymy na dzisiaj. Dzięki wielkie za wysłuchanie nas za ten kolejny odcinek.
+ Standardowo zapraszamy na nasze community discordowe, tsch.io/programowanko, ale też zapraszamy do czego? Do wysyłania propozycji kolejnych tematów do odcinków?
+ W komentarzach, na maila, podcast, tsch.io. Możecie nas złapać też na Linkedinie, także zapraszamy.
+ Dokładnie. No i oczywiście...
+ Suby, lajki, komentarze i donajty. Tak.
+ Dzięki wielkie i do usłyszenia. Cześć.
+ [MUZYKA]

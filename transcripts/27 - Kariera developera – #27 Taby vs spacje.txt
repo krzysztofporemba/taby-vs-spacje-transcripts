@@ -1,0 +1,212 @@
+ Witam Cię w podcaście "Tabby vs. Spacie".
+ Miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie". Adam Polak, VP of Technology w The Software House.
+ Andrzej Wsoczański, szef dział frontend w The Software House.
+ Andrzej, jakiś czas temu zauważyłem, że dużo osób nas pyta jak tak naprawdę najlepiej pokierować swoją karierą.
+ Bardzo często tym pytaniem, to pytanie wiąże się tak naprawdę z tym jakiego typu projekty powinniśmy robić.
+ I tutaj chodzi bardziej o to czy ma znaczenie, że jesteśmy w projekcie kilka, kilkanaście lat, a nie na przykład parę miesięcy.
+ I też chodzi o to jak to tak naprawdę wygląda od strony takiej wartościowej dla doświadczenia, dla umiejętności i o tym chciałbym, żebyśmy dzisiaj spróbowali pogadać.
+ Super. Czyli chcemy porównać krótkie projekty vs. długie projekty.
+ W dużym upręższeniu dokładnie coś takiego. Tak to wygląda. No a tylko właśnie co to znaczy długi i krótki projekt?
+ Wiedziałeś, że to będzie pierwsze wydanie, które dzisiaj padnie. I myślałem nad tym, czy jesteśmy w stanie to jakoś łatwo określić, czy na przykład długi projekt to jest powyżej sześciu miesięcy, czy jednak powyżej roku, czy powyżej półtorej roku, czy dwóch lat.
+ I nie wiem. Wydaje mi się, że to może być dość subiektywne.
+ Wydaje mi się, że to jest strasznie subiektywne, nie? Bo wiesz, ja kiedyś na przykład myślałem, że krótki projekt to jest taki do czterech miesięcy, nie?
+ Natomiast teraz z biegiem czasu zaczynam się zastanawiać, czy aby na pewno, nie, czy na przykład krótki projekt to właśnie nie jest ten, który ma taką granicę jednego roku.
+ I tutaj też bym się skłaniał ku tej odpowiedzi.
+ A z czemu właściwie? Dlaczego akurat ten jeden rok dla ciebie, twoim zdaniem, jest taki znaczący?
+ Wiesz co, bo patrząc tak, jak zaczyna się projekt, nie? Zaczyna się projekt, czyli ta pierwsza faza tak naprawdę planowania, wymyślania.
+ No to ja też to uznaję już jako czas biegu tego projektu. Ten development taki prawdziwy, zacznę się powiedzieć, koło drugiego miesiąca, gdzie już coś zaczniemy robić.
+ Przeważnie koło czwartego, piątego miesiąca leci jakiś mały fikołek i wywrotka, bo stwierdzamy, że to co jednak, wymyśliliśmy, może niekoniecznie jest dobre.
+ Gdzieś w okolicach roku jesteśmy gotowi, żeby wyjść na produkcję i zaprezentować to, co zrobiliśmy innym, innym ludziom, ale to też zależy.
+ To mocno zależy od projektu, nie? Bo znam projekty, gdzie po trzech miesiącach wychodzi się, że POC testuje się na mniejszej grupie.
+ Potem tak dalej, i tak dalej, i tak dalej. Natomiast to, co powiedziałeś, dla mnie to jest trochę taki cykl życia projektu, nie?
+ I żeby w pełni go odczuć, wszystkie etapy, nie? To tak naprawdę jednak jest potrzebne trochę czasu, nie?
+ Że to nie jest coś takiego, że w tych krótkich projektach jesteśmy w stanie przeżyć wszystkie rzeczy, które tak naprawdę się dzieją w tym, w takim cyklu, nie?
+ I też zauważam taką rzecz, że szybciej niż rok, albo w okolicach roku, dopiero ludzie przychodzą i się pytają, czy mogliby zmienić projekt, bo są tu już rok i tak by chcieli coś nowego.
+ To jest takie z perspektywy właśnie menadżera, jak to najczęściej wygląda, nie?
+ No ale właśnie, to tak, że między nami i całą publicznością, i z wszystkimi słuchaczami, którzy nas słuchają. Ale nie mówcie nikomu. Ale nie mówcie nikomu, dokładnie.
+ Ile trwał twój najdłuższy projekt?
+ Znaczy, najdłuższy projekt, w którym byłem, myślę, że koło półtorej roku do dwóch, ale ten projekt dalej trwa, tylko mnie już nim nie ma.
+ Powiedz po prostu, pozbyli się ciebie, żeby szybciej developować.
+ Tak, żeby zakończyć projekt, ale się nie udało.
+ Ja pamiętam, że mój, to był projekt, który robiłem aż do odejścia z pierwszej firmy, czyli coś koło czterech lat, coś w tym stylu. Jak przyszedłem, to wystartowałem, jak za...
+ Przez cztery lata nie wyszedłeś na produkcję.
+ Nie, nie, nie. Bardzo szybko byłem na produkcji. Przez cztery lata odpowiadałem za ten projekt. Jak odszedłem, to też dalej za niego jeszcze trochę odpowiadałem.
+ No rozumiem.
+ Więc coś koło czterech lat.
+ I projekt dalej trwa?
+ Ten projekt dalej trwa, to jest najważniejsze. I uważam, że w tym okresie, właśnie to jest ten okres, który dał mi pewne fajne możliwości, bo przeżyłem bardzo dużo.
+ Na początku projektu zawsze jest to fajne, że ok, używamy nowych technologii.
+ Więc przeżyłem Greenfield, że buduję go od zera. Przeżyłem potem ten moment, kiedy ok, trzeba wejść z tym na produkcję. Przeżyłem moment, że musiałem naprawiać produkcję.
+ I przeżyłeś moment, gdzie te nowe rzeczy, które użyłeś już nie były takie nowe.
+ Dokładnie. I miałem okazję te rzeczy, które już nie były takie nowe, wymienić na nowe.
+ Idealnie.
+ Żeby potem znowu przeżyć, że już są stare. To był czas, kiedy wchodził AngularJS tak swoją drogą.
+ Więc tak, wprowadziłem AngularJS. Potem się okazało, że już nie jest taki nowy.
+ Zdarza się, no.
+ No niestety.
+ Tak, też byłem w takim projekcie, gdzie mieliśmy AngularJS. Potem mieliśmy Angular2, a finalnie mieliśmy Reacta. I to był ciągle jeden projekt. Kompleks jakichś projektów i tak dalej. Mniejszych, ale wszystko pod jednym.
+ No ale właśnie to jest pewna lekcja, którą dostajesz właśnie z takich projektów długoterminowych, to nazwijmy, że technologii nie da się zmienić łatwo.
+ To nie jest takie coś, że możesz po prostu wejść w ten projekt i powiedzieć, hej, od jutra przechodzimy na to i to. Bo ta zmiana jest kosztowna. Tego się na przykład nauczyłem.
+ To co jest łatwiejsze w takiej zmianie, to to, że ty po tym roku, dwóch, trzech, czterech, nieważne ilu, ten aspekt biznesowy, tą całą logikę biznesową masz po prostu w jednym paluszku.
+ No jest tak.
+ I to jest na przykład wprowadzanie teraz nowej technologii. Odpada ci już w tym momencie zastanawianie się nad tym, co ty masz tutaj tak naprawdę zrobić.
+ Bo biznesowo ciebie zapytają w środku nocy, hej słuchaj, a tamto jak się robi? Wysyła zapytanie o coś tam.
+ To ty już wtedy to od razu wiesz i znając nową technologię, wiesz od razu co będzie najlepsze, żeby to uzyskać.
+ I znasz te wszystkie ryzyka, które się z tym wiążą, że na przykład ta technologia nie pozwoli nam rozwiązać tego i tego problemu i będzie trzeba to jakoś inaczej tak naprawdę ogarniać.
+ Ja też dobrze pamiętam, że wiesz dla mnie na przykład takim super doświadczeniem, które podejrzewam, że w mniejszym projekcie byłoby mi ciężej to, w krótszym projekcie byłoby mi ciężej to odczuć.
+ To jest kwestia całego utrzymania projektu.
+ I tu mówię o takim utrzymaniu wiesz w małym projekcie jak wystartujesz to zazwyczaj bierzesz nie wiem 100 osób, oni tą apkę używają w takim mniejszym, większym zakresie.
+ Dostajesz feedback.
+ Tak no i spokojnie nie sobie to robisz. W takim projekcie, który trwa już parę lat to masz bardzo stabilną bazę userów i wiesz co oni używają i wiesz, że jeżeli to nie działa to od razu to wyłapią i do ciebie przyjdą.
+ I to była moja pierwsza styczność właśnie z systemami, takimi grubymi systemami monitoringu aplikacji. Jeżeli coś pada to od razu o tym wiem. Jeżeli wiem, że coś padło to to jest na mnie żeby się tym zająć, żeby to ogarnąć.
+ To jest coś o czym często w mniejszych projektach da się łatwo zapomnieć. O takich procesach, o takich całościowym cyklu już.
+ Robisz, działa, kończymy, przekazujemy dalej do supportu i tyle.
+ To moim zdaniem właśnie i teraz może przeskoczmy do tych krótszych projektów to jest bardzo często właśnie powiązane z nimi.
+ Bo dla mnie tak jak powiedziałem kiedyś krótki projekt to było parę miesięcy. Teraz ten mindset troszkę się zmienił więc da się więcej przeżyć.
+ Ale kiedyś był taki okres kiedy w TSH tak naprawdę byłem osobą, która rozkręcała projekty. To znaczy, że przez parę miesięcy chyba nawet rok czasu w sumie to nigdy nie wyszedłem z projektem na produkcję.
+ O jak mi szykro. Ale naprawdę doszedłem zawsze do poziomu staging i tak dalej. Ale nie wyszedłem do działającej, deweloperskiej wersji.
+ Tak, rozkręcałem projekt, wszystko śmigało jak w zegarku, jest ok, przygotowane, dobra idę do następnego projektu.
+ I to znaczy, i znam osoby, które, bo ja czegoś takiego nie robiłem przez rok. Znam osoby, które miały 4-5 lat doświadczenia i nigdy nie robiły go live, bo albo przechodziły do projektów, które już są na produkcji i procesy są ogarnięte.
+ Albo przechodziły do projektów na tyle krótko, że nigdy nie miały tej okazji. Stawiały staging, ale nie widziały tego całego, tej całej procedury, która następuje.
+ Ok panowie, idziemy go live. Tak, a potem to się dzieją rzeczy niestworzone. No dokładnie. Nie zna życia, ten kto nigdy nie dostał maila od klienta w Wigilię na przykład, żeby coś poprawić.
+ Bo akurat go live było dwa dni wcześniej. Wy robicie się do świąt? Oczywiście. No tak, jasne.
+ Ej, śmiechy, śmiechami, ale kiedyś siedziałem i poprawiałem szablony maila, wiesz, o godzinie 14 w Wigilię, gdzie o 16 siadałem do stołu.
+ Czyli tak mówi, że tutaj obok żona, tak wiesz, tutaj jedzonko, nie? A Andrzej przed, na stole, tam ładnie, tam zakrytym wszystko, nie?
+ Siedziałem i poprawiałem szablon do maila, tak, dokładnie. Czekaj, czekaj, bo tu szablon. Nie, nie, szablon.
+ Najśmieszniejsze było to. Wszystko poprawiłem, pięknie działa, klient powiedział "super, super, świetnie", a maile wyszły 20 stycznia, nie?
+ No to. No, ale tak to jest czasami, że musi być na już, żeby zamknąć jakiś temat i naprawdę to się dzieje w późniejszych etapach projektu.
+ Tak, to się dzieje naprawdę w późniejszych. Nie ma takich rzeczy na początku, nie?
+ Na początkowe etapy właśnie ten taki częste rozpoczęcie, natomiast jest pewna wartość, która idzie z takiego właśnie częstego rozpoczynania nowych projektów, nie?
+ Bo to jest właśnie ta umiejętność zbierania tej wiedzy, która jest potrzebna, żeby to setupować. Tak naprawdę w którymś momencie robimy taki proces mega zautomatyzowany,
+ że ty dokładnie wiesz o co zapytać, dokładnie wiesz jakie rzeczy są potrzebne na początku, żeby to wszystko śmigały jak w zegarach, wiesz co poustawiać, jakie CI, jakie CD, jakie reguły, nie?
+ Ok, Adam, a ty on ci zadał tu jedno pytanie jeszcze takie, bo wiadomo, na froncie no to ok, my sobie tam pokolorujemy, bla, bla, bla, wypełnimy formularze, wszystko działa, więc jak nawet coś źle sobie założymy na początku, to jest nam to łatwo poprawić.
+ Tak, tak, to powiedział head of frontend. Tak, tak, wiem. Będzie już porsze czasy, odeślę do tego twoje, twoich, osoby z twojego zespołu.
+ Chodzi mi o inny aspekt. Jak my coś spieprzymy, nie? To my jesteśmy to w stanie łatwo naprawić.
+ A powiedz mi teraz tak, czy miałeś kiedyś taką sytuację, że na przykład dobraliście sobie jakąś złą technologię, nie wiem, złe bazy danych, albo nie wiem, coś powinno być?
+ To nie jest tak, że tego się nie da naprawić, to jest tak, że na pewno to naprawa tego zajmie dłużej, ale to też nie jest tak, że to będzie blokujące, nie?
+ Bo to, że po pewnym czasie okaże się, że baza danych, którą początkowo zakładaliśmy może nie spełniać oczekiwań w przyszłości, to jest jak najbardziej możliwe i wtedy się tak naprawdę przeprowadza całą migrację.
+ Tylko ten proces właśnie migracyjny, ten proces refaktoryzacji na back-endzie, no to nie ma co ukrywać, na pewno jest bardziej wymagający…
+ Niż podmiana biblioteki do formularzy. Tak, niż podmiana biblioteki do formularzy. I właśnie o to chciałem teraz zapytać, czy faktycznie rozumiem, że takie rzeczy mogą się zdarzać i to nie mówię, że rzadko, mogą się zdarzać często, no i czy będąc w krótkim projekcie ja doświadczę czegoś takiego, czy właśnie może mnie to ominąć?
+ Prawdopodobnie nie. Prawdopodobnie nie, bo te krótkie projekty, nawet projekty do roku czasu to dalej są projekty, które na pewno nie osiągną pewnej skali użytkowników ruchu i wydaje mi się, że tutaj kluczem tak naprawdę słowem klucz jest skala, nie?
+ Krótki projekt jest zrobiony po to, żeby działał, mógł przetestować koncepcje, funkcjonowania. Chodzi też o to, żeby był zrobiony w miarę szybko, taka jest prawda, nie? Bo to jest ten tak zwany time to market, nie? Jak szybko zwalidować, czy wizja biznesowa jest poprawna, nie?
+ I o ile, o ile, bo jest pewien przypadek, kiedy to się może zdarzyć na krótkim projekcie, nie? Tak zwany pivot, nie? Że, wiesz, że nagle zmieniamy kompletnie wizję biznesową, że byliśmy firmą, która...
+ - Szkodaje szkolenia online, a nagle... - Tak, a nagle jesteśmy firmą szkoleniową kompletnie, nie? I wiesz, i to nagle powoduje, że potrzebujemy kompletnie inny system w pewnym aspekcie, nie? I okej, to jest pewien, ale to się nie zdarza tak często, nie? Taka jest prawda, nie?
+ Natomiast w większości przypadków, żeby przeżyć właśnie te aspekty, ten większy refaktor, no to już na to potrzeba czasu, bo muszą wejść odpowiednie feature, muszą wejść jakieś rzeczy, których nie byliśmy w stanie przewidzieć na samym początku, nie?
+ Tak samo bardzo często aplikacje, które budujemy w takim, nazwijmy to w te parę miesięcy, nie? To nie spotkałem się jeszcze, żeby ktoś naprawdę tak na dużą skalę od razu rzucał się na mikroserwisy.
+ Jeżeli tak jest, to zazwyczaj to jest nawet... jest próba przekonywania, żeby tak nie było, nie? Bo właściwie ta refaktoryzacja, wydzielanie, to się dzieje później, nie?
+ To tak samo, wiesz, jak wytworzycie apkę, to nie wierzę, że pierwsza myśl, którą robicie, to "Hej, róbmy mikrofronty".
+ Nie, nie, to się dzieje naprawdę dużo później.
+ No właśnie, nie? Więc okazuje się, że te fajne rzeczy, to tak naprawdę, żeby mieć, to albo A, trzeba wejść do projektu, który już trwa, który ma zastaną technologię, to znaczy, że mamy pewien dług technologiczny, nie?
+ Albo B, trzeba zacząć projekt i zostać w nim długo.
+ Tak, tak, no tak.
+ Bo jak zaczynamy nowy projekt, to jasne, możemy tak naprawdę przetestować wszystkie najnowsze technologie, jakie są, nie ma problemu, nie?
+ Możemy wrzucać po prostu z każdym nowym projektem, który startujemy coś nowego, ok, nie?
+ Nie zawsze to ma sens, ale załóżmy, to jest łatwiejsze do zrobienia niż właśnie na tym projekcie, który ok, będzie gdzieś tam w przyszłości, on będzie miał większą skalę, większy ruch, będzie wymagać bardziej takiego...
+ większego doświadczenia od osób, które w nim pracują, taka jest, tak zazwyczaj to wygląda, ale kosztem tego, że, dobra, nie będziemy mieli takiej elastyczności technologicznej, nie?
+ No właśnie. I teraz pytanie, czy bycie takim, wiesz, gościem od tych nowych projektów, że "O, ja nie chcę być w żadnych takich projektach, które są, wiesz, w późniejszym etapie",
+ czy to jest do końca dobre i czy to jest na pewno gdzieś tam rozwojowe, czy jesteśmy się w stanie nauczyć?
+ Bo z tego, co mówisz i z naszych doświadczeń wynika, że tak naprawdę bardzo dużo rzeczy pojawia się w późniejszym etapie projektu.
+ No i teraz, jak jesteśmy osobami, które gdzieś tam nie lubią być w projekcie dłużej niż pół roku, bo są tacy ludzie, prawda, to nie zaznają pewnych aspektów, które są bardzo wartościowe.
+ Znaczy, to jest prawda, bo, ale można też z tym dyskutować, przykładowo, no jak będę za każdym razem co pół roku startować nowy projekt, nie?
+ No to będę mógł przetestować nowe architektury, nie? I to jest fair, będziesz mógł zrobić apkę w nowej architekturze, będziesz mógł tą architekturę przetestować,
+ ale nigdy nie będziesz wiedzieć, czy ona naprawdę działa.
+ Dokładnie.
+ Bo nie przeżyjesz tego momentu, kiedy naprawdę będzie ona testowana, nie?
+ Ty tylko będziesz mógł założyć, że OK, na tych pierwszych 6 miesiącach dobrze mi się w tym developowało, nie?
+ To może złotym środkiem jest coś takiego, że OK, bo to już nie mówię teraz o samej technologii nawet, ale jeżeli nie lubisz być w projekcie dłużej niż pół roku, niż rok,
+ to może warto na to patrzeć tak, że OK, raz Greenfield, a raz już jakiś zastany kod, żeby być w innych etapach projektu, żeby mieć całą perspektywę i obraz, wiesz, z tego co się dzieje w każdym momencie, nie?
+ A nie tylko na początku.
+ Ja generalnie patrzyłbym na dwa aspekty, w sumie trzy, sorry.
+ Jedno to jest właśnie tak, żeby co jakiś czas nie zaczynać każdego projektu od zela, nie?
+ Że wiem, to może być totalnie przeciwne temu, co wszyscy tak mówimy, że Greenfieldy są fajne i tak Greenfieldy są fajne, natomiast nie nauczą pewnych rzeczy, nie?
+ Bo chyba, że zostaniemy w tym Greenfieldie naprawdę długo. Jeżeli ktoś zostanie długo, to jasne, spoko, nie ma problemu.
+ Tylko musicie się z tym liczyć, że musicie zostać odpowiednio długo, żeby to miało sens, nie?
+ Greenfieldy to jest, wiesz, taka podświadoma ucieczka od odpowiedzialności, wiesz, co chodzi. Ja będę na pół roku, do roku, tam się jeszcze nic nie wydarzy, a potem niech się nie martwią, nie?
+ Wiesz, może tak być, może tak być. Czasami mam wrażenie, że tak jest, nie?
+ Ale właśnie takie, to co powiedziałaś, takie rotowanie Greenfieldem i zastanych projektów to jak najbardziej jest ok, nie?
+ Natomiast ja bym jeszcze dodał jeszcze jedną rzecz do tej układanki, rotować też wielkość projektów.
+ Chodzi o to, żeby Raz to było coś bardziej start-upowego, bo start-upy mają kompletnie inne procesy, bardziej elastyczne, bardziej...
+ Tam jest więcej pivotów.
+ Tak, i prawda jest taka, start-upy są chaotyczne z założenia, nie?
+ I teraz warto to przeżyć, żeby wiedzieć, jak się operuje właśnie w takiej start-upowej atmosferze, bo to, co słyszymy, że start-upy są fajne i tak dalej, tak jest.
+ O ile wiesz, z czym to się wiąże i wiesz, jak to będzie wyglądać, nie?
+ Bo to zazwyczaj będzie nas uczyć też jakichś takich spojrzenia, większego zaangażowania w biznes, spojrzenia całościowego, angażowania się w warstwy, które totalnie nie są tak naprawdę naszą odpowiedzialnością według stanowiska, gdybyśmy na to patrzyli, nie?
+ Bo tak to zazwyczaj będzie funkcjonować, nie?
+ No i tutaj też trzeba mieć trochę pokory takiej, że na przykład ktoś może wyrzucić do kosza trzy miesiące twojej pracy, nie?
+ Dokładnie, nie? To się może zdać z dnia na dzień po prostu, że hej, jednak robimy piwo po trzech miesiącach i jest takie, o kurczę, znowu, nie?
+ Z drugiej strony fajnie iść chociaż raz do projektu, który jest bardzo rozwinięty, który ma bardzo dużo zespołów, nie?
+ Gdzie my jesteśmy, taka jest prawda, małym trybikiem w całym tym systemie, żeby zobaczyć jak wygląda współpraca w projektach, gdzie to nie my budujemy całość,
+ tylko tak naprawdę jesteśmy elementem całości i na przykład to jest, nie wiem, 20 mikroserwisów, z czego my odpowiadamy za dwa, które robią przycisk koszyka, na przykład, nie?
+ Znaczy ja lubię też takie właśnie duże projekty, gdzie jest taki ekosystem cały, gdzie masz więcej małych projektów i tak dalej podzielonych i tam nigdy nie ma nudy.
+ Tam nie ma nudy, ale tam też wchodzi coś takiego bardzo często, właśnie w tych dużych projektach, że zespół jest odpowiedzialny w całości za to, co stworzył, za zarządzanie tym administrację.
+ To są jedyne projekty, gdzie prawdopodobnie zobaczymy naprawdę coś takiego jak SLA, możliwe, że jakieś aspekty supportowe, to coś, czego większość z nas nie lubi, ale mimo wszystko dobrze wiedzieć,
+ jak to działa, być chociaż raz w projekcie, gdzie zrozumiemy po prostu na jakiej zasadzie to funkcjonuje, nie?
+ Znaczy ja osobiście ja lubię takie duże projekty, nie? Ja jestem bardziej fanem właśnie takiej, bo to się może wydawać, że długie projekty wieloletnie, że one są żmudne i nudne, ale to jest totalnie moim zdaniem przeciwisto.
+ Tak, natomiast wśród ludzi widać taką, takie parcie, żeby jednak tych projektów mieć dużo. Nie wiem, czy to zauważyłeś, ja tak widzę po prostu po, czy to po CV, czy po rozmowach, nie?
+ Że u nas w dewelopmencie raczej jest takie podejście, że chcę mieć dużo rzeczy, chcę przejść przez dużo projektów, nie?
+ A to niekoniecznie zawsze jest miarodajne, nie? Bo bycie w pięciu projektach po trzy miesiące wcale nie musi być lepszy niż być w jednym projektu.
+ No właśnie z punktu widzenia nas jako osób rekrutujących, nie? To ja o wiele bardziej sobie cenię właśnie taki pełny cykl życia projektu, że ktoś naprawdę był...
+ Dużo razy musiał być gdzieś tam, wiesz, uderzony przez ten projekt, nie?
+ Tak, tak, że przeżył więcej niż tylko ten pierwszy etap, nie? Bo ten pierwszy etap to jest fajne. Jakbym tak, wiecie, jakbym miał to klasyfikować, to bym powiedział, że dopóki ktoś chce być tam juniorem, poziomem, na poziomie takim regular, mid, coś w tym stylu, to spoko, to jest ok, mieć same takie małe projekty.
+ Ale dla mnie senior i powyżej to to już są osoby, które przeżyły chociaż jeden raz go live, czyli zrobiły, były w projekcie i były częścią tego zespołu, który wprowadził projekt na produkcję, ale nie tak, że po którymś razie, tylko że pierwszy raz wszedł z tym projektem na produkcję, nie?
+ Zgadzam się. Tutaj jest jeszcze jeden fajny, fajna rzecz, którą ja uważam, że jest bardzo rozwojowa. Właśnie to, o czym wcześniej mówiliśmy, ta zmiana technologii, nie? Bo na przykład, nie wiem, zaczynaliśmy projekt 4-5 lat temu i było wow, super, nowa technologia.
+ Ale lata lecą, więc trzeba by tę technologię może odświeżyć, zmienić i tak dalej. My też mamy gdzieś tam takie przypadki, że mamy takie długie projekty, ale to jest wiesz, to wtedy rozmawiamy z klientem i robimy ten refactor, dodajemy sobie już tam tape scripta, podnosimy wersję Reacta.
+ Dokładnie, to są fajne, to są ciekawe doświadczenia, bo to wiesz, to akurat mówisz, dodajemy sobie tape scripta, podnosimy wersję Reacta, super. To moim zdaniem, to jest jeszcze easy. Teraz wchodzimy w aspekt, kiedy dosłownie zmieniamy technologię. Przechodzimy z Node'a na Python'a, z PHP'a na Node'a, nie?
+ I nagle na Angular'a, na Vue, na cokolwiek, na Svelte. Teraz Svelte było w sekcji ostatnio. I wiesz, nagle w którymś momencie musisz utrzymywać dwie wersje tego systemu, bo raczej nie robisz tak, że ok, stopujemy development tej obecnej, da się tak robić, żeby nie było.
+ Ale klienci raczej tego nie chcą.
+ I jakimś cudem trzeba utrzymywać dwie wersje, połączyć to, to jest kompletnie inny poziom problemu, tak naprawdę, niż ok, zbudujmy sobie, to jest taki, ok, budujemy Greenfield, ale ten Greenfield jednocześnie musi od razu współdziałać z tym istniejącym kodem, nie? I teraz jak to spiąć, nie?
+ Tam się pojawiają dopiero problemy.
+ Dokładnie.
+ No i, ale ja uważam, że to jest bardzo, bardzo fajna rzecz. Mamy, mamy kilka takich projektów, gdzie właśnie tutaj tu zmieniamy starego Reacta na nowego, gdzieś ze starego Vue przechodzimy na Reacta i tak dalej.
+ I to są bardzo fajne rzeczy i powiem Ci, ludzie dają feedback, że jest to fajne i rozwojowe i dużo się przy tym uczą, nie?
+ Bo to jest coś, mnie bardzo, często tak naprawdę trafia do mnie ten, ten, ten taki feedback, że ja już, wiesz, na back-endzie, nie, że chciałbym zmienić pracę, bo cały czas robię te API, te crudy, resty i tak dalej, nie?
+ Okej, nie? To jest fair. Natomiast pytanie, czy to nie jest powiadomione z tym, że po prostu właśnie przez to, że cały czas zaczynasz od nowa projekty, to że robisz cały czas to samo, nie?
+ Bo nigdy nie doszedłeś do momentu, kiedy trzeba właśnie zrobić ten switch technologiczny, nie?
+ Także nie bójcie się o długich projektach.
+ To jest, to jest dokładnie to samo, co wiesz, taki przykład, jak wchodziła chmura, to mało kto przeszedł w chmurę. W którymś momencie dużo projektów, które teraz jest na jakichś właśnie EC2 i tak dalej, trzeba było przenieść właśnie na przykład na serverlessy, nie?
+ I to, to nagle pojawia się ten aspekt, okej, transformujemy się na AWS, na Lambdy, na Step Functions i tak dalej, i tak dalej. Teraz dużo osób prawdopodobnie w międzyczasie z tych projektów powychodziła.
+ I to znaczy, że nowe osoby, które przeszły nagle dostają tak naprawdę prezent na dzień dobry, bo wiecie co, my mamy, rekrutowaliśmy was na taką technologię, ale ją zmieniamy, nie?
+ No właśnie, ale to czy to ciśnienie takie, no o, chcę nowy projekt, chcę nowy projekt, chcę nowy projekt, czy to właśnie nie powoduje tej gdzieś tam chęci, zmiany pracy u ludzi?
+ Prawdopodobnie tak, no prawdopodobnie tak, nie?
+ Też mi się wydaje, że to jest, po prostu trzeba trochę, trochę ten mindset sobie przestawić i spróbować jednak pobyć albo dłużej w projekcie, albo właśnie rotować te projekty na zasadzie nie tylko Greenfieldy, ale też projekty takie, wiesz, istniejące.
+ Chociaż wiesz, u nas się też dużo pojawia Greenfieldów i często mnie śmieszy taka, taka, taka rzecz, że no właśnie ja bym chciał być do Greenfieldu, albo Greenfield to będzie nagroda, albo coś tam, albo coś tam, nie?
+ No, znaczy jest takie, jest takie myślenie, natomiast tak jak mówię, Greenfield wcale nie musi być nagrodą, bo Greenfield to też może być po prostu postawienie dwóch, trzech endpointów i prostego frontu z formularzami, który będzie na tej samej technologii, którą używajesz do tej pory, czyli się totalnie nic nie zmieni z punktu widzenia.
+ Tak, więc się nic nie nauczysz, a do tego jeszcze może być duże ciśnienie, bo ktoś chce szybko wyjść na plakcie.
+ Tak, a do tego właśnie jeszcze dojdzie to, więc no to trzeba uważać. Z drugiej strony tak, żebyśmy nie bronili tych projektów, które długo trwają, nie?
+ Trzeba odróżnić trochę projekt właśnie trwający, który się rozwija i tak dalej od projektu, który jest w trybie maintenance.
+ O, tak, tak, bo o tym chyba nie wspomnieliśmy.
+ To są dwie różne rzeczy. Jeżeli jesteśmy w trybie maintenance, to to jest po prostu utrzymaniówka i to kompletnie nie o to chodzi. Chodzi o projekty, które trwają długo, są ciągle rozwijane,
+ które przez to, że są rozwijane, muszą być na bieżąco technologicznie, a nie projekty, gdzie ok, wchodzimy, zmieniamy cały jakiś czas templateki, pilnujemy, żeby biblioteki były najnowsze, ale nie wchodzimy w nowe wersje.
+ No chyba, że pojawi się taka konieczność, że już wyżej, że trzeba wejść wyżej, to wtedy jest jakieś tam planowanie i tak dalej, nie? Nie o takich projektach mówimy.
+ Mówimy o projektach, które są ciągle w fazie rozwoju, nie? Czyli ciągle dodało chodzą nowe feature i tak dalej, tak dalej.
+ I takie projekty ja polecam. Naprawdę mówię, dla mnie, jeżeli ja bym miał się teraz cofnąć do samego początku, wiesz, mojej kariery, to powiedziałbym sobie, że znajdź projekt, który możesz właśnie zacząć
+ i musisz przejść pełny cykl z nim, nie? Od A do Z, łącznie z deploymentem, z jakimś tam aspektem rozwoju, utrzymania, nie? I dopiero wtedy tam po jakimś czasie z niego wyjść, nie?
+ I wyjść z niego przez to, że cały, jak poznasz cały life cycle, to potem wchodząc w następny projekt, już dokładnie wiesz, co się wydarzy, nie?
+ Tak, wiesz, w którym jesteś w momencie, nawet jak nie wejdziesz właśnie do Greenfielda, tylko wtedy wiesz, jesteśmy przed produkcją, po produkcji, już wiesz, co się dzieje w tym projekcie.
+ Wiesz, czego się możesz spodziewać, jakich problemów i tak dalej.
+ I na przykład wiesz, że jak ktoś ci mówi, no i będziemy mieli za dwa miesiące go live, to już wiesz, że trzeba skłaszać urlop.
+ Właśnie to samo chciałem powiedzieć.
+ Oczywiście tak nie robimy.
+ Nie, nie robimy. Wierzcie, ale cztery.
+ Nie, żartujemy. Ale napiszcie nam w komentarzach, jakie są wasze najdłuższe projekty, w jakich byliście, albo co wy uważacie za za długi projekt.
+ Bardzo chętnie posłuchamy właśnie o tym, ile byliście najdłużej w projekcie.
+ To będzie ciekawa statystyka, w którymś momencie, którą moglibyśmy właśnie jak gdzieś upublicić, czy to na naszym Facebooku, czy na Discordzie, żeby zebrać, ile osób było w projekcie powyżej roku, albo powyżej dwóch na przykład.
+ Jak odpowiedz 10 osób, to będziemy mieć fajne statystyki, że napiszemy na przykład, że 8 osób było, to napiszemy 80% naszych słuchaczy.
+ Dokładnie. Oczywiście napiszemy procentowo.
+ 80% ankietowanych.
+ Dokładnie tak to działa.
+ W projekcie dłużej niż rok.
+ Dokładnie tak to działa. Dobra, myślę, że na tym możemy zakończyć.
+ Chyba tak.
+ Wielkie dzięki, że byliście z nami podczas kolejnego odcinka.
+ Standardowo przypominamy, można wysyłać komentarze, opinie, propozycje tematów. Łapki w górę, subskrypcje, wszystko, co tam się robi. Podcast@tsh.io, ale również można wejść na naszego Discorda, tsh.io/programowanko.
+ Tam jesteśmy na bieżąco, więc tak naprawdę można po prostu napisać na odpowiednim kanale.
+ Nazywa się Taby vs. Pazje, tak mi się wydaje, że właśnie swoje pytanie, opinie i tak dalej.
+ Ewentualnie do nas prywatnie też tam jesteśmy, z imienia i nazwiska, łatwo jest znaleźć.
+ Jeszcze raz wielkie dzięki i do usłyszenia.
+ Cześć.
+ [MUZYKA]

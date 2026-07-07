@@ -1,0 +1,648 @@
+ W tym odcinku odpowiemy na odwieczne pytanie.
+ Piszemy od zera, czy wykorzystujemy jakiegoś gotowca?
+ Na początku opowiemy o tym, co stoi za decyzją wykorzystania gotowej biblioteki
+ oraz jakie mogą być powody, że jednak będziemy pisali coś szyttego na miarę.
+ Następnie opowiemy o tzw. czerwonych flagach, które mogą stać za wykorzystaniem gotowego rozwiązania.
+ Flagach, które mogą ostatecznie sprawić, że będzie nam ciężko pracować z taką, a nie inną biblioteką,
+ by na samym końcu przejść przez kilka historii z naszego życia, kiedy wykorzystanie gotowca okazało się zbawienne
+ oraz takich, kiedy wykorzystanie gotowego rozwiązania było tak naprawdę zgubą dla naszych projektów.
+ Zapraszam.
+ Witam wszystkich w kolejnym odcinku Taby vs. Facje. Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie budujemy fajne aplikacje,
+ no a po godzinach dzielimy się całą wiedzą, którą zdobywaliśmy właśnie podczas tych projektów w tym odcinku, w tym podcastie.
+ Andrzej, każdy projekt ma taki piękny moment, kiedy musisz podjąć bardzo ważną decyzję
+ i to nie jest decyzja związana z tym, czy bunkry są fajne czy nie są fajne.
+ To jest decyzja o tym, czy robimy coś od zera, czy robimy coś custom, kontra, czy wykorzystujemy pewnego gotowca.
+ Każdy projekt przechodzi przez to.
+ Jestem pewien, że musiałeś coś takiego mieć na froncie.
+ Oczywiście.
+ No tam, jak i biblioteczki i tak dalej.
+ Jednym z takich tematów może być chociażby co, autoryzacja, logowanie, natomiast tych tematów jest o wiele więcej.
+ I dzisiaj specjalnie, żeby móc tak naprawdę wejść tutaj jeszcze głębiej w tę decyzyjność, w powody,
+ które, dlaczego tak naprawdę robimy w taki, a nie inny sposób, zaprosiliśmy sobie gościa.
+ Jest z nami Grzegorz Zalewski, staff inżynier z RedoKli.
+ Grzesiek, miło nam cię tutaj powitać.
+ Cześć, witam serdecznie, bardzo się cieszę, że tu jestem.
+ Mam nadzieję, że będziesz tak samo szczęśliwy po nagraniu.
+ Mam nadzieję.
+ Tu zrobimy ankietę standardowo, tutaj NPS zbadamy, zadowolenie.
+ Czy jesteś gotowy, żeby nas polecać?
+ Nie, ale siedzi uśmiechnięty na pewno będzie dobrze.
+ Jeszcze.
+ I teraz powinna być taka muzyczka, taki, wiesz, milionerzy.
+ Pytanie numer jeden.
+ Za 100 złotych.
+ Nie, Grzegorz, tak na początek, troszkę o sobie, troszkę o RedoKli, bo myślę, że ta nazwa może być znana wielu osobom,
+ w szczególności tym, którzy są u nas w branży, czyli w branży IT, ale mimo wszystko myślę, że warto przedstawić.
+ No okej, nazywam się Grzegorz Zalewski, jak już Adam powiedział, jestem staf inżynierem w RedoKli.
+ No, ale tak naprawdę ja identyfikuję się jako full stack developer.
+ Tak, słyszeliśmy tutaj.
+ Już wiem, że bardziej backend, bo CSS i to, co tam trzeba umyć.
+ Andrzej już zrobił test, już wszyscy o tym wiedzą.
+ No niestety nie udało mi się przejść testu na front-endowca, więc został mi tylko backend.
+ No, czyli jesteś prawie full stack.
+ No okej, ja może tak opowiem trochę o sobie, bo moja przykoda z programowaniem zaczęła się w okolicach 2003 roku.
+ Wtedy akurat byłem uczniem technikum i takim moim pierwszym programem był program do sterownika PLC Scimatic Step 7
+ i on służył do sterowania silnikiem, takie ruchy prawo w lewo.
+ No tylko jak mamy silnik, no to wiadomo jest, że nie możemy z tego obrotu w lewo szybko przełączyć w prawo,
+ no bo ten stojan się tam zepsuje, tak, spalą się uzwojenia.
+ Dlatego właśnie wykorzystaliśmy sterownik, żeby tam zaadresować tam jeden bit pamięci
+ i on zawsze pamiętał, kiedy ten silnik jest w ruchu, tak, jeśli on nie jest w ruchu,
+ no to my nie pozwalamy przełączyć na następne obroty.
+ No i tak się właśnie zastanawiałem, kurcze, jakie to jest piękne, nie?
+ Ja nie potrzebuję żadnej płytki tutaj sobie wypalać, robić ścieżek, coś tam sobie dobierać,
+ tylko piszę sobie program, a jak się pomylę, no to najwyżej napiszę go jeszcze raz, tak?
+ Przetestuję na sucho, nie?
+ A jak się pomylę, chyba że budujemy system do ten prowadzenia autonomicznego pojazdu,
+ jak się pomylę, to może być trochę grubiej, ale spoko.
+ No ale wiesz, wtedy już jest tylko decyzja, nie? Czy uderzam w Pieszego czy w inny samochód?
+ Czy w Pieszego.
+ W końcu się pomyliłeś.
+ Dobrze, że to nie jest temat, o którym dzisiaj musimy rozmawiać.
+ No i tak się jakoś zapaliłem do programowania.
+ No niestety działalność komercyjną zacząłem stosunkowo późno, bo w okolicach 2010 roku
+ i to było właśnie takie podejście, no ja zawsze myślałem, nie, no takie programowanie biznesowe,
+ no to to jest trudne, nie, bo to, co ja robię, jakieś tam sobie programy, jakieś optymalizacje,
+ no to tak dla siebie, ale jak już biznes faktycznie wchodzi, nie, no to strasznie trudne rzeczy, nie,
+ a tak naprawdę nie jest. No i zrobiłem też jedną głupią rzecz, o której już wam wspominałem,
+ no stwierdziłem, że chcę być freelancerem, nie, czyli te wszystkie złe nawyki od razu się utrwaliły.
+ Myślę, że wiesz, każdy z nas kiedyś zaczynał, ja też pamiętam, że pierwsze co robiłem,
+ to tutaj freelancing, jeszcze była taka stronka freelancer.com.
+ A, pewnie dalej jest, pewnie dalej. Nie, nie, nie, wykupiono ich, ale wtedy pamiętam,
+ to była pierwsza kasa, którą zarobiłem, byłem tak z siebie dumny.
+ I da się, da się. Da się, da się. Tylko trzeba tą odrobinę zaparcia, tak? Tak.
+ Więc ja może jeszcze trochę opowiem, czym jest Ridocli, bo to jest bardzo, bardzo ciekawa firma i innowacyjna.
+ Jedną z takich innowacyjności, jaką mamy, to to, że nie mamy scrama.
+ I tutaj wszystko się burzy. Jak to nie macie scrama? Nie, to nie nagrywamy tego odcinka.
+ Jak bez scrama? To się nie da przecież. Nie, nasze załoga stosuje metodologię ShapeUp.
+ Troszkę ją podrasowaliśmy tam do swoich wymagań, ale zasadniczo chodzi o to,
+ że nie mamy jakichś takich user story, tylko my mamy jakąś taką ideę, że trzeba coś zrobić.
+ Ta idea się shapeuje w takie pitche, jak już wtedy wiemy dokładnie, co chcemy.
+ I kiedy zdecydujemy się, że tak, wchodzimy, to robimy, dzielimy sobie taki pitch na scope'y
+ i każdy team jest odpowiedzialny za stworzenie jakiegoś scope'a.
+ Co jest jeszcze ciekawe, zamiast estymacji tych scope'ów w czasie, na przykład,
+ że zajmie nam to dwa tygodnie, my estimujemy, ile rzeczy, ile takich scope'ów weźmiemy do cyklu.
+ Czyli uda nam się zrobić cztery scope'y w cyklu, który u nas jest tam sześć tygodni.
+ I przez to ta estimacja jest o wiele prostsza i tak naprawdę teamy nie tracą tego czasu
+ na takie estimowanie per godzina, czy tak, per punkty.
+ Bo wiadomo, to jest jakaś tam abstrakcyjna liczba, która nie zawsze działa.
+ Ktoś tam próbuje punkty przetłumaczyć na godzinę.
+ To myślę, że to jest standard. Mieliśmy okazję rozmawiać. Pamiętam na ten temat Andrzej.
+ Tak, rozmawialiśmy. Ale dobra, no bo to jest jedna część waszej firmy,
+ czyli to zarządzanie tak naprawdę waszą pracą, a co tak naprawdę budujecie?
+ Tak, to jest bardzo ciekawa historia i myślę, żeby opisać ją dokładnie,
+ musimy się troszeczkę cofnąć w czasie, do 2014 roku wtedy powstało Rebili.
+ Rebili to jest taki software do obsługi i płatności dla różnych firm.
+ I Adam Altman szukał jakiegoś takiego rozwiązania,
+ żeby te endpointy, które Rebili posiada, można było wyświetlić w jakiejś fajnej dokumentacji.
+ My mieliśmy wtedy, znaczy my, wtedy dokumentacja była w formacie Open API.
+ Wtedy to się nazywało Swagger, o ile się nie mylę.
+ Wtedy był jeszcze Swagger.
+ No i Adam szukał jakiegoś gotowego rozwiązania, tak, czyli dokładnie ten nasz temat,
+ no ale nic nie znalazł. No prawie, bo złapał kontakt z Romanem,
+ który stwierdził, że dobra, ja napiszę dla was Redoka,
+ czyli to będzie takie dokumentacja dla Rebili.
+ No i trwało to mniej więcej dwa lata. W 2016 roku Redok, taka pierwsza wersja,
+ została wypuszczona. No i to zagrało. Zagrało, to był open source.
+ Ludzie zaczęli tego używać, bo mamy dokumentację i w bardzo fajny sposób sobie wyświetlane ją
+ i każdy może zobaczyć, który endpoint, czego wymaga, żeby działał.
+ Ludzie zaczęli to używać, tak jak powiedziałem, obecnie ona chyba około 20 tysięcy gwiazdek
+ na GitHubie i po jakimś czasie do Romana zaczęły napływać takie requesty o dodanie
+ nowych funkcjonalności, tak, no bo fajnie by było, żeby można było tam, nie wiem,
+ umieścić jakiś własny komponent, nie. No i no wiadomo, nie, będziesz rozwijał
+ otwartego oprogramowania w nieskończoność, no bo po prostu zabraknie ci do tego resursów, tak.
+ No jednak programowanie to nie są tanie rzeczy, nie, tak możemy powiedzieć.
+ Dlatego w 2018 roku powstało Redokly, czyli to był taki SAS dla Redoka na sterydach,
+ tak, czyli mieliśmy tam dodatkowe feature'y, jakieś możliwość wypróbowania endpoints,
+ zabawy z kluczami i te sprawy. Redoky obecnie skupia się właśnie na popularyzacji
+ takiego wykorzystania API, zarówno dla osób, które tworzą te API, jak i dla osób,
+ które chcą z niego korzystać, tak, bo mamy już tą dokumentację, no fajnie by było,
+ żeby ktoś mógł sobie ją czytać, nie na tym poziomie w tam jakimś YAML-u czy plikach.
+ Nie no, co masz do YAML-a? Super format. Super format, tak, tak.
+ Każdy zna YAML-a. Dokładnie. Oprócz ludzi nietychnicznych, którzy chcą sobie np.
+ sprawdzić pogodę przez jakieś API, nie. To mają problem.
+ Czekaj, czekaj, czekaj. Chciałeś mi powiedzieć, że nietychniczni ludzie sprawdzają pogodę
+ przez API, a nie w telewizorze albo...? No tak, a co jak te API w telewizorze przestanie
+ działać, bo ktoś zmienił sobie kontrakty, tak? To wraca do punktu startu, bo mają problem.
+ No i właśnie, i my jesteśmy po to, żeby te problemy jak najbardziej zminimalizować,
+ tak, żeby je przeskoczyć. Do tego mamy obecnie trzy produkty i na chwilę, kiedy ten podcast
+ będzie wydany prawdopodobnie będziemy mieli dwa w takiej zamkniętej becie. Ja za dużo nie
+ mogę powiedzieć, ale no będzie...
+ Będzie się działo. Będzie się działo, będzie proste zarządzanie dokumentacją, będzie
+ kooperacja, czyli coś, co tam uprości trochę per program. W najgorszym wypadku
+ będziemy musieli dopisać do tych, do opisu, co się zmieniło od momentu, kiedy wydaliśmy
+ odcinek. To wiesz, my działamy jak prawdziwy software development, to znaczy, że
+ estimacje, które podajemy, to jest jedno. Czas, kiedy ten odcinek jest opublikowany,
+ to drugie. Tu ten bufor musi być zawsze. Nie, na spokojnie.
+ Będziemy aktualizować. No ale właśnie, powiedziałaś, tutaj już zaczęłaś taki ciekawy temat,
+ że na początku użyliście czegoś gotowego, a ostatecznie tak naprawdę skończyliśmy
+ z czymś bardzo custom, z czymś tak naprawdę zbudowanym pod konkretne...
+ Podzyra, dokładnie.
+ No dokładnie, nie? I teraz, co się kryje? Jakie są takie wiesz, główne, powiedziałbym,
+ punkty, decyzje, powody, dla których twoim zdaniem, albo w tym naszym zdaniem tutaj
+ chłopaki wchodzimy w ogóle w ten myśl, że zamiast użyć czegoś gotowego, bo jest takie
+ powiedzenie, nie? Nie wymyślaj koła na nowo, nie? A jednak je wymyślamy.
+ Tak, bo czasami jest kwadratowe, nie?
+ No właśnie.
+ No to ma dużo aspektów, nie? Pierwsza sprawa, no to można wziąć pod uwagę, można myśleć,
+ że takie proste rozwiązania zróbmy sobie sami, a coś skomplikowanego, co już tam
+ długo działa na rynku, użyjmy gotowe, tak? Ale może ja tu przyznaczę taki przykład.
+ Miałem kiedyś przyjemność pracować z Kelly Simpsonem. On może w niektórych źródłach
+ jest znany jako Getify, napisał książki, serię książek "You Don't Know JS".
+ Widzisz, teraz kojarzę.
+ Teraz kojarzymy, tak. I wcześniej?
+ Nie pracowaliśmy może bezpośrednio ze sobą w jednym projekcie, ale udało mi się
+ uczestniczyć w jego warsztatach. To były takie warsztaty po 5 spotkań, po 2 godziny,
+ oczywiście online i w ciągu tych warsztatów stworzyliśmy taki prosty, można powiedzieć,
+ modern front-end framework, czyli mieliśmy jakieś funkcje, komponenty funkcyjne,
+ one miały jakiś stan i renderowały się do HTML-a. Jeżeli ten stan się zmienił,
+ no to zmienił się tylko ten komponent, którego stan się zmienił. No i normalnie można
+ pomyśleć, no kurczę, to jest nowy reakt, ciężko to zrobić w jakikolwiek...
+ Jeżeli potrzebowaliście na to 5 tygodni po 2 godziny, czyli 10 godzin, to już...
+ I to jest cały warsztat.
+ Ja już rozumiem, dlaczego na front-endie codziennie jest nowy framework.
+ To wiele tłumaczy.
+ Tak, ale...
+ Andrzej, tu już widzę, o Boże, znowu zaczyna.
+ No dokładnie, może się wydawać, że przepisać taki framework to jest absurd,
+ jak rozłożysz go sobie na części pierwsze, uprościsz jakieś border-cases,
+ no to uda się to zrobić na MVP w te 10 godzin. Pytanie tylko czemu? Dlaczego?
+ Czy to się opłaca? Kto za to zapłaci?
+ Właśnie.
+ Z jednej strony pytanie właśnie to, z drugiej strony wiesz, to co mówisz ma dużo sensu,
+ bo wiesz, jeżeli to właśnie rozbijesz na mniejsze części, to jest taki przykład,
+ nie wiem, żeby zbudować takiego test-runnera jak Jest, który ma milion funkcjonalności,
+ no to pewnie potrzebujesz kupy czasu, ale żeby zbudować po prostu test-runnera,
+ który odpali ci testy, tak, wiesz, zwróci jakieś wyniki, to pewnie potrzebujesz go o wiele,
+ wiele mniej, nie?
+ No, a to nie jest trochę właśnie tak, że te mniejsze rzeczy, które chcemy,
+ okej, piszmy sobie customowo, a te większe używajmy gotowych,
+ tylko teraz pytanie, czy te nasze customowe rzeczy, czyli napisanie tego framework'a,
+ na początku jest okej, ale za dwa miesiące, za trzy miesiące będzie nam blokowało kolejne
+ funkcjonalności, kolejne funkcjonalności, kolejne funkcjonalności i oprócz tego,
+ że musimy pisać te nasze feature'y w tej naszej aplikacji, to jeszcze musimy obok
+ rozwijać framework, który też musimy sobie jakoś tam utrzymywać, nie?
+ Dokładnie. No, ja tutaj też mam taki swój przykład z historii.
+ Kilka lat temu mieliśmy taki zespół, który chciał być właśnie taki bardzo,
+ bardzo agile i chcieliśmy, taki continuous deployment wszedł mocno, tak? Każdy tam nasz
+ komit, który wszedł na główną gałąź, tutaj poprawność polityczna,
+ lądował od razu na produkcji, nie? No, ale też chcieliśmy mieć małe te komity, tak?
+ Żeby nie było tak, że ktoś będzie po prostu aprowował, bo PRK jest duża, nie?
+ No to aprof, aprof, senior developer tak robi, bo to się tam nie opłaca przeglądać, nie?
+ Ale dlatego wpadł pomysł, zróbmy sobie feature flagi, nie? No i takim najtańszym sposobem,
+ jaki na te feature flagi był, no to było zrobienie ciasteczek, tak?
+ Czyli jest specjalne ciasteczko, nawet mieliśmy specjalną stronę, głęboko ukrytą,
+ czyli ten URL był wygenerowany, gdzie możesz na sobie było wyklikać,
+ które ciasteczko ci się ładuje bezpośrednio do twojej przygądanki.
+ Podoba mi się to specjalny URL, głęboko ukryty.
+ - Dokładnie. Wszystko działało pięknie, jeżeli ten switch działał na infrastrukturze,
+ czyli mieliśmy tam jakieś fastly, nie? On sobie tam patrzył, o w headerze masz to ciastko,
+ nie? No to lecisz na ten mikroservis, który ma te już nowe feature, nie?
+ No ale te rozwiązania właśnie się przyjęło. Przyjęło się we wszystkich zespołach
+ i każdy zespół obowiązkowo tam przy tworzeniu swojego story zastanawiał się teraz tak,
+ czy wprowadzać feature switch. Czy ten feature switch może być zrobiony na tej infrastrukturze,
+ czy nie? No bo czasami to było po prostu jakiś nowy modal, nie? No to trochę bez sensu, nie?
+ Jak już tam jest if w kodzie, czy jakiś case w kodzie, no to trzeba zrobić clean-up dalej.
+ Czy te feature switche ze sobą nie kolidują, czyli nie wiem, mamy jakiś onboarding process
+ i my sobie tam zmieniamy coś w nim, a inny feature po prostu zastępuje ten onboarding process
+ jakimś interaktywnym tutorialem, nie? No to totalnie mamy konflikt wtedy.
+ Już nie mówiąc, że wysyłamy klientowi informację jak weź sobie zrób ciastko, nie?
+ Albo co gorsza adres do tej głęboko ukrytej strony.
+ Tu masz taką ukrytą stronkę, ale nikomu je nie podsyłaj.
+ On sobie wyklika wszystkie kombinacje, które mu się tam będą wydawać fajne, nie?
+ Nasz software w ogóle tego nie spełni, bo to są różne feature od różnych teamów, nie?
+ No i pół biedy my jesteśmy w stanie to w logach wyłapać te wszystkie erory, no bo mamy headery,
+ ale statystyki już wtedy leżą, bo agregacji nie było, jakie feature są włączone,
+ więc wiadomo, pomysł tymczasowo jest fajny, ale na dłuższą metę, jak już nie znamy tych wymagań,
+ no to może przysporzyć problem, lepiej jest wykorzystać coś gotowego.
+ Takie poznanie wymagań, pociągnięcie tej osoby decyzyjnej za język, tak żeby widzieć, nie wiem,
+ kierunek rozwoju aplikacji na pół roku co najmniej, jest bardzo spoko, no bo załóżmy,
+ że robimy sobie jakiś sklep z zabawkami, tak, i stwierdziliśmy, że zintegrujemy go z płatnościami,
+ jakimiś, które fajnie się integrują, są tanie, ale działają tylko w Stanach, nie?
+ No i klient tam mówi, słuchajcie, teraz wchodzimy do UK, no i co?
+ No i zagwarantowaliśmy sobie teraz tak, dodatkową robotę, pewnie w stresie, bo klient myśli,
+ że my tylko sobie musimy region na AWE się zmienić.
+ Zawsze, no przecież co to za problem teraz tutaj, wiesz, wprowadzić nową płatność, no bez przesady.
+ No trzeba tu dointegrować, przetestować.
+ Ale widzicie, macie to już gotowe, to dwa dni.
+ No my tak, nie?
+ Nie możecie zadzwonić do tego systemu płatności, żeby się otworzyli w UK-u też?
+ No możecie.
+ [śmiech]
+ Z PN-a na serwerze podepnijcie.
+ Czemu taki kijowy system płatności wybraliście?
+ No właśnie, bo nie zdaliśmy tych wymagań, tak, no nie wiedzieliśmy, że będzie w przyszłości
+ chrapka na inne regiony, tak?
+ Bo projekty trzeba robić, a nie zrobić. Adam, trzeba zarabiać pieniądze.
+ Wiesz, ja przestałem słuchać w momencie, kiedy było, że zagwarantowaliśmy sobie więcej roboty.
+ No dokładnie, dokładnie.
+ To był ten moment, kiedy stwierdziłem, OK.
+ Dlatego wybrali.
+ Jest sukces, jest sukces.
+ [śmiech]
+ Nie, ale to, właściwie wiesz, analiza wymagań, takie analiza potrzeb, to jest coś, to na przykład
+ ja się mocno z tym uosobawiam, nie?
+ Bo wiesz, mogliśmy, przykładowo wiesz, w TSH, mimo wszystko duże rzeczy budujemy custom.
+ Moglibyśmy wykorzystywać szereg różnych, wiecie, gotowych serwisów,
+ które, żeby było śmiesznie, jakbyśmy sobie policzyli realny koszt użytkowania,
+ to koszt developmentu customa jest o wiele wyższy niż to, co tak naprawdę byśmy płacili miesięcznie,
+ a jednak budowaliśmy te rzeczy od zera, nie?
+ Bo w którymś momencie zabraliśmy sobie wymagania i wyszło nam, że, hej,
+ nie wiem, na przykład mamy jakieś systemy do planowania projektów, nie?
+ Takich mamy, wiesz, osobowo, kto, do jakiego projektu i tak dalej.
+ Moglibyśmy, są do tego rzeczy gotowe.
+ Moglibyśmy takie coś kupić, ale okazuje się, że po pierwsze,
+ w którymś momencie byśmy mieli problem z osiągnięciem pewnych takich celów biznesowych, które mamy, nie?
+ A z drugiej strony mamy takie podejście, że rzeczy, które są dla nas istotne od strony takiego core biznesu,
+ to one powinniśmy mieć na nimi pełną kontrolę, nie?
+ I z tego powodu, na przykład, te systemy budujemy sami, ale już rzeczy, takie jak, nie wiem, wiesz, autoryzacja, logowanie,
+ które dla nas są totalnie nieistotne, tak szczerze powiedziawszy.
+ Dla nas najważniejsze, że osoby, które są w domenie TSH, mogą się zalogować tu i tu
+ i to są konkretne osoby, jeżeli mogą, to koniec, nie?
+ Tutaj dodałem jeszcze jedną rzecz, właśnie to, co powiedziałaś, bo customowe rozwiązania są super,
+ ale te gotowe rozwiązania, ja uważam, że one są super,
+ tak długo, jak nie narzucają tobie, w jaki sposób ty masz prowadzić biznes, nie?
+ Bo w momencie, jakbyśmy wzięli sobie gotową aplikację właśnie do planowania ludzi,
+ no to już musimy całą firmę przestawić na to, żeby nasz proces dobierania ludzi itd.
+ był zgodny z tą aplikacją, bo tak to tam działa.
+ I wiesz, faktycznie w pewnym momencie zdarzamy się ze ścianą itd.
+ Tu jest, wiesz, planowanie ludzi, ale takich rzeczy wpływających na biznes jest bardzo dużo, nie?
+ Ten przykład z autoryzacją, uwierzytelnianiem, nie?
+ Moim zdaniem to jest ciekawy case, bo bardzo często, jak zaczynamy projekty, to wszyscy mówią,
+ nie wiem, użyjmy jakiegoś Auth0, użyjmy jakiegoś Cognito.
+ Ci bardziej enterprise to powiedzą AD bądź key cloak, nie?
+ U nas to zadziałało, u wielu klientów to u nas zadziała,
+ ale mieliśmy wiele sytuacji, kiedy na którymś etapie mówiliśmy, na takim bardzo wczesnym etapie,
+ ej, że w MVP to to może przejdzie, ale potem zobaczysz, że to cię zaboli
+ i będziemy musieli tak naprawdę zrobić z tego pewien custom, nie?
+ I teraz albo klient jest świadomy tej decyzji, to jest taki koszt,
+ żeby na samym początku, nie wiem, mieć szybki release, szybko wdrożyć coś,
+ a potem i tak będziemy musieli to zmienić, albo to może być jakiś tam większy koszt,
+ bo nie wiem, będziemy musieli, będziemy mieli jakieś problemy z autoryzacją.
+ I wydaje mi się, że wiele firm z tym może mieć problemy.
+ Tak, dokładnie. U nas w Redockli też mieliśmy konieczność stworzenia takiego systemu
+ zarządzania tożsamością i logowanie. I dla nas to jest bardziej kluczowy,
+ kluczowa część biznesu, tak, bo my chcemy wiedzieć, jakich my mamy użytkowników.
+ My chcemy też móc połączyć tych użytkowników z ich kluczami, żeby mogli swobodnie korzystać
+ z tej dokumentacji, tak, więc wymagania były dosyć, dosyć spore, bo chcieli,
+ chcieliśmy, aby obsługiwać różne standardy, np. Out 2.0, OpenID Connect, Samla,
+ czy inne tam SSO, ale zarówno też być wystawcą OIDC, czyli ten OpenID Connect,
+ żeby ktoś mógł kliknąć, zaloguć przez Redockli na tej stronie dokumentacji, tak.
+ I zrobiliśmy eksperymenty. W Redockli robimy dużo eksperymentów,
+ również z AI i ten eksperyment pokazał, że tak możemy użyć takie gotowe rozwiązanie,
+ ale musimy go troszeczkę usprawnić, tak, nam nie pasowało tam flow logowania,
+ bo u nas było zupełnie inne, dlatego zrobiliśmy fasadę na zasadzie proxy,
+ która zanim użytkownik przy logowaniu dostał odpowiedź serwera, filtrowała rzeczy,
+ które chcemy i modyfikowała to w taki sposób, żeby to logowanie działało w naszym,
+ według naszego flow, nie, oczywiście wprowadziło to kilka bugów, które musieliśmy sfiksować,
+ no i później ten nieszczesny SAM, nie, to nasze rozwiązanie nie wspierało Samla,
+ więc teraz przyszła fasada z drugiej strony, nie, od strony providerów.
+ No i w suma sumarum, no, ciekawe, no ukryliśmy całą implementację, więc no to jest secure,
+ bo nikt nie wie, czego my pod spodem używamy i jak będzie chciał hackować, to się zdziwi.
+ No wiesz, trochę spachli z tej strony, trochę spachli z tamtej strony, tutaj, trochę przed.
+ Ale to działa, to działa i działa bardzo sprawnie, tylko pytanie, czy więcej potu i litrów kawy
+ byśmy zużyli tworząc te rozwiązanie od zera, czy właśnie hackując gotowe, tak?
+ Każde kółko da się zmienić w kwadrat, jeżeli się powyci na odpowiedni tam punkt, miejsca,
+ ale wiesz, ale to jest jeden z punktów, o których ja tam przemyślałem, nie,
+ że jeżeli musimy hackować implementację po to, żeby dostać to, co chcemy, nawet wiesz,
+ mamy gotowe rozwiązanie, które jest swego rodzaju takim trochę black boxem, nie,
+ że technicznie to powinno być plug and play, podpinamy i ono działa tak, jak ono zostało stworzone
+ i teraz jasne, większość z tych open source'owych narzędzi pozwala nam wejść w ich kod,
+ możemy tam praktycznie robić wszystko, co nam się podoba i możemy je zmienić.
+ - Dopóki nie zmienią wersji. - Tak, dopóki nie zmienią wersji.
+ To już jest drugie ryzyko tak naprawdę, że jeżeli bierzemy jakiegoś gotowca i zaczynamy go hackować pod siebie,
+ to jest dość problematyczne, jeżeli będzie tak naprawdę update i tak dalej.
+ Natomiast wiesz, dla mnie sam fakt, że wpadamy na to, ok, weźmiemy to i hackujemy,
+ to nie brzmi jak rozwiązanie takie long termowe, nie, to brzmi jak coś takiego, że zróbmy to na chwilę,
+ jako taki pod zobaczyć, że to działa i tak potem będziemy musieli na to sprzecić.
+ - Przecież provizorki działają najdłużej i najlepiej. - Tak, działa, nie ruszaj, nie?
+ - Tak, tak. - Zaświeki w kodzie i tam proszę nie wchodzisz.
+ - Tak, tutaj są smoki, tu jest taka grota, jeżeli chcesz tam wejść, to na własną odpowiedzialność,
+ po drodze masz 10 znaków, nie, czy na pewno chcesz to zrobić, na pewno chcesz tam wejść, na pewno.
+ Jak już tam wejdziesz, to... - Jeszcze możesz zawrócić, ostatnia szansa.
+ - No i właśnie takie hackowania tej implementacji, no to są czerwone flagi, które jednak, no,
+ warto rozważyć, nie, bo czy to nam się gdzieś nie odbije później w przyszłości.
+ - Tak, znaczy i takich rzeczy powiedziałbym, że jest więcej, nie, wiesz, tak na początku powiedzieliśmy, że o tych,
+ że te małe rzeczy to tak w sumie może fajnie używać jako gotowca, nie.
+ Chyba, że twoim klientem jest firma, która wymaga bardzo dokładnego przetrzepania licencji,
+ zgodności, wiesz, z jakimiś tam politykami bezpieczeństwa i nagle wtedy budzi się w takiej sytuacji,
+ wszyscy wiemy, jak cudnie działa Node Modules w JS i Node, gdzie to jest taka studnia bez dna,
+ nigdy nie wiesz, na co trafisz. - Czarna dziura, dokładnie. No tak, myślę, że przed właśnie przyjrzeniem,
+ tak jak już wspomniałeś, przed przyjrzeniem tych gotowych rozwiązań, warto zobaczyć,
+ czy ta licencja nie jest wirusowa, tak, no bo wtedy już ty nie możesz tego softu sprzedawać.
+ - Dokładnie. - Dodatkowo, czy ta licencja przypadkiem nie jest płatna?
+ Ja słyszałem taką historię, która jest legendą, że ktoś kiedyś zrobił grida, jakiś front-endowiec,
+ na płatnej licencji, a później pytał klienta, jak już był zaimplementowany, czy za to zapłaci.
+ - Nie wiem, czemu patrzcie na mnie. - Nie no, czekamy, czekajcie.
+ - Ja czekam na to, Andrzej, czy ty też znałeś tą historię? - Nie, nie znam takich front-endowców.
+ - Tak, jak patrzymy jeszcze na biblioteki, no to fajnie też zobaczyć, czy jest dokumentacja,
+ albo czy jest aktualna, czy mamy jakieś community.
+ - Dokładnie, wiesz, popularność. Ja wiem, że to nie jest idealna wartość,
+ ale głupie sprawdzenie ilości gwiazd na GitHubie. To może nie jest najlepszy wykładnik,
+ ale jeżeli coś ma zero, to prawdopodobnie nie jest używane.
+ - Ja jeszcze dodatkowo sprawdzam, kiedy były komity i co przypadkiem, czy to nie są jakieś komity
+ typu "A, updateujemy tylko ReadMe" i to już dalej nie jest wspierane.
+ - Dla mnie jeszcze jest jedna rzecz, ile osób tak naprawdę te komity tam wrzuca,
+ bo jeżeli to jest jeden gość, to już były sytuacje bibliotek, w których nagle ten gość znika i w sumie...
+ - Bo się zdenerwuje, tak? - I koniec, nie? W tym momencie pograne,
+ jesteśmy tak naprawdę zostawieni sami sobie, możemy zrobić forka jasna,
+ kiedy ktoś musi to przejąć. Takiej sytuacji jest wiele i to pokazuje po prostu,
+ że czasami... Kiedyś mnie to dziwiło, kiedyś jak słyszałem te historie,
+ że były banki, które kazały praktycznie każdą rzecz budować od zera,
+ każdą taką, wiesz, bibliotekę, nie wiem, budujesz własnego lodasza.
+ Kiedyś się dziwiłem, że tak jest, po czym jak po raz pierwszy spotkałem się
+ z tego typu projektem i zacząłem po prostu analizować za i przeciw, to sam powiedziałem,
+ OK, tego nie używamy, to można zrobić tam, nie wiem, trzema linijkami normalnej,
+ napisanego JS'a, robimy to sami, nie? - Dokładnie.
+ - Po co nam zależności, które zawsze jakieś ryzyko mogą nam sprowadzić?
+ - Dokładnie, wydawanie paczek to są zawsze jakieś ryzyko, a na przykład jakieś,
+ nie wiem, luki bezpieczeństwa, nie? Słynny Axios.
+ Tam była taka dosyć długa luka z Max Content Land, że on przechodził, mimo tego,
+ że nie powinno, nie? Czyli potencjalnie ktoś mógł cię sfludować i twoje CPU rosło, nie?
+ - Wiesz, teraz sobie spójrzmy na to, wiesz, Node Modules, nie?
+ Kto naprawdę sprawdza mega głęboko, jakie libki się wgrywają, nie?
+ - No, dlatego są specjalne softy. - Są.
+ - Jest... So now you know, czyli ten snik taki, popularny.
+ I on też pomagał w tym Axiosie, bo to była taka sytuacja, że oni chyba tego problemu
+ nie sfiksowali przez dwa lata, a oni zrobili jakiś taki patch, który tam był dodawany
+ w tym czeku. Inny Axios problem miał też z regexem, ale to jakoś chyba zero day fix poszedł,
+ więc to... Ale tak, warto patrzeć na takie rzeczy, no bo później jak się ma faktycznie jakąś
+ taką aplikację, która jest istotna pod... Żeby była app cały czas i ktoś zobaczy,
+ że ty używasz tego starego Axiosa, czy jakiejś starej innej biblioteki, no to w prosty sposób
+ może ci po prostu całą infrastrukturę zajechać.
+ - Ja pamiętam, był taki bardzo popularny soft, który słynął z tego, że jeżeli nie jest
+ updateowany, to w konkretnych wersjach ma luki. Praktycznie cały Internet bym powiedział,
+ że obecnie przez jakiś... Może nie obecnie, ale przez długi, długi czas na nim stał.
+ Jeżeli ktoś z was tutaj miał bloga, to jestem pewien, że już wiemy takie dwie literki WP.
+ To nie jest wirtualna Polska, nic z tych rzeczy, to jest WordPress.
+ - Ok, ok. Tak, plug-iny...
+ - WordPress miał dziury? Kiedy?
+ - Kiedy nie miał.
+ - Kiedy nie miał, właśnie. No ale tak, mówimy teraz o dziurach, ale to nie zawsze jest
+ też problem, że chodzi o luki bezpieczeństwa. Czasami może być niezgodność ze standardami.
+ Czyli mamy jakąś bibliotekę, nie wiem, załóżmy, że ona czyta bazę, ale nie zwraca errorów.
+ Zwraca po prostu, że jest unknown error, nie? No i jeżeli ty chcesz mieć swoje API
+ zgodne ze standardami, no to nie uda ci się spełnić standardu RFC 7807, który mówi o tym,
+ że razem z kodem będu czytanym przez maszyny musisz też dostarczyć kod, który zrozumie człowiek,
+ czyli tytuł, będu i description, tak? No jak jest unknown, no to co zrobimy? No nie wiemy, nie?
+ - I znowu wchodzimy w takie coś, że jeżeli się okaże, że ta funkcjonalność, którą,
+ nie wiem, będziesz wykorzystywał, to jest mocno powiązane z twoim takim biznesem
+ core'owym albo, nie wiem, z certyfikacjami, które musicie przechodzić, to nagle się okaże,
+ że naturalnie i tak skończysz z tym, że pewne rzeczy robisz po prostu custom pod siebie,
+ bo musisz mieć pełną kontrolę, musisz mieć pełne możliwości wdrażania, nie wiem,
+ konkretnych certyfikacji, konkretnych standardów, coś, czego gotowiec ci może
+ tak naprawdę tutaj jednak nie dostarczyć, nie? I teraz, wiesz, ja specjalnie zacząłem ten temat
+ z CMS-em, nie? Bo takim najpopularniejszym, myślę, że...
+ - Każdy, każdy.
+ - Myślę, że ten, kto nie miał sytuacji, kiedy przyszedł do niego klient i powiedział,
+ że chce zbudować CMS-a od zera, jeżeli ktoś nie miał takiej sytuacji, to niech teraz wyjdzie.
+ - Czekaj, mówiłeś do nas, czy do widzów i słuchaczy?
+ - Nie, no nie, słuchaczy niech nas słuchają, mówię tutaj do chłopaków.
+ - Ja teraz nie wiem, czy ja mam wyjść, czy mam zostać, bo...
+ - Ale ja bym dodał jeszcze, kto nigdy nie zaczął pisać swojego CMS-a,
+ nie mów, że skończył, ale chociaż próbuję.
+ - Czekaj, bo teraz tak patrzę kątem oka na Grześka, czy już wyjdzie, czy jeszcze nie.
+ - No nie wiem, nie wiem. Może cofnijmy się trochę do 2013 roku, nie? To były moje takie
+ początki programowania, kiedy jeszcze się chciało, tak, no były duże aspiracje,
+ ale te możliwości nie były aż takie duże, no bo ta wiedza, no to dopiero tam był początek
+ i pracowałem w dosyć takim małym zespole, bo to był jeden senior developer, ja i pół QA-a,
+ pół Scrum Mastera i pracowaliśmy z CMS-em napisanym przez klienta.
+ I to był CMS w technologii.net, to jeszcze były stare webformsy, no, no wiedzieliśmy,
+ po co on jest, ale tak te rozwiązania architektoniczne nie do końca, widzieliśmy,
+ dlaczego ktoś to tak wymyślił, tak, bo tam było milion jakichś zapytań do bazy danych,
+ tylko po to, żeby zwalidować jakąś, jakiś formularz. No i wtedy do zespołu nagle dołączył Bartek,
+ pozdrawiam Bartka, i stwierdziliśmy, przepisujemy, nie, chociaż tę część na samym początku
+ przepisujemy, jesteśmy silni, duży zespół, damy radę. Wtedy takim pomysłem na przepisanie tego
+ było zastosowanie tego MVC, czyli mieliśmy już na back-endzie ten wzorzec kontroler,
+ bazę zostawiliśmy starą, żeby ona była spójna, żeby nic się tam nie wysypało,
+ no a front-end to był czas taki, kiedy tę specyfikację HTML5 to dopiero była w planach,
+ żadna przeglądarka tego nie obsługiwała, no i królem front-endu to było jQuery.
+ Wiedziałem, że to tak w głębi serca, tak już czułem, tak będzie jQuery, będzie jQuery.
+ Ja może opowiem dlaczego, nie, bo pewnie teraz ludzie się będą dziwić, po co tej jQuery było,
+ ale była taka sytuacja, że front-end to był taki white-west wtedy. Zależności od przeglądarki,
+ JavaScript API był inny i te jQuery jednak pomagało to uspójnić.
+ JQuery było super w tym czasie.
+ Dalej jest pełnostrą, która używa jQuery.
+ Chciałem powiedzieć, że dalej jest super.
+ Ja stworzyłem nawet swoją tam, ja wiem, rozszerzenie, to się nazywało QQuery od...
+ Bądźmy szczerzy, że gdyby nie jQuery, to prawdopodobnie wszystkie ajakcje nie były
+ aż tak popularne. Po prostu ludzie zaczęli tak naprawdę to używać, bo to tak to uprościło.
+ Nie trzeba było pisać setek linii kodu, żeby zrobić tam głupie jakiś request.
+ To była chwila, pyk, pyk, dziękuję.
+ No i wszedł już wtedy, później HTML5, no i te jQuery już przestało być takie wymagane,
+ no bo bardziej popularne stały się te polifile, które tam dociągały do tego standardu,
+ te wszystkie przeglądarki, te nieszczęsne IE. Czasami się dało, czasami nie.
+ Jeszcze do teraz przechodzą. Ale wracając do tematu.
+ Taki off-top, najbardziej hardcore'ową rzecz, jaką kiedykolwiek musiałem zrobić,
+ to sprawić, żeby gra flashowa działała na IE7.
+ Zrobiłem to, jestem z tego dumny. Wiecie, jak to zrobiłem? Musiałem użyć flasha.
+ To było jedyne rozwiązanie.
+ Mówiłem, że robiłeś stronę, wiesz, if i E7.
+ Nie, napisałem własną gulię.
+ Ja myślałem, że tam bardziej z osadzaniem Java coś pokompinowałeś, że ona otwierała później flasha.
+ Nie, ja wtedy byłem bardzo flashowy, byłem mega dobry w tym, żeby klepać właśnie takie gierki i inne rzeczy.
+ Flash był fajny jak był.
+ Ja się przyznam, prezentacja moja maturalna była we flashu.
+ Ale flash był spoko, ja też uważam, że flash był spoko.
+ Do grierek to była idealna zabawka.
+ Tak, i do animacji, nie?
+ Dokładnie, nie?
+ Kurczę, że się dzisiaj chyba odpalę, wiesz.
+ Flash, jQuery i tak dalej, to jest nostalgia, nie?
+ Z flashem będziesz miał ciężko, ale jak chcesz pograć w te gierki, to w ogóle jest taki softik się ściąga, taki exec i cię odpala wewnątrz środowiska, że możecie grać w te gierki wszystkie fajne.
+ Jest cała baza tego, polecam.
+ Mam wgrane na kompie.
+ Ale CMS.
+ Wracamy do tego CMS-a.
+ Przepisywanie było ciężkie, tak?
+ Żeby teraz nie wyskoczyć poza szereg, no powiem, że trwało mniej więcej dwa lata, tak jak tutaj wszystkie inne rzeczy.
+ Ale udało nam się.
+ Zrobiliśmy wejście na live.
+ Był on ładniejszy, wyglądał bardziej modern, tak?
+ No już nie było tych nieszczęsnych webformsowych kontrolek.
+ No i zdecydowanie szybszy.
+ Zrobiliśmy testy i działał szybciej.
+ Niestety, no ludzie z projektu się już pozwalniali, bo to jednak było ciężko.
+ Projekt umarł śmiercią naturalną.
+ Ale przez to, że ta praca była bardzo taka, że tak powiem, łącząca nas wszystkich.
+ Spotkaliśmy się wszyscy później dwa lata.
+ Na weselu.
+ I tak.
+ Scrum Master jako panna młoda, Bartek jako świadek, ja jako pan młody, a klient był gościem weselnym.
+ Ale to jest piękna historia.
+ Co wyciągnąłeś z tego projektu?
+ Żonę.
+ No i wiedzę, tak?
+ Wiedzę, bo później już każdy zanim stwierdzi, że coś przepisuje, to jednak się dwa razy zastanowi.
+ Ostatnio jak zaczęliśmy przepisywać, to żonę mamy.
+ Teraz już nie zamierzam nic przepisywać.
+ Już mi się capacity na żonę skończyło.
+ Ale widzicie, właśnie CMS-y to jest zawsze taki temat.
+ Ja pamiętam, ile razy myśmy mieli tą niepewność.
+ OK, budujemy własnego CMS-a czy używamy jakiegoś gotowca.
+ I nawet w takim głupim temacie jak CMS-y okazuje się, że taka analiza wymagań, potrzeb jest dość istotna.
+ Bo akurat CMS-y to są jedne z tych takich rozwiązań, które naprawdę potrafią być mało elastyczne w którymś momencie.
+ Teraz coraz bardziej popularne są headlessy, co w sumie tak naprawdę głównie buduje się na headlessach.
+ To mega otworzyło tak naprawdę możliwości.
+ No ale nawet to powoduje, że jeżeli są jakieś bardzo konkretne wymagania.
+ Pamiętam, że niedawno analizowaliśmy, czy CMS ma zaimplementowane całe workflow edytorskie.
+ Czyli chodziło wiesz, że ktoś tam ma taki code review dla tego, dla edytorów.
+ Tak bardzo musieliśmy analizować różne rozwiązania, żeby sobie odpowiedzieć na pytania.
+ OK, czy możemy to robić gotowcem i to będzie proste.
+ Czy jednak będziemy musieli budować od zera wokół jakiegoś tak naprawdę, albo gotowcę, albo w ogóle od zera to budować.
+ Ostatecznie znaleźliśmy rozwiązanie na to, żeby nie było.
+ Ale takich pytań jest więcej.
+ I niby prosta rzecz, niby prosty CMS i co to jest postawić w WordPressa, on też ma headlessa.
+ A nagle się okazuje, że można się po prostu wpakować w niesamowity problem.
+ W szczególności jeżeli klient potem przyjdzie i powie, że tutaj coś tam specjalnego chce.
+ Tak, ale wiesz, to w momencie jak znasz wymagania na początku, to jest super.
+ Ale często jest tak, że no nie, tylko CMSa tam potrzebuje.
+ No wiesz, tam tylko przeedytować treść na stronie i tyle.
+ Tak, tylko że w tych treściach musisz na przykład osadzić komponent reaktowy.
+ Tak, a nie mówiłem wam tego.
+ A, sorry, zapomniałem.
+ Ale to tylko chwila.
+ Ale to przez co możecie tam poprawić?
+ Wbawi danych chociaż, zróbcie.
+ Bo mój kolega to ma, tak zrobiłem.
+ To weźcie od niego.
+ To jest pierwsza rzecz, której się nauczyłem kiedyś, że jak proponujemy rozwiązanie,
+ to od razu rozpisujemy wszystkie ograniczenia, które są.
+ I żeby klient był świadom tego, co my tak naprawdę robimy.
+ Że co nie będzie możliwe potem albo jaki będzie koszt podjęcia tego konkretnego rozwiązania.
+ No, ale widzicie, tutaj też ważne jest, żeby mieć cel stworzenia tego,
+ przepisania twojej własnej funkcjonalności.
+ Tutaj chcieliśmy, żeby to było szybsze.
+ Tak samo, taki sam przykład jest z SolidJSM.
+ Nie wiem, czy słyszeliście o tej bibliotece.
+ To jest biblioteka napisana przez Rayana Carnito.
+ On ją zaczął pisać w 2016.
+ Wiadomo, dwa lata i ją wypuścił.
+ I zasadniczo on wzorował się na reakcję.
+ Tylko chciał, żeby ten reakt już nie używał tego wirtualnego domu.
+ Tylko bezpośrednio robił update'y w te miejsca, które tam są te wartości używane.
+ I przez to ta biblioteka się przebiła, bo jest szybsza.
+ Jest taka true reaktywna, że te elementy się update'ują.
+ I na przykład składnia wygląda podobnie jak do Reacta.
+ Masz te hooki i na przykład jak masz tam create effect, chyba tak się nazywało, nie pamiętam dokładnie.
+ I używasz tam jakieś wartości, no to już nie musisz tej nieszczęsnej dependencji array przekazywać, co tam będziesz używał,
+ bo on już automatycznie robi, obserwuje ten element.
+ I zrobili to używając po prostu compilera.
+ Czyli w momencie kompilowania kodu, ten compiler wie już, co będzie się update'ować w HTML-u.
+ Więc podobne rozwiązanie jest zastosowane w MilionJS. Nie wiem, czy słyszeliście, ostatnio jest o tym głośno.
+ Pewien student Aiden Bayi napisał takie rozszerzenie do Reacta, który zastępuje właśnie ten wirtualny dom.
+ Na zasadzie takiej, że wrapujesz sobie element, robisz taki height level component, wrapujesz sobie element przez blok.
+ I on wtedy, zamiast wrzucać to do tego wirtualnego domu, on sobie sam już rozwiązuje to.
+ I też mówi compilerowi dobrze, to nie jest taka wartość, tylko to jest dla uproszczenia np. x, y, z.
+ I wszędzie w HTML-u, gdzie jest x, y, z, to są te elementy, które subskrybują na tę wartość, w takim sporym uproszczeniu.
+ Cel był istotny, no i wszystko, co dookoła celu, po prostu zostało odrzucone.
+ Są jeszcze inne biblioteki, które np. udają Reacta, czyli taki Preact czy Inferno.
+ Dawno nie słyszałem tych nazw, to pamiętam, że był taki moment. One były w szczególności słabne, jak jeszcze React miał starą licencję.
+ Kiedy nagle wszyscy trzeba to znaleźć jakiegoś alternatywy. Był taki moment, że Facebook zaczął licencjami zmieniać i wszyscy zaczęli się zastanawiać.
+ Kurczę, zaraz zrobię wirusową, no i co? I cały soft będzie musieli Open Source wypuszczać.
+ Ja teraz pamiętam, ile razy musieliśmy z klientami gadać. Właśnie tutaj znowu wchodzimy, wiesz, znajomość licencji, która tak naprawdę...
+ Licencji z Open Source, które go używamy. Bo tam w Reactie naprawdę był zapis, że jeżeli zrobisz coś, co jest konkurencyjne dla Facebooka,
+ albo jakiegoś serwisu, który używa Facebook, to mają prawo zabronić ci używanie.
+ I teraz wyobraź sobie, że budowałeś przez, nie wiem, 10 lat system do... lepszy case, budujesz jakiś system do rezerwacji czegoś, rezerwacji takie drugie Airbnb.
+ I nagle się okazuje, że Facebook otwiera jako grupa, otwierają tego typu serwis.
+ - Albo go kupuje. - Albo go kupują, nie? I nagle ci mówią... i od tego momentu nie możesz używać Reacta u siebie.
+ Masz tam, nie wiem, pół roku na przepisanie, a ty tak na to patrzysz. No, to powodzenia, nie?
+ I co wtedy?
+ I to są tak naprawdę takie bardzo... to są rzeczy, których w ogóle nie bierzemy pod uwagę. Myślę, że większość z nas nie bierze pod uwagę,
+ właśnie decydując się na to, czy bierzemy, wiesz, taką gotową bibliotekę, czy wykorzystujemy coś własnego, budujemy coś od podstaw.
+ Oczywiście to nie jest tak, że my teraz, nie wiem, tutaj na prawo i lewo mówimy, nie używajcie frameworków, nie, broń Boże, nie?
+ Tu bardziej chodzi o to, żeby świadomie wiedzieć, co wybieramy, jakie będą ograniczenia z tym powiązane.
+ Mieliśmy fajną rozmowę niedawno z chłopakami z CK Source i oni bardzo ciekawe rzeczy opowiadali,
+ jak dużo rzeczy wewnętrznie budują od zera właśnie po to, żeby mieć po pierwsze tą pewność licencyjną, tą pewność security,
+ ale też żeby te rozwiązania nie były opasłe, nie?
+ Tak, żeby nie były szyte na miarę, tak, dokładnie, nie?
+ Nie potrzebują, wiesz, 70% rzeczy z danej biblioteki, no to budują tylko to, co im jest potrzebne, nie?
+ Dokładnie.
+ Możemy wziąć ORM-a, który tam rozwiąże milion różnych przypadków, ale my potrzebujemy jeden, nie?
+ Tak.
+ Potrzebujemy tylko selecty, nie?
+ No tak, no, ale to trzeba mierzyć siły na zamiary, nie?
+ Dokładnie.
+ Jeżeli robimy jakiś startup, no to, no, nie spędzimy tam trzech miesięcy na tworzeniu swojej biblioteki do obsługi bazy.
+ No, dokładnie, wiesz, jeżeli bym, właśnie to jest to, że też rozumieć swoje potrzeby, nie?
+ Jeżeli jesteśmy startupem, to chcemy mieć szybki tam time to market, nie?
+ Chcemy mieć jak najniższe, więc staramy się wykorzystywać gotowce, nie?
+ W którymś momencie prawdopodobnie będziemy musieli pewne rzeczy pozmieniać, nie?
+ Więc tutaj też jest taka świadomość, wiesz, startupowa, to widziałem się od wielu osób, nie?
+ Że potrafią być, jest taka, znałem taką grupę developerów,
+ którzy byli mega wkurzeni na to, że po raz, nie wiem, drugi, tak naprawdę tworzą to samo.
+ Tylko, wiesz, za pierwszym razem to zrobiliśmy po co, takie MVP, żeby sprzedać, żeby pokazać wizję,
+ a teraz budujemy to samo, dokładnie to samo.
+ Ale wiesz, tak powinno działać MVP, nie?
+ Powinieneś tą pierwszą wersję po prostu zrobić na gumę klejącą i taśmę klejącą.
+ Boże, gumę klejącą, gumę do rzucia i taśmę klejącą.
+ Teoretycznie, prawidłowo to powinieneś to zaorać i napisać od nowa, nie?
+ Wiesz, masz próbę, masz większą wiedzę biznesową, przetestowane rozwiązanie, wiesz czego klienci potrzebują.
+ Masz statystyki, wiesz, czy klienci chcą tego używać, tak?
+ U nas w Redocki było podobnie, zrobiliśmy takiego pod, zapisaliśmy go przez 3 miesiące
+ i nagle Adam powiedział, usuwamy mastera, piszemy teraz na czysto.
+ Wszyscy deweloperzy, alarm czerwony, o Boże, wybuchło.
+ Tak było, tak było, ale bo nikt nie chciał uwierzyć, że my tak naprawdę nie wejdziemy z tym do produkcji,
+ z tym rozwiązaniem gdzieś tam zapiętym na trytytki.
+ My po prostu chcieliśmy zobaczyć, czy to będzie działać, czy da się z tego korzystać.
+ Zrobiliśmy sobie trening i sprawdziliśmy, no kurczę, to jest słabe, no bo musimy tego np. Nomada lokalnie odpalać,
+ jest to toporne. No i teraz te rozwiązania, które piszemy, jest dla nas deweloperów o wiele lepsze
+ i też wiemy, jakie problemy mieli użytkownicy tego, tak?
+ Ja bym to nazwał trochę takim cyklem życia, że na początku, jak potrzebujesz coś szybko dowieźć,
+ to wykorzystywanie takich gotowców to jest fajna rzecz, natomiast im dalej, im dłużej ta aplikacja żyje,
+ tym bardziej może się okazać, że wchodzimy właśnie w takie aspekty, kiedy już ten gotowiec,
+ on nie spełni naszych oczekiwań. I bardzo możliwe, i ja to zauważyłem na przestrzeni czasu,
+ że większość takich aplikacji, które się buduje, wcześniej czy później, to odchodzą od tego.
+ Ok, nie wiem, startowaliśmy z całym aufrem na Cognito i nagle w którymś momencie jest ok,
+ dobra, to teraz już od tego Cognito odchodzimy, będziemy budować coś swojego,
+ bo potrzebujemy to, to, to, a Cognito nam tego nie da. Budowanie wokół Cognito znowu jest uporczywe,
+ więc nie ma co hakować, ok, zrobimy to i to. Tylko, że to nie jest ten początkowy etap,
+ kiedy startujesz projekt tylko po to, żeby połączyć te ileś rzeczy na jakąś taśmę klejącą,
+ gumę klejącą, naranżę i gumę klejącą, tylko tak naprawdę to jest etap troszkę późniejszy,
+ kiedy już wiesz, że ok, to ma sens, że to co robimy idzie w dobrym kierunku.
+ Dla wielu startupów to będzie moment, kiedy tak naprawdę mają komfortową sytuację finansową,
+ że zarabiają w końcu hajs, a nie tylko, że wiesz, że tutaj, no ja wiem, dostaliśmy finansowanie,
+ to teraz musimy przewalić tą kasę, nie?
+ -No i to dobrze to, co mówisz, właśnie to pokazuje zawsze, że wszystkie te gotowe rozwiązania,
+ nieważne co to będzie jaka część projektu, to zawsze niesie ze sobą jakieś ograniczenia
+ i korzystając z tych gotowych rozwiązań, no musimy się na te ograniczenia godzić, nie?
+ Albo ograniczenia, albo właśnie narzucanie toru pracy naszej.
+ -I myślę, chłopaki, że to jest najlepsze podsumowanie dzisiejszego odcinka,
+ ale to nie jest ostatnie pytanie, tutaj widzę Grzegorz tak już zestresowany, bo wie, co go czeka.
+ -Grzegorz, Grzegorz, Grzegorz.
+ -Taby versus spacje, to nie bez powodu ten temat, ten podcast tak się nazywa,
+ bo my tu robimy, wiesz, ogólnopolską ankietę, kto co wykorzystuje.
+ No i to pytanie jest bliskie mojemu sercu, bo ja jestem całym sercem za tabami.
+ Niestety Copilot te taby sobie przywłaszczył, tak, i teraz używanie tabów jest troszeczkę utrudnione,
+ no i mój zespół też korzysta ze spacji, dlatego no moja klawiatura ma dwie spacje, więc dwie spacje
+ i trzeba jednak iść z duchem czasu, tak.
+ Natomiast, wiesz, tu zawsze jest nadzieja, tab dalej możesz klikać, da się zrobić, żeby był podmieniany na spacje.
+ -Trzeba wyedytować tę konfigurację.
+ -To jest wszystko to, co nas ratuje, my też jesteśmy tabiarzami z Andrzejem, którzy ostatecznie zmieniają się w spacje.
+ -Tak jest, wiesz, no łatwiej nacisnąć tab i pod spodem nie chce się zmienić na spacje.
+ -Bo wiesz, bo ja jak piszę na klawiaturze, to ja lubię tym małym tak... małym paluszkiem tab, tab, tab, nie?
+ -No to dobrze, ale okej.
+ -Wiem, że nie zabrzmiało, wiem, że nie zabrzmiało, natomiast nikt tego nie wytnie. Tu oczywiście chodzi o mały palec tam lewym, tutaj w taba.
+ Spacja, spacja jest dobra tylko jak w grach musisz skakać.
+ -O, tak, tak.
+ -Tylko jak grasz na klawiaturze, wiem, że najlepsi gracze grają na padzie, ale jak grasz na klawiaturze, to spacja jest od tego.
+ -Tylko do skakania.
+ -Tylko do skakania, dokładnie. I tym akcentem myślę, że możemy kończyć.
+ -Żegosz, jeszcze raz wielkie dzięki. Widzę, że dalej uśmiechnięty.
+ -Tak, jak najbardziej.
+ -Więc zakładam, że NPS będzie wysoki, będziesz nas polec.
+ -Wiem, że wysoki.
+ -Chłopaki, tak, na zakończenie, standardowo, co? Zachęcamy wszystkich słuchaczy do łapki w górę, pozostawienia...
+ -Łapki w górę niech jadą, wakacje są w końcu.
+ -Subskrybcje.
+ -Zuby, dokładnie. O, tutaj widzisz specjalista.
+ -O, dzwoneczki.
+ -Dzwoneczki, tak. To są wszystkie rzeczy, które jak najbardziej nas tutaj motywują.
+ -Komentarze. Jeżeli w ogóle chcielibyście, jeżeli taki temat wam się podoba, to śmiało wysyłajcie na podcast@tsh.io.
+ -Można to już pisać na Discordzie. Wiem, że tam jestem ja, wiem, że jest Andrzej. Wiem, że jest Andrzej.
+ -I ja też jestem.
+ -O, widzisz.
+ -No. Natomiast, jeżeli byście chcieli się czegoś dowiedzieć więcej o Redockli, to do Grzegorza można atakować czy to na Slacku, przepraszam nie na Slacku, czy to na Discordzie.
+ -Można na Discordzie, możecie mnie znaleźć na Linkedinie, możecie znaleźć moje konto gdzieś na Githubie.
+ -Jak widzimy tutaj dużo ciekawych opcji. Myślę, że to już wszystko z takich głównych tematów. I co chłopaki? Myślę, że do usłyszenia.
+ - Cześć. - Cześć.

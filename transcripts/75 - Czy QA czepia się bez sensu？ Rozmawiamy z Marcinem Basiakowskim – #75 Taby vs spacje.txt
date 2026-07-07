@@ -1,0 +1,645 @@
+ Natomiast jest jedna ciekawa rzecz, jest jeden mit, który chciałbym teraz obalić albo go potwierdzić.
+ Bardzo często spotykamy się z tym, że np. klienci przychodzą i mówią "sto procent automatyzacji".
+ To ma sens czy nie?
+ Zastanów się, masz jeszcze trzy sekundy.
+ Klient poprosił QA o to, aby recenzował testy jednostkowe swoich developerów.
+ Pod kątem zasadności biznesowej czy konkretnej przypadki.
+ Ja mam fajny case.
+ Ja mam jeszcze ciekawszy przypadek.
+ Tutaj będziemy mieli Selenium, tu będziemy mieli Cypressa, a tu jeszcze będziemy robili w Playwright'ie.
+ Tak, to może być uzasadnione pod kątem...
+ Ten mikroserwis w Pythonie, ten w Java, a ten w Node'ie.
+ Ta kostka, wiesz, rzucamy, co nam wylosujesz dzisiaj.
+ [MUZYKA]
+ Witam wszystkich w kolejnym odcinku Tab vs. Pacje, Adam Polak.
+ Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy naszym klientom budować fajne aplikacje,
+ a po godzinach staramy się dzielić wiedzą i zapraszać również fajnych gości,
+ którzy mogą rozszerzyć tutaj nasze horyzonty.
+ Andrzej, jest taki temat, którym bardzo lubimy rozmawiać.
+ O, pewnie powiesz coś o testowaniu.
+ Dokładnie, dzisiaj porozmawiamy o testowaniu, natomiast tym razem to już nie będzie tylko rozmowa między nami.
+ No bo my ekspertami raczej z testowania nie jesteśmy.
+ Nie no, ja jestem bardzo dobry w testowaniu gier w szczególności.
+ Siadam na kanapie, odpalam PlayStation i gram i wyłapuję wszystkie błędy w najnowszych hitach.
+ O, to jest dobre. I z jeszcze piwko stestujesz, chipsy, nie?
+ Dokładnie, to jest też jakość jedzenia, trochę inny rodzaj jakości, nie?
+ Ale jak najbardziej wszystko to testujemy. W tym na pewno jesteśmy dobrzy.
+ Tak jest, ale...
+ Ale, testowanie oprogramowania to jest o wiele szerszy temat.
+ I właśnie dzisiaj będziemy chcieli przejść tak o wiele szerzej przez to.
+ Od tego, jak to wyglądało kiedyś, co tak naprawdę jest przed nami.
+ I w tym pomoże nam Marcin Basiakowski, head of QA of The Software House.
+ Marcin, fajnie, że do nas dołączyłeś.
+ Cześć Adam, cześć Andrzej, witam wszystkich słuchaczy i widzów.
+ Przede wszystkim bardzo miło mi jest za zaproszenie do waszego podcastu.
+ No, nie wyobrażam sobie lepszej osoby, jeśli chodzi o eksperta do testów, Marcin.
+ A, dziękuję, dziękuję za to uznanie.
+ Cóż, jeżeli chodzi o mnie, to jak Adam wspomina, zajmuję się w The Software House
+ prowadzeniem zespołu QA, natomiast to już dwunasty rok, kiedy zajmuję się zapewnieniem jakości.
+ I w zasadzie od początku swojej kariery w IT byłem związany z zapewnieniem jakości.
+ Zacząłem jako junior tester, ta kariera ewoluowała.
+ Przez wiele lat swojej kariery byłem związany z firmą zajmującą się branżą travel w segmencie commerce.
+ Natomiast później przyszło mi dołączyć do The Software House.
+ Zaczynałem również jako specjalista, jako senior QA.
+ No i tak potoczyła się moja ścieżka kariery, że dzisiaj zarządzam naszym działem, wspaniałym działem.
+ No i mam okazję z wami współpracować, ale też zajmować się jakością.
+ No i myślę, że przede wszystkim doradzać wszystkim QA'om w swoim zespole, w aspektach jakości,
+ bo jednak to doświadczenie pokazało, że dużo ciekawej wiedzy, myślę, że zdobyłem doświadczenia,
+ które z biegiem lat wcale nie przedawniło się, jeżeli tutaj mówimy o tych trendach i historii testowania,
+ jak to wyglądało kiedyś na początku mojej kariery, kiedy zaczynałem to 12 lat temu, a dzisiaj wbrew pozorom
+ nie zmieniło się tak wiele w kontekście podejścia, w kontekście pewnych fundamentów zapewnienia jakości.
+ Zmienił się natomiast mocno proces developmentu i to, jak zespoły są współpracują.
+ Nawet przygotowując się do tego odcinka, wróciłem sobie taką frazę w Google Trendy w obszarze QA na 2023
+ i z wyjątkiem obszaru związanego z wykorzystaniem AI w codziennej pracy, obszaru zapewnienia jakości,
+ wszelkie pozostałe elementy w zasadzie są te same, które były lata temu. Na pierwszym miejscu, jak możecie się domyślać,
+ automatyzacja, czyli coś, co bardzo mocno wspiera nie tylko proces testowy, ale proces developmentu.
+ Duży nacisk na aspekty niefunkcjonalne jak bezpieczeństwo, wydajność czy dostępność. Natomiast to już było.
+ To o tym pisali już twórcy 10 lat temu, piszą o tym dzisiaj, więc pokazuje, że pewien core tego obszaru
+ jest ponadczasowy. Zmienia się technologia, zmienia się narzędzia, zmienia się sposób, w jaki pracujemy ze sobą.
+ Natomiast pewne fundamenty i dobrze zostają na stałe, i są ponadczasowe.
+ Widzisz, Marcin, może powinniście się uczyć o oddziału, który zmienia się najczęściej.
+ Zapraszam na frontę.
+ Dokładnie, o tym pomyślałem. Musicie, wiesz, od kolegów, młodszych kolegów tutaj poduczyć się.
+ Nie do końca, wiesz. Zasady są dalej te same. My po prostu chcemy stworzyć aplikację. Oni chcą ją po prostu zapewnić dobrą jakość tej aplikacji.
+ Ale to, co Marcin powiedział, zmieniają się narzędzia, zmieniają się jakieś praca w zespole. Wspomniałeś tutaj jeszcze dwie rzeczy, do których chciałbym wrócić,
+ bo pracowałeś jako QA i QAA. I czy w obydwu tych obszarach to dalej wygląda tak samo, że jest taka stabilność,
+ czy jednak jeden z tych obszarów rozwija się trochę dynamiczniej?
+ Myślę, że jest stabilnie, w sensie podobnie. I tak zapewnienia jakości wiąże stale z rozwojem testowo-automatycznych, więc nie traktuję tego jako coś osobnego.
+ Testy automatyczne są narzędzi, to są elementem, które pomagają nam lepiej zapewnić jakość szybciej, zadbać o pewne aspekty, jak choćby o procesy implementu,
+ czy przeprowadzenia testów w regresji. Więc kwestia ról jest kwestią bardziej, bym powiedział, już konkretnej specjalizacji, jaką obieramy i zadań,
+ na które poświęcamy więcej czasu. I to jest coś, co też z czasem wyewoluowało. Dawniej QA, czy tester oprogramowania, w pewnym stopniu i tak zajmował się automatyzacją,
+ czy wszystkim innym, co było potrzebne. Tak jak dawniej byli full-staki, full-stakowie, nie chcę to przyodmienić, którzy tworzyli back-and-front-end, nie było różnienia warstw.
+ Web-developer, a nie full-stack. Web-master, właśnie. Web-master, wow, pu, brawo.
+ Więc w obszarze QA wyglądało to podobnie. Z czasem jednak, kiedy te aspekty niefunkcjonalne zaczęły być coraz bardziej istotne, czy automatyzacja nabierała rozpędu,
+ rynek zaczął wyodrębniać osobne role. I tym samym mamy stanowiska, na które zatrudniamy osoby, które specjalizują się w automatyzacji, tak jak powiedziałaś.
+ Częściowo też przez pewien czas swojej kariery byłem w takiej roli, gdzie ten nacisk przede wszystkim był położony na technologię, na automatyzację testów.
+ Tak samo to wygląda w innych aspektach niefunkcjonalnych. Bezpieczeństwo. Ten temat w zbiegiem lat zyskał tak dużą uwagę, tak dużą ważność i odpowiedzialność,
+ że mamy szelek specjalistów w tym zakresie. Jeżeli chodzi o testy wydajnościowe, również są stanowiska, które stricte określają obowiązki osoby,
+ która odpowiada za wydajność. Oczywiście zależy to od serwisu, który utrzymujemy. Z dostępnością podobnie. Wydawałoby się temat jeszcze względniej niszowy,
+ natomiast zyskujący na popularności, a i tak można znać oferty, gdzie szukane są osoby stricte pod testowanie dostępności. Więc ta specjalizacja,
+ czy te obszary zainteresowane, przechodzają się już w konkretne role. No i taką rolą była automatyzacja, ale dla mnie to i tak w dalszym ciągu jest
+ po prostu obszar zapewnienia jakości, praca QA-a. Więc ta wszechstronność, fajnie, że jest obecna, bo jest przez to też mocno rozwijająca.
+ Ok. Wiele właśnie takich gałęzi, a jakbyśmy mieli to, czy jesteśmy w ogóle w stanie to jakoś tak uporządkować, że nie wiem, mam 20 lat i chcę zostać QA-em.
+ Nie? Jakby ta ścieżka na przykład rozwoju mogła nam...
+ Opowiedzieć pewną historię, bo ja pamiętam, 12 lat temu, gdyby ktoś mnie zapytał, czym zajmuje się tester oprogramowania, to pierwym się zastanowił,
+ kto to jest tester oprogramowania, a potem prawdopodobnie patrząc na tą całą webmasterkę, to zakładałbym, że jednak to jest osoba, która 12 lat temu bardziej
+ skupia się na tym aspekcie manualnym niż automatycznym, nie? I teraz ciekawi mnie właśnie, jak ta ścieżka obecnie tak naprawdę wygląda, nie? Krok po kroku.
+ Ok. Zanim powiem, jak to wygląda teraz, trochę powiem, jak to wyglądało w przypadku mojej drogi. Z razu od pierwszego dnia pracy i tak byłem odpowiedzialny za rozwój testów automatycznych,
+ więc to była codzienność, mimo że stanowisko wprost gdzieś tam o tym nie mówiło, więc praca QA-a, praca manualna nad testowanie nowych funkcjonalności,
+ rozpisowanie test case'ów i szereg innych praktyk, czyli stosowanie dobrych standardów, była moją codziennością, ale też od początku odpowiadałem za tworzenie testów automatycznych
+ wraz z moim zespołem testerów, bo to też istotne, na początku pracowałem osobno w zespole QA-ów, testerów oprogramowania, zespół deweloperski, zespół programistów,
+ siedziało w innym pokoju razem, oni zajmowali się tworzeniem nowych funkcjonalności, rozwojem, a zespołem programów...
+ - Nie mówisz, bo już nie zwracali bagi. - Tak. I to był moment, myślę, że poniekąd wynikający z podejścia waterfallowego do tworzenia programowania,
+ kiedy jednak te fazy rozwoju są dosyć mocno wyodrębione, kiedy ma na początku analizę, później development, testowanie, za to odpowiadałem osobnych zespołów
+ i nawet adaptując to do takich metodologii zwinnych, wciąż te początki były realizowane taką metodą prób i błędów, kiedy uczyliśmy się tego zwinnego podejścia
+ i właśnie zespoły deweloperskie siedziały osobno, tworzyły oprogramowanie, a zespół testerów QA-ów osobno i trochę to zbudowała taki stereotyp,
+ że jedni są przeciwko drugim i to myślę, że się najbardziej zmieniło, że teraz nie rywalizujemy ze sobą na linii developer QA, developer tester,
+ ale pracujemy razem i wspólnie tworzymy fajne oprogramowanie, fajne aplikacje, co jest poniekąd zasługą Scrama, który w pewien sposób wprowadził zespoły cross-funkcjonalne,
+ które zawierają w sobie wszystkie role w tym, rolę QA-developera i ta relacja bardzo mocno się zmieniła na tej linii, więc z biegiem lat to jest ta rzecz,
+ która się według mnie najbardziej zmieniła w obszarze zapewnienia jakości, kiedy już nie wytykamy błędów programistom.
+ Pamiętam swoje początki, jak z jednym QA-em nawet tak trochę rywalizowaliśmy, kto zgłosi więcej błędów. Pracowaliśmy w takim systemie
+ czterotygodniowych sprintów, dwa tygodnie developmentu, dwa tygodnie testów i w tych dwóch tygodniach testu byliśmy w stanie zgłosić kilkaset błędów do aplikacji.
+ Co było pewnego rodzaju... - Współczuje developerom. - Już wiem, co o was mówili.
+ To trochę nakręcało budowanie tego stereotypu czy pogłębianie, postrzegania właśnie tej relacji developer kontra QA, jedni przeciwko drugim,
+ kto komu wytnie błędy, ale też nie da się ukryć. Czasem mieliśmy wrażenie, że pewne rzeczy nie były nawet tak wysokopoziomowo przetestowane
+ przez developera przed oddaniem danych funkcjonalności do testów, bo zawsze był ten QA, który to przetestuje, więc ja zrobiłem swoje
+ i teraz pora na innych, aby zajęli się dalszym etapem rozwoju tego programowania i wydarzenia funkcjonalności na produkcie.
+ Ja już sobie wyobrażam, jak wyglądała cała komunikacja. Developerzy siedzą sobie w tej swojej piwnicy, nagle dowiadują się, podchodzi do ciebie ktoś pyta
+ "E, kto będzie testować twoje zadania? Marcin, żyjemy!". Myślę, że mogliśmy mieć ułatkę, czy przynajmniej część osób z naszego zespołu.
+ Sadistów. Tak, tak, to myślę, że było specyficzne na tamten czas, natomiast przełomowy, tutaj przed nagrywaniem rozmawialiśmy o Scramie,
+ że w każdym odcinku pojawia się Scramie i myślę, że w tym nie mogło też tego zabraknąć. Przełomowe było zdecydowanie się na zbudowanie
+ zespołów cross-funkcjonalnych. Pamiętam nawet w biurze, taką tablicę quarkową, gdzie przykleiliśmy karteczki kto z kim będzie w zespole,
+ gdzie były limity na liczbę QA, liczbę developerów frontendowych, backendowych, no i trochę w ciemno, nie znając tych osób,
+ bo jednak nie pracowaliśmy w jednym budynku, ale relacje mieliśmy raczej w zespołach, nazwijmy to tych warstwowych technologicznych QA z QA'ami,
+ developerzy z developerami i to bardzo mocno zbudowanie zespołów cross-funkcjonalnych zbliżyło QA'ów do developerów i w tym samym
+ również tą współodpowiedzialność za jakość rozwijanych. No właśnie, bo tu się chciałem zapytać, kto finalnie jest tak naprawdę odpowiedzialny
+ za jakość tego produktu? Myślę, że wszyscy, wszystkie osoby, które uczestniczą w procesie dewelopmentu od etapu definiowania wymagań
+ przez implementację, po testowanie, aż po wdrożenie i utrzymanie aplikacji na produkcję. Każdy, kto uczestniczy w dowolnym wymiarze czasu
+ czy zakresu obowiązków w tym procesie jest współodpowiedzialny za jakość produktów, które realizujemy, projektów, aplikacji, które tworzymy
+ i absolutnie jestem daleki od tego, aby przerzucać te odpowiedzialności między sobą, na przykład kiedy pojawia się błąd na produkcji
+ i otwierać pytanie, gdzie był QA, dlaczego to nie zostało przetestowane. To według mnie jest bardzo płytkie i lepiej się skupić na tym,
+ co poszło nie tak w naszym procesie dewelopmentu, wspólnie go przeanalizować z całym zespołem, ani jeżeli szukać innych, bo to nie prowadzi do żadnej
+ konstruktywnej opinii, więc tutaj poddaję pod krytykę jednak też pracę niektórych zespołów, bo wiem, że czasami tak to może wyglądać,
+ natomiast sam proces zapewnienia jakości ewoluował poprzez pewnego albo samo krytykę, więc nadal jestem zwolennikiem poddawania i kwestionowania
+ pewnych procesów, które stosujemy na co dzień, dzięki temu cały proces dewelopmentu stale się usprawnia i dzięki temu zespół, wszystkie osoby,
+ które pracują nad rozwojem aplikacji czują się współodpowiedzialne za realizację. - Ja bym powiedział, że to pytanie jest trochę źle zadane,
+ bo jeżeli zadamy pytanie, kto odpowiada za jakość, to oczywistym jest, że odpowiadają wszyscy, bo deweloperzy muszą to zakodzić,
+ to musi być w odpowiedniej jakości, architekci muszą to zaprojektować, to muszą być na jakimś konkretnym poziomie.
+ QA też to testują, są takimi strażnikami na końcu tego procesu, że są magiczne drzwi i przechodzisz czy nie, natomiast to nie znaczy,
+ że wcześniej tam nie ma innych osób w tym procesie. Jak sobie wyobraźcie linie produkcyjną w fabryce, gdzie jest ta taśma, gdzie lecą te truskawki od lewej do prawej,
+ wpadają, tutaj truskawka leci, to każdy tak naprawdę powinien sprawdzać, jest dobra, nie, nie jest, wyrzucam, jest dobra, nie jest, wyrzucam.
+ Gdzieś tam na końcu tak naprawdę jest ta ostatnia osoba, która może powiedzieć, ok, wyrzucam albo nie wyrzucam, albo wręcz, wiecie,
+ jest batch, pewien batch, nie, truskawek, patrzymy na nie, no, wyglądają ładnie, ok, akceptujemy, spełniają wymagania, nie.
+ Natomiast to jest takie, wiecie, to jest proces, który tak naprawdę ma miejsce. To nie jest tak, że po drodze nie ma dziesięciu innych osób, które też powinny wyłapywać te popsute truskawki,
+ bo gdyby tak było, że na samym końcu wszystko leci do QA, no to to jest bezsensowny proces, to znaczy, że ten proces nie działał.
+ Ja się zgadzam, ja chciałem właśnie tym pytaniu obalić ten mit, bo ciągle jeszcze krąży taki mit i spotkałem się nawet na tym, na rozmowie rekrutacyjnej, gdzie kandydat mi powiedział,
+ że coś się wysypało na produkcję, to nie jest jego wina, bo przecież QA to przepuścił.
+ Niestety to nie jest mit, biorąc pod uwagę również swoje doświadczenia z rozwózów rekrutacyjnych, kiedy szukamy osób do mojego zespołu, wiele kandydatów,
+ jednak wciąż opowiada o takim trochę zastalnym procesie dewelopmentu, kiedy QA dopiero, czy bardziej tester programowania w tym wypadku,
+ zajmuje się aplikacją dopiero, kiedy ona jest już zaimplementowana, kiedy zaimplementowana jest nowa funkcjonalność, nie uczestniczy w procesie wcześniej,
+ nie uczestniczy w analizie wymagań, nie uczestniczy w rozmowach z deweloperem na temat implementacji, kiedy pojawiają się jakieś niejasności
+ i jest trochę jak na tej hali produkcyjnej, po prostu stoi na swoim stanowisku, kiedy dopiero do niego dociera aplikacja nowa funkcjonalność, wtedy zajmuje się testami,
+ a to jest po prostu wykonywanie testów. To jest pewien wycinek procesu zapewnienia jakości, natomiast sam obszar QA jest dużo szerszy,
+ ale to wciąż jest obecne, więc szkoda, ale to jeszcze nie jest mit i mam nadzieję, że będzie się to z czasem zmieniać, ale chociażby właśnie rozmowy
+ rekrutacyjne pokazują, że jest jeszcze wiele na tym polu do poprawy i do zmiany.
+ - Ty wy ty, ja tak trochę tutaj pewnie krytycznie powiem, ale wątpię, żeby to kiedykolwiek się zmieniło tak naprawdę nawet w 80%,
+ żeby 80% firm miało takie, a nie inne podejście. To moim zdaniem to jest bardzo trudne do zrobienia, bo po prostu to wynika z wielu,
+ chociażby nawet ze skali organizacji wielkości firm. O wiele tu nie będzie coś zmienić w dużej korporacji niż w mniejszym start-upie.
+ A prawda jest taka, że bardzo często to podejście takie, że na końcu ten strażnik, który nie tylko pilnuje, daje powiedzmy pewną pieczątkę,
+ tylko strażnik, który jeszcze musi piechotno przetestować, to bardzo często będzie występować właśnie w tych takich zastanych korporacjach,
+ zastanych firmach, gdzie to po prostu tak było.
+ - Pewnie jest trudniej zmienić procesy w dużej firmie, kiedy one są już dojrzałe, wtedy mała zmiana wpływa na zbyt wiele zespołów doperskich.
+ Natomiast tak zdaniem zdania, że warto próbować, bo znowu w środowisku start-upem wcale nie musi być łatwiej.
+ Tam często liczy się czas, a czas nie jest dobrym doradcą, jeżeli chodzi o zapewnienie jakości.
+ Więc znowu pewne standardy do repraktyki są czymś, czym się, coś się trochę rozmywa, o co może zobaczymy później,
+ jak będziemy w kolejnej fazie rozwoju naszego produktu, ale teraz, kiedy jesteśmy na początku,
+ liczy się to, żeby dostarczyć jak najwięcej funkcjonalności i poza samym testowaniem również sama kwestia kodu tego,
+ czy mamy dług technologiczny jest aspektem, który tam bardzo często występuje.
+ Liczymy się z tym, ale taki jest charakter trochę tego etapu.
+ - Tak, mamy dowie się jak najszybciej, jak najniższym kosztem w rzecz, na którą będziemy mogli zacząć zarobić.
+ - To jest na pewno pewien kompromis, na który trzeba być.
+ - Tak. - Ja też bym pewnie chciał się podpiąć pod ten temat, co wiedziałem właśnie,
+ że Scrum w pewnym stopniu narzucił, że te teamy są takie cross-funkcyjne.
+ Ja bym nie chciał tego punktu rzucać, że to jest tylko i wyłącznie zasługa Scrum'a.
+ Kiedyś też tak myślałem, natomiast niedawno odkryłem, że tak naprawdę to, co o czym my mówimy,
+ to są tak w którymś momencie swego rodzaju teamy produktowe.
+ Jest fajna książka, "Team Topologies", Matthew Scalton i Manuel Pace.
+ To jest książka, która dosłownie opisuje o tym, jaki sposób konstruować zespoły,
+ totalnie odcięte od Scrum'a, jak sposób to organizować,
+ żeby one dostarczały software, dostarczały jakąś wartość w konkretnych sytuacjach,
+ pod konkretne przypadki, że trochę inaczej konstruujemy zespoły,
+ które mają dostarczać właśnie szybko produkty.
+ Trochę inaczej będziemy konstruować zespoły, które mają utrzymywać pewne aplikacje.
+ Troszkę inaczej będzie to wyglądać w przypadku zespołów, które muszą się ze sobą blisko komunikować.
+ Na przykład dwóch zespołów.
+ A jeszcze inaczej to będzie wyglądać w sytuacji, kiedy jeden zespół dostarcza,
+ daje drugiemu dokumentację i potem nie mają ze sobą kontaktu.
+ W ogóle polecam przeczytać tę książkę.
+ To jest ciekawe właśnie w kontekście tego, jak takie zespoły budować.
+ I wtedy nagle się okazuje, że takie coś można zrobić w waterfallu.
+ Możliwe, że tak. Nie czytałem, więc trudno mi wydać tę opinię.
+ Natomiast Scrum'a używamy jako pewnego rodzaju uproszczenia, bo to się zbiegło po prostu w czasie,
+ kiedy akurat zespoły, w których ja pracowałem, przechodziły w taką transformację.
+ I wtedy to było najbardziej widoczne.
+ Bo budując zespoły cross-funkcjonalne, automatycznie zbliżamy różne role do siebie.
+ Więc można powiedzieć, że przyczyniło się to do tej relacji, którą mamy teraz
+ między kiłami developerami. Ale tak, wiesz, że nie tylko Scrum jest narzędziem, które pozwala to osiągnąć.
+ Ja się zgadzam, bo tak, zgodzę się, że Scrum na pewno jest tym, co bardzo przybliża firmy do osiągnięcia tego,
+ bo w pewnej stopniu narzuca pewne te ramy, które powodują, że to po prostu jest optymalne.
+ No i właśnie, w którymś momencie każdy tester wskakuje w ten taki, tak mi się przynajmniej wydaje,
+ jakiś tam poziom automatyzacji. I ciekawi mnie właśnie, bo wiesz, mamy testerów...
+ Ja przez lata rozumiałem automatyzację jako, że obowiązkowo trzeba programować,
+ obowiązkowo ta automatyzacja to jest tak naprawdę klapanie kodu. Kiedyś to był Python.
+ Obecnie coraz częściej tak naprawdę to wygląda, że to jest kierunek JS. Kiedyś to była Java w ogóle.
+ Pamiętam Selenium i te sprawy. Ciekawi mnie właśnie, jak to teraz wygląda.
+ Czy, wiesz, coraz częściej mówi się o narzędziach takiego typu low-code, no-code.
+ One wchodzą w development, a czy wchodzą również w takie tematy testerskie?
+ Jeżeli chodzi o ewolucję technologiczną w obszarze automatyzacji, ona postępuje.
+ Pojawia się coraz więcej nowych frameworków, do których prógoweścia jest niski,
+ jak Cypress czy Playwright. Cypress myślę, że jest jeszcze bardziej przystępny,
+ za którymi stoją duże społeczności i naprawdę nie trzeba być bardzo zaświadczoną osobą
+ zającą język programowania, żeby móc rozpocząć przykłady z automatyzacją testów.
+ Również wykorzystanie AI w tym pomaga, przykładowo mając scenariusze testowe.
+ Można zapytać czarta GPU o przykładowy skrypt testowo-automatycznego,
+ wybrany w frameworku na podstawie takiego scenariusza z konkretnymi kryteriami.
+ To już jest coś, na czym się można uczyć, więc ta przystępność jest teraz dużo większa,
+ niż była kiedyś, bo tak jak wspomniałeś, Java, Python, głównie Selenium,
+ to były narzędzia, które były praktycznie jedynymi sensownymi
+ do zastosowania w obszarze automatyzacji aplikacji webowych.
+ I z tego korzystali wszyscy, którzy chcieli automatyzować.
+ I można by pomyśleć, że się je trochę zestarzały, natomiast nic bardziej mylnego,
+ nadal zdarzają się projekty duże firmy, nie tylko duże, które decydują się na automatyzację,
+ wybierają właśnie Pytona i Selenium, bo Selenium jest znane,
+ łatwiej może znaleźć osoby, które mają w tym doświadczenie,
+ a Python, bardzo przystępny język programowania, który również w ten sposób ułatwia automatyzację.
+ Natomiast i tak to jest dużo cięższy kaliber niż w przypadku Sypressa i Playwrighta,
+ kiedy same frameworky już dużo od siebie oferują, te strenery, wbudowany zrównoleglenie testów,
+ pewną architekturę również, więc jeżeli chodzi o narzędzia, one ewoluowały.
+ Jeżeli chodzi o low-code, no-code, na razie nie dostrzegam takich narzędzi i technologii,
+ które ułatwiałyby tworzenie testów automatycznych w ten sposób, one powstają,
+ zyskują na popularności, ale dalek jestem od tego, żeby powiedzieć, że w pewnym momencie
+ zyskają większą popularność niż np. takie frameworki jak Sypress czy Playwright.
+ Chyba, że ewolucja tych frameworków pójdzie w takim kierunku, żeby jeszcze bardziej ułatwić implementacje.
+ Natomiast kiedy zbyt wiele rzeczy jest gotowe wbudowanych, daje to ograniczone możliwości
+ na kustomizację, a często...
+ Właśnie wydaje mi się, że to jest punkt, że ta elastyczność jednak ona będzie potrzebna.
+ Tak, do tworzenia różnego rodzaju proof of concepts to się zdecydowanie może nadawać,
+ natomiast myśląc o długofalowym rozwoju opramianowania i poważnym stosowaniu testów automatycznych
+ w procesie developmentu, wtedy polecamy zainteresować się konkretnym frameworkiem,
+ konkretną technologią, najlepiej spójną z takim technologicznym, w którym pracuje zespół deweloperski.
+ A jak właśnie jeszcze nie mam zespołu deweloperskiego i zaczynam tą moją karierę z tych testami,
+ no to już wiemy, że fajnie by było jednak czegoś się nauczyć i być przygotowanym na to,
+ że z tą technologią będziemy mieć do czynienia, żeby się rozwijać, bo z tego, co powiedziałaś,
+ to każdy ten QA w końcu gdzieś tam z tą automatyzacją się zetknie, żeby się...
+ No i powiedziałem, znaczy tak to zrozumiałem trochę, że to dąży zawsze do tego.
+ Jedno zdanie gdzieś tam takie powiedziałaś, że ta automatyzacja się pojawia w rozwoju tych QA'ów, nie?
+ Tak.
+ Bo rozumiem, że mogę zostać testerem manualnym po wsze czasy.
+ Zastanawiam się.
+ Nie ma najmniejszego problemu, ale jeżeli chciałbym się dalej rozwijać,
+ to naturalnym krokiem rozwoju będzie ta automatyzacja.
+ Bo przy tych testach manualnych dojdziemy w pewnym momencie do jakiegoś muru, nie?
+ Tak samo jest przy deweloperach.
+ W pewnym momencie możesz być ekspertem jakiegoś, nie wiem, bycie ekspertem na frontendzie,
+ ale na przykład jakbyś chciał się dalej rozwijać, no to już pójdziesz w architekta,
+ albo zarządzanie ludźmi i tak dalej.
+ Więc rozumiem, że tutaj takim naturalnym krokiem też byłaby ta automatyzacja.
+ Tak, ale polecam zgłębiać wszystkie aspekty z obszaru zapewnienia jakości,
+ również te niefunkcjonalne, jak bezpieczeństwo, wydajność, dostępność,
+ bo to są rzeczy, które są często równi istotne, czasem nawet bardziej.
+ Wiele zależy od tego, nad jaką aplikacją, nad jakim produktem pracujemy i jakie są jego wymagania.
+ Bez zrozumienia potrzeb biznesowych nie jesteśmy w stanie dobrze zaplanować
+ procesu zdecydowego naszej aplikacji, więc to zawsze jest punkt wyjścia.
+ Wymagania biznesowe, oczekiwania naszych klientów, oczekiwania od aplikacji
+ w kontekście wykorzystania przez końcowych użytkowników i to w dużej mierze nakreśla
+ na obszar, którym się powinniśmy zainteresować.
+ Jeżeli aplikacja będzie się mocno rozwijać i siłą rzeczy z zakresów regresji będzie rósł,
+ to zdecydowanie moglibyśmy się zastanowić nad implementacją testowo-automatycznych,
+ aby przyspieszyć proces developmentu, wprowadzić procesy CICD, które są na tym oparte.
+ Ale wiedząc, że tworzymy np. sklep internetowy, gdzie ruch produkcyjny jest bardzo wysoki,
+ przede wszystkim powinniśmy zadbać o wydajność.
+ Jeżeli korzystamy z usług cloudowych, nie jest to rozwiązanie on-premise,
+ jest to bardziej istotne, aby sprawdzić, czy nasze mechanizmy skalowania działają tak, jak należy.
+ Więc tutaj udział testów wydajnościowych pod kątem testów skalowalności jest bardzo istotny.
+ Jeżeli tworzymy aplikację finansowaną z środków publicznych, to już standardowo,
+ może nie aż tak formalnie, chociaż już coraz bardziej, wymogi związane z dostępnością
+ są koniecznością w zasadzie do spełnienia. Więc to, czym powinni się zainteresować QA
+ przy zapewnieniu jakości danej aplikacji, wiele zależy też od tego,
+ w jakim kierunku będzie rozwijana aplikacja, co ona powinna zapewnić,
+ to w pewien sposób taki kierunek rozwoju QA nakreśla.
+ Ale mając taki domyślny start, polecałbym zainteresować się wszystkim po trochu.
+ I zobaczyć, czym się dobrze czuje.
+ Zobaczyć, w czym się dobrze czuje, w które obszar mnie bardzo interesuje,
+ bo tak jak powiedziałem na początku, z czasem konkretne role, czy konkretny zakres obowiązku
+ wpasowuje się w konkretne role, jak QA związane zapewne z automatyzacją, czy QA dostępność,
+ czy specjalista bezpieczeństwa.
+ Więc trochę to przypomina ten model kompetencji C.
+ Właśnie chciałem tutaj w tym wskoczyć, że dla mnie to wygląda jak spektrum różnych doświadczeń,
+ że to jest dokładnie taki T-shape, tylko w wersji zapewnienia jakości.
+ U nas to trochę inaczej wygląda, bo my mamy te kompetencje front-endowe, weekendowe,
+ jakieś architektoniczne, jakieś kompetencje związane z infrastrukturą itd.
+ A tu tak naprawdę te rzeczy zamieniają się na obszar dostępności, obszar wydajności, skalowalności,
+ jakieś testy infrastruktury, jakieś testy automatyzacja, testy manualne, zbieranie wymagań, tego typu rzeczy.
+ I summa summarum to buduje właśnie takie fajne spektrum.
+ Ja się totalnie zgadzam, że jeżeli tak naprawdę pierw robimy takie wyrównane wybadanie całości,
+ potem ubudujemy sobie jakąś główną specjalizację, z której jesteśmy mistrzem,
+ jednocześnie nie zapominamy o pozostałych, że one też istnieją i że warto po prostu się w tym rozwijać stopniowo.
+ A mając do dyspozycji zespół deweloperski, możemy się tym lepiej wspomagać kolegami i koleżankami zespołu.
+ Przykładowo nie czując się dobrze w automatyzacji, ale widząc, że jest wąskim gwardłem czas testów regresji,
+ które musimy wykonywać manualnie, aż prosiłoby się o to, żeby wprowadzić automatyzację.
+ Właśnie, bo ja nie mówię, że to każdy musi robić tą automatyzację, tylko czy to nie jest taki bonus dla każdego testera,
+ że może sobie swoją pracę w pewnym stopniu usprawnić, dla samego siebie nawet, nie?
+ Tak, więc bardziej bym to nazwał takim zarządzaniem jakością w zespole, kiedy dostrzegamy pewne potrzeby
+ w procesie dewelopmentu, jak chociażby implementacja testów automatycznych.
+ OK, jeżeli ja to potrafię, super, mogę pewną bazę zaimplementować, podzielić się tym zespołem deweloperskim,
+ tak żeby deweloperzy też w tym participowali, ale kiedy tych kompetencji brakuje, pracuję w zespole, więc fajnie,
+ kiedy możemy wymienić się myśleni pomysłami i zupełnie kto inny może być odpowiedzialny za implementację.
+ Ale ważne, żeby taka osoba na tym czuwała, miała o tym pojęcie, bo to tak naprawdę według mnie stricte sprowadza się
+ do roli QA w zespole.
+ Właśnie ja to tak cały czas rozumiałem, nie, że to jest tak naprawdę dla mnie strażnik jakości i to znaczy przez jakość,
+ ja rozumiem właśnie, to jest to, co Andrzej mówił, pieczątka, nie, że na samym końcu to tak naprawdę, wiesz,
+ tak jak architekt na samym końcu odpowiada za wizję architektoniczną, tak QA na samym końcu daje taką pieczątkę,
+ że to jest wykonane w jakości zgodnej ze wszystkimi naszymi standardami przykładowo, nie?
+ Natomiast jest jedna ciekawa rzecz, jest jeden mit, który chciałbym teraz obalić albo go potwierdzić.
+ Bardzo często spotykamy się z tym, że np. klienci przychodzą i mówią 100% automatyzacji. To ma sens czy nie?
+ Zastanów się, masz jeszcze 3 sekundy.
+ Zależy, co rozumiemy przez pojęcie 100% automatyzacji. Jeżeli myślimy o tym, że procesy CICD mają w pełni polegać
+ na testach automatycznych, to okej, kiedy chcemy często wydawać nowe funkcjonalności na produkcję,
+ szybko otrzymać informację zwrotną od końcowych użytkowników, wydarzać po prostu małe zmiany często,
+ kilkakrotnie w ciągu dnia, to wtedy sam proces tak w 100% najczęściej polega na automatyzacji.
+ Natomiast jeżeli chodzi o cały proces zapewnienia jakości, nie wyobrażając sobie o dodania odpowiedzialności
+ za jakość automatom, jak cokolwiek by dziś za tym kryło, to jednak wciąż pewnego rodzaju praca manualna.
+ Nie ma testów automatycznych bez testów manualnych i w drugą stronę podobnie.
+ Często to właśnie z testów manualnych, kiedy myślimy o nowych funkcjonalnościach, kiedy analizujemy
+ wymagania biznesowe, rozpisujemy test cases, różne przypadki brzegowe, automatyzacja nas w tym wspiera.
+ To jest narzędzie, z którego korzystamy, również testując manualnie i ona, wprowadzenie jej może nam
+ zapewnić większą przestrzeń, więcej czasu na przykład na testy eksploracyjne czy na żadnego rodzaju
+ testy niefunkcjonalne. Natomiast wiem, co miałeś na myśli pod tym pytaniem, czy po prostu warto
+ porzucić w ogóle testy manualne i od razu implementować testy automatyczne.
+ Bardzo często coś takiego się słyszy, że wchodzi do zespołu QAI przykładowo i w ogóle nie będziemy
+ robili testów manualnych, tylko same automaty od samego początku projektu. To jest taki mit,
+ który często słyszę i jestem ciekaw po prostu, czy to jest realnie możliwe.
+ Myślę, że to jest takie, bym powiedział, pobożne życzenie, jak to mogłoby wyglądać,
+ ale doświadczenie pokazuje, że trudno w testach automatycznych oddać w sposób, w jaki końcowi
+ użytkownicy pracują z naszą aplikacją. Żeby to dobrze zobrazować, to jest lista aktywności,
+ czy lista pewnych czeków, które testy automatyczne wychodzą. To jest powtarzona ścieżka.
+ To jest istotne, żeby potwierdzić, że na przykład Happy Puppy czy pewne negatywne scenariusze
+ również działają tak, jak należy, ale to wciąż pewien wybrany zbiór i pewne konkretne scenariusze,
+ które przechodzimy przez aplikację. Natomiast z aplikacją możemy się bawić w różny sposób.
+ Każdy pracuje z nimi inaczej i rezygnowanie w pełni z testów manualnych, poświęcenie
+ na testy automatyczne. Wydaje mi się, że jest dosyć ryzykowne i bardzo szybko moglibyśmy sobie
+ zdać sprawę z tego, że jednak to nie była dobra cycja. Czasem jest to konieczne, bo wiadomo,
+ nie możemy na przykład w przypadku testów wydajnościowych, czy nie możemy. Jest to realne,
+ żeby posadzić 1000 osób na przykład w innej sali, żeby testowały konkretne endpoint,
+ czy on jest wystarczająco wydajny, czy nie. Ale automatizacją się wspieramy tutaj w tym momencie.
+ - Trzeba mieć odpowiednio dobrze wyskalowaną firmę, 2000 czy 3000 pracowników, żeby móc...
+ - Albo zatrudnić niektórzy. - Albo zaprosić studentów też.
+ Są różne opcje, natomiast ja się zgadzam z tym, że porzucenie tak naprawdę tej manualności
+ testów na rzecz 100% automatyzacji, to jest dla mnie też takie pobożne życzenie.
+ Że to jest praktycznie niewykonalne do zrobienia. Przecież nie potrafię sobie wyobrazić tego,
+ jakby to miało działać, w szczególności przy częstej zmianie feature'ów, kiedy te testy
+ też automatyczne będą wymagaliły tak naprawdę do stosowania. Nie potrafię sobie tego wyobrazić
+ przy takim próbie pokrycia wszystkich możliwych, nawet najmniejszych przypadków automatyzacją,
+ które doprowadziłyby do tego, że te testy, jeżeli by były podpięte pod CI, to by się odpalały
+ i trafały dość długo. - Tak, to jest gdzieś tam kolejny problem
+ w czasach tych testów, w jaki sposób wyselekcjonować konkretne zbiory testów do tego,
+ żeby procesy były optymalne, więc cały temat optymalizacji procesują zapewne jakości.
+ Myślę, że nadałaby się na sam odcinek. Natomiast to, kiedy myślimy o takim dążeniu
+ do jak największej automatyzacji naszych procesów, jest ponowno fajnym kierunkiem,
+ w którym warto zmierzać, bo to przyspiesza proces developmentu, ale to tak jak z pokryciem
+ testami jednostkowymi kodu. Dążenie do stuprocentowego pokrycia niekoniecznie ma sens.
+ Na 70-80% tak jest to przyzwoity poziom. I z automatyzacją jest podobnie.
+ Warto się tym spierać, to przyspiesza naszą pracę, daje przestrzeń na inne aktywności,
+ a to jest wciąż narzędzie, a nie opcja, którą wybieramy albo-albo.
+ - Tutaj często się to pojawiało, że automatyzacja super się sprawdza, na przykład przy testowaniu
+ regresji. Dla mnie to jest super przypadek, że zamiast znowu brać tę osiągę,
+ wrzucać ją na stół i każdy po kolei pierwsze.
+ - Ale to też chyba chodzi o to, żeby te testy były dobrze tam opisane wtedy i przygotowane
+ właśnie te automaty do tej regresji.
+ - Tak, sama implementacja to jedno. Bardzo istotna jest praca, która jest wykonana wcześniej.
+ Zgodnie z podejściem shift lab testing, kiedy dbanie o jakichś zaczyna się już bardzo
+ wcześnie na te wyanalizy wymagań, kiedy czasem jesteśmy w stanie odrzucić w ogóle pewne
+ funkcjonalności albo je zmienić w trakcie refinementu, że jednak to będzie wyglądało
+ inaczej i koncepcja w ogóle na tą funkcjonalność się zmienia. Później przez
+ wsparcie w tworzeniu testów jednostkowych chociażby, dowiedziałem się ostatnio,
+ w przykład z jednego z QA'ów z mojego zespołu, kiedy klient poprosił QA'a o to,
+ aby recenzował testy jednostkowe swoich developerów pod kątem zasadności biznesowej
+ czy konkretnej przypadki. - Ja mam fajny case.
+ - Ja mam jeszcze ciekawszy przypadek. Ja mam przypadek, gdzie to testerzy pisali
+ testy jednostkowe. - Tak, to też się zdarza.
+ - Dobra, a ja mam takie pytanie, bo to też bym chciał, żeby się obalił albo powiedział
+ wszystkim testerom, że tak nie należy robić. I chodzi mi o testy manualne, które
+ konstrujecie tym starym słynnym dowcipem, jak wchodzi QA do baru, zamawia 70 piw,
+ wstaje od baru, podchodzi do baru, zabawia -999.999 piw, wstaje od baru,
+ podchodzi do baru, zamawia szynę kolejową. Chodzi mi teraz o testy manualne,
+ które czasami testerzy wykonują właśnie przy jakichś formularzach i innych rzeczach,
+ gdzie są totalnie odklejone od rzeczywistości. Czy takie testy mają sens czy nie?
+ - Jeżeli chodzi o kwestie, takie aspekty biznesowe, to różnie to wygląda. W sensie
+ niekoniecznie takie skrajne przypadki są istotne, bo najprawdopodobniej produkcyjnie
+ użytkownicy będą posługiwali się danymi, które jesteśmy w stanie przewidzieć
+ i sensownie zaproponować na samym początku. Natomiast myśląc o aspektach
+ niefunkcjonnych, jak chociażby bezpieczeństwo, bawienie się z danymi
+ czasami pokazuje pewne luki, których nie przewidzieliśmy w trakcie implementacji
+ i pozwala naprowadzić na pewne ścieżki w aplikacji, które możemy podrążyć
+ kolejne błędy, kolejne luki, więc czasem to może pozornie się wydawać,
+ bezsensownie wykorzystywanie tak ekstremalnych danych testowych,
+ ale czasem warto się tym pobawić, bo produkcyjnie to też się może wydarzyć.
+ Różne algorytmy za różnymi botami na przykład stoją i jak to zostało zaprogramowane,
+ tego nie wiemy, a te boty również w jakiś sposób są obecne na naszych stronach,
+ w naszych aplikacjach i próbują różnymi drogami wejść do przykładowo
+ poufnych danych i je pozyskać, więc na pewno dobór danych testowych
+ powinien być sensowny pod kątem domeny biznesowej, pod kątem końcowych
+ użytkowników, na czym się m.in. powinna też opierać walidacja
+ wspomnianego formularza, ale żeby czasem nie wpisać czegoś
+ ekstremalnie dziwnego, nie widzę nic przeciwko, przy czym nie skupiamy się
+ na tym zbyt moc, chyba że faktycznie gdzieś szybko znajdziemy, że o,
+ kurczę, tam coś tutaj nie zgadza się. - To może wywołać jakiś problem.
+ - To wtedy zapala nam się już żółta lampka, trzeba podróżnić dalej,
+ ale raczej traktowałbym to jako taki dodatek.
+ - Andrzej, wiesz, jak patrząc po tym, co ludzie robią, jak zaczynają się wyprzedaże
+ na Steamie albo na Microsoft Store, jak szukają wszystkich możliwych look,
+ to myślę jednak, że dobrze, żeby...
+ - Ale to wiesz, to Steam-Steamem u nas było bardzo popularnie.
+ Jeden z naszych deweloperów pisał w ogóle jakąś automatyzację czy jakiś skrypt
+ do zamawiania węgla, jak go zaczynało brakować.
+ - A słyszałem.
+ - A to już bardziej zahaczało scrapery, prawda, które gdzieś tam, czy boty.
+ - Prawie jak testy automatyczne.
+ - Często frameworki, które służą do automatyzacji leżą na podstaw
+ wszelkiego rodzaju scrappingu czy za różnego rodzaju botami.
+ Nieraz pisałem boty, które, kiedy jeszcze nie było na przykład funkcjonalności
+ zwadzonej z powiadomieniem o dostępności jakiegoś produktu na stronie,
+ tworzyłem bota, który cyklicznie wchodził, sprawdzał, czy już jest dostępna dana rzecz do zakupu.
+ - Ale tak jest, ja pamiętam, że właśnie robiłem przeróżne crawlery,
+ to w którymś momencie, pierw używałem Selenium oczywiście,
+ a potem w którymś momencie przeskoczyłem na Papytira.
+ Obecnie, jak już mam coś wpisać tego typu, to Playwright,
+ że ta ewolucja tu przeszła, ale to jest ewolucja 1 do 1, po prostu.
+ Tak naprawdę robię testy automatyczne w pewnym stopniu tej strony.
+ Tylko takie...
+ Też muszę wypełnić te formularze wszystkie.
+ - Testuje na przykład proces wyszukiwania.
+ - Nie nazwałbym tego testami automatycznymi, nazwałbym to automatyzacją pewnego procesu,
+ który Cię interesuje. - O, okej.
+ - Natomiast to, co jest fajne, to co jest widoczne w pracy zespołu developerskich,
+ kiedy myślimy o automatyzacji, to to, że coraz częściej deweloperzy partycypują.
+ Tak jak powiedzieliście, że czasem QA-y byli odpowiedzialni,
+ czy są odpowiedzialni za tworzenie testów jednostkowych,
+ częściej i chętniej deweloperzy partycypują w implementację testów automatycznych
+ zespołów deweloperskich, w których pracują.
+ Frontendowcy bardzo mocno interesują się back-endowcem, back-item.
+ Back-endowcy również tworzą testy dla back-endu,
+ dla komunikacji na warstwie API.
+ To jest wszechobecne i to pokazuje, jak zmieniła się ta relacja
+ między QA-ami a deweloperami na przestrzenie lat.
+ Kiedyś w rołowie, kto więcej błędów zgłosi.
+ A teraz zespół jednak, nie?
+ A teraz tak, pracują razem, jedni od drugich się wiele nauczyli,
+ wiedzą, jak sobie pomagać, jak mogą się uzupełniać
+ i mają tą świadomość, że wspólnie odpowiadają za jakość.
+ Według mnie bardzo rozwojowe i trzymam kciuki, że ten trend się utrzyma
+ i że zespoły będą coraz bardziej samodzielne i w pełni funkcjonalne.
+ Nie tylko pod kątem obszaru QA, tak samo jest i Frakt Struktura,
+ kiedy mówimy o DevOpsach.
+ Deweloperzy często też w tym obszacie się angażują.
+ DevOps, mój ulubiony temat. DevOps to kultura, nie stanowisko.
+ To prawda, to prawda.
+ Jest jedna rzecz, o której fajnie powiedziałeś przy okazji,
+ właśnie jak rozmawialiśmy o procesie utrzymywania jakości,
+ że właśnie ten proces trzeba zaprojektować, trzeba go przygotować
+ i mi od razu z tyłu głowy, jak słyszę, projektowanie procesu,
+ to w przypadku aplikacji takiej infrastruktury, architektury
+ od razu mam w głowie architekta, a kojarzę, że jest taka rola architekt testów.
+ Co to jest i co robi?
+ Architekt testów przede wszystkim jest w moim rozumieniu rolą,
+ która jest istotna w przypadku dużych aplikacji,
+ albo kiedy mówimy o refaktoringu aplikacji ze Stanów,
+ kiedy chcemy odświeżyć tak technologiczny.
+ Jest to rola, która czuwa nad obszarem testów automatycznych,
+ nad infrastrukturą testów automatycznych,
+ sposobem implementacji na różnych warstwach,
+ edukując przy tym wszystkie zespoły deweloperskie,
+ które pracują nad rozwojem danego produktu.
+ Przy dużych produktach bardzo często jesteśmy podzieleni
+ na mniejsze zespoły projektowo odpowiedzialni,
+ które są odpowiedzialne za konkretne fragmenty czy konkretne serwisy.
+ I w tych zespołach mamy właśnie te cross-funkcjonalne kompetencje.
+ Natomiast tak w przypadku architekta projektującego aplikacje,
+ architekt testów odpowiada za to, aby przygotować framework
+ i całe rozwiązanie, z którego będą mogły skorzystać
+ wszystkie zespoły deweloperskie współtworząc tak naprawdę
+ jeden duży produkt czy aplikację.
+ Jest to osoba, która wyznacza pewien kierunek,
+ która definiuje pewne standardy, uczy wszystkie zespoły deweloperskie.
+ Jest takim konsultantem, ale też nadzorcą tego,
+ czy aby na pewno testy rozwijamy w właściwym kierunku,
+ może być code review konkretnym osobom w zespole projektowym.
+ - To jest taki ciekawy punkt. Właśnie powiedziałaś, że framework.
+ Jak ja słyszę framework, to wiesz, przez to, że jestem techniczny,
+ to rozumiem, że to jest coś technicznego.
+ Natomiast mam wrażenie, że tutaj ten framework, to nie są tylko rzeczy techniczne,
+ to jest jak naprawdę zbiór pewnych reguł,
+ którymi będziemy się posiłkować w procesie testowania całego tego systemu,
+ który jest zaprojektowany. Dobrze to rozumie?
+ - Tak, tak. To jest osoba, która nie tylko implementuje,
+ ale definiuje dobre praktyki i standardy, którymi poruszamy się w obszarze zapewnienia jakości.
+ Architekt testów może być mocniej kojarzony z tym obszarem automatyzacji,
+ ale podobnie to wygląda w kontekście testów wszelkiego maści,
+ testów niefunkcjonalnych, jak wydajnościowe.
+ Ale też osoba, która standardy związane z przeprowadzeniem testów manualnych
+ może definiować. Ktoś, kto tak górnolotnie... - Ustawi strategię.
+ - Tak, ustala strategię pracy. W poprzednich filmach, w których pracowałem,
+ trochę taką rolą był lider zespołu QA. My jako QA partycypowaliśmy,
+ oczywiście w pewnym rozwiązaniu, ale można powiedzieć, on był takim nadzorcą.
+ I największe zastosowanie tej roli widzę właśnie w dużych aplikacjach,
+ które są podzielone na mniejsze serwisy, gdzie taka osoba pozwala zachować
+ tak naprawdę spójność, żeby nam się to nie rozjechało, bo kiedy byśmy oddali
+ w pełni tę odpowiedzialność zespołu nowoleperskim, mogłoby być tak,
+ że czując zbyt dużą autonomię, mogłoby gdzieś tam skręcać niekoniecznie
+ w tym samym kierunku z rozwojem swojego repozitorium.
+ - To jest fajne, że tutaj będziemy mieli selenium, tu będziemy mieli saj presa,
+ a tu jeszcze będziemy robić w playwrightie. - To może być uzasadnione pod kątem...
+ - Ten mikroserwis w Pythonie, ten w Java, a ten w Node.
+ - A kostka, wiesz, rzucamy, co nam wylosujesz dzisiaj.
+ - To może być uzasadnione pod kątem tego jednego zespołu i usługi za jaką odpowiada,
+ ale patrząc całością jednak dobrze jest to ubrać w jedne ciuchy i trzymać
+ pewnych standardów, więc jest to znowu rola, która też pojawiła się z czasem wcześniej.
+ Ta odpowiedzialność mogła być trochę rozmiotna, natomiast teraz może nie słyszy się
+ o niej bardzo często, ale jest to pewien objaw ewolucji, jaka zaszła w obszarze
+ zapewnienia jakości, że również oprócz architekta systemów, architekta aplikacji
+ pojawia się tak oyleg architektystów. - Wiesz, wydaje mi się, że to jest coś
+ związane po prostu ze skalą rozwoju aplikacji, że kiedyś to systemy były
+ prawdopodobnie trochę mniejsze. Teraz obecnie, gdy wchodzą architektury
+ rozproszone, kiedy musimy mieć odpowiedzi na to, jak będziemy testować dostępność,
+ jak będziemy testować jakieś różne obszary, tych rozwiązań jest multum,
+ to nie jest tak, że jest jedna słuszna opcja, trzeba tak naprawdę wziąć różne
+ przypadki, trzeba też odpowiedzieć na pytanie, do jakiego poziomu jakości
+ tak naprawdę będziemy celować, jak go osiągniemy, czy ma być to pokrycie
+ na poziomie 50% czy 100%, to są wszystko pytania, na które ktoś musi odpowiedzieć.
+ I teraz, gdyby to zrzucić wszystko na jedną osobę, kiedyś podejrzewam, że gdybym
+ miał takiego typu pytania, to pewnie bym poszedł po prostu do architekta
+ rozwiązania biznesowego, ale patrząc na to, jak właśnie zaczęły się pojawiać
+ coraz to nowe tematy, na przykład tematy związane, jakie serwisy na Cloudie
+ będziemy wykorzystywać, jak będziemy to wszystko integrować itd., to te osoby
+ już nie są w stanie tego tak naprawdę ogarnąć, więc dla mnie ten aspekt
+ związany właśnie z testowaniem to po prostu jest taki wycinek, który został
+ wyciągnięty za odpowiedzialności, osobna osoba, osobna tak naprawdę
+ specjalizacja, która się pojawiła, która ma na celu po prostu zapewnienie
+ właśnie jeszcze większej jakości poprzez posiadanie takiej osoby.
+ I totalnie się zgadzam, że to właśnie jest fajne w przypadku takich większych
+ aplikacji, w tych mniejszych, gdzie budujemy jakąś prostą appkę, jeden serwis
+ z jedną podstroną, może nie podstroną, z jedną SPAC-ą, z jedną
+ aplikacją webową, to może to nie ma aż takiego znaczenia, aczkolwiek i tak
+ uważam, że tutaj też ma fajny punkt, bo taka osoba może w pewnym stopniu
+ ustalać, powiedziałbym takie, właśnie robić za konsultanta, robić za taki
+ parasol technologiczny na większą ilość mniejszych projektów, gdzie wiadomo,
+ że na przykład mamy pewne spójność rozwiązań, a nie, że na lewo to,
+ na prawo to, tutaj tamto, tutaj coś jeszcze innego.
+ Tak, tak. I przy dużych aplikacjach, też również element, który pojawi się
+ z czasem, o którym całkiem niedawno się dowiedziałem, pojawi się nawet
+ taka terminologia, taki model, test, model integration, który pokazuje
+ stopień dojrzałości procesu zapewnienia jakości w aplikacjach.
+ Więc oprócz nowych ról pojawiły się również narzędzia, które pozwalają nam
+ lepiej zarządzać jakością w aplikacjach, które tworzymy, w sensie w ramach
+ zespołów, w których pracujemy na rozwój aplikacji, więc fajnie jest szukać
+ tej przestrzeni w swoich zespołach developerskich, mam na myśli tej
+ rolę QA przede wszystkim, aby patrzeć na jakość aplikacji szeroko, nie tylko
+ pod kątem testów funkcjonalnych, ale również testów niefunkcjonalnych,
+ a pod kątem optymalizacji procesu developerskiego. Wtedy naprawdę mówimy
+ o prawdziwej roli QA w zespole projektowym, w zespole developerskim.
+ Wiesz, dla mnie to jest takie, tak naprawdę nie tyle jakość aplikacji,
+ to jakość całego procesu dostarczania tej aplikacji, w sensie całego
+ developmentu, jak to wygląda. I wiesz, dla mnie to nie są tylko rzeczy
+ typu "tu musimy mieć test automatyczny", to jest też często określenie "okej,
+ może potrzebujemy mieć jakiś konkretny poziom dokumentacji, jakiś konkretny
+ poziom procedur opisanych procesów", które właśnie możemy zapewnić.
+ To tak może dziwnie brzmieć, ale to też jest jakość. Procedury zapewniają
+ w pewnym stopniu wyższy poziom, wyższą powtarzalność.
+ - Zdecydowanie. Czasem potrzebne jest stworzenie instrukcji dla
+ końcowych użytkowników. - Dokładnie.
+ - A często QA jest tą osobą, która oprócz analityka biznesowego ma największą
+ wiedzę domenową, bo jednak najczęściej zna aplikację bardzo dobrze, testując ją
+ na wszystkie różne możliwe sposoby, deweloperzy aż tak szerokiej wiedzy
+ aplikacji nie mają. - Totalnie się zgadza.
+ - Oni stąd się skupiają na rozgrywach dokumentacji, więc siłą rzeczy, na przykład
+ tworzenie dokumentacji wszelkiego i wszelkiej maści jest również pewnym
+ standardem, który w obszarze zapewnienia jakości możemy wprowadzić.
+ To ułatwia proces onboardingu, nawet pracowników. Można oczywiście podzielić
+ na takie aspekty techniczne, bardziej biznesowe, ale to też jest element, od którego
+ wiele później zależy, bo myśląc o nowych wymaganiach znowu praca analityczna
+ bardzo mocno wpływa, jak będzie wyglądał proces dewelopmentu, testu dostarczenia.
+ Więc szukanie tego pola, które możliwie najlepiej wpłynie na jakość
+ rozwijanej aplikacji jest tym, co przede wszystkim w mojej ocenie powinno
+ przyświecać roli QA-a. Nie wychodzić ze schematów, że zawsze automatyzacja,
+ zawsze dokumentacja. OK, są pewne standardy, które dobrze zachować,
+ ale to jest pewnego rodzaju drogowskaz, który powinien nam gdzieś tam przyświecać.
+ Natomiast jak czujemy, że w naszej aplikacji to, co mówiliśmy na samym początku,
+ kwestie biznesowe rozumiemy i wiemy, po co robimy te aplikacje, to to w zestawieniu
+ z dobrymi praktykami i standardami powinno być kierunkiem rozwoju procesu,
+ czy właściwie definiowania procesu zapomnienia jakości, jeżeli takiego procesu nie ma.
+ Myślę, że to jest świetny tak naprawdę punkt jako podsumowanie całej tej dzisiejszej rozmowy,
+ właśnie co jest tak naprawdę istotne tutaj. Myślę, że to też jest mega wartościowe
+ dla naszych słuchaczy. To jest powód, dla którego teraz klikamy lajki, suby i dzwoneczki.
+ Dla Marcina. Dla Marcina.
+ Marcin, mega dzięki za tą dzisiejszą rozmowę.
+ Jest jeszcze jedno pytanie, które musimy dodać każdemu gościowi.
+ Dobrze.
+ Taby versus spacje. Ten podcast nazywa się dokładnie tak.
+ Taby versus spacje.
+ I to jest ku temu powód. Zbieramy, robimy taką statystykę, analizę ogólnopolską,
+ co się wykorzystuje ostatecznie w naszym kraju, chodząc i pracując w IT.
+ Jak tam u was w teamie? Taby czy spacje?
+ Trudno mi mówić za zespół swój, ale osobiście używam tabów.
+ Mam podejrzenie, że to powiązane jest z Pythonem.
+ Tak. Bardzo uczy takiej estetyki zachowania odpowiednich wcięć.
+ Ale wiesz, my też klikamy tab, finalnie zamieniany na spacje pod spodem,
+ ale jednak klawisz ten sam.
+ Tak, to jest tab, w którym podtrumkujemy się cztery spacje.
+ Czyli taki ukryty tab, jak my.
+ Podobnie jak z testami manualne versus automacja, taby versus spacje.
+ Raczej bym utożsamiał to ze sobą, aniżeli wprowadzał konkurencję.
+ Nie no, my tu potrzebujemy mieć trochę kontrowersji, musi być trochę wojny.
+ Ten podcast na tym został zbudowany, to jest bardzo istotny filar.
+ Marcin, jeszcze raz wielkie dzięki, widzę, że dalej uśmiechnięty.
+ Rozumiem, że będziesz polecać innym headom.
+ Tak, będę zachęcał przede wszystkim do uczestnictwa.
+ Ja bardzo dziękuję za zaproszenie, sam nie wiedziałem, co będzie się kryło za naszą rozmową,
+ ale mam nadzieję, że wyszła z tego całkiem wartościowa treść,
+ która będzie interesująca dla naszych widzów i słuchaczy.
+ No i kto wie, może znowu do zobaczenia w innym temacie.
+ Bo myślę, że jest jeszcze co odkrywać na tym polu.
+ Myślę, że jak najbardziej tematów jest wiele.
+ W tym temacie, gdyby pojawiły się jakieś pytania,
+ to wszystkich zachęcamy do wysyłania maili na podcast@tsh.io
+ lub pisania na naszym Discordzie tsh.io/programowanko.
+ Można też śmiało pisać do nas na LinkedIn.
+ Nie myślę, że do Marcina.
+ Marcin też się nie umie.
+ Zapraszam.
+ No i oczywiście komentarze zachęcamy wszystkich.
+ Staramy się odpisywać, jak tylko to możliwe.
+ I w razie, jeżeli nie potrafimy odpowiedzieć,
+ będziemy robić redirect do Marcina.
+ Dokładnie. Jestem na to gotów.
+ Dobra. Marcin, jeszcze raz wielkie dzięki.
+ Kawał superwiedzy. Także odcinek na pewno będzie idealny.
+ No, z tym idealnym bym powątpiał, bo to wiecie.
+ Ale dobrze do tego możemy, bo to jak z ich ością.
+ My tu mamy...
+ Zawsze się znajdzie coś, co mogło być lepiej,
+ ale myślę, że wyszło całkiem nieźle,
+ więc dziękuję.
+ My tu mamy niezły proces zapewnienia jakości.
+ Tak jest.
+ Wbrew pozorom, przy produkcji tego typu materiałów to też jest istotne.
+ No widzisz.
+ To jest wszechobecne.
+ Zresztą jak rozmawiamy o czymkolwiek, łatwo jest ocenić,
+ czy coś jest dobrej, czy złej jakości.
+ Za tym się kryje pewien proces, który się do tego przyczynił.
+ Podobnie jest oprogramowanie.
+ Prawdziwe head of Q&A.
+ Dokładnie.
+ Więc Marcin, jeszcze raz dzięki wielkie i do usłyszenia.
+ Dzięki serdeczne. Hej.

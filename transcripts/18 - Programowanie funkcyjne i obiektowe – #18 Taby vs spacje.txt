@@ -1,0 +1,242 @@
+ Witam Cię w podcaście "Tabby vs. Spacie",
+ miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef działu front-end w The Software House.
+ Andrzej, o czym w ogóle dzisiaj będziemy mówić?
+ A dzisiaj będziemy troszeczkę o oprogramowaniu.
+ A to jak zwykle, tylko i wyłącznie kodzenie.
+ Natomiast będzie specyficznie, bo Ty jesteś ze świata front-endowego,
+ ja ze świata backendowego, wrócimy do korzeni,
+ porozmawiamy o tym czym tak naprawdę różni się takie programowanie funkcyjne
+ od programowania obiektowego i które z nich tak naprawdę ma obecnie większy sens.
+ Ok. Challenge accepted.
+ Challenge accepted.
+ Więc skąd w ogóle się wzięła ta dyskusja funkcyjne kontraobiektowe?
+ Wiesz co, dla mnie, z mojej perspektywy wzięła się od momentu jak React przeszedł na wersję funkcyjną.
+ Dobra, ale to raczej było dość niedawno, nie?
+ A ta wojna wydaje mi się, że ona trochę tak istnieje od, nie wiem, dla mnie np. co najmniej z 7, 6, 5 lat.
+ Coś koło tego, że ja już kojarzę wtedy, że pojawiały się właśnie te tematy programowania funkcyjne, programowania obiektowe.
+ No, ja pamiętam Elm, tak próbową zawładnąć.
+ No dokładnie, jak zaczął pojawiać się Elm, jak Haskell zaczął wchodzić coraz mocniej do mainstreamu.
+ Tak, i od razu dajmy, że te dwa języki to jest programowanie funkcyjne.
+ No tak, to są, to jest takie prawdziwe programowanie funkcyjne.
+ No ale właśnie, ja jeszcze pamiętam, w czasach, tak jak, nie wiem, otworzyłbym sobie teraz Wikipedię,
+ to i próbowało znaleźć różnicę pomiędzy programowaniem obiektowym a funkcyjnym,
+ to dostanę taką bardzo prostą definicję, że programowanie obiektowe jest programowaniem imperatywnym,
+ programowanie funkcyjne wykorzystuje mechanizmy programowania deklaratywnego, nie?
+ Oczywiście wszystko jasne, nie? Jest to oczywiste, możemy kończyć temat, nie?
+ Oczywista oczywistość, stary, to nawet w ogóle, ale czekaj, bo musimy mieć zwycięzcę.
+ No właśnie, więc zaczęli może od tego, powiem, czym tak naprawdę jest to programowanie imperatywne?
+ Imperatywne, nie deklaratywne.
+ Tak.
+ Ja bym wolał o tym deklaratywnym mówić.
+ No to możesz mówić deklaratywne, nie, bo generalnie, jak sobie, wiesz, wyobrazimy sobie, nie wiem,
+ mamy zadanie, nie, do zrobienia, posortowanie tabelki, nie, jakiejś arajki, nie?
+ To programowanie imperatywne to jest to, o którym mówi...
+ Krok po kroku.
+ Tak, tak, dokładnie, że mówię, weź tam pierwszy element, sprawdź, czy one się porównują,
+ czy on jest większy, mniejszy, wróć z powrotem na początek, robimy wręcz pętel jakiegoś fora, waila,
+ co tam chcemy, nie?
+ I działamy.
+ I działa, nie? Natomiast programowanie...
+ Deklaratywne i to właśnie chciałem powiedzieć, to w przypadku tego araja będzie się sprowadzało
+ do polecenia posortuj tego araja.
+ No tak.
+ A to, co się dzieje pod spodem, to w sumie nas nie interesuje, nie?
+ Że to jest takie, nie wiem, zenkapsulowanie, zamknięcie, ukrycie pewnej, pewnej logiki, nie?
+ Tylko teraz, wiesz, jak ja na to tak spojrzę, to równie dobrze mógłbym sobie zrobić klasę, nie?
+ Która będzie, nie wiem, klasa sorter, która będzie miała metodę posortuj, do której przekażę arajkę
+ i w sumie mam to samo.
+ Okej, a czy ona będzie odporna na jakieś efekty uboczne i tak dalej?
+ No jeżeli przekażę do tej klasy, do tej funkcji, jako parametr, tą metodę, to w sumie tak, nie?
+ Ma sens.
+ Ma sens. I wydaje mi się, że...
+ Czyli to będzie programowanie deklaratywne i imperatywne.
+ No tak, bo, znaczy generalnie, wiesz, w każdym programowaniu funkcyjnym gdzieś tam pod spodem
+ muszą być te niskopoziomowe instrukcje, nie?
+ Natomiast programowanie funkcyjne bardzo często łączy się z dwoma takimi podstawowymi zasadami, nie?
+ Pierwsza to, że funkcje są tak naprawdę głównym elementem, to jest to first class citizen, tak zwane, nie?
+ Oraz, że duża część tych funkcji, albo że ogólnie wszystkie te funkcje powinny być pure.
+ Tak, czyste funkcje, no.
+ Więc co to są czyste funkcje?
+ Czyste funkcje, no te funkcje, które właśnie, na które nie wpływają te, nie mają tych tak zwanych side-efektów,
+ czyli efektów ubocznych.
+ Dla przykładu proste dodawanie, tak? Zawsze jak damy, nie wiem, dwie te same wartości, to wynik zawsze będzie ten sam, nie?
+ Czyli rozumiem, że na przykład jeżeli sortujemy tabelkę, nie?
+ To nie zmieniamy tej tabelki, tylko zwracamy nową tabelkę już posortowaną, bo to jest jedyny sposób, żeby to uzyskać, nie?
+ Tak, dokładnie.
+ Czyli tak naprawdę teraz wracając do tego przykładu obiektowego, tak, ja będę tutaj do tego co chwilę wracać,
+ to jeżeli mamy naszą klasę sortującą i przekazujemy tam przez parametr tablicę i po prostu sortujemy tamtą tablicę,
+ to w sumie to nie jest pure function, nie?
+ Natomiast jeżeli zrobię sobie, nie wiem, klona, tego klona posortuję i zwrócę go z powrotem, to już jest.
+ No bo to jest inna tablica, nowa, no wtedy tak, no ale zobacz ile roboty dookoła.
+ No tak, no trzeba napisać cały ten kod tutaj na prawo i lewo, wydajnościowo też prawdopodobnie to, no wydaje się, że będzie chyba wolniejsze.
+ Wiesz co, robiłem też jakiś taki mały research właśnie w przypadku Reacta i tak dalej, gdzieś tam jest powiedziane,
+ że na przykład przy Reactie to jest stosowanie podejścia funkcyjnego, powinno być szybsze, nie?
+ Ale nie ma jakichś takich jasnych, wiesz, że o, będzie 20% szybciej, będzie 10% szybciej, nie?
+ Powinno być i teoretycznie jak na to popatrzysz, to tak, powinno być, nie?
+ Bo bardzo często argument, który się słyszy właśnie przy takiej, nazwijmy to wiesz, wojnie funkcyjne obiektowe,
+ no jest, jest taki, że przy programowaniu obiektowym będziemy pisać o wiele więcej kodu.
+ I prawdopodobnie to jest prawda, tak szczerze.
+ Ja obstawiam, że tak.
+ Prawdopodobnie.
+ Naprawdę, nieprawdopodobnie.
+ No właśnie ja nie jestem pewien, właśnie jest to dla mnie trochę ciężkie do zobrazowania, nie?
+ Bo pomijając ten główny blok, klas, bla, bla, bla, nie?
+ To w przypadku programowania funkcyjnego na pewno będziemy, z założenia, żeby wszystko było pure,
+ to będziemy to dekomponować na większą ilość funkcji.
+ No tak.
+ Żeby zrobić pewną enkapsulację albo jakieś wstrzykiwanie zależności, to i tak będziemy używać higher order function,
+ czyli musimy mieć kolejną funkcję stworzoną, coś, co w programowaniu obiektowym zastąpilibyśmy po prostu konstruktorem.
+ Zgadzam się.
+ Ok, dobra, prawdopodobnie.
+ W szczególności teraz, wiesz, ja patrzę trochę z punktu widzenia TypeScriptu albo wielu frameworków,
+ które są obiektowe, gdzie wstrzykiwanie tak naprawdę robimy, możemy robić przez wszelkiego rodzaju dekoratory,
+ notacje, nie? Tego typu mechanizmy, które powodują, że nawet tego konstruktora nie potrzebujemy mieć,
+ tylko mamy zmienne od razu, nie? I jestem ciekaw, tak nie jest, to dla mnie ten argument zawsze jest problematyczny,
+ żeby go naprawdę zrobić, bo przy małych funkcjach, przy małych jakichś takich funkcjonalnościach,
+ rzeczywiście programowanie funkcyjne będzie i czytelniejsze, jestem pewien.
+ No łatwiej się to rozumie na pewno.
+ I będzie, będzie miało mniej kodu. Pytanie, czy przy dużych rzeczach rzeczywiście tak będzie.
+ No zastanawiające.
+ Bo React w moim zdaniem jest ciekawym przykładem, bo jestem ciekaw, jakie jest twoje odczucie,
+ czy rzeczywiście teraz tworzycie mniej kodu niż dawniej, jak musieliście robić komponenty klasowe,
+ bo React kiedyś był klasowy.
+ Wiesz co, myślę, od razu jak o tym powiedziałeś, zacząłem się zastanawiać i dlatego tak strzeliłem, że tak,
+ bo tak mi się wydaje, że wcześniej jak mieliśmy te komponenty klasowe, to faktycznie tego kodu było więcej.
+ Ale nie jestem do końca przekonany, bo ja pracując przy komponentach klasowych, w 90% używają też Reduxa,
+ z którego teraz nie korzystamy na rzecz kontekstu. I wiesz, i nie jestem sobie w stanie teraz wyseparować w mojej głowie,
+ ile tam było narzutu też tego Reduxowego, architektury, żeby przełożyć to na same klasy w stosunku do samych funkcji,
+ patrząc z perspektywy całej aplikacji. I tak nie wiem, dlatego zgodzę się z tobą tutaj,
+ że prawdopodobnie teraz jest mniej tego kodu, ale nie dałbym sobie obciąć za to ręki, bo mógłbym jutro chodzić bez ręki.
+ No ale dobra, to skąd w ogóle wziął się ten ruch, ta, nie wiem, wzmożona popularność właśnie programowania funkcyjnego?
+ -Wiesz co, ale jedna rzecz to jest ta mniejsze, mniejszy narzut kodu i tak dalej, ale są też inne rzeczy gdzieś tam, nie wiem.
+ Przy funkcjach raczej staramy się unikać współdzielenia stanu z takich rzeczy. Są mimo wszystko łatwiejsze do testowania niż klasy,
+ czy tam obiekty. -Pod warunkiem, to znowu będę się tak, muszę się wciąć, bo generalnie zgodzę się z tym,
+ że funkcje są mniej problematyczne do przetestowania, bo pozwalają na mniej, nie? -Tak.
+ -No jeżeli chcemy, natomiast coś źle użyte w przypadku np. JavaScriptu, jeżeli będziemy się odnosić do kontekstu globalnego,
+ okaże się, że jednak te rzeczy nie będą testowane, nie? To jest dokładnie, i teraz czemu o tym mówię, bo dla mnie, z mojej perspektywy,
+ to jest dokładnie to samo, co problemy z testowaniem klas. Jeżeli mamy źle zaprojektowane klasy, nie stosujemy się, właśnie chodzi o to,
+ że klasy dają nam szereg programowania obiektowe, ma szereg reguł i zasad, które, praktyk, które powinniśmy stosować.
+ To nie jest ten słynny solid i tak dalej, nie? I tak naprawdę wszystkie te zasady, wszystkie te literki, ich głównym celem jest sprawić,
+ żeby ten kod obiektowy był na tyle wysokiej jakości, żeby był prosty do dewelopowania, nie? I m.in. testowania, bo jeden z tych punktów tam będzie mówić,
+ że to jest łatwiej testowane. -Ok, i teraz pytanie, czy zapewnienie takiej jakości kodu nie przysparza nam więcej pracy niż osiągnięcie tego samego,
+ pisząc kod funkcyjny? -I to jest dobre pytanie, nie? To jest, to jest dobre pytanie. Natomiast ja bym to obrócił trochę inaczej, nie?
+ Czy skoro i tak uczymy się programowania obiektowego, to czy więcej czasu nie zajmie nam przejście z mindsetu obiektowego na funkcyjny po to,
+ żeby robić dobry kod funkcyjny? -Tu się zgodzę. -Czy po prostu nie powinniśmy się poczekalić z obiektówki? -Nie, tu się zgodzę, tu się zgodzę od razu, nie?
+ A czy tutaj mówię, to nie jest tak, że my nie jesteśmy w stanie napisać tego obiektowo, nie? Tylko w tym momencie to, jak porównujemy, to ten dobry jakościowo kod obiektowy,
+ no on będzie faktycznie trudniejszy niż... inaczej, będzie wymagał więcej pracy niż ten, niż ten kod funkcyjny. -Co ciekawe i tu, i tu, no sorry, ale nie ma opcji,
+ żebyśmy pisali wysokiej jakości kod, jeżeli nie znamy pewnych wzorców, no. -Tak. -Higher Order Function to nic innego jak Dependency Injection, nie?
+ Czyli jeżeli nie znamy tak naprawdę tego pojęcia albo jakiegoś Dependency Inversion, jakiejś wersji, to nie zrobimy wysoce skalowalnego kodu funkcyjnego również.
+ Będziemy mieli tak samo, ten sam problem, nie? Summa summarum okaże się, że pewne wzorce są te same, takie same, a no jedyne co to tak naprawdę zyskamy,
+ jedyne co jest przeszkodą to pewne koncepty, pewne rozwiązanie, nie? Bo kiedyś przeczytałem ciekawy myk, ciekawą treść, gdzie tak naprawdę lepiej sprawdza się programowanie obiektowe,
+ a gdzie programowanie funkcyjne. Jestem ciekaw, co ty na to, bo to jest... -To może być ciekawe. -Bo to jest bomba. To co przeczytałem to, że programowanie obiektowe lepiej tak naprawdę nadaje się
+ do modelowania takiej rzeczywistości, czyli nie wiem, proces zamawiania jedzenia, nie? Że jest klient, jest firma jakaś dostawcza, bla, bla, bla, zamawiamy...
+ -Prawie wszystko, co teraz jest na topie plus e-commerce. -Tak, tak przeczytałem. A dla odmiany programowania funkcyjne o wiele lepiej nadaje się do modelowania takiej bardziej abstrakcji,
+ na przykład procesów przetwarzania danych, nie? Procesów jakichś, które możemy opisać operacjami w pewnym stopniu matematycznymi bądź przekształceniami matematycznymi.
+ I co ty na to? Bo robicie front-end, nie? -No ale wiesz, my to tam tylko te przyciski, kolorki i tak dalej. -I tapeta. -I tapeta. No, ale patrząc na to z perspektywy back-endowej jednak,
+ bo to jest chyba tutaj w tym przypadku akurat ważniejsza, wcale nie wierzę, że to mówię, zapewnienie tego obsługi, tych zdarzeń właśnie, tego zamawiania i tak dalej, i tak dalej.
+ To jeżeli to jest łatwiejsze na back-endzie i może tak być obiektowo do zrobienia, nie? W sensie bardziej logiczne niż funkcyjnie.
+ No to mogę się z tym zgodzić. No nie będę tutaj, wiesz. -Właśnie tego nie jestem pewien. To jest coś, co próbujemy tak naprawdę tutaj przejść, bo wiesz, jak tak patrzymy na języki obiektowo...
+ -Znaczy ja bym wolny mieć wiesz instrukcję na zasadzie "dodaj do koszyka", nie? -Tak, ale to właśnie mówimy o tym, że ważniejsze jest kodzenie deklaratywne niż imperatywne.
+ Czyli, że nie, że krok po kroku, tylko to, co tak naprawdę mówisz, to dla mnie to są wręcz pewne praktyki związane z takiej dobrej jakości programowaniem, nazywaniem rzeczy.
+ Może nawet podchodzimy pod pewien aspekt TDD, nie? Domain Design, że nazywamy rzeczy tak, jak naprawdę one mają, jak one naprawdę wyglądają.
+ Natomiast wydaje mi się, że to samo mógłbym zrobić też w programowaniu funkcyjnym. A jednak, jak spojrzymy na technologie backendowe, .NET, Java, PHP, Ruby, to te głównowiodące są mocno obiektowe, do tego dochodzi Node.js.
+ -Tak, ale czy to nie jest tak, że po prostu te technologie są już tak stare, że już zostali na tych obiektach? -Tak, podejrzewam, że jest to powód, nie? Ale jednocześnie, jak zobaczymy przyszłość Node'a.
+ Z jednej strony mamy serverless framework, czyli rozwiązania serverless, które idą mocno w funkcję, ale bardziej w funkcję do... po prostu handler tej funkcji jest funkcyjny, kod zazwyczaj wewnątrz już ludzie jednak kodzą bardziej obiektowo.
+ No ale właśnie pytanie, czy to nie jest przyzwyczajenie i czy to nie jest to, że oni są tego programowania obiektowego nauczeni? Ja nie mówię, że to jest złe, tylko czy to nie jest już nawyk, po prostu mają lepszego skilla w tym programowaniu obiektowym?
+ -To weźmy teraz Angular. -No i po co?
+ Angular, z tego co wiem, jest bardziej obiektowy. Wydaje mi się, że chyba nawet Vue do niedawna było bardziej obiektowe. -No ta dwójka tak, ale tak, ja tu nie mówię, że to jest... dlatego mówię, nie chcę tutaj rzucać werdyktem, że programowanie obiektowe jest złe, programowanie funkcyjne jest spoko.
+ Bardziej chodzi mi o sam koncept, że jeżeli jesteś nauczony dobrego programowania obiektowego, to może nie zawsze trzeba to zmieniać, nie? Jeżeli to działa i się sprawdza, jest wydajne, spoko, możemy przy tym zostać, nie?
+ Właśnie to... dla mnie tak naprawdę to, co ja zauważyłem, że jednak częściej tak naprawdę robimy hybrydy, bo nawet na... nawet jak kłócimy w reakcie, nawet jak robimy hooki, to i tak widzę, że co jakiś czas jakiejś klasy się pojawią, nie? Natomiast są to klasy, które są testowalne, po prostu.
+ Są zrobione zgodnie z dobrymi praktykami, z solidem, jest coś takiego jak grasp. Wszystko to tak naprawdę w taki sposób jest robione i mają odpowiednie nazwy, nie?
+ Że to nie jest jakiś tam klasa, która ma nazwy totalnie odcięte od tego, co... -Czym się zajmujemy. -Czym się zajmujemy, nie? Tylko że są to takie nazwy domenowe, nie?
+ Tak, ale wiesz co, my też bardzo, bardzo mocno naciskamy jednak u nas w firmie, stawiamy na to poprawną nazywanie, poprawne nazywanie rzeczy po imieniu, nie?
+ No jest tak. No dobra, to przejdźmy może do takich, bo tak bardziej zaawansowanych konceptów, nie? Bo o ile programowanie funkcyjne, przepraszam, programowanie obiektowe jest raczej dość znane, to jest taki jeden koncept, który wydaje mi się, że dla wielu jest ciężki do przełknięcia, żeby naprawdę w pełni wykorzystywać programowanie funkcyjne, nie?
+ Bo wielu z nas pod płaszczykiem programowania funkcyjnego właśnie widzi to, że pure functions, że funkcje, higher order functions, to też jest jeszcze spoko, nie?
+ Że programowanie deklaratywne, że raczej po prostu różne metody, nazwane konkretnie jakieś funkcje anonimowe, funkcje strzałkowe, coś w tym stylu, nie?
+ Pipe'y, to wszystko jest tak naprawdę programowanie funkcyjne. Po czym pojawia się takie pytanie, a potrafisz mi wytłumaczyć monady?
+ Adam, dobrze wiesz, że każdy, kto się nauczy monad, przestaje umieć je wytłumaczyć. Ale ktoś, kto się ich nie nauczy, też ci ich nie wytłumaczy, więc...
+ No ale właśnie, no i dla mnie to jest problem, nie? Że ten najbardziej zaawansowany concept, który jednocześnie sprawia, że to programowanie funkcyjne jest fajne, jest bardzo ciężki do wytłumaczenia takiemu typowemu deweloperowi, nie?
+ No, trzeba bardzo mocno sobie ten mindset gdzieś tam już poprzestawiać wtedy.
+ A tak naprawdę okazuje się, że właśnie te monady są, no to jest jednak pewna kwindesencja tego programowania. Wszystkie, bardzo dużo elementów związanych z decyzyjnością w programowaniu funkcyjnym jest właśnie powiązana z takim, a nie innym mechanizmem, nie?
+ To wszystko tak naprawdę to są pewne koncepty "maybe" i tak dalej, i tak dalej, "just", to wszystko są pewne boxy, które trzeba bardzo dobrze zrozumieć, żeby móc w pełni efektywnie to wykorzystywać.
+ To moim zdaniem największym problemem tego jest to, co powiedziałeś wcześniej, że my jednak jesteśmy przyzwyczajeni do pewnego sposobu kodzenia. I podejrzewam, że gdybyśmy zaczynali od języka funkcyjnego…
+ To byśmy nie dotknęli po prostu obiektówki, no takie jest prawda, nie?
+ To byśmy byli zagubieni w obiektówce.
+ Tak, tak.
+ To jest dokładnie ta sama sytuacja, którą ostatnio dyskutowaliśmy z chłopakami. Jeżeli ktoś zna bazy relacyjne, to ma bardzo duży problem z DynamoDB.
+ O, tu się zgodzę.
+ Pomimo, że DynamoDB jest sprzedawane jako w pełni intuicyjna baza danych.
+ I ona jest intuicyjna dla kogoś, kto nie zna baz relacyjnych.
+ Dokładnie, bo trzeba nagle całe pudełko opróżnić, nie? Całą tą wiedzę, którą masz i spowodować i tak naprawdę zapełnić ją czymś innym.
+ Wiesz co, ja bym to trochę porównał i zarówno te bazy danych, jak i programowanie, czy to funkcyjne, czy obiektowe. To możemy sprowadzić, nie wiem, do wyścigów samochodowych.
+ Tylko jeden to będzie formuła i nie patrzymy tu na prędkość, tylko o rodzaj wyścigów. Jeden to będzie formuła, a drugi to może być jakiś offroad.
+ I niekoniecznie te wyścigi mają ze sobą coś wspólnego. Spoko, jedziesz autem, dojeżdżasz do mety, ale w zupełnie inny sposób.
+ Potrzebujesz inne skille, nie? I spoko, możesz wsiąść z tej formuły do offroadu i gdzieś tam dojechać, ale nie zrobisz tego tak dobrze, jak ten kierowca offroadowy i w drugą stronę dokładnie tak samo.
+ No, takim Bentlejem jechać po tych bezdrożach, to by było ciekawe doświadczenie. Jestem ciekaw, czy wszystkie spoilery by na pewno zostały.
+ Nie namówiłeś, ja mogę jechać.
+ To teraz musimy znaleźć Bentleya. Jedyne co nam teraz potrzebne, jedyne co nam będzie potrzebne.
+ No, to tam wiecie, do nighty, nie? Zbieramy, czekaj Patronite'a musimy założyć i na Bentleyach.
+ No, ale nie, ja się totalnie zgadzam, że i programowanie funkcyjne, i obiektowe, na pewno nie będzie takiej sytuacji, że jedno zabije drugie.
+ To w ogóle widać w ewolucji języków. Java ostatnio zaczęła coraz więcej rzeczy funkcyjnych dodawać. To nie znaczy, że nagle...
+ Że nagle staje się funkcyjnym.
+ Że nagle znikną klasy. To nie znaczy, że nagle będzie językiem funkcyjnym. Nie, to znaczy, że rozszerzyła swój zakres możliwości i teraz pewne rzeczy po prostu będziemy robić funkcyjnie, pewne rzeczy będziemy robić bardziej obiektowo.
+ I to jest to samo, co widzę w JS. JS TypeScript tak naprawdę, pomimo, że nie jest językiem obiektowym, stricte, to też nie jest językiem funkcyjnym.
+ No, to jest właśnie taki ciekawy przypadek, że możesz pisać tak i tak. I możesz to mieszać, możesz sobie zrobić hybrydę czy coś tak.
+ I możesz to mieszać, dokładnie. I robisz taki koktajl, trochę tego, trochę tu, wstrząsnąć, mieszać i tak naprawdę okazuje się, że to działa i to widać po narzędziach.
+ Express. Prawie 100% funkcyjny framework, nie? Nie wiem, czemu pomyślałem o kawie, jak powiedziałeś "Express".
+ No, potraficie zrozumieć, nie? No, ale Express, nie? Prawie 100% funkcyjny. Bardzo często dodajemy do niego klasy właśnie, jeżeli robimy back-end, nie?
+ Z drugiej strony Nest JS. Chyba bardziej klasowego frameworka się już nie da znaleźć, nie?
+ I działa.
+ I działa. I działa, zdobywa ogromną popularność.
+ W dobie popularności programowania funkcyjnego, nie?
+ Tak, tak. Lampdy, nie? Programowanie ogólnie, dobra, funkcje, no sama nazwa wskazuje, funkcje, więc kodzimy je funkcjami.
+ Ale summa summarum zaczynamy je mieszać z właśnie wszelkimi różnymi klasami, różnymi podejściami, nie?
+ Na świecie front-endu, gdzie te zamiłowanie, wydaje mi się, funkcyjnością jest ogromne, że elm, wszystkie dobre praktyki, high-order functions, React, nie?
+ Ewolucja Reacta, nagle obok mamy Angulara, może to nie jest najlepszy pomysł.
+ Wiesz, trochę się śmiejemy z tego Angulara, ale on ma się dobrze, nie?
+ I jednak jest trzecim największym frameworkiem, jest w top 3, nie?
+ Więc jednak świat z niego korzysta.
+ Tak, i okazuje się, i to może być ciekawe, bo może właśnie ten taki kierunek Enterprise to jest miejsce, gdzie ta obiektówka jednak się odnajduje,
+ bo to bardzo często się łączy tak z tego, co widzę, nie?
+ Że dużo właśnie firm enterprise'owych, takich większych korporacji będzie miało albo Angulara, albo .NET, albo Java, które charakteryzują się takim, a nie innym sposobem kodzenia.
+ No, ma to sens.
+ No, jak się tak zastanowimy głębiej, to trochę tak jest, nie?
+ No, tak to wygląda, zgadzam się. Pytanie, dlaczego?
+ To może być właśnie też związane z tym, co wcześniej powiedziałaś, z tym takim zastaniem, nie?
+ Ja natomiast jedyne, co mogę powiedzieć, to, że my na co dzień mieszamy te style i będziemy je mieszać, nie?
+ Nie wszystko zrobimy funkcyjnie, nie wszystko robimy obiektowo.
+ Pewne rzeczy mają stan, pewne rzeczy stanu nie mają, pewne są nie mutowalne, pewne są pure, a pewne specjalnie robimy w taki, a nie inny sposób, nie?
+ I teraz, czy to znaczy, że nasze rzeczy są nietestowalne?
+ Broń Boże, są tak samo dobrze testowalne, bo i tu, i tu stosujemy się do odpowiednich praktyk, które powodują, że ten kod będzie testowalny, nie?
+ No i zaraz nie będziemy mieć zwycięzcy przez to wszystko.
+ No niestety, ale tak będzie, bo przyszłością, moim zdaniem, przyszłością developmentu jest jednak model hybrydowy.
+ Tak, tu się zgodzę, czyli nie poddajemy się hype'owi?
+ Dokładnie.
+ I po prostu robimy swoje?
+ Trochę tak pod prąd, nie? Wbrew temu, co wszyscy mówią, to my nie powiemy, że obiektówka jest zła, ale też nie powiemy, że programowanie funkcyjne jest jedynym słusznym wyborem, nie?
+ Tak naprawdę to jest gdzieś tam pomiędzy.
+ I to, i to trzeba trochę unyć.
+ Dokładnie, bo…
+ Znaczy lepiej niż trochę unyć.
+ To jest też świetny argument, to jest też świetne stwierdzenie, które właśnie teraz powiedziałeś, bo gdzieś fajnie przeczytałem, że obiektówka uzupełnia pewne problemy programowania funkcyjnego,
+ ale programowanie funkcyjne uzupełnia dla odmiany braki w obiektówce.
+ Teraz, jeżeli połączymy te dwa światy ze sobą, to dostaniemy dopiero rozwiązanie kompletne, nie?
+ Które będzie nam, pozwoli nam implementować dowolną rzecz w prosty sposób i jedyne, co będziemy tak naprawdę musieli, czy będziemy balansować, to skalą, jak bardzo dajemy w danym momencie obiektowe programowania, a jak bardzo funkcyjne, nie?
+ Ja to kupuję.
+ Mam nadzieję, że nasi słuchacze też.
+ Mamy was.
+ Dzięki wielkie za wysłuchanie nas w kolejnym odcinku.
+ Standardowo zapraszamy do dzielenia się pomysłami na podcast@tsh.io.
+ Dokładnie. No i mamy też nasz Discord, na którym ciągle jesteśmy aktywni, tsh.io/programowanko.
+ Tam na bieżąco tak naprawdę możecie z nami rozmawiać, podpytywać, wrzucać również propozycje tematów, no a i być tak naprawdę z nami w tym momencie w kontakcie.
+ Możecie nam zawsze dać feedback, to jest super.
+ Dokładnie. Feedback jest super, na to tak naprawdę liczymy. Dzięki wielkie i do usłyszenia.
+ Cześć.
+ [TEST]

@@ -1,0 +1,185 @@
+ [muzyka]
+ - Witam wszystkich w kolejnym odcinku Taby vs. Pacje. Adam Polak.
+ - Andrzej Wysoczański.
+ - Na co dzień w The Software House, a po godzinach staramy się tutaj dzielić całą naszą wiedzą właśnie w tym podcastie.
+ I dzisiaj w końcu wrócimy do tematu, który powiedziałbym jest nam blisko.
+ Rok temu, tak rok temu właśnie ten temat był najbardziej gorący, wtedy wywołaliśmy burzę. Nie wiem czy pamiętasz.
+ - No tak, nie pamiętam.
+ - A ja pamiętam, temat związany z końcem El Dorado.
+ - A, okej, okej, zgadza się faktycznie.
+ - Jakby nie patrzeć, jeden z najpopularniejszych w naszych odcinków, największą ilością odsłuchań, największą ilością aktywności.
+ - No tak, tak.
+ - Ciężko będzie ten odcinek pobić.
+ - Koniec El Dorado.
+ - Dlatego dzisiaj kontynuujemy temat i mówimy, że El Dorado dalej nie wraca.
+ - This summer.
+ - Trochę tak jest. W pełni na serio trochę tak jest. Dzisiejszy odcinek w sumie jest powiązany z tamtym odcinkiem.
+ Natomiast wydaje mi się, że to powiązanie jest troszkę w innym kierunku. Mianowicie jest jak jest, sytuacja na rynku jest jaka jest.
+ - I trzeba się dostosować.
+ - I to co dzisiaj tak naprawdę wam sprzedamy, to jest najlepsza rzecz jaką możemy wam dać.
+ - Zamkniemy się.
+ - Nie, miałem na myśli coś innego. Miałem na myśli, że wykorzystamy całe nasze doświadczenie z zeszłego roku.
+ Po przejściu z toną różnych klientów, przeanalizowaniu wszystkich projektów, co fajnie wchodziło, co nasi klienci lubili, czego nie lubili.
+ I na tej podstawie damy wam kilka tipów, które naszym zdaniem pozwalają o wiele lepiej odnaleźć się na rynku.
+ O ile ktoś tak naprawdę ma te konkretne, czy to kompetencje, czy mindset, czy konkretne podejście.
+ - Tak i to patrzcie na to, jaka taka, nie wiem, nasza topka z perspektywy i biznesu, i deweloperów.
+ - Dokładnie. Takie rzeczy, które my też widzimy, że klienci na to patrzą i jednocześnie my też na to patrzymy przy rekrutowaniu ludzi do projektów.
+ - Ale też deweloperzy na to zaczęli zwracać uwagę na kolegów, z którymi pracują.
+ Uważam, że to są rzeczy, które się pojawiają na każdym etapie tak naprawdę waszej pracy.
+ - Możemy to nazwać zaktualizowaną ściągą rekrutacji do TSH.
+ - O, to jest dobre. - Proszę zapisywać.
+ - Wyciągnąć na testy.
+ - No nie, aż tak gdzieś nie ma. Natomiast wiecie, są pewne rzeczy, które jestem pewien, że w naszym podcastie wybrzmiewają od dawien dawna.
+ Chociażby wydaje mi się, że najbardziej dla nas taki oczywisty punkt, o którym trąbimy i mówimy praktycznie non stop, to, że nie możecie się zamykać na jedną technologię.
+ To nie jest ten moment. Dwa lata temu dużo mówiliśmy o T-shape development, o tym, żeby tak naprawdę mieć jakąś specjalizację, ale być też mocno rozwinięty w innych obszarach.
+ W tym roku, w zeszłym roku widzimy, że to naprawdę weszło w krew praktycznie w każdym projekcie. Każdy klient pyta o osoby, które potrafią coś takiego robić.
+ Pytają i to dosłownie, pamiętam, rok temu rozmawialiśmy o tym, że będą full stacky bardziej front endowe i będą full stacky bardziej back endowe.
+ - Tak, ale wiesz co, nawet w odcinku, w którym nagrywaliśmy podsumowanie 2024, też o tym mówiliśmy, jak to wybrzmiewało tak naprawdę u klientów.
+ Że klienci nie chcą deweloperów z jednej gałęzi, tylko chcą po prostu kogoś, kto będzie bardzo uniwersalny.
+ Ok, niech on ma specjalizację swoją, czy to będzie back end, czy to będzie front end, czy cokolwiek innego, ale niech on się nie boi dotykać innych tematów.
+ Niech on bierze tą odpowiedzialność, niech dostarcza wartość i tak dalej. Więc ten T-shape, o którym mówiliśmy faktycznie od dwóch lat, to jest rzecz, która teraz weszła bardzo, bardzo mocno w ostatnim roku.
+ - Dokładnie tak jest. I to w ogóle wiesz, to jest też ciekawe, że wtedy to trochę tak śmialiśmy się, że są full stacky bardziej back end, bardziej front end.
+ Jak pierwszy raz to usłyszałem od klienta, który mi powiedział, no ja potrzebuję takiego full stacka, ale bardziej front endowego, to tylko siedziałem i patrzyłem, gdzie jest moja kryształowa kura.
+ - Dosłownie, nie? - Ale tak, dzieje się i to się dzieje. No i uczcie się tego, nie bójcie się po prostu dotykać. Czekaj, wyjdźcie ze swojej strefy komfortu.
+ - I wydaje mi się, że to jest drugi punkt, o którym warto wspomnieć właśnie, że takie o wiele większa otwartość na inne rozwiązania i tak naprawdę to się dzieli trochę na dwa punkty moim zdaniem, na dwa takie dobre rady.
+ Pierwsza to ogólna taka otwartość na poznawanie nowych rzeczy. I tutaj mam na myśli fakt, że ostatnimi czasy mamy taki bardzo dynamiczny, powiedziałbym, rozwój IT.
+ Pierwszy raz od Davie'n Davna. Rozumiem, że na front end'zie to tam chłopaki miały rozwój przez cały czas, nie? Ale Becken był trochę tam, wiesz, zardzebiały. Po czym nagle teraz okazuje się, że w sumie to wszędzie się wszystko zmienia, nie?
+ Czy to wchodzące AI, czy w ogóle uczenie się, jak robić aplikacje oparte o AI, nie? Niby to jest, wiesz, prosta rzecz obecnie, integracja z jakąś, nie wiem, LAM-om, OpenAI-em, Bedrockiem, nie?
+ Ale okazuje się, że to też jest pewna działka, w której trzeba naprawdę szybko się uczyć. I tutaj nie ma czasu na to, że ja się pouczę, nie wiem, pójdę na jakieś szkolenie i zrobię je, nie wiem,
+ pierwsze zorganizuję, po pierwsze nie znajdziemy specjalisty z tego tematu, po drugie to szkolenie będzie nieaktualne po dwóch miesiącach od przeprowadzenia, bo okazuje się, że co chwilę się coś zmienia w tym obszarze i trzeba być na bieżąco, nie?
+ I, wiesz, takie otwarcie na tego typu rzeczy i też umiejętność takiego uczenia się dostatecznie głęboko, ale nie za głęboko, żeby nie spędzać, wiesz, tony godzin na rzeczy, która w tym momencie za chwilę może być już przestarzała, nie?
+ Tak, no po prostu trzeba zakasać rękawy i spróbować użyć tych narzędzi, nie? Naprawdę, teraz jest najlepszy moment na robienie tego metodą prób i błędów, bo tak jak powiedziałaś, nie ma jeszcze jakichś super ekspertów, którzy ci tą wiedzę przekażą, bo to faktycznie się ciągle zmienia, więc jeżeli macie jakiś problem do rozwiązania i widzicie, że można tam zastosować jedno z jakichś tam narzędzi, którego nie znacie, to po prostu siadacie i próbujecie to narzędzie użyć, nie?
+ Dokładnie, nie? I wiesz, my doszliśmy do takiego punktu, gdzie ilość takich POC, które tworzymy w ostatnim roku bardzo znacząco wzrosła, nie? I te POC to nie jest tam pięknie wymuskany kod mikroservisów z unit testami, integration testami, nie.
+ To jest najbrzydszy możliwy kod, jaki jest. Szczerze, często to nawet nie jest kod w przypadku Nouda, to nie jest kod napisany w TypeScriptie, bo po prostu nie chce mi się konfigurować TSC, tylko szybciej mi to napisać po prostu w JS modules, nie?
+ W SM-ie i po prostu czy z tym JS-em w Noudzie wyklepać kod, zobaczyć czy działa, czy tylko potem sobie to przypisywać, nie?
+ Poza tym w Noudzie zawsze ten kod wygląda jak... No dokładnie, nasz kod zawsze wygląda pięknie. Dokładnie o to mi chodzi. My nie musimy jakichś tam specjalistycznych narzędzi używać, żeby było ładniej. Tak, tak, tak. Także pamiętajcie.
+ Jak chcecie ładny kod, to tylko w Noudzie. Tylko. Nie, ale faktycznie otworzyć głowę, nie bać się tych nowych rzeczy, próbować nawet tego trochę spróbować, a nie musicie być od razu ekspertami, nie?
+ I teraz wiesz, to co teraz powiem, to może wielu zaboleć, ale przyzwyczaić się do tego, że nie będziecie pracować z narzędziami, które w stu procentach będą spełniać wasze wymagania, nie? Albo oczekiwania.
+ Chodzi o coś takiego, że do niedawna było takie podejście, że jeżeli, nie wiem, nie podobało nam się, jak działa jakiś Headless CMS, to sobie sam zrobię CMS, a jeżeli nie podobał mi się Auf, to sobie sam zrobię tego Aufa, zrobię Custom, nie?
+ Obecnie coraz częściej widzimy, że właśnie znajomość pewnych narzędzi, takich third parties, out of the box, to jest skill, na który wszyscy patrzą, nie?
+ Czy to właśnie znajomość platform no-codeowych, low-codeowych, retool, refuel, make, N8N, Zapier, nie? Wszystkiego tego typu rzeczy, które ostatecznie pozwalają wam połączyć pewne elementy.
+ Czy może nawet, wiesz, znajomość takich narzędzi jak Stripe, jak Auth0, jakiejś VisionAuth, coś w tym stylu, Hasura, nie?
+ Rzeczy, które kiedyś, jak co najmniej jedna rzecz komuś się nie podobała w tym narzędziu, że nie wiem, na przykład w Auth0, żeby zmodyfikować jakiś tam token, to trzeba samemu budować akcje, te akcje trzeba kodzić w panelu Auth0, to nie jest w repo i że trzeba to napisać w czystym JSie, no to...
+ To nie używamy.
+ To nie używamy, bo mi się to nie podoba. Nie, teraz tak nie ma.
+ Teraz po prostu się bierze, co jest. To jest... Szukałem tu jakiegoś odwołania, jakiegoś przykładu, ale nie mogłem znaleźć w swojej głowie, ale faktycznie nie potrzebujecie, wiesz, kupować samochodu, czy nie wiem, budować czegoś, jak możecie 2 km podjechać Uberem, nie?
+ Jeżeli macie już gotowe rozwiązanie, z którego możecie skorzystać i one spełnia wasze wymagania, czasami będzie niewygodne, czasami będzie się trzeba gdzieś tam dostosować do tego,
+ ale jednak zaoszczędzicie kupę czasu i kupę pieniędzy, a będziecie mieć finalnie dostarczoną taką samą wartość, no to musicie się na to nastawić. I to jest Auth0, to są wszystkie inne narzędzia.
+ - Czyli generalnie, wiesz, taka umiejętność integrowania się, rozumienia, jak integrować się z różnymi serwisami zewnętrznymi i ich wykorzystywanie w takim efektywnym dewelopmencie, nie? Że obecnie ja bym coraz częściej, gdybym miał zadawać jakieś pytania,
+ zanim, przed wydelepowaniem jakiegoś feature'a albo aplikacji, to bym standardowo zaczął się pytać, ok, czy istnieje coś na rynku, co może nam to rozwiązać, czy jak spojrzał potem na kosz tego, pamiętajcie, że to, co dla nas może wydawać się mega drogie, to jak sobie to przeliczycie, ile to, nie zajmuje development tego, ile ludzi przy tym musi pracować, pomnożycie pensje tych osób.
+ - Otrzymanie tego. - Otrzymanie tego potem, zapewnienie odpowiednich SLA, to wyjdzie wam prawie zawsze, że za cenę jakiegoś tam prostego feature'a, który niby brzmi prosto, CMS, to macie prawdopodobnie z 5, 6, może nawet 10 lat subskrypcji, ja nie jestem w stanie powiedzieć, czy za 5 lat moja aplikacja dalej będzie używać tych samych rzeczy.
+ - Dokładnie, pewnie nie. - Natomiast jestem w stanie powiedzieć, że przez 5 lat na pewno nie zwróci mi się zbudowanie CMS-a.
+ - No to zgadzam się z tym w 100%, już parę razy nawet o tym mówiliśmy, ale tak, więc to możemy faktycznie sobie dać taki check, nie bójcie się używać gotowych rozwiązań i poznajcie ich jak najwięcej i to z każdego obszaru tak naprawdę.
+ - Zróbcie sobie taką prostą listę, że narzędzia do alfa, narzędzia do płatności, narzędzia do czegoś, narzędzia do czegoś i po prostu z każdego z tych koszyczków wybierzcie sobie chociaż jedno, żebyście wiedzieli, że coś takiego istnieje.
+ - Tak, bo później te narzędzia i tak są do siebie podobne, nie, to warto poznać jedno, wiedzieć jak to zintegrować, jak to zaimplementować u siebie w aplikacji i tak dalej i tak dalej i potem jeżeli przyjdzie wam, nie wiem, klient i będzie chciał skorzystać z gotowego rozwiązania, ale konkurencyjnej firmy, to przeważnie będzie to bardzo podobne, nie, tam nie będzie jakichś dużych zmian.
+ - I powiem więcej, są pewne standardowe rzeczy, które się powtarzają non stop, nie, typu właśnie CMS, najbardziej popularne, systemy do uwierzytelniania do autoryzacji, nie, systemy do płatności, nie, jakieś stripe, coś w tym stylu.
+ - Powinniśmy zrobić taki ten, albo taką stronę, albo taki newsletter, ja jestem gdzieś zapisany "Is there AI for that?", a my powinniśmy mieć "Is there a SaaS or tool for that?".
+ - To akurat mogłoby być niezłe, nie, rzeczy typu, nie wiem, Calendly, nie, jak ktoś wam przyjdzie i powie, że chce zrobić kolejne Calendly, to powiedzcie, OK, to jest takie rozwiązanie, które nazywa się cal.com, czy możemy się z tym zintegrować.
+ To jest dosłownie Calendly do robienia w waszym customie, trzeba trochę pokodzić, ale większość jest przeniesiona, nie, jak ktoś wam powie, że potrzebuje czat zbudować, to nie robicie czata, tylko stream.com, nie,
+ i wiecie, na wszystkie takie podstawowe, standardowe rzeczy, które praktycznie w każdej aplikacji w konkretnym, z konkretnej branży się pojawiają, nie, musicie mieć odpowiedź.
+ Jak macie odpowiedź, to to jest proste, jak ktoś przyjdzie i powie wam "Hej, ja chcę zrobić tutaj takie okienko, żeby mi rekomendowało rzeczy podobne do czegoś innego, kto coś kupił", nie, to zanim zaczniecie to implementować,
+ to pamiętajcie, że jest taki tool, który nazywa się Recombi, który jest sasem, który to robi za was, możecie też użyć AWS Personalize, albo istnieje taki open source'owy tool.
+ Teraz oczywiście to powiem złą nazwę, bo nie wiem do końca jak to się czyta, ale to będzie chyba gorse.io, coś w tym stylu, g-o-r-s-e.
+ I to jest generalnie zdokeryzowany system ML-owy, samo uczący się do budowania silników rekomendacji, nie, i dopiero jak to wam wszystko nie zadziała, to dopiero róbcie custom.
+ Gorse.io. Jakby tam dodali zy, to by było gorsze. Dlatego nie chciałem tego mówić. Ale fajnie nazwać system do rekomendacji gorsze. Zarekomenduj mi coś gorszego.
+ Ale to widzisz, to może być specjalny feature. Pewnie tak. Natomiast wcale nie jest gorsze, jest niezłe. Wszystko inne jest gorsze.
+ No ale dużo jest właśnie takich, wiecie, bardzo, nie wiem, systemy do wysyłki maili. Jak znacie, nie wiem, SendGrid'a albo MailJet'a, to zapewniam was, że wszystkie inne też znacie.
+ To jest jeden do jeden to samo. I to jest taki skill, który bym powiedział, że obecnie jest bardzo wartościowy, w szczególności, jeżeli weźmiemy pod uwagę te różne kierunki, jak teraz wygląda budowanie zespołów.
+ Że to są rzeczy, które bym oczekiwał od osób, które na przykład chcą pracować w startupach, chcą być w tym teamie, który startuje aplikację, że właśnie to powinny być osoby, które takie coś potrafią.
+ Tak, wchodzą, pyk, pyk, pyk. Dobra, tu użyjmy tego, tego, tego, połączymy to wszystko, tu sobie trochę zachodzimy, tu zrobimy to. Mamy, wiesz, MVP zrobione. Niskim nakładem pracy, szybko i okej, może nie pięknie, może nie efektywnie będzie, ale może nie jakoś tak, wiesz, super wymuskane, ale działające.
+ Natomiast od osób, które by trochę chciały robić już ten poziom wyżej, czyli ten poziom taki, że skalujemy te rozwiązania, to dla odmiany tam oczekiwałbym rozumienia bardzo mocno takich plusów i minusów różnych rozwiązań, różnych wzorców, podejść architektonicznych.
+ Bo to w jakimś momencie, nie wiem, rynku teraz jesteśmy, to fakt, że o wiele rzadziej będziemy się spotykać z rozwiązaniami typu, nie wiem, robienie mikrosawisów, security, event sourcing.
+ Widzę nawet na takim rynku w końcu większe zrozumienie DDD, że to też ma swoją cenę, wdrażanie takich rozwiązań, że trzeba wiedzieć po prostu jaki będzie tego koszt, pomimo, że wszyscy będą mówić, że to upraszcza, to upraszcza w pewny sposób, ale jednocześnie powoduje, że inne rzeczy architektoniczne mogą być skomplikowane.
+ I jeżeli jesteście w stanie poznać wszystkie te wzorce albo podejścia i rozumieć jakie są ich wady i zalety i jaki będzie koszt przy wdrażaniu i na tej podstawie zbudować sobie taki trochę kompas, kiedy coś ma sens, a kiedy coś sensu nie ma, to to jest bardzo wartościowa umiejętność.
+ No i ten drugi zespół zawsze może powiedzieć, że złapa się znowu i nie wiem, co oni tu zrobili. Jezu, jak oni to zrobili. Nie no, zawsze będziemy po nich poprawiać, no kurde.
+ Możecie im pomóc robiąc za każdym razem dokumentację tego, dlaczego pewne decyzje podjęliście.
+ To jest mega ważne, bo właśnie przy tym, o czym mówimy tutaj, żeby tworzyć szybko ten kod, żeby dostarczać wartość i często to będzie kod, który jest naprawdę brudny, pisany na kolanie i nie do końca będzie bez niego zadowoleni.
+ Powiem ci, że jak ostatnio w jednym projekcie musiałem robić POC czatu wypartego AI, to zajęło mi dwa tygodnie, żeby w końcu zaprosić kogoś z zewnątrz do repozytoriów, bo stwierdziłem, że jak to pokażę komuś, to się przerazi.
+ Dlatego ta dokumentacja jest ważna. Tak właśnie, była wartość, działa ok, ten kod poprawiamy później, ale właśnie ta dokumentacja, o której wspomniałeś, to jest mega wtedy ważne, żeby ty będziesz wiedział, dlaczego to wygląda tak, ale jak ktoś inny na to popatrzy, to no way.
+ Dlatego jak piszecie brudny kod, to piszcie po prostu, dlaczego on jest brudny i jak go wyczyścić. Nie mam czasu, dlatego zrobiłem to tak, tak, tak i tak, ale to działa w ten i ten sposób.
+ To ja często tak pisałem i mój kod był, ale powiem tak, był najbardziej monolitycznym kodem, jaki można sobie wyobrazić, wszystko było w jednym pliku. Jestem z tego dumny.
+ Dobra, mi się wydaje, że to jest spowiązane z jakąś chorobą, ale już bardziej monolitycznie się nie dało tego zrobić i modularne to w sumie było, bo to było mega dużo funkcji, które potem były odpalane, ale można było potem kopiować kod i przenosić do osobnego pliku i dalej działało, dalej działało.
+ No to to już jest, to już jest duży plus. Widzisz, prawie jak ten, prawie jak modularny monolityczny, jeszcze trochę i można było z tego osobne serwisy. Ja czekam, aż ty będziesz brał po prostu, nie wiem, Reacta, będziesz sobie brał ten zmienifikowany plik z biblioteki i tam na końcu dopisywał swoje rzeczy, wiesz.
+ To jest dobre, to jest dobre. Szkoda tylko, że ten, że niestety, chociaż w sumie to by zadziałało. Nie kłóź, nie kłóź. Ale to by było ciekawe podejście.
+ Natomiast jestem pewien, że to podejście w pewnych sytuacjach miałoby duże znaczenie, jeżeli byłoby połączone z takim business-oriented thinking.
+ Więc wiesz. Ale ładny przeszedł do nas z tego punktu. Ja jestem mistrzem w przechodzeniu w to takich. Tego się musisz ci nauczyć w przyszłym roku.
+ To widzisz, trzeba była... Jak płynnie zmieniać temat. Dokładnie, dokładnie. To jest taki redirecting, nie? Jak nie chcesz o czymś mówić, to pfff. Tak.
+ No ale widzisz, właściwie bardzo często tym powodem, dla którego potrzebujemy coś zrobić w konkretny sposób i dużo osób, które prawdopodobnie teraz, nie wiem, w ostatnim czasie chodzi ze mną na rozmowę rekrutacyjną,
+ to miało okazję dostać pewne pytanie. Pytanie związane właśnie z takim business-oriented thinking. Czy... Co jest bardziej istotne, nie?
+ Kod, który jest wymuskany, super piękny, ale nie jest na produkcji, czy jednak, żeby ten kod znalazł się na produkcji w skończonym czasie, nie?
+ I na czym bardziej mi będzie zależeć? Czy na tym, żeby mieć wysokiej jakości kod, który nie działa, bo nie jest używany? Czy mieć brzydki kod, który działa, o dziwo?
+ Nie, no nie można zadawać jakiegoś pytania, bo to jest odpowiedź zawarta w pytaniu. Działa, a nie działa, sorry.
+ Okazuje się, że odpowiedzi są różne.
+ Wielki ludzie nie dostali pracy. Wiesz. Bywa różnie.
+ Nie, ale generalnie to, na co bardzo teraz patrzymy, kiedyś może nie aż tak bardzo, to jednak jest na umiejętność radzenia sobie w takim sytuacjami,
+ które będą w projekcie, a które nie do końca mogą nam się podobać, nie?
+ Przez lata byliśmy uczeni, że kod musi być ładny, piękny, a realia obecnie są trochę inne, nie?
+ Kod ma być działający.
+ Kod ma być działający, nie? I to jak on będzie, jak sprawimy, że on działa, to tutaj też drogi są otwarte, natomiast trzeba pamiętać, że są pewne terminy, które są nieprzekraczalne, nie?
+ I to między innymi rozumienie, co tak naprawdę jest główną potrzebą firmy, co napędza tą firmę, co musi się wydarzyć, żeby, nie wiem, osiągnąć, określić jakiś projekt sukcesem,
+ to jest wiedza i taki umiejętność, na którą bardzo nasi klienci zwracają też uwagę, że zrozumienie biznesowe, nie musisz być product managerem, nie musisz znać wszystkich narzędzi, analityki,
+ ale rozumieć, że, nie wiem, czasami E8, wsparcie E8 naprawdę musi być, bo 90% naszych klientów pochodzi z kraju, gdzie siedzą na E8, no to sorry, nie?
+ Tak, tak, no trzeba patrzeć z perspektywy właśnie biznesu, z perspektywy użytkowników tej aplikacji, bo tak naprawdę budujemy to dla nich, nie? Nie budujemy aplikacji dla developerów,
+ to jest właśnie to, że to nie ma sprawiać, że nam, o mamy super code, wszystko świetnie nam się pisze, fajnie jak tak jest, bo często tak się zdarza, że mamy takie aplikacje, ale czasami trzeba po prostu zacisnąć zęby i napisać coś, co po prostu działa i przynosi odpowiednią kasę inwestorowi, nie?
+ Napisać coś, co działa albo wręcz zamiast pisać coś od zera, bo będzie super fajne i będzie nam się podobać, bo to jest ambitny projekt, nigdy w życiu nie budowałem, nie wiem, czata od zera, a chciałbym taki real time chat z AI-iem i te AI w ogóle samemu wytrenować,
+ wszystko chciałbym to zrobić samemu, nie? Ale to zajmie kupę czasu kontra, że mogę tak naprawdę poskładać dwa klocki ze sobą, trzy może, nie? I zrobić to w dwa tygodnie, a nie w trzy miesiące. No i że to nie będzie w sumie fajne dla mnie, pewnie nie będzie jakoś super fajne, bo nie nauczę się jak zrobić AI, nie nauczę się jak od zera budować chat, bo w sumie wszystko zostanie przygotowane za mnie, ja tylko te klocki połączę, no ale okazuje się, że to jest często to, czego oczekujemy, nie?
+ Żeby ktoś naprawdę przyszedł i powiedział zamiast budować ten custom, to zróbcie to, nie? I może to będzie kosztować więcej, w sensie, dobra, może to będzie kosztować, nie więcej, na pewno nie więcej, ale okaże się, że nawet jak zsumujecie, nie wiem, ilość użytkowników, którą macie, prawdopodobnie to dalej będzie tańsze niż custom development tego, nie?
+ Możecie od tego zacząć, bo to też nie jest tak, że musimy się z danym narzędziem związać na zawsze, możemy zaimplementować, wziąć na klatę te wszystkie właśnie rzeczy, które nam gdzieś tam uwierają i nie są dla nas, do nas przystosowane, a w międzyczasie rozmawiać już z biznesem i tak dalej, że hej, słuchajcie, potrzebujemy tyle i tyle czasu, żeby napisać to customowo, bo nie potrzebujemy 80% funkcji z tamtego narzędzia, z którego korzystamy, nie?
+ Wiesz, wydaje mi się właśnie, że to, co teraz powiedziałeś, to jest właśnie ostatni punkt, to jest takie zrozumienie, jak głęboko musimy w pewnych sytuacjach wchodzić, w sensie, jak bardzo musimy, szukanie takiego balansu pomiędzy szybkością dostarczania, a jakością dostarczania, nie?
+ Że czasami o wiele lepszym rozwiązaniem będzie zrobić coś szybko, brudno i po prostu to zostawić w taki sposób z dopiskiem, że hej, to jest wersja na teraz, powinniśmy w przyszłości to przepisać na, nie wiem, coś bardziej customowego i tak dalej, nie?
+ W wielu przypadkach może się okazać, że ta przyszłość nie nadejdzie.
+ No dokładnie, dokładnie, pamiętaj, prowizorka zawsze utrzymuje się najdłużej, ale to, co mówisz, że ja wiem naprawdę, już to wiele razy powtarzają, każdy wie, że w tą swoją aplikację, że ona będzie miała milion użytkowników, będzie rosnąć i tak dalej, no ale rzeczywistość pokazuje, że nie zawsze tak jest, nie zawsze te aplikacje, okej, one się utrzymują, one zarabiają pieniądze i tak dalej, ale czasami te prostsze rozwiązania są wystarczające, żeby ta aplikacja działała i mogła zarabiać pieniądze.
+ Mieliśmy okazję i dalej mamy okazję pracować z kilku, koma, kilkunastoma startupami. Kiedyś się śmiałem z tego, że, no, że startupy robią dużo piwotów, teraz już się nie śmieję, bo przeżyłem ich tyle, że po prostu wiem, że inwestowanie naprawdę dużego hajsu i czasu w pewne rozwiązania, jeżeli nie są zweryfikowane biznesowo na klientach,
+ jakimiś user testami, to prawdopodobnie zostaną bardzo szybko zmienione i to przez bardzo szybko mamy na myśli, wiecie, po miesiącu, po dwóch, po trzech. I teraz wyobraźcie sobie, że co trzy miesiące będziecie zmieniać architekturę, bo zaczęliście architekturą A i teraz okazuje się, że ona jest zbyt skomplikowana, żeby szybko robić takie piwoty, albo że co chwilę będziecie musieli budować customa, bo nie wiem, już nie potrzebujemy CMS, tylko potrzebujemy coś innego.
+ I tutaj z tym tak naprawdę pomoże wam tylko jedna rzecz, to jest po pierwsze to szybsze uczenie, ale z tym szybszym uczeniem to jest moment, kiedy trzeba się bardzo dobrze przeprosić z AI-em, bo nie ma obecnie nic lepszego, co jest w stanie szybko odpowiadać na, dać wam taki szybki kickstart do wdrożenia nowej technologii,
+ niż AI. To jest najszybszy możliwy start, jeżeli wiecie jakie pytania zadawać, jak współpracować z tymi narzędziami, to jasne nie staniecie się ekspertami, ale dojdziecie do pewnego punktu, który właśnie robiąc te brudne rozwiązania pozwoli wam je stworzyć.
+ I wy jako deweloperzy macie o wiele większą możliwość wykorzystywania tych narzędzi, bo one jeszcze nie są na takim etapie, że ja sobie opiszę biznesowo, co ja potrzebuję i to będzie działać. One są na takim etapie, że ja tak naprawdę muszę opisować krok po kroku, co dewelopersko chcę, żeby się wydarzyło i potem sobie to poskładać.
+ Ale jeżeli potraficie to zrobić, to naprawdę jesteście bardzo szybko w stanie iterować. Czy to z kursorem, czy z ChargePT, czy z Copilotem, wszystkie te narzędzia bardzo podobnie pozwalają działać.
+ Wszystkie te filmiki, gdzie ktoś tam pisze albo mówi, że nie wiem, zrobię Flappy Birdsa w godzinę. O dziwo one są prawdziwe, o ile robi to deweloper.
+ Tą wiedzę trzeba mieć. Tą wiedzę taką podstawową, że tak powiem, co chcemy osiągnąć i jaki jest nasz cel, a to jak to będzie napisane itd. To już jest rzecz wtórna.
+ Szczerze, jak robiłem taki pods pod AI, pod czat z asystentem AI, to totalnie nie patrzyłem na to, jaka będzie jakość tego kodu. Kopiowałem nawet pewne rozwiązania, które na oko widziałem, że w życiu bym tego nie zakodził, bo to jest nieoptymalne.
+ Ale działa, można sprawdzić.
+ Można sprawdzić, szybciej mi było po prostu po odpalać, napisać mój super monolityczny plik, odpalić i okazuje się, że działa ok. I na tym etapie było tylko ok.
+ Dopisanie tak działa, da się to zrobić. Tutaj macie snippety kodu, możecie je wykorzystać, ale lepiej zrefakturujcie to tak i tak. Opisana architektura, gdzie to ma i w którym kierunku koniec.
+ Przekazuje dalej, jest team, który zrobi to o wiele lepiej niż ja. No i tego się musicie nauczyć. Delegować. Żeby szybko testować swoje pomysły. Ok, ok. Myślałem, że to drugie.
+ No to drugie to też. Ale tak, szybkie testowanie idei, nawet wycie, zahardkodować pewne rzeczy jak najszybciej. I klienci będą wdzięczni. Klienci są bardzo wdzięczni.
+ Jeżeli jesteście w stanie powiedzieć w dwa dni, czy coś zadziała, czy nie zadziała, kontra powiedzieć to po dwóch miesiącach developmentu, że jednak to nie zadziała, to wierzcie mi, to jest ogromna różnica.
+ I pamiętajcie właśnie, to jest ta rzecz, że te wszystkie POC, które robicie, to nie jest tak, że to jest skończony produkt, skończona rzecz. To jest rzecz, która testuje dane rozwiązanie.
+ Działa, nie działa. To ma na to odpowiedzieć. I w 90% przypadków, nawet jak to będzie działać, to i tak poleci do kosza i napiszecie sobie to po prostu ładnie jak tam sobie chcecie i tak dalej zrefakturujecie, a nie będziecie zostawiać tego brudnego.
+ Ostateczna wersja mojego asystenta, ja, wygląda kompletnie inaczej niż mój POC, ale ideowo, opiera się to na tych samych założeniach.
+ Tak, założenia były sprawdzone, działa. Ok, napiszmy to teraz porządnie.
+ Natomiast czas, który byłby mi potrzebny, żeby to, bo potem sobie nawet mierzyłem, czas, który wymaga, żeby to zrobić właśnie tak ładnie, architektonicznie, wszystko tutaj, single responsibility i tak dalej, wszystkie wzorce projektowe, dwa tygodnie roboty, czas, żeby potwierdzić, że to się da zrobić, 8 godzin.
+ No, to jest ta różnica, nie?
+ Gdybym zaczynał od razu tą skomplikowaną architekturą, to prawdopodobnie byśmy tego projektu nie robili.
+ I jedyne, co tutaj ryzykujecie, to jest te 8 godzin, bo ok, albo zapłacimy ekstra za 8 godzin testów, albo po prostu wyrzucimy to do kosza.
+ Dlatego bym powiedział, że właśnie, wiesz, ten punkt to jest taki ostatni creme de la creme, śmietanka, wisienka na torcie, że jeżeli to potraficie robić, taką szybką weryfikację i potraficie też dobrze opowiadać, nie?
+ Bo to, co widzę podczas właśnie rozmów w ostatnimi czasy, i to może też jest niezły tip, nie? Przestańmy opowiadać o tym, co jest w projekcie, zacznijmy opowiadać o tym, co my zrobiliśmy w tym projekcie, bo to jest ogromna różnica.
+ I czasami, wiesz, widzę sobie CV, że w projekcie miałem PHP, React, .NET, Java, Kubernetes, wszystko, dosłownie wszystko punktowane.
+ A robiłem testy.
+ A w sumie to ja robiłem tylko maintenance, tam, aplikacji na back-endzie. Nie tykałem się żadnej z tych innych rzeczy, nie?
+ Ale w aplikacji to było, nie?
+ Ale w aplikacji było, no tylko prawda jest taka, co z tego, nie? Jeżeli czegoś nie robiliście, nauczcie się opowiadać o tym, co robiliście, naprawdę co robiliście, nie?
+ I dobrze to sprzedawać, pokazywać, jakie to wartości przyniosło, nie?
+ Właśnie, bo to jest dobra rzecz, bo to, że tam znacie jeden framework, drugi, trzeci, język, programowanie i tak dalej, pokazujcie tą wartość, którą dostarczaliście dla biznesu, nie?
+ Czyli zrobiłem to, to, to i to, dzięki temu produkt zrobił to, to i tamto. To jest mega, mega istotne.
+ No, business-oriented thinking.
+ Hell yeah.
+ Dobra, Andrzej, myślę, że ten, wy sprzedaliśmy już wszystkie nasze tipy, które byliśmy w stanie, wszystkie asy z rękawa, teraz okazuje się, że wszyscy, którzy będą przychodzili do nas na interviu, to od razu będą obcykani, więc musimy zrobić nową serię pytań.
+ Tak naprawdę to już żartowaliśmy.
+ Tak, tak, tak naprawdę to jest po to, żeby łatwiej odsiać ludzi, tak?
+ Musimy zrobić taki odcinek na Prima Aprilis i powiedzieć totalnie wszystko o odwrót, nie?
+ Tak, i potem będziemy rozmawiać z kandydatami. O, widzę, że słuchałeś nasz odcinek.
+ Nie, nie, nie, trzeba uważać, bo zaraz się skończy na tym, że ludzie nas nie będą słuchać.
+ No, żartowałem.
+ Będą pomyśleć, że tutaj ściemniamy, a my nie, akurat ten odcinek jest jak najbardziej prawdziwy.
+ Tak, także działajcie, rozwijajcie się. Warto sobie też ustalić takie cele. Jest nowy rok, te rozwojowe tak naprawdę.
+ I to własne, i jakieś tam techniczne, jeżeli macie jakiegoś swojego mentora, inżynieringmenadżera, teammenadżera, kogokolwiek, to gdzieś tam poustarać sobie takie rzeczy.
+ Ja nawet dzisiaj jednej o sobie rzuciłem, że w zeszłym roku przez to, że Copilot stał się bardziej darmowy, że jest ta wersja free,
+ to jeżeli do tej pory nie miała okazji bawić się tymi narzędziami AI-owymi, to że właśnie powinni.
+ No, tak.
+ Że nie ma lepszego momentu niż teraz, nie?
+ No, korzystajcie z tego. Internet daje nam bardzo dużo rzeczy, z których możecie się nauczyć, z których możecie korzystać. Nie wszystkie są płatne, większość jest darmowa.
+ Przynajmniej w tej wersji takiej podstawowej, z którą można się zapoznać. Wybrać sobie narzędzia, z których chcecie korzystać i wtedy dopiero sięgnąć do portfeli i za coś tam płacić.
+ No i myślę, że tak naprawdę to możemy tym optymistycznym akcentem korzystać.
+ Dokładnie. Myślę, że ten optymistyczny akcent może zakończyć ten odcinek, więc jeszcze raz dzięki wielkie i do usłyszenia.
+ Cześć.

@@ -1,0 +1,605 @@
+ - Ja na slaku nie odpowiem w 100 milisekund.
+ - No choćbyś chciał to nie odpowiedzieć, chyba że już masz napisane odpowiedź
+ i psim swędem już wcisnęłeś enter w momencie jak on wcisnął enter dodając pytania.
+ - Wiem co mogę napisać w ciągu 100 milisekund.
+ To jest tak, że Olek do mnie pisze jak pisze "K, enter".
+ Na wszystko będę się zgadzać teraz.
+ - Najprostszym przykładem, żeby to zredukować, to jawnie poprosić model,
+ żeby jeśli nie wiesz, odpowiedz, że nie wiesz.
+ - I to już "przestań kłamać".
+ - Tak, przestań kłamać, jest głupie, ale działa.
+ - Niesamowite, piszesz do modelu "chciałbym, żebyś mi zaproponował biznesplan,
+ tylko nie ściemniaj".
+ - Jak nie wiesz, to napisz, że nie wiesz.
+ Zapytam barda.
+ - Odpalacie, wrzucacie jakieś swoje dane.
+ Ja dla testu sprawdzałem to na dokumentach.
+ - Medycznych swojej rodziny.
+ - Nie, aż tak głubo nie podszedłem.
+ - Raporty finansowe firmy.
+ - Witam wszystkich w kolejnym odcinku "Tab wersu spacie".
+ Adam Polak.
+ - Andrzej Wysoczański.
+ - Na co dzień budujemy fajne aplikacje webowe, a po godzinach prowadzimy ten podcast
+ i dzielimy się całą dobytą wiedzą właśnie tutaj.
+ Andrzej, dzisiaj będzie temat, który jest na 100% na czasie
+ i kiedyś o nim gadaliśmy.
+ - O, jeżeli jest na czasie, już o tym rozmawialiśmy, to na pewno Jan and Iaj.
+ - Do zobaczenia.
+ - Dokładnie. Tylko tym razem wejdziemy w trochę inny aspekt.
+ Do tej pory, pamiętam, że gadaliśmy bardziej, wiesz, tak hipotetycznie,
+ co to jest Jan and Iaj, taki bardzo high level.
+ Tym razem będziemy w końcu mogli wejść w coś bardziej technicznego.
+ Czyli tak naprawdę, jak to działa, jak w ogóle budować aplikacje oparte właśnie o Jan and Iaj.
+ Z tej okazji ściągnęliśmy sobie tutaj też jeszcze jedną dodatkową osobę.
+ Razem z nami jest Olek Paczek, jeden z naszych architektów, który przypadkiem
+ zajmuje się właśnie Generative AI.
+ Olek, fajnie, że do nas wpadłeś.
+ - Cieszę się, że znowu mogę być u was, spotka się.
+ - Tak, właśnie, bo Olek nie jest pierwszy raz.
+ Ja też chciałem powiedzieć, że Olek nie jest pierwszy raz.
+ - I w sumie prawie dokładnie rok temu, myślę.
+ - No, to może... - To też od zilek grudniowy.
+ - Możemy zrobić tradycję, że Olek będzie z nami...
+ - Tak, raz na rok. - Raz na rok.
+ - Nie częściej, raz na rok. Wystarczy nam raz na rok się widzieć.
+ - W ogóle nie ma potrzeby więcej.
+ - Tak, ostatnio Olek był chyba prezentem na święta dla słuchaczy.
+ Tak mi się wydaje. Mogło tak być.
+ - Ciekawy prezent.
+ - Kto co lubi.
+ - Teraz, wiesz, tutaj montażista powinien dodać, wiesz, taką tą wstążeczkę na Oluku.
+ - Tak, czapkę Mikołaja.
+ - Nie, tym razem tak naprawdę głównym tematem, o którym będziemy gadać, to...
+ Bo wtedy pamiętam, co było. To były aplikacje mobilne, React Native.
+ Ogólnie podejście hybrydowe kontra podejście, podejście mobilne.
+ Tym razem wejdziemy w sumie również w coś kontra kontra, nie?
+ Bo można powiedzieć aplikacje webowe kontra generative AI, nie?
+ Trochę dwa różne światy, trochę się łączące, ale jednak, no,
+ bazujące na kompletnie innych zestawach narzędzi i trochę inne use case, nie?
+ No i właśnie, chłopaki, use case.
+ Gdzie my właściwie wykorzystujemy tego generative AI, albo gdzie możemy wykorzystywać?
+ - No to chyba takim głównym zastosowaniem, które przewija się wszędzie w dowolnym przykładzie,
+ no to będą z różnego rodzaju knowledge boty, tak?
+ Czyli, powiedzmy, aplikacje, bardziej zaawansowane czaty,
+ które mają nam odpowiadać na jakieś pytania.
+ No i to jest w sumie ten najbardziej standardowy przypadek,
+ który wszędzie jest opisywany, bo też daje najwięcej możliwości,
+ chociażby przyspieszenia pracy, nie wiem, dodatkowe osoby można,
+ mogą robić inne rzeczy niż odpowiadać na przykład na pytania klientów na czacie.
+ - Ja bym powiedział, że to nawet może nie jest opcja, która daje najwięcej,
+ tylko to jest takie wdrożenie najszybsze możliwe, nie?
+ - Najprostsze, właśnie.
+ - A czy to najprostsze, to ja bym się kusił, bo to zrobienie porządnego knowledge bota
+ to też nie jest łatwa sprawa.
+ - Tak i nie, w sensie wiesz o co chodzi, nie?
+ Że jeżeli masz te dane, zakładając, że je masz,
+ to tak naprawdę zrobienie jakiegoś knowledge bota,
+ który pozwala ci to odpowiadać, przeszukiwać,
+ też nie jest aż takim, nie wiem, poziomem skomplikowania, nie?
+ - On może być czasochłonny do zrobienia, może właśnie wymagać dużo nakładu pracy,
+ ale może też nie być właśnie do końca aż tak bardzo skomplikowany do wdrożenia,
+ a stąd też wydaje mi się, że to jest dlatego też najbardziej popularne
+ i w wielu miejscach może mieć zastosowanie,
+ bo ten chatbot możesz uruchomić praktycznie wszędzie.
+ - Tak, tak naprawdę dowolna firma, która ma jakieś, nie wiem, zbiory wikipedii,
+ jakieś dokumenty, FAQ, nie wiem, dokumenty dotyczące onboardingu,
+ to naprawdę każdy dokument, który teraz trzeba ręcznie albo czytać,
+ albo przeszukiwać, no to to jest idealny przykład, gdzie można wrzucić do czatu.
+ Taki ciekawy przykład, nie?
+ Kiedyś z naszym szefem devopsów wrzuciliśmy taki pomysł, że może jest dużo,
+ jakiś tam, no w Polsce mamy pełno miast, wiele z tych miast są miastami turystycznymi,
+ większość z nich w ogóle nie ma jakichś, wiecie, takich broszurek informacyjnych,
+ co można w tym mieście robić, natomiast mają informacje w swoich systemach,
+ jakie, nie wiem, mają zabytki, wrzucacie te dane do jakiegoś bota, do jakiegoś AI'a,
+ udostępniajcie go publicznie, voila, właśnie zrobiliście asystenta turystycznego.
+ - Tak. I działa lepiej niż OpenAI z chatem GPT.
+ Prawdopodobnie tak.
+ - No ja pamiętam, że Adam szukał, co można zwiedzić w Gliwicach.
+ - Tak, w Gliwicach nie mamy ZO, pamiętajcie o tym.
+ - Aczkolwiek jest sklep zoologiczny, który nazywa się ZO, więc chat GPT pomyślał,
+ że "hej, kloski na ZO".
+ - Jest blisko, ale to nie jest to samo ZO.
+ - I tak już jest dobrze, ta najnowsza wersja OpenAI jakoś sobie radzi.
+ Te modele konkurencyjne są gorsze pod tym względem.
+ Tam naprawdę można się ciekawych rzeczy dowiedzieć o mieście własnym, tak.
+ Proponuję właśnie sobie taki eksperyment zrobić i wpisać sobie w jakimś tam modelu,
+ do czego macie dostęp, właśnie jakie są atrakcje w waszym mieście, no.
+ Jestem ciekawy, co tam u was wyjdzie.
+ Myślę, że do tego jeszcze wrócimy, bo to akurat, jak różne modele działają
+ i czym się różnią, to jest też element, o którym warto będzie powiedzieć.
+ Natomiast knowledge boty to jest tylko jeden z takich, powiedziałbym, bardzo podstawowych,
+ najszybciej przychodzących do głowy przypadków użycia, nie.
+ To, co jest też bardzo ciekawym, tak naprawdę, to jest, bo na upartego
+ można by powiedzieć, że wszystko jest knowledge botem, nie.
+ Natomiast one się, pewne rzeczy się różnią, pewne rzeczy będą bazować tylko i wyłącznie
+ na treściach, które mamy, a niektóre zastosowania będą bazować też
+ na łączeniu wszystkich faktów, tak zwany reasoning, nie.
+ Wykorzystywanie iluś, nastu, dziesięciu bądź kilku, tak naprawdę, źródeł danych,
+ które na pozór, no, nie są ze sobą połączone po to, żeby wyciągać pewne wnioski, nie.
+ I to jest ciekawe zastosowanie LLM-ów, bo obecnie to, no, większość systemów,
+ które widzę, większość takich bardziej zaawansowanych zastosowań,
+ to właśnie lata w tym, porusza się w tym obszarze, nie.
+ Jak połączyć nasze dane, żeby wyciągnąć jakieś tam magiczne coś.
+ - Tak, no, to jest taki troszeczkę knowledge bot wersja 2.0, bo tutaj już nie tylko
+ wyszukujemy informacje i zwracamy użytkownikowi, ale również staramy się
+ na podstawie informacji coś wywnioskować, jakiś, nie wiem, podać lepszy przykład,
+ podać jakieś kroki, które użytkownik musi zrobić, na przykład, nie wiem,
+ jak skonfigurować system i łączyć tę informację z wielu różnych źródeł,
+ no i podaje w bardziej przystępnej formie, więc to jest taki właśnie knowledge bot,
+ według mnie w wersji 2.0, jest dużo więcej rzeczy robi.
+ - Taki, nie wiem, ciekawy przykład, nie, jeżeli nakarmilibyśmy jakieś AI swoimi,
+ nie wiem, danymi z różnych profili społecznościowych, nie wiem, Instagram,
+ muzę, którą słuchamy na Spotify'u czy jakimś tam Apple Music,
+ filmy, które oglądamy, nie wiem, czy to na Netflixie, czy gdzieś i na podstawie tego,
+ wiecie, to niby dane, które po prostu są tak, to niby połączone, ale totalnie od siebie
+ odklejone, dajesz to do AI'a i mówisz, to teraz wybierz mi kraj, do którego powinienem
+ pojechać, nie, na podstawie tych rzeczy, nie? - No, to jedź tam i tam, bo tam kręcili
+ ten film, będzie koncert twojego ulubionego zespołu akurat w tym terminie i do tego
+ jeszcze zjesz to, co, nie wiem, Anton i Burdane gdzieś tam też pokazywało, nie?
+ - Dokładnie. - I nie połączysz sam tych rzeczy, nie?
+ - Połączyć pewnie połączysz, ale zajmie ci to kupę czasu, nie?
+ Podczas gdy dasz to do takiego AI'a, dobrze pozbierane te dane oczywiście,
+ wrzucisz je i prawdopodobnie dostajesz dość ciekawą odpowiedź, na przykład,
+ żebyś pojechał do Gliwić zobaczyć ZO. - Na przykład. Bo akurat wybudowali.
+ - A potem chodzisz po tych Gliwicach i pytasz się przechodził, gdzie jest ZO, gdzie jest ZO?
+ - Mamy palmiarnię, ZO nie ma. - Tak, wracając do tego ZO,
+ najgorsze jest to, że jak się zapytałem OpenAI, gdzie jest to ZO, to podało mi adres.
+ - Tak, i sprawdzaliśmy ten adres i pod tym adresem, czy tam obok tej ulicy, czy obok tego numeru,
+ jest sklep zoologiczny po prostu, nie? - Dokładnie tak jest.
+ - Musiał sobie wywnioskować, że... - Natomiast wiecie, te knowledge boty,
+ to jest tylko jeden taki ciekawy punkt. Nieważne jaki poziom skomplikowania,
+ to co niedawno zauważyliśmy jest ciekawym aspektem, to jest wykorzystanie wszelkiego rodzaju
+ AI LLM-ów do automatyzacji. Automatyzacji procesów, a bardziej bym powiedział,
+ taki usprawnianiu UX-a. - Tak, pewnie wspominasz tutaj o takiej typowej
+ ekstrakcji danych, czyli w sytuacji, kiedy mamy jakiegoś płatnie PDF-a,
+ no to zamiast go ładnie przeklepywać ręcznie do naszego systemu, niech zrobi to za nas AI.
+ I po naszych testach, no to bardzo dobrze sobie z tym radzi, łącznie z tym,
+ że te lepsze modele, po prostu ja im powiedziałem, wyciągnij te najważniejsze informacje
+ z tekstu i dostawałem to, co chciałem po prostu. I nagle jak masz dużą ilość,
+ nie wiem, faktur, rachunków, nie wiem, maili sprzedażowych, bo klienci wysyłają zaproszenia
+ do request for proposal i tak dalej, i tak dalej, nagle po prostu automatycznie
+ to może być wrzucane do systemu, może być automatycznie wybieranie ludzi i ty tak naprawdę
+ wystarczy, że uzupełnisz te dane, sprawdzisz tylko, czy wszystko jest okej i...
+ - Masz porobione zestawienia i tak dalej. - Tak naprawdę zamiast pół godziny roboty
+ masz 5 minut sprawdzenia, czy wszystko jest okej.
+ - Dokładnie, wiecie, automatyzacja procesów HubSpotowych przykładowo, nie?
+ Do HubSpota trafia Ci jakiś lead, jakiś deal. Treść analizowana LLM,
+ na podstawie tej treści HubSpot, a bardziej LLM decyduje, okej, na kanał projektowy,
+ sprzedażowy, jakie osoby zaprosić, nie? Bo na przykład wywnioskuje, że ten deal
+ będzie raczej front-endowy, to zapraszamy kogoś front-endu, nie będzie back-endu,
+ po co back-end? Będzie design, zapraszamy i dodatkowo jakieś tam pojedyncze słówka
+ wyczai, że ta osoba może być przydatna, dodajemy.
+ - Tak, jeszcze może wziąć wiesz, "ej słuchaj, robiliśmy podobny projekt i robił to ten i ten".
+ - Ta i ta osoba, ten architekt był za to odpowiedzialny, dawaj go tutaj, nie?
+ - Dokładnie, wyciągnie wszystkie informacje pod tytułem, co jest do zrobienia,
+ jaki jest budget, deadline, jakieś tam wymagania i w skróconej formie
+ szybciutko wrzuci na kanał.
+ - To jest dla mnie fascynujące, że wiecie, teraz gadamy o czymś, co dawniej,
+ gdybyśmy mieli to zaimplementować, bo te wszystkie rzeczy, o których tutaj gadamy,
+ to wcale nie są aż tak skomplikowane do zaimplementowania, to jest najciekawsze, nie?
+ Dawniej, gdybym miał to w głowie, to bym sobie myślał, o kurczę, to teraz będę
+ potrzebować data scientista, data inżyniera, jakiegoś tam machine learning inżyniera,
+ nie? Pełno osób, że to zajmie kupę czasu, będę musiał zbudować jakiś customowy model,
+ nauczyć go. Obecnie, okej, dobra, jak to wszystko połączyć ze sobą LLM-em?
+ Jakie narzędzia tutaj poużywać? Jak to tak naprawdę zbudować z klocków?
+ - Tak, kiedyś to najlepiej by było, jakby maile czy PDF-y były taka sama struktura,
+ żeby wyciągnąć, a teraz tak naprawdę wyciągasz tekst z PDF-a, co jest raczej
+ standardowym już rozwiązaniem, czy to OCR, czy inne biblioteki i na start wrzucasz
+ po prostu w chat GPT, wyciągniemy informacje i potem pracujesz tylko,
+ żeby jak najlepiej wyciągać te informacje.
+ - No, dokładnie, jeszcze wiesz, ciągle jeszcze nie wspomnieliśmy o tym aspekcie
+ uczenia się tych mechanizmów później, nie? Więc jak je zasypujemy tymi danymi ciągle,
+ tymi samymi typami faktur, na początku gdzieś ten OCR może działać trochę gorzej,
+ ale potem jak jeszcze dołożymy ten element uczenia, to z każdym odczytywaniem,
+ jeżeli to są powtarzalne rzeczy, to już w ogóle będzie bajka, nie?
+ Sprawdzanie jest easy wtedy.
+ - Dla mnie tak naprawdę fascynujące jest to, jak ten poziom niezbędny,
+ żeby zbudować aplikację, która wyciąga jakieś dane, która myśli trochę,
+ tak hipotetycznie myśli, jak bardzo ten poziom skomplikowania spadł.
+ W sensie, jak proste teraz to się wydaje do tego, żeby to implementować,
+ że fakt, że po prostu siedzimy tutaj i sobie tak po prostu gadamy, co jest możliwe,
+ że to jest możliwe w ogóle.
+ - To jest coś w stylu, kiedyś taki projekt mógłby zająć rok, dwa lata,
+ jakby wszystkich data scientistów, trenowanie modeli i tak dalej.
+ Teraz proof of concept pewnie dałoby się w ciągu ładnie jednego dnia wyklepać,
+ pewnie bardziej stabilne, to jest około miesiąca.
+ - Proof of concept w większości wypadków to wziąłbyś, po prostu wszedł na OpenAI,
+ albo na jakiś tam, na jakiś UI i po prostu sobie prompt engineering zrobił
+ i wyklikał, czy to jest wykonalne.
+ Jeżeli jest wykonalne, okej, robimy implementację.
+ - Jakichś OCR do tego dorzucić, żeby ładnie zczytywał tekst i tyle.
+ - Future is now.
+ - No właśnie, tylko trzeba znać te klocki.
+ I teraz okazuje się, że naszym głównym, najważniejszym klockiem są te trzy piękne
+ literki, które tutaj wspomnieliśmy już wielokrotnie, LLM, Large Language Model, tak.
+ Wybór, na początku mieliśmy OpenAI obecnie, tak naprawdę co chwilę wychodzi coś nowego.
+ - A w przyszłym roku to już w ogóle będzie według mnie mniejszych i średnich modeli,
+ bo raczej z większymi, tutaj już trzy główne firmy wypuściły swoje duże modele,
+ więc one będą je rozwijać, ale raczej nie ma już więcej firm, które by miały zasoby do tego.
+ No może jeszcze Alibaba Cloud mogłaby coś takiego zrobić, ale oni pewnie tak typowo pod ten rynek chiński.
+ - Ale już jest model chiński.
+ Tak, już wyszedł model chiński, ale on nie jest wspierany na razie przez żadną taką większą korporację.
+ Natomiast ja się nie zdziwię, jeżeli Alibaba to zrobi.
+ - Na pewno, to jest ostatnia korporacja, która ma zasoby cloudowe, żeby coś takiego zrobić.
+ Microsoft mamy OpenAI sobie wzięli, mamy Titana od Amazona, no i najnowszy model Gminy od Google'a.
+ - Dokładnie.
+ - Już więcej jakby nie możemy.
+ - Meta i Lama, więc sami te Lamy nie hostują, natomiast mają model swój, który rozwijają jednak.
+ Prawda jest taka, że...
+ - Najwięksi gracz już wypuści je, jeżeli to co mieli wypuścić.
+ - Ale to, co powiedziałeś, Olek, właśnie z tymi mniejszymi, wyspecjalizowanymi w danych jakichś tam dziedzinach biznesu, nie biznesu, technologii,
+ to też mi się wydaje, że będzie wysyp tego po prostu, nie?
+ Dostosowany tak, żeby to było jeszcze łatwiejsze, wyklikiwalne i tak dalej, żeby już w ogóle nie trzeba było tam nic kombinować, tylko dobra, to, to, to i to mi zrób, nie?
+ - Wyobrażał sobie po prostu taki jakiś model, który był wytrenowany na miliardach jakiś tam PDF-ów, fakturach i tak dalej i on po prostu
+ się specjalizuje w tym, że ładnie wyciąga wszystkie informacje dotyczące faktur.
+ - I to się zgadza, bo wiecie, mamy przykład już takich wyspecjalizowanych modeli, nie?
+ Wszystkie modele programistyczne, które wykorzystujemy, Google nawet swój przecież stworzyło, albo jeszcze tworzy, teraz nie jestem pewien, czy już wyszedł, czy jeszcze nie, natomiast
+ no Copilot to jest chyba najlepszy przykład modelu, który jest fajn tunowany pod konkretne zastosowanie, nie?
+ Zresztą tak samo Code Whisperer Amazonowy, tylko bazujący na troszkę, bo chociaż nie zdziwię się, jak teraz zmieni implementację, żeby działał inaczej.
+ Podejrzewam, że może być, może mogło się tam coś zmienić od ostatniego czasu tam pod spodem.
+ - Mam nadzieję, bo do tej pory to na razie tak słabiutko działało.
+ Ale wiecie, nie? Ilość modeli jest ogromna i to się wiąże trochę z tym, w jaki sposób wybrać poprawny model, nie? Co tak naprawdę, jak to testować, nie?
+ I to jest ciekawe, wydaje mi się, trochę nasze podejście, o którym kiedyś gadaliśmy, że wiecie, mamy pewien zestaw tak naprawdę gotowych promptów,
+ które wiemy, jakie odpowiedzi powinniśmy dostać, między innymi o tym, jakie atrakcje turystyczne są w Gliwicach.
+ - Jeżeli zwraca ZO, to nie jest dobrze.
+ - Minus jeden punkt na starcie.
+ - Ale właściwie, wiecie, taka ustrukturyzowana lista promptów, które wiemy, że chcemy wykonać na danym modelu, którą ciągle sobie rozwijamy,
+ ale dzięki temu jesteś na stanie porównywać modele w tym samym kontekście, nie?
+ Że, nie wiem, ten zdobywa 4 na 5 punktów, ten 3 na 5, bo zwrócił ZO.
+ I to działa bardzo fajnie, nie? Żeby właśnie tak, bo te modele wychodzą bardzo często.
+ Google'owskie Gemini jest nowe, bardzo nowe, a tak naprawdę, bardzo szybko jesteśmy w stanie, wiesz, odpalić konkretne prompty i dostać odpowiedź, czy to jest...
+ - Czy jest okej, czy nie?
+ - Gdzie to jest na skali w tym momencie, nie? Jak daleko od OpenAI jest? Czy jest przed, czy jest za?
+ - Tak, no to też jest w ogóle ciekawe, że OpenAI jest aktualnie chyba tym najlepszym modelem i właściwie wszyscy się ustawiają rankingi według OpenAI,
+ czyli czy jest lepszy, gorszy, w jakich aspektach lepszy, gorszy.
+ No i tutaj faktycznie ten próg wejścia, żeby przetestować, przynajmniej w przypadku tych modeli, które są hostowane w chmurze, no jest stosunkowo prosty.
+ Troszeczkę gorzej jest w przypadku tych hostowanych, które trzeba samemu sobie gdzieś na maszynie postawić.
+ - Dokładnie. Natomiast z niektórymi jest troszkę łatwiej, nie? Na przykład potencjalne testowanie jakiejś Lamy.
+ Jest o tyle przyjemne, że bardzo często jest ona wspierana przez właśnie jakichś tam głównych providerów chmurowych.
+ Na Azurze można sobie postawić bez problemu, można sobie postawić na Amazonowym Bedrocku.
+ No natomiast, no nie ukrywajmy, jeżeli trzeba to postawić samemu, no to, to już jest więcej roboty.
+ - I to dosyć drogiej. - No i tak, dokładnie dosyć drogiej. O kosztach musimy tu pogadać też.
+ - Właśnie. To za chwilę wejdziemy pewnie w ten koszt. - Dokładnie, nie? Ale, ale tak, no jeżeli wchodzimy w ten aspekt takiej hostowalności,
+ no to, to jest problematyczne, problematyczne, nie? Natomiast wiecie, jest ku temu powód, dlaczego modele typu takie bardziej self-hosted w ogóle istnieją, nie?
+ - Znaczy ja mam od razu w głowie dwie rzeczy, nie? Jedna zawsze jest, że już idziemy w hosting, to jest kasa i bezpieczeństwo, nie?
+ Albo jakieś przepisy dotyczące danych, nie? - I właśnie to bezpieczeństwo, powiedziałbym, tutaj na razie jest takim głównym punktem, co nie?
+ Bo no wiecie jak jest, nie? Wysyłamy tam dane, dane, które są prawdziwe, nie? I wszyscy jednak jesteśmy na etapie, że boimy się, że te dane gdzieś tam wyciekną.
+ Była ta akcja z Samsungiem. - No tak, to było głośno. - Oj tam, oj tam. - Tam parę, parę tych tajemnic przedsiębiorstw.
+ - A tam, kto by się przejmował? Kto to czyta? - Wyciekło, wyciekło, po co to drążyć? Zresztą czego szef Samsunga szukał, że mu wyskoczyło takie rzeczy?
+ - No jak to czego szukało? Najpopularniejsze pytanie, powiedz mi biznes plan na przyszły rok. Tutaj masz dane, jak działa moja firma, powiedz mi co mam zrobić w przyszłym roku.
+ - Żeby działała lepiej i żeby dane nie wyciekali. - Sorry chłopaki, ale serio tak nie robicie? - No ja tak estimacje robię. - Tego nie miałaś nie mówić, tego nie.
+ - Dajesz cały projekt, cały RFP, wszystkie dane, całą specyfikację i ile to zajmie? - Ile mi to zajmie?
+ - Ale to jest ciekawe, czy Chad GPT... - Ma wirtualnego palca do ślinienia na pewno. - Nie, czy już oglądał nasz odcinek. - O, to dobre.
+ - Ten nowy w sumie ma odcięcie danych na początku tego roku, więc w sumie odcinki wcześniejsze powinien widzieć.
+ - Powinniśmy mieć jakiś markup, w ogóle oni powinni to zrobić, że jak chcesz coś przekazać do OpenAI to dajesz jakiś tam hashtag i on na bank to przeczyta.
+ - Ale w tych robocach już jest, są te dodatkowe znaczniki, żeby określić czy chcesz, żeby strona była indeksowana przez OpenAI i inne modele.
+ - Tak, to teraz spróbujemy. Hashtag OpenAI. Tutaj proszę, żeby OpenAI dało suba. Suba dzwoneczek pełen zestaw. I żeby gdzieś to tam wrzuciło potem, że będziemy mogli to znaleźć.
+ - Tak, na Twitterze chciałem powiedzieć, ale na X się ma to opublikować, gdzie poszło. - No ale dobra, wróćmy do tego bezpieczeństwa, bo jest ku temu powód, dlaczego
+ - pewne systemy, w pewnych sytuacjach chcemy tak naprawdę się mocnie odizolować i nawet na to są opcje, bo jest Lama, którą mogę sobie sam schostować. To będzie kosztowne pewnie.
+ - Będzie wymagało dość dużej konfiguracji, ale też ciekawym mykiem jest właśnie Azure, bo na Azure możecie sobie postawić dość mocno odizolowaną wersję OpenAI dostępną dla siebie.
+ I bardzo często, to jest ciekawy case, aplikacje medyczne właśnie mają tak to rozwiązane. I z kilkoma klientami rozmawialiśmy właśnie z branży medycznej.
+ - Siedzą na LLM-ach, mają OpenAI, ale na Azure. - No znaczy w sytuacji, kiedy już używasz jakiejś chmury, to jest raczej naturalne podejście, bo i tak już twoje dane siedzą w tej chmurze, więc jakby już nic więcej się dowiedzą na temat twojej firmy.
+ - To się może gorszego wydarzyć, tak? - Czy masz bazę danych na RDS-ie, to co za różnica, czy sobie użyjesz Bedrocka czy nie, jakby już tak już mają wszystkie dane w bazie.
+ - Znaczy wiesz, jest pewna różnica, bo możesz mieć też szyfrowanie, odpowiedni poziom, mogą tych danych tak nie do końca mieć. - To jest drogie.
+ - Jesteś z Krakowa, z Poznania? - Nie, nie, nie, nie. Ja pomiędzy, Sopola. - No właśnie. To nie powinno się przejmować tym, że chmura, o tym, że chmura jest droga, już rozmawialiśmy.
+ - No ona nie jest droga. - Jest źle wykorzystywana. - Dokładnie. Chmura kosztuje tyle, ile powinna kosztować. - Dokładnie. - Chyba, że zapomnisz sobie wyłączyć jakiegoś EC2-ka na GPU.
+ - Ups. - To teraz właśnie wchodząc trochę w temat kosztów i chmury i LLMA, jeżeli zostawicie sobie załączoną LAM-ę na GPU... - To zje wszystko, co tam będzie.
+ - To wtedy zobaczycie, co to znaczy, że jest drogo. To tak działa. - A w ogóle jak to brzmi LAMA na GPU, nie? To jest... - Załącz se LAM-ę na GPU.
+ - Podobają mi się te skróty teraz. To jest w końcu mówimy takim slangiem, że może w przyszłym roku będziemy kandydatami do młodzieżowego słowa roku. - CIE nie w ogóle nie wie, o czym mówimy.
+ - To jest takie, jeśli osoby nieteknicze wcześniej narzekały, że nas nie rozumieją, patrzcie teraz, to się będzie działać. - Dopiero zaczynamy.
+ - No i właśnie zaczęliśmy LLM-em. To jest to serce, nie? Tylko to serce samo w sobie. Dobra, możemy sobie postmena albo czegoś używać, żeby tam strzelać jak i questami HTTP, bo to tak dokładnie działa, tak? To jest tak proste. Po prostu strzelacie sobie tam HTTP, nie?
+ Natomiast sam fakt tego, że to możecie zrobić, to niewiele wam da. Trzeba to tak naprawdę opakować jeszcze w pewien, ja bym to trochę nazwał, takim pipeline process, który tak naprawdę będzie wykonywany, nie?
+ I pojawia się cały szereg takich słów kluczowych, które raczej będą dla was istotne, dewolopując wszystkie takie aplikacje. I myślę, że najpopularniejszym, które raczej każdy zna, może nie w tym kontekście, to halucynacje.
+ - Hemoglobina, taka sytuacja. Cały czas na to czekałem. - Wiedziałem, wiedziałem. Andrzej tutaj zawsze gotowy, zawsze czuwa. - Jak mi powiedzieli, że będą słowa kluczowe, to już wiedziałem, że jedziemy.
+ - Nie no, ale dobra, halucynacje, Olek. - Tak na prawdę, halucynacje najprościej sobie wyobrazić, jak to jest taki uczeń przy odpowiedzi przy tablicy.
+ - Myślałem, że powiesz takiego smoka. - Nie, aż tak nie. To Andrzej, to jest taki dosłownie student, który przeczytał całą Wikipedię, stoi przy tablicy i próbuje wymyślić odpowiedź.
+ Czasem wymyśli coś okej, a czasami w rosyjsku, jak już nie wie co odpowiedzieć, no to leci po prostu cokolwiek, może coś trafi.
+ - Zow gliewicach. - Zow gliewicach ewentualnie, bo wie pan, ja sobie w życiu cenię dużo rzeczy. Życie to jest taki cykl, który ma miejsce na przestrzeni czasu i jeżeli chcesz kupić lodówkę, to tylko Samsunga.
+ - No to sens, to dobra halucynacja. - Dobra halucynacja. - Narkotyki odpowiedzialnie trzeba brać. Słuchajcie, tak dzieci nie biorą. Chyba, że w walku wejdę.
+ - No ale właśnie, nie chcemy, żeby nam w taki sposób odpowiadało E.I. Nie chcemy, żeby w gliewicach, znaczy chcemy, żeby w gliewicach było Z.O., ale nie chcemy, żeby było jakieś wirtualne Z.O. po prostu.
+ - Nie chcemy prezydenta gliewic, proszę tam w budżecie uwzględnić. Adam ma request o Z.O. - E.I. już mówi, że jest, to znaczy, że... - Wystarczy wybudować. - Wystarczy wybudować.
+ - Nawet jest miejsce, w którym jest podany adres. - Open E.I. będzie wam wdzięczne.
+ - No dobra, ale wiesz, mimo wszystko, że halucynacje występują, to dobry prompt inżyniering pozwala nam w pewnym stopniu to redukować.
+ - Tak, jakby najprostszym przykładem, żeby to zredukować, to jawnie poprosić model, żeby, jeśli nie wiesz, odpowiedz, że nie wiesz. I to już... - Przestań kłamać.
+ - Tak, przestań kłamać. - Andrzej. - Jest głupie, ale działa. - Niesamowite. Pisześ do modelu, no chciałbym, żebyś mi zaproponował business plan, tylko nie ściemniaj.
+ - Nie wiesz to, napisz, że nie wiesz. Zapytam barda. - Ale w sumie sprawdzaliśmy, jak to działa, jeżeli powiesz, że pójdziesz do konkurencji.
+ - Tego nie sprawdzaliśmy, ale ludzie wykryli różne dziwne właśnie takie triki. Jeden z nich było proszenie, bo bardzo mi zależy wersji od "bo zostanę zabity" do wersji "bo nie dostanę podwyżki" albo "jest to bardziej dla mnie ważne", już odpowiadał lepiej.
+ - Ja słyszałem też lepszą wersję, bo to są takie wiesz, że "nie dostanę podwyżki", to jest takie granie na uczuciach, nie? - OpenAI nie ma uczuć.
+ - Ale OpenAI dobrze działa, jeżeli powiesz, że twoja żona powiedziała, że jest inaczej. - Tak, tak, to wtedy, okej, twoja żona ma rację, tak, tak, tak to działa.
+ - Dobrze nauczone. Widać, wytrenowane przez prawdziwych specjalistów. - Widać, że dane były odpowiednio dobierane. - No ale wiecie, to jest, możemy mieć najlepszy prąd w inżynierii, nie?
+ Możemy wyredukować wszystkie błędy, które tam się pojawią, natomiast OpenAI, tak jak w sumie Olek tu powiedziałeś, on nie ma naszych danych obecnych, nie? Teraz wiesz, w jaki sposób, jakimś cudem potrafimy wykorzystać te wszystkie modele do tak zwanego rezoningu, do tego, żeby wyciągnął pewne informacje z naszych, z danych, które już posiadamy, nie?
+ Odpowiedź jest bardzo prosta, po prostu musimy te dane wsadzić do tego modelu i mamy na to dwa sposoby aktualnie głównie. Jeden po prostu do promptu wstawiamy dane, które wyciągnęliśmy sobie, to skąd to jest na razie, za chwilę opowiemy.
+ Drugie, możemy model dotrenować, czyli wpakujemy, bierzemy jakiś model, wpakujemy tam nasze dane, na przykład jakie są atrakcje w tych gliewicach, no i jak go dobrze douczymy, no to już powinien nie odpowiadać, że jest zą, bo już wierzę, go tam nie ma.
+ No i to, to jest ten słynny fine tuning, natomiast to, no nie ukrywajmy, to akurat jest ta kosztowna opcja. I to dosyć, bo to nie dość, że płacimy za dotrenowanie modelu, to potem jeszcze płacimy za trzymanie tego modelu, żeby w ogóle go móc używać, więc to jest raczej taka opcja mocno atomowa, natomiast to może być ciekawy przypadek dla tych mniejszych i średnich modeli, tam dotrenowanie może mieć sens, większy.
+ Znaczy, jak najbardziej może, natomiast tak szczerze, to tak od razu, żeby tutaj zbudować taki poziom oczekiwań, do tej pory, pomimo że robiliśmy różne systemy właśnie oparte orizoning, różne systemy, które miały wyciągać jakieś informacje, wnioskować, ani razu nie potrzebowaliśmy wykorzystać fine tuningu.
+ Nie, bo druga opcja, czyli tak naprawdę embeddingi jest bardziej precyzyjna, mamy większą kontrolę nad tym, jakie my tam dane wstawiamy, bo nawet fine tuningu nie mamy tej kontroli, jaką on wiedzę użyje, tak, dotrenujemy fajnie, wstawimy jakieś dodatkowe dane, ale to nam nie gwarantuje, że on faktycznie z tych danych nam skorzysta, bo może uznać, że nie wiem, wiedza, którą on ma będzie jeszcze lepsza akurat w danym pytaniu.
+ Ja wrócę ciągle do tego przykładu ZO, bo on ciągle będzie wiedział, że jest ZO na ulicy takie i takie, nie, my dostaczając mu te dane, musielibyśmy mu jeszcze powiedzieć, hej, słuchaj, ale to ZO to jest sklep, a nie prawdziwe ZO, bo inaczej to on dalej będzie miał to w swojej bazie, nie?
+ Tak, jakby wchodzimy już bardziej w te kategorie data scientistów, jakby uczenia modeli, bo my musimy te dane przygotować i jak my je przygotujemy, no to będziemy mieli lepszy albo gorszy model, może się okazać, że my wręcz pogorszymy jakoś tego modelu, bo nasze dane na przykład wprowadzą jakieś zamieszanie.
+ Dokładnie, nie, teraz wiecie, to rozwiązanie z embeddingami to jest ciekawy myk, nie, bo dosłownie to łączy się jeszcze właśnie ze sposobem ich przechowywania, bo z punktu widzenia takiej mojej, nie, takiego typowego użytkownika, no to wiesz, embeddingiem może być plik tekstowy, to może być strąka internetowa, to może być cokolwiek, natomiast do samego promptu nie wrzucamy całego pliku, nie wyobrażajcie sobie, że nagle, nie wiem, wrzucamy, mamy bazę,
+ 500 tysięcy plików PDF, każdy po 50 stron i nagle wrzucamy to do prompta, nie ma opcji, żebyśmy tak dużego prompta zrobili, nie, a nawet jeśli, to jakby pricing nas zabije, o i tak myślę, że to jedno zapytanie, które wyślemy, to będzie jedyne zapytanie, które wyślemy, o czym zablokuje nam kartę, albo przyleci szef, że zrobiliśmy rachunek, bardziej myślałem, bardziej myślałem o tym drugim właśnie,
+ dlatego to będzie jedyne zapytanie, które zrobimy, bo kartę kiedyś mi odblokują, natomiast to, co tak naprawdę pod spodem się dzieje, to jest coś, co stało, wydaje mi się, że prawdziwy boom na tego typu bazy właśnie nastąpił w momencie pojawienia się LLM-ów, pojawienia się tak naprawdę takich modeli językowych, czyli bazy wektorowe.
+ Tak, jakby bazy wektorowe były już, tylko nie były tak fajnie wykorzystywane, no bo nie potrzebowaliśmy ich.
+ Bazy wektorowe trzymają po prostu informacje w postaci jakiegoś wektora danych, no i to nie jest raczej przydatne w normalnych aplikacjach do wykorzystywania, tak.
+ Wystarczy nam zazwyczaj albo zwykły jakiś tam SELECT na bazie, ewentualnie Elastic w bardziej zaawansowanych.
+ Natomiast okazało się, że w przypadku LLM-ów te bazy wektorowe bardzo fajnie działają, bo mamy oczywiście modele,
+ które na podstawie naszego prompta są w stanie wygenerować taki wektor, no i baza wektorowa jest w stanie nam zwrócić informacje, które są bardzo zbliżone do tego, co pyta nas użytkownik.
+ To jest takie porównywanie trochę dystansu, nie, że mamy dwa wektory, jak bardzo się różnią. Jeżeli się nie różnią odpowiednio mocno od siebie, to ok, wykorzystam to.
+ Dajemy, no, wybierzemy teraz to.
+ No i potem, co zwróci baza wektorowa, możemy mieć nadzieję większą, że to jest potrzebne w danym zapytaniu, no i wykorzystać po prostu, wstawiamy już do zapytania, no i już na podstawie prompta wyciągamy informacje.
+ Dokładnie, nie, i teraz wiecie, to też jest o tyle fajne, że jeżeli sobie to dobrze połączycie, to na przykład możecie dalej wiedzieć, co było źródłem, jaki element był źródłem tego wektora,
+ więc możecie sobie to połączyć w całym tym LLM-ie, żeby wam jeszcze podpowiedziało, skąd wyciągnęliśmy daną informację i tak dalej, i tak dalej, więc to jest ta różnica względem normalnego LLM-a, którego posiadacie.
+ Jak, nie wiem, pójdziemy do OpenAI, to jakbym się go zapytał, ok, skąd ty o tym wiesz, to podejrzewam, żeby mi raczej nie powiedział.
+ Natomiast jeżeli robimy systemy, w szczególności knowledge-boty, nie, jak się zapytam, chociaż zazwyczaj nie muszę się nawet o to zapytać, te systemy zazwyczaj same zwracają tą informację,
+ z którego dokumentu, z którego miejsca tak naprawdę wyciągnęliśmy coś, ale jeżeli powiedzmy nie mamy czegoś takiego, to prawdopodobnie mógłbym się zapytać, skąd to wiesz i mi to powie.
+ Tak, to więc stąd, stąd, stąd.
+ Tak, dokładnie, nie, i teraz okazuje się, że dużo baz, które, to jest w ogóle śmieszne, bo dużo baz, które znaliśmy, które wykorzystywaliśmy, miały ten feature, tylko mało kiedy go używaliśmy, bo nie potrzebowaliśmy, nie.
+ I bazkę, którą w jednym projekcie mieliśmy od dawien dawna, Typesense, który jest takim trochę zastępnikiem Algoli/Elastic Searcha, okazuje się, że ma taki feature.
+ Tak, on ma tam wyszukiwanie wektorowe i po prostu można sobie dane odpowiednio przygotować i zwróci nam, więc może się nawet okazać, że w Waszych projektach już macie bazy danych, które można wykorzystać, tylko tam trzeba np. włączyć tą opcję wyszukiwania wektorowego.
+ Jak jeżeli macie gdzieś Open Searcha, to zapewniam Was, że to macie od razu, jeżeli macie Elastica, wydaje mi się, że w Elastiku jest dokładnie ten sam feature, nie.
+ A jak nie wiecie, jak to zrobić, to po prostu do OpenAI napiszcie tam, jak to włączyć, to dostaniecie. I żeby było śmieszniej, to zadziała, akurat to działa dobrze.
+ Ale są też bazy, które są stricte wyspecjalizowane pod ten use case, np. Pinecon, np.
+ Kudrant jest też takim przykładem bazy danych. Ja też kojarzę Milvusa, który jest takim typem open source self-hosted, że samemu możecie sobie go postawić.
+ Kudrant tak samo jest self-hosted.
+ Więc to daje tak naprawdę fajne możliwości, po prostu w razie czego, jeżeli chcecie taką aplikację zbudować, to prawie zawsze ta baza będzie niezbędna w którymś momencie.
+ Tak, ale trzeba pamiętać o jednym, tutaj trzeba mieć dane. I do danych jeszcze wrócimy, natomiast baza wektorowa bez odpowiednich danych, bez przygotowania tych danych, no, będzie bezużyteczna.
+ Pytanie co zrobić, jak nie mamy tych danych?
+ No właśnie, bo już wcześniej mówiłeś, że trzeba zasilić to tymi danymi i tak dalej. I skąd te dane brać, ale co właśnie, jak ich nie mamy?
+ Tu może pomóc troszeczkę inne podejście, one się nazywa koncepcją agentów, ewentualnie OpenAI po prostu nazywa to jako function calls.
+ Czyli nie wiemy, że nie mamy danych, natomiast wiemy, że możemy te dane skądś sobie pobrać.
+ I agenci, to jest taka, powiedzmy, wersja tworzenia tych modeli, że mówimy, hej, jeżeli ja się zapytam o taką informację, to wywołaj mi to API z takimi parametrami i dane, które Ci zwróci, to są dane, których potrzebujesz, żeby mi udzielić odpowiedzi.
+ W takim rozumowaniu webowym, to jest bardzo podobne do typowego routingu, że wchodzimy do apki, na dzień dobry, wyobrażasz sobie takiego trochę portiera, pytasz się, z tym i z tym to do kogo?
+ A on Ci pokazuje, tutaj drzwi w prawo idziesz. I tam nagle pod spodem dzieje się call SQL, który zwraca Ci jakieś dane i wypluwa z powrotem.
+ Tak, i to może być nawet, czy to zapytanie nasze systemy, jakieś API, które u nas już istnieje, API zewnętrzne, czy nawet odpytywanie Google'a, bo jest usługa tak zwane SERP API.
+ Albo odpytywanie, robisz agenta, który pomimo, że używasz OpenAI'a odpytuje barta.
+ Duże halcynacje, halcynacje, to od razu.
+ Jakby, póki o sobie nie wiedzą, to będzie dobrze. Potem najgorzej będzie, jak są te algorytmy, jak się zorientują, że korzystają z innego bota, tak jak na przykład na Instagram wykryje, że ktoś wrzucił filmik z Tik Toka, to od razu jest mniejsza widoczność, bo to są te watermarki.
+ Ja jestem boomerem, więc.
+ Tak Andrzej tutaj siedzi i notuje.
+ Ja jestem jeszcze na razie na etapie Facebooka, także.
+ To tamtyko zostali ludzie w twoim wieku.
+ Ha ha, trochę śmieszne trochę, nie?
+ Ale prawdziwe.
+ No właśnie, tak już.
+ No ale dobra, wróćmy do agentów, agenci, nie? Okazuje się, że tak, bo to jest bardzo fajny, to jest bardzo fajny case i bardzo fajny przypadek użycia, generalnie całe to rozwiązanie i stało się mocno popularne, bo nawet OpenAI dodało swój koncept agentów,
+ Bedrock dodał swój koncept agentów.
+ Są całe frameworki, które tak naprawdę bazują na tym, na tej koncepcji po to, żeby usprawniać budowanie wszelkiego rodzaju aplikacji opartych o LLM, na przykład Lankchain.
+ Tak, Lankchain aktualnie jest tym najpopularniejszym frameworkiem, raczej nie, ale biblioteką, która pomaga w korzystaniu z LLM-ów.
+ No i właśnie Lankchain też implementuje tam koncepcje agentów dla modeli, które nie mają tego zrobionego natywnie, bo aktualnie natywnie to faktycznie ten OpenAI ma to po prostu w API, że można wysłać i to działa bardzo fajnie.
+ Natomiast Lankchain pozwala to zrobić z dowolnym modelem, tutaj nie działa to aż tak fajnie jak w OpenAI-u, natomiast działa.
+ Problemem, osobiście z mojej strony jest to, że na razie to działa troszeczkę magicznie i debagowanie tego jest straszne.
+ W sensie jak działa to działa, ale jak nie działa to nie działa i nie wiadomo dlaczego.
+ Wiecie, myślę, że to niestety trochę jest powiązane z całą magią LLM-ów, jednak przez to, że to są narzędzia, nad którymi trochę nie wiemy skąd tak naprawdę pewne informacje są wyciągane, jak są budowane,
+ to teraz jeżeli nie wiemy dlaczego coś nie działa, w systemie, który jest złożony tak naprawdę z dziesiątek mniejszych części, które zadają pod spodem pytania do LLM-a, to czasami jest takie OK, ja już nie wiem dlaczego to nie działa.
+ No i jest to stosunkowo świeże podejście, sposób programowania i ten tooling jest naprawdę na wczesnym etapie.
+ LungChain jest aktualnie najbardziej zaawansowany, natomiast on nie jest idealny. W niektórych przypadkach, na przykład jeżeli korzystamy z OpenAI, wygodniejsze będzie korzystanie bezpośrednio z API OpenAI, bo jest po prostu stabilniejsze, lepiej opisane i wygodniejsze.
+ LungChain na przykład fajnie się sprawdza w Bedrocku, gdzie możemy sobie dowolnie zmieniać te modele i wtedy faktycznie to jest bardzo szybka zmiana.
+ Natomiast już te bardziej zaawansowane tematy, jak właśnie chcą ci agenci, no to tutaj brakuje tego toolingu, brakuje tego observability, monitorowania czy logowania, bardzo ciężko jest doczyć o tych informacji.
+ Ale myślę, że to jest tylko kwestia czasu, to jest kwestia dojrzałości technologii.
+ Tak, myślę, że w przyszłym roku będzie tego coraz więcej, tych narzędzi, to tak jakby robić mikroserwisy naście lat temu, gdzie nie było tych narzędzi, autodiscover, logowanie i tak dalej i gdzieś ci wyleci jeden serwis, no i szukaj.
+ No ale właśnie to jest to też, co mówiłeś, że no przyszły rok pokaże właśnie rozwój nie tyle tych dużych, tylko właśnie tych mniejszych rzeczy, wszystkiego dookoła.
+ Tutaj szybkie sprostowanie, przyszły rok, 2.24.
+ No tak, nie wiemy kiedy wyjdzie, więc żeby nie było.
+ Nie, nie, moment, to jest fajny moment w historii LLM-u, fajny moment w historii tych tak naprawdę generative AI applications, natomiast trzeba być otwartym, że są to dopiero początki.
+ To jest takie, to jest case, kiedy Lambdy dopiero co wchodziły na rynek i nie było w ogóle żadnych narzędzi, teraz zbuduj całą aplikację opartą o 50 różnych Lambd.
+ Ja pamiętam jaka to była katorga, a pamiętam jak to wygląda, a wiem jak teraz to wygląda, jaka to jest.
+ Mniejsza katorga.
+ Mniejsza katorga.
+ Przynajmniej wiadomo co nie działa.
+ Ale dalej.
+ Dokładnie, przynajmniej wiadomo co nie działa i przynajmniej są narzędzia, które jak coś to pozwalają tam, nie wiem, pewne braki uzupełniać, substytutować.
+ Wszystko co tutaj dzisiaj mówimy, to są pewne elementy, które powodują, że ta architektura tych systemów jest troszkę inna niż takiej typowej webówki, bo w przypadku LLM-ów właśnie bardzo dużo aspektów będzie się kręcić wokół tej takiej architektury agentowej, architektury troszkę asynchronicznej, że coś jest wyciągane z czymś.
+ Czasami nawet będziemy mieli cały taki chaining, że jeden agent odpala innego, innego, innego i tak naprawdę na samym końcu dostajesz agregację, wiesz, dziesięciu różnych, dziesięciu różnych aspektów, dziesięciu różnych tak naprawdę agentów, które zbierają te dane i to wrzucasz znowu do LLM-a, żeby ci zrobił reasoning na samym końcu.
+ I to będzie działać, żeby było śmiesznie.
+ Natomiast dalej jest jeden taki ciekawy temat. Bardzo często pojawia się w sytuacji, kiedy gadamy z klientami o tym, OK, dobra, ten LLM wie wszystko, bo mamy model w pełni generalny, czyli tak naprawdę mógłbym go zapytać o to, kto wygrał mistrzostwa świata w 98 w piłce nożnej, no i mi odpowie.
+ Włochy.
+ Byłeś blisko, dlatego LLM jest lepszy.
+ Nie mam pojęcia, kto wygrał mistrzostwa.
+ Francja.
+ To na W i to na F.
+ I ja właśnie Andrzej nam halucynuje.
+ Francja.
+ Tak, Andrzej halucynuje.
+ Halucynacje, właśnie.
+ Dokładnie. Natomiast właśnie ja bym nie chciał, żeby mój model biznesowy, który już wykorzystuje w firmie po to, żeby mi doradzać, odpowiadał mi też na pytania niezwiązane w ogóle z tym, czym zajmuje się nasz biznes, czyli tak naprawdę wychodził poza ten kontekst.
+ I nawet na to są rozwiązania już obecnie.
+ Tak i jednym z rozwiązań jest posiadanie jeszcze jednego zapytania do LLMA z pytaniem "hej, czy ten pytanie zawiera się w kontekście, który tam opisuje, tak, czyli nie wiem, aplikacja turystyczna, więc pytania mogą być o jakieś tam atrakcje, jedzenie, restauracje i tak dalej".
+ No i to jest jeden ze sposobów.
+ Drugi ze sposobów to jest kwestia troszkę też bezpieczeństwa, kwestia polityki.
+ Każdy model ma swoją politykę, żeby nie można było tam pytać o jakieś rzeczy zakazane, grozić komuś, poprosić o przepis na bombę i tak dalej.
+ I do tego służy na przykład tak zwane Moderation API od OpenAI, jest to darmowy endpoint, na który wysyłamy prompt od użytkownika, no i dostajemy informację, czy ten zapytanie jest w porządku ze wszystkimi politykami bezpieczeństwa. To zabezpiecza też nasz system, żebyśmy na przykład nie zostali zbanowani u dostawcy, czy też mieli jakieś inne problemy, jeżeli nasz model, nie wiem, zacznie komuś grozić albo doprowadzi do czyjejś śmierci.
+ Tak jak były te sytuacje tak naprawdę na początku, jak się pojawiały te modele, że jakiś model zachęcił kogoś do samobójstwa, więc były te sytuacje.
+ No fajnie by było uniknąć czegoś takiego w naszej aplikacji, bo no team marketingowy chyba by się powiesił w momencie, gdyby musiał z czegoś takiego ratować.
+ Myślę, że dział prawny i dział PR-u raczej nie chciałyby takich sytuacji, ale to jest też fajne coś, co powiedziałeś właśnie jak to działa, że wiele z tych narzędzi, o których tu mówimy, które coś tam zawężają, coś decydują, to tak żeby nasi słuchacze też rozumieli.
+ Tak naprawdę bardzo często pod spodem to jest jakiś call znowu do LLM-a, którego jakieś zapytanie, jakiś prompt, którego nawet nie widzicie pod spodem, że się dzieje, ale on się dzieje.
+ I to jest o tyle fajne w przypadku OpenAI-a i Moderation API, że za to nie płacimy. W wielu innych rozwiązaniach, no niestety, ale to nie jest wliczone jako, wiesz, darmowa usługa, tylko tak naprawdę jeżeli postawicie, na przykład postawicie sobie samemu guardrails,
+ czyli taki cały system, który możecie ustawić, wiecie, taki firewall przed waszą routingiem, przed waszymi agentami, wrzucacie coś tam i to tak naprawdę pilnuje, OK, ma nie wychodzić poza kontekst.
+ Ale to, co się tam tak naprawdę dzieje pod spodem, to jest seria zapytań do wybranego LLM-a, właśnie tak jak Olek powiedział na samym początku.
+ Takie i takie pytanie zadaję, z jakiej grupy tematycznej, nie wiem, z tej wybranej, nie wiem, zawężiliśmy sobie, że tylko turystyka, tylko, nie wiem, jakiś tam konkretny kraj, to skategoryzuj mi to pytanie w kontekście, w tych dwóch kategoriach,
+ czy pasuje do którejś z nich, jeżeli nie, to powiedz tam to i to, dostajemy tą zwrotkę i guardrails mówi, OK, nie przechodzisz dalej. Zwraca ci info, że to jest poza kontekstem.
+ Jeszcze tutaj w kwestii kontekstu, oprócz tego, żeby postrzymać użytkownika, żeby nie zadawał pytań, napisz mi prace z angielskiego w aplikacji turystycznej, to jest jeszcze kwestia całego prompt-hackingu,
+ czyli sytuacji, kiedy użytkownik próbuje w jakiś sposób zmanipulować nasze zapytanie, żeby chociażby wyciągnąć informacje, do których nie powinien mieć danych, to tak samo powinno być na jakimś etapie sprawdzane, tak,
+ czy użytkownik nie próbuje na przykład nadpisać instrukcji, żeby pytania były, prompty były zabezpieczone, to też jakby wchodzimy w zupełnie nową działkę, czy to testowania, czy security.
+ Czyli mówisz, że na przykład technika na żonę, to musi być osobne zabezpieczenie, tak, że nie można powiedzieć, że "moja żona wie lepiej".
+ Tak, i piszesz w promcie "żona użytkownika nie wie lepiej".
+ [śmiech]
+ Witamy w świecie LLM-ów.
+ [śmiech]
+ Niestety nie mogę przetworzyć tego zapytania.
+ [śmiech]
+ Wystąpił błąd.
+ Wystąpił błąd w działaniu usługi.
+ Zgłośnij, zgłośnij.
+ [śmiech]
+ Za każdym razem jak pojawia się konkretne słowo kluczowe "Halo" pyta.
+ Takie "Żona dostała SMS z kodem autoryzacyjnym, wpisz, aby kontynuować".
+ [śmiech]
+ No ale tak, świat LLM-ów potrafi być dość zaskakujący, a myślę, że rzeczą, która jednak tutaj najbardziej potrafi zaskoczyć ostatecznie,
+ to jest kwestia kosztów.
+ No właśnie Olek.
+ [śmiech]
+ Koszty to jest śmieszny temat, bo człowiek patrzy na te cenniki i mówi "ee spoko, tam 1 tysiąc tokenów, to tam wychodzi jakieś ułamki centa, co to jest?".
+ Wpisuje się jakieś promty, coś się testuje, no spoko tam jakieś ułamki centa, max 1 dolar miesięcznie, co to jest?
+ Po czym człowiek wdraża na produkcję, dorzuca więcej danych do prąta, okazuje się, że te koszty idą w tysiące dolarów.
+ To jest według mnie jedno z największych oszust albo zagrywek marketingowych LLM-ów.
+ Ja bym powiedział, że to jest zagrywka marketingowa, bo sposób, ja jestem pod mega wrażeniem tego, w jaki sposób sprzedaję to OpenAI.
+ Tam dawniej było tylko, że jest tysiąc tokenów, te tokeny są tak wirtualne, że nikt nie potrafi tego wiecie skwantyfikować, więc podali, że tysiąc tokenów to jest, uwaga, około siedmiuset słów.
+ W języku angielskim?
+ W języku angielskim, tak żeby wiesz.
+ No czyli czterdzieści w polskim z polskimi znakami.
+ [śmiech]
+ Jak dodasz emotki, to używasz już jeszcze mniej.
+ Wiecie, nagle wszyscy próbują to jakoś tam mierzyć, natomiast największym problemem tutaj jednak jest fakt, że o ile nie macie postawionego LLM-a self-hosted.
+ Także wiecie, płacicie naprawdę tylko za ten hosting, a to większość LLM-ów jednak bazuje właśnie na takim trochę on-demand, on-usage.
+ I teraz, jeżeli wiecie ile zapytań, ilu macie użytkowników w firmie i potencjalnie ile oni zapytań będą generowali, to to jest proste.
+ Niestety, akurat w wykorzystaniu LLM-ów, takich botów, ten najpopularniejszy case, assistant AI, to gdybym ja tego asystenta, takiego asystenta dostał do ręki podróżując akurat, nie wiem, asystenta turystycznego,
+ to zapewniam Was, żebym po prostu siedział non-stop na nim i pisał.
+ No, to 1000 tokenów to byś służył w 5 minut.
+ I teraz w jakimś...
+ W jednym zapytaniu bym powiedział, 1000 tokenów to leci bardzo szybko w momencie jak musimy, bo to jest iluś ile wstawiamy do zapytania.
+ Ile dostajemy odpowiedzi.
+ Ile odpowiedzi też się liczy, to jest osobny w ogóle cennik.
+ I teraz wiesz, Andrzej, poskładaj to wszystko, co tutaj powiedzieliśmy, nie? Wszystkie te dodatkowe prompty, prompt engineering, po to, żeby to zabezpieczyć, żeby ograniczyć kontekst.
+ Składasz wszystkie te rzeczy, to się nakłada na tego prompta i pomimo, tak naprawdę może się okazać, że użytkownik to, wiesz, tam pisze 15 słów, nie?
+ Ale do tego my dokładamy taki nasz bufor w postaci stałych, sztywnych, powiedzmy, wiecie, 500 słów, nie?
+ Czyli tak naprawdę mamy 530 już na dzień dobry.
+ I to jest coś, czego często nie widzimy, nie? Jak to tak naprawdę realnie będzie wyglądać.
+ I to jest coś, co jest trudne, żeby oszacować jaki będzie realny koszt potem ostatecznie, a tym samym, ja bym powiedział, problem biznesowy wielu firm, które wdrażają na dzień dobry właśnie rozwiązania AI-owe.
+ W jaki sposób to spieniężyć po stronie użytkownika.
+ I to jest ciekawy case, jedna z firm, którą, jedno narzędzie, które wykorzystujemy, cały cennik przeniosło na użytkowników.
+ To znaczy, że używajcie ile chcecie, ale za każde zapytanie to wypłacicie.
+ To wypłacicie, tak.
+ Nagle zaczęliśmy o wiele mniej używać.
+ No, ale wiesz, to widać w większości tych SaaSów i tak dalej, jak masz jakieś usługi, które mają w sobie wbudowany AI, to masz tam w cenniku, nie wiem, 20 dolarów, 50 dolarów miesięcznie za x zapytań.
+ Dokładnie, dokładnie.
+ I koniec. I potem chcesz więcej, to dokup sobie kolejny, nie?
+ Bardzo częstym takim casem jest właśnie wprowadzenie pewnych limitów, żeby tymi kosztami zarządzać, bo jeżeli zostawicie to bez limitów, to zapewniam was, że to bardzo szybko odbije się na was.
+ Chyba, że naprawdę znacie konkretną grupę osób, ograniczoną grupę osób, która będzie z takiego narzędzia korzystać, wtedy to się da w jakiś sposób zarządzać.
+ Tak, a to jest jakby przypadek dla jakichś narzędzi wewnętrznych, dla zespołów i tak dalej.
+ Dokładnie, taki, wiesz, back-oficowy knowledge board dla sprzedaży, nie?
+ No to to jest fair, to jest okej. Tego nie trzeba w ogóle mierzyć, bo no raczej nie będzie aż tak często wykorzystywane.
+ Ale gdybym coś przenosił na end-usera takiego, wiecie, typowego użytkownika, nie wiem, sklepu internetowego, no to już bym się bardzo zastanowił, czy na pewno chcę tak nielimitowane możliwości tutaj dawać, nie?
+ Już zapominając o sytuacji, gdzie dodajemy bota do FAQ na publicznej stronie dla kogokolwiek, to już w ogóle jakby można zapomnieć.
+ Ale wiesz, i komercja może sobie to ograniczyć, nie? Tam, jeżeli po trzeciej odpowiedzi nie dodał produktu do koszyka, to po prostu się rozłącz, nie?
+ Ale to rozłączenie też jest ciekawym casem. To może nie jest o tyle problem, to co może być pewnym utrudnieniem dla osób, które dopiero co wchodzą w temat budowania botów, LLM-ów,
+ w szczególności, jak wchodzą ze świata webowego. Taki trochę inny mindset budowania tych APEK.
+ Bo wiecie, ja zostałem nauczony w webówce, że każde 100 milisekund czasu oczekiwania na odpowiedź to jest stracona kasa.
+ - No tak. - Po czym budujemy pierwszego bota z Olkiem.
+ I pierwsza odpowiedź, bardzo mała ilość danych, bo tylko jakieś z palca wprowadziłem rzeczy, od czasu odpowiedzi był 5 sekund.
+ - A mówię tylko o głównym prąbcie, bez wszystkich zabezpieczających. - Dokładnie. I my tak mówimy, o kurczę, będzie trzeba to optymalizować. Masakra, nie?
+ Osoba, dla której to budowaliśmy, tak na nas patrzy i tak mówi, ale po co? Wiecie, takim standardem to jest, że w takim supportie, żeby pierwsza odpowiedź była tak w minutę.
+ - Tak, ale wiesz, o co chodzi, bo jak piszesz, starczy, że tam się pojawi loader taki, że ktoś do Ciebie pisze. I Ty w głowie masz OK, tam siedzi żywa osoba i ona musi to napisać, więc to może chwilę zająć.
+ - Tak, ale tu już wchodzimy znowu w kwestię odpowiedniego designu, tak naprawdę użytkowników. - Tak, poruszaliśmy to już.
+ - Musi wiedzieć, że coś tam się dzieje, to już znowu... - Kompletnie inny mindset tworzenia aplikacji. Mówię, że jeżeli przechodzisz z takiej typowej webówki, to to jest kompletnie nieoczywiste dla Ciebie.
+ Tak zaczynasz myśleć po prostu webowo i wiesz, nawet zapominasz o tym, że nie wiem, gadamy ze sobą na slaku. Ja na slaku nie odpowiem w 100 milisekund.
+ - Bo chodź, byś chciał o to nie odpowiedzieć. Chyba, że już masz napisane odpowiedź i psim swędem już wcisnęłeś enter w momencie, jak on wcisnął enter, dodając pytanie.
+ - Wiem, co mogę napisać w ciągu 100 milisekund. To jest tak, że Olek do mnie pisze, jak pisze "K, enter". Na wszystko będę się zgadzać teraz.
+ Będę jednoliterówki pisać. 100 milisekund, wtedy może mi się uda. I to jest pod warunkiem, że zobaczę, że Olek do mnie już pisze, będę miał przygotowane i moment, kiedy się to pojawi, to kliknę.
+ Taki średni czas reakcji, jak sobie kiedyś mierzyłem, to mam coś 150 milisekund, więc na pewno... - Już jesteś na starcie stracony.
+ - Wejdę na wyżyny swoich możliwości, specjalnie dla Olka. - Napisz sobie po prostu skrypt, że jak będzie "Olek pisze", to od razu niech tam ci odpowiada.
+ - Automatyzacja też może trwać dłużej niż 100 milisekund, bo opóźnienie na łączach to... - Nie, no sorry, to musi być tutaj, wiesz... Nie, to musi być mechaniczne, to będzie działać inaczej.
+ Ma na myśli inny sposób automatyzacji. Dajesz kamerkę i jednocześnie dajesz taki, wiesz, coś, co będzie tak wciskać te przyciski od razu. Wiesz, widzi "Olek pisze".
+ - I jest odpowiedź. I jeszcze przy okazji kapcze ci rozwiążę. Mamy to wszystko. - Super pomysły, Andrzej. - Start-up gotowy. - Od razu kolejny.
+ - Ale dobra. Jak jesteśmy przy pomysłach, to ja bym chciał jeszcze zapytać o taką rzecz. Powiedzmy, dla naszych słuchaczy ktoś totalnie nie ma żadnego pojęcia o tym AI-u, a chciałby zacząć w tym przygodę.
+ To gdzie powinien się udać? Co powinien... Z czym powinien się najpierw zaznajomić? Co powinien najpierw spróbować sobie zbudować?
+ - Zbudować? Znaczy, ja nie wiem, czy zbudować. Ja bym powiedział, że z takich prostych narzędzi, to zacząłbym od tego, żeby pobawić się po prostu jakimś chat, chat GPT, coś, po prostu porobić tzw. prompt engineering, potestować, bo kluczem do budowania fajnych aplikacji oparte o LLM-y jest rozumienie całego tego języka, składni, który tam jest możliwy.
+ Chociażby, wiecie, te proste act as something, nie? Udawaj, nie wiem. Jesteś teraz programistą, senior software developerem, nie?
+ - Tak, ale to zmienia postać bardzo.
+ - Ale to jest baza, żeby to rozumieć. Jeżeli nie rozumiesz jak budować te prompty, w jaki sposób to robić efektywnie, to będziesz się musiał tego nauczyć. Im wcześniej to zrobisz, tym lepiej będzie dla ciebie, żeby te aplikacje budować.
+ Potem dopiero wchodzisz w ten aspekt takiej techniczności, narzędzi API OpenAI-owe, jakieś embeddingi na dzień dobry, nawet nie musisz znać tych baz wektorowych.
+ OpenAI ma wbudowane w sobie. Jest taki tam prosty systemik do tego. I prawdopodobnie zacząłbym w tym kierunku iść.
+ Dopiero potem wchodzić te bardziej zaawansowane narzędzia, typu Langchain, typu... Wszystkie te techniki, które tutaj dzisiaj tak naprawdę powiedzieliśmy, nie? Natomiast fundament? Prompt engineering.
+ - Tak, i tutaj faktycznie bym zaczął od OpenAI-a, czyli zaczął od czata, tam pobawić się po prostu tym prompt engineeringiem, próbować wykorzystać te wszystkie aplikacje, które tam są do odczytywania PDF-ów, żeby spróbować coś sobie odczytać, coś sobie przetworzyć itd.
+ Tylko pamiętajcie, nie wrzucajcie tam danych poufnych, bo oni oficjalnie mówią, że dane z tego czata używają do trenowania rzeczy, więc tam jakby naprawdę rzeczy, tylko które już są publiczne, najlepiej sobie testować.
+ - Dokładnie, a tu wiecie, tutaj jest... - Karta medyczna. - Numer karty kredytowej. - Tu jest ogromna różnica między używaniem czatu GPT, a API OpenAI-a, nie? I to nie jest to samo, nie myślicie, że to jest to samo.
+ - W czacie oficjalnie mówią, że wykorzystują. W OpenAI mówią, że nie wykorzystują. - Ale wykorzystują. - Ale wszyscy wiemy, jak to wygląda. - Nie straszmy. - Nie, nie, żartujemy. - Nie, OpenAI jest wykorzystywany również przez systemy medyczne i wierzcie mi, te dane nie są wykorzystywane, nie? - Tak. - Natomiast tylko przez OpenAI, mam na myśli, dobra, może nie tylko przez OpenAI, chociaż inne systemy, inne LLM-y też tego nie robią, ale jeżeli coś jest dostępne publicznie,
+ przez sposób publiczny, mam na myśli właśnie czat GPT przykładowo, to tam to jest wprost powiedziane, te dane będą wykorzystywane. Więc jeżeli tam wrzucicie swoje rozliczenie roczne, to wierzcie mi, ono będzie wykorzystywane do wyuczenia tego modelu i potencjalnie, jak ktoś zada odpowiedni prąd inżynierii, to może się okazać, że podobnie, jak wiecie, w Copilot-cie część repozytoria publiczne w pewnym stopniu są wykorzystywane do uczenia.
+ A tak samo tu będzie dokładnie to samo zrobione i może być jakieś podobieństwo, a raczej tego nie chcecie.
+ - Drugim krokiem, to jest właśnie OpenAI, szczególnie jeżeli nie wykorzystywaliście do tej pory, to oni mają tam jakieś kredyty na początek, parę dolarów, które wystarczają do zabawy, do poznania tych podstawowych mechanizmów.
+ - Tak doszeliśmy, na ile wystarcza to parę dolarów. - W przypadku, kiedy się dopiero uczysz, to tam jest chyba 15 dolarów chyba na start, to to spokojnie na 3 miesiące, spokojnie wystarcza, dopóki faktycznie nie tworzysz systemów, z których korzystają setki użytkowników, to na potrzeby indywidualne bez problemu.
+ - Wiecie, my bawiliśmy się w budowanie systemów z embeddingami, na OpenAI wrzucaliśmy mega dużo danych, budowaliśmy system, który na podstawie informacji, które mamy z lejka projektowego dobierał odpowiednich ludzi,
+ na podstawie skili, dostępności i tak dalej i nie wydawaliśmy dziennie więcej niż 10 centów na development tego. I spokojnie to naprawdę da się to, jeżeli samemu się to developuje tak dla zabawy, bez jakichś ogromnego ruchu, to to spokojnie starcza.
+ - Czyli można się na tym spokojnie uczyć i wytrenować siebie. - Szczególnie, że OpenAI ma bardzo dużą ilość różnych przykładów wykorzystywania, gotowe prompty, jak to można wykorzystywać, więc tutaj faktycznie można się tego nauczyć.
+ A jeśli chodzi o jeszcze koszty, to jeżeli chcemy jeszcze bardziej je ciąć, to na przykład zamiast korzystać od razu z tego najnowszego modelu, tego wersji czwartej, skorzystać sobie z 3,5. Jest dużo tańsze, więcej eksperymentów można zrobić. Można ograniczyć ilość tokenów na wyjściu, czyli zamiast mówić, że by zawsze wygenerował 1000 na wyjściu, a wiemy, że tam nie powinno tyle być, to ograniczymy mu po prostu 200 tokenów na wyjście.
+ - Dokładnie. - Nawet jeżeli zadamy jakieś dziwne pytanie, na które chciałbym napisać rozprawkę, no to po 200 tokenach on po prostu utnie koniec.
+ Są też teraz, jesteśmy w takim momencie, no jak my testowaliśmy OpenAI, jak zaczynaliśmy bawić się OpenAI, tak nie wiem, z pół roku temu, na początku tego roku, na początku 2023, to nie było aż tyle materiałów nawet o tym. Naprawdę to były eksperymenty. Teraz i dokumentacja OpenAI jest o wiele lepsza na wszystkich stronkach, na Medium, czy gdzieś znajdziecie mega dużo fajnych tutoriali.
+ Po tym, jak do zabawy dołączyły również inne firmy Google, Meta, Amazon, no to coraz więcej tak naprawdę tej wiedzy jest trochę, ta wiedza jest wspólna. Jak się nauczycie tak naprawdę promptu inżynieringu u jednego, to większość tych rzeczy będzie przenoszalna do drugiego. Może nie 100%, bo są pewne takie smaczki, ale większość będzie przenoszalna. Idee są przenoszalne, architektura jest przenoszalna.
+ Więc jak nauczycie się raz, to potem to kwestia jest tak naprawdę wyjść tylko w dokumentację trochę innego i innego LLM-a i zobaczyć, co tam jeszcze dodatkowo potencjalnie może być możliwe, albo bardziej, może nie LLM-a, tylko bardziej całego ekosystemu, bo to bardziej o ekosystem chodzi.
+ Natomiast teraz też są całe, wiecie, platformy szkoleniowe, edukacyjne, właśnie związane w tym temacie. Niedawno, no my korzystamy, chyba mamy dostęp nawet do, znaczy dostęp, no, wykorzystywaliśmy AI Devs w drugiej wersji.
+ Coś, co też widać, że ewoluuje, bo to też tak, żeby tutaj być w pełni otwartym. To jest temat, który bardzo szybko się zmienia. Wiedza, którą mieliśmy rok temu, ona już jest prawdopodobnie nieaktualna. Wiedza, którą mamy teraz tam w ostatnie parę miesięcy, jest jeszcze aktualna, ale zaraz się to zmieni.
+ Szczególnie w temacie prompt engineeringu, jakby co chwilę są jakieś prace naukowe na temat tego, jak lepiej zadawać pytania, w jaki sposób te modele myślą, w jaki sposób lepiej dobierać się do tych informacji. Na początku roku mieliśmy głównie ten model Act-As. Teraz, teraz tego jest dużo więcej i można sobie dostosować jakby sposób interakcji z modelem do naszych zastosowań.
+ Wiesz, też kiedyś nie dało się wykorzystywać w zapytaniach plików. Obecnie da się, obecnie możemy wchodzić już zarówno w tekst, zarówno w dźwięki, OpenAI coraz bardziej. Te modele ewoluują, że mają o wiele większą możliwość zarówno od strony generowania, jak i od strony przetwarzania tak naprawdę konkretnych typów i źródeł danych.
+ I teraz przez to, że to się zmienia, to zmienia się też sposób trochę obcowania z tym modelem. Kiedyś byśmy powiedzieli, że na 100% trzeba zawsze zrobić OCR i wrzucić plik. Teraz, w zależności od modelu, to bym powiedział po prostu wrzuć plik albo musisz zrobić OCR.
+ Wrzuć plik, zobaczymy co wyjdzie. Jak wyjdzie słabo, to wtedy pomyślimy nad OCR.
+ Dokładnie. I nagle ten mindset, ten sposób tak naprawdę projektowania tych aplikacji zaczyna być uzależniony od obecnych trendów, od szybkości zmian w tych narzędziach.
+ Już teraz są przecieki o tym, co będzie w modelu GPT 4.5. I zobaczymy, czy będzie jeszcze w tym roku, czy już będzie później, ale są jakieś przecieki o tym.
+ I są tam rzeczy, które jeżeli to jest prawda, to trochę są rewolucyjne.
+ Ok, to jeszcze takie dodatkowe pytanie. Czy testowaliście różnicę w prompt inżynieringu, jeśli chodzi o zadawanie pytań w języku polskim albo angielskim?
+ Oj, ja myślę, że my trochę w innym języku testowaliśmy.
+ Ale nie, ja mówię teraz tutaj, wiesz, dla takiej początkującej osoby, która sobie gdzieś tam pisze te prompty.
+ To ja bym powiedział tak, prompty o wiele... bo prawdziwa różnica w LLM-ach to jest, jaki język najlepiej wspiera w przetwarzaniu.
+ Prompt możesz mieć zawsze po angielsku i to będzie działać fajnie. W szczególności w dewelopmencie.
+ Jak my robimy dewelopment, to raczej zawsze zadajemy ten prompt po angielsku. Natomiast chodzi o to, czy to, co zadaje użytkownik, nie zawsze będzie po angielsku.
+ Można powiedzieć, że testowaliśmy holenderski, arabski. Dobrze sobie radzi.
+ Na zwyczaj dobrze.
+ Myśmy zaskoczeni dokładnością.
+ Czyli translacja jest całkiem okej?
+ Myślę, że tak. Dobra, taką najbardziej hardcore'ową rzecz, którą przetestowaliśmy, to mieliśmy naprawdę tekst po arabsku i zadaliśmy pytanie po angielsku, żeby wyciągnąć imię, nazwisko z dokumentu.
+ Pomimo, że nie wiedzieliśmy, jak jest imię i nazwisko po arabsku.
+ Nawet nie wiedzieliście, czy tam jest imię i nazwisko w dokumentie.
+ Tak, dokładnie tak jest. Dopiero potem daliśmy komuś do weryfikacji, czy naprawdę tam to jest i powiedział nam, jest okej.
+ Powiem więcej. Ja miałem problem, żeby zmusić model do tego, żeby trzymał faktycznie w oryginalnym języku tą odpowiedź, bo on mi zwracał regularnie przetłumaczone na angielski dane z tego dokumentu.
+ Więc ja chwilę się umęczyłem, żeby faktycznie dostać z powrotem arabski w odpowiedzi, a nie przetłumaczone na angielski.
+ No, to wtedy przetłumacz mi to z powrotem na arabski.
+ A wiecie, Andrzej, my jeszcze mieliśmy taki case, bo to właśnie był przypadek, wiecie, ekstrakcja danych z dokumentów.
+ I chcieliśmy mieć zwrotkę. To case jest bardzo proste.
+ Wybierzesz coś z dokumentu, przetwarzasz, chcesz, żeby ci zwróciło Jasona. Od razu sformatowanego ładnego Jasona. W tym Jasonie raczej nie chcemy mieć kluczy po arabsku.
+ Klucze po angielsku, ale treść po arabsku. Znam te Jasoni.
+ I to był główny problem, który mieliśmy. Dlatego trzeba było zrobić niezły prompt engineering, żeby zwrócił nam to po angielsku, a to po arabsku.
+ No, domyślnie chciał wszystko po angielsku. Całkiem ładnie przetłumaczone.
+ To trzeba przyznać, to fajnie działało.
+ No, to super.
+ Ja byłem zaskoczony, jak szybko udało nam się sprawdzić, że to rzeczywiście działa, bo to nie zajmowało nam, wiecie, tygodni czy coś w tym stylu.
+ To zajmowało bliżej godzin, bym powiedział.
+ I Kawusia przyszedł sobie przy tym.
+ Pitu pitu przy męczyku.
+ Dokładnie tak to wyglądało.
+ Ale wiesz, w ogóle sobie jak to wyglądałoby kiedyś, nie?
+ Właśnie to jest ta różnica, nie? Dla mnie to jest idealne podsumowanie. Jak to wyglądało kiedyś, a jak to wygląda teraz.
+ Ci wakacji nie starczyło, a teraz wystarczy Ci lunch.
+ Wakacji na język arabski? Optimista.
+ Kiedyś z Olkiem to byśmy siedzieli i rozkminiali, jak to w ogóle się da ogarnąć, jak ten model nauczyć, czym go nauczyć.
+ Prosilibyśmy o tonę dokumentów arabskich, żeby go nauczyć, wiesz, rozpoznawać.
+ Rozpomaczeniem.
+ A teraz to jest tak, biorę sobie tutaj Kawusię.
+ Olek, podaj pączka.
+ Andrzej, no bo trzeba zrobić ten pods.
+ O, skończone.
+ Wiesz co powiem Ci, zrobiłem ten research, działa.
+ No, można sprzedawać.
+ Tak, możemy tam gadać z klientem, skończone.
+ Bardzo często to da się zrobić nawet podczas kola z klientem. To jest takie, jedna osoba rozmawia z klientem, a druga jest w stanie zrobić pods.
+ To się wiesz, jak są Ci czarodzieje, to jest to odwrócenie uwagi. Ja odwracam uwagę, a wiesz, Olek tam czaruje.
+ A Olek czaruje. Czary Marię i spoko z Szadą.
+ I potem czary Marię działa. Da się zrobić, skończone.
+ Zajmie tyle i tyle, dziękuję.
+ Nie, to jest naprawdę fajny temat, innowacyjny temat. Jeżeli ktoś nie miał okazji jeszcze się bawić, to naprawdę polecamy.
+ OpenAI, wszelkiego rodzaju LLM-y, spróbować połączyć się, wrzucić sobie jakieś dane, zobaczyć po prostu jak to rozkminia, to jest niesamowite.
+ Takich ciekawych też rzeczy, z którymi można się pobawić. Obecnie na Amazonie jest dostępna takie narzędzie, nazywa się Amazon Q.
+ Zarówno jako asystent do Amazona, ale również jako gotowy serwis, gdzie można sobie po prostu powrzucać swoje dane i to działa dokładnie tak jak taki knowledge bot dla Twojego biznesu.
+ Ok. Takie no-code, no-ledge bot. 100% no-code, to jest najlepsze.
+ No-code, no-code, po prostu czekał na te LLM-y, nagle ich możliwości po prostu eksplodują. To jest...
+ I to wszystko, co dzisiaj tak naprawdę, wiesz, opowiadaliśmy właśnie o tym, jak działają te bazy wektorowe i tak dalej, to właśnie na tym Q można sobie poćwiczyć bez konieczności setupowania tych wszystkich rzeczy.
+ Po prostu odpalacie, tam jest ten mechanizm związany z moderowaniem, tam są mechanizmy związane z wektoryzacją, odpalacie, wrzucacie jakieś swoje dane.
+ Ja dla testu sprawdzałem to na dokumentach, jak... Matycznych swojej rodziny. Nie, nie, aż tak grubo nie poszedłem. Raporty finansowe firmy. Tak, zrobiłem coś finansowego, po prostu wrzuciłem, jak wygląda sposób rozliczenia podatków w Polsce, Korei, Japonii i w iluś krajach i zadawałem potem pytanie, gdzie jest najtrudniej.
+ Wrzuć tam rachunek z T-Mobile'a, stary, uwierz mi, rozłoży go.
+ I tę miłym akcentem myślę, że możemy kończyć ten dzisiejszy odcinek.
+ Chłopaki, dzięki wielkie za tą rozmowę. Trochę tego było, mam nadzieję, że będzie to wartościowe dla naszych słuchaczy.
+ Tak, dawać suby, lajki, komentarze dla Olka.
+ Dokładnie, dla Olka. Olek, kawał wiedzy, fajnie, że z nami wytrzymałeś ponad godzinę.
+ Ojej, to już ponad godzinę?
+ Dokładnie, jest troszkę ponad godzinę.
+ Przez halucynację.
+ Przez halucynację, dokładnie. Nawet nie wiemy, ile minęło.
+ Co ja mogę powiedzieć, widzimy się za rok z kolejnym tematem.
+ Dokładnie tak będzie, widzimy się za rok i do usłyszenia. Cześć.

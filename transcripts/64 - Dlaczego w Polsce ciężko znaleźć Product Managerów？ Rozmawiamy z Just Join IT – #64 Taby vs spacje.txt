@@ -1,0 +1,939 @@
+ W tym odcinku skupimy się na trzech istotnych rolach w SoftwareDevelopmentie.
+ Project Manager, Product Owner i Product Manager.
+ Na początku przejdziemy przez to, jakie odpowiedzialności ma każda z tych ról
+ oraz za jakie elementy w projekcie będzie odpowiadać.
+ A następnie skupimy się wyłącznie na roli Product Managera
+ i tego, jakie kompetencje są niezbędne na tym stanowisku.
+ Na samym końcu przejdziemy przez kilka dobrych rad i praktyk,
+ które mogą być istotne dla osób, które wiążą swoją karierę właśnie z product managementem.
+ Zapraszam.
+ Witam wszystkich w kolejnym odcinku Tab wersus Spacie.
+ Adam Polak, Andrzej Wysoczański.
+ Na co dzień pomagamy klientom wdrażać fajne aplikacje cloudowe,
+ a po godzinach prowadzimy ten podcast.
+ Podcast, w którym dzielimy się całym naszym doświadczeniem i wiedzą
+ związanym z projektowaniem aplikacji właśnie dla wszystkich naszych słuchaczy.
+ Dzisiaj wejdziemy w trochę inny obszar niż normalnie,
+ bo nie będzie stricte o architekturze, o infrastrukturze, o chmurze.
+ Będzie o tym, jak prowadzi się projekty.
+ Uuuu, ale wiesz co, ja nie wiem, czy my jesteśmy gotowi na to,
+ bo projekty to my sobie jakieś tam robimy,
+ ale jeśli chodzi o prowadzenie, to ja mogę poprowadzić samochód.
+ Ja tego nie mogę, niestety, to tak nie działa.
+ Ale zgadzam się, o ile projekty to coś tam może robimy,
+ no to tutaj wchodzimy też w temat projekt kontraprodukt.
+ I w tym obszarze na 100% nie damy rady samodzielnie pociągnąć tego tematu.
+ Dlaczego? Dlatego, przepraszam, dlatego mamy tutaj pomoc.
+ Jest z nami Piotr Durley, head of product z firmy Just Join IT.
+ Piotrek, miło nam Cię gościć.
+ Miło również. Dzięki Adam, dzięki Andrzej.
+ No tak, coś tam z tymi projektami, produktami miałem do czynienia w swoim życiu,
+ więc może będę w stanie udzielić odpowiedzi czy sugestii.
+ Mamy taką nadzieję.
+ No bo to tu jestem.
+ Po to tu jesteś, nie?
+ Po to tu jesteś.
+ Jeżeli nie będziesz potrafił udzielić odpowiedzi,
+ to pamiętaj, trzy koła ratunkowe, nie?
+ Pytanie do publiczności będzie ciężko wykorzystać,
+ ale telefon do przyjaciela jak najbardziej może.
+ Wezwanie do żony może, może mi pomoże.
+ Trzy koła ratunkowe zabrzmiały jakbyś chciał mu wystawić fakturę.
+ Nie dawaj mu pomysłu.
+ Jeżeli, o, ale to jest dobre, za każde pytanie, za które Piotrek nie będzie złożyć odpowiedzi,
+ to wystawiamy trzy koła.
+ To będzie długi odcinek.
+ Brzmi, brzmi dobrze, brzmi, brzmi ciekawie.
+ No ale dobra, Piotrek, tak, na początek.
+ Trochę o sobie, trochę o Just Join IT.
+ Jestem pewien, że raczej branża was kojarzy.
+ No troszkę chyba, chyba tak wygląda.
+ Jakieś mieliśmy niedawno badania rozpoznawalności marki,
+ no to tam kojarzę, że chyba większość z grupy detelowej w Polsce nas kojarzy,
+ przynajmniej jeśli chodzi o Just Joina.
+ Jeśli chodzi o drugi brand Rocket Jobs, który jest skierowany do White Collar,
+ jest tego troszkę mniej, bo to jest młodszy, młodszy brand, ale też, też tam jest.
+ No i mamy dość dużą rozpoznawalność, ale tutaj niebadaną,
+ tak nam się bardziej organoleptyczne wynika z naszego takiego małego,
+ małego job boardu Hello HR skierowanego dla, dla pracowników tej, tej działki.
+ Trochę o mnie od więcej niż dziesięciu lat w projekt management,
+ produkt management, startupy, w jakiś sposób niekoderski pomaganie
+ przy software'owych projektach, produktach i wszystkim z tym, co jest związane.
+ No a obecnie, a obecnie od prawie pół roku szef produktu w Just Joinie i jakoś,
+ jakoś lecimy, lecimy razem z naszą, z naszą prawie 30-osobową ekipą
+ z różnymi tematami i tematikami, które tam wybuchają po drodze.
+ No i właśnie, na pewno ta droga, wiesz, od samego początku do head of product,
+ to na pewno nie była taka ścieżka, że nie wiem, wiesz, któregoś dnia się obudziłeś
+ i dostajesz propozycję "Hej, zostań head of product" w Just Joinie.
+ Nie mamy do niego głowy, a to dużo osób mogłoby powiedzieć w ten sposób,
+ ale to nie tylko produkt, projekty też, nie?
+ Wiesz, wtedy Piotrek przyszedł i powiedział "A jak chcę moją głowę sprzedać?".
+ A jak chcę głowę, jak chcę sprzedać swoją głowę.
+ No tutaj, nie, nie, nie, nie miałem jakby pomysłu na siebie na zasadzie,
+ żeby zostać szefem produktu i zresztą jeszcze 10-15 lat temu nie było za bardzo,
+ nie mówiło się o czymś takim, przynajmniej w Polsce, w USA, na Hacker Newsie
+ pewnie można by znaleźć jakieś tam wpisy, które by mówiły "okej, jakby zarządzanie produktem",
+ no ale 15 lat temu, nie, nie, nie, tak tego nie było.
+ Ja zaczynałem od robienia, prób robienia startupu razem z moimi przyjaciółmi i znajomymi.
+ Mieliśmy małe sukcesy, ale koniec końców niestety się nie udało tego pozytywnie
+ tutaj zrobić exit albo stworzyć nową, nowego Facebooka, ale tak.
+ Ty mówisz, że ten social network kłamał, tak?
+ Social network trochę kłamał, też próbowaliśmy tam ta słynna scena picia,
+ picia i kodowania, tak jakby w formie rekrutacji, no to słyszałem, że u was jest tak,
+ właśnie to tak wygląda, nie, więc.
+ Nie no, my kojarzymy, że jest coś takiego jak Balmer Peak, to się nazywa Per Programming,
+ że ja jestem z wódeczką sparowany.
+ Nie, nie, nie, pamiętajcie, jest coś takiego, co się nazywa Balmer Peak, o ile pamiętam.
+ O tak, było, było badaniem.
+ Tak, to jest badanie, do jakiego poziomu możesz pić w trakcie kodzenia, żeby to zwiększało efektywność.
+ Tak.
+ Tylko ta granica jest bardzo wąska, pamiętajcie, że jak przekroczysz ją o tam jeden, dwa mililitry,
+ to już jest taki spadek w dół.
+ To jest ryzyko, tylko seniorzy, tylko seniorzy mogą sobie pozwolić na takie eksperymenty.
+ Dokładnie, tylko seniorzy i najlepiej, żeby to nie było dzień przed glisłem na produkcji.
+ Najlepiej w dniu glisu.
+ O 16.00 w piątek.
+ O 16.00 w piątek, najlepszy, najlepszy, najlepszy moment.
+ Co więcej, to akurat się bardzo ładnie wiąże z tym, jak ja wyobrażam, jak ja pamiętam branżę taką zarządzania,
+ organizowanie produktów, projektów 15 lat temu, bo powiedziałeś, że właśnie 15 lat temu zaczynałeś.
+ Dla mnie to było mniej więcej, jak zaczynałem swoją cudną karierę.
+ I pamiętam, że gdybyś wtedy do mnie przyszedł i powiedział, czy masz product managera, product ownera,
+ albo project managera, to bym się zapytał, a kto to jest.
+ To byłaby bardzo słuszna, zdrowa odpowiedź, bym powiedział wtedy 15 lat temu,
+ bo wydaje się, że wtedy branża pod tym względem, jak zarządzania raczkowała.
+ Ja pamiętam, że dla mnie takim momentem przełomowy, który mi otworzył oczy,
+ co tam na startupy, na robienie jakichś projektów, produktów cyfrowych, to był Startup Weekend w Warszawie organizowany tam,
+ nie pamiętam, to było 2011, 2010, coś takiego.
+ No i pamiętam, że trzeba było na samym początku wziąć jedną z trzech kategorii,
+ z jakimi jest się gościem. I był programista, był designer i był non-tech.
+ I ten non-tech boli mnie po dzień dzisiejszy. I w tych non-tech'ach właśnie byli wszyscy.
+ Mówisz, że wchodzisz tam, tutaj wszyscy, taka plakietka programista.
+ Tak, a my mamy swój kącik i tak dalej z ludźmi.
+ I tutaj jest jeszcze taki ten tutaj wszyscy non-tech, jak widzą Cię, a nie, nie, to tutaj nie chodź, tu, tu, tu, tu.
+ Tak, tutaj jakby kawa dla zarządu, a dla was saga non-tech'y.
+ No, to był taki realizacja, taka przykra, w tym momencie, jak to było, jak to było postrzegane.
+ To się trochę zmieniło z czasem i to się zmieniło z czasem dlatego, że, bym powiedział,
+ ludzie nauczyli się, skomplikowanie projektów wzrosło i produktów.
+ Jeszcze pamiętacie pewnie, jak się wrzucało na FT, Powered Press, apliki i klikało się tutaj i wszystko było spoko.
+ A teraz już się tak nie robi?
+ Właśnie też mi to zaskoczyło, pamiętacie, bo wczoraj to robiłem.
+ No właśnie, to jest to zarządzanie w chmurze, aplikacja w chmurze, to jest to, co mówicie.
+ Tak, tak, no po prostu w chmurze mamy FT.
+ Nie, nie, nie, przenoszenie aplikacji do chmury, to potrzebna jest zapalniczka też jest potrzebna.
+ A, ok, to też pomaga, że potem, dobra, dobra.
+ Tak, tak, tak.
+ Dobrze, dobrze wiedzieć, że tak to u nas działa.
+ Just Join jest inaczej.
+ Just Join IT po prostu nie jest w chmurze.
+ Jest w chmurze, jakby jeszcze, bo nie mam odpowiednio dużej zapalniczki, żeby podpalić wszystkie serwery.
+ No, ale wtedy, 15 lat temu, nie wiadomo było, jak wykorzystać menadżerów, wykorzystać takie umiejętności, które się wykorzystuje w innych dziedzinach branży.
+ Więc bardzo dużo projektów były prowadzone przez samych designerów, czy właśnie samych programistów i okazało się nagle, że są jakieś problemy.
+ Ale dokładnie tak było, nie, ja pamiętam po prostu, wiesz, to jest te słynne dla nas YOLO, nie, że albo projekt prowadził mój szef, albo po prostu było powiedziane, że no, tu masz coś, tu masz klienta, weź tam z nim pogadaj.
+ I wiesz, ja gość z IT, świeżo po studiach, nie robiący nigdy nic innego.
+ Piwnica.
+ Praktycznie piwnica, dokładnie. I co, i mam gadać z jakimś klientem.
+ Ja bym panu tu zrobił takie kliku, kliku, tylko...
+ I przychodzi jakiś taki starszy pan, nie, pięćdziesiątka i tak dalej.
+ Ja mu mówię o tym, że no, w tej klasie będę musiał dodać pięć obiektów i taki endpoint, no i tutaj jest taki problem, bo jak to wrzucę na FTPa, to wywali się serwer i trzeba zrobić restart Apache, nie, więc no i starszy pan tak patrzy.
+ Taki pan Andrzej tutaj patrzy na ciebie i jakby nie wie, co się dzieje.
+ Apache to czy Indianie.
+ Apache to czy Indianie, dokładnie. No i mój wkład, nie.
+ Ale co Indianie robią z moją stroną, jakby tam mojej, nie wiem, restauracji czy jakiejś knajpki, nie.
+ I najgorsze to było potem, nie, jak okazało się, dobra, wrzucam to wszystko na ten serwer, coś tam nie działa i teraz znowu, wiesz, cały ten proces zarządzania tym, co się tak naprawdę, wiesz, kto ma na co odpowiadać, czy ja mam teraz odpowiedzieć mu na tego maila, czy ktoś inny.
+ W ogóle koordynacja, jeżeli już był większy projekt, nie, no to koordynacja tego wszystko.
+ Pamiętam, że to było straszne, nie.
+ Teraz bym powiedział, że są sytuacje, kiedy to może działać, ale tą naprawdę musiało być coś mega małego i w ogóle nie połączonego z takim, nazwijmy to, typowym produktem, nie, takim, że nie wiem, coś, co wychodzi na zewnątrz potem, nie.
+ To jest skomplikowanie projektów, tworzenie jakby aplikacji, tworzenie aplikacji cyfrowych w porównaniu z tym, gdzie byliśmy kilkanaście lat temu, gdzie byliśmy nawet dziesięć lat temu, gdzie byliśmy pięć lat temu.
+ Ma wrażenie, że rośnie wykładniczo, praktycznie. Jest tak. I tutaj to skomplikowanie, i to skomplikowanie wymaga coraz więcej ludzi o węższych specjalizacjach. Patrzcie, najpierw nie było przecież frontasiów, bakusiów i devopsów.
+ Byli programiści. Dokładnie, byli programiści. Albo informatycy. Nie, nie, byli web-developerzy. Web-developerzy jeszcze byli, nie.
+ A teraz, teraz są front-endzi, teraz są back-endzi, teraz są devopsi, teraz są testerzy manualni, teraz są testerzy automatyczni, teraz są produkt-designerzy, teraz są UI-e, teraz są UX-y i non-techy.
+ Tak, non-techy, nie? Są techy i non-techy. To jest dobre, dobre, nie? No i są, czy ci różni project, produkt, proponerzy. I właśnie to też nas interesuje, nie? Bo są, wiesz, trzy takie główne nazwy.
+ Projekt-manager, product-owner, product-manager. Wiele osób, tak jakby, myślę, że nawet teraz poszedłbym do jakiegoś dewelopera, który, no, nie jest mocno w temacie i poprosił go o "powiedz mi różnicę między nimi", nie?
+ I będzie takie "hm, a to nie jest to samo? PM, ewentualnie PO". No, to jest, oduczamy się pewnych przyzwyczaiń latami. Tak samo my wewnątrz Jointa. Mieliśmy ten dział, którym teraz obecnie nazywa się product-engineering.
+ Chyba jeszcze z rok temu czy półtora roku temu nazywał się IT. I nadal ludzie mówią IT, nie? Bo jakby, no przecież IT, nie? Panowie programiści i inni tacy.
+ Więc ja się nie dziwię. Nie dziwię z takimi nazwami. A czym się różnią? To zacznę od takiego najbardziej chyba bazowego, najbardziej powiązanego z szeroko rozumianym biznesem, czyli z project-managera. Tak, project-manager to jest osoba, która zarządza projektami, jak nazwa wskazuje.
+ Wow, umiem tłumaczyć to w angielskim. Jestem, dziękuję. Brawo, brawo. Na końcu chcesz jakiś certyfikat? Możesz ktoś pozdrowić. Dziękuję mamu, swojej żonie.
+ To chyba się nazywa endorse na tym na LinkedInie. Tam możemy kliknąć. Potrafię w angielski. Dziękuję. Ale o co tutaj chodzi z tymi project-managerami to o to, że oni dostają kawałek zadania, większy kawałek zadania do wykonania i starają się utrzymać ten projekt zgodnie z danym i dostarczyć go w danym czasie, z danymi zasobami w danym zakresie.
+ Utrzymując oczekiwaną jakość. Co to znaczy w praktyce? To znaczy Excela często. To znaczy takie działanie, że ok, to ma być zrobione do tej godziny, to ma być zrobione w taki sposób tutaj, czy pan klient jest zadowolony, to ma być dostarczone, to ma być dowiedziane.
+ Tutaj jest duże skupienie na takim delivery, dostarczaniu rzeczy, które są dobrze zdefiniowane. Jeśli nie ma ich zdefiniowanych, to staram się je zdefiniować. Głównie to jest praca, która wymaga umiejętności organizacyjnych, koordynacyjnych, planistycznych.
+ Są do tego książki, są do tego studia. Najbardziej słynna książka i certyfikaty to jest Instytut PMI, Project Management Institute chyba się nazywa. I tam jest książka PM Book, która jest taką ogromną Biblią, widziałem ją parę razy drukowaną jakby w życiu na SG-u.
+ Jak byłem, straszna koń była. Myślałem, że powiesz, że widziałeś ją, że ktoś miał jako podstawkę pod monitor. A ktoś ją kiedyś przeczytał? Nie wiem, chodzą takie legendy, że ktoś to przeczytał.
+ Wiesz, może tam jest tylko 200 pierwszych stron zapisane z sensem, a potem już leci. Była taka książka, która miała jedną stronę zapisana i reszta to były te kartki.
+ No to ja chyba nie wiem, ja nie podszedłem do tego, ale podobno tam jest odpowiedź na wszystkie pytania jakie chcecie. To jest taka praktyczna Biblia, że znajdziecie Kaisa co robić, gdy.
+ To słabo, że jej sobie tutaj nie przyniosłeś, bo wiesz.
+ No wiem, ale jestem head of product, a nie project.
+ No tak, a byłoby ci łatwiej odpowiedzieć na te pytania.
+ Byłoby łatwiej bym powiedział zgodnie z książką.
+ Faktur Katia, można się naliczać.
+ No to jest jeden. Oczywiście to nie jest nie wyczerpuje tego tematu, ale to jest jeden z takich najbardziej, najbardziej popularnych, popularnych metodyk, metodyk jakby z sposobów.
+ No i to jest takie waterfalowe, nie agile'owe podejście.
+ Właśnie jak tak powiedziała, jak zaczęłaś, jak zaczęłaś o tym opowiadać, że tutaj specyfikacja Excel delivery, wszystko tak ustalone to właśnie budował mi się taki świat, że project manager jest bardziej powiązany z takim typowym podejściem waterfalowym.
+ Dokładnie.
+ Bo po prostu to nie jest ktoś, kto będzie wychodzić poza pewne ramy, które były narzucone albo tak patrzeć troszkę bardziej biznesowo, tylko bardziej ok, to jest zadanie, które trzeba dostarczyć, dostarczamy.
+ No ja tutaj będę bardzo prawdopodobne, że bluźnię w tym momencie i ktoś będzie, będzie zły, ale mimo wszystko tutaj zacieram ręce.
+ Pamiętajcie, że jeżeli chcecie dodać jakieś komentarze, to na LinkedIn Piotrka.
+ Tak, będę bardzo wdzięczny na te endorsementy. Już się nie mogę doczekać angielskiego. Chodzi o to, że zasady dobrego project managera można zastosować nie tylko w IT, tylko można też zastosować w innych elementach swojego życia.
+ Ktoś, kto jest project managerem w branży budowlanej, czy może nabyć project managerem w marketingu i organizować projekty, czy organizować eventy, wszystkie projekty przez całe podejście projektowe można jakby stosować w różnych, różnych dzieciach.
+ I to jest bardzo fajny baseline. Tylko, że teraz nachodzi taka gwiazdka, że no jak wiecie, rzeczywistość digitalowa, rzeczywistość web aplikacji cyfrowych, cyfrowych programów jest kompletnie inna niż rzeczywistość taka, dajmy na to budowlana, czy...
+ Nie wiem czemu tak twierdzisz.
+ No ja też nie rozumiem.
+ Jak ja remontowałem swoje mieszkanie, to co chwilę miałem jakieś zmiany.
+ Moja ekipa mnie nienawidziła na 100%, bo pamiętam ten piękny myk, jak tutaj ładnie mi położyli gładzie i tak dalej, ściany gotowe do malowania, a ja nagle przechodzę i tak. Panowie wiecie co?
+ Jak dużym problemem będzie teraz podpięcie klimatyzacji?
+ Auć, ja już się nie lubię po czymś takim.
+ Panowie byli wyrozumiali, powiedzieli, no to tylko zależy od tego ile pan ma czasu.
+ Czyli dobrze project, manager robi jakiś zakres, jaka jest jakość, jaki zmienił się czas, pieniądze.
+ Dokładnie, ja tylko powiedziałem, w sumie mi powiedzieli, no bo wie pan, tu będzie trzeba wykuć, więc będzie trzeba na nowo położyć gładzie, tak, tak, tak, spoko.
+ Tylko tutaj właśnie jest ta różnica, że tu masz fizycznie namacalne coś, co działa, coś, co jesteś w stanie zrozumieć, nie?
+ A w momencie, kiedy macie pół gotowy kod, który nie jesteś w stanie pokazać biznesowi, jak wygląda i biznes i teraz spróbuj to tłumaczyć, jakby te zmiany, te rzeczy, które się dzieją, tutaj zaczynają się drobne drobne schody, nie?
+ I te podejście waterfallowe ma swoje pewne ograniczenia. No tak, no ja sobie to potrafię wyobrazić, kiedy mamy tutaj pokazać biznesowi ten pięknie działający back-end, który coś tam jest prawie gotowy, ale kompletnie nie widać go, nie?
+ Ale to jest tak, jakbyś położyli kable w ścianie, ale nie wyprowadzili gniazdek, nie? I być powiedzieli, tam są kable.
+ Kable tam są, spokojnie. Kable tam są. Mamy dach, nie mamy ścian. To trochę na tej zasadzie jest, nie? Więc tutaj... I dach jest jeszcze na ciężarówce. Jeszcze na ciężarówce, nie? Ale jest prawie gotowy, Panie Kieruniku, prawie gotowy.
+ Te ściany, te kable już zaraz będą wyprowadzone, już prawie gotowe, potrzebujemy jeszcze chwilki.
+ No więc widzisz, znaleźliśmy po prostu. To jest dokładnie to samo. Dokładnie, jeden do jednego. I jeden się nazywa deweloper i drugi. Dlaczego? To takie moje porównanie właśnie z budowlanką, bo też coś jest jakby tworzonego, coś budowanego.
+ I kwestia jest w tym, że ci PMI, oni właśnie mają troszeczkę budowane bardziej skupienie na to. Dlatego stąd jest taka duża mowa też o Agilu i o produkonerach i o tej innej kategorii, którą wspomnieliśmy wcześniej.
+ I produkonerzy to są, to jest nawet nie nazwa, to jest jakby nazwa roli w metodce zarządzania projektami Agilowej Scrum. Tak? Czyli apropos jak już się cofaliśmy do tych 15 lat, no to właśnie gdzieś tak 10 lat temu było, odpowiedział na wszystkie problemy wszystkich projektów był Scrum.
+ Ja bym powiedział, że dalej przyjęło się tak, że obecnie to jest standard, że jak się robi projekt, jak nie ma Scrum'a, to wtedy jest tak "o kurczę".
+ Przecież tak, nawet są firmy, spółki giełdowe, które ostatnio chyba w miarę tam rok temu czy dwa lata temu ogłosiły, że odkrywają, że teraz będą używać Agila, dostarczając software. Nie będę mówił o jakich spółkach, ale były takie, które właśnie...
+ Tak, dobrze. Idąc dalej. No i tutaj podejście produkonerów i w ogóle ich istnienia jest związane z tą metodyką Scrum. No i ta metodyka Scrum ma swoje specyfiki.
+ I tam zespół jest zorganizowany trochę inny sposób. Jest... Zespół deweloperski ma brać... jest sobie, jest sobie też specjalna rola Scrum Mastera, który jest z rola produkonera.
+ Scrum Master się skupia na produku onerze, no i ten, że produk oner ma być takim punktem styku między oczekiwaniem biznesu, a możliwościami tego, co jest w stanie jakby zespół dowieźć, jest w stanie zrobić. I ta, ten produk oner organizuje backlog, organizuje listę rzeczy, który ma w kolejności, które ma zespół programistyczny dowieźć.
+ Od najwyższego priorytetu do najniższego priorytetu. I to on jest tym punktem styku między... między jednym światem a drugim światem.
+ A nie jest tak trochę, że te dwie role się przenikają? Tak, tak, tak. To jest właśnie, dla tego samego jest ten problem, bo te role możesz być zatrudniony w firmie jako PM, a w jednym projekcie być project, project managerem, a w drugim projekcie wejść w rolę, w rolę przecież produkonera, bo na przykład tutaj mamy projekt, który jest waterfallowy, a tutaj mamy projekt, który jest agile'owy.
+ Czy tam próbuje być agile'owy, bo zazwyczaj ten Scrum z moich doświadczenia, jakby Scrum wymaga bardzo specyficznej kultury pracy, bardzo specyficznej organizacji, która jest na to gotowa, nie we wszystkich projektach działa podobnie jak waterfall, nie we wszystkich projektach działa.
+ Na przykład Adam jakby wymyślał o klimatyzację, a tutaj raz spoko, ale potem po klimatyzację, jak te jacuzzi tutaj wewnątrz, a ten sufit to ja bym tutaj wielkie okno sobie dał.
+ Tak, jak zacząłem remont mojego mieszkania, wykończenie, to od razu rozmawiałem z moją ekipą i było panowie iteracyjnie, tutaj się będzie działo, to nie będzie lekko.
+ Ja tak miałem przy pierwszym mieszkaniu, ale już remontowałem dom, no to już po prostu wziąłem panią architekt od zmęcza.
+ No to widzisz, to ja miałem lepiej, miałem tak, że ja byłem głównym stakeholderem, moim PM-em była moja architekt i ja tutaj co jakiś czas, jako prawidłowy klient, zawsze tak z boczku trzeba podchodzić,
+ tak umieść wszystko co się da, bezpośrednio do zespołu i tak się podpytywać, ale to byście tak zrobili tak potajemnie, tak specjalnie dla mnie, wiecie.
+ Nie ma jak wysoka polska szkoła, jakby menedżmentu i jakby relacji, jakby tak budowania.
+ Panie Czesiu.
+ Ale tu się nie da tego mychnąć, tak żeby ten brygadmeister, jak on się tam nazywa, jakby, że nie zauważył.
+ PM on się nazywa.
+ PM, tak, albo PM.
+ No ale właśnie, widzicie, że już nam się buduje taki fajny obraz, gdzie product owner tak naprawdę zaczyna mieć pewną dodatkową odpowiedzialność i decyzyjność.
+ Tak, tak, bo tutaj jest ta kwestia, że PM, tak jak mówiłem, bardziej wykonuje, w sensie project manager bardziej wykonuje dane zlecenia.
+ On nie ma tam powinien, nie ma tam stricte podkreślenia, że przynajmniej w tak rozumienych roli publicznie, tak, oczywiście.
+ Pewnie ktoś może jakby troszkę sobie zmieniać tą definicję, to nie jest wykute wszystko w kamieniu, ale raczej na wykonywanie rzeczy.
+ Dostaje, dostaje rozkaz, dostaje przekaz, staram się znaleźć najlepszą, najlepszą drogę, żeby, żeby to, to zamknąć.
+ Jeśli chodzi o product ownera, to tutaj sytuacja już się troszeczkę bardziej wymaga więcej wysublimowania, więcej, więcej zwinności.
+ Jezu, ile trudnych słów.
+ Dokładnie, dlatego, dlatego trudniejsza, trudniejsza rola, bo tutaj, dajmy na to, jest kilku interesariuszy, kilka osób chce różne rzeczy, jest jeden zespół deweloperski, no to jak tu ustawić, jakie są priorytety?
+ No to to już wymaga zwinności, a...
+ Ale to jest proste przecież, ten interesariusz, który pierwszy dojdzie do zespołu.
+ Tak, to ten ma prawo głosu.
+ Najważniejsze to...
+ Kiedy trzeci przychodzi prezes.
+ A tu nie, to wtedy prezes, to jest owe.
+ Oooo, już, już zaczyna się zwinność.
+ Nie, nie, trzeba rozumieć kulturę organizacji, nie, i hierarchię, struktura jest najważniejsza.
+ Jeżeli przychodzi prezes, to znaczy, że to ma największy priorytet.
+ Tak.
+ No i już...
+ On jest takim super stakeholderem.
+ Chyba, że przychodzi do ciebie twój szef, od którego zależy twoja podwyżka.
+ No.
+ To wtedy musi się zastanowić, co zrobisz.
+ No i to jest już, widzicie, i zaczynacie być zwinni, nie?
+ W tym momencie, jak dobry, jak tutaj może niekoniecznie dobry, ale jak jakiś produkoner, nie?
+ Dzięki.
+ My tu dajemy najlepsze życiowe tipy w tym momencie.
+ Przykłady, tak.
+ Żeby nie było.
+ Jakieś trudne pytanie teraz.
+ No i tutaj rola też PO polega na tym produkonera, żeby dowiedzieć się od biznesu pewnych rzeczy
+ i też być takim trochę adwokatem, trochę tłumaczeniem, tłumacząc i jakby połącząc te dwa światy.
+ I tutaj książka jest krótsza.
+ Książka kluczowa, książka jest krótka, bo Scrum Guide, od którego jest wszystko jakby napisane,
+ jest tym, czym się powinien dokładnie zajmować produkonem,
+ czym się powinien zajmować zespół dalszy, wszystko jest Scrum Master.
+ No to to jest jakby krótsza, krótsza książeczka.
+ Jest są kursy, kursy w internecie.
+ Można sobie przeczytać, można sobie przerobić i już się wszystko wie.
+ Więc tutaj jest mniej bólu, bo jest mniej czytań.
+ Tak, no powiem o wiele mniej tych ilości stron w tej książce.
+ Wydaje mi się, że ona jest poniżej setki na sto procent.
+ Do dwadzieścia, coś takiego, może coś takiego.
+ Wiem, że to jest coś, co w parę godzin tak naprawdę odwpierasz, czytasz.
+ Potem bierzesz ten, tam jest taki certyfikat się zdaje.
+ Też mam, też mam.
+ Właśnie najlepiej od razu, tylko ja mam Scrum Mastera, nie?
+ Ja też mam Scrum Master.
+ Najlepiej to zdawać od razu po tym, jak się przeczyta, bo wtedy wszystko pamiętasz.
+ Tak, jest na świeżo, można sobie zadać jakieś pytania.
+ Co w sensie tam jest, są kwestie anusze online, jakby jak to się, jak tam, tam działać.
+ No i ten, Wrodu Connor, ten cały pomysł na układanie pracy zespołu deweloperski jest jakiś, tak?
+ I w dużej części i różnica przeskok od podejścia takiego kompletnie waterfallowego,
+ OK, zarządzam w Excelu, do podejścia agile'owego, w wykonaniu Scrama, czytaj, OK, rzeczy się zmieniają.
+ Raz na dwa tygodnie, raz na tydzień, jakby aktualizujemy sobie naszą listę priorytetów.
+ Okazuje się, że, a nie idziemy zgodnie z planem, który sobie zrobiliśmy pół roku temu
+ i którego nie aktualizujemy, czy aktualizujemy bardzo rzadko.
+ Okazuje się, że te podejście agile'owe Scramowe bardziej działa w software'ze, nie?
+ Tak, natomiast pod warunkiem, że ten PO rzeczywiście ma tą, nazwijmy to, decyzyjność.
+ Bo często spotykaliśmy się z takim, z taką sytuacją, gdzie tak naprawdę my idziemy do tego PO,
+ a on nam mówi, wiecie co, ja przyjdę do was jutro, bo muszę uzyskać odpowiedzi na wszystkie
+ nurtujące mnie pytania, które właśnie zadaliście, bo nie mogę na to odpowiedzieć.
+ Bo sam nie wiem, i jutro jest za tydzień, nie?
+ Tak, i tutaj jest, a zespół musi przez ten tydzień robić co?
+ Coś.
+ Coś, nie?
+ Najważniejsze to mieć wybrany gryw, które można wtedy grać.
+ Na przykład Diablo 4.
+ Na przykład Diablo.
+ Dokładnie, to jest bardzo ważne.
+ Wyglądać dobrą klasę, żeby coś się tam robiło.
+ I to się nazywa team building.
+ Bardzo, tak, team building, żeby mieć dobre klasy, ładne skiny, żeby to fajnie wyglądało,
+ żeby móc zaprezentować swoje...
+ I na końcu robimy clan.
+ Dokładnie, dokładnie.
+ I tak...
+ Pewny plan, widzicie.
+ No, mamy to.
+ Tak, mamy to, dobra, możemy zamykać.
+ Ale tutaj chłopaki mi ściągnęli na trudny dla mnie temat, który mnie bardzo...
+ Diablo jest trudnym tematem.
+ Właśnie przez to jest trudnym, bo jest zbyt angażujący w tym momencie.
+ I zgubiłeś wątek.
+ Tak.
+ Proxy, chodziło o proxy produkty ownerów.
+ Dokładnie.
+ Tak, czyli chodzi o osoby, które nie są bezpośrednio, nie dotykają biznesu i tych interesariuszy
+ kluczowych, tylko mają jakąś jakby osobę jeszcze po drodze.
+ No i tutaj mamy taką sytuację bardzo często w software house'ach,
+ które próbują używać Scrama, że ich product owner wewnątrz software house'u
+ uderza do swojego klienta i ten klient dopiero komunikuje się z innymi osobami wewnątrz organizacji,
+ które niby coś wiedzą, dlaczego jest tak, a nie inaczej.
+ Tutaj dochodzi ten niestety zabawa w głuchy telefon.
+ I przez to, że jest to zabawa w głuchy telefon, przez to, że wydłuża się ten proces ustalania,
+ co jest prawdą, dlaczego ma być tak, a nie inaczej, no to jest trudniej.
+ Jest trudniej, są częstsze problemy i czekając właśnie oczekiwaniów.
+ Jeżeli mówimy już o oczekiwaniach, jeżeli chcecie zobaczyć coś fajnego,
+ jeszcze nie znacie z IT, poszukajcie sobie software development, huśtawka.
+ To jest wartościowe.
+ Na tym Balmer Peak teraz.
+ Tutaj dajemy tylko wartościowy kontent i właśnie z tego powodu, jeżeli chcecie go więcej,
+ to pamiętajcie suby, lajki, dzwoneczki.
+ To jest ten moment. Natomiast tak jak mówię, huśtawka, bardzo fajna rzecz.
+ Podrzucił mi to mój profesor z baz danych w trakcie studiów.
+ To jest dosłownie obraz tego, co na początku było opisane, a co ostatecznie się dostaje.
+ Dlatego w software'ze jest lepiej, jednak jest agile'em, bo klient bardzo rzadko wie, czego potrzebuje.
+ Ale w trakcie iteracji rynek też zaczyna to weryfikować.
+ Dokładnie, bo ten czas jak wdrożenia.
+ Więc tutaj podejście project managementowe fajnie, bardzo określonych, ograniczonych projektach,
+ w których nie ma zmian i wtedy takie skupienie na delivery jest bardzo fajne.
+ Jeśli chodzi o produkty onera, który wymaga troszeczkę agile'owości, trochę zwinności,
+ te rzeczy się mieszają.
+ Jakby jeśli jesteś dobrym project managerem, umiesz organizować, umiesz koordynować,
+ umiesz spojrzeć na całość, połączyć te kropeczki, zobaczyć czy się uda, czy się nie uda zrobić ganta,
+ no to to pomoże z porodką nercenia.
+ Kolejne trudne słowo, gant.
+ Przez dwa "ty" jeśli dobrze pamiętam.
+ Tak, dokładnie tak jest.
+ Twój LinkedIn po prostu zapłynie dzisiaj.
+ Umie używać słów.
+ Jeszcze jak dostanę endorsement, że umiem czytać z rozumieniem, to ja już będę przeszczęśliwy.
+ Prawdziwym osiągnięciem będzie, jeżeli klikniemy, że zna się na project management.
+ Ale na to jeszcze musisz zapracować?
+ Na to nie zapracuje, nie lubię Excel aż tak bardzo.
+ Jak powinienem.
+ Jeszcze trochę przed tobą, albo to zacznijmy od tego, rozumie project management.
+ Żeby to osiągnąć, to została nam jeszcze jedna rola.
+ Tak, product managera.
+ No i product manager jest taką dziwną, naświeższą rolą,
+ która dotyczy większego kontekstu, większej ilości kontekstów
+ i troszkę nawet bym powiedział bardziej w strategicznym poziomie,
+ niż taktycznym jak product owner i project manager.
+ Bo product owner, przynajmniej tak zgodnie z tym, jak jest rozumiany w Silicon Valley,
+ gdzie wydaje się, że ta rola miała swój start, swój początek,
+ musi rozmawiać i głównie zajmuje się koordynowaniem różnych interesów i interesariuszy.
+ Wow!
+ Różnych potrzeb, różnych zagrożeń, różnych ryzyk
+ i zbieraniem ich z różnych miejsc, od wewnętrznych klientów, innych działów,
+ od ludzi zespołów swoich wewnętrznych, od klientów, od odbiorców,
+ bo często two-sided marketplaces albo coś w tym stylu.
+ No i jeszcze zobaczyć, jak wygląda sytuacja w otoczeniu.
+ No i ten product manager ma poukładać wszystko
+ i ma wziąć te wszystkie interesy i ułożyć plan, ułożyć strategię,
+ w jaki sposób mamy podchodzić do poszczególnych wyzwań,
+ jakie feature'y tworzymy, jakie feature'y może zamykamy w tym produkcie,
+ kim są klienci, kim są odbiorcy, jakie są kluczowe grupy,
+ te docelowe, jakie jest valu proposition, jaką jest wartość, którą dostarczymy tym produktem.
+ Czyli tutaj jest znacznie więcej takiej kreatywnej, startupowej pracy.
+ No właśnie mi to wiesz, zalatuje trochę takim firma w firmie,
+ że praktycznie musisz rozumieć bardzo mocno biznes, w którym pracujesz,
+ a nie tylko, że "hej, mamy zbudować app'kę do zarządzania projektami".
+ Tak, tak. Tak jak powiedziałem już na każdej warstwie.
+ Ja to widzę, że musisz po pierwsze w takiej sytuacji,
+ gdybyśmy coś takiego mieli robić, to musisz też rozumieć swoją konkurencję pewnie,
+ musisz rozumieć tak naprawdę, czego oczekują użytkownicy.
+ Szok. No tak, niesamowite.
+ Boże, nie robię czegoś po prostu, bo mi kazali, tylko próbuję zrozumieć, o co tam chodzi.
+ To jest szaleństwo.
+ Zostałeś właśnie takim szefem tej firmy.
+ Szefem tego produktu. Tego produktu.
+ Ale ja jestem pewien, że zaraz tam znajdziemy Excela, bo ja jestem pewien, że tam też są Excely.
+ Oczywiście tam musi być Excel.
+ Jak słyszę biznes, to nie. Jak musi być biznes, to musi być.
+ Tam bez Excela nie istnieje. Dokładnie. Tam tylko Excela jest.
+ I to taki 97, ten, wiecie, ten prawdziwy.
+ Jedyny słuszny. Jedyny słuszny, to jest reszta.
+ Potem już się z Excely się skończyły, nie? Po 97.
+ No tak, bo kiedyś chyba Anderson Horowitz,
+ jeden z tych inwestorów słynnych właśnie z USA, start-upowych,
+ popełnił artykuł lata temu Good PM, Bad PM, tak?
+ Czyli o tym porównując, co według niego znaczy dobry produkt manager, a zły produkt manager.
+ I tam zrobił kontrowersyjny, już wtedy pogląd upublicznił,
+ jeśli to ma sens, to zdanie, że dobry produkt manager to jest CEO,
+ czyli prezes tego swojego produktu.
+ On troszeczkę się z tego wycofywał wraz z latami, że trochę za bardzo,
+ że trochę jakby tutaj, dlaczego dwóch CEO w firmie, a co tu chodzi.
+ Teraz w ogóle ten artykuł jest też właśnie jakiś przed dziesięciu, o dziesięciu lat.
+ Teraz już bym powiedział, w pewnych częściach jest nieaktualny,
+ ale żeby zrozumieć, jaki był mindset na samym początku tego produktu,
+ kim miał być w tym Silicon Valley ten produkt manager,
+ to powiedział, że nadal te, przynajmniej w tyle głowy,
+ że okej, to ma być ktoś, kto jest decyzyjny, jest, podejmuje ryzyko,
+ rozumie te ryzyko, bierze odpowiedzialność, działa na danych
+ i w ten sposób układa ten cały produkt wewnątrz organizacji.
+ Podejrzewam, że to jesteś ktoś, kto mając już ten poukładany produkt,
+ to on trochę też przekazuje tę wizję dalej.
+ Tak, tak.
+ Bo mnie bardzo interesuje, bo Scrum Guide trochę definiuje,
+ jak wygląda współpraca produktu na raz z zespołem.
+ Podejrzewam, że wszystkie szkolenia project managerów
+ też określają, jak będzie wyglądać taka współpraca z zespołem.
+ Po czym chodzi produkt manager, który dla nas jest taką,
+ powiedziałbym, w tym momencie w Polsce dość egzotyczną rolą.
+ Nadal tak, bo tutaj wchodzimy w bardzo trudne tematy
+ dotyczące polskiej kultury zarządzania,
+ polskiej kultury delegowania rzeczy,
+ naszej specyfiki w porównaniu do kultury amerykańskiej,
+ w której zostało stworzone, jakby stworzona to rola.
+ Amerykanie mają, miałem okazję właśnie,
+ w ogóle ja wylądowałem jako produkt manager,
+ dlatego, że miałem trochę szczęścia w pewnym momencie,
+ albo dobrze uchwyciłem okazję, zależy jak na to spojrzeć.
+ I miałem autentycznie w Software Hub się okazję pracować
+ przez prawie dwa lata jako taki zempowerowany,
+ wzmocniony produkt manager, który musiał rozmawiać z interesoriuszami,
+ musiał rozmawiać z biznesem,
+ musiał rozmawiać i rozumieć wyzwania technologiczne,
+ musiał rozumieć dane, musiałem wszystko rozumieć.
+ I rzadko zdarzają się takie role i okazje.
+ No to ja tutaj miałem i ona mi pokazała,
+ pozwoliła trochę nauczyć się i zrozumieć,
+ co przynajmniej w praktyce dla mnie w tym otoczeniu jest oczekiwanie.
+ I głównie jest oczekiwane porzucenie się odpowiedzialności,
+ zrozumienie tych różnych punktów spojrzenia
+ i poukładanie tego planu działania w taki sposób,
+ żeby wszyscy byli tylko lekko niezadowoleni.
+ I na koniec dnia jeszcze, jak jesteś naprawdę dobry na szóstkę,
+ to że nie dość, że wszyscy są lekko niezadowoleni z powodu tych swoich requestów,
+ to jeszcze ten produkt, który robisz, wychodzi.
+ - Działa. - Działa, wychodzi, jest lepszy, zarabia kasę.
+ Więc jeszcze jest ten niewidoczny interesoriusz,
+ czyli dobro tego produkty, tego co robisz.
+ Widzisz, Andrzej, to mi się podoba, taka sprawiedliwość,
+ jak mają być niezadowoleni, to wszyscy po gówno.
+ - Wszyscy po gówno. - Idealnie to wtedy wiesz, że jesteś w dobrym miejscu.
+ Pod tym względem, na przykład, tak jakby bazowo, bo wiadomo, że...
+ - Ilość szczęścia jest skończona zawsze. - Tak, tak, ilość szczęścia.
+ I nie może być tak, że zawsze są requesty od szefa marketingu,
+ zawsze są robione, ale na przykład szef supportu,
+ już niekoniecznie on tam siedzi ze swoim backlogiem
+ i nic innego. - A jak przychodzi prezes?
+ - Czyli rozumiesz, że o tym nie rozmawiamy.
+ Wiesz, to jest 3 tysiące na fakturkę, tak?
+ - Nie, nie, trzy koła, trzy koła. - Trzy koła.
+ - Nie, to już, to zależy, jak sobie...
+ Właśnie dlatego to pracę z interesoriuszami w wypadku product manager
+ jest najistępniejsza, nie?
+ Bo trzeba zbudować system, trzeba zbudować taki sposób pracy,
+ że zarówno jesteście w stanie, jesteśmy w stanie wziąć na siebie requesty,
+ emergency, urgent, od jakby tutaj najważniejszej sobie firmy.
+ I mamy na to przestrzeń, ale to nie wywala,
+ to nie jest problemem dla zespołu, który ma mimo tego jakieś cele do dowiezienia.
+ Bardzo fajną praktyką do tego jest rezerwowanie sobie jakiegoś czasu
+ w trakcie sprintu, w trakcie jakiegoś okresu czasu.
+ Ja tam używam w swoich projektach, w swoich produktach.
+ Bardziej opieram się na Kanbanie, który jest też trochę,
+ też jest agile'owy, jednym z agile'owych metodyk.
+ No i w Kanbanie można sobie zakolekować czy powiedzieć,
+ ok, bukujemy sobie X czasu przestrzeni, X zadań na pewnego rodzaju requesty,
+ na pewnego rodzaju i szusy.
+ I na przykład podejście dla tutaj ten case, dla prezesa,
+ odpowiedzialne to byłoby zabukowanie sobie,
+ w zależności od ilości pomysłów jakie były historycznie,
+ to zabukowanie sobie odpowiedniej ilości czasu,
+ która powinna być przeznaczona na tego typu rzeczy.
+ To umnożysz przez współczynnik fantazji wtedy.
+ Tak, jakby tutaj i jeśli, a tak nie wiem co,
+ przez ładną pogodę, czy przez liczbę festiwali,
+ jakby nie wiem, cokolwiek, nie, ale...
+ Aj, bo ja tam widziałem.
+ No bo, jak wiesz, że będą jakieś teraz,
+ jak będą jakieś konferencje typu impact czy w tym stylu,
+ czy infoshare, no to wiesz wtedy, że wiesz,
+ że trzeba powiększyć tę ilość procent,
+ która będzie miała zesko w najlepszym okresie.
+ No to widzę, wiesz, otwierasz dżire, a tam taki wiesz,
+ piękny bord i tutaj taki boksik.
+ Zadania od prezesa.
+ Zadania od prezesa.
+ No to jest...
+ Highest priority.
+ Highest priority, expedite.
+ Nie no to, to nie tylko oczywiście są zadania,
+ byłyby jakby zadania od prezesa,
+ ale chodzi o to, że można zbudować sobie takie systemy,
+ które są anti-fragile,
+ które są w stanie wytrzymać,
+ wytrzymać różnych wagę,
+ różnych problemów od różnych inicjariuszy.
+ No, że może się okazać tak,
+ że, no i nawet nie mówię o prezesie,
+ tylko dajmy na to jest jakaś super okazja.
+ Mamy window of opportunity bardzo małe,
+ musimy coś dowieźć w ciągu tygodnia dwóch, nie?
+ I nawet wtedy, nawet wtedy request
+ od właśnie od kogoś prezesa,
+ właściciela firmy, no to sorry, tutaj mamy roi takie,
+ że musimy to zrobić,
+ bo jeśli tego nie zrobimy, to jest głupie.
+ I wtedy też rolą product managera jest,
+ żeby to dobrze sprawić,
+ żeby to się zadziało i żeby ta wartość była dowiedziana.
+ Takie okienko to było widać,
+ w chwili kiedy wchodził chat GPT,
+ to chwilę później było widać,
+ jak wszyscy nagle wykorzystują po prostu,
+ ok, to jest ten moment,
+ w tym momencie musimy tak naprawdę zaistnieć,
+ musimy dodać jakieś generative AI,
+ bo wszyscy je dodają, nie?
+ I ten kto je dodaje,
+ ten zyskuje na giełdzie kilka procent, nie?
+ A kto nie dodaje, to po prostu straci.
+ To nie zyskuje.
+ I nie ma tego PR-u i bazu, nie?
+ Chociaż, apropos tego, to tak wrzucę o AI-u,
+ że właśnie to był "weak note of opportunity",
+ ale tam, ja bym powiedział,
+ że bardziej to był baz i marketing,
+ zamiast dostarczania prawdziwej wartości
+ i która pomoże w tej ścieżce użytkownika, nie?
+ No, dokładnie.
+ Dlatego osobiście miałem,
+ wewnątrz z JazzJoyna tłumaczyłem,
+ że jakie mamy potencjalne szanse,
+ jak wykorzystać mądrze AI,
+ tak, może się LLM-y, tak?
+ I żeby to zrobić dobrze, a nie tylko PR-owo,
+ to trochę trzeba czasu, nie?
+ I coś tam tutaj,
+ mamy na to pomysł, jak to zrobić,
+ jeśli się udało, no to wydaje mi się,
+ że będzie bardzo fajnie, ale...
+ Zdradzisz coś?
+ Nie.
+ Okej.
+ Nie, jeszcze nie, ale...
+ Stay tuned.
+ Tak, ale jeśli to się uda,
+ to wydaje mi się, że będzie bardzo fajnie,
+ ale zobaczymy.
+ To jest jeszcze dużo czasu, nie?
+ Dobra, to teraz tak.
+ JazzJoyn, ty jako head of product.
+ Jak się rezekrutuje takich product ownerów,
+ menadżerów, PM-ów?
+ Tu trudno.
+ Siężko?
+ Trudno. Chyba Piotrek Nowosielski,
+ prezes JazzJoyna,
+ on chyba nawet wrzucał na swojego Instagrama
+ tam post ze mną i tam,
+ że szukaliśmy 9 miesięcy, nie?
+ I tak dalej, coś takiego było.
+ Tak, ta liczba 9 miesięcy...
+ Jeszcze nikogo nie znaleźliśmy, to wzięliśmy.
+ Tak, no niestety wymęczony.
+ Ostatni na placu boi, wszyscy poumierali.
+ Ta liczba 9 miesięcy to przypadek?
+ Nie wiem, nie wiem.
+ To trzeba mojej mamy spytać.
+ Ale...
+ Ale no tak, że jakby rekrutacja,
+ w ogóle product managerów jest trudna,
+ bo to w porównaniu...
+ To nie ma książki, nie?
+ Jakby nie ma książki, na której możesz...
+ Window of Opportunity, tak.
+ Wtedy...
+ Piszemy książkę.
+ Piszemy książkę.
+ Ja bym powiedział, że...
+ No ja już zacząłem, wiesz, że mam wstęp.
+ Masz tytuł.
+ To jest o tyle, podobnie jak...
+ To jest właśnie ta kwestia, niestety,
+ że nawet książki tutaj za bardzo,
+ wydaje mi się, że nie dałoby się zapisać,
+ dlatego że ta rola product managera
+ jest tak zarówno miękka, jak i twarda,
+ tak dużo różnych narzędzi,
+ różnych kwestii się powinno brać,
+ że to mogłoby...
+ Można by taką Biblię napisać,
+ jak prowadzić biznes.
+ I to po prostu, tak byłoby...
+ To tak samo...
+ Przebilibyśmy tą książkę...
+ Tak, byśmy...
+ Tak, oczywiście, bo tutaj...
+ Nie, no tak wysoko nie potrzebuje monitora.
+ Nie, tak wysoko nie potrzebuje...
+ Nie, ekonomicznie, nie?
+ Nie, nie ekonomicznie.
+ Ale to wtedy już zamiast fotela sobie, wiesz,
+ dajesz po odstrzęcie.
+ Tak, są różne kursy,
+ są różne fajne, fajne miejsca,
+ gdzie można się podłoczyć,
+ ale w praktyce uważam,
+ że doświadczenie praktyczne
+ jest tutaj nie do przebiciań.
+ Ale to nie jest trochę tak,
+ że jedna część to właśnie będą te skille,
+ znajomość jakichś drugantów,
+ niegantów i tak dalej.
+ Tak, oczywiście.
+ Nie wiem, czy rozmowy z ludźmi.
+ A druga część to jest jednak to,
+ że ten kandydat musi czuć ten produkt, nie?
+ Tak.
+ Widać, żeby on był w tym,
+ żeby miał o tym jakieś pojęcie, nie?
+ Tak, no tutaj trzeba...
+ Tutaj trochę nawiążę do swoich
+ startupowych początków, nie?
+ Których trochę...
+ Jeszcze nie wiedziałem wtedy,
+ ale to, co robiłem,
+ to właśnie był product management, nie?
+ Jak próbowałem robić swój startup
+ razem z paczką, paczką znajomych.
+ I...
+ Jedną z kluczowych rzeczy,
+ takich kluczowych sugestii jest
+ rób produkt dla bądź rób biznes
+ dla kogoś, kto... dla siebie,
+ czy tak, żebyś ty był swoim klientem,
+ bo wtedy dzięki temu dobrze wyłapiesz,
+ czy robisz coś dobrego,
+ czy to jest fajne czy nie.
+ Generalnie, zakochać się w problemie,
+ a nie w rozwiązaniu.
+ I nie łatwiej ci się zakochać w problemie
+ niż rozwiązaniu w momencie,
+ kiedy robisz produkt,
+ czy usługę, w której jesteś sam odbiorcą.
+ To jest łatwiejsze.
+ Więc tak przydałoby się.
+ To jest bardzo, bardzo wskazane.
+ Można się nauczyć.
+ Uważam, że jeśli jakby,
+ jeśli robi się produkt, który jest ciekawy,
+ to można się go nauczyć
+ i go bardzo polubić i polubić tą niszę.
+ Ja tak miałem, miałem tak w przeszłości,
+ że właśnie na początku się patrzy, co to jest,
+ a potem po jakimś czasie
+ nadal mam bardzo żywne, żywe wspomnienia
+ z nim, właśnie z tymi problemami,
+ które tam rozwiązywałyśmy z tą grupą docelową.
+ Więc tak, ale to pomaga w dobrym zrozumieniu
+ tych priorytetów, tych interesów,
+ szczególnie odbiorców i użytkowników,
+ którzy zazwyczaj są jedną z bardziej niedocenianych grup
+ albo niedocenianych, albo przecenianych grup
+ przy ustalaniu priorytetów, jeśli chodzi o rozum.
+ Czyli co, chcesz powiedzieć,
+ że żeby być dobrym product managerem,
+ to powinienem wejść w jakąś branżę,
+ zrobić sobie start-up, failować,
+ potem pójść do Google'a,
+ powiedzieć "hej, wyskakujcie z Hiso"
+ i tutaj będę prowadzić.
+ Musisz być po prostu całym sercem z tym projektem,
+ produktem, to samego końca.
+ Twojego albo produktu.
+ Wydaje mi się, że część, w ogóle,
+ że ta rola produkt managera powstała
+ właśnie z Silicon Valley do tego powodu,
+ że dużo osób, które próbowało coś zrobić,
+ potem szukało roboty
+ i ten ich majcer takiego ownershipu
+ przeskoczył, przeskoczył.
+ I oni sobie wzięli i zaczęli traktować
+ te produkty wewnątrz jak swoje, w cudzysłowie,
+ i zaczęli robić fajny, fajny z tego biznes.
+ Chciałeś coś dodać.
+ Nie tyle dodać, co potrolować.
+ To w sumie to bardzo...
+ To jest ciekawa myśl po prostu,
+ że właśnie na bazie tych wszystkich
+ całego boom startupów,
+ który był w EOS, gdzie ilość startupów,
+ które realnie tak naprawdę dochodzi do exitu,
+ jest dość mała.
+ Małutka, kilka procent może.
+ A jednocześnie mamy szereg wyszkolonych osób,
+ które próbowały, rozumieją o pewien stopniu biznes już,
+ mają jakieś doświadczenie, więc gdzie je zagospodarować?
+ Dokładnie.
+ I to jest odpowiedź.
+ W Polsce jest relatywnie mało startupów
+ w porównaniu do Stanów.
+ I to też może być odpowiedź,
+ dlaczego tak ciężko znaleźć produktowca w Polsce.
+ Ojeju, to będzie bardzo, bardzo trudne rzeczy.
+ Teraz wchodzimy.
+ Chciałeś trudne pytania, Andrzej, widzisz?
+ Będzie kontroversyjnie.
+ Tak, bo chodzi o to, że w Polsce mamy inwestycje kapitału
+ z dużą pomocą kapitału unijnego,
+ a w Ameryce mamy bardzo dużo kapitału prywatnych
+ od prywatnych inwestorów.
+ I kapitał unijny wymaga dokumentacji a la project manager,
+ a nie wymaga czucia zysków, szybkiego czucia rynku,
+ dobrych rynkowych insightów,
+ czegoś takiego, czego się nie da łatwo spisać,
+ ale można wyczuć, że ok, tutaj jest potencjał,
+ żeby coś tutaj zrobić.
+ I to, już właśnie ta łatwość kapitału,
+ dostępu tego kapitału dla takich produktów w Ameryce
+ jest bez porównania większa nadal niż w Polsce.
+ I te ewaluacje są przecież Amerykanie start-upów
+ są takie, że Polskie mogą dokładnie, często.
+ Więc to sprawia, że będzie w Polsce trudną takie osoby.
+ Ja, gdyby nie, właśnie trochę moje zainteresowanie
+ na samym początku, gdyby nie pójście w tę stronę start-upową,
+ potem w software house'ach okazja,
+ żeby poćwiczyć tych skilli produktowych,
+ to pewnie nie byłbym w tym miejscu, gdzie jestem.
+ I wiesz, ja to nawet widzę, bo wiesz, mamy kilku klientów,
+ gdzie takie osoby były poszukiwane.
+ I to są rekrutacje, które potrafią trwać latami,
+ żeby tak naprawdę znaleźć taką konkretną osobę.
+ Mamy też z rynku pewne obserwacje,
+ gdzie okazuje się, że ostatecznie na taką, a nie inną rolę
+ zatrudniamy osobę z poza Polski.
+ Po prostu się nie dało jej znaleźć.
+ Często widać ten ruch taki, że w którymś momencie, ok,
+ poddajemy się, szukamy kogoś poza granicami.
+ Tutaj wydaje mi się, że to nie będzie łatwe do przeskoczenia.
+ Może tutaj, ja i moje boomerskie spojrzenie,
+ może teraz dwudziestoparolatki jakby kminią te rzeczy.
+ To teraz ten, teraz robimy tutaj ramkę,
+ smontażista wycina, to będzie short.
+ Piotrek mówi o tym, dlaczego będzie ciężko znaleźć
+ osobę product managera w Polsce. Czas start.
+ Jest mało osób, które odpowiednio dużo ryzykowały
+ na początku swojej kariery w Polsce,
+ które, a przez to nie nauczyły się w praktyce
+ co to znaczy branie odpowiedzialności za biznes, za projekt.
+ To jest jedna rzecz, a druga kwestia, że nie dość,
+ że trzeba brać takie i mieć być świadomy, świadomego biznesu.
+ Trzeba mieć jeszcze dobre zdolności międzyludzkie, wytrenowane.
+ Najprawdopodobniej albo naturalne talent i do tego jeszcze rozumieć tech.
+ To są trzy bardzo, to są trzy rzadkie rzeczy.
+ I teraz potrzebujemy jeszcze kogoś, kto najprawdopodobniej
+ jest trochę na początku swojej kariery,
+ czyli robił, właśnie zrobił dwa, trzy, dwa, trzy produkty,
+ który będzie już trudno mówić o junior product managerze,
+ bo to jest raczej o ktoś, kto już coś zrobił,
+ więc to powinien być przynajmniej mid albo senior.
+ I tutaj mówimy o bardzo wąskiej grupie ludzi, przynajmniej to ja tak uważam.
+ Ktoś rozumiejący tech, ktoś...
+ A nie możemy trzech osób po prostu złożyć w kupę?
+ Ja uważam, że to musi być rozumiejący tech, non-tech.
+ Ale to wiesz, to jest tutaj tak.
+ Otwieramy rekrutację, szukamy product managera,
+ będziemy go traktować jak takie jedno wielkie ciało,
+ ale potrzebujemy trzech osób co najmniej,
+ żeby wypełnić wszystkie te luki i oni się będą dogadywać.
+ Na wszystkich będziemy mówili Piotrek.
+ - Piotrek. - Idealnie. - Dokładnie.
+ Piotr z trzech osobach.
+ W ciekawym kierunku to idzie, nie idźmy tam.
+ Dobra kawa.
+ Nie pachnie.
+ Ale to właśnie dla mnie na przykład,
+ to jest ciekawa informacja i myślę też dla osób,
+ które chciałyby iść w tym kierunku w tą rolę.
+ Bo to co powiedziałeś jest ciekawą rzecz,
+ że raczej osoby, które mają już trochę doświadczenia,
+ ale jednocześnie powiedziałbym nie są tak trochę zniszczone.
+ Tutaj polska kultura zarządzania.
+ Jeszcze raz to podkreślę niestety.
+ Zanim nie robili budżetówki wcześniej.
+ Ale to też powiedziałeś jeszcze jedną ciekawą rzecz,
+ że miałeś okazję, że udało ci się trochę szczęściem
+ w software house tak naprawdę jednak
+ trochę tego doświadczenia nabyć.
+ Bo podjąłeś pewną inicjatywę.
+ Nie bałeś się tak naprawdę wziąć pewnej odpowiedzialności.
+ Ja mam takie wrażenie, że to jest coś,
+ co dla wielu osób, które chciałyby iść w kierunku product managera,
+ jest istotne, żeby po prostu to usłyszeli,
+ że wiele z tych rzeczy w wielu firmach jest możliwe.
+ Wzięcie tej odpowiedzialności jest możliwe,
+ tylko trzeba po prostu samemu sobie to tak naprawdę wyciągnąć.
+ Bardzo często to nie jest tak, że na tacy ktoś ci to poda.
+ Ja na przykład widzę, jak to u nas wygląda,
+ że mamy szereg takich projektów wewnętrznych,
+ gdzie prawdopodobnie każdy z nich mógłby mieć osobnego
+ właśnie takiego product managera,
+ ale te osoby się, raczej wszyscy wolą być w takim bezpiecznym...
+ Trudne tematy, to jest trudny temat.
+ Adam Polak, trudne tematy.
+ A potem będzie Andrzej Wybacz.
+ Nie, nie, nie.
+ Właśnie zabawa polega na tym,
+ że te szanse mogą się pojawiać, tylko ich nie widzimy.
+ Jeżeli chcemy je wziąć, jeżeli chcemy się tak naprawdę
+ wziąć iść w tym kierunku tej roli,
+ to po prostu trzeba uderzyć o nie.
+ Chcemy się wziąć.
+ Ale tutaj dochodzimy do tego największego blokera,
+ do tego mina z żadła,
+ bo według mnie to jest bardzo nieprzypadek,
+ że to w Stanach product management wyszedł.
+ I to nie tylko kwestia jest kapitału,
+ tylko właśnie tej otwartości na podejmowanie ryzyka
+ i niebania się, brania odpowiedzialności
+ nawet bardzo szybko za tematy,
+ które nie wiem czy Europejczyk,
+ czy Polak by spojrzał, czy jakby powiedział,
+ kurczę, no nie, bez przesady, to jest above my pay grade.
+ To jakby tym się nie zajmuje.
+ Nie jest tego warte.
+ W Polsce też mamy,
+ chyba to Santorski o tym pisał,
+ taki psycholog biznesu.
+ - Jacek Santorski. - Jacek Santorski pisał o tym,
+ tak on to ładnie dał w jakimś takim wywiadzie na temat...
+ - Mamy kulturę w folwarku. - Dokładnie, ten artykuł.
+ On jest sprzed lat,
+ ale on jest na tyle dobry i na tyle w punkt,
+ jeśli chodzi o te problemy,
+ które są w Polsce, w tym jak pracujemy.
+ W ten sposób, w jaki my pracujemy,
+ premiuje niebranie odpowiedzialności.
+ I opłaca się niebrać odpowiedzialności,
+ opłaca się unikać tego,
+ opłaca się jak najmniej gadać,
+ jak najmniej dążyć,
+ żeby ktoś cię zarzuci swoimi narzekaniem, problemami itd.
+ Więc najlepiej być po prostu jak taka pieczarka.
+ Jakby farma pieczarek.
+ Nie wiem, czy kojarzycie dowcip,
+ ale już wiem, że jedna sama kojarzy.
+ - Wiesz, i jednocześnie to jest totalne przeciwieństwo
+ do produktu menadżera. - Dokładnie.
+ I dlatego też jest tak ciężko.
+ I w moim wypadku ja miał kilka punktów w styku
+ z amerykańską kulturą
+ i dlatego jestem trochę skrzywiony przez to.
+ I dzięki temu mam trochę inne,
+ nawet nie jakby spojrzenie niż większość menadżerów
+ swoich kolegów nawet z roku na studiach czy innych.
+ - Ale właśnie to jest pewna zaleta.
+ - Wiesz, znowu, to jest takie coś,
+ co naprawdę uważam, że warto,
+ żeby wszystkie osoby, które interesują się właśnie tym kierunkiem rozwoju,
+ żeby usłyszały.
+ I usłyszały to od kogoś, kto
+ tą ścieżkę, można powiedzieć, dość mocno przeszedł.
+ Project manager, product donor, product manager,
+ obecnie head of product.
+ - Wow.
+ - Tak, Andrzej już jest...
+ Andrzej już klika na LinkedInie,
+ wszystko. - Czekam, czekam.
+ Ja patrzę na te notyfikacje, Andrzej, i nie ma jeszcze.
+ - Jeszcze Cię doznają, ale teraz już zasługuję.
+ - Piotrek,
+ na zakończenie myślę,
+ Andrzej cały czas czekał na to najtrudniejsze pytanie.
+ Ja cały czas mam takie super pytanie w rękawie.
+ - Ale to o nich zapomniałeś. - Nie, ja pamiętam bardzo dobrze.
+ O nich zapomniałeś,
+ no tutaj tak, tutaj. - No dobrze.
+ - Lubimy sobie je zadawać, jestem ciekawy, czy...
+ - Taby versus spacje.
+ Używamy taby czy spacje?
+ - Taby, dlatego że kod wtedy
+ jest czytelniejszy, a ja jako certyfikowany dyslektyk
+ tutaj.
+ Dla mnie czytelność kodu jest
+ mega ważna. Kiedyś próbowałem się nauczyć
+ programować, a nie nauczyłem się
+ programować, zostałem PM-em. Jakoś to idzie.
+ No ale pamiętam, jak spędziłem cały dzień
+ debagując, debagując
+ kilkanaście linii kodu w Pythonie.
+ I nie.
+ Jakby spacje, to może do dzisiaj bym
+ debagował.
+ - Nie może prowadzić produktów, bo debaguje.
+ Piękny nagłówek.
+ - Piotrek,
+ wielkie dzięki za
+ tę całą wiedzę, którą dzisiaj udało nam się
+ tutaj przemycić dla naszych słuchaczy.
+ Na początku byłeś uśmiechnięty,
+ teraz widzę, że już trochę mniej.
+ To było super.
+ - Kawka się kończy, zaraz zrobimy nową.
+ Diablo też czeka.
+ - O teraz uśmiech na mojej twarzy.
+ - Jeszcze raz wielkie dzięki
+ do naszych słuchaczy.
+ Pamiętajcie, że jeżeli będziecie mieli jakieś pytania związane
+ chociażby z tematem, jak zacząć swoją przygodę
+ w project managementie, to tutaj śmiało można
+ zapytać Piotr K na LinkedIna.
+ Można też pisać do nas na podcast małpa TSHIO
+ lub na naszego Discord'a TSHIO, też programowanko,
+ jak coś to będziemy robić.
+ - Mogę zrobić jeszcze swojego shameless
+ plugin'a, też z moim przyjacielem Michałem.
+ Robimy, jak mamy czas, czytaj rzadko,
+ podcast, właśnie, tak by było dobrze,
+ skierowanych dla project managerów i produkt managerów.
+ I tam jakieś umawiamy, jak nam się uda spotkać
+ właśnie jakieś takie rzeczy, więc tam też można czegoś szukać.
+ - Doceniamy nazwę. Tak by było dobrze.
+ Lubimy takie nazwy. - Tak by było dobrze.
+ Piotr w durle i tradyfikowany dyslektyk.
+ - Dokładnie, bo stąd jest ta nazwa,
+ bo bardzo często tak dostaje się
+ od swoich przełożonych, że jak masz zrobić.
+ Tak by było dobrze.
+ - Ma to sens.
+ - Więc zachęcamy wszystkich również do
+ słuchania, zasubskrybowania podcastu Piotroka
+ i Michała. Pozdrawiamy Michała.
+ - Pozdrawiamy. - Pozdro Michał. A, jeszcze
+ mieliśmy pozdrowić twoją mamę i twoją żonę. - Dzięki, tak.
+ - Pozdrawiamy. - Mama Iwona, żona Kasia.
+ - Pozdrawiamy żonę Kasia i mamy Iwonę.
+ - Teraz to już pozostanie powsze czasy.
+ - Na dzwonek sobie to ustawią.
+ - Tak, no tutaj.
+ - Piotrek, to jeszcze raz wielkie dzięki
+ i co chłopaki, myślę, że kończymy
+ i do usłyszenia. - Do usłyszenia. - Dzięki, cześć. - Dzięki, hej.

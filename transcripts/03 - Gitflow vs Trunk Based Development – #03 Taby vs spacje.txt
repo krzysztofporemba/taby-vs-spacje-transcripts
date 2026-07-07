@@ -1,0 +1,290 @@
+ Witam Cię w podcastie "Tabby vs. Spacie"
+ Miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą i rozmawiamy o tym bez czego nie ruszysz dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Witam Was Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef dział Frontend w The Software House.
+ Andrzej, umiesz gita?
+ No trochę tam umiem.
+ To powiem Ci, ja też myślałem, że umiem.
+ Dopóki nie zacząłem czytać o tym jakie są techniki branchingu i różne podejście, różne strategie branchingu właśnie wykorzystujące gita.
+ Czy Ty chcesz coś powiedzieć o Git Flow?
+ Tak, dokładnie, ale nie tylko.
+ Bo domyślam się, że wszyscy z nas wiemy jak działa Git Flow.
+ Wiemy jak to mniej więcej funkcjonuje.
+ Mamy feature branchy na których developujemy, mamy jakiś branch, taki główny develop, do którego mergeujemy.
+ Z niego wychodzimy sobie z release'em i w którymś momencie ten release trafia do mastera.
+ Wszyscy są zadowoleni, mamy wersję produkcyjną, jak się coś skopie to robimy co?
+ Płaczemy?
+ Tak, dokładnie płaczemy, a przez łzy jednocześnie tworzymy hotfixa na osobnym branchu, którego znowu musimy merge'ować.
+ I teraz tak z ręką na sercu, ile razy wykorzystałeś to pełne, oryginalne Git Flow podczas procesu developmentu?
+ Oj, chyba w jednym, może w dwóch projektach, a przeważnie jest to namiastka Git Flow, która jest uproszczona?
+ No właśnie, ja też tak trochę na to patrzę, bo ostatnio zacząłem się zastanawiać ile razy realnie wykorzystałem w projekcie Git Flow?
+ I okazuje się, że nie potrafiłem znaleźć takiego projektu.
+ No ja wiedziałem o czym będziemy dzisiaj rozmawiać, więc sobie zrobiłem research i faktycznie znalazłem dwa projekty, które były dość duże.
+ Mieliśmy zespoły łączone razem z developerami klienta, mieliśmy dużo czasu na ten projekt, więc mogliśmy sobie pozwolić na pełne Git Flow.
+ I klient też był mocno techniczny, więc po prostu tego oczekiwał.
+ A jak było z wydajnością? Bo to, co mnie zawsze przeraża i to jest to, czego ja na przykład osobiście nie lubię, jeżeli pracujemy może nie aż w tak dużym projekcie, ale w czymś mniejszym, to jest ta wkurzająca sytuacja.
+ Mam jakąś zmianę, zmianę, która pozornie jest prosta, wymaga zmiany jednej linii kodu.
+ Ale żeby to zrobić, żeby przejść w pełni legalnie przez całe Flow, to muszę przejść przez wszystkie etapy, muszę zrobić feature, muszę zrobić z jego pull request.
+ Ktoś ci musi zrobić code review i to zaakceptować. A jeszcze, jak masz na przykład ustalone, że muszą to zaakceptować dwie osoby i bez tego nie można iść dalej?
+ No dokładnie. Trafia to w końcu do dewelopa i teraz uwaga, musi zostać na dewelopie przetestowane.
+ Tak.
+ Następnie technicznie powinienem zrobić release.
+ Ale jest na to pewne obejście. Może ta twoja zmiana to nie jest feature, tylko hotfix.
+ No i właśnie myślę, że w taki sposób wiele osób myślało i tym oto sposobem okazuje się, że takich alternatyw do Gitflow,
+ do Gitflow, które myślę, że większość z nas myśli, że używa i myśli, że jest tym najpopularniejszym rozwiązaniem do tak naprawdę wykorzystywania w projektach,
+ ktoś po prostu wymyślił wiele alternatyw i tych alternatyw znamy w tym momencie co najmniej trzy, a podejrzewam, że jeszcze każda firma ma swoje własne.
+ Dokładnie.
+ Teraz jedną z pierwszych firm, która zrobiła własną wersję Gitflow jest znany i lubiany GitHub.
+ Tak.
+ I to jest zaskakujące, bo większość tych projektów open source'owych, które pewnie albo tworzycie, albo wykorzystujecie,
+ okazuje się, że ma właśnie podejście zwane GitHub Flow, nie Gitflow.
+ No to on, który jest dobrze pamiętam dość uproszczone.
+ Tak, dokładnie, to jest najbardziej uproszczone podejście, a czy może nie najbardziej, są jeszcze bardziej, do tego dojdziemy, spokojnie.
+ Natomiast największa różnica tutaj jest taka, że po prostu mamy brancha, feature brancha, mamy developa i mamy mastera, koniec.
+ Proste przejście, przeskakujemy z jednego na drugi i master to po prostu jest dla nas zawsze production,
+ czyli produkcja, czyli ten główny aspekt.
+ I to zostało stworzone właśnie po to, żeby nie tracić aż tyle czasu na zastanawianie się, co powinno być czym,
+ tylko raczej skupić się na dewelopmencie, na tym, żeby ten proces CICD był jak najbardziej wydajny dla nas.
+ I to jest, wiesz, pytanie takie z mojej strony, nie, jak spojrzysz na proces swoich, na proces wykorzystywany w swoich projektach,
+ to czy, który jest tak naprawdę z tych, który z tych rozwiązań widujesz częściej?
+ Oj, to od razu ci powiem, że GitHub Flow. To jest, najczęściej to będzie GitHub Flow.
+ Rzadko kiedy stosuje się ten pełny GitHub Flow z release branchami, stagowaniem tego wszystkiego i tak dalej.
+ Wydaje mi się, że to też ma wpływ na to, ile mamy na to czasu.
+ I to jest ciekawe, bo tu może nasi słuchacze nie wiedzą, ale przez lata myślę, że w TSH byliśmy pewni, że robimy GitHub Flow.
+ No tak.
+ No, po czym okazuje się, że tak summa summarum, to my raczej mamy GitHub Flow.
+ Tak, przynajmniej to jest najbliżej naszego serca, że właśnie ilość tych branży jest minimalna.
+ Natomiast GitHub Flow dalej ma dwa pewne problemy, nie, i które rozwiązują troszkę inne podejście.
+ Pierwszy problem. Co robimy w sytuacji, kiedy potrzebujemy tak naprawdę mieć w tym podgląd, do jaki kod mamy zdeployowany na danym środowisku.
+ No GitHub Flow tego nam nie pozwala, Git Flow tak samo nie pozwala, bo z założenia to, co jest na release może być wszędzie.
+ Natomiast okazuje się, że są przypadki, kiedy na różnych środowiskach możesz mieć kompletnie różną wersję kodu.
+ I nie wiem, przykładowo, ciekawy przykład to jest, jeżeli robicie aplikację mobilną na iOS na przykład, to okazuje się, że zanim kod, który, albo wersja aplikacji, którą będziecie mieli na Apple Store,
+ to może być kompletnie inna wersja niż aktualnie jest przetwarzana, procesowana przez sklep, nie?
+ Jak mówimy update wersji, to może tam zająć tydzień, może zająć dwa, ale może też miesiące.
+ I nagle się okazuje, że potrzebujemy czegoś innego. I co wtedy?
+ Widzę, że Andrzej, że totalnie nie wiesz, co tutaj odpowiedzieć. Okazuje się, że inna firma, która proponuje też repozytorium, a na to rozwiązanie.
+ O, czy my zmierzamy ku GitLab Flow? Dokładnie. Okazuje się, że GitLab dokładnie był w tej sytuacji i stwierdził, że to może dodajmy do tej układanki brancze,
+ które są specyficzne dla danego środowiska. Czyli jakieś preprody, stagingi i tak dalej, nie?
+ Dokładnie, dokładnie. I tak na przykład działa GitLab dla odmiany, gdzie mają normalne feature brancze, merge'ują je do developa,
+ a u nich bardzo często nie developa, tylko po prostu staging. A następnie mamy też branch master, albo main, który może być produkcją.
+ No i gdzieś tam na końcu pomiędzy, okazuje się, że potrzebny jest jakiś user, acceptance testing environment, jest potrzebny jakiś preprody.
+ Jak zwał, tak zwał. Różne kombinacje i sobie po prostu to robią. To są jakieś tam wersje aplikacji, które istnieją, osobne środowiska,
+ ale mają przynajmniej pełny podgląd na to, co gdzie jest używane. No, ale to dalej nie jest, dalej nie jest ostateczna wersja.
+ Tak, tak, tutaj te transformacje są bardzo ciekawe, bo cała ta trójka ma pewien minus. I tu chodzi tak naprawdę o czas życia branży.
+ Który jest nieograniczony.
+ Dokładnie, jest nieograniczony, jest długi. A pamiętam, jak uczono nas Git'a, zresztą nawet jak my uczymy Git'a, to za każdym razem mówimy ludziom,
+ pamiętajcie, komity muszą być małe, atomowe, takie, że możesz je od razu wepchać do repo, nie?
+ A potem ktoś pracuje dwa albo trzy tygodnie nad jednym featurem, tworzy się z tego wielki branch, który ma 80 komitów na przykład.
+ 80 komitów, 250 plików.
+ I przychodziły do code review.
+ Tak, i któregoś pięknego dnia mówi, dobra, tu panowie macie code review, 15 minut.
+ No, tak, i potem trafiamy na drugi taki code review, na trzecie, na czwarte i mamy po prostu tragedię w projekcie.
+ Tak, a przy okazji jeszcze się okazuje, że w międzyczasie wchodzą nowe feature, mniejsze, okazuje się, że pojawiają się konflikty.
+ No i summa summarum feature, który miał być skończony na przykład w ciągu tygodnia, nie jest zmerżowany przez najbliższe 2-3 tygodnie.
+ I to jest największy problem wszystkich obecnych, takich standardowych bym powiedział, podejść, które z jednej strony nigdy nie powinny mieć miejsca,
+ bo z założenia Git miał rozwiązywać taki problem, miał po prostu sprawiać, że na bieżąco bardzo szybko wrzucamy nowe rzeczy.
+ No tak, ale czy to nie jest też tak trochę, że umówmy się, żeby te brancze żyły trochę krócej, ale korzystajmy dalej z tego GitFlow?
+ Jak najbardziej, to powinno tak działać, natomiast to dalej w przypadku GitFlow na przykład sama idea brancza release powoduje, że będziesz miał brancz, który będzie żył długo.
+ Jeżeli masz sprinty dwutygodniowe, to dzięki Bogu będziesz żyć tylko 2 tygodnie, jeżeli masz sprinty miesięczne, co też jest możliwe, to już będzie ci żyć miesiąc.
+ W ciągu miesiąca myślę, że tych komitów będzie bardzo dużo i ilość tych zmian, które wejdą będzie przeogromna.
+ Ok. Tak naprawdę, takie, nazwijmy to, sprawność, wydajność developmentu w przypadku większości Flow Gitowych na pewno nie będzie optymalna, na pewno może być lepsza.
+ I tutaj wchodzi rozwiązanie, które ostatnimi czasy wydaje mi się, że staje się coraz bardziej popularne.
+ Trunk-based development. Dokładnie. Trunk-based development. Trunk-based development, który w sumie był znany od zawsze, od dawien dawien dawna, natomiast dopiero niedawno zaczął znowu wchodzić do takiego mainstreamu i zaczął się popularyzować.
+ I wiesz o co w nim chodzi? Ok, dobra, czyli teraz tak. Trunk-based development vs GitFlow.
+ Rozumiem, że w trunk-based development nie mamy czegoś takiego jak code review.
+ I to jest ciekawe, bo w zależności od wersji znowu, bo są dwie wersje trunk-based development, jedna zakłada, że rzeczywiście mamy jedną słuszną linię, jeden słuszny branch, main.
+ Dokładnie. Albo trunk. Albo trunk-based development.
+ I rozumiem, że wszystkie nasze rzeczy merge'ujemy sobie do tego maina. Tak, dokładnie. Merge'ujemy wszystko, co tak... Nawet nie merge'ujemy. Powiedziałbym, że po prostu pchamy do maina.
+ Właśnie. I teraz tak. Pytanie, czy tutaj może powinniśmy albo czy możemy robić sobie jakieś małe feature blanche?
+ I to jest właśnie znowu taki... To jest właśnie powiązane z drugą wersją trunk-based. W przypadku kiedy... Wiesz, wyobraź sobie, że masz team dwóch osób.
+ Dwóch osób, które są na tym samym poziomie, które sobie ufają, które biorą pełną odpowiedzialność za aplikację.
+ I ich głównym celem jest zapewnienie, że branch main jest zawsze stabilny. Nie ważne co się dzieje.
+ Tak. Jest zawsze gotowy do release'u i tak dalej. Po prostu działa.
+ Że taki Andrzej Wysoczański budzi się o 23.59 w sobotę, nudzi mu się i mówi "A, to bym sobie puścił release", nie?
+ Ok. I se puścił.
+ Brzmi jak ja.
+ Dokładnie. Dokładnie. Puszczasz sobie release, odpalasz, patrzysz, dalej działa. Idziesz spać, nie?
+ Ok, dobra. Ok, czyli mamy dwie wersje tego trunk-based development. Czyli pierwsza, pracujemy na mainie.
+ Wrzucamy tam wszystko, nie robimy feature'ów, nie robimy code review, lecą sobie kobinty, wszystko działa.
+ Druga, trochę bardziej cywilizowana w moim odczuciu, czyli mamy małe feature-branche. Puszyjemy to bardzo często.
+ I możemy sobie tam dodać code review, ale nie musimy?
+ Generalnie jest tak, że ta pierwsza wersja, ona bardzo dużo wyciąga z per-programmingu.
+ Generalnie, jeżeli robimy ten trunk-based w oryginalnej wersji, to prawdopodobnie dużą część czasu developmentu spędzimy na programowaniu z kimś.
+ No tak.
+ I chodzi o to, że po prostu już w trakcie programowania robimy code review, nie?
+ Bo skoro tworzymy to razem, no to wiesz, ja widzę co ty robisz, ty widzisz co ja robię.
+ To mnie przekonuje. Ale co jeżeli nie mamy takiej możliwości?
+ Natomiast tak, wchodzimy w tryb, nie wiem, teamu skalowalnego, nie? Nie są już tylko dwie osoby, tylko trzy, cztery, pięć.
+ I w tym momencie rzeczywiście wchodzimy w etap, kiedy dodajemy krótko żyjący feature-branche.
+ Co to znaczy krótko żyjący feature-branche? To znaczy, że on powinien żyć maksymalnie trzy dni.
+ Jeżeli żyje dłużej niż trzy dni, to i tak powinien być zmerżowany do głównego, do tego głównego brancza, do trunka.
+ I tu jest moje pytanie. Merżujemy coś, co może nie zostać skończone, przychodzi sobota 23.59 i ja się budzę. I co wtedy?
+ Tak. Klikasz release i się wywala aplikacja. O ile, o ile nie zastosujesz pewnego rozwiązania?
+ Bo kolejnym takim elementem sprawnego flow opartego o trunk-based to jest nic innego jak feature-flag.
+ Chcesz mieć po prostu kontrolę nad tym, że które feature'y w danym momencie są dostępne.
+ To nie chodzi o to, że feature musi być skończony, żeby być na mainie, ale chodzi o to, żeby nie musiał działać, jeżeli nie jest skończony.
+ Ok, to on mnie przekonuje. Ale dobra, wrzuciłbym jeszcze troszeczkę do tego code review.
+ Code review, który możemy nazywać mikro-managementem w świecie programistów, ale może też służyć jako rozwój na przykład dla juniorów, chociaż nie tylko.
+ Możemy tam prowadzić zagorzałe dyskusje na temat kodu i w większych zespołach jest to dla mnie naprawdę duża wartość wtedy.
+ Jak to się ma w tym trunk-based development?
+ Ale to kompletnie nie jest eliminowane. Ja bardzo często właśnie czytam o tym, że trunk-based równa się, że nie mamy code review.
+ A to nie jest prawda, bo code review jak najbardziej możemy mieć. Możemy normalnie tworzyć na feature branchach.
+ To, co jest kluczem tego podejścia, to jest, żeby bardzo często merge'ować i bardzo często komitować rzeczy.
+ Że w przeciwieństwie do takiego, wiecie, brania feature'a, który zmerge'ujemy za 10 miesięcy, to brać po prostu ten feature, podejść do niego bardzo iteracyjnie.
+ Czyli nawet najmniejsze rzeczy, które robimy już od razu merge'ować z zachowaniem tej świadomości, że one nie mogą robić takiego, nie mogą nic psuć.
+ Że dalej w dowolnej, nieważne co robimy, to ta główna gałość musi działać, musi być stabilna.
+ I to, czy dodamy sobie code review w tym procesie, jest jak najbardziej kwestią umowną.
+ Bo to nie ma czegoś takiego, że nie możecie mieć code review. Możecie mieć. Nawet zachęcam was do tego, żebyście mieli code review.
+ I więcej. TrangBase będzie na was wymuszać, że będziecie mieli niesamowite. Żeby móc to fajnie, stabilnie robić, będziecie potrzebować mieć bardzo wydajne CI.
+ Które jest sprawdzone, które wyłapuje błędy. Bo będziecie chcieli jak najczęściej komitować, to znaczy, że będziecie chcieli, żeby to była tutaj automatyzacja procesu, a nie klikanie manualne.
+ Ok, dobra. No i teraz poruszyłeś dwa tematy, o których chciałbym porozmawiać. Więc skupmy się najpierw na tym CI/CD.
+ Jak się ma to CI/CD w porównaniu do tych dwóch sposobów pracy z Gitem?
+ Chodzi mi teraz o Gitflow, gdzie mamy release brancze, gdzie mamy stagingi, mamy wszystko i tak dalej. Mamy tych brancz po prostu bardzo dużo.
+ Do tego naszego TrangBase development.
+ Jest jedna prawdopodobnie duża różnica. W przypadku TrangBase będziemy mieli tylko jedno CI/CD zrobione, czyli musimy tylko jedno CI/CD utrzymywać.
+ W przypadku Gitflow, GitHubflow, GitLabflow. Jestem prawie na bank pewien, że będziemy mieli trochę inną konfigurację CI/CD na różnych środowiskach. W sensie to jest tak strasznie popularne, że tak często to widujemy, że już nie jestem zdziwiony, jeżeli tak jest.
+ I to ma swoje wady, to ma swoje zalety. Wadą jest to, że trzeba to wszystko utrzymywać i mogą być różnice na tyle duże, że coś, co działa na stagingu nie będzie działać na produkcji, bo np. nie zaktualizowaliśmy tam jakiegoś obrazu.
+ Natomiast zaletą jest to, że mamy tą elastyczność, że możemy sobie odpalić pewne zmiany, pewne testy. Tu odpalimy, nie odpalimy ich na tym drugim branczu itd.
+ Ok, dobra. Czyli tutaj dalej możemy usłyszeć zapewnienie, że na stagingu będzie działać. A jak się zabezpieczyć przed tym w takim razie przy trunk-based development?
+ Jeżeli wywalamy tak naprawdę te stagingi i to wszystko, to gdzie powinien być ten moment, że mamy tą pewność, że na tej produkcji to się nie wysypie?
+ I to jest znowu fajne pytanie, bo ja prawdopodobnie przeniósłbym tą odpowiedzialność i to może być zaskakujące na deweloperów, że w moment, kiedy dewelopuję feature to ja go testuję.
+ Tylko teraz, co ważne, nie testuję go w izolacji, że biorę swój feature, feature branch i testuję sobie tylko tą rzecz, tylko tak naprawdę jeżeli w międzyczasie zostało coś zmerżowane, to ja od razu rebejzuje, nie?
+ Ten swój branch i testuję znowu całościowo, bo wbrew temu, co wszyscy myślą, jeżeli mamy trzy brancze, które są w pull request, trzy feature, to one będą działać każdy z osobna.
+ Jestem pewien, że będą działać, bo na pewno ktoś to przetestował, natomiast za każdym razem jak zmerżujemy jedną z tych rzeczy, to powinniśmy przetestować wszystkie pozostałe od nowa, nie?
+ I teraz jeżeli chcecie takim bardzo hardcore'owym procesem, to możecie zmerżować wszystkie trzy na raz i przetestować je za jednym razem, tylko potem będziecie się zastanawiać, który spowodował błąd.
+ Tak. Okej, dobra, no to skoro jesteśmy już przy testach, okej, testy w aplikacji, unity, nieunity, integracyjne, okej, no to jest tak naprawdę must have przy tym trunk-based development, nie?
+ A co z testami manualnymi?
+ No i właśnie, moim zdaniem to są właśnie te testy, które jeżeli, nie wiem, macie w zespole testera manualnego, to prawdopodobnie powinniśmy po prostu móc w dowolnym momencie zbudować sobie albo aplikacje i to nie ma znaczenia tak naprawdę, czy mamy to na mainie, czy mamy to na jakimś feature branczu zrebase'owanym.
+ Z tym marą powinniśmy być w stanie zbudować po prostu wersję środowiska, która zawiera wszystkie feature'y i ten nasz dodatkowo jeden, tak żeby móc przeklikać to.
+ I tu jak najbardziej, jeżeli nasz proces wygląda tak, że przed zmerżowaniem czegoś do głównego brancza powinniśmy przetestować manualnie, to prawdopodobnie tym głównym miejscem, gdzie ten test powinien się odbyć, to jest etap przed zmerżowaniem tego, czyli na feature branczu, który jest zrebase'owany do aktualnego mastera.
+ Czyli technicznie mam najnowszą wersję aplikacji. To będzie bardziej skomplikowane w sytuacji, kiedy robimy wersję trunk-based bez feature'ów.
+ - Dokładnie. - Bo wtedy okazuje się, że cała odpowiedzialność testowania jest na developerach. Ten, który developuje powinien zapewnić, że wszystko inne działa.
+ - Ok. Czy my już tutaj poruszamy trochę kulturę DevOps? - Tak, to jest trochę kultura DevOps. To jest branie odpowiedzialności całościowej za to, co dostarczamy.
+ Ale taka jest prawda. Świat idzie bardzo mocno w tym kierunku, bardzo mocno w tej kierunku odpowiedzialności i żeby mieć naprawdę świetny proces developmentu, wydajny zespół, to potrzebujemy wyjść z naszej takiej strefy komfortu, że chlepiemy tylko kod.
+ Chlepiemy kod, sprawdzamy, czy on działa i sprawdzamy, czy on działa na wszystkie sposoby. Nie tylko unity, nie tylko integracyjne, też manualne end-to-end.
+ I to wcale nie jest powiedziane, że musimy tą odpowiedzialność rozdzielać na milion różnych osób. To my tworzymy kod, my powinniśmy zapewnić, że to działa.
+ To jest dokładnie to samo, co myślę Andrzej, że 15 lat temu albo 10 lat temu, jak zaczynaliśmy kodzić albo robiliśmy tak zwane stronki, bo tak to się wtedy nazywało.
+ - To testowaliśmy sami. - To testowaliśmy wszystko, dokładnie.
+ I my braliśmy odpowiedzialność za to, jak to będzie działać. Tak, ja się tutaj zgadzam jak najbardziej, że powinniśmy brać odpowiedzialność za swoją pracę.
+ No okej, dobra. A co z tym aspektem pozyskiwania doświadczenia na przykład przez juniorów? Jeżeli idziemy w tym trunk-based development,
+ no to wiadomo, przy Code Review jesteśmy w stanie się uczyć. Czy tu nam zostaje tylko ten per programming, czy...
+ Nie, no co ty, najlepszym doświadczeniem i uczeniem się juniorów jest moment, kiedy wrzucasz kod na produkcję i nie działa.
+ To jest wtedy nabieranie doświadczenia przez cały zespół, tak że...
+ To jest bardzo, bardzo dobra edukacja. Radzenia sobie w stresie, radzenia sobie w sytuacjach pożarowych.
+ Natomiast no, nie żartujmy. Myślę, że doświadczenie... Myślę, że w przypadku juniorów jest trochę bardziej skomplikowana kwestia tego trunk-based development.
+ Bo rzeczywiście, tak jak mówiłem wcześniej, to jest raczej proces stworzony pod zespoły, które już mają jakieś doświadczenie,
+ które już rozumieją jak coś ma działać. Natomiast mogę Ci podać ciekawy przykład.
+ Mam dwa projekty, których eksperymentalnie wrzuciłem trunk-based development. I zespół, który tam mam, to jest dwóch juniorów, jeden mid i jeden seniorów.
+ Totalny mix, nie? Nie ma... To nie jest taki idealny przykład same seniory, nie? Każdy na innym poziomie.
+ I na dwa sposoby tak naprawdę tam funkcjonujemy. Jeden sposób to jest taki, że rzeczywiście robimy sobie CR-ki, robimy normalne feature-branche.
+ Drugi to, że jeżeli naprawdę ktoś nie jest pewien, to się zdzwaniają za sobą. I okazuje się, że ten zespół jest o wiele bardziej zgrany i otwarty na dyskusje niż wszystkie inne zespoły.
+ Inne zespoły zazwyczaj będą czekać do momentu code review, żeby coś pokazać. A tu bardzo często widać ten aspekt taki socjalny i robienia właśnie tego preprogramingu.
+ W sensie sami zauważyli, że to jest najlepszy sposób, żeby efektywnie zakodzić jakiś feature. Nikt im tego nie powiedział.
+ Po prostu zobaczyli, że skoro tak proces działa, no to kurczę chyba lepiej, żebyśmy się zdzwonili, nie? I pogadajmy, zobaczmy co sądzisz. Ok, zrobię to tak i tak.
+ Czyli tutaj ten aspekt brania odpowiedzialności i nie zrzucania tej odpowiedzialności na kogoś też przez te code review powoduje to, że ludzie sami chętnie proszą o pomoc, o rozwiązanie danego problemu.
+ Tak, bo wszyscy wiedzą, że jeżeli to wrzucą code, który nie działa na maina, to nie tylko zrobią problem sobie, ale całemu zespołowi. I to jest ta różnica. Dla odmiany wielokrotnie miałem taką sytuację w przypadku czy to GitHub flow, czy GitLab flow, czy generalnie tych standardowych podejść,
+ gdzie mamy ten jeden długo żyjący na przykład branż, która nazywa się develop staging czy coś w tym stylu, że okazuje się, że ten branż jest niestabilny. I jak zapytam zespół, dlaczego jest niestabilny, no bo tam wrzuciliśmy taką rzecz, ale to spoko, to naprawimy tam w następnej PRC. Następna PRK będzie za dwa dni na przykład.
+ Przez dwa dni ten branż jest niestabilny. Gdybym ja chciał, nie wiem, zdeployować staging przez ten czas, to okazuje się, że nie ma sensu. To jest niemożliwe, tak.
+ I to jest ta różnica, nie, że to jest ten mindset, który powoduje, że zawsze będziesz chciał mieć stabilny branż, który o dowolnej godzinie ktokolwiek wchodzi sobie na Bitbucket, GitHub Actions, CircleCI i po prostu wybiera deploy na proda, wchodzi.
+ Ok, no brzmi to całkiem spoko, ale czy to jest dobre rozwiązanie zawsze?
+ Nie, to nie jest rozwiązanie zawsze. To nie jest najlepsze rozwiązanie, tak jak mówię. Jeżeli będziemy potrzebowali naprawdę ustabilizowany proces lub na przykład będziemy mieli wymóg, że podczas review to klient decyduje, które feature ostatecznie wchodzą na proda.
+ A wiele z tych feature'ów może być na przykład w ogóle wyrzucone ostatecznie z developmentu, to prawdopodobnie wtedy lepiej iść jednak tym standardowym GitFlow, bo ono po to było stworzone, żeby mieć taki cherry picking.
+ Ok, a takie rzeczy jak na przykład open source?
+ I to jest ciekawe, bo właśnie większość projektów open source'owych o dziwo jest robione jako trunk.
+ Kurczę, to mnie zaskoczyło, byłem pewny, że tu będzie GitFlow, żeby osoby spoza w ogóle projektu, nieznające do końca tego wszystkiego.
+ To, co robią wtedy, to jest właśnie trunk-based z feature'ami, że normalnie są perki, osoby spoza nie mogą pushować, bo nie mają dostępu, natomiast sprawdzone osoby, już takie, które rozumieją Flow, jak najbardziej mają tą możliwość i korzystają z tego.
+ Natomiast pamiętaj, większość projektów open source jest wersjonowana i to powoduje, że pomimo, że wrzucamy coś do maina, to to nie wpływa na ludzi, którzy nie chcą próbować tej tak zwanej wersji alpha, beta, release, candidate.
+ I dlatego to fajnie się sprawdza, to po prostu jest wydajniejsze, ewentualnie część z tych projektów będzie korzystać z GitHub Flow, która jest tą uproszczoną wersją GitHub.
+ Natomiast samego GitFlow, szczerze nie spotkałem się z nim tak na GitHubie. Przez chwilę myślałem, że Angular był tak wydawany, natomiast okazuje się, że nie.
+ Angular ma właśnie bardziej wersję GitHub Flow, bo w którymś momencie po prostu sobie tworzy wersję z aktualnego mastera, aktualnego maina.
+ No dobra. A co w przypadku, jak już jesteśmy dojrzałą aplikacją, tak bym to nazwał, która jest na produkcji, która ma masę klientów, każda sekunda to są dodatkowe dolary,
+ czy tutaj trunk-based development, który jednak nie do końca jest taki w 100% bezpieczny, jeśli chodzi o wydawanie wersji na produkcję.
+ Co w takim przypadku?
+ Wydaje mi się, że tu raczej wchodzimy w aspekt, że każde Flow będzie w pewnym stopniu niebezpieczne, bo wyobraź sobie, że masz GitHub Flow, masz środowisko,
+ albo prawdopodobnie w tej sytuacji pewnie, jak jesteś taką rozbudowaną organizacją, to masz GitLab Flow, czyli masz preproda i tak dalej.
+ Dokładnie.
+ Okazuje się, że każde to środowisko ma trochę inną konfigurację prawdopodobnie, więc nigdy nie masz pewności, że coś, co zadziała na preprodzie, na 100% zadziała na produkcji.
+ Masz podejrzenie, że tak zadziała, bo patrząc na zestaw danych, jest on podobny, więc zakładam, że jest ok.
+ Natomiast wydaje mi się, że tutaj raczej rozwiązaniem są różne techniki deploymentu. Blue-Green Deployment, Canary Releases, przekierowywanie na przykład tylko częściowo ruchu,
+ blokowanie wejścia na nową wersję tylko dla danego IP-ka, że wiesz, zrobimy release, w pierwszej kolejności jest to dostępne na jednej instancji,
+ na którą ma dostęp na przykład tylko tester i on przeklikuje manualnie całą aplikację i sprawdza, czy to działa dalej.
+ - Ok, ale widzisz, tutaj już wchodzi jakieś trochę większe skomplikowanie tego wszystkiego?
+ - To jest skomplikowanie, które jest na każdej aplikacji w którymś momencie i to naprawdę nie jest zależne od tego, od Gitflow.
+ To jest zależne już od procesu deploymentu, w jaki chcemy, żeby on wyglądał. I wszystkie większe firmy, to jest ciekawe pytanie,
+ bo są firmy, które mają na tyle dobrze rozbudowany proces CD, co prawda nie jestem w stanie tego zweryfikować,
+ no ale swego czasu było sławne o tym, że Amazon robi setki deployów dziennie, że Facebook robi setki deployów dziennie.
+ I jestem w stanie w to uwierzyć, że jeżeli mają tak rozbudowany, tak dobrze stworzony proces CD, automatyzację,
+ że wcale nie potrzebują tego klikać, bo kluczem do nie przejmowania się potencjalnymi błędami na produkcji
+ jest możliwość szybkiego powrotu do poprzedniej wersji. I włapanie tego jeszcze zanim, to zostanie rozdystrybuowane na wszystkich klientów.
+ - OK, dobra, ma sens. - Wiem, że ma sens.
+ - Dobra, znaczy ja ci powiem tak, ja byłem sceptyczny, dość sceptyczny nastawiony do tego trunk based development,
+ ale mnie przekonuje właśnie te aspekty tej kultury DevOps, tego zaangażowania zespołu, tej pełnej odpowiedzialności,
+ i to do mnie przemawia. - To jest coś, co na pierwszy rzut oka, jak o tym słyszysz, w sensie o tym, jak to funkcjonuje,
+ to masz tylko po prostu jedną myśl, że to jest YOLO, nie? - Ale dokładnie, dokładnie, powiem ci, dzisiaj rano rozmawiałem z naszym CTO,
+ który mi powiedziałem, o czym będziemy nagrywać, mówię, nie ma sensu.
+ - Tak, ale dokładnie większość osób prawdopodobnie powie, że to nie ma sensu, a okazuje się, że większość z nas w takim trybie pracuje.
+ Naprawdę, że jak robisz sam aplikację, to prawdopodobnie nie robisz sobie... - No dokładnie.
+ - Pull requestów, nawet jak pracujemy we dwójkę, to podejrzewam, że też nie będziemy robić aż tak dużo PR,
+ po prostu będziemy wrzucać i mówić tej drugiej osobie, co wrzuciliśmy, pokazywać ewentualny kod,
+ i po prostu będziemy chcieli pracować jak najbardziej wydajnie, pod warunkiem, że jesteśmy na tym samym poziomie, nie?
+ Jeżeli nie jesteśmy na tym samym poziomie, to naturalnym będzie, że ta druga część, ta druga osoba, ten drugi dev,
+ będzie prawdopodobnie do nas przychodzić z pytaniem, czy to jest ok.
+ - Tak. - I my tylko patrzymy i mówimy, tak, to jest ok, fajnie, albo nie, zrobiłbym to w taki, a nie inny sposób.
+ I to naprawdę potrafi fajnie funkcjonować, natomiast taki jeden tip, nie?
+ To nie jest rozwiązanie, które moim zdaniem powinniście stosować na zespoły, które, nie wiem, są dziesięcioosobowe, dziesięciu devów, nie?
+ To jest raczej fajne w tak cztery, pięć osób, coś w tym stylu, nie? Żeby ten team deweloperski nie był jakiś taki bardzo, bardzo, bardzo ogromny.
+ - Ok, czyli tak jak możemy na to popatrzeć, jeżeli mamy duży projekt, dużo, dużo deweloperów,
+ jeszcze czasami mamy tych deweloperów, że tak powiem, mieszanych, część jest z jednej firmy, część z drugiej firmy,
+ to warto jednak ten chociażby GitHub Flow zachować?
+ - Tak, tak, prawdopodobnie, im bardziej będziemy szli w kierunku takiego bardzo mocnego enterprise,
+ tym bardziej będziemy szli w kierunku Git Flow, nie? Natomiast podejrzewam, że taka hierarchia, którą ja pewnie bym zastosował,
+ to jest, że domyślny jest właśnie trunk-based, następnie patrzymy w zależności od skali zespołu i doświadczenia tego zespołu,
+ idziemy albo w GitHub Flow, albo w GitLab Flow, w zależności od tego, jakie mamy potrzeby, co do środowisk,
+ a dopiero na Science Coins używamy Git Flow. - Ok.
+ - Totalnie odwracamy tak naprawdę to, co jest takie... - Ja mimo wszystko dalej bym się zastanowił nad tym,
+ czy to też nie powinno być w jakiś sposób skorelowanie z dojrzałością tej aplikacji, że to MVP, potrzebujemy szybko działać itd.
+ Jeśli lecimy tym trunkiem, później zaczynamy rosnąć, potrzebujemy właśnie tą stabilizację na tej produkcji.
+ Tutaj nie do końca jeszcze jestem przekonany do tego trunk-based, tu już bym raczej chciał mieć trochę więcej tego poczucia bezpieczeństwa.
+ - Patrz, przez ten cały czas, aż doszedłeś do tego momentu, kiedy jest stabilnie, miałeś ten trunk-based.
+ To znaczy, że wyrobiłeś sobie procesy, które powodują, że to jest stabilne, bo w którymś momencie już to było na produkcji i zaczęłeś te nowe rzeczy dodawać.
+ To znaczy, że na pewno nie psułeś tę produkcję, bo by Ci spadła ilość użytkowników. To znaczy, że masz proces, który pozwala Ci to efektywnie dodawać.
+ - Ok, ok. Prawie mnie przekonasz. Musiałbym to bardzo mocno rozważyć. Mówię, przy aplikacji, która jest, działa, zarabia pieniądze w każdej minucie...
+ Znaczy, wprowadzając coś takiego teraz, już do istniejącej aplikacji, w życiu bym tego nie zrobił.
+ - To nie, to jest bardzo ryzykowne w kontekście, kiedy masz zespół, który w danym procesie już wcześniej pracował.
+ Na przykład, nie wiem, przez lata robiliśmy GitFlow w projekcie albo GitHub Flow i nagle mówimy, dobra, przechodzimy na coś innego.
+ - To by było dla mnie bardzo ryzykowne. - To jest ryzykowne, bo to jest zmiana mindsetu, zmiana podejścia, zmiana kultury, wymaga nowych narzędzi itd.
+ Prawdopodobnie tego bym nie zrobił. Natomiast jak startuje nowy projekt, to wiem po prostu, że w trakcie tego nauczymy się rozwiązywać wszystkie problemy z tym związane.
+ Tak jak nauczyliśmy się rozwiązywać problemy związane z GitFlow, z jakąś tam efektywnością itd.
+ - No i tutaj też tak naprawdę powiedzmy sobie szczerze, że gdyby nam się to nie sprawdzało, to przejście na ten GitHub Flow, GitFlow.
+ - Tak, jest o wiele łatwiej prawdopodobnie przejść z TrunkBase na cokolwiek innego niż z czegokolwiek innego na TrunkBase, bo to wymaga troszkę zmiany mindsetu.
+ - No, także ok, dobra. - Tak jak mówię, ja w swoich projektach, które zaczynałem niedawno, zrobiłem TrunkBase i jestem mega zadowolony.
+ Różnica wydajności w stosunku do… bo mam na przykład bezpośrednie porównanie. Mam projekt, gdzie mam GitHub Flow i mam projekt, gdzie mam TrunkBase.
+ Taka wydajność, elastyczność i szybkość dowożenia rzeczy, pomimo, że oba projekty są mniej więcej na tym samym poziomie, oba są na produkcji, oba mają ten sam poziom skomplikowania, są nawet w tych samych technologiach, żeby nie było.
+ Zeliminowałem wszystkie możliwe różnice pomiędzy nimi. Okazuje się, że nawet jeżeli mam tak samo… i żeby było śmieszne, jeszcze w ogóle ten sam team nad tym pracuje i po jednej i po drugiej stronie.
+ I pracują wydajniej w przypadku tego drugiego. - Tak, znaczy tu się zgadzam 100%, że to na pewno będzie… jeśli zaczynasz projekt, to też bym wybrał ten TrunkBase.
+ No chyba, żeby były tam jakieś aspekty, które by powiedziały… jednak nie, że na przykład, nie wiem, jest… deweloperzy doskakują tam na miesiąc, dwa i znikają, nie?
+ - Dokładnie. - To wtedy bym nie zaryzykował, ale w przypadku takim, że buduję projekt od zera, mam pełną, wiesz, świadomość zespołu i tak dalej, to można robić bez żadnego ryzyka tak naprawdę.
+ - Dokładnie. I dlatego jedyne, co wam mogę wszystkim tu polecić, to naprawdę spróbujcie w jakimś swoim projekcie wykorzystać właśnie to podejście.
+ Zobaczcie sobie, jak dobrze to potrafi funkcjonować, jak bardzo w ogóle zmienia to nastawienie zespołu do odpowiedzialności, bo nagle okazuje się, że main będzie działać zawsze.
+ Nieważne, co się dzieje, zespół jest świadom tego, że w dowolnej chwili może być relis. Po raz pierwszy w pełni świadomie robiłem relisy w niedzielę, tak po prostu patrz… stwierdziłem, że dawno nie było relisu, odpaliłem sobie tam deploy na produkcji, wszystko działa stabilnie.
+ Bo zespół cały czas ma świadomość, że w dowolnym momencie to się może wydarzyć. Bardzo fajna rzecz. No i tak jak mówię, warto spróbować.
+ No ja jestem jak najbardziej za.
+ Ja też.
+ Polecamy.
+ Polecamy, dokładnie. Polecamy Trangways jako nowe podejście. Na tym moglibyśmy zakończyć nasz odcinek, natomiast ja wiem, że ciągle jest coś przed nami.
+ Adamie, no jak moglibyśmy o tym zapomnieć, mam dla ciebie dzisiaj zagadkę. Czy wiesz, jaka jest ulubiona przeglądarka świni?
+ Pewnie nie safari.
+ Chrom Chrom.
+ I standardowo tym suchym elementem chcielibyśmy zakończyć dzisiejszy odcinek.
+ Po raz kolejny zapraszamy was do subowania.
+ Komentarzy.
+ Lajka.
+ A i jeszcze jedno, dajcie nam feedback, gdybyście chcieli z nami się skontaktować, to mamy maila podcast@tsh.io, także piszcie.
+ Tak, dokładnie, będziemy na bieżąco odpowiadać. Fajnie by było dostać propozycje nowych tematów, tak żebyśmy wiedzieli, co was w szczególności interesuje.
+ Dzięki wielkie i do usłyszenia.
+ Cześć.
+ [MUZYKA]

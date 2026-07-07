@@ -1,0 +1,431 @@
+ Witam Cię w podcastie "Tabby vs. Spacie",
+ miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszysz dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki!
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, Head of Frontend w The Software House.
+ Andrzej, ostatnio dużo się działo na frontendzie,
+ bo wyszło bardzo dużo raportów, state of frontend, state of CSS.
+ Google zrobiło własny raport na temat state of angular.
+ - Tak jest. - Może być bardzo ciekawe.
+ No tak to się chyba utarło, że wiosna przynosi nam wysyp raportów
+ z tego co się dzieje na froncie.
+ No dokładnie, nie? I wydaje mi się, że to jest dobry moment,
+ żeby właśnie pogadać o sytuacji na frontendzie.
+ Jak to w ogóle teraz wygląda? Ale może nawet cofnąć się trochę do przeszłości.
+ Jak to wyglądało w naszych czasach, czasach dinozaurów?
+ Tak jest. Pierwsze strony, wiesz, z iframe'ami.
+ Możemy sobie tak poszaleć jak najbardziej.
+ No dokładnie, bo ja i ty, my jeszcze pamiętamy tak naprawdę czasy,
+ kiedy cały frontend to był na serverze, po prostu na back-endzie.
+ - Tak. - I tak naprawdę co?
+ Ja ci powiem, sprawdziłem, sięgnąłem w najdalsze części mojej pamięci
+ i zastanowiłem się, kiedy robiłem pierwszą stronę internetową
+ i robiłem to, jak miałem jakieś 16-17 lat.
+ To był czas kafejek internetowych, zrobiłem stronę dla kafejki internetowej
+ w zamian za co mogłem tam za darmo korzystać z internetu
+ i zarobiłem siedemdziesiąt złotych.
+ Wow.
+ - Czaisz? - No.
+ - To był hit. - Bogactwo.
+ Ja już sobie życie na nowo układałem.
+ Było na Coca-Cola i gumy kulki.
+ Nie, chłopie, w tamtych czasach. Ok, ja 17 lat temu to miałem bardzo dawno temu.
+ Więc można było do to kupić dużo rzeczy.
+ No ok, ale właśnie pamiętamy ten czas, kiedy tak na pewno strąki to był
+ 100% statyczne HTML i nic więcej.
+ Tak, dokładnie. Potem, potem, wiesz, wraz z pojawieniem się JavaScriptu,
+ który był na początku przewidziany do dodania dynamiki do strony.
+ Pamiętam, że bardzo często JavaScript to były np. jakieś liczniki, jakieś kalkulatorki.
+ Tak, drop-downy. Wiesz, to nie było opcji, żeby zrobić rozwijane menu z samym CSS-em,
+ bo CSS jeszcze nie był na tyle dojrzały, więc pojawił się JavaScript
+ i pierwsze drop-downy z JavaScriptem.
+ To było, to było, wiesz, to było coś wow.
+ No i ja pamiętam w ogóle, mówię, pierwszy kontakt z JavaScriptem,
+ to w ogóle był jakiś kurs w jakiejś gazetce komputerowej
+ i to nie takiej gazetce, wiecie, jakiejś profesjonalnej, PC Format dawnej czy coś, nie?
+ Tylko, tylko coś z grami i po prostu tam często takie kursy webmasterskie dawali.
+ I właśnie wtedy pojawił się JavaScript i wtedy pojawił się taki HTML w moim życiu.
+ No i co? I w którymś momencie ten zaczął się tak powoli taki trend,
+ że coraz więcej rzeczy fajnych wrzucaliśmy na front-end przez fajne,
+ mam na myśli jakieś animacje, wizualizacje i to jest chyba czas, kiedy co pojawiło się.
+ No tutaj chyba mówisz o jQuery.
+ Najsłynniejsza biblioteka front-endowa.
+ JQuery, no ale przy jQuery też już mieliśmy trochę zabawy z Ajaxem, nie?
+ Tak, to jest i to jest właśnie...
+ I nie mylić z tym płynem, którym programiści myją podłogę.
+ Tak, dokładnie.
+ Chyba to też jest do szyb. Ajax chyba też jest do szyb.
+ Może tak być.
+ Więc jeżeli ktoś mieje okna, to jak najbardziej...
+ I to był suchar, który miał być na końcu, więc...
+ Ale tak, tak naprawdę jQuery bardzo mocno rozpropagowało się w momencie, kiedy zaczął się Ajax.
+ Ja pamiętam, że robiłem z tego nawet pracę dyplomową na studiach,
+ bo to był czas, kiedy zaczęło się w ogóle całe to tak zwane Web 2.0.
+ Teraz niedawno zaczyna się 3.0, nie?
+ Ale technicznie dalej żyjemy tak naprawdę jeszcze w czasach takich typowo Web 2.0.
+ I w ogóle ciekawą rzecz zobaczyłem, bo specjalnie przed tym podcastem sprawdziłem.
+ Wiesz, że jQuery jest dalej rozwijane?
+ Tak, tak.
+ Powiem ci, nawet ostatnio miałem jakiś projekt do analizy, który dalej był oparty o jQuery.
+ Miał tam zrobiony swój customowy framework, gdzie jQuery, wiesz, pobierało rzeczy...
+ Inaczej, PHP strzelał do jQuery i tak dalej.
+ No, magia, żeby to tylko działało, nie?
+ W ogóle to jest mega fajna rzecz, bo nawet jeżeli jQuery nie jest używany w projekcie,
+ to dużo sposobu dostępu do selektorów to tak naprawdę jest 1 do 1 kopia tego,
+ co było wprowadzone w jQuery, bo wszyscy po prostu je znają.
+ Tak, tak. No to jest najlepsze rozwiązanie, nie?
+ Ale ja bym tutaj jeszcze właśnie chciał poruszyć taką rzecz, bo w pewnym momencie...
+ OK, mieliśmy strony internetowe i one służyły głównie reklamie, informacjom i tak dalej,
+ a jednak aplikacje to były programy, które się instalowało na komputerze, nie?
+ No tak.
+ No i potem to był taki największy przełom, jak już się pojawił Backbone, Ember, Angular.
+ AngularJS, tak, żeby być zgodnym.
+ Tak, AngularJS. Dokładnie, AngularJS.
+ No ja postawiłem na Angulara. Ty wiesz, dlaczego ja postawiłem na Angulara,
+ który miał zapewnić nam wielkie wsparcie SEO i tak dalej,
+ ale o tym sobie jeszcze za chwilę pewnie porozmawiamy.
+ No i te pierwsze SPA to bardzo, bardzo namieszały w świecie nie tyle samego frontendu,
+ ale ogólnie chyba podejścia do tworzenia rozwiązań biznesowych.
+ Tak, bo to było pierwsze takie wyciągnięcie całego frontendu do czegoś osobnego, niezależnego, nie?
+ Bo jak ja zaczynałem tak naprawdę swoją przygodę,
+ to większość frontendu, który kojarzyłem, to był dalej renderowany po stronie serwera,
+ czyli jakieś twigi, sorry, twigi to była coś nowoczesnego.
+ Pamiętam szablony Smarty.
+ Smarty, tak, też to pamiętam.
+ I ewentualnie nawet jeżeli to była jakaś aplikacja, czy to jawowa, czy nawet dotnet,
+ to też mieli, te rozwiązania, te technologie też miały swoje własne systemy szablonów.
+ I całość tak naprawdę była renderowana tam, a nie po stronie klienta.
+ I to był ogromny szok, bo to też zmusiło nas do odejścia od pewnego architektonicznego podejścia,
+ że nagle osobno mamy aplikację SPA, tak to się nazywało,
+ i osobno mamy jakieś API, które się komunikują jakoś ze sobą, nie, wzajemnie,
+ przez, no, obecnie dość mocno rozpropagowanego Resta,
+ ewentualnie niektórzy tam jakieś WebSockety już zaczynali i tak dalej, i tak dalej, nie.
+ Ale ta decentralizacja stała się takim, no, powiedziałbym faktem.
+ I wydaje mi się, że wtedy też, to był też moment, kiedy,
+ bo razem z tym pojawieniem się większej ilości frontendu, nazwijmy to,
+ tej części klienckiej, bardzo dobrze zaczęły rozwijać się przeglądarki, nie,
+ bo w tych czasach, kiedy my zaczynaliśmy, to Internet Explorer to była podstawa, nie.
+ - Tak, jeszcze wcześniej był Necki, przypomnę.
+ - Tak, ale ja pamiętam, że Internet Explorer to była podstawa.
+ Potem zaczął mocniej cisnąć Firefox. - Dokładnie.
+ - A tak naprawdę prawdziwe boom zaczęło się z Google Chrome, nie,
+ bo wtedy to była pierwsza przeglądarka, która miała naprawdę szybki JSON i to taki...
+ - Dokładnie, bo to jest, wiesz, no, to bardzo mocno rosło, tak,
+ ludzie chcieli coraz więcej swoich biznesowych aplikacji przenosić na idealne środowisko,
+ czyli niezależnie od komputera, jakiego używasz, masz przeglądarkę,
+ która jest wspólna w każdym środowisku i możesz tam sobie, tam sobie działać.
+ To musiało się zadziać tak, żeby przeglądarka była jak najlepsza,
+ żeśmy mogli po prostu przenosić tam więcej rzeczy, nie.
+ - No i dokładnie tak było, nie, i to jest ciekawe, bo wydaje mi się,
+ że trochę ten trend się zmienił, w sensie nie do końca to poszło w tym kierunku,
+ w który wszyscy zakładają. Wszyscy zakładali, że te aplikacje front-endowe
+ będą typowo standalone, że w ogóle back-end nie będzie potrzebny.
+ To się da zrobić. - Da się.
+ - Ale to nie jest aż tak popularne, jak było w tamtych czasach promowane,
+ że za jakiś czas to w ogóle po co nam back-end, nie?
+ - Tak, tak, dokładnie. W ogóle, no, wszystko będzie w przeglądarki.
+ No, no, no, trochę to tak nie wygląda, ale dobra, ale patrząc tak,
+ co tam się jeszcze działo na tym froncie, to dzięki temu, to co się rozpoczęło,
+ jak widzisz, co chwilę mamy nowych graczy, nie?
+ Wiadomo, po Angularze, JS, pierwszym dużym graczem był React,
+ takim, który no namieszał i trzyma pozycję lidera do dziś.
+ Jak przeglądałem na przykład właśnie state of front-end za ten rok
+ i za, przed dwa lata temu, to React ciągle królem jest, ciągle jest na pierwszym miejscu.
+ - React królem jest i prawdopodobnie React królem pozostanie,
+ bo to w ogóle jest fajna rzecz, jeżeli kiedyś będziecie mieli czas,
+ to cofnijcie się do pull-requestów bardzo starych wersji Reacta.
+ Jest tam piękny hate na JSX-a, tego, który teraz wszyscy kochają.
+ - Tak jest, no.
+ - I generalnie albo bardzo duży hate na mieszanie właśnie kodu pseudo HTML-a z JS-em,
+ które jest tak naprawdę głównym powodem, dla którego React teraz króluje,
+ że właśnie nie dodaje, bo to była duża wada wszystkich systemów szablonów.
+ Po prostu trzeba się było ich nauczyć i jeżeli się przechodziło na inny,
+ to on działał kompletnie inaczej, nie?
+ - Tak, tak.
+ - React to jest JS, nie? Jeżeli znasz JS-a, to znasz Reacta.
+ - No dokładnie, ale zobacz, to idzie dalej w tym kierunku, tak?
+ Mamy CSS i JS, tak? Wszystko łączymy w tym JS-ie tak naprawdę,
+ czyli widać, że ludzie tego chcą i faktycznie jak już się tego nauczą,
+ to jest to o wiele przyjemniejsze i fajniejsze do...
+ - Moim zdaniem to bardzo widać po trendach frameworkowych, nie?
+ Bo równie... ja zawsze na Vue patrzę jak taka uproszczona wersja Angulara, nie?
+ - Ale ja trochę inaczej, dla mnie Vue jest trochę mixem Reacta i Angulara.
+ - Tak, ale dla mnie mimo wszystko to ja patrzę, że to jest uproszczona wersja Angulara.
+ - Tak.
+ - W porównaniu... porównuję nie do Angulara JS, bo to naprawdę Vue jest bliższe,
+ moim zdaniem, trochę Angularowi JS w pewnych aspektach niż Angularowi obecnemu,
+ który mocno używa Rx-y i tak dalej, nie?
+ - Tak.
+ - I wydaje mi się, że to jest powód, dla którego, nie wiem czy zauważyli,
+ właśnie w tych wszystkich raportach, widać, że Angular dużo stracił,
+ spadł z drugiego miejsca, nie jest drugi, już jest chyba czwarty,
+ nawet chyba nie jest trzeci, co jest... i to jest ciekawe, nie?
+ Wiesz, tak jak popatrzysz na to i porozmawiasz z ludźmi nawet,
+ no ten Angular jest po prostu duży, nie? To jest kobyła, czyli korpo, nie korpo, spoko.
+ Oni lubią czasami mieć wszystko gdzieś tam pod kontrolą.
+ No i dużo rzeczy Angular już narzuca, nie?
+ To jest framework z prawdziwego zdarzenia, jak dla mnie, który narzuca ci całą architekturę,
+ sposoby rozwiązywania problemów w danej aplikacji, nie?
+ I dla jednych to będzie okej, dla innych trochę mniej, nie?
+ No React czy Vue daje ci ciągle tą swobodę, że możesz sobie tą aplikację stworzyć tak jak chcesz, nie?
+ - React ma jeszcze tą powiedziałbym zaletę, że zbudował sobie swojego rodzaju ekosystem, nie?
+ Jest React, jasne, ale obok masz Nexta, nie? Który...
+ - Dla mnie jest super. Ja w ogóle, dla mnie Next jest po prostu takim odkryciem,
+ w sensie jest... dla mnie to jest numer jeden.
+ I powoli ja już w ogóle wymazuję ze swojej głowy, że on się opiera na Reactie, nie?
+ - Ale właśnie, jest Next, który opiera się na Reactie. Są rozwiązania typu...
+ Nawet chyba Remix jest podobny do... w jakichś stopniach do Reacta,
+ ale jest też na przykład Blitz, który używa bezpośrednio Reacta
+ i generalnie widać, że takie community open source, takich różnych narzędzi,
+ chętniej adoptuje Reacta do swoich takich rozwiązań,
+ żeby budować takie, nazwijmy to, całościowe systemy, jakieś full stackowe rozwiązania,
+ niż właśnie inne frameworki, nie? I to buduje tak naprawdę jeszcze większym...
+ - React nie jest frameworkiem. React jest w dalszym ciągu nazywany biblioteką.
+ - No racja. - Ja wiem, wiem.
+ - Ja ci rację. React jest biblioteką, nie? To jak najbardziej, nie?
+ - No. - I to jest mega ciekawy trend.
+ Wątpię, żeby React tracił tą palmę pierwszeństwa, natomiast ja jestem ciekaw,
+ czy nie będzie miało miejsca coś innego, nie? Bo właśnie mówiliśmy o tym SEO.
+ - Dokładnie. - Google kiedyś obiecało, że...
+ - No co obiecało? - Że Angular będzie działał w SEO,
+ będzie po prostu roboty Google'a go będą odczytywać idealnie,
+ nie będzie żadnego problemu. - Tak. Pamiętam, że czytałem świetne artykuły o tym,
+ że spokojnie, po tym, co zrobiliśmy z Flashem, Flash nie był nasz,
+ więc to nie ma znaczenia. - Dokładnie.
+ - My, Angular będzie działać, będzie tak SEO-friendly, że bardziej się nie da.
+ Tak, tak. No i powiem ci, teraz z perspektywy czasu to był mega strzał dla nich
+ marketingowy, nie? Bo wszyscy, to były początki robienia, robienia APEC, nie?
+ I kto to robił? Ludzie wywodzący się zrobienia, nie wiem, sklepów internetowych, portali,
+ stron zwykłych, nie? Hej, mamy do wyboru Angulara, który załatwia wszystkie nasze
+ problemy, uczymy się tego, nie? Dlatego Angular, moim zdaniem,
+ też królował na początku. Przyciągnął całą rzeszę ludzi, którzy znają temat,
+ którzy potrzebowali sprawdzonego rozwiązania i jeszcze markowanego Googlem,
+ hej, co może być nie tak? - Pomimo, że ostatecznie okazało się,
+ że to jednak tak nie działa. - No, dokładnie.
+ - I tym oto sposobem, trochę wróciliśmy do innego punktu, nie?
+ No i mamy znowu ten sam problem, nie? Czyli robimy aplikację i nagle potrzebujemy
+ SEO, potrzebujemy też wydajności itd. Więc, hmm, wróćmy się do przeszłości.
+ Kiedy SEO działało najlepiej? - No właśnie. I nagle, nagle znowu wszystko
+ renderujemy na serwerze, ale też nie tylko, nie? Bo w sumie wyrosły nam co?
+ Dwa rozwiązania, nie? Jest rozwiązanie z przeszłości, dawajmy statyczny HTML.
+ - Tak jest. - Tak zwane SSG, nie? Static Site Generation.
+ I z drugiej strony mamy rozwiązanie, dobra, ale jeżeli potrzebujecie jakąś logikę,
+ to renderujmy to po prostu na serwerze, ale z pewnym twistem, że od momentu,
+ kiedy to się wyrenderuje, ta pierwsza stronka, to potem wszystkie rzeczy pozostałe
+ są już ładowane inkrementalnie, nie? - Tak, tak.
+ - I tu właśnie wchodzi taki nowoczesny SSR w formie na przykład Nexta, Nuxta
+ w przypadku Vue, nie? Remiksa i tak dalej, nie? Wszystkie te rozwiązania
+ rozwiązują, powiedziałbym, ten sam problem, ale w nowoczesny sposób, nie?
+ - No i ja uważam, że to jest naprawdę przyszłość. I tak jak ty powiedziałaś,
+ że React będzie na pierwszym miejscu, jeżeli rozłączymy tego Reacta z Nextem,
+ ja obstawiam, że to jest około dwóch lat, że oni albo się bardzo, bardzo mocno
+ do siebie zbliżą, albo w pewnym momencie po prostu Next przeskoczy tego Reacta.
+ - Tak. - Albo, albo nagle będzie wielki boom,
+ wielki wow i Remix wystrzeli w górę. - Tak, ale ja się zgadzam, ja się zgadzam,
+ że moim zdaniem ten trend zostanie złamany przez bardziej, moim zdaniem odejdzie moc
+ takich typowych SPA, tylko i wyłącznie SPA. Po prostu obecnie, co było największą wadą
+ Nexta i może co dalej jest tą wadą, nie? Reacta wrzucasz sobie po prostu
+ na jakieś S3 albo cokolwiek i to działa, nie? To jest statyczne kod, wrzucasz śmiga.
+ Nexta już jednak trzeba umieć trochę deployować, nie?
+ - Tak, no chyba że korzystasz z jakichś tam gotowych rozwiązań typu Versel.
+ - No tak, ale właśnie do tego troszkę zmierzają. Kiedyś tych narzędzi nie było,
+ teraz one już są, nie? Generalnie Nexta trzeba było umieć deployować, wymagało to
+ konteneryzacji, bo to jest normalna aplikacja serwerowa, wymagało to już jakiejś wiedzy,
+ jakiegoś doświadczenia i to był problem. Teraz idziemy w kierunku, kiedy coraz
+ więcej osób już potrafi to robić. Ta wiedza staje się takim troszkę standardem.
+ Swoją drogą, jeżeli ktoś z naszych słuchaczy robi front-end i zastanawia się,
+ jaka jest następna rzecz, którą warto się nauczyć, to jak deployować skonteneryzowanego
+ Nexta na chmury, to będzie bardzo przydatna kompetencja i umiejętność.
+ Zapewniam Was, że już za rok to będzie standard, nie?
+ - No, tu się zgodzę. Wiesz co, ja jeszcze tak spojrzałem sobie szybko, rzuciłem
+ okiem na state of front-end tegoroczne, no i patrząc na frameworki używane w zeszłym
+ roku przez ludzi i to, co ludzie lubieli, no to faktycznie React ma 76% rynku.
+ Na drugim miejscu 43% jest Next.js.
+ - No i to pokazuje, że to będzie rosło. - Tak, tak.
+ - To Next generalnie... Dzisiaj nawet na tym się zastanawiałem, nie?
+ Czy gdybym teraz miał budować jakąś appkę, chociażby nawet jakiś panel, nawet coś,
+ co nie jest z myślą OSEO robione tak szczerze, to czy bym szedł w typowy SPA Reactowy,
+ czy jednak bym poszedł w Nexta? I szczerze, wcale nie jestem przekonany, że poszedł bym
+ w SPA-kę, bo obecny narzut Nexta wcale nie jest już taki duży, nie? Ten próg wejścia,
+ jeżeli oczywiście masz zespół, który kojarzy jak deployować Nexta, albo kojarzyła się
+ usługi typu Versel, może jakiś Amplify, może jakieś rozwiązania serverlessowe,
+ ewentualnie na przykład, nie wiem, Upranner, nie? To okazuje się, że to w ogóle nie jest problem,
+ a zyskujesz same benefity. - No tak, ja się tutaj zgadzam. W pewnych, jest jeszcze w pewnych
+ aspektach, gdzieś tam czasami ten Next może być trochę mniej wydajny, ale ogólnie tak,
+ ja też, jakbym teraz robił cokolwiek, to ten Next jest dla mnie super rozwiązanie, naprawdę.
+ No masz mega, mega dużo benefitów, nie? A jeszcze dodatkowo łączenie jego część SSR,
+ część SSG, to jest w ogóle, to jest w ogóle super opcja, nie? - No właśnie, że tak naprawdę
+ te wszystkie tematy się łączą. SSG to też w ogóle jest bardzo ciekawy temat, bo w sumie
+ ominęliśmy go trochę, nie? - Tak, trochę żeśmy popłynęli dalej, no? - Ale jak teraz wziąć pod uwagę
+ najpopularniejsze rozwiązania, jedne z najpopularniejszych rozwiązań, które są na rynku
+ do właśnie robienia SSG, to jest Gatsby, który jest Reactem. - A o to pytasz, dobra, tak,
+ jest też oparty na Reakcie, tak, jak najbardziej. - No właśnie. - No a Gatsby i jego największy
+ konkuren, Next.js. - No dokładnie, nie? I ta dominacja po prostu Reacta w naszym
+ życiu pod różnymi postaciami, bo czasami sobie nawet nie zajmiemy z tego sprawy, nie?
+ Jest po prostu ogromna. - Tak, tak. Ale zobacz, zobacz, jakie to jest fajne, masz Reacta
+ do SPA-ki, masz Nexta do robienia server site renderingu i masz Gatsby'ego do robienia
+ static site generation, tak? Wszystkie rozwiązania, uczysz się jednego framework'a,
+ trochę gdzieś tam zmian, ale jesteś w stanie ogarnąć różne aspekty biznesowe,
+ które potrzebujesz, wiesz, przerzucić do Internetu. - Tak, dokładnie. - Tak, zwykła stronka,
+ nie musisz używać WordPress'u, zrób sobie Gatsby'ego. - Tak, dokładnie, jeżeli potrzebuję
+ zrobić landing, to robię go na Gatsby. - Tak. - Jeżeli potrzebuję zrobić sklep,
+ robię go na Next. - Next. - Next. Jeżeli potrzebuję zrobić coś, nie wiem, prostego,
+ bardzo trywialnego, zrobię sobie po prostu to na React. - Dokładnie. - A jeżeli potrzebuję
+ zrobić taki typowy progressive enhancement, to użyję Reacta po to, bo to jest biblioteka,
+ mogę sobie ją dokleić do istniejącej aplikacji, jakieś komponenty pojedyncze,
+ tak naprawdę, wrzucać też, nie? Więc ta elastyczność i po prostu możliwość
+ wykorzystywania różnych, wykorzystywania tego samego do różnych problemów,
+ to widać, że to jest chyba prawdopodobnie największa kart, najlepsza,
+ najmocniejsza karta przy tarogowej Reacta w tym momencie, nie? - Tak.
+ - Wszechstronność tak naprawdę, nie? - Tak, wszechstronność, bo drugie na liście view,
+ no dobra, Manuxta, jasne, nie wiem, czy jest coś SSG. - Jest, nie pamiętam teraz nazwy,
+ ale jest. - Okej, no to widać, że wiesz, trochę, ja bym na to patrzył,
+ że trochę nam się tutaj powtarza pattern, nie? Że wszyscy prawdopodobnie będą
+ myśleć troszkę w tym samym kierunku, nie? - To już w tym momencie, wiesz,
+ też potem się rozchodzi o community, dostępność bibliotek, żeby to wszystko
+ sobie porozszerzać i tak dalej, nie? No React króluje, nie? Na każdym polu
+ tak naprawdę. - React króluje i React jeszcze ma jedną ciekawą rzecz.
+ Dużo bibliotek, które wspierały Reacta, chociażby na przykład z innego
+ rozwiązania do zarządzania stanem i tak dalej, nie? Mieliśmy Reduxa,
+ mieliśmy przeróżne tak naprawdę sposoby. React się rozwija bardzo mocno
+ zgodnie z community, nie? Jeżeli widzimy, że coś jest niezbędne nam do pracy,
+ to to się pojawia bezpośrednio w frameworku. Teraz wszyscy, co? Wszyscy
+ w fronci na Reactie używają hooki, nie? - Mhm. - Rozmawialiśmy o tym.
+ - Tak, rozmawialiśmy, ooo. - Natomiast zawała pojawia się na tym,
+ że, nie wiem czy wiecie, ale hooki, tak naprawdę były już dostępne...
+ - To się nie liczy, Adam. - Nie, ja to muszę powiedzieć.
+ Hooki były dostępne już chyba 5 lat temu, wydaje mi się.
+ Była taka biblioteka, która nazywa się Recompose. - Nikt tego nie używał
+ oprócz ciebie. - Dokładnie, nikt tego nie używał oprócz mnie i jednej firmy.
+ Revolut, tego co kojarzę, też wykorzystywał tę bibliotekę, ale okazuje się,
+ że ta biblioteka zdobyła sobie jednak rzesze jakichś fanów,
+ bo jak wejdziecie teraz na Github'a, to przeczytacie, że po prostu ta biblioteka
+ nie jest już rozwijana, bo cała została wdrożona jako implementacja hooków.
+ - No, jest tak, dobrze. Zgadzam się, oddaję tutaj honor.
+ Namawiałeś nas do tego, myśmy się sklejtowali. - Trendsetter.
+ - Ololololo, było minęło, Adam. - Dokładnie, było minęło,
+ muszę ci przypominać, to przez najbliższe 10 lat.
+ - No dobra, wracając do tematu. - Ale to pokazuje coś innego,
+ bo to pokazuje, że framework, tak jak mówię, rozwija się z potrzebami
+ użytkowników, że widać po prostu, że są siedzone pewne trendy
+ i są potem wdrażane, żeby był częścią tego framework'a biblioteki,
+ a nie, że musimy korzystać coraz z więcej zewnętrznych narzędzi,
+ tylko po to, żeby tak naprawdę sobie go odpowiednio wzmocnić,
+ odpowiednio ulepszyć. No i to jest ta różnica, która moim zdaniem
+ powoduje, że reakt w różnych postaciach będzie rusł.
+ - No cały czas, no wiesz, zobaczymy, zobaczymy, co będzie potrzebne
+ na rynku za chwilę, nie? Bo jak widzisz, ten rynek cały czas się zmienia,
+ cały czas pojawiają się jakieś nowe, nowe problemy, nowe i zatem
+ też od razu nowe rozwiązania. - W raportach bardzo często pojawia się,
+ że prawdopodobnie będzie mocniejszy wzrost tych rozwiązań mobilnych,
+ tak zwanego PWA. I tu jestem ciekaw, jak to ostatecznie wyjdzie,
+ bo ten temat już tak pojawia się od kilku lat, on próbuje tak powoli atakować,
+ nie? Ale ja uważam, znaczy tak, nie byłem wielkim zwolennikiem PWA,
+ aczkolwiek Apple ostatnio zapowiedziało, że chyba zezwoli na notyfikację z PWA
+ i gdzieś tam poluzują troszkę wymagania, żeby można było to PWA też uruchamiać
+ na iPhone'ach. Nie, bo to jest największa bolączka, nie? PWA na iPhone'ie po prostu nie istnieje.
+ - Tak, tak. - Ja obstawiam, że w końcu znaleźli sposób, jak to monetyzować,
+ bo to jest naprawdę też dobre, bardzo dobre rozwiązanie w niektórych przypadkach,
+ jeżeli nie potrzebujesz notywnych aplikacji, a jednak chcesz, żeby to była aplikacja,
+ żeby miała jakieś tam... - Właśnie ja widzę, że to może iść w kierunku,
+ gdzie jeżeli nie zależy ci aż tak bardzo na superekstranatywnej wydajności
+ i nie chcesz inwestować w dwa osobne teamy często, żeby budować po prostu
+ aplikacje w pełni natywne, to wcześniej czy później pójdziemy w kierunku PWA.
+ Natomiast tak jak mówisz, obecnie jest ten taki problem związany na przykład
+ z powiadomieniami, nie? Że to nie jest tak... Jesteśmy trochę w takim etapie,
+ jak dawniej byliśmy w przypadku przeglądarek, nie? Że jedne rzeczy działają,
+ inne rzeczy nie działają i nie możemy wykorzystywać ostatecznie tych nowych rzeczy,
+ bo co? Bo nie będziemy dawać części użytkownikom funkcjonalności, a części nie.
+ - Dokładnie. Ale wiesz, Adam, wszystko zmierza i tak ku temu, żeby nie tylko to PWA
+ czy aplikacje mobilne, ale też zwykłe aplikacje webowe miały możliwość
+ przypominania właśnie aplikacji mobilnych. To też widać właśnie, to z kolei chyba
+ state of CSS pokazywało.
+ W CSS-ie coś takiego jak page transitions, które będzie ci umożliwiało,
+ chcąc zaimplementować dopiero, będzie ci umożliwiało robienie przejść animacji
+ w CSS-ie takich, żeby one wyglądały jak z natywnej aplikacji mobilnej, nie?
+ To też pokazuje właśnie jaki jest trend, nie? OK.
+ - Wiesz, ja widzę, że generalnie coraz częściej pod ręką mam nie komputer,
+ a telefon, nie? Więc dla mnie na przykład naturalnym jest, żeby aplikacje jednak były
+ też przystosowane, aplikacje strony internetowej, były przystosowane bardzo mocno
+ na moje potrzeby mobilne. I jest pewna firma, aplikacja, która dowozi jedzenie,
+ mają, zapomniałem jak się nazywają, to logo mają podobne do strawy,
+ ale to nie jest ta. Generalnie byłem bardzo zdziwiony o co chodzi, bo dostałem...
+ - Stawa. - Stawa, tak. I dostałem SMS-a, że tu mogę podglądać moje...
+ - Jest coś takiego, no? - Tak. I okazuje się, że oni mają apkę,
+ która jest PWA, dosłownie. Normalnie miałem powiadomienia, wszystko.
+ Oczywiście fajnie działa na Androidzie, bo Android jednak jest przystosowany do PWA.
+ Natomiast byłem mega zdziwiony, że coś takiego jest i coś takiego działa,
+ i firma w to poszła. I dla mnie to jest taki sygnał, że firmy coraz mocniej mogą
+ inwestować, na przykład właśnie tego typu firmy mogą inwestować w takiego,
+ a nie innego rodzaju aplikacje, bo mimo wszystko na przykład te aplikacje
+ trakujące, one raczej nie potrzebują aż takiej wydajności, nie?
+ Bo to się aż tak mocno, to są raczej statyczne menusy i inne takie, nie?
+ - No, dokładnie. Tam nie ma wielkich potrzeb w tym momencie, nie? A fajnie,
+ jak masz dostęp właśnie do powiadomień, wiesz, potem wszystko i tak się zawsze
+ rozchodzi o kasę, nie? Łatwiej, wiesz, powiadomienie wysyłasz za jakieś tam grosze
+ albo za darmo, a SMS jednak kosztuje, nie? No, także to jest fajne.
+ No i możesz gdzieś tam trakować też tego swojego użytkownika, nie?
+ - To ja mam taką prepozycję, nie? Na samo zakończenie, nie?
+ Bo już powoli musimy domykać.
+ Będziemy mieli przypomnienie na przyszły rok.
+ Zróbmy sobie taki ranking. - OK.
+ - Jak twoim zdaniem uważasz, że będzie wyglądało top 5 frameworków
+ w maju 16 maja, bo to wtedy nagrywamy, 2023.
+ - Top 5. - Top 5.
+ - Kurczę. Nie, dobra, mimo wszystko React może się utrzymać na pozycji lidera.
+ Drugie miejsce obstawiam Nexta.
+ Trzecie miejsce Vue.
+ Czwarte miejsce. I tutaj powiem ci, że mam zagwozdkę,
+ czy Remix już się zdąży przebić na czwarte miejsce, czy jeszcze nie.
+ Ale obstawię ryzykownie, że Remix będzie czwarty
+ i tutaj znowu piąte miejsce, to jest Angular albo Svelte.
+ - Widzę, że będziemy mieli bardzo podobne rozkminy.
+ Znaczy, ja jestem pewien, że na pewno React będzie pierwszy.
+ - Tak. - Bo podejrzewam, że...
+ - Nie no, ten gap między... - Tak. Znaczy podejrzewam, że gap będzie inny,
+ natomiast podejrzewam, że po prostu ten React się długo będzie utrzymywać,
+ bo jednak ludzie głosujący na Reacta głosują też na Nexta.
+ Tam zazwyczaj jest MultiChoice, nie?
+ Więc będzie React, będzie Next.
+ Na trzecim miejscu ja dalej jestem pewien, że raczej będzie Vue, nie?
+ Że to tutaj raczej się nie zmieni.
+ Też obstawiam, że Remix wskoczy na czwarte miejsce.
+ Moim zdaniem to będzie ciekawy wyścig, który tutaj będzie.
+ Ta różnica pomiędzy czwartym a piątym miejscem wcale może nie być taka duża.
+ - Tak. - Moim zdaniem to będzie kilka procent, nie?
+ I tam właśnie będzie w tej trójce takiej, która będzie o to walczyć,
+ to będzie Remix, będzie Angular i będzie Svelte.
+ Z tą różnicą, że Angular tutaj najwięcej straci.
+ Tak, Angular najwięcej straci na pewno.
+ A tu ci jeszcze podpowiem, że z ludzi, którzy głosowali, czego by się chcieli nauczyć,
+ to tak, na pierwszym miejscu prawie 50% ma Svelte,
+ drugie miejsce 36% to jest Remix, a trzecie miejsce to jest Next.
+ Później na czwartym jest Vue, później jest React, Nukst.
+ Ja tu nie widzę Angulara, on jest gdzieś daleko, daleko.
+ 8% osób chciałoby się nauczyć Angulara.
+ To jest mega ciekawe, tak na zakończenie.
+ Ja jestem mega zaskoczony, bo do niedawna wszystkie bootcampy były na Angularze.
+ - Tak. - Jestem ciekaw, czy będzie zmiana trendu,
+ że wszystkie bootcampy będą teraz na Reactie.
+ O, to jest ciekawe, no.
+ To jest ciekawe, czy to w tym kierunku pójdzie.
+ Natomiast to jest dyskusja na inny temat.
+ Dzięki wam wszystkim za wysłuchanie.
+ Po raz kolejny przypominamy, jeżeli chcecie się nas wesprzeć,
+ to lajki, suby.
+ - Co tam jest, komentarze właśnie. - Komentarze, tak.
+ I też śmiało wysyłajcie propozycje tematów,
+ ewentualnie jakieś komentarze do nas na podcast@tsh.io.
+ Osoby, które do nas już wysłały na pewno wiedzą, że odpisujemy.
+ Staramy się tutaj jak najbardziej tak naprawdę tą komunikację utrzymywać.
+ No i też, no, angażujemy te tematy, które są proponowane.
+ - Żeby były śmiesznie. - Dokładnie, dokładnie.
+ Także dzięki wielkie właśnie za tym osobom, które nam przysyłają propozycje tematów,
+ bo dla nas to jest też mega, mega fajne, że robimy to, czego wy chcecie słuchać,
+ a nie my ciągle musimy coś tam wymyślać, nie?
+ - Dokładnie, więc dzięki wielkie i do usłyszenia. - Dzięki, cześć.
+ Napisy stworzone przez społeczność Amara.org

@@ -1,0 +1,374 @@
+ Tak, na bieżąco, żeby nasłuchiwał, od razu wysyłał do przodu GPT i od razu dawał odpowiedzi, nie?
+ I tutaj na słuchawce "Halo" bazy.
+ Tak? Tak? Albo te hololensy, wiesz, zakładasz i się oświetla wszystko.
+ Mamy, dobra, mamy powystarczalność. Dobre biznesy.
+ Sprzedawca mówi na przykład, bo klient powie "Wiesz co, ja bym chciał tutaj takiego checkboxa,
+ który by mi coś tam robił" i w głowie sprzedawcy jest "Checkbox, przecież oni to zrobią w godzinę!"
+ Okej, nie ma sprawy.
+ W przypadku, nie wiem, malarza albo on wie, ile by nie malował ścianą, on wie w jakim czasie maluje jeden metr kwadratowy,
+ bo to jest zawsze to samo, nie? Albo wie, ile czasu zajmie mu podłączenie umywalki, tak?
+ Bo to jest praktycznie zawsze to samo.
+ To jest usługa, to jest produkt praktycznie, produkt podłączenia umywalki.
+ To nie jest customowe podłączenie umywalki, chociaż pewnie takie też się zdarzają
+ i customowe malowanie ściany też się zdarzają.
+ Jak u mnie, jak u mnie podłączali, to było mega customowe.
+ No.
+ [muzyka]
+ Witam wszystkich w kolejnym odcinku Taby vs Spacie.
+ Adam Polak.
+ Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy naszym klientom budować fajne aplikacje cloud-native oparte o AI,
+ a po godzinach dzielimy się całą zdobytą wiedzą właśnie w tym podcastie.
+ Andrzej, dzisiaj będzie coś, co w końcu jest takim, wiesz, naszym typowym dniem pracy można powiedzieć.
+ O, super. Czyli co, porozmawiamy o przerwie na lunch.
+ Nie, myślałem, że porozmawiamy o tym, jak nagrywać podcast. Obiecaliśmy to naszym słuchaczom.
+ Ale ty, kiedyś musimy to nagrywać. W ogóle powinniśmy jak prawdziwi podcasterzy jeszcze zrobić kurs nagrywania podcastu.
+ Tak, tutaj nasz producent już o tym mówił, że mamy uważać z tym, bo przestaną nam produkować odcinki.
+ Ale to my zrobimy to jeszcze lepiej, bo zrobimy ten kurs i damy go za darmo.
+ Dobre, dobre marketing, to lubię. No ale właśnie to, o czym dzisiaj będziemy mówić, trochę jest z tym powiązane,
+ bo jest powiązane z kasą. Nie będziemy mówić o widełkach.
+ Tak, o, a chcielibyście pewnie.
+ Pewnie byście chcieli. Natomiast będziemy mówić o czymś innym.
+ Będziemy mówić o tym, jaka jest rola nas, osób technicznych w procesie sprzedaży.
+ Bo kilka osób nas o to pytało, jak to tak naprawdę wygląda, na jakiej zasadzie to działa.
+ No bo wiesz, wydaje mi się, że jest takie wyobrażenie, że sprzedaż w IT, to wiesz, projekty albo same przychodzą.
+ Tak, albo ktoś je przynosi.
+ No dokładnie, albo wiesz, to jest takie trochę, nie wiem, sprzedaż kosmetyków z Iphone'u, nie?
+ Że wiesz, bierzesz tutaj masz pudełeczko.
+ Dzień dobry, ja dashboard poproszę.
+ O tak, no ja tutaj Panu dam super fajny feature, tutaj jakąś takie pudełeczko. O patrz, jakie ładne, nie?
+ Aczkolwiek z tym, że dam Panu super fajny feature, to może się czasami pojawiać.
+ Czasami tak, no ale właśnie. Jak właściwie wygląda taka typowa sprzedaż w IT?
+ W szczególności mam na myśli w IT takim jak my, nie? Bo są różne firmy, są firmy produktowe,
+ gdzie to może być troszkę inne i firmy usługowe takie jak The Software House, gdzie u nas ten proces jest jednak trochę inny w stosunku do firm.
+ No tak, my nie sprzedajemy typowego produktu, tylko sprzedajemy usługę. Usługę, tworzenia albo programowania, my budujemy produkt dla kogoś.
+ Wiesz, można powiedzieć, że naszym produktem jest też pewna jakaś specjalizacja, nie wiem, że aplikacje fintechowe,
+ aplikacje, nie wiem, jakieś design systemy, tego typu rzeczy, nie? Że to jest pewna paczka, z którą możemy wyjść do klientów.
+ Jednak zazwyczaj to jest tak, że OK, musimy zrobić coś custom, nie? Więc...
+ Tak, tak, no wiadomo, wiesz, przy każdym customie i tak się wspieramy jakimiś takimi, nie wiem, nazwałbym to półproduktami, nie?
+ Rzeczami, które my wykorzystujemy do zbudowania aplikacji dla klienta. Tak jak, nie wiem, serwis samochodowy też potrzebuje jakiejś części, żeby poskładać tam coś, ponaprawiać.
+ Serio? Ja myślałem, że oni sami te części robią.
+ No właśnie, niektóre pewnie robią, gdzieś tam coś zespawają, coś, nie wiem, wyprostują jakąś blachę, jak jest pogięte, coś pomalują, to jest, wiesz, to jest wtedy budowanie samemu.
+ No ale duża część rzeczy, tak samo jak w software development'cie, jest gotowe. Prosty przykład, na przykład używamy Reacta, nie piszemy go od zera, tylko bierzemy gotową bibliotekę.
+ Używamy, wiesz, jakiegoś React query na przykład do, do, gdzieś tam do zarządzania stanem i tak dalej, nie?
+ Z jednej strony to jest budowanie takich rzeczy z klocków, no ale z drugiej strony to jednak trzeba je jakoś połączyć, zrobić ten custom, odpowiedzieć na konkretne potrzeby biznesowe, nie?
+ No i tutaj, wiesz, pojawia się taki temat, powiedziałbym, trochę rozłożenia, skąd właściwie pojawiają się projekty w IT, nie?
+ Część z was pewnie może słyszała takie pojęcie jak lejek sprzedażowy. O, wchodzi i dzisiaj jest grubo. Nie, to już będzie za grubo, naprawdę, to już będzie za grubo.
+ Jest coś takiego jak lejek sprzedażowy, czyli tak naprawdę to skąd wpadają do nas różne zapytania, różne, różne projekty, nie?
+ I to dzielimy na dwie części, jest inbound i jest outbound, nie? I teraz inbound to jest, powiedziałbym, prosta część.
+ Tak, to jest to, co samo do nas przyszło. No, dokładnie. A, jakieś lidy wpadły ze strony, ktoś wysłał zapytanie na maila, ktoś zadzwonił do firmy i zapytał, czy mu zapiszemy aplikację.
+ No, dokładnie. To jest typowy inbound. Typowy dzień, tutaj siedzisz sobie nagrywając podcast, nagrywa telefon, no dzień dobry, panie Adamie, zrobi pan mi tutaj stronkę?
+ Mam milion złotych do wydania. Tak, no mam milion złotych do wydania, tak akurat nie mam co z tym zrobić, nie? No, jasne, to jest inbound.
+ I można powiedzieć, że duża część IT tak operowała przez długi, długi czas, natomiast to, co jest, wydaje mi się, częściej spotykane poza IT, to jest właśnie outbound, czyli to jest tak zwane, my to nazywamy aktywna sprzedaż, nie?
+ Czyli to my wychodzimy i szukamy tego klienta na zewnątrz.
+ Dokładnie. Wiele firm produktowych, tak naprawdę sami wychodzą do swoich klientów i mówią, hej, mamy takie pudełko, chcemy, żebyś je używał, nie?
+ Wiecie, słynna firma AWS, mają swoje pudełka i idą do was i mówią, hej, chcemy, żebyś używał, nie wiem, EKS-a, chcemy, żebyś używał ECS-a, chcemy, żebyś używał Lambdy, nie?
+ Tutaj masz cennik, my ci pomożemy to sprzedać, cały taki magiczny proces, nie?
+ Jednak nieważne, w którą ścieżkę tak naprawdę pójdziemy, to w przypadku firm usługowych, czy to jest inbound, czy to jest outbound, w którymś momencie pojawi się ten myk, że, OK, czy to na pewno jest dla mnie, nie?
+ Czy to na pewno, czy pewne wymagania od klienta mogą się pojawić, nie?
+ I to nie jest tak, że ten proces sprzedaży ciągnie tylko i wyłącznie sprzedawca, on jest takim, powiedziałbym, koordynatorem tych działań.
+ Tak, no sprzedawca jest tutaj w momencie pozyskania tego LID-a, tak naprawdę, czyli odpowiedzialny za to, żeby firma jakaś, nasz potencjalny klient chciał z nami w ogóle rozmawiać, nie?
+ Dokładnie.
+ To jest tutaj ta rola sprzedawcy, no a potem jest kolejny etap.
+ To jest właśnie ciekawa rzecz, nie, bo, wiesz, jak patrzymy na sprzedaż jako sprzedaż, to zazwyczaj to jest takie stwierdzenie, OK, że to jest właśnie ten sprzedawca.
+ Natomiast my jednak trochę inaczej to wyróżniamy, mamy szereg różnych etapów, które doprowadzą nas ostatecznie do domknięcia projektu, nie?
+ Jednym z tych etapów jest tak zwane pre-sales, nie, czyli jeszcze zanim to sprzedaliśmy, to już robimy pewne działania.
+ Bardzo często na tym etapie właśnie mogą się pojawiać różne osoby, nie, jakieś osoby techniczne, jacyś, analitycy, designerzy, nie, praktycznie, wiesz, cała ta, jakby to nazwać, development, nie?
+ No tak, tu jest ten moment takiej rozkminy, co tak naprawdę ten klient chce i co my możemy dla niego zrobić, nie?
+ Dokładnie. Na jakimś etapie każdy, no nie wiem, kiedy ostatni raz remontowałeś mieszkanie?
+ Dwa lata temu.
+ To pierwsze pytanie, które pada do każdego specjalisty, ile to zajmie?
+ No, wiadomo, ile to zajmie, ile to będzie kosztować, to są dwa standardowe pytania.
+ Dokładnie, nie, czyli nic innego jak estimacja, nie? To też jest coś, co bardzo często jest etapem sprzedaży, no i na jakimś etapie, żeby te estimacje osiągnąć, móc je tak naprawdę zrobić, no to w przypadku firm remontowych, no to wchodzą i mierzą wszystko na prawo, ile...
+ Tak, i tam jest, wiesz, dużo łatwiej, bo są bardzo powtarzalne rzeczy, w przypadku, nie wiem, malarza, albo on wie, ile by nie malował ścianą, on wie, w jakim czasie maluje jeden metr kwadratowy, bo to jest zawsze to samo, nie?
+ Albo wie, ile czasu zajmie mu podłączenie umywalki, tak? Bo to jest praktycznie zawsze to samo.
+ To jest usługa, to jest produkt praktycznie, produkt podłączenia umywalki.
+ To nie jest customowe podłączenie umywalki, chociaż pewnie takie też się zdarzają i customowe malowanie ściany też się zdarzają.
+ Jak u mnie, jak u mnie podłączali, to było mega customowe.
+ No, więc spokojnie wszystko się zdarza, w szczególności jak okaże się, że są jakieś specyficzne podłączenia, konektory, które musisz znaleźć.
+ To jest dokładnie tak jak u nas, z czym będziemy się integrować w drugie kliencie?
+ To jest nic innego jak budowanie customowych pipeline'ów.
+ O, no, ale właśnie z jednej strony musimy te estimacje zrobić, żeby to zrobić, często robimy warsztaty, nie?
+ I to nam daje taki, powiedziałbym, zestaw narzędzi, które składają się na cały proces sprzedażowy, nie?
+ Takie działania pre-salesowe, działania związane z estimacją, z wyceną, działania związane z warsztatami po to, żeby ostatecznie dać takie pełne rozwiązanie, pełną paczkę, nie?
+ No i gdzie w tym wszystkim jest tech?
+ No, tech jest w tym, żeby wyciągnąć te wszystkie wymagania techniczne, żeby wymyśleć całe to rozwiązanie właśnie od tej strony technicznej.
+ I tu potrzebny jest odpowiedni zestaw skill'i, żeby w ogóle się za to zabrać, bo przychodzi klient, powiedzmy, ja potrzebuję, nie wiem, napisać Facebooka, standardowy przykład.
+ Albo przychodzi klient i potrzebuje napisać to, to, to i to, żeby zintegrować to jeszcze z takim i z takim serwisem.
+ I wtedy ta osoba techniczna musi wiedzieć, co będzie potrzebne, żeby ten projekt w ogóle wykonać, tak?
+ To jest generalnie ciekawy, wiesz, koncept, nie, że przykładowo u nas bardzo często na bardzo wczesnym etapie sprzedaży albo na rozmowę jest zapraszany jeden z headów albo jeden z architektów.
+ Generalnie ktoś techniczny i to taki naprawdę wczesny etap, to nie jest może pierwsza rozmowa, ale druga rozmowa z klientem, kiedy już gadamy bardziej technicznie, co tam naprawdę ma być zrobione, to tam już jest osoba techniczna.
+ Tak, bo tego klienta trzeba jak najszybciej challenge'ować z tymi pytaniami, nie, bo klient, który jest im słabszy technicznie, tym trudniej ten proces sprzedaży wygląda,
+ bo każdy ma jakieś wyobrażenia o tej swojej aplikacji, którą chce zrobić i nie bierze masy, masy rzeczy, które są pod spodem, które są konieczne do wykonania, żeby spełnić jego marzenie tak naprawdę.
+ Ale to też jest fajne, co powiedziałaś, nie, że klienci są różni, są techniczni, są nietechniczni, nie, i okazuje się, że trochę inne pytania trzeba zadawać, inaczej podchodzić do jednych i drugich, nie.
+ Techniczni mają pewną wizję, pewną wiedzę, co może być wykorzystane, często przychodzą tak naprawdę po to, żeby zweryfikować pewne koncepcje.
+ Nietechniczni mają wizję tego, co chcą osiągnąć, taki cel biznesowy, no i raczej polegają na tym, że to my wykminimy, co ma być ostatecznie tak naprawdę wykorzystane, jakie narzędzia, nie.
+ Czy tutaj będzie dobry, nie wiem, storyblock jako CMS, czy powinniśmy użyć, nie wiem, data CMS-a albo payloada, nie, na takiej zasadzie, że to jest takie wykorzystanie eksperckości.
+ Z drugiej strony, przy technicznych to pojawia się pomysł, zróbmy to tak, tak, tak i tak, to dla odmiany naszym zadaniem bardzo często jest...
+ A wzięliście pod uwagę to i to?
+ Tak, dokładnie, jest challenge'owanie tego problemu, tego pomysłu, ok, czy to na pewno jest odpowiednie rozwiązanie do tego problemu na bazie doświadczeń, które mamy.
+ Tak, i to jest właśnie ważne, na bazie doświadczeń, które mamy, bo im więcej tych projektów już zrobiliśmy, im mamy więcej tej wiedzy eksperckiej, tym łatwiej jest na wtedy rozmawiać z tym klientem na te tematy
+ i dawać mu przykłady, które już mieliśmy, nie?
+ Dokładnie.
+ Słuchaj, robiliśmy coś takiego, w sensie nie tą samą aplikację, ale takie połączenie i tam jest masa problemów z tym i z tym, weź, zastanów się, czy nie lepiej pójść w rozwiązanie B, nie?
+ Dokładnie, i bardzo często po tej krótkiej rozmowy, bo wiecie, to tak teraz może brzmieć, że, nie wiem, mamy trzy tygodnie na to, nie, nie, nie, ta rozmowa to jest tak godzina, nie?
+ Tak.
+ Godzina po to, żeby high levelowo zrozumieć, co będziemy robić, jakie są główne problemy, zastanowić się i następnie zrobić tak zwaną wstępną estimację około, nie?
+ Czyli takie, ja bym to powiedział, dokładnie, taki, jak mi to kiedyś ładnie nazwał ktoś, educated guess, nie, że na bazie doświadczeń mniej więcej...
+ To może zająć pewnej tyle.
+ Bo jaki to jest przedział czasowy, nie? Nie mówimy o estimacji mega dokładnej, ale na tyle szeroki przedział, żeby wiedzieć, że mniej więcej to tutaj będzie.
+ Tak, to na przykład, to może być, nie wiem, między 6 a 10 miesięcy na przykład, nie?
+ Na przykład, nie? Między 6 a 10 miesięcy zespołu takiego i takiego, to jest taki, taki typowy przykład, nie?
+ Więc ten rozstrzał jest dość duży, ale jest tam bardzo dużo zmiennych, których jeszcze nie wiemy.
+ Wtedy nie wchodzimy w detale techniczne, nie wchodzimy w pełny, nie wiem, diagram. Czasami dajemy taki diagram architektoniczny high level, jak to prawdopodobnie będzie wyglądać.
+ Czyli na przykład, czy to będą jakieś mikroserwisy, czy to będzie raczej aplikacja monolityczna z jakimś SPA-com, czy na przykład kluczowe jest, żeby to było server-side rendering, nie, i że tam musi być next.
+ Na takiej zasadzie, czy to ma być w chmurze, czy to raczej będzie on-premise, nie?
+ Bierzemy pod uwagę te takie najbardziej kluczowe aspekty i na tej podstawie projektujemy pewne high levelowe rozwiązania.
+ Tak, tak. Z jakich tam jeszcze zewnętrznych usług możemy skorzystać, żeby to przyspieszyć i tak dalej, nie?
+ No właśnie, nie? I potem kolejnym krokiem, który dalej jest w etapie sprzedaży, żeby było śmieszajmy, jeszcze...
+ Tak, jeszcze nie sprzedaliśmy tego projektu.
+ Ten projekt jeszcze nie jest sprzedany.
+ Na razie rozmawiamy z klientem.
+ Na razie rozmawiamy z klientem. Jest propozycja, okej, żeby wejść w detale. Zróbmy sobie takie kilkudniowe warsztaty.
+ Jedno, dwu, trzy dniowe, w zależności od skomplikowania projektu.
+ I to jest ciekawy temat, nie? Po co nam te warsztaty są i jak one w ogóle wyglądają, nie?
+ Kto je prowadzi, kto jest zaangażowany?
+ Bo wiecie, w tym momencie można powiedzieć, że na tym etapie sprzedaży mamy zaangażowanego salesa,
+ mamy zaangażowaną jakąś osobę techniczną i bardzo często tyle.
+ I tyle, tak, tak.
+ Natomiast wchodzimy teraz do precyzowania, co właściwie budujemy tak mega szczegółowo.
+ Coś, po czym dajemy estimację, którą można powiedzieć jest taka...
+ Wiążąca.
+ Wiążąca, nie? Że w oku... według tej estimacji budujemy teraz projekt, nie?
+ I warsztat to jest coś, gdzie w zależności od tego jakie kompetencje, jakie elementy budujemy w danym projekcie,
+ bo wiesz, nie w każdym projekcie mamy design, nie w każdym projekcie mamy back-end,
+ nie w każdym projekcie mamy front-end, to wybieramy sobie już taką grupę osób technicznych, nietechnicznych.
+ Żeby mieli odpowiednią wiedzę ekspercką do tego tematu, nie?
+ Można powiedzieć, często nawet możemy zaprosić, wiecie, jakiegoś eksperta biznesowego z danej branży tylko po to,
+ żeby zadawał pytania stricte biznesowe, bo warsztat to nie jest tylko, nie mówimy o warsztacie technicznym, nie?
+ To nie o to chodzi. Chodzi o warsztat, który ostatecznie da nam rzeczy związane z backlogiem,
+ jakimś szeroko pojętej user stories, tak że będziemy w stanie naprawdę na tej podstawie mocno wejść w szacunki,
+ w estimację, wiedzieć z dużą taką dozą pewności, że to jest naprawdę to.
+ Tak, tak. No i tam już się właśnie to, co mówisz, pojawiają się już bardziej szczegółowe opisy danego rozwiązania, nie?
+ Dobra, możemy, albo jeszcze na tym etapie mogą się pojawić rzeczy typu, okej, musimy zweryfikować,
+ czy za pomocą tego narzędzia jesteśmy w stanie zrobić to, bo jak nie, to musimy użyć drugiego narzędzia, nie?
+ I w zależności od tego, które to będzie narzędzie, to zajmie to albo dwa dni, albo cztery dni, nie?
+ Tutaj bardzo często precyzujemy też takie wymagania niefunkcjonalne typu, że mamy obsługiwać, nie wiem,
+ 20 tysięcy userów, ma być dostępność usług na takim i takim poziomie, dane mają być hostowane w takim i takim regionie, nie?
+ I to powoduje, że automatycznie zawężają nam się pewne możliwości. I to są pytania, które zadają osoby techniczne.
+ Najczęściej architekci to prowadzą devopsi. Z drugiej strony mamy cały szereg procesów biznesowych, nie?
+ Typu, okej, w jaki sposób biznesowo ten system będzie działać, jak on będzie generować revenue,
+ w jaki sposób, tak naprawdę, jak wygląda taki user journey dla typowego użytkownika, taka ścieżka, nie?
+ Jakie są najbardziej kluczowe procesy i tak dalej i tak dalej. I to dla odmiany jest taka część stricte, powiedziałbym właśnie, produktowa.
+ Najczęściej mamy product designera połączonego z analitykiem biznesowym właśnie po to, żeby te elementy wyciągnąć,
+ a jednocześnie architekta, który, okej, słucha tego i mówi, hmm, ale jak chcecie na przykład to rozwiązać, nie?
+ Wiecie, mieliśmy sytuacje, gdzie budowaliśmy portal porównujący różne oferty bankowe, nie?
+ I ładnie to brzmi, tutaj mamy, no, będziemy tutaj wyświetlać taką ofertę, tu taką komper, nie?
+ I po czym nagle pada pytanie, okej, od architekta, okej, a skąd weźmiemy te oferty?
+ - No, z internetu. - Jest jakiś serwis, który nam to udostępni?
+ No w sumie nie wiem, okej, do weryfikacji. Po weryfikacji wychodzi na to, że takiego serwisu nie ma.
+ Nagle się okazuje, że ma wybrakowane API, nie? A jednocześnie, wiesz, nie mamy ani danych,
+ musimy je jakoś pobrać, nie? I kończymy z tym, że co, że budujemy w sumie scrapera jako część całego projektu.
+ I nikt o tym na początku w ogóle tego nie przewidział, nie? To jest rzecz, która się pojawia, wiesz, nagle, nie? Boom.
+ No tak, i wiesz, wyobraź sobie, że zaczynamy projekt, mówimy po prostu, że tak, że to robimy,
+ po czym nagle się okazuje, że wychodzi takie coś w środku projektu, co zwiększa, nie wiem,
+ - estymacje... - Sprint albo dwa.
+ Sprint, dwa, trzy, cztery, Bóg wie ile, nie? I nagle mówisz to klientowi.
+ No i wtedy klient ma pretensje do Ciebie, bo Ty tego nie przewidzialeś wcześniej, nie?
+ Dokładnie.
+ Bo klient nie jest osobą techniczną, która wie te wszystkie rzeczy. Klient Ci powiedział, chce taką aplikację.
+ To naszym zadaniem jest wtedy wybadanie wszystkich rzeczy, które są tam potrzebne, żeby taką aplikację zbudować.
+ Dokładnie, nie? I to pokazuje, wiecie, jak istotny jest taki wpływ osób technicznych w tym etapie sprzedaży, nie?
+ Oczywiście są firmy, są miejsca, gdzie mówimy, że sprzedawca sprzedaje, a development ma jakimś cudem to dostarczyć, nie?
+ Natomiast w większości przypadków to nie działa.
+ Właśnie chciałem powiedzieć, że to rzadko kiedy się udaje i to jest właśnie ta rzecz, o której mówiliśmy na początku, że "o, mam tu taki fajny feature", nie?
+ I to jest rzecz, której Ci sprzedawcy powinni się zawsze wyrzekać, nie obiecać klientom właśnie jakichś takich magicznych rzeczy.
+ To działa tylko wtedy, kiedy naprawdę sprzedajesz powtarzalne pudełko, które jest niezmienialne, taki black box typowy.
+ Ale też jestem w stanie sobie wyobrazić, że sprzedawca mówi na przykład, bo klient powie "wiesz co, ja bym chciał tutaj takiego check boxa, który by mi coś tam robił".
+ I w głowie sprzedawcy jest "check box, przecież oni to zrobią w godzinę", okej, nie ma sprawy.
+ Dlatego naprawdę mam na myśli pudełko, wiesz, takie sprzedawanie niekastomizowalnego w 100% kickloaka, nie?
+ Że usługa postawienia kickloaka, koniec.
+ Koniec, tak, nic nie zmieniamy, tak jak jest, tak.
+ Tylko wam to schostujemy, będzie to tu, będziecie mieli adres, cała reszta jest u was, nie?
+ To takie coś, podejrzewam, że jeszcze by dało sprzedawać w taki sposób.
+ Natomiast development jako development, jeżeli naprawdę mówimy o tym "zbudujcie mi Facebooka", no to ta definicja jest na tyle rozległa,
+ że pierw trzeba ją naprawdę zawęzić, trzeba określić jakie są, jakie rzeczy tak naprawdę budujemy, zrobić trochę taki MVP-1.
+ Bo też żebyśmy się zrozumieli, to nie jest waterfall, nie?
+ To nie jest tak, że, wiecie, budujemy książkę, która jest sztywna i się jej trzymamy.
+ To, co my budujemy, to jest powiedzenie, okej, taki zestaw feature'ów, jeżeli pójdziemy takim zestawem feature'ów, zajmie nam mniej więcej tyle.
+ Jeżeli chcemy inne feature'y potem, no to oczywiście będziemy je musieli estimować, ewentualnie decydować, co zostaje, co dodajemy, co usuwamy na takiej zasadzie, nie?
+ Tak, no te projekty żyją cały czas, to nie jest tak, że zrobiliśmy estymacje, chociaż takie projekty też są takie fixed price'owe, że mamy zrobić to i to i koniec i robimy,
+ ale raczej nasze projekty są takie, że żyją od początku do końca, nie?
+ No, natomiast nawet ten fixed price w którymś momencie okazuje się, że "o, to teraz robimy następny etap", nie?
+ Tak, tak, tak, tak.
+ I to pokazuje po prostu taki trochę mindset, natomiast nieważne jaki to jest projekt, ten proces zaczyna się od pre-sales, od cola z klientem,
+ gdzie są osoby techniczne, potem estymacje, potem warsztaty najczęściej, nie?
+ I na tych wszystkich etapach cały development, całe, wiesz, ktoś techniczny musi się pojawiać i musi tak naprawdę wykorzystywać konkretne jakieś swoje umiejętności, nie?
+ No i tu zawsze jest jeszcze jedna taka pułapka, już lata doświadczenia mnie nauczyły, że dla klienta im prostsza aplikacja, przeważnie tak jest,
+ że im prostsza aplikacja, tym więcej ma tych bebechów pod spodem. Nie wiem, na Uberze klikasz przycisk i jedziesz do domu, nie? To nie jest zaprojektowanie przycisków, nie?
+ Przecież to jest mega proste ten, wiesz, na rewolucie kliknięcie "przelej hajs" na numer telefonu. Przecież ja tam wskazuję tylko ciebie i cyferkę podaję.
+ I kasa leci, wiesz, ile to? 15 minut roboty? No może pół godziny z testami, no.
+ Myślę, że tyle to zajmuje jak używasz tego, jak nie używasz OpenAI ani chatu GPT.
+ O tak, ale no, jeszcze możesz sobie zrobić tam przerwę na kawę, nie? No, ale to jest bardzo często, bardzo często rozumienie ludzi nietechnicznych,
+ nie? Bo oni nie widzą tego, oni zdają sobie sprawę, że tam pod spodem coś trzeba zrobić, nie? Ale już miałem wiele takich rozmów, że trzeba było tłumaczyć, że słuchaj,
+ żeby ten przycisk zadziałał, to musimy zrobić do tego frontend pod spodem, musimy zrobić backend, musimy zrobić integrację z trzema innymi serwisami,
+ żeby ten twój użytkownik mógł w jak najprostszy sposób, nie wiem, wykonać jakąś czynność w twojej aplikacji, nie? I dlatego ja mówię,
+ często dla mnie jest taka zasada, że im prościej i tym lepiej tak naprawdę ma użytkownik końcowy odbiorca danej aplikacji, tym więcej roboty będzie pod spodem,
+ bo trzeba za niego wykonać tą część w tej części programistycznej, nie?
+ Wiesz, i dla mnie to jest idealny moment, żeby właśnie wejść w takie umiejętności tego, co taka osoba wspierająca sprzedaż powinna potrafić, nie?
+ Bo jednym z punktów jest takie umiejętne, w prostym językiem wytłumaczenie, co my tak naprawdę będziemy robić.
+ Oczywiście, jeżeli to jest osoba techniczna, jest targetem, to tam to można gadać, możemy rzucać wszystkie, no i tu musisz zrobić API, puścić to postem,
+ potem zrobić tutaj uwierzytelnianie, użyjemy sobie JWT, postawimy sobie Auth0, tego typu rzeczy, nie?
+ I to wszystko będzie na lambdach, postawione na AWS, w 100% serverless, wiesz, przejdzie bez problemu i serverless framework.
+ I wtedy się okazuje, że na spotkanie przyszła osoba techniczna, czy Pan mnie obraża?
+ Tak, i wtedy jest nagro, okej, dobra switch.
+ Jak mnie nazwałeś?
+ Więc wykorzystamy takie i takie usługi, które mają taką i taką skalową anność, ale to naprawdę, sposób mówienia, trzeba dobrać pod klienta, nie?
+ Trzeba od razu sobie wybadać, na jakim poziomie jesteśmy, czy bardziej technicznie, czy nietechnicznie i na tej podstawie decydować.
+ I to jest umiejętność, żeby to robić, nie?
+ To bardzo często, pamiętam jeszcze za czasów właśnie takich stricte developerskich, jak na rozmowach z, nawet jak jeszcze, wiesz, klienci tutaj często bywali u nas w biurze,
+ na takich spotkaniach, warsztatach i nagle wchodziliśmy w takie bardzo głębokie tematy techniczne, nie?
+ Że gdzie było widać, że wszyscy, wiesz, nietechnicznie już odlatują, zero uwagi, a wszyscy techniczni, no spoko, sobie gadają między sobą i rozumieją.
+ Nie no, z tym Docker'em to będzie okej, no spoko, skonteneryzujemy to, puścimy tutaj, podepniemy wolumen, będzie tak.
+ Tak, a gość już myśli o statkach.
+ [śmiech]
+ No, oni są normalni.
+ Nie, no myślałem, wiesz, jak Docker, to myślałem, że chodzi o dacie, nie?
+ [śmiech]
+ Prawdopodobnie o samochodach gadają.
+ [śmiech]
+ Chwila dla sponsora.
+ [śmiech]
+ Nie, ale, wiesz, jedno takie, wiesz, przekazywanie naprawdę z więźle informacji i w sposób zrozumiały dla tej długiej strony mega istotna rzecz, nie?
+ No, ale druga, którą bym powiedział, to jest coś, co my często nazywamy łączenie kropek, nie?
+ Że, wiesz, ja rzucam ci sklep internetowy, a ty mówisz, co?
+ Okej, dobra, ale czy będą płatności?
+ A to jest dropshipping, czy masz swój magazyn, będą integracje z zewnątrz?
+ Nie wiem, no masa rzeczy, a RWD, będziesz miał do tego aplikację?
+ Dokładnie.
+ Wiesz, to jest milion pytań od razu, nie?
+ Pojawia się jeden temat, a my od razu wiemy z doświadczeń innych projektów, że to jest istotne, to jest istotne.
+ A myśleliście o tym, żeby mieć zautomatyzowaną usługę klienta?
+ Bo można użyć takiego czegoś, nie?
+ I, wiesz, to przychodzi z doświadczeniem, po prostu, nie?
+ Tak, no bo im więcej tych rzeczy zrobisz, tym więcej tych case'ów już po prostu miałeś, nie?
+ I wiesz, gdzie są problemy.
+ Dokładnie, nie?
+ Jak, nie wiem, przychodzi fintech, to od razu myślisz o security, nie?
+ Tak.
+ Jak przychodzi jakaś firma, nie wiem, jakieś procesowanie danych, to od razu zastanawiasz się nad ich wizualizacją, nie?
+ Czy będą jakieś dashboardy, jaka to będzie skala, ile tych danych będzie, co możemy wykorzystywać,
+ jakich rzeczy nie możemy wykorzystywać, gdzie te dane mają być przechowywane, nie?
+ Jak przychodzi klient z jakichś, nie wiem, regionów, które wiemy, że zazwyczaj hostują swoje dane tylko w tym konkretnym kraju,
+ w żadnym innym, to od razu jest magiczne pytanie, a możemy w ogóle używać chmurę?
+ Tak, dokładnie.
+ Jak przychodzi klient rządowy, to znowu jest pytanie, a możemy używać chmurę?
+ No i na jakim poziomie bezpieczeństwa dane muszą być przechowywane?
+ No, a czy nasze, czy osoby, które będą w tym projekcie nie powinny przejść jakiejś tam głębszej weryfikacji sądowej typu,
+ że nie są niekaralne i tak dalej, nie? To wszystko są mocno zasadne tematy, które trzeba po prostu podnieść, nie?
+ Tak, i tak naprawdę to jest taka długa check-lista i w zależności, i z masą IF-ów w zależności od tego, jaki to jest projekt i jakie będą odpowiedzi wziął przez klienta.
+ Można sobie pomyśleć, że wiesz, to jest masa takich, bo to nie jest check-lista, żeby było.
+ Ta check-lista niestety, ale generuje się dynamicznie w zależności od tego, co powie klient w tym momencie.
+ Dokładnie.
+ I te łączenie kropek, to jest taki, powiedziałbym, cały proces myślowy, tu i teraz, w tej chwili pada coś, okej, pada coś, okej.
+ To wtedy to, to, to, to, to, to, to, nie? Żeby to robić, to naprawdę albo trzeba mieć bardzo dobrze rozbudowaną bazę wiedzy, że klient coś mówi, a ty piszesz.
+ O, czat, GPT, welcome to.
+ Dokładnie. Podpinamy sobie tego Zooma, tak, na bieżąco, żeby nasłuchiwał, od razu wysyłał do czatu GPT i od razu dawał odpowiedzi, nie?
+ No i tutaj na słuchawce "Hallo, baza".
+ Tak? Tak? Albo te HoloLensy, wiesz, zakładasz i się oświetla wszystko.
+ Mamy, dobra, mamy powództw na HoloLensy.
+ Ale wiesz, wyobraź sobie, tutaj masz na słuchawce OpenAI, nie, i nagle, no, powiedział e-commerce, pytaj o to, okej.
+ Ale to było świetne, ci powiem, no.
+ To akurat jest niezłe.
+ To jest dobre, no, to jest dobre.
+ To jest niezłe, ten, asystent sprzedaży dla osób technicznych.
+ A wtedy już nawet osoby techniczne by nie musiały chodzić.
+ W sumie tak, w sumie racja.
+ No, ale tak czy siak jest pewna rzecz, którą trzeba, inna, którą trzeba przezwyciężyć, to jest umiejętność odzywania się i taki brak obaw przed tym, żeby się odezwać i coś powiedzieć.
+ Tak, no, tutaj trzeba mieć tą predyspozycję do rozmowy z inną osobą i to przeważnie w języku opcją, to jest taki dodatkowy skill, który tutaj będzie potrzebny, nie?
+ To tak naprawdę kluczowe jest to, żeby na tych spotkaniach naprawdę mówić, nie, że jeżeli się pojawi temat jakiś, to zapytajmy coś, nie, nie ma głupich pytań, to trzeba sobie naprawdę powiedzieć, nie.
+ Nawet jeżeli zapytamy o coś, co się wydaje mega oczywiste, to, to nie jest problem, nie, to nie sprawi, że, że, nie wiem, ten, ten proces sprzedaży nagle padnie tylko dlatego, że...
+ Że ktoś zadał nie stosowne pytania.
+ No tak, zapytaliśmy o to, a czy, nie wiem, czy ta aplikacja, czy ten e-commerce, który będziemy budować, czy on musi być indeksowalny w Google'u?
+ No, tak.
+ No, no tak, musi, no okej, dobra.
+ Dobra, a co z performancem wtedy już wchodzimy i masz kolejne pytanie, a na jakim skorze Lighthouse'owym powinien się utrzymywać?
+ Łączenie kropek.
+ Dokładnie.
+ To jest taki graf, który trigeruje jedna odpowiedź, trigeruje dziesięć innych pytań.
+ Co jest, jak wiesz, jak tak gra, nie, mówisz słowo i pierwsze skojarzenie, nie, tylko tu masz zawężone pole skojarzenia.
+ Tak, i oficjalnie nie masz tej takiej klepsydry, która odmierza teraz, oficjalnie.
+ No, oficjalnie, dokładnie. No, ale właśnie to, jeszcze to, co powiedziałem, że te pytania mogą być jakieś takie nieoczywiste albo właśnie oczywiste wręcz dla osoby, która udziela odpowiedzi.
+ No, ale to jest to, co już wcześniej mówiliśmy. My musimy zebrać jak najwięcej informacji, żeby móc te wstępne estimacje przygotować.
+ No, wiadomo, że później, jak siedzimy, przejrzymy notatki, to urodzi nam się pewnie jeszcze pięć innych pytań, ale im więcej ich zadamy na starcie, tym łatwiej będzie w kolejnym etapie.
+ Jest jedna rzecz, która generalnie pomaga na tym etapie sprzedaży zawsze. Jeżeli macie wielu klientów z tej samej branży, to to jest mega pomocne, bo każdy kolejny tak naprawdę powoduje,
+ że wiecie, budujecie sobie tą bazę wiedzy, te doświadczenie, tą świadomość standardów w danym obszarze i w którymś momencie tak naprawdę dochodzicie do takiego punktu,
+ że jeżeli rozumiecie branżę klienta, który przechodzi na dane warsztaty albo macie osobę, która to rozumie, to przechodzicie bardzo szybko przez wszystkie aspekty, bo rozumiecie się bez słów praktycznie.
+ No i macie masę wiedzy na te wszystkie edge-case, na rozwiązania, które będą potrzebne, o których klient nawet nie pomyślał. Wy już wiecie trzy kroki do przodu, co tam jest potrzebne.
+ Dokładnie. Myślimy o jakimś systemie fintechowym i od razu pojawia się pytanie, jak będziemy budowali ledger, jak będziemy budowali jakąś bramkę płatności.
+ Kiedyś w momencie, OK, dobra, myśleliśmy o tej bramce płatności, to wy z waszego doświadczenia znowu możecie wykorzystać OK, a myśleliście o tej i o tej i o tej może,
+ bo z naszego doświadczenia, jak używaliśmy tej, to mieliśmy takie i takie problemy, a to działało trochę lepiej.
+ I pytanie, czy będziecie potrzebowali tą akurat funkcjonalność, bo ta jedna funkcjonalność jest tutaj, a tamtego nie ma i trzeba dorobić customowo i to będzie kosztowało.
+ Dokładnie. I wiesz, to jest znowu znajomość narzędzi związanych z daną branżą. Dlatego często staramy się tak dobierać ludzi, żeby na warsztaty poszły te osoby, które akurat tą wiedzę mają.
+ Tak, to jest bardzo wartościowe dla klienta też.
+ Dokładnie. To jest takie aktywne proponowanie, bo to, co wiele osób w IT, tak naprawdę wielu programistów, developerów, architektów, no to ich tak naprawdę główną rolą to jest doradzanie,
+ przeprowadzenie tak naprawdę klienta przez cały ten proces, tak jakby troszkę za rączkę, bym powiedział, to bycie takim konsultantem, który, wiesz, jak widzimy, że ktoś zbacza za bardzo i zaraz tam, nie wiem, się potknie,
+ to ok, prostujemy tutaj, ok, zróbmy tak, tu jest takie ryzyko. Chodzi o to, żeby o to wszystko komunikować, nie?
+ I teraz, jeżeli ktoś się boi o tym powiedzieć, bo boi się powiedzieć, że, nie wiem, może się nie zgadzamy z takim i takim punktem w tym projekcie, no to prawdopodobnie ta osoba będzie miała ciężko,
+ żeby na takich warsztatach naprawdę być wartościowym rozmówcą, nie? Bo jeżeli ukrywamy jakieś rzeczy, pomimo, że coś wiemy, no to prawdopodobnie w którymś momencie to się odbije na nas.
+ Tak, tak, to zawsze to wyjdzie, to zawsze wyjdzie w pewnym momencie, nie? Także tutaj musimy tą ekspertskością działać cały czas i z niej korzystać, nie?
+ Dla mnie, wiesz, teraz pojawia się jedno ostatnie pytanie, nie? Czy każdy, bo bardzo często jest tak, że każdy senior w którymś momencie chciałby właśnie być trochę taką osobą, nie?
+ Czy twoim zdaniem to jest coś, co każdy tak naprawdę w którymś momencie może robić w swojej kariery?
+ Tak, tak, bo czasami te... Może być osoba, która nie ma tych predyspozycji takich charyzmatycznych do rozmowy z ludźmi i tak dalej, ale w momencie jak trafia na swoją wiedzę, na swój, wiesz, pole takie manewru, gdzie ma wiedzę ekspercką, z jad zęby na jakimś danym temacie,
+ to często ta osoba ma masę ciekawych pytań i ciekawych rzeczy i czuje się tam komfortowo rozmawiając z klientem.
+ Czyli mówisz, że chodzi o takie naprawdę dopasowanie, tak?
+ Dokładnie chodzi o dopasowanie, bo nie powiem tego, że każdy jest odpowiedni, żeby zawsze to robić i z dowolnym klientem.
+ To ma sens to, co mówisz teraz, nie? Bo wiesz, na początku właśnie zrozumiałem, że każdy, każdy...
+ Nie, nie, nie.
+ Wtedy właśnie miałem taką minę, że no nie, ja się z tym nie zgadzam, nie? Ale jak teraz powiedziałaś, że każdy może znaleźć pewną niszę, w której będzie się czuć mocno, to się zgadzam, nie?
+ Bo to jest tak, ja bym to nazwał taki trochę ekspert domenowy, nie? I to jest rola, którą prawdopodobnie każdy z nas w którymś momencie w jakiejś domenie będzie ekspertem,
+ bo robił w niej tyle albo interesował się nią tak bardzo, że już bardziej się nie da, nie?
+ Tak.
+ Natomiast tak, w takim ujęciu ogólnym, czyli wiesz, taki all-rounder, nie? Że ktoś, kto, nie wiem, na 90% będzie znać większość branż w takim wystarczającym poziomie,
+ no to ja jednak uważam, że nie każdy do tego dotyka, nie?
+ To jest ciężkie, to jest ciężkie.
+ To są bardzo konkretne, specyficzne osoby, które mają taką wiedzę, powiedziałbym, bardzo szeroką, nie? I nawet w firmach bardzo często jest trudno znaleźć takie osoby, nie?
+ Takie, które mają wiedzę na tyle rozległą, żeby wiesz, móc konsultować, być tą jedyną osobą techniczną na tym etapie warsztatów, która podejmuje pewne decyzje, nie?
+ Nie, to jest bardzo ciężkie, bardzo, bardzo ciężkie. Nawet tak jak u nas jest, wiesz, my jesteśmy na jakimś tam etapie, a potem często szukamy osoby,
+ która będzie miała bardzo specyficzną wiedzę właśnie domenową z danego tematu i dobieramy ją do siebie, bo nie wiem, nie mamy aż tej kompetencji, nie?
+ Nie jesteśmy w stanie odpowiedzieć na wszystko, nie?
+ Jest tak, nie? Więc tak pytanie z mojej strony, nie? Czy są jakieś takie rzeczy, które każdy właśnie taki senior obecnie mógłby zrobić, nie?
+ Albo z na których mógłby się skupiać, żeby właśnie tak dojść trochę do tego poziomu, nie?
+ Jedna rzecz to jest taka, której nic nie musimy robić, nie? To jest po prostu budować tą specjalizację, którą teraz sobie robimy, jakąś domenówkę, okej, nie?
+ Tak.
+ No ale wymieniliśmy tutaj szereg, wiesz, takich cech, które są dość istotne, nie? I wymieniliśmy tutaj szereg takich cech, które są dość istotne.
+ Mówiliśmy o tych, o łączeniu kropek, mówiliśmy o tym, żeby nie bać się mówić, mówiliśmy o takim szerokim doświadczeniu, więc co można zrobić?
+ Czy są jakieś rady, które byśmy podrzucili naszym słuchaczom?
+ Oj, to wiesz co? Pierwsza rzecz, nie? Jeżeli pracujemy w IT, to im lepsza komunikacja, nie możemy pozwolić na to, żeby język nas ograniczał, nie?
+ Czyli na pewne inwestowanie w ten język angielski. Co jeszcze można tutaj dodać?
+ Ja bym powiedział, że taki staranie się bycie wyeksponowanym na różne branże, różne technologie, nie? Wychodzenie po prostu poza pewnej strefy komfortu.
+ Nie chodzi o to, żeby być mistrzem, ale żeby wiedzieć, że coś takiego istnieje i że w razie czego można to zaproponować.
+ Nie musicie nawet się tym bawić, wystarczy, że to przeanalizujecie tak, wiecie, rzutem oka, nie? Że o, to może być ciekawe kiedyś w przyszłości zbudować sobie taki trochę backlog rzeczy,
+ które mogą być w razie czego dobre do zaproponowania, nie? Wiecie, bramki płatności jakieś, bramki mailowe, nie? Tego typu rozwiązania.
+ Pewnie takie gotowce wiedzieć, bo to pomaga w rozmowach potem, w proponowaniu.
+ Tak, to jeszcze ja bym się tutaj dołożył, dołożyłbym do tego jednak trochę tej wiedzy biznesowej, nie?
+ Też musisz patrzeć, ta osoba też trochę powinna patrzeć tak, że tym ktoś przychodzi po to, że chce zrobić biznes, na którym będzie zarabiać kasę, nie?
+ Techniczna rzecz to jest jedna rzecz, ale budujemy te aplikacje zawsze po to, żeby na niej gdzieś tam zarabiać.
+ Więc ten mindset trochę taki biznesowy i szukanie razem z klientem opcji zarabiania kasy w tym projekcie, nie?
+ Czyli tak naprawdę trochę takich elementów technicznych, takie troszkę szerszy kontekst, z drugiej strony tak naprawdę rozumienie jak,
+ zainteresowanie się tym, jak działa stricte ten biznes.
+ Wiesz, czasami może być tak, że robisz jakąś aplikację i mówisz klientowi, ty, słuchaj, wiesz co, weź sobie tutaj dorób taki feature,
+ to ci się będzie wtedy trzy razy lepiej monetyzować, robiliśmy to gdzieś tam, gdzieś tam, gdzieś tam, coś podobnego i to był strzał dziesiątka, nie?
+ Zastanów się, czy faktycznie tutaj by nie można było tego gdzieś tam dodać, a od strony technicznej to jest x czasu tam tylko do zrobienia.
+ Dokładnie. I myślę, że wiesz, to jest taki powiedziałbym kwintesencja kilku takich punktów, które fajnie by było zrobić.
+ Mam nadzieję, że wiesz, naszym słuchaczom ten, w tym momencie ta sprzedaż, ta zaangażowanie techniczne jest jednak już trochę bardziej przybliżone,
+ bo my to z Andrzejem robimy na co dzień. Generalnie jesteśmy mocno...
+ Nie ma dnia bez tego.
+ Jesteśmy mocno angażowani presalesowo. Jeżeli byście w ogóle mieli jakiekolwiek pytania w tym temacie, to śmiało o komentarze, maile do nas na LinkedInie.
+ Z chęcią odpowiemy, z chęcią podpowiemy, gdzie tak naprawdę, nie wiem, można szukać jakiejś pomocy, gdzie można, jak można tak naprawdę podejść do bycia tego typu osobą,
+ takim trochę architektem, solution z architektem trochę, tak bym to nazwał.
+ No trochę tak, do tego się to potem sprowadzam.
+ Myślę, że na tym możemy Andrzej zakończyć.
+ Możemy.
+ Myślę, że co, dzięki wielkie, fajnie nam poszedł ten odcinek i jednocześnie co, zachęcamy wszystkich do zostawienia suba, lajka, komentarza i co, do usłyszenia w następnym odcinku.
+ Cześć.

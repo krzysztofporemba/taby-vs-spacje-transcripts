@@ -1,0 +1,392 @@
+ Witam wszystkich w kolejnym odcinku Tab Wersus Spacie, Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie projektujemy aplikacje i architekturę
+ do złożonych systemów cloudowych, no a po godzinach...
+ Nagrywamy sobie ten piękny jakże podcast.
+ No dokładnie i dzielimy się również wiedzą. I dzisiaj dzielimy się tą wiedzą taką bardzo praktyczną,
+ bo porozmawiamy o tym, jak setupować projekt front-endowy, jak w ogóle taki projekt front-endowy,
+ na co warto zwrócić uwagę. I to w ogóle będzie pełna seria, bo chcemy zacząć od front-endu,
+ przejdziemy przez back-end, przejdziemy przez QA, na wszystko przyjdzie pora.
+ No natomiast, co? Sprzedajemy, kupujemy oczami.
+ Więc zaczynamy od najważniejszej części projektu, czyli od front-endu.
+ Zaczynamy od tej części, która po prostu jest ładna.
+ Która po prostu sprzedaje. Bo wasze tamte wyliczenia na bazie danych to są, wiesz...
+ Oj, gdyby to było tylko baza danych. No ale dokładnie tak jest. Każdy projekt musi się od czegoś zacząć.
+ Bardzo często będzie to front-end i back-end. I wiele osób ewidentnie pytało nas,
+ co my tak naprawdę wykorzystujemy, albo co proponujemy, żeby wykorzystać na start.
+ Z jednej strony to są nasze doświadczenia, a z drugiej strony też są doświadczenia takie,
+ powiedzmy, to trochę bardziej branżowe. Z punktu widzenia zarówno ty, Andrzej, jak i ja jednak trochę projektów musieliśmy wyestymować,
+ musieliśmy trochę wielu projektów doradzać. Z wielu miejsc tak naprawdę tą wiedzę czerpaliśmy,
+ więc mamy już taki trochę, nazwijmy to, branżowy punkt widzenia na to, co tak naprawdę jest potrzebne.
+ Tak, to na pewno też się może przełożyć na to. Pewnie jeszcze do tego dojdziemy, ale tą naszą wiedzę też zebraliśmy.
+ Na przykład takie startery nasze filmowe, które nam ułatwiają te startowanie projektu i one cały czas żyją i są aktualizowane.
+ Więc bierzemy sobie tę naszą wiedzę, uporządkujemy sobie ją jakoś i sobie ją pakujemy w paczkę, która nam pomaga startować każdy projekt.
+ No dokładnie, dokładnie tak jest. Zebraliśmy sobie po prostu tą wiedzę, więc pewne rzeczy, które tutaj powiemy, mogą być oczywiste dla osób,
+ które pracują albo pracowały z naszymi rzeczami, ale myślę, że nawet niektóre mogą być zaskoczeniem,
+ bo nie wszystko tak naprawdę, podejrzewam, co powiemy będzie w tym starterze, bo nie wszystko jest potrzebne od razu, a jednak warto w którymś momencie o tym powiedzieć.
+ Tak, czyli to tak naprawdę dzisiaj zrobimy wam taki zbiór rzeczy, o których warto pamiętać startując projekt.
+ Dokładnie. No i właśnie, my przez ileś odcinków mówiliśmy o tym, że to nie framework, nie framework jest istotny,
+ tylko tak naprawdę powinniśmy mieć dobre fundamenty, znajomość języka, wzorce projektowe i tak dalej.
+ Wszystkie tak sprowadzą się do framework'a.
+ No właśnie tak, jak tak sobie pomyślałem, no to to jest kurcze taki pierwszy punkt wejścia, nie? I jak to u was wygląda?
+ Znaczy u nas no wygląda to tak, jeżeli startujemy sobie projekt od zera, to zawsze przychodzi moment wyboru framework'u.
+ W TSH przeważnie jest to React lub NextJS.
+ No a od czego to zależy?
+ Czy będzie React czy będzie Next? No to wiadomo, jeżeli potrzebujemy aplikacji, jeżeli to jest aplikacja stricte taka panelowa bym powiedział, taki panel administracyjny do czegoś,
+ gdzie nie potrzebujemy bardzo dużej jakiejś tam wydajności pod SEO i takich rzeczy, to spokojnie możemy sobie robić tego React'a.
+ Natomiast jeżeli jest to aplikacja, która jest wystawiona na dużą liczbę użytkowników z zewnątrz, którzy nawet się czasami nie muszą logować do tej aplikacji,
+ jakieś krawlery, boty i tak dalej mogą sobie zczytywać tą stronę, to tutaj bardzo ważnym elementem jest ten performance i rzeczy poprawiające SEO danej aplikacji.
+ To jest taki dobry punkt, nie? Że zanim tak naprawdę wystartujecie, będziecie robić jakąś app'kę, to się zastanówcie, OK, czy wszystko co będziemy robić to jest, nie wiem, za jakimś tam ekranem
+ logowania, że nikt do tego poza użytkownikiem nie ma dostępu czy jednak to są informacje, które chcecie żeby były widoczne w wyszukiwarce.
+ Jest jeszcze jeden caso, ile pamiętam, kiedyś się z tym spotkaliśmy, że jeżeli budujemy app'kę PWA, która ma być potem w sklepie, to one muszą też spełniać bardzo konkretne wymogi co do szybkości renderowania.
+ I wtedy okazuje się, że robienie tego na normalnym takim React'cie jest mega ryzykowne.
+ Wiesz, ten React on nie jest aż tak bardzo słabszy od gdzieś tam...
+ Nie React, bardziej chodzi o SPA.
+ O, OK, OK. Tutaj właśnie pytanie, czy potrzebujemy właśnie już strony wygenerowane wcześniej, czy potrzebujemy ten server-side rendering, bo ten server-side rendering
+ czasami też można go zrobić źle i nie zawsze działa tak super, ale jak już przejdziemy jeszcze do tych stron wygenerowanych wcześniej, to tego nie przebije po prostu nic.
+ Nie? To są takie, jak kiedyś były nasze ulubione HTML, które sobie leżą na serwerze i po prostu trzeba je tylko pobrać i nic więcej z nimi nie robić.
+ Ale myślę, że w tym odcinku nie będziemy się aż tak mocno zajmować tym Nextem.
+ Aż tak nie musimy.
+ Ale tak. I czy to będzie Next, czy to będzie React, czy to będzie Vue, czy to będzie Angular, to zawsze warto zrobić sobie tą analizę plusów i minusów danego framework'a.
+ Bo to, co Adam powiedziałeś już na początku, że nie powinniśmy się wiązać z jakimś frameworkiem, inaczej powinniśmy być programistami, a nie, że tylko framework framework.
+ Tak, ale jednak w tej naszej codziennej pracy przeważnie się z czymś wiążemy. Tak, nabywamy dużo wiedzy z danego framework'a, ale nie chciałbym, żeby ludzie się bali używać innych framework'ów.
+ Także tak, pierwszy krok przed wami, czyli wybór danego framework'a, w którym chcecie tę aplikację swoją napisać.
+ Dokładnie. I wiecie, jeżeli sobie zrobicie takie drzewko decyzyjne, to macie framework, OK, czy ma być SSR, czy to jest tylko SPA, jeżeli SPA to React, Angular, Vue.
+ Ja bym dodał jeszcze jedną rzecz, bo też raz rozważaliśmy to, czy na pewno ta aplikacja nie będzie potem miała też jakiejś swojej wersji dostępnej publicznie i na przykład część tych elementów nie wykorzystamy już, tych nextowych.
+ I to warto czasami się zastanowić, bo jeżeli mamy ludzi, którzy lubią pisać w next'cie i piszą w nim wydajnie i sprawnie, to panel administracyjny w next'cie też można napisać.
+ Także nie skreślałbym go od razu, ale niekoniecznie zawsze jest to dobry wybór. Dlatego ja bardziej idę w tym kierunku SPA, SSR i teraz żeby rozumieć dostępne opcje, bo to nie jest tak, bo tutaj cały czas pada nazwa next, to nie jest tak, że next jest jedynym wyborem.
+ W Vue mamy Nuxta, w Angular'ze wydaje mi się, że było coś jak Angular Universal, a jeżeli używacie Svelte, to jesteś taki jak SvelteKit, który jest takim odpowiednikiem SSR.
+ I jeszcze jest Remix, który gdzieś tam sobie działa. Więc wszystko to są jakieś opcje, które warto sobie po prostu rozważyć. Jeżeli jest coś, w czym czujecie się silni, to jakiś framework wybraliście, jesteście Team React, Team Angular, to od razu zastanówcie się, czy macie właśnie tą wersję nie SPA'kową i czy potraficie w niej pracować, bo to jest istotne w którymś momencie, żeby po prostu sobie to doświadczenie też nabyć.
+ I bardzo fajną rzecz powiedziałaś, to przy tym drzewku decyzyjnym, w czym czujecie się mocni albo czy chcecie się czegoś nauczyć.
+ Dokładnie, dokładnie. Natomiast sam framework, jak już wybierzemy, no to techniczne potem powinno być z górki, nie?
+ Tak, tak, potem już po prostu tylko kliku, kliku, spacja, tap i napisane.
+ No właśnie, w czym napisać?
+ Właśnie, w czym napisać? W edytorze.
+ No tak, edytoru nie musimy omawiać.
+ Nie, nie, nie, to na następny odcinek.
+ My piszemy wszystko w TypeScriptie, chociaż nie zawsze jest to konieczne, tak bym powiedział.
+ Czasami ten TypeScript może być nawet wyrost, jeżeli piszemy jakąś małą aplikację, jesteśmy czasami, nie mamy jakichś wielkich zależności na tym backhandzie itd.,
+ to czasami można to po prostu szybko machnąć sobie w JavaScriptie, jeżeli ktoś nie zna TypeScripta.
+ To ja bym powiedział, jeżeli ktoś nie zna lub jeżeli ktoś po prostu już na starcie nie ma gotowca, bo jeżeli masz gotowca, który od razu to setupuje.
+ Znaczy wybierając Angulara na przykład już nie masz opcji.
+ Wybierając Angulara bierzesz TSA, ale tak naprawdę w wielu językach, w wielu frameworkach obecnie startery wszelkiego rodzaju gotowce praktycznie od razu wchodzą z TypeScriptem, nie?
+ Tu bym dodał jeszcze taką rzecz jak zależności i biblioteki, z których będziemy sobie korzystać, bo wiesz jak chcemy coś egzotycznego czasami to może gdzieś nam to się odbić.
+ I szczególnie przy takich rzeczach jak, nie wiem, Vue czasami jest jeszcze problem z TypeScriptem, dwójka nie miała natywnego wsparcia, jeżeli ktoś by jeszcze miał jakiś projekt w dwójce, no to to może być problematyczne, my się też z tym kiedyś zderzyliśmy.
+ Przy trójce zgłaszają tam chłopaki jakieś problemy czasami, no ale jednak ten TypeScript daje nam zawsze jakąś tą przewagę, kontroli nad tym co się dzieje w naszej aplikacji, więc jeżeli nie ma przeciwwskazań to wybieramy TypeScripta, my zawsze wybieramy tego TypeScripta.
+ Myślę mi sobie, że to też widać trend, tam za każdym razem jak przeglądamy te statystyki z ankiety na Stack Overflow te coroczne, nie, co tam tak naprawdę, jak wygląda development obecnie, to widać po prostu, że ta liczba stopniowo, ten procent wykorzystania TS-a w projektach znacznie wzrasta, nie, z każdym rokiem, z każdym miesiącem.
+ W naszym state of frontend, które też robimy tak mniej więcej co dwa lata, to też cały czas ten TypeScript rośnie.
+ To widać, nie, to widać i to działa, nie.
+ Także polecamy TypeScript.
+ Polecamy, lecz i tak, ja jestem wielkim fanem, nie ukrywam, że jeżeli byśmy teraz gadali o back-endzie to prawdopodobnie bym powiedział dokładnie to samo, nie.
+ Taby i spacja proofed.
+ Taby, o dokładnie, musimy taką pieczątkę dać, nie.
+ Wysyłacie na nasze, wasze wiesz, startery i będziemy je analizować.
+ Oj, tego bym się obawiał.
+ Nie, nie, nie, nie, nie, nie, dobra, nie wysyłać, Adamowi możecie wysyłać.
+ Oby nie.
+ Ale możecie, jeżeli macie jakiś fajny kod to śmiało wrzucajcie na tsch.io/programowanko na nasz Discord, tam jestem pewien, że wcześniej czy później spojrzę i jestem w stanie dać jakieś...
+ Tak, a nawet jak my to jest tam trochę też ludzi, którzy jednak na tym programowaniu się trochę znają,
+ więc znajdziecie ktoś, kto wam chętnie pomoże i oceni waszą pracę, bo was tam zmiarzy i powie "nie, źle".
+ Nie, no, o tym jak robić code review to już mówiliśmy, mam nadzieję, że wszyscy przesłuchali, a jak nie to będziemy odsyłać.
+ No, ale dobra, mamy framework, mamy język, piszemy kod, nie, i teraz dla mnie w tym momencie od razu pojawia się szereg powiedziałbym nawet milion tematów, nie.
+ Tak, i teraz możemy porozmawiać o nich nie po kolei, po prostu możemy rzucać...
+ Tak, jak ja myślę pisanie kodu na front-endzie to od razu myślę "kurde, to musi wyglądać".
+ To musi, no kod zawsze musi wyglądać.
+ Kiedyś pamiętam, że zawsze mnie to wkurzało, bo musiałem każdy komponent od zera budować. I jak to teraz jest?
+ Oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj, oj. Nie, no, teraz jest trochę łatwiej. Mamy jakieś UI-kity porobione. Warto znać przynajmniej jeden jakiś UI-kit, ja polecam osobiście materiala, on jest bardzo wdzięcznym UI-em, bo można go dość mocno modyfikować, mieć nad nim fajną kontrolę, także zawsze warto mieć jakieś rozwiązanie w zanadrzu, no, ale nie bać się poznawać też innych.
+ My naszym docelowym takim pierwszym głównym wyborem zawsze będzie ten materiał, jeżeli to jest jakaś tam appka, jeszcze panelowa, że tak powiem, adminowa, to już w ogóle, aczkolwiek warto tutaj mocno współpracować z działem designu, żebyście byli zawsze on the same page, jak to mówią, na tej samej stronie i oszczędzi wam to dużo pracy i nerwów, bo jeżeli designer będzie wiedział na jakim, na jakim frameworku UI-owym wypracuje,
+ to powinien też znać jego ograniczenia, a więc ta wasza współpraca powinna być ok i nie będziecie musieli dużo pisać ciężkich rzeczy.
+ Wydaje mi się, że to jest taki często pomijany punkt, że, wiesz, developujemy appkę i deweloperzy mają w głowie, że to będzie material, po czym design kompletnie o tym nie wie i zaczyna projektować coś w sposób taki, że to praktycznie jest albo, znaczy możliwe jest wszystko, ale pytanie ile czasu będzie wymagało, żeby to dostosować, nie?
+ Znaczy, wiesz co, my jakiś czas temu już staramy się, już wdrożyliśmy tak naprawdę taki proces tej współpracy, żeby ona była bardzo też ustrukturyzowana designu z front-endem, więc mamy jakieś design review, czyli najpierw deweloperzy sprawdzają, co tam designerzy narysowali i od razu właśnie wyłapujemy, staramy się wyłapać te wszystkie punkty, że "Hej, słuchaj, jeżeli zrobisz ten date picker, to ja go będę robił 5 dni, ale jeżeli byś użył tego, to on będzie w 3 godziny."
+ I czasami idziemy na jakieś kompromisy, ale czasami się po prostu nie da, bo klient chce taką i taką wersję i czasami trzeba gdzieś tam to zrobić. I ważnym elementem też jest to, żeby później designer spojrzał na to, co programiści wdrożyli, bo to, że się na coś umówiliśmy, to, że coś zostało zaprojektowane, to nie będę tutaj bronił deweloperów, no ale czasami jest jakaś tam łańska fantazja, pójście na skróty.
+ I te piksele jednak się nie zgadzają z tym, co są w firmie. Adam, widzę, że się zdejczajisz.
+ Nie no, bo to brzmi jak takie frontendowe, powiedziałbym, designerskie wręcz, w tym wypadku Zero Trust, bardzo popularne w security. Nie wiedziałem, że w dewelopmencie też to tak działa.
+ Znaczy właśnie czasami nie działa i te problemy pojawiają się po czasie, więc ja wychodzę z założenia, że lepiej jak to wyjdzie od razu, a nie później.
+ Nie no, widać, że Zero Trust jest, przenika wszystkie warstwy.
+ Tak jest, ale powiedzmy, że to Zero Trust jest dwustronna. Dobra, i żeby też tak nie skazywać designerów tylko na jeden framework, bo szybko tego nauczyliśmy, no to warto mieć coś w zanadrzu, coś bardziej kastomizowalnego.
+ My osobiście poszliśmy w Tailwinda z jakimś headless UI'em.
+ Wydaje mi się, że to też jest dość popularny wybór, bo tak widziałem, że bardzo często się pojawia i w ogłoszeniach, i w wielu projektach tworzonych, czy to nawet w jakichś starterach i tak dalej.
+ Tak, Tailwind czasami hejtowany, czasami kochany. Wiesz, to jest tak jak pisanie kiedyś w Woodstrap'ie się pisało, dodajesz masę klas i tak dalej.
+ Możesz sobie to jakoś tam uporządkować, wiesz, importować sobie te klasy odpowiednio, bla, bla, bla. Ja lubię, ale zauważyłem, że ludzie mają duże problemy z CSS'em po długiej pracy z Tailwindem.
+ Znaczy Tailwind daje ci tak dużo rozwiązań, że ty do CSS'a to zaglądasz bardzo, bardzo rzadko. Potrafię sobie wyobrazić sytuację, że jeżeli masz szereg gotowców, i to jest w ogóle cena, to to jest taki, to jest też powód, dla którego w sumie kiedyś mówiliśmy i dalej mówimy, że trzeba znać język, żeby naprawdę potem optymalnie używać framework, bo pamiętajcie, że jest pewna cena za to, że jeżeli nauczycie się framework'a, to będziecie wiedzieć jak działa tam framework, ale to nie znaczy, że wiecie jak.
+ To co tam się dzieje, naprawdę działa. I to samo jest z Tailwindem. Będziecie znali framework, będziecie wiedzieli jak on funkcjonuje, ale jak naprawdę zrobić taką animację, czy jakieś przejście, może być ciężko.
+ Prawdopodobnie nie będziecie o tym wiedzieli jak to zrobić. I teraz jeżeli się pojawi sytuacja, że nie będziecie mogli tego wykorzystać w projekcie, tylko będziecie musieli to zrobić od ręki, o ile nie poświęciliście trochę czasu, żeby wejść w głębie i zrozumieć, jak taką animację.
+ No to nagle okazuje się, że wasza wydajność już nie jest na poziomie 90, tylko na poziomie 5.
+ Tak, także warto jednak tego CSSa znać. Dziewczyny i chłopcy, przecież to frontend polega na CSSach, to działa skrytnie, to jest tylko dodatek.
+ Tak, dzisiaj tak bardzo, tak wiele punktów wejścia mi dajesz, ale dzisiaj się będę powstrzymywać.
+ Ja ubolewam czasami nad tym, że ten CSS jest traktowany bardzo po macoszemu. Nie wszyscy lubią to. Myślę, że na Beckendzie też się znajdą jakieś takie warstwy, za którymi nie wszyscy przepadają, ale jednak to jest bardzo ważna część naszej pracy.
+ I uważam, że każdy powinien tego CSSa znać. Może nie musi go lubieć, ale powinien go znać, powinien znać jakieś, wiesz, podstawowe rzeczy, chociaż nie wiem, albo może nie tyle podstawowe, co ważne w danym czasie, czyli nie wiem, każdy powinien znać grida, każdy powinien znać flexa, już wiesz, nie każde, nie każde, każdemu znać jakichś floatów, nie floatów.
+ Każdy powinien potrafić wycentrować boxa. Diva na środku strony, tak, dokładnie. Jak to zrobi, tak to zrobi, ale powinien to w nim zrobić.
+ Najtrudniejsze zadanie rekrutacyjne - wycentruj Diva. Ja centrowałem na tablicy, jak przychodziłem do TSH. Mieliśmy linijka, tak, okej, mierzymy. Miałem takie pytanie na przykład, i stałem przed tablicą z markerem i musiałem tego Diva wycentrować. Chyba się udało, bo tu pracuję.
+ Ja widzę, Andrzej, że masz ciekawe opowieści, jak przychodziłeś do TSH. Teraz tablica, wcześniej biurko.
+ Ja wam opowiem historię o tym, jak nakłamałem, o Wiedźminie, ale to...
+ Przyjdzie na to pora.
+ No dobra, mamy UI, mamy kse-komponenty, załóżmy, że sobie tutaj coś poskładaliśmy i co? I chcę to jakoś sprawdzić, że to działa. Oczywiście standardowo wchodzę, odpalam apkę, klikam, nie?
+ No i nie działa.
+ No i nie działa.
+ A dlaczego? U mnie działa.
+ U mnie działa, u ciebie nie. No ale dobra. Testowanie.
+ Testowanie. Bardzo ważna rzecz. Kiedyś mniej ważna z tego, co orientuje się na rynku. Nie wszystkie firmy się do tego tak podchodzą, że te testy jednak dają nam wartość.
+ Nie wszyscy klienci tego chcą, jednak my to stawiamy jako must have, jeśli chodzi o testy unitowe i tak dalej. My z racji tego, że jesteśmy firmą, która większość projektów ma na Reakcie, bo nie chcę powiedzieć, że wszystkie, no używamy React Testing Library.
+ Ale jeśli chodzi o testy, te unitowe, to jest jedna rzecz. Bardziej bym się, ich nie trzeba aż tak mocno konfigurować, to jest raczej w frameworkach już zawsze skonfigurowane, ale warto pokusić się o testy end to end i czy to będzie playwright, czy to będzie cypress.
+ To warto sobie taki boilerplate zrobić, bo te testy się często, znaczy te testy się konfiguruje tak samo, a zajmuje to zawsze trochę czasu, więc jakbyście sobie budowali jakiś swój starter, jakiś swój boilerplate projektowy, to możecie sobie właśnie przygotować też środowisko testowe od razu.
+ Kiedyś też widziałem, że cypress właśnie był bardzo popularny, ale ostatnimi czasy tak coraz częściej widzę, że idziemy w kierunku playwrighta i to ma pewną zaletę.
+ Widzę po prostu, że dla developerów playwright jest bardziej taki powiedziałbym przystępny w wielu aspektach, bo nie ma jakichś swoich własnych dziwacznych składni, tylko tak naprawdę klepiesz to co chcesz, żeby to się stało i to się dzieje.
+ Tak, ale nie hejtowałbym też cypressa.
+ Boże nie hejtuje, bardziej po prostu mówię, że pod względem elastyczności playwright jest trochę wyżej. Tak i tutaj uważam, że jak będziecie zaczynać jakiś projekt, albo nawet jak już macie projekt i nie macie w nich testów end-to-end, to mega warto sobie to dodać, sprawdzić, to nie jest nic trudnego, a daje wam super wartość później.
+ Wiele frameworków do testowania end-to-end w ogóle ma, jeżeli poszukacie na githubie czy gdzieś, to ma w ogóle gotowce takie, które pozwalają wam już potem klikać po waszej stronce i wygenerować tam kod. Ten kod nie będzie najwyższej jakości, ale zapewniam was, że zadziała.
+ To, na co tam warto zwrócić uwagę, to jakieś, zapomniałem słowa, zaraz mi podpowiesz, ja cię naprowadzę, tylko jak to jest słowo. Potrzebujesz dane, które nie pochodzą z serwera, tylko na przykład z jakiegoś pliku.
+ - Na przykład Moki. - Moki, dokładnie. Także to warto sobie gdzieś tam też zawsze poustawiać, żeby właśnie stymulować te dane u siebie lokalne, a nie serwera.
+ Generalnie każdy framework obecnie, w szczególności frameworki testowe, mają już takie fajne możliwości, że możecie całą waszą komunikację w ogóle odciąć od back-endu, całe wasze testy odciąć od back-endu.
+ - I polecam to robić. Nie ufajcie im. - To działa, natomiast tu trzeba pamiętać, że to jest też potem koszt, że jeżeli będzie zmiana na back-endzie i wy nie zmienicie u siebie, to macie 100% problem.
+ Jest coś takiego, i to jest ciekawa rzecz, co się nazywa testy kontraktowe. I to działa mniej więcej na takiej zasadzie, że front-end testuje się w izolacji, back-end testuje się w izolacji, a potem pomiędzy nimi jeszcze macie wystawiony kontrakt.
+ I ten kontrakt to jest właśnie to na podstawie czego tworzycie Moki na front-endzie, Moki na back-endzie, a potem za każdym razem jak deployujecie to sprawdza czy wersja, która jest po lewej i po prawej, czyli na front-endzie i na back-endzie, czy ona jest spójna.
+ To nie jest, to się wywala i wtedy macie pewność, że apka nie będzie działać.
+ - Kiedyś prowadziłem uszanowanko o kontraktach. - No to... - Nie wiem czy to jest na YouTubie.
+ - Jest na YouTubie. - To może gdzieś znaleźć. - Chyba nie uszanowanko, ale jeden z naszych webinarów, ale tak na pewno jest coś takiego.
+ - Uszanowanko też, no ale to OK. - Śmiało, jeżeli was to interesuje to sobie zobaczcie. Są też fajne frameworki właśnie do testów kontraktowych.
+ To jest w ogóle cała osobna działka testowania niepowiązana stricte z Entuend.
+ No ale dobra, załóżmy, że mamy to przetestowane. Używamy jakiegoś runnera, Jesta, Moki, co tam tylko chcecie. Działa to fajnie.
+ No ale większość aplikacji, duża część aplikacji obecnie to nie są takie, wiesz, trywialne systemy, gdzie, nie wiem, wyświetlronkę.
+ Jak takie landingi mamy zrobić, to to jest proste. Często musimy zarządzać jakimś stanem, jakimiś obiektami wewnątrz systemu.
+ Jak to teraz wygląda? Ja jestem z czasów, kiedy wszędzie pakowaliśmy Redux. - Ja też.
+ - Też jestem z tych czasów. No tak, teraz nie zawsze jest to Redux, aczkolwiek nie hejtujmy Reduxa, bo on jest w niektórych przypadkach bardzo fajny.
+ Tutaj właśnie przy tym zarządzaniu stanem też warto sobie zrobić taką decyzyjność, zapoznać się z tymi wszystkimi frameworkami też do, czy tą bibliotekami do zarządzania stanem.
+ Mamy Reduxa, mamy Mobexa. Przy Reduxie polecam sprawdzić tą wersję Redux Toolkit, która dość dużą część pracy wykona za was, nie ma aż tak dużo tworzenia kodu.
+ Redux jest fajny, bo go się fajnie debaguje też tak naprawdę. Dla mnie jest przejrzysty, ale ja znam tego Reduxa, bo z nim dużo pracowałem.
+ Aczkolwiek każdą aplikację, którą teraz robimy, to zaczynamy kontekstem, czyli kontekst API z Reacta.
+ No i tak tutaj patrząc, no to wiadomo, w innych frameworkach może ten Redux, może ten Mobex, może coś innego się tam przyda, ale zarządzanie stanem też powinniście dobierać pod dany projekt.
+ To nie jest tak, że w każdym projekcie każde rozwiązanie będzie idealne. Tu jest to samo, co przy wyborze frameworku, tak samo tutaj potrzebujecie też się mocno nad tym zastanowić.
+ I teraz to jest też takie dla mnie dość interesujące, bo z czasem w którymś momencie też możecie się przyzwyczaić, że nie wiem, zawsze po prostu pakujecie Reduxa.
+ I prawdopodobnie to jest ważne, żebyście potrafili też wyjść trochę z tej strefy komfortu, bo wcześniej czy później napotkacie się na sytuację, kiedy nie dostaniecie tego waszego najbardziej ulubionego podejścia.
+ Nie musieli to zrobić w troszkę inny sposób. Warto w ogóle rozumieć też tak trochę niskopoziomowo, jak to tak naprawdę funkcjonuje.
+ Ja też jestem wielkim fanem Reduxa. Długo zajęło mi, żeby przestawić się na kontekst, głównie przez to, że aż tak często po prostu już nie pracowałem na froncie.
+ Natomiast to nie jest tak, że kontekst jest słaby, że Redux jest słaby.
+ Boże, to są podobne rozwiązania nawet bym powiedział. Kontekst jest super. My używamy kontekstu, dla nas to jest wybór numer jeden.
+ Ale też trzeba go troszkę się nauczyć i tak naprawdę na tym kontekście zbudować sobie swojego Reduxa. On będzie trochę lżejszy, trochę bardziej wydajniejszy.
+ Nie potrzeba nam kolejnej zależności, ale są projekty, gdzie na przykład mamy bardzo dużo operacji na tych danych, które trzymamy w stanie, przekazujemy je w bardzo wiele miejsc.
+ I w takim przypadku ten Redux jest po prostu wygodniejszy do zarządzania tym.
+ Ale się zgadzam, że im więcej takich danych, które będą rozrzucone po całej aplikacji, mają się agregować, synchronizować, to prawdopodobnie dobrze pomyśleć.
+ Redux albo Mobex. Przyglądam się szczerze, że nie pracowałem z Mobexem, ale deweloperzy mi go też gdzieś tam zachwalali, więc to też warto gdzieś tam rozważyć. I tak jak mówię, to jest dość ważna rzecz przy robieniu aplikacji, tak jak ten framework. To tak samo to zarządzanie stanem, bo później mieszać te dwa zarządzania stanem, albo wychodzić z jednego, albo później to dodawać, da się to zrobić? Tylko po prostu będzie to duży nakład pracy.
+ No ale właśnie, my siedzimy na Reactie, więc mamy też cały taki temat związany z hookami, bo obecnie React to są hooki i dużo z tych hooków jest wbudowane w sam framework, ale są one bardzo genericzne.
+ I czasami wymyślanie tego po raz kolejny jest trochę bezsensowne. I teraz pytanie, czy mamy po prostu jakieś takie zestawy hooków, które warto znać, jeżeli ktoś właśnie pracuje w Reactie?
+ Warto i warto też swoje customowe hooki, które sobie piszecie, zawsze je gdzieś osobno zapisywać i dodawać sobie do tego startera czasami. My na pewno mamy hooki, jeśli chodzi o całą komunikację z API.
+ Tam mamy hooki porobione, mamy hooki porobione, które wykorzystujemy przy autoryzacji, przy pobieraniu użytkownika itd. Hooki do, nie wiem, teraz musiałbym, nie wiem, jakieś tam do zarządzania media query nawet na przykład, nie?
+ Czyli mamy taki swój zestaw hooków, one są dostępne nawet do nas w starterze, więc jak ktoś będzie miał ochotę może sobie ten starter przejrzeć, on jest dostępny publicznie.
+ To są hooki, które my po prostu wykorzystujemy praktycznie zawsze w każdej aplikacji, nie? Więc uważam tutaj, że każdy jak ma jakiś swój styl pracy, to oprócz tych właśnie hooków
+ generycznych w reakcie, które są, które są zawsze dostępne i każdy powinien je znać i sobie z nimi pracować, to te custom hooki prędzej czy później się pojawią. I tutaj bym wszedł jeszcze w jeden temat taki właśnie od razu. My do hooków i do tworzenia komponentów nawet sobie zrobiliśmy plopa, a plop to jest nasze narzędzie do generowania plików z kodem.
+ Wiecie, jeżeli mamy jakiś schemat, jeżeli mamy jakąś strukturę, która się powtarza i widzimy, że nie wiem, będziemy 10 razy robić to samo, nie wiem, strukturę typowego hooka, nie?
+ Tu plik z hookiem, tu testy, tu coś, blablabla.
+ To zamiast za każdym razem od nowa robić, to są do tego narzędzia jest plop i plop jest taką bardzo integralną częścią naszych aplikacji, które budujemy.
+ Dokładnie. I to też jak sobie zobaczycie w tym naszym starterze, na przykład my tam akurat mamy w plopie właśnie chyba generowanie hooków i generowanie komponentów.
+ No to są rzeczy, które się pojawiają zawsze w aplikacji. Czy tego chcemy, czy nie. Za chwilę zrobimy custom hooka, za chwilę będziemy musieli dawać swoje komponenty, więc tego sobie korzystamy.
+ Ale to zawsze można rozbudowywać. Tak? Każda aplikacja jest inna. Jeżeli widzimy właśnie ten schemat, tą powtarzalność, że nie wiem, tu potrzebujemy stworzyć plik i jak tworzymy ten plik, to potrzebujemy jeszcze inny i potrzebujemy jeszcze inny i one zawsze mają bazową wartość taką samą, no to jak najbardziej można sobie robić te plopy.
+ Natomiast fajną rzecz też powiedziałaś, że dużo właśnie takich rzeczy customowych robimy. To nie są tylko właśnie takie rzeczy typu hooki, tylko wiem też po prostu, że to jest też coś warto, o czym warto pamiętać.
+ Praktycznie każda aplikacja, którą będziecie budować prawdopodobnie będzie miała jakąś formę autoryzacji i uwierzytelniania.
+ Formy są różne, schematy są różne, flow może być dziwaczny, wygląd może być różny, ale suma sumarą wcześniej czy później do tego dobijecie, że musicie jakoś zarządzać tokenami, musicie mieć obsługę pewnych standardowych flow typu nie wiem, przypominanie hasła, logowanie i tak dalej.
+ To warto mieć starterze. I to są rzeczy, które warto sobie zrobić. My większość komunikacji obecnie naszej to jest JWT. Nie ma co ukrywać tak naprawdę, jeżeli chodzi o uwierzytelnianie i autoryzację.
+ Tak, ale wiesz, nawet gdyby to się zmieniło i miało być coś innego, to duża część tej autoryzacji, którą już masz napisano i tak ci zostanie. To najważniejszy element jeszcze tak naprawdę komunikacja z back-endem. I warto sobie tutaj zrobić takie dwie wersje tego startera.
+ Jedna z GraphQL, druga normalnie gdzieś tam z restowym API. To będzie zawsze. To będzie zawsze, a ta konfiguracja też się przydaje. Warto sobie też tam porobić jakieś nie providery, ale też interceptory, które gdzieś tam będą nam przekazywać jakieś dane. Także to warto o tym pamiętać.
+ Takie proste flow, które zawsze się powtarza. Jeżeli macie JWT prawdopodobnie ktoś wam rzuci temat, że musicie mieć obsługę refresh tokenów. Zapewniam was, że po raz dziesiąty budować tego samego zestawu kodu nie będzie wam się chciało.
+ Będzie wam się chciało i zaczniecie go kopiować ze starych aplikacji, gdzie coś już mogło zostać zmienione, bo akurat sytuacja tego wymagała. Nie będziecie o tym pamiętać, więc warto mieć tą wersję taką bazową, tą taką podstawową, która działa poprawnie, zawsze mieć w tym starterze.
+ I wersję bazową ze wszystkimi poprawkami, jeżeli ktoś znajdzie jakiś błąd, przypadkiem jakiś edge case. To jest super ważna rzecz, o której teraz powiedziałeś. Ja chciałem do tego później nawiązać, ale powiem to już teraz. Jeżeli, jeżeli decydujemy się na budowę startera, to musimy zawsze pamiętać, że trzeba ten starter aktualizować.
+ Nie jest tak, że on po prostu zrobię go dzisiaj i on będzie działał przez najbliższe trzy lata. Nie, bo zmieniają się biblioteki, bo zmienia się architektura, bo zmienia się coś tam. Nie wiem, trzeba podnieść wersję Reacta, trzeba podnieść wersję Angulara, trzeba zrobić coś innego.
+ Więc zawsze trzeba w tym starterze gdzieś tam sobie patrzeć. Ewentualnie można przyjąć jakąś strategię, że ok, będę to aktualizować za każdym razem, jak będę startować nowy projekt. Nie? Do najnowszej wersji, bo nie wiem, bo startuje projekt raz na pół roku, raz na rok, raz na trzy lata.
+ No, ma to sens. Natomiast tak, najbardziej istotne, co by nie mówić, jest tutaj po prostu utrzymywanie tego, żeby to był up to date i sprawienie, żeby to po prostu funkcjonowało. No dobra, załóżmy, że już mamy kod, mamy wygląd, mamy to przetestowane, wszystko ładnie, pięknie.
+ No to koniec, nie? To dzwonimy do devopsów.
+ No to deployujemy.
+ Może tak są devopsy, nie?
+ No ale właśnie, to devopsy devopsami mówiliśmy o dwóch sposobach. Jest React, aplikacja SPA, albo Angular, aplikacja SPA, ale z drugiej strony możemy mieć aplikację, która SPACom nie jest, czyli SSR, czyli Next. Dużo opcji.
+ Dobra, no to zacznijmy od tej SPAC. To sobie możecie hostować tam, gdzie lubicie. My akurat jesteśmy Amazonowi, więc u nas to leci gdzieś na jakąś S3 przeważnie, jeśli to jest React sam w sobie.
+ Mamy też całą instrukcję przygotowaną. Każdy z naszych pracowników też jest przeszkolony, żeby sobie to umiał sam zdeployować, żeby naprawdę nie musiał do tych devopsów latać.
+ Wiecie, najtańsza możliwa opcja deployowania aplikacji Reactowej to jest zbudować ją webpackiem, czy jakimś buildem, czy innym wytem. W sumie o tym nie opowiedzieliśmy.
+ O właśnie, żeśmy nic nie powiedzieli. Ale dobra, to sobie jeszcze zaraz powiemy coś.
+ No, ale właśnie zbudować ją czymś do postaci kurczę index HTML praktycznie i tam jakiś nie wiem plik JS i wrzucić to tak jak wiecie normalną stronkę statyczną. Nie opakowywać to tam. Widziałem, jak ludzie bawili się, że opakowują to jakieś dokery, deployują na jakichś serwerach.
+ Nie ma sensu. To będzie was tyle kosztować, że się nie opłaci. Podczas gdy wrzucenie tego na E3 albo jakiś cloud storage w Google, albo cokolwiek innego, postawienie nawet przed tym cloud fronta jeszcze, albo jakiegoś CDN na cash, to wyjdzie was, że ten frontend to tam przy sensownym ruchu to może zapłacicie dolara.
+ Tak, tak. Poza tym na AWS można sobie to też zintegrować tak naprawdę z jakimś githubem czy z czymś, no sobie sam to będzie budowa, od razu wrzucam na tą E3, nie będzie tam żadnego problemu.
+ Tam doker się może pojawić, gdybyśmy na przykład faktycznie te testy N2N sobie jakoś chcieli jeszcze wyizolować, to one by mogły być gdzieś tam na dokarze, ale to jest zupełnie, zupełnie inna bajka.
+ React, E3 lecimy i nie ma, nie ma, nie ma najmniejszego problemu.
+ Natomiast jeżeli pójdziemy do Nexta, to tu jest jeszcze łatwiej. Ja tu cię zaskoczyłem teraz. Jeśli pójdziemy do Nexta, no to...
+ Od razu powiem, nie tylko Nexta, bo jeżeli macie Nexta, Nuxta z Feldkita, wszystko działa na tym samym.
+ Jeżeli pójdziemy do Nexta, jeżeli pójdziemy do SSR-a, dla mnie to jest synonim.
+ Jeżeli pójdziemy do tego SSR-a, no to mamy platformy, na których możemy sobie to deployować, tak naprawdę też integrując się tam z GitHubem, czy z czym tam chcemy i jedną komendą w konsoli możemy sobie to puścić.
+ My uwielbiamy Wersela, Wersel uwielbia nas, więc tak naprawdę możemy iść do tego Wersela.
+ On jest fajny do pewnego etapu projektu. Później po prostu jest dalej fajny, tylko już jest drogi.
+ No, jest taki punkt, w którym... Tylko to jest bardzo odległy punkt, naprawdę.
+ Dokładnie.
+ Powiem tak, jeżeli macie taki ruch, to jestem pewien, że macie też odpowiedni poziom revenue, żeby było was stać, żeby zmigrować normalnie na chmurę i samemu to hostować na jakichś tam, nie wiem, ECS-ach, czy innych kontenerowych rzeczach.
+ Tak. Tutaj jeszcze, gdyby nam bardzo zależało na jakiejś wydajności, bo faktycznie mamy duży ruch, no to czasami bywa tak, że właśnie część aplikacji mamy SSR, część mamy generowaną, więc tam też trochę trzeba porobić magii,
+ bo trzeba też odpowiednio te routingi poustawiać, bo część będzie na przykład leciała z S3, tak generowana, część może lecieć z CC2 albo z czegoś innego.
+ Także to, to już są takie bardziej per projekt, duży projekt, który wymaga bardzo dużego performansu set-upy.
+ Ale tak jak Adam powiedział, jak będziecie mieć taki ruch, to na pewno będziecie mieć team, który wam to spokojnie będzie.
+ Na pewno będziecie mieć team, no i wtedy w przypadku Nexta, no to już będziecie musieli skonteneryzować, nie, więc wtedy ten doker się pojawi, chcąc, nie chcąc, po prostu momentalnie.
+ To jest właśnie ta zaleta Wersela, nie, że jeżeli pójdziecie w Wersela, to niezależnie od tego, czy macie Nuxta, Nexta, czy z Feldkita, to nie będziecie musieli sobie tego konteneryzować, nie.
+ I to też powoduje, że lokalnie do pewnego momentu nie będziecie musieli w ogóle, zastanawiać się nad tym, jak zbudować Dockerfile'a i tak dalej, i tak dalej.
+ To jest, to widać, że to jest ciężkie. Powiedziałbym, na break-end'zie to jest trochę tak, że wszyscy się już przyzwyczailili i potrafią to robić. Na front-end'zie to widać, że jeszcze jest nowo, nie.
+ Tak, ale no bo to później, tu problemy się pojawiają tak naprawdę przy tym ciągłym dewelopmencie takim lokalnym, gdzie my potrzebujemy ten hot reload, ten doker nie zawsze z tym działa.
+ I stąd się bierze ten główny, główny problem tego dokera lokalnie.
+ Natomiast tak jak mówiłem, da się go wyeliminować, jeżeli chodzi o deployment. Do pewnego momentu Wersel naprawdę to nie jest żadna reklama, po prostu to działa i działa szybko i widać, że po prostu ludzie lubią.
+ No i jest odpowiednio taniej do tego, co oferuje.
+ No właśnie, więc w tym momencie mógłbym powiedzieć, że mamy zamknięty cały proces.
+ Zrobiliśmy appkę.
+ Tylko teraz pozostaje kilka takich kwestii, czy ta appka jest dobra, czy jej jakość wykonania jest poprawna, czy użytkownicy tak naprawdę są w stanie ją wykorzystywać w sensowni, czy ona tak naprawdę ma dobry UX, czy działa wydajnie.
+ To są wszystko takie tematy, które też...
+ Postprodukcyjne.
+ Tak. Powiedziałbym, quality pewnie nie.
+ No ale właśnie, to może zacznijmy od takiego tematu dość znanego ostatnio. Accessibility.
+ Tak. Accessibility to jest temat, który się wiąże też już tam wcześniej z działem designu, tak jak już rozmawialiśmy o tym UI-u.
+ To to accessibility na dzień dzisiejszy jest bardzo ważnym elementem. My też u nas w firmie stawiamy bardzo duży nacisk teraz na to.
+ I jeśli chodzi od strony kodu, to jest nieduży narzut, żeby to ogarniać. Są do tego jakieś tam biblioteki.
+ Ale tak naprawdę zachowanie jakichś pewnych standardów, typu wiesz, wpisywanie titlów nawet tam, gdzie są potrzebne altów i tak dalej, to jest dość prosta rzecz.
+ To na co warto zwrócić uwagę, to później jakieś tam kontrasty, niekontrasty i to wszystko w zależności od tego, czy pracujemy z designerem, czy jednak nie.
+ Jeżeli jest designer i on też wie, że to ma być accessibility, to on już powinien gdzieś tam o te kontrasty, o te kolory, o odpowiedniej odległości między elementami zadbać, bo to wszystko jest brane pod uwagę.
+ A my powinniśmy zadbać o tą czystość w kodzie. Tak, pamiętajmy, że accessibility to też są site-readery, które czytają ten kod i później tłumaczą go na jakieś tam mowę ludzką, tak naprawdę.
+ I do tego też trzeba podchodzić gdzieś tam z głową, żeby to miało ręce i nogi. Pamiętajcie, że on przeczyta każdy element, nie?
+ Więc warto, żeby on czytał to, co powinien, a niektóre rzeczy nawet pomijał na stronie, żeby nie czytał pusty element, pusty element, pusty element.
+ Witam Cię na mojej stronie, pusty element, pusty element. Także o tym trzeba pamiętać.
+ Można to sobie też sprawdzać online, są do tego narzędzia, które nam weryfikują to accessibility, dają od razu wskazówki.
+ Nawet Lighthouse ma takie skory, jeśli chodzi o accessibility. Więc warto o tym pamiętać i naprawdę minimalny narzut, żeby to miało ręce i nogi.
+ No właśnie, skoro powiedziałaś już Lighthouse, to prócz accessibility jest tak naprawdę szereg fajnych rzeczy, metryk, o których warto wiedzieć, że można robić, nie?
+ Lighthouse to jest jedno, to jest combine, tak naprawdę, narzędzie, które dosłownie mierzy wszystko, nie?
+ Tak, i to jest taki must have, tak naprawdę, nie? Jeżeli potrzebujecie, wiecie, wiedzieć, jak szybko tak realnie renderuje się Wasza strona, to Lighthouse jest prawdopodobnie najlepszym narzędziem do wyliczenia.
+ Tak, i bardzo fajne gdzieś tam wyniki daje też od razu ze wskazówkami, co jest do poprawy, co jest niepoprawnie, gdzieś tam, nie wiem, nawet jak nie ma jakiegoś gzipa na serwerze, no to też Wam o tym powie.
+ Jest Lighthouse, jest GTmetrix do tego, to są tam bliźniacze gdzieś tam narzędzia. Warto to sprawdzać, warto czytać i wdrażać te zalecenia, które tam są.
+ Na pewno dzięki tym zaleceniom nauczycie się robić dużo fajnych rzeczy, typu, nie wiem, jakieś zarządzanie obrazkami WebPi, które nie zawsze są obsługiwane, więc trzeba się nauczyć, żeby zrobić fallback itd.
+ To Wam wyjdzie, jak będziecie mieć appy produkcyjne, z których korzystają ludzie, to na pewno Was to trafi, więc warto znać te wszystkie metryki.
+ No ale właśnie, Lighthouse to jedno, ale są jeszcze inne metryki. Co jeszcze mierzycie?
+ No jeszcze możemy na przykład mierzyć hot jarem, jak tam użytkownicy klikają sobie po stronie, sprawdzać jak to działa i to już jest bardziej też takie UX-owe narzędzie, które nam mówi, że hej, słuchajcie, jeżeli te call to action damy w innym miejscu, to ludzie będą to lepiej czytać.
+ Do tego w ogóle są całe zasady, jak budować flow na stronie jakichś tam wersji itd., że ludzie czytają odtąd dotąd i ten hot jar nam to świetnie pokazuje, jak ludzie, jak kursor na przykład na stronie lata.
+ Teraz pamiętajcie, hot jar w większości tych systemów, on ma taki próg darmowy, kiedy można się tym pobawić, natomiast też pamiętajcie, że te systemy dosłownie nagrywają to, co widzi użytkownik i ich też się trzeba nauczyć używać, bo są specjalne tagi, specjalne klasy CSS-owe, które ustawiacie na elementy, które chcecie, żeby nie było widać.
+ A takim elementem może być numer karty kredytowej, no chyba że chcecie, żeby było widać.
+ To dobrze, że o tym powiedziałeś. Każdy z tych czy nawet ten jakiś tam analytics itd. Najprostszą opcją jest po prostu wrzucenie tego na stronę, ale pamiętajcie, że te wszystkie rzeczy zawsze można konfigurować.
+ Zaglądnijcie zawsze do dokumentacji tych bibliotek, tych rzeczy, które dodajecie do strony. Taka jeszcze uwaga, jak już dodajecie hot jar, dodajecie sobie, nie wiem, analytics, zaraz się pojawi pewnie jakiś sentry do logów, o którym pewnie zaraz na mnie zapyta, to to też spowalnia czasami stronę, więc to też może wpływać na wasze wyniki w jakimś GT-metrixie albo Lighthouse.
+ Właśnie taką historię wam mogę opowiedzieć. Kiedyś przez chyba dwa tygodnie debugowaliśmy z jakiego powodu strona się wywala albo co jakiś czas, okazało się, że ktoś raz na jakiś czas wrzucał do Google'owego GTM'a kod.
+ GTM to jest takie coś magicznego, co pozwala wam tak naprawdę, w sumie marketingowi, wstrzekiwać kod do waszej strony. Wszystko ładnie, pięknie, dopóki ktoś wie, co wstrzykuje i przypadkiem wam stronę nie psuje.
+ Albo co gorsza, potem się zastanawiałem, czemu mieliśmy, nie wiem, renderowanie stronki w 30 milisekund, a nagrywamy w 3 sekundy i co jest? Co developerzy popsuli?
+ No, ale to tak jest. GTM'y są dobre. Bardzo fajne narzędzie i każdy frontendowiec powinien je znać.
+ Tak, wiedzieć, że jest i jak coś to pierwsze pytanie, jeżeli ktoś wam mówi, że coś wolno działa, a zmieniająście coś w GTM'ie.
+ Tak.
+ Tak? Ok.
+ To wywalamy. No, ale właśnie tutaj jeszcze warto też sprawdzać, co się dzieje na tej stronie, na przykład jeżeli lecą jakieś błędy, to my korzystamy z centry.
+ One też mają jakiś tam darmowy pakiet.
+ Tak, tak. I to w ogóle, znaczy wydaje mi się, że to może być trochę, wiesz, takie nieintuicyjne dla wielu osób, że po co logowanie błędów na frontendzie?
+ No, jednak się przydaje.
+ Tak może być. Ja pamiętam, że jak zaczynałem, to trochę się zastanawiałem, po co. Przecież to backend ma jedyne słuszne, poprawne, prawile błędy. A tu nagle okazuje się, że na frontendzie też bez problemu można to podpiąć i ma to sens.
+ Tak, tak, jak najbardziej.
+ Natomiast musicie uważać, bo pamiętam, że ja kiedyś podpiąłem sobie centry, to jest w ogóle mega proste. To jest tak proste, że chyba tam dwie czy linijki kodu i gotowe.
+ Natomiast pamiętajcie, że tam potem w domyślnej konfiguracji dosłownie leci wszystko.
+ Zgadza się.
+ I nie chcecie czasami, żeby leciało wszystko.
+ Zgadza się, tak. To też trzeba sobie skonfigurować. To też jest taka rzecz, gdzie warto na to patrzeć.
+ No. Centry, logi dla mnie to jest tak naprawdę tylko jeden temat, który nazywa się jakość, więc...
+ Jakość to będzie.
+ Jakość to będzie.
+ Nie. W jaki sposób, co tak naprawdę używamy, albo co warto obecnie używać, żeby przypilnować sobie taką jakość kodu frontendowego.
+ No to wiadomo, lintery dobrze pokonfigurowane.
+ Nie jestem fanem jakichś takich linterów, które będą bardzo, bardzo mocno restrykcyjne.
+ Kiedyś mieliśmy tak skonfigurowanego lintera nawet na nazwę commitu.
+ To dalej jest standardowo, ale gdzieś tam staramy się to uprościć.
+ Poza tym ludzie już się nauczyli jak te commity pisać.
+ Znaczy, bo teraz mamy tak, że nie wszyscy mogą wiedzieć.
+ Teraz wykorzystujemy zazwyczaj po prostu schemat conditional commit bodajże, jeżeli dobrze pamiętam.
+ I jest po prostu do tego lipka, która sprawdza, że ma być konkretny schemat, konkretne rzeczy.
+ I w ogóle coś sprawdza, że commit ma być sensowny, a nie...
+ Tak, dokładnie. No, ale wracając do kodu, no to na pewno pretier, który nam odpowiednio to wszystko poukłada.
+ I nie ważne, czy ktoś używa tabów czy spacji, bo finalnie zostanie to przekonwertowane do takiego schematu, na jaki się umówiliśmy i jaki sobie skonfigurowaliśmy w pretierze.
+ Tutaj jeszcze trzeba uważać, bo czasami są ciekawe błędy.
+ Jeżeli obecnie w reakcie... w reakcie to jest mało prawdopodobne, w Angularze myślę, że to jest dość prawdopodobne.
+ Angular jednak dalej bazuje bardzo mocno na klasach.
+ Możecie mieć tak skonfigurowaną długość linii, że pretier wam ją zetnie, a Angular powie, że w tym momencie ten kod jest...
+ nielegalny.
+ No, jest tak, zgadzam się.
+ No, ale tak, pretier, no to przetestujcie sobie albo się umówcie, że klasa nie może mieć więcej niż 7 liter.
+ Tak, jeszcze długość linii, że nie może przekraczać, nie?
+ Do tego jak S-Lint albo TS-Lint.
+ No i co, sprawdzamy te comity, wszystko gdzieś tam.
+ Tak, żeby tu rzucić TS-Lint już nie, tylko ES-Lint.
+ Tak.
+ No, natomiast właśnie takie narzędzia, żebyście rozumieli, analiza statyczna, mega pomocna, jeżeli możecie sobie pozwolić na postawienie,
+ albo macie dostęp do SonarQube'a, też sobie go podepnijcie, super działa, nie?
+ Tylko to już jest zabawka, która wymaga postawienia licencji.
+ Jest wersja darmowa, ale musicie ją gdzieś swastować, nie?
+ No, natomiast to nie jest jedyna automatyzacja, którą robimy, bo jest jeszcze jedno narzędzie, które często korzystamy, tak zwane Husky.
+ O, to wspomniałem na początku.
+ O, okej, okej, sorry, to akurat nie usłyszałem.
+ To jest super narzędzie, które automatycznie, nie wiem, na przykład na puszach robi nam pewne czeki, nie?
+ Coś, że jeszcze zanim, nie musimy robić tego na CI/CD, nie?
+ Tak, to jest to, tak jak plopem sobie generujemy jakieś tam komponenty, czy inne rzeczy,
+ to tutaj na tym Huskim właśnie usprawniamy sobie ten flow sprawdzania wszystkich rzeczy po nakomicie, nie?
+ No, to jest takie, wiecie, dość istotne, nie, że im szybszy ten feedback dla was będzie w tym właśnie, w tym takim starterze, tym mniej czasu marnujecie, nie?
+ A największym marnotorastwem jest czekanie, jak się zrobi build, nie?
+ I patrzycie przez tam, nie wiem, parę minut, o, skończył się, nie, i nagle się wywala, nie? I tak, no, okej.
+ Dzięki.
+ Dzięki, od nowa. No to tam zrobię jedną poprawkę, sprawdzę znowu, nie? Do zobaczenia za 5 minut.
+ To jest te, to jest jak z tego mema tam Javowcy, co robi, kompiluje się.
+ Sokojnie, kawka, herbatka, kompiluje się.
+ No, przecież chyba pomyliśmy języki do pracy.
+ Nie, po prostu my dobijamy do tego, żebyśmy mogli tak pracować. My będziemy mówić "buduję się".
+ O.
+ Kompiluje się, buduje się, wszystko przed nami.
+ Czyli to jednak zawsze tego redacta dodajcie.
+ Tak, jak chcecie mieć dużo czasu, to jak naprawdę.
+ Dodajcie wszystko.
+ Jakość, metriki, accessibility, generowanie, deployment, wszystko tak naprawdę z takich ważniejszych rzeczy przeszliśmy,
+ ale jest coś, czego nie poruszyliśmy i to wydaje mi się, że to jest taki kośnie zgody wśród wielu front-endowców.
+ Struktura projektu, nie?
+ Bo ja spotkałem się z kilkoma podejściami, nie?
+ Jedno to jest, że właśnie robimy sobie taki typowy atomic design, wszystko odseparowane, osobne katalogi, a inne,
+ że raczej łączymy ze sobą rzeczy tak bardziej logicznie, nie?
+ Tak i poniż testowaliśmy i jedno podejście, i drugie i wybraliśmy to podejście logiczne w naszym starterze.
+ I to zależy od was i zespołu, w którym pracujecie. Po prostu umówcie się na jedną konwencję.
+ Fajnie, jak będziecie to powtarzać za każdym razem, bo przełączanie się wtedy między projektami jest mega łatwe,
+ bo nie musicie sobie tego kontekstu jeszcze w głowie zmieniać.
+ To jest zupełnie inna struktura, inaczej to działa, więc jak będziecie mieć jedną zunifikowaną strukturę,
+ to po prostu pozwoli wam to łatwiej pracować w wielu projektach, a nawet właśnie pokusiłbym się tutaj,
+ że pozwala nam łatwiej gdzieś tam kopiować te hooki, czy jakieś elementy kodu itd. z jednego projektu do drugiego,
+ czy to nawet z samego startera, albo dodawanie elementów do startera z projektów, w którym aktualnie pracujemy.
+ Ja powiem więcej, ja akurat jestem wielkim fanem tego logicznego łączenia, bo po prostu wszystko masz pod ręką.
+ Bierzesz komponent, on ma testy, bierzesz rozbudowany komponent, który ma zagniżdżone komponenty, wszystko tak naprawdę w jednym miejscu.
+ Jak wejdę w ten katalog, pyk, pyk, pyk, nie muszę skakać i latać po dziesięciu katalogach. Tu osobno katalog testów.
+ Pamiętam, że kiedyś domyślna konfiguracja chyba Angulara była taka, że był katalog na testy i wszyscy tam wrzucają osobno testy.
+ Tu był katalog na coś.
+ Na komponenty, na common komponenty.
+ Dosłownie na wszystko. I potem rzeczy, które były wykorzystane w jednym miejscu, tak naprawdę miałeś w widok stronę użytkowników.
+ Wykorzystywałeś tam konkretny komponent, user list, coś w tym stylu i wszystko było, każda rzecz w innym miejscu.
+ No tak, a z takich rzeczy jeszcze, co można by dodać, o których już pewnie nie będziemy gadać, tyle, ale o czym warto pamiętać.
+ Na pewno skonfigurować sobie routing, ale też zawsze też per aplikacja.
+ Warto rozważyć sobie dodanie jakiegoś systemu translacji do aplikacji, bo to też chwilę zawsze zajmuje jakiś tam skonfigurowanie.
+ Jeżeli korzystacie jeszcze z zewnętrznych narzędzi, gdzie możecie podawać te treści, to warto sobie to skonfigurować.
+ Prędzej czy później to się w aplikacji przyda.
+ A poza tym ja i tak jestem fanem pracy na kluczach, a nie na faktycznej treści.
+ Czyli cokolwiek, co wam obsłuży, jakieś JSONy z kluczami, to będzie wartościowe dla was i powinno się znaleźć w takim starterze.
+ Jakieś tam utilsy, jak macie.
+ No właśnie, Andrzej, a takie biblioteki, które uważasz, że praktycznie zawsze wykorzystujecie?
+ O, wiesz co? Nawet sobie przyjrzałem ten nasz starter.
+ Chyba nie mamy, znaczy inaczej, na pewno mamy jakiegoś akcji osadu o komunikacji na przykład, nie?
+ No mamy te biblioteki nasze UIowe. Pojawiają się jakieś biblioteki typu Luxon do operowania na dacie, aczkolwiek czasami one są po prostu wywalane, jeżeli jest...
+ Zdarzają się takie po prostu projekty, które nie korzystają z tego.
+ No potem przychodzą właśnie te biblioteki, jeśli chodzi o zarządzanie stanem. Nie wiem, czy bym strzelał tutaj, że to jest taki must have.
+ Tutaj jednak zostawiamy sobie taką dowolność trochę, jeśli chodzi o te biblioteki.
+ Czyli trzymamy się tego, co mamy w starterze, tego co używamy w starterze, a nie dodajemy bibliotek nad wyraz, że tak powiem, nie?
+ No ma to sens, ma to sens. To myślę, że w takim razie przeszliśmy przez cały front-end.
+ Wuhuuu!
+ Trochę nam to zajęło.
+ Tak, nie?
+ Trochę nam to zajęło. No będzie około godziny.
+ Ja się bałem, czy będziemy mieli o czym rozmawiać przez 30 minut.
+ Od razu wiedziałem, że to zajmie długo. Wiem, że tak samo zajmie back-end, wiem, że tak samo zajmie QA, DevOps, bo to nie są rzeczy, które da się upchać w jednym odcinku.
+ I ja mam jeszcze parę punktów, których w ogóle nie poruszyłem.
+ No, więc dlatego mówię, że to zajmie długo.
+ Ale to, co teraz tak naprawdę mamy, no to to jest właśnie taki, pokazuje taki nasz obraz, który my zazwyczaj tak naprawdę wykorzystujemy, jakby na tym pracujemy.
+ Mam nadzieję, że to będzie dla was wartościowe, nie?
+ Tak, dawać tam łapki w górę za to.
+ Dokładnie, łapki w górę, lajki.
+ Suby, dzwoneczki.
+ Suby, jak najbardziej, ale też dawajcie komentarze, co wy wykorzystujecie w swoich, w swoich projektach, w swoich starterach, bo to też jest trochę taki feedback dla nas.
+ Jak to tak naprawdę wygląda u was, żeby, żeby też mieć po prostu inną perspektywę.
+ Tak, ja tutaj wam tam też taki protip, w sensie protip. Jeżeli chcecie zobaczyć, jak nasz starter wygląda, nasz starter jest publiczny, podlinkujemy go gdzieś tam pod tym odcinkiem.
+ Więc nie musicie z niego korzystać, ale możecie go tam też potraktować jako inspirację, zobaczyć, jak to wygląda, jak postetapować niektóre rzeczy i tak dalej.
+ Dokładnie. Myślę, że na tym możemy zakończyć dzisiejszy odcinek.
+ Jeszcze raz wielkie dzięki za wysłuchanie nas.
+ Jeżeli będą jakiekolwiek pytania, to śmiało możecie pisać do nas na LinkedIna, możecie pisać na Discorda, ale możecie też wysyłać maile na podcast@shio, gdzie na pewno ja i Andrzej odpowiemy.
+ I co, w takim razie dzięki wielkie wszystkim i do usłyszenia.
+ Dzięki, cześć.

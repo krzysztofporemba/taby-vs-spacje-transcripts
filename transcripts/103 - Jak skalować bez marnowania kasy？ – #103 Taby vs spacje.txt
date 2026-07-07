@@ -1,0 +1,461 @@
+ [muzyka]
+ Witam wszystkich w kolejnym odcinku Taby vs Spacie. Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy budować fajne appki.
+ A po godzinach dzielimy się całą naszą wiedzą, którą zdobywamy w projektów właśnie w tym podcastie.
+ Andrzej, wiesz co najczęściej pada w RFP, które do nas trafiają?
+ Takie stwierdzenie, takie gdybyś miał wskazać jedno zdanie, które pojawia się w każdym z tych dokumentów.
+ Domyślam się, że chodzi o skalowalność rozwiązania, które zrobimy.
+ Dokładnie. Praktycznie w każdym z tych dokumentów, generalnie przy większości projektów jest taka fajna specyfikacja
+ opisująca tonę feature'ów, skupiająca się, że design ma być ładny, dostępny i tak dalej.
+ I na samym końcu taki mały dopisek, wiesz, jedno krótkie zdanie, aplikacja ma być skalowana.
+ Tak, i to za każdym razem, ja się zgadzam.
+ Prosty temat, bo to jest proste, więc po co dawać więcej jedno zdanie, aplikacja ma być skalowana.
+ Bo wiesz, jak budujesz swoją aplikację, to myślisz zawsze, że będziesz mieć te miliony użytkowników itd.
+ A wiesz, że od tylu nie zaczniesz, więc to się musi skalować.
+ To wiesz, to ma sens, nie? Bo po co potem po raz kolejny budować coś lepszego, skoro od razu możemy wydać tonę kasy
+ po to, żeby mieć przygotowane, tak wiesz.
+ Dokładnie, bo to jest wiesz, tak jak, nie wiem, można by to porównać do pociągu, jak masz, nie wiem, pięciu pasażerów,
+ ale przygotowujesz od razu go, że masz tam możliwość do trzepienia dziesięciu kolejnych wagonów, nie?
+ To po co doczepiać wagony? Od razu pojedziemy.
+ Pojedźmy dużym wagonem, yeah!
+ Dokładnie, wiesz, pociąg tutaj na pięćdziesiąt wagonów, tutaj patrzymy w system, w metrykach wychodzi nam, że co,
+ że w tym tygodniu będzie tylko dwóch pasażerów, ale spoko, każdy z nich będzie miał co najmniej dwa wagony dla siebie.
+ No, także ma sens.
+ Ma sens, no, ale możliwe, że w dewelopmencie nie do końca.
+ I to, o czym fajnie wybowa się dzisiaj pogadać, co to tak naprawdę znaczy, pod tym krótkim pojęciem aplikacja ma być skalowalna?
+ Z czym tak naprawdę to wszystko się wiąże, nie?
+ Po prostu wszystko robimy na froncie, wiesz, obsługa w przeglądarce użytkownika i...
+ Znaczy, no tak, no, bo...
+ Będzie się skalować u użytkownika.
+ Wszyscy wiedzą, że prawdziwe skalowanie to chodzi o to, że może, że z aplikacji może korzystać wielu userów, nie?
+ Jako, że, wiesz, otwierają sobie osobno każdy przeglądarkę, to jest skalowalna, nie?
+ Da się, bang, mamy to.
+ Dokładnie, możemy zamykać ten odcinek.
+ No tak, ale no, dobra, front tutaj jest akurat mało istotny, jeśli chodzi o tę skalowalność.
+ Znaczy, wiesz, wydaje mi się, że...
+ Dobra, jeżeli byśmy doszli do performansu i takich rzeczy, gdzieś tam za zapinanie jeszcze tego Nexta, jakiś server site rendering po tej stronie, to ok,
+ ale duża, duża część tej skalowalności jednak zamienia się w sprawy serwerowo, back-endowe i tam musimy mocniej podziałać, nie?
+ Dokładnie, nie?
+ Wiesz, server, back-end to prawdopodobnie o ile...
+ Bo dobra, są pewne wyjątki, nie?
+ Są pewne wyjątki, jeżeli mamy aplikacje takie typowo front-endowe, które mają pewną komunikację peer-to-peer, to to jest inny kres, nie?
+ Wtedy front-end tak naprawdę gra pierwsze skrzypce, nie?
+ Ale w wielu przypadkach przez skalowanie, no to jednak będziemy rozumieć sprawienie, żeby ten back-end i infrastruktura były dość wydajne.
+ Ja jestem wielkim fanem, jak pytam się, no ok, ale co to tak naprawdę znaczy?
+ Co dla was znaczy ta skalowalność, nie?
+ Co chcecie obsługiwać?
+ I dostaję taką piękną miarę w odpowiedzi, monthly active users.
+ O!
+ Wiesz, super metryka, nie?
+ Mówi tak naprawdę, że w ciągu miesiąca będziemy mieli tysiąc userów.
+ Tysiąc milion, ta liczba jest po prostu nikomu nic nie mówiąca tak naprawdę, nie?
+ No ona jest super, no co, wiesz, taki typowy system, nie wiem, 10 tysięcy aktywnych userów.
+ Ja zaliczam się do aktywnych userów Netflixa.
+ O!
+ To znaczy, że oglądam raz na miesiąc.
+ Ale jesteś aktywny.
+ Jestem aktywny.
+ I teraz gdybyśmy mieli 10 tysięcy takich samych aktywnych użytkowników jak ty, którzy w tym samym dniu oglądają tą samą rzecz, to jest zupełnie co innego niż 10 tysięcy użytkowników, który każdy ogląda o innej porze, nie?
+ Dokładnie, że sposób, w jaki tak naprawdę, jaki na to patrzymy, zmienia się diametralnie w momencie, kiedy weźmiemy pod uwagę, wiesz, taką daną typu pik, współbieżność, aktywność tych userów na przestrzeni czasu, nie?
+ Nie tylko w miesiącu mamy tylu, tylko że to się rozkłada, nie wiem, w takich i takich godzinach jest tyle aktywności, w takich i takich tyle, nie?
+ Kiedyś nawet, pamiętam, rozmawiałem z jednym klientem i prosiłem, albo bardziej doprosiłem się, żeby dostać tak naprawdę wgląd w pewne metryki istniejącej aplikacji albo poprzedniej aplikacji, którą budowali, żeby zobaczyć dosłownie na wykresach, nie?
+ Jak to się rozkłada.
+ Jak to się rozkłada, nie?
+ I dopiero wtedy, po nie wiem, na podstawie ilości requestów, które leciały, nie wiem, w ciągu 15 minut, w ciągu godziny, nie?
+ Tego ilu userów rzeczywiście się logowało do aplikacji w danym momencie, to dało nam taki pogląd, że ok, czy to naprawdę musi być tak mocno wyskalowalne, nie?
+ Czy wiesz, czy mówimy o infrastrukturze, która będzie miała, nie wiem, obsługiwać milion użytkowników w ciągu jednej godziny, czy jednak mówimy o czymś, co tak naprawdę potrzebuje, nie wiem, obsługiwać 50 userów dziennie, nie?
+ Bo to jest znaczące, to jest ogromna różnica, inaczej skaluje system, który ma 50 userów koniec, nawet jeżeli ma to codziennie, a inaczej wyskaluje system, który ma 5000 userów w jeden dzień o jednej godzinie.
+ Tak, no i to jest właśnie, to super jest ta rzecz, o której teraz mówisz, bo ta skalowalność to nie jest zawsze przykładami, że każda aplikacja ma być skalowalna, nie? To jest mega, mega indywidualna rzecz, dla każdej osobnej aplikacji może to być zupełnie, zupełnie co innego, nie?
+ Wiesz, fajnym przykładem jest, są systemy kupowania biletów.
+ O, to w zależności od eventu stary, to masz.
+ Ale tak, ale właśnie chodzi o to, że te systemy tak naprawdę nie skaluje się z myślą o tym, o takim, wiesz, standardowym ruchu, nie?
+ Bo ten standardowy ruch jest prosty, ktoś wchodzi, wyszukuje bilety, patrzy, nie ma, patrzy, są, kupuje, nie?
+ Problemem jest, co, kiedy o konkretnej godzinie będzie ruszać sprzedaż biletów na Taylor Swift.
+ Tak, no i kolejkowanie wchodzisz, odpalasz przeglądarkę.
+ Kolejkowanie to już jest jeden z lepszych pomysłów.
+ Ja myślałem, że się cofniemy parę kroków wstecz, że wchodzisz na stronę i nie działa.
+ A, no cóż, wiadomo.
+ To jest mój ulubiony przykład, że wchodzisz i nagle tak widzisz, taki pum.
+ Brańki koniec, no.
+ Wybuchło.
+ Ale najgorzej jest teraz, wiesz, jak właśnie chcesz kupić bilet i jesteś bardzo niecierpliwy i odświeżasz tą stronę, bo myślisz, że będzie szybciej, a ty wpadasz znowu na koniec kolejki, nie?
+ Dokładnie, dokładnie.
+ Jak ten, jak kupowałem bilety na Yeda Shirana kiedyś, to wtedy dopiero się skrapłem, jak wygląda ewolucja takiego systemu, jak wygląda takie reaktywne działanie na wypadek po prostu, jak jest za dużo kupujących.
+ Pierwszy system pada.
+ No.
+ Potem pojawia się nowa informacja, na której widać tylko, że czekasz w kolejce.
+ Tak.
+ I tyle.
+ Po chwili, jak odświeżysz kilka razy, to widać, że poszedł kolejny deploy.
+ Tym razem była informacja, czekasz w kolejce, prosimy nie odświeżać.
+ Dokładnie, dokładnie, tak.
+ Czyli najwyraźniej, bardzo szybko, widać tutaj widać, jak bardzo trzeba być zwinnym w takich sytuacjach, bardzo szybko ktoś odkrył, że jednak odświeżający użytkownicy wcale nie sprawiają, że mamy mniej userów i że mniej requestów lecimy.
+ Tak, to jest dobre.
+ No ale widzisz, właśnie szeroko pojęte skalowanie to jest bardzo gruby temat, bo my tak naprawdę w tym momencie mówimy tylko o skalowaniu wydajności aplikacji, obsłudze większej ilości userów.
+ Ale jest jeszcze jeden typ skalowania, który czasami nasi klienci poruszają, o którym wprost gdybym o to nie zapytał, to mało kiedy bym się dowiedział.
+ Skalowanie dostarczania, że nie tylko sprawianie, żeby app działa wydajnie, ale tak naprawdę wyskalowanie procesów, czyli żeby procesy, które są pod spodem, procesy, które są związane z dostarczaniem, też działały wydajnie.
+ I to jest kompletnie inny punkt.
+ Wpisany w to samo zdanie, aplikacja ma być skalowalna.
+ No to jest dobra uwaga. No dobra, ale Adam, wiemy już czym ta skalowalność jest i to może faktycznie zastanówmy się teraz, znaleźć te kilka sposobów, które faktycznie pomagają te aplikacje skalować.
+ To jest myślę, że tu polecimy trochę kontrowersyjnym stwierdzeniem.
+ W obecnych czasach, czasach chmury, dostępności serwerów, prostoty, kliknięcia przycisku, dodaj instancje, dodaj RAM, zwiększ ilość CPU i tak dalej i tak dalej.
+ W obecnych czasach zbudować apkę, która jest totalnie nieskalowalna, tak naprawdę nieskalowalna, że wiesz, że nieważne co zrobisz, to ona po prostu więcej nie przyjmie userów.
+ To jest talent. I takich talentów nie szukamy na rynku.
+ Ale to jest talent. No to w sumie tak. Wiesz, można sobie wpisać w CV, potrafię zbudować totalnie nieskalowalną aplikację.
+ Ale stary, jak potrafisz taką aplikację zbudować, to brzmi jako łebski.
+ Ale to o tym chciałem powiedzieć, że prawdopodobnie, jeżeli potrafisz zbudować totalnie nieskalowaną aplikację, to znaczy, że zapewne znasz wszystkie sposoby, żeby ją wyskalować, bo musisz tak naprawdę zrobić coś, co będzie totalnie przeciwne.
+ Tak, tak. No to jest dobre, to jest dobre. Powiedziałbyś pytanie na rekrutacji, nie? Czy potrafiłbyś zbudować aplikację, której się nie da wyskalować?
+ Tak. W jaki sposób zbudowałbyś apkę, która totalnie nie jest skalowalna?
+ Super, ale super pytanie. Nie podsłuchajcie.
+ Myślę, że takiego pytania nikt by się nie spodziewał na rozwoju. Jak ja bym takie pytanie dostał, to by było ok.
+ No ale co zrobisz, żeby to się nie skalowało? No to, to, to i to. No ale to możemy tu dalej skalować. No to jeszcze zrobię to i to.
+ Ale serio, to nie jest takie proste. Wiesz, bo powiesz, że no to zrobię, żeby działała wolno. No to ktoś się powie, no dobra, to ja będę w nieskończoność dodawać nowe serwery.
+ To nawet jeżeli twój, jedna instancja będzie obsługiwać jednego usera, to ja będę dodawać tyle, ile chcę mieć userów.
+ Będę za to płacić kosmiczny hajs, ale mogę, to też jest skalowanie, nie efektywne, ale jest. Ale jest, tak.
+ Wiesz, jedyna opcja, którą wiem, że totalnie może tak naprawdę zawiesić jest sposób działania aplikacji, że naprawdę będzie nieskalowalna powyżej pewnej granicy.
+ To tak pierwsza myśl, to jeżeli masz WebSockety, to to jest łatwiejsze do zrobienia, bo WebSockety mają ten magiczny problem, że są stateful.
+ I przez to teoretycznie wszystkie rzeczy, które są stateful są nieskalowalne, więc tu trzeba tak umiejętnie to sobie wymaszcie, o tym nie wiecie.
+ To nie jest odpowiedź, ale generalnie musiałbyś naprawdę zrobić aplikację, która jest totalnie stateful w czasach, kiedy wszędzie wszystkie systemy, które budujemy od razu jest mówione, no tu będzie baza danych, czyli już nie jest stateful.
+ Wszystko wrzucamy do bazy, tutaj mamy cache, też nie jest stateful, mało co robimy na plikach albo nigdy nie robimy na plikach.
+ Wszystkie frameworky są zbudowane tak, żeby nie być stateful, a nagle mówisz, ja będę stateful.
+ No i wiecie co robić.
+ Ale wiesz, to naprawdę jest skomplikowane, żeby zbudować apkę nieskalowalną, natomiast to nie jest tak, że każda apka skaluje się tak samo, bo to jest to, co mówiłem wcześniej.
+ Możemy zbudować system, który jest tak powolny, że żeby obsługiwać tysiąc userów pracujących równolegle, to musimy mieć tysiąc instancji.
+ No bo wiesz, kolejkowanie, które też nie zawsze będzie dobre.
+ No właśnie.
+ Wyobraź sobie, że teraz tych 10 tysięcy userów wchodzi na Netflixa i stoisz w kolejce, żeby sobie film pooglądać.
+ To brzmi jak stanie w kolejce w restauracji, żeby zjeść.
+ No na przykład.
+ Ale tak jest.
+ Okej, ale wiesz.
+ Ale masz rację, bo restauracje, gdzie jest kolejka, żeby zjeść, to ja znam, ale nie znam kina, gdzie stoisz w kolejce, żeby móc obejrzeć film.
+ Bo jedni wychodzą, drugi wchodzą i leci ten film od nowa.
+ Jedni, jedna osoba wchodzi.
+ Tak.
+ Ale może kiedyś wchodzisz, zakładał jakiś Vision, coś tam.
+ Widzę, że tutaj Andrzej już ten wizjoner interesy, takie specjalne kino.
+ Ale to akurat by miało sens, bo mógłbyś mieć jedną salę kinową i byś mógł mieć dowolne filmy, które zaoszczędzić przestrzeń.
+ To jest optymalizacja, skalowanie.
+ Stary, to nie musi być sala kinowa.
+ Wystarczy, wiesz, miejsce, gdzie wstawisz wygodne fotele, założysz sobie te gogle.
+ Kurde.
+ Ale ile byś zaoszczędził?
+ Ale byś mógł dawać te fotele z masażem.
+ Stary, poszedł bym za kino.
+ Teraz coś tak myślę, żebym poszedł sobie.
+ To nie jest głupi pomysł, weź tam zapisz na listę.
+ Jak ten, jak Vision prosta nie je, to...
+ Jeszcze wiesz, siedzisz w słuchawkach z ANC, z dobrym jakimś tym, z dobrym dźwiękiem.
+ Nie słyszysz, jak ci wszyscy ludzie jechają popcorn dookoła?
+ Dokładnie, a to nie nazywa się dom?
+ [śmiech]
+ Bo ja takie w domu takie rzeczy mam.
+ Ale może chciałbyś czasami wyjść z domu, tak?
+ No w sumie racja, no dobra.
+ Albo nie masz Vision coś tam w domu?
+ No dokładnie, dokładnie.
+ No, więc nie psuj mi zabawy.
+ Może tak być, nie?
+ No ale właśnie wiesz, kolejkowanie, wszystko spoko, nie?
+ Tylko właśnie moment, kiedy potrzebujesz, żeby...
+ Kiedyś odmawialiśmy bardzo o tym, że wydajność strony i wydajność całego procesu
+ ma ogromne znaczenie, jeżeli chodzi o szybkość, jaką user dostaje odpowiedź.
+ I teraz wyobraź sobie, że no spoko, wyskalowaliśmy ten system,
+ będzie mógł obsługiwać nieskończoną ilość userów, bo mamy tak zrobioną kolejkę,
+ że może rosnąć w nieskończoność, będzie przyjmować jednocześnie ileś tam osób,
+ wpuszczać do środka, procesować, zwracać wynik, nie?
+ Już sobie wyobrażam, jak wchodzisz na stronę ZUS-u i dostajesz taką piękną informację,
+ że twój wniosek zostanie wysłany za dwa dni, czyli 15 godzin.
+ Jeżeli dają gwarancję, że on zostanie wysłany,
+ to i tak jest całkiem lepiej niż wejść na stronę ZUS-u, która nie riała.
+ Dobra, to był bardzo ekstremalny przykład, powiedzmy na stronę sklepu.
+ Ok, dobra.
+ Wchodzisz na stronę sklepu i dostajesz info,
+ że twoje zamówienie zostanie złożone za dwa dni i 10 godzin.
+ No.
+ I tak czekasz i proszę nie zamykać przeglądarki.
+ Nie odświeżaj, nie odświeżaj, trzy dni i 15 godzin odświeżaj.
+ Twoje zamówienie zostało anulowane.
+ Mówiliśmy, nie odświeżaj.
+ Taka jest brutalna rzeczywistość skalowalnych systemów.
+ Trzeba czytać te informacje i poruszać się to w taki sposób, jak mówią.
+ Nie, ale wiesz, czasami możecie okazać,
+ że właśnie, żeby fajnie wyskalować aplikacje,
+ to trzeba te rozwiązania ze sobą połączyć.
+ Pamiętam, że jednym z takich dość popularnych pytań
+ na certyfikacjach tych Solicjent za Rokitekta, za WSA,
+ jest coś w stylu, w jaki sposób zapewnić optymalizację kosztową
+ i optymalizację wydajności dla konkretnego przykładu serwisu.
+ Tam wiesz, była podana maksymalny czas odpowiedzi, jaki możesz mieć.
+ Tam dosłownie wiesz, wyższa matematyka.
+ Kalkulator dosłownie i klikasz, bo trzeba po prostu policzyć,
+ ile powinno być serwerów, które są dostępne non stop,
+ żeby zapewnić taką stabilność, dostępności i działania systemu.
+ Ile powinno być takie, które są setupowane na życzenie
+ i mogą tak naprawdę zniknąć w dowolnej chwili,
+ a ile powinno jeszcze puścić rzeczy przez kolejkę na jakiś inny proces,
+ żeby tam co najwyżej coś poczekało.
+ I siedzisz po prostu z kalkulatorem w ręku i odpowiedź tak.
+ - No prawie jak rozmowa z czatem GPT.
+ - Dokładnie.
+ No ale właśnie zaprojektowanie takiego systemu skalowalnego,
+ który bierze pod uwagę właśnie wszystkie te aspekty.
+ Co koszty, czas odpowiedzi, odpowiedni poziom dostępności.
+ I jeszcze wiesz, ilość requestów, które mamy obsługiwać
+ w zależności od poziomu aplikacji,
+ to jest tak naprawdę prawdziwe wyzwanie skalowalności.
+ - Ale wiesz co, mi się to od razu nasuwa taka rzecz,
+ bo to o czym mówisz, to brzmi jak strasznie dużo pracy,
+ bardzo duża wiedza, utrzymanie tego wszystkiego
+ i te wszystkie rzeczy zbierają mi się po prostu w jedno słowo pieniądze.
+ I wtedy jak ta skalowalność się przelicza na kasę?
+ To jest dla mnie wtedy największy problem, nie?
+ - Powiem ci, że w którymś momencie zacząłem się też nad tym zastanawiać
+ i obecnie bym powiedział, że praktycznie każda aplikacja,
+ która ma być tak nazwijmy to wysoce skalowalna, jest skomplikowana.
+ Na pewno ma o wiele bardziej skomplikowaną architekturę
+ niż typowy monolityczny serwis, który sobie wystawisz, nie?
+ Bo zazwyczaj za skalowaniem infrastruktury będzie się kryć jakiś load balancing,
+ bardziej skomplikowana infrastruktura, pewien poziom automatyzacji procesów, CICD,
+ rzeczy, które będzie trzeba utrzymywać.
+ Bardzo często jak dodajemy chociażby rozwiązania typu kolejki i tak dalej,
+ okazuje się, że będziemy dorzucać kolejny kod,
+ bo w przypadku skalowania tylko infry, to tak naprawdę jest kod ten sam,
+ wszystko to samo. - No to jest łatwiej do policzenia.
+ - Ale w przypadku, kiedy dodajemy już właśnie jakieś systemy zewnętrzne,
+ które w pewnym stopniu mają nam to skalowanie zapewnić, nie wiem,
+ jakieś kolejki, message brokery, wszystko co tak naprawdę ma nagle sprawić,
+ żeby komunikacja pomiędzy różnymi elementami systemu
+ albo była troszkę spowalniana, albo wleciała tak naprawdę równolegle,
+ to to jest kolejna rzecz, którą będzie trzeba utrzymywać.
+ To jest kod, który będzie trzeba napisać do obsługi tych konkretnych rzeczy,
+ bo zazwyczaj to aplikacje, co mają jakieś tam end pointy, coś w tym stylu,
+ a nagle dorzucamy konieczność obsługi jeszcze kolejnego źródła,
+ którym jest kolejka, nie?
+ I jasne, mamy fajne patterny, nie?
+ Mamy architekturę heksagonalną, gdzie podobny kod może obsługiwać różne wejścia
+ w różny sposób, mamy pipe and filters, nie?
+ Gdzie możemy tak naprawdę mapować różne requesty w różny sposób,
+ że jak wchodzi kolejka, to jest tak naprawdę to samo, jak robimy request,
+ tylko że ten request będzie troszkę inna, ma inną formę wejścia,
+ potem jest mapowane, ale summa summarum w naszej domenie, w handlerze,
+ to wygląda dokładnie tak samo, nie?
+ Da się to zrobić, tylko to znowu, zrobienie architektury heksagonalnej,
+ to jest skomplikowanie znowu kodu, nie?
+ Że poziom nagle rośnie, wiedza, którą trzeba mieć.
+ Dla wielu osób to może być oczywiste, proste do zrobienia,
+ bo nie wiem, interesowały się tym tematem, po czym wchodzi ktoś do zespołu,
+ kto nigdy tego nie robił, patrzy na to i mówi, kto panu tak skomplikował?
+ Ja to bym to na monolicie walnął, nie?
+ I wiesz, nie mówiąc już, że wchodzimy w którymś momencie w temat, wiesz, mikroserwisów, nie?
+ Hype, który był dość, no, niedawno, przez cały czas, nie?
+ Że nieważne, co budujesz, nieważne, czy to będzie kolejny krót,
+ nieważne, czy to będzie kolejna prosta aplikacja do obsługi, nie wiem, zamówień, nie?
+ Od razu mikroserwisy?
+ - Tak, no.
+ - Auf service musi być osobno, nie?
+ - No, wiadomo.
+ Bo jak inaczej? Auf service osobno, tutaj order service, nie?
+ Product service.
+ Wszystko musi być ładnie odseparowane, nie?
+ Bo inaczej ta tapka nie będzie skalowalna.
+ - No właśnie, no i widzisz.
+ A jak ma się do tego biznes?
+ Bo dla mnie to jest tur, bo wiesz, mega dużo liczenia,
+ w którym momencie powinniśmy się za tę skalowalną wziąć,
+ czy od razu na początku, czy jaka aplikacja będzie rosła,
+ czy lepiej coś tam przepisać.
+ Jak wyliczyć opłacalność tej całej inwestycji,
+ żeby to się, wiesz, spinało z jednej i z drugiej strony, nie?
+ - Wiesz, to wydaje się właśnie najtrudniejsze, nie?
+ Że kiedy podjąć decyzję, że, wiesz, idziemy poziom wyżłym, nie?
+ Bo ja na przykład jestem wielkim fanem takiego bardziej iteratywnego podejścia, nie?
+ Że nie pchać się od razu, że budujemy najbardziej skalowalny system.
+ Da się systemy zbudować w taki sposób, że są przygotowane na przyszło skalowanie.
+ Wiesz, przykładowo, nie wiem, jeżeli zaczynasz, nie wiem,
+ jakimiś rozwiązaniami typu lambdy, rozwiązaniami typu konteneryzacja
+ i trzymasz się tej prostej zasady "nie rób stateful", nie?
+ Albo trzymasz się prostej zasady, że żeby wszystko ze sobą wewnętrznie
+ nie było jakoś tak masakrycznie powiązane jak jakieś spaghetti,
+ to prawdopodobnie ta appka będzie chociażby fundamentalnie przygotowana na to,
+ żeby w przyszłości ją przerobić na bardziej skalowalną, nie?
+ Inna sprawa, że nie musisz od razu cisnąć w mikroserwisy,
+ możesz sobie pierw dodać kolejne serwery, to będzie troszkę bardziej kosztowne,
+ ale jeżeli wcześniej twoja appka, nie wiem, potrafiła obsługiwać 10 tysięcy userów na jednej instancji,
+ dodajesz kolejną instancję, to masz 20 tysięcy userów, nie?
+ To jest dwa razy więcej, nie?
+ No ale właśnie to jest dobra rzecz, o której mówisz, bo możemy sobie od razu zrobić te założenia
+ i teraz tak, wziąć na klatę to, że nie wiemy jak ten biznes się będzie toczył,
+ ale mieć tą opcję właśnie dołożenia serwerów, zwiększenia kosztów infrastruktury
+ i zyskania trochę czasu na przemodelowanie, przebudowanie architektury tak naprawdę
+ i robić to gdzieś tam równolegle, nie?
+ Aplikacja sobie działa, płacę trochę więcej za otrzymanie, ale nie tracę pieniędzy z przychodu, nie?
+ Ja bym o wiele więcej zainwestował w metryki i tak powiedzmy te observability szeroko pojęte,
+ żeby wiedzieć, czy ilość userów, aktywność, wykorzystanie naszych maszyn rzeczywiście rośnie,
+ czy jest na tym samym poziomie, bo jeżeli jest na tym samym poziomie, to po co skalować?
+ Dokładnie, dokładnie.
+ Jeżeli widzimy, że nie mamy userów, jeżeli widzimy, że ta wykorzystanie wszystkiego co mamy
+ wcale nie jest coraz bardziej nadwyrężane, no to po co mi budowanie bardziej skalowalnej architektury,
+ skoro ona nic nie da, budujmy feature, nie?
+ No zgadzam się tu jak najbardziej, nie?
+ A widać ten trend w ogóle też na rynku, bo nie wiem, będąc gdzieś tam w ostatnim parę miesięcy temu
+ byliśmy na tym AWS Summit w Amsterdamie, no to połowa stanowisk wystawców to były firmy
+ zajmujące się monitorowaniem po prostu observability i sprawdzaniem, jakie masz, wiesz,
+ zajętość na serwerach i tak dalej, jakie masz obciążenie w aplikacji, nie?
+ Bo kluczem do skalowalności jest rozumienie, gdzie jesteśmy teraz i takie proaktywne przewidywanie,
+ ok, kończą nam się zasoby, co się musi teraz wydarzyć, nie?
+ I praktycznie wszystkie systemy, które dobrze skonfigurowane systemy observability
+ mają na tyle fajne alerty, że na przykład są w stanie ci powiedzieć,
+ że w tym miesiącu przekroczyłeś jakiś tam próg wykorzystania RAM-u i nie wiem,
+ miesiąc temu to się zdarzyło raz, w tym miesiącu dwa razy, za trzy miesiące wydarzy się cztery, osiem, dziesięć, nie?
+ I w którymś momencie jest ten próg, kiedy mówisz ok, dobra, to znaczy, że ewidentnie gdzieś
+ albo a, napisaliśmy kod, który jest mniej optymalny i może to trzeba zoptymalizować,
+ albo b, po prostu mamy więcej juzerów w tym samym momencie, nie?
+ Ale jesteś w stanie to zmierzyć, tak? Masz te dane, tak? Jeżeli sobie to mierzysz, masz,
+ obserwujesz tak naprawdę całą swoją aplikację z tej strony, to wiesz, co się dzieje, nie?
+ Wiesz, i dopiero wtedy na podstawie tego robisz pewne decyzje, w którym kierunku powinieneś iść,
+ bo są naprawdę fajne paterny na rynku coraz częściej, które są w ogóle stworzone do tego,
+ żeby właśnie tak w sposób bardziej iteratywny budować aplikację, nie?
+ Że kiedyś, wiesz, a pamiętam, że jak my wchodziliśmy na rynek, to ten sam team
+ budował aplikację od podstaw, ten sam team ją skalował, dokładnie ten sam team
+ potem ją utrzymywał, nie?
+ No wiesz, tu wychodzimy teraz z tego założenia, że no, bo mają wiedzę biznesową.
+ Znaczy, jest tak, jest tak, nie? Natomiast coraz bardziej do branży wchodzi takie troszkę inne podejście, nie?
+ Że odpalić produkt, żeby zrobić to szybko, efektywnie, to trzeba mieć troszkę inny mindset,
+ niż żeby go wyskalować i jeszcze inny mindset, żeby go potem utrzymywać, nie?
+ Że jakbyś tak, nie wiem, przeszedł po wszystkich deweloperach, to prawdopodobnie ktoś by ci powiedział,
+ że ja to lubię właśnie takie rzeczy na brudno robić, tutaj posklejane taśmą.
+ Ktoś inny by ci powiedział, nie, no nie, nie, nie, ja to chcę czysto, dobra skalowalna architektura,
+ tutaj uporządkowane, a ktoś powie, a ja to bym sobie tak chciał siedzieć po prostu i tam naprawiać rzeczy,
+ jeżeli się coś porusuje. Naprawdę są takie osoby, to może...
+ Ale to widać, bo wiesz co, tu właśnie super jest ten aspekt, który poruszyłeś,
+ bo to też widać jak dobieramy ludzi do projektów i nawet wiemy, że to będzie jeden team,
+ ale na przykład zupełnie inaczej dobieramy osobę, która ma iść do startupu, gdzie jest ta praca zwinna,
+ właśnie taka brudna bym powiedział, na szybko dostarczyć MVP i tak dalej, a zupełnie inną osobę
+ będziemy dawali do projektu, który jest robiony dla jakiś korpo, gdzie wszystko jest powoli, ale mega dokładnie.
+ - No wiesz, jak robisz już skalowanie, to bardzo często wiesz czego chce twój user, nie?
+ Wiesz dokładnie jakie funkcjonalności są potrzebne, wiesz nawet, które funkcjonalności trzeba wywalić, nie?
+ I na tej podstawie możesz sobie zbudować coś szytego na miarę,
+ dlatego bardzo często firmy, które są, odniosły duży sukces,
+ w którymś momencie przestają używać jakichś gotowców w tych swoich korowych aplikacjach,
+ tylko właśnie nagle się okazuje, no wiecie co, my to w sumie zamiast używać Localize'a,
+ to zbudowaliśmy własny system do tłumaczeń, bo pomimo, że Localize miał 90% feature'ów,
+ które potrzebujemy, to nie miał tych 10, które są dla nas najbardziej istotne.
+ I nagle jest, no okej, dobra, to zbudowaliście własnego Localize'a.
+ Czasami trzeba, kosztowało to kupę kasy, ale najwyraźniej po prostu dało to tej firmie jakiś tam dodatkowy bonus.
+ Natomiast ta sama firma powie, że na wczesnym etapie, jak zetapowała cały ten projekt,
+ wizję chciała zwalidować MVP, to posklejała po prostu 5 różnych istniejących serwisów, SAS-ów ze sobą,
+ podobała jakiś middle layer, który po prostu siedział i tylko komunikował jedno z drugim.
+ Niektóre feature'y, które chcieli na początku, są zrobione totalnie tak na odwalsie,
+ byle żeby działały, symulowały pewne działanie.
+ Znam firmy, które w wersji MVP, Fintechy, które w wersji MVP stwierdziły,
+ że oni nie będą mieli jakiegoś tam panelu admina do przeglądania transakcji.
+ Wystarczy im, że mają wjazd do bazy i jak coś to będą postmanem i siłować, żeby ta płatność została cofnięta.
+ Da się?
+ Wytrzymali tak przez półtorej roku, po czym ok, dobra, teraz budujemy panel, bo w końcu wiemy, co chcemy mieć w tym panelu.
+ No i to też jest jakieś podejście, nie? To też jest spoko podejście tak naprawdę.
+ Natomiast żeby to działało, to właśnie trzeba mieć takie, wiesz, team, nazwałbym wymiataczy w gotowych rozwiązaniach,
+ takich, którzy, wiesz, znają te wszystkie gotowce, potrafią to szybko połączyć.
+ No tak, musisz wiedzieć z czego skorzystać, no kurczę.
+ Tak, dokładnie, nie? Że, wiesz, że jak widzisz aplikację, to mówisz, ok, dobra, to, to, to, połączymy to z tym, z tym,
+ a tu to może w ogóle weźmiemy jakiegoś tam low-coda zamiast próbować coś samemu,
+ połączymy sobie jakimś, nie wiem, z API-rem albo make-iem, będzie spoko, nie?
+ Tylko ta aplikacja potem, jak już wchodzi w taką fazę wysokiego wzrostu, ona na pewno prawdopodobnie będzie miała swoje problemy.
+ Okazuje się, że userzy pewnych feature'ów nie lubią albo nie, albo potrzebują mieć jakieś feature'y, a my ich nie dodamy.
+ No tak, tak.
+ Bo się nie da, bo ta aplikacja nie należy do nas, nie? Może, jak jesteś najważniejszym klientem tego SAS-a, to ci coś dodadzą,
+ ale w większości wypadków będzie, że nie.
+ No tak, no ale to właśnie to budujesz wtedy tą firmę w ten sposób, że zastanawiasz się w którym momencie, przy jakiej liczbie, nie wiem,
+ userów, przy jakiej liczbie pieniędzy, które zarabiasz na tej aplikacji, jesteś w stanie ją dalej rozwijać, nie?
+ Tak, i wtedy wiesz, wchodzisz w taki, wchodzi tak naprawdę inny zespół, nie? Wyobraź sobie, że zbudowałeś super system
+ i teraz to, co robisz, to tak naprawdę od teraz to jest wasze.
+ Tak, no tak, no.
+ Tu macie pogląd, ta apka działa, ona funkcjonuje i teraz możecie zdecydować, refaktorujecie czy przepisujecie na nowo, nie?
+ I wiesz, te decyzje znowu są kluczowe, nie?
+ Te osoby, które będą w tym teamie skalowalnym, takim zajmującym się, to się czasami nazywa growth team,
+ oni po prostu muszą znać wszystkie patterny dotyczące, nie wiem, wysokiej jakości skalowania aplikacji, architektury.
+ Zamiast rozumieć, jakie są gotowce, to jasno, oni dalej muszą znać pewne gotowce, ale to są bardziej gotowce,
+ które są na tyle nie core'owymi funkcjonalnościami, że mogą być troszkę poza i też się same w sobie skalują wtedy, nie?
+ Ale wszystko inne, no to to są osoby, które po prostu muszą być w stanie bardzo dobrze zaprojektować taki system,
+ żeby właśnie nie było żadnych bolączek, skalowania, mocna infrastruktura, często znajomość chmury, tego typu tematy, nie?
+ No a oni też kiedyś kończą swoją robotę, nie?
+ Tak, i przychodzi kolejny team, no.
+ Bo dochodzimy do momentu, kiedy app'ka działa, nie potrzebujemy już aż tyle, nie wiem, takiego fajnego dodawania super zaawansowanych rzeczy,
+ przebudowywania aplikacji, tylko tak naprawdę, nie wiem, co najwyżej dodajemy raz na jakiś czas nowy feature, nie?
+ Ale tak widać ten trend tak naprawdę na rynku też, bo nawet patrząc po tym, jak klienci do nas przychodzą, to często przychodzą już z jakimś MVP
+ i teraz chcą właśnie, żeby im to posprzątać, napisać od nowa albo zrefaktorować.
+ I to jest właśnie ten drugi team.
+ Tak, i to jesteśmy przeważnie my, i wtedy jak to napiszemy, bo oni nie chcą za bardzo na przykład zatrudnić sobie całego teamu, który im to zrobi,
+ oni wolą sobie zatrudnić później ten team docelowy, który będzie im robił utrzymanie, nie?
+ Dokładnie.
+ Więc wchodzą tu, outsourcują sobie napisanie tego przez jakąś firmę zewnętrzną albo nie wiem, obojętnie kogo, a potem wracają do siebie i sobie to utrzymują, nie?
+ Wiesz, to jest koncept, który, tak jak mówisz, coraz bardziej pojawia się na rynku.
+ On jeszcze nie jest aż tak popularny, natomiast okazuje się, że dużo takich firm, które odniosły fajny sukces, właśnie przechodzi na ten pattern, nie?
+ Że będą, że tak są przygotowane na to, żeby skalować swoją aplikację, również operacyjnie, nie?
+ Nie tylko technologicznie, nie tylko od strony kodu i tak dalej, tylko mają procesy, które pozwalają im zwinnie budować prototyp, przejść do fazy wzrostu i następnie utrzymywać, nie?
+ I wiesz, robisz w kółeczko, nie?
+ Tak, tak, tak. No bo to się tak wydaje, że o, tylko wyskalować aplikację i tyle, nie, ale za tym idzie masa innych rzeczy, które się dzieją też dookoła, nie?
+ Dobra, wiemy trochę jak to zrobić, wiemy kiedy mniej więcej to robić, no ale właśnie teraz ja nie wiem chyba do końca, czy od razu myśleć o tej skalowalności,
+ jak buduje aplikację, zastanawiam się czy jest jakiś taki złoty środek, który może być, wiesz, patternem dla wszystkich, ale chyba go nie ma, nie?
+ Znaczy, gdybym miał po raz kolejny coś doradzać, to bym po prostu rzucił, że lepiej zacząć od czegoś małego i zweryfikować naprawdę potrzeby,
+ niż zakładać, że nasza aplikacja od pierwszego dnia będzie obsługiwać, nie wiem, 100 milionów jezerów, nie?
+ Bo takich systemów widzieliśmy wiele, wszyscy mają, no, nikomu nie zabronimy marzyć, nie?
+ Natomiast widzieliśmy też jak wygląda życie, nie?
+ O wiele częściej lepiej mieć coś szybko zbudowanego, nawet trochę na brudno wyjść do rynku, zweryfikować, czy rynek to naprawdę potrzebuje,
+ niż wydać kilkadziesiąt milionów tylko po to, żeby zbudować sobie apkę, którą będzie używać, nie wiem, 100 osób, nie?
+ Tak, tak.
+ I generalnie wszystkie takie podejścia budowania produktów obecnie, temu też ten trend próbowania,
+ że zanim w ogóle wejdziesz na rynek developmentu, takiego pełnego software developmentu, custom developmentu, to zrób sobie coś no-code'em.
+ To jest dokładnie to, zrób prototyp, daj to komuś, niech ktoś zobaczy, czy to śmiga.
+ I jeszcze są te fajne rzeczy, nawet jeszcze przed samym developmentem robienia, wiesz, designu, figmy i tak dalej i przepytania tak naprawdę swoich klientów, nie?
+ Bo to też jest fajna opcja, nie?
+ Wiesz, kiedyś robiliśmy taki fajny projekt, który w ogóle zanim uruchomiliśmy, to jest w ogóle ciekawy case,
+ dosłownie na czacie GPT przeprowadziliśmy test z userami, że, wiesz, zbudowaliśmy prompta,
+ której w pewnym stopniu symulował naszą aplikację, bo wiedzieliśmy, że nasza docelowa apka będzie miała podobny interfejs
+ i nasz klient poszedł z tą apką testować ją z potencjalnymi klientami, nie?
+ I na tej podstawie zebrał feedback, nie?
+ Ona wtedy oczywiście nie była w pełni funkcjonalna, działało to wszystko na czacie GPT,
+ więc musiało mieć trochę, czasami było toporne, ale pokazało pewne zalety i wady tego rozwiązania
+ i do zebrał mega dobry feedback wtedy, nie?
+ Kosztowało to jakieś grosze, to wiesz, zrobienie czegoś takiego, to nie wiem, było dwa, trzy dni, coś w tym stylu.
+ Kilka iteracji nawet zrobiliśmy, że modyfikowaliśmy prompt, tak, żeby potem z tymi samymi userami
+ jeszcze raz przetestować i zobaczyć, czy było lepiej, gorzej.
+ I suma sumarom dopiero na końcu doszedliśmy do fazy, OK, teraz jesteśmy w stanie, jesteśmy na etapie,
+ kiedy w ogóle wejdziemy z prawdziwym developmentem i będziemy budować system, nie?
+ Dopiero wtedy, nie? To był miesiąc czasu, tak naprawdę, pierwszy, żeby coś przetestować.
+ Był taki, było widać, że rynek jest z tym zainteresowany i dopiero wtedy wydawajmy kasę,
+ która dalej nie będzie duża, bo to jest ta faza MVP prototypu, nie?
+ To jest dalej taki moment, kiedy wchodzi ten team, zbudujmy coś szybko, trochę na taśmę, nie?
+ Poskładane z gotowców i wyjdźmy teraz już produktem do ludzi i zobaczmy, czy będzie się monetyzować, nie?
+ Jak to by przeszło, to kolejna faza to już by było...
+ To już jest robienie aplikacji.
+ Idziemy grubo, nie?
+ Tak, tak. No i super. I to jest świetne podejście do mnie.
+ W ogóle musimy kiedyś nagrać odcinek o planowaniu startu aplikacji i robieniu MVP.
+ To by było całkiem ciekawe.
+ To może być jeden z następnych odcinków, nie?
+ Tak.
+ Natomiast myślę, że tutaj w tym...
+ To, co jest taką najistotniejszą wiedzą dla wszystkich, którzy mam nadzieję, że tutaj wyciągną z tego odcinka,
+ to właśnie, jeszcze raz przypomnę, pamiętać o tym monitorowaniu.
+ I to nie chodzi tylko o monitorowaniu, wiecie, infrastruktury. Tu chodzi o to, żeby cały produkt mieć tak na tyle mocno obserwowalny,
+ możliwy do zmonitorowania, że wiemy dosłownie kto jest naszym uzerem, co robi, jak długo jest na stronie,
+ jak wygląda taki typowy jego user journey i tak dalej, nie?
+ Żeby to potem, bo same dane o tym, ile tam procka wykorzystuje, to spoko, ale to może nie być do końca to,
+ co ostatecznie od strony produktu będziecie chcieli otrzymywać.
+ Ja się zgodzę z tym jak najbardziej i dodałbym taki tip po prostu, żeby przejrzeć te narzędzia SASowe do korzystania z Obserwability.
+ Co one oferują i jakie rzeczy mogą mierzyć, co można tam sprawdzać.
+ To wam da też pogląd taki, co faktycznie jest mierzalne, bo niektórych rzeczach nawet nie pomyślimy wcześniej.
+ I tu nie mówimy tylko o narzędziach, wiecie, typu jakieś Lumigo, Datadog, grafany, nie grafany, takich technicznych.
+ My tu też mówimy o rzeczach typu Mixpanel, Amplitude, Full Story, takie narzędzia produktowe,
+ w oparciu o które można tak naprawdę dosłownie wiedzieć, co się dzieje w waszej aplikacji od strony takiej działania użytkownika,
+ a nie tylko od strony infrastruktury.
+ Dokładnie, dokładnie. Popatrzeć na tą drugą warstwę też to jest mega istotne.
+ I myślę, że tym akcentem możemy zakończyć ten odcinek.
+ Tak jest.
+ Jeszcze raz dzięki wielkie wszystkim za zostanie z nami do końca.
+ Gdybyście mieli jakiekolwiek pytania to standardowo na YouTubie, na Podcast, Małpa, TSHIO, komentarze, linki, wszystko.
+ Wszystko możecie zostawiać. My staramy się odpowiadać, jak tylko mamy na to czas i możliwości.
+ Myślę, że wszystkie odzowy, które wysłały do nas maila mogą to kiedyś potwierdzić. Dlatego bardzo do tego zachęcamy.
+ Super. To co? Kończymy. Dzięki wielkie i do usłyszenia.
+ - Do usłyszenia. - Cześć.

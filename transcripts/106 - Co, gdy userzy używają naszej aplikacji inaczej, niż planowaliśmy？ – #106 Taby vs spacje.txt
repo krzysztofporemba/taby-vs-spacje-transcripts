@@ -1,0 +1,861 @@
+ [muzyka]
+ Witam wszystkich w kolejnym odcinku Taby vs. Spacie. Adam Polak, Andrzej Wysoczański.
+ Codziennie w The Software House, gdzie pomagamy budować fajne aplikacje.
+ A po godzinach całą wiedzą dzielimy się właśnie tutaj, w tym podcastie.
+ Dzisiaj będzie ciekawa wiedza.
+ Nietypowa bym powiedział jak na nasz podcast.
+ Powiedziałbym nietypowo jak na nas, nie?
+ [śmiech]
+ Zróbmy z siebie ekspertów.
+ Dokładnie. Dzisiaj będziemy prawdziwymi ekspertami tematu.
+ Tak.
+ Bo porozmawiamy o czymś, co myślę, że w sumie dla wielu developerów nawet może być nie do końca jasne.
+ Ja pamiętam jak pierwszy raz nas uderzył ten temat.
+ Oj, tak.
+ Też tak, aaa, nie do końca wiedzieliśmy o co chodzi.
+ Pamiętam ile czasu musieliśmy poświęcić, żeby w ogóle się rozeznać o co właściwie chodzi,
+ bo okazuje się, że to wcale nie jest takie oczywiste, nie?
+ Bo porozmawiamy dzisiaj o analityce, tylko to nie będzie ta analityka, którą naprawdę znamy,
+ czyli analityka aplikacji, infrastruktury, tylko analityka produktu.
+ O, i to już jest coś ciekawego.
+ Wiesz, to generalnie jest temat, o którym się dużo słyszy, nie?
+ Analityka produktowa, nie?
+ Co tak naprawdę się dzieje z moim produktem, nie?
+ Tylko jak zapytasz właśnie kogokolwiek z developmentu,
+ to powiem ci, pierwsze moje takie powiązanie, pierwsze moja myśl to będzie,
+ no tak, no mamy grafany.
+ Tak, tak.
+ U mnie się jeszcze zapala hot jar.
+ O, o, dobre, dobre, dobre.
+ U mnie się jeszcze hot jar zapala, tak.
+ No mamy grafany i hot jar'a.
+ Coś jeszcze potrzeba?
+ Przecież to tam ci sobie tam powyciągają wszystko z tego co chcą.
+ A okazuje się, że to tak naprawdę jest coś kompletnie innego,
+ niż to do czego my jesteśmy przyzwyczajeni, nie?
+ Bo czym tak naprawdę jest taka typowa analityka produktowa?
+ Za co ona odpowiada, co ona ma pokazywać?
+ Znaczy wiesz, co dla mnie to jest takie przełożenie, wiesz,
+ te aplikacje już są tak mocno zakorzenione,
+ że badamy zachowania ludzi w tych aplikacjach,
+ co oni tam robią tak naprawdę,
+ jak kupują, jak dokonują wyborów,
+ czy jakieś elementy na stronie sprawiają, że kupują bardziej albo że kupują mniej.
+ To są takie rzeczy.
+ Więc to też się dzieje tak naprawdę na codziennym życiu w świecie,
+ gdzie masz, wiesz, odpowiednio poukładane rzeczy na półkach,
+ bo nie wiem, bo zawsze patrzysz na poziomie oczu i tak dalej,
+ najdroższe produkty wyżej.
+ I to jest przełożenie tego samego właśnie do świata.
+ Wiesz, to jest mierzenie tak naprawdę w przypadku,
+ na przykład nie wiem, takich standardowych sklepów,
+ które produkty najczęściej znikają i dlaczego znikają te projekty,
+ w którym okresie czasu znikają.
+ Jaka grupa osób kupuje te rzeczy, nie?
+ Czy, wiesz, czy kupują, nie wiem, mężczyźni, kobiety i dzieci, nie?
+ Zrozumienie tak naprawdę tego i zbudowanie pewnej takiej mapy wytłumaczenia,
+ w jaki sposób, nie wiem, użytkownik nawiguje po twoim produkcie,
+ czy to jest sklep, czy to jest strona, czy to jest jakaś aplikacja mobilna,
+ cokolwiek, nawet gra, nie?
+ Zrozumienie w jaki sposób gracze grają w twoją grę, nie?
+ - Dokładnie. - Czy przechodzą ją w taki sposób,
+ jak było zamierzone, czy jednak wszyscy robią speedruny.
+ No i właśnie po to akceptujecie ciasteczka na stronie,
+ żeby ci wszyscy ludzie też wiedzieli, co wy tam dokładnie robicie.
+ I to też jest ciekawy temat właśnie, jak to się dzieje,
+ bo dosłownie te ciasteczka bardzo często są powiązane
+ właśnie z tym tematem analityki produktowej, nie?
+ I to jest kompletnie coś innego niż to,
+ do czego my jesteśmy zazwyczaj przyzwyczajeni,
+ czyli, wiesz, taka analityka aplikacji, analityka infrastruktury.
+ Tak, gdzie sprawdzamy, czy są jakieś błędy na stronie,
+ czy coś nam się wysypało i tak dalej, i tak dalej, nie?
+ Wszystkie te narzędzia typu Sentry, New Relic, nie wiem,
+ Grafana, nie Grafana, jakieś Dashboardy, nie Dashboardy,
+ to tak naprawdę jest nic innego, jak zwyczajna analityka aplikacji.
+ Ona wam po prostu mówi, nam po prostu mówi,
+ że aplikacja nie działa albo działa.
+ Albo działa wolno, albo coś tam się wysypało, no.
+ Albo nie wiem, baza zaraz będzie miała problem, bo pamięci nie będzie, nie?
+ To jest ta analiza techniczna tak naprawdę, nie?
+ No jest tak, nie?
+ I nawet jeżeli sobie podpniemy pod to jakieś fancy eventy typu Datadog,
+ że będziemy, nie wiem, triggerować,
+ jak pamięci jest za mało, to autoskalowanie, nie?
+ To dalej jest tylko aplikacja, nie?
+ To dalej jest analityka, to nam nic nie mówi o naszym kliencie, nie?
+ Dokładnie.
+ Narzędzia, które tak naprawdę, jeżeli kiedykolwiek byście mieli po prostu zastanowić się,
+ czym tak naprawdę jest, jakie narzędzia są powiązane z analityką produktową,
+ to okazuje się, że te nazwy to jest coś,
+ co na przykład mi osobiście jak pierwszy raz to usłyszałem, to nic nie mówiło, nie?
+ Wiesz, Amplitude.
+ Coś z AWS na pewno.
+ Znaczy, no tak, albo z AWS, albo coś z jakąś muzyką, bo Amplitude, nie?
+ Tak.
+ Okazuje się, że nie.
+ Narzędzie do analityki produktowej, Mixpanel.
+ To jest coś muzycznie, widzisz?
+ No dokładnie, ale wszystko muzyczne, ewentualnie jakiś Mixpanel,
+ to jakiś Paneladmina, coś, pewnie, nie?
+ Full story.
+ [śmiech]
+ Dla mnie, za pierwszym razem, jak to usłyszałem,
+ ja myślałem, że to jest jakiś CMS, nie? Naprawdę.
+ Ale jest tak.
+ Słyszysz te nazwy i tak zastanawiasz się, kto to wymyślił, nie?
+ Tak.
+ Ale potem, jak tak zrozumiesz...
+ Sprzedalizujesz, ok.
+ Full story, ok. Chodzi o user journey.
+ Tak.
+ O tym, jak wygląda pełna historia użytkownika
+ od momentu, kiedy wchodzi na twoją stronę,
+ do momentu, kiedy, nie wiem, dokonuje zakupu,
+ albo nawet dalej, nie?
+ Czyli jak już, wiesz, tam musi powrócić ponownie coś w tym stylu, nie?
+ Nagle okazuje się, że te nazwy nawet trochę mają sens.
+ No, wtedy już tak, jak już wiesz, po co to jest,
+ to to naprawdę nabiera sensu, nie?
+ No ale właśnie, wiesz,
+ po co tak naprawdę to jest, nie?
+ Co, co taka analityka może mi dać?
+ Możesz dostosowywać swój produkt
+ pod odbiorców, tak?
+ Czyli sprawdzać ich zachowania
+ i teraz, no, masz jakieś swoje cele biznesowe,
+ tak naprawdę, w tym produkcie.
+ Albo chcesz zwiększyć sprzedaż,
+ albo, nie wiem, rozpoznawalność czegoś,
+ jakieś dokonywanie wyborów przez użytkowników
+ w twojej aplikacji,
+ albo sprawdzanie, jak działają dane feature'y,
+ co one powodują w zachowaniu użytkowników
+ później na, w twojej aplikacji.
+ - A ty, wiesz, to generalnie,
+ to są takie rzeczy, o których
+ pamiętam, że często mówiliśmy, że
+ deweloperzy, ci bardziej świadomi,
+ powinni się tym interesować, nie?
+ Żeby rozumieć tak naprawdę, jak działa twój produkt, nie?
+ Natomiast mam wrażenie, że
+ często to jest mylnie rozumiane,
+ że jak mówimy, jak działa twój produkt,
+ to wszyscy myślą o analityce aplikacji,
+ która jest istotna, żeby nie było.
+ To jest bardzo ważna część.
+ Jeżeli aplikacja nie działa, to nie zarabia.
+ - Że ty wiesz, jak to działa,
+ bo to jest takie przekładanie wtedy zawsze na siebie.
+ No przecież ja wiem, jak ta aplikacja działa.
+ Jak tam 17 razy klikniesz
+ i potem, wiesz, obrócisz się 3 razy w lewo,
+ przespluńesz przez prawe ramię, to zrobisz jakiś tam
+ request i to zadziała.
+ To niekoniecznie użytkownicy, którzy
+ korzystają z tej aplikacji, też to wiedzą, nie?
+ - Dokładnie, nie? Wiesz.
+ Taki fajny case, kiedy
+ ta wiedza się przydaje, nie?
+ Mieliśmy taki przypadek, takiego klienta,
+ gdzie modernizowaliśmy stronę.
+ Ja naprawdę, wiesz, modernizowaliśmy stronkę,
+ oraliśmy tam, nie wiem, czystego JS-a,
+ TS-a i mówiliśmy, no,
+ dodamy sobie reduxa, re-acta,
+ będzie super, nie?
+ No i tak zrobiliśmy, nie?
+ Przeniesiliśmy część tej strony
+ na nowy, modern front-end.
+ Po czym w którym momencie okazało się,
+ że po tym, jak to zrobiliśmy, wiesz,
+ założenie było takie, jak to zrobimy,
+ to przychody wzrosną, nie?
+ Bo strona ładnie wygląda, konwersja wzrośnie, nie?
+ Wszystko super, nie?
+ No.
+ Bardzo szybko okazuje się,
+ albo bardzo szybko okazało się, że
+ ta strona przestała działać
+ dla pewnej grupy odbiorców, nie?
+ Bo jak robiliśmy właśnie te testy, wszystko, nie?
+ No to tak ktoś zauważył,
+ że tu wspieramy IE8.
+ No ale po co nam IE8, nie?
+ Jest tam, nie wiem, rok 2010.
+ Kto normalny siedzi na IE8?
+ Do zaorania.
+ Nasi klienci.
+ Okazuje się, że tak,
+ że pewna grupa naszych klientów
+ z pewnego konkretnego regionu
+ korzysta z tej przeglądarki.
+ Korzysta właśnie z IE8
+ i nie zamierzają jej zmienić, nie?
+ I nagle okazało się, że całe revenue
+ z tej lokalizacji, z tego regionu
+ poszło.
+ I nagle na słupkach zamiast mieć
+ 50% więcej
+ i 30% mniej.
+ I cała inwestycja.
+ Acie, dzięki Bogu, szybko można było
+ przywrócić tą, tam nie robiliśmy
+ jakiegoś pełnego przejścia na Reacta,
+ tylko po prostu sprowadziło się do tego,
+ że nie możemy używać Reduxa.
+ Więc zmiana była
+ dość szybka, powiedzmy.
+ Zajęła tylko miesiąc.
+ raz, dwa.
+ Ale praktycznie, wiesz,
+ fakt, że, i teraz najlepsze jest to,
+ ktoś podniósł ten temat
+ na wczesnym etapie planowania.
+ Ktoś to rzucił.
+ Hej, bo wiecie, że te IE8 to jest
+ dlatego, że tam ten i ten region
+ używa.
+ No, wiemy, wiemy, ale to tak brzmi
+ jak mało istotny region.
+ Takie info nam zostało przekazane, nie?
+ To wiemy, okej, okej, spoko, nie?
+ Po czym okazuje się, że gdybyśmy
+ na tamtym etapie zainteresowali się
+ naprawdę tą analityką i zrozumieli, że
+ około 30% rynku, 40%
+ naszego revenue jest
+ działane właśnie przez ten rynek,
+ to wszystko zmienia, nie? No tak. I to nie ma
+ znaczenia, że stronka teraz będzie się
+ ładować, nie wiem, 60%
+ szybciej, że nasze
+ core tam się nie będzie ładować w ogóle. Tak.
+ Nasze core vitals będą, kurde,
+ tak niskie, tak, tak
+ wymaksowane, że już lepiej
+ się nie da, nie?
+ Po prostu, no, stronka tam nie działa,
+ sorry. Wyświetlaliśmy im taki
+ ładny, wiesz, pop-upic, nie?
+ Że nie wspieramy IE8 w grajcie
+ na taką wersję, nie? Oni nam po prostu
+ powiedzieli, no co, chyba Was pogrzało.
+ Nie, nie chcemy. My chcemy na IE8,
+ bo tak się nie przyzwyczailiśmy. Tak, ja lubię
+ moje IE8. Tak, no były też
+ przykłady, gdzie robiliśmy też tak naprawdę
+ przepisywaliśmy całą aplikację,
+ ale tam zmienialiśmy właśnie bardziej interfejs
+ i tak dalej. I też nie do końca
+ pomierzyliśmy
+ te zachowania klientów,
+ no i była wielka burza przez pierwszy
+ miesiąc, że klienci są przyzwyczajeni
+ i tak dalej, bla, bla, bla, bla, bla.
+ No to się zawsze zdarza, jak zmieniasz
+ interfejs, no ale wdrożyliśmy tam właśnie
+ tam był chyba full story,
+ dobrze pamiętam. No i to nam
+ pokazało, jak ci ludzie korzystają.
+ Zrobiliśmy trochę twików i to też bardzo, bardzo nam pomogło.
+ Wiesz, w ogóle wykorzystanie tych
+ narzędzi do mierzenia
+ takich, na razie mówiąc, podstawowych metryk,
+ nie? Typu
+ jakie akcje najczęściej
+ wykonują
+ użytkownicy, nie? Czy, nie wiem,
+ to co powiedziałaś, hotjar, nie? Ale
+ to nie tylko chodzi o hotjara, to też
+ chodzi o to, jakie
+ akcje, na przykład, są robione
+ w twoim procesie zakupowym,
+ nie? Czy ktoś zazwyczaj, nie wiem,
+ pięć razy coś wyszukuje
+ i dopiero klika "zakup", czy jednak
+ to jest takie przejście w produkt,
+ strona, kupno, bla, bla, bla, nie?
+ Na podstawie tego
+ tak naprawdę buduje sobie szereg
+ różnych ścieżek, różnych tuneli
+ takich, które mogą powodować
+ nie wiem, pewne
+ taką ścieżki konwersji i na tej podstawie
+ sobie badasz po prostu rzeczy, która z tych
+ ścieżek albo a) jest najbardziej
+ opłacalna, albo b) ma największy
+ współczynnik, na przykład odrzucań, nie?
+ Jeżeli ci nagle wyjdzie, że na
+ ścieżce najbardziej opłacalnej masz, nie wiem,
+ dwadzieścia procent
+ ludzi,
+ ale osiemdziesiąt procent jest
+ na innej ścieżce, na której praktycznie
+ zawsze dochodzą do trzeciego punktu i potem
+ wychodzą, no to pytanie
+ główne, które się nasuwa, to nie
+ podbić z dwudziestu tam ścieżkę
+ główną, tylko co sprawić, żeby ta ścieżka
+ gdzie oni znikają
+ jednak zamieniła się
+ w konwersję, nie? Gdzie te osi...
+ Jak sobie sprawić, żeby te osiemdziesiąt procent
+ też było tak naprawdę
+ efektywnie naszymi klientami, nie?
+ No tak, to jest dobre. I tutaj jeszcze
+ taka fajna uwaga jest, jakbyście
+ robili to przy market place jakichś,
+ to nie zapominajcie
+ też o użytkownikach, którzy wystawiają
+ na przykład swoje produkty tam, nie? Bo to też
+ jest czasami taki błąd, że patrzymy tylko na
+ tą stronę kupującą,
+ bo tam mamy zysk itd.
+ No ale żeby produkty się pojawiły w market place
+ to często jest tak, że są to te zewnętrzne
+ użytkownicy, którzy dodają te produkty.
+ Więc też ułatwiajmy
+ tą po drugiej stronie, nie?
+ Żeby dodanie tego produktu też było łatwe
+ i trzeba badać dzieci,
+ użytkownicy się rozmyślają, że o nie, tyle
+ klikania, to nie chcę się tego dodawać, nie?
+ No tylko właśnie do tego
+ to tak naprawdę trzeba sobie, wiesz, zbudować
+ dwie albo kilka
+ osobnych ścieżek historii,
+ które tak naprawdę masz rozumieć, swoje grupy
+ użytkowników, potrafić ich nawet
+ posegmentować w względem
+ przeróżnych,
+ przeróżnych metryk, przeróżnych parametrów,
+ nie? I właśnie do tego
+ są wszystkie te magiczne narzędzia, typu
+ Mixpanel, Amplitude,
+ PostHog,
+ nawet Google
+ Analytics tak naprawdę jest
+ jako podstawa do tego,
+ to jak najbardziej, potem to można
+ też chyba, o ile dobrze pamiętam, połączyć ze sobą
+ też te wszystkie dane, nie? Właśnie to jest fajne
+ w tych narzędziach, nie? Że
+ technicznie to można mieć
+ pięć narzędzi do tego samego,
+ ale w każdym z nich robić troszkę inny obszar,
+ troszkę inną
+ rzecz, bo one zazwyczaj
+ się ze sobą w jakiś sposób
+ łączą,
+ a na pewno mają feature, że
+ jeżeli chcesz przejść z jednego na drugi,
+ to możesz zaimportować dane.
+ No, my tu nic nie promujemy,
+ żeby nie było. -Nic nie promujemy,
+ my promujemy, że możecie łatwo zmieniać.
+ Natomiast
+ wielu z was prawdopodobnie
+ miało do czynienia z pewną,
+ pewnym działaniem
+ technicznym, tak bym to nazwał,
+ działaniem technicznym, które
+ zazwyczaj jest stricte robione
+ pod ten aspekt
+ trochę analityki, albo bardziej
+ testowania pewnych rozwiązań,
+ mianowicie słynne już
+ feature flagi. -Tak.
+ I przygotowywanie ich pod testy
+ AB. -Dokładnie, nie? I właśnie
+ testy AB to jest nic innego,
+ jak pewne działanie,
+ które zazwyczaj podpina się
+ albo jest triggerowane właśnie
+ tymi narzędziami
+ do analityki produktowej. Bardzo często
+ właśnie te systemy typu
+ wspomniane
+ już Amplitude i tak dalej
+ mają pewne mechanizmy, które pozwalają
+ w nich przeprowadzać takie testy.
+ Oczywiście to wymaga też właśnie integracji
+ od strony takiej kodu, nie?
+ Trzeba dodać jakieś narzędzie
+ do
+ załączania,
+ wyłączania pewnych feature'ów,
+ nie? Czyli właśnie, nie wiem, jakiś tam
+ Split I/O, Unleash,
+ Launch Darkly,
+ wszystkiego rodzaju
+ takie, nazwijmy to, SaaSowe
+ platformy do, typowe SaaSowe
+ platformy do feature flag. Natomiast
+ efektem tego będzie coś takiego, że gdzieś
+ tam w systemie będziemy widzieli szereg
+ różnych ścieżek, którymi użytkownik
+ może podążać i na bazie pewnej
+ infrastruktury, pewnej
+ randomowości będziemy widzieli, że różne
+ osoby dostają na przykład różne
+ ścieżki albo na przykład, nie wiem,
+ jak ktoś się łączy z Polski, to ma taką ścieżkę,
+ a jak ktoś ze Stanów, to ma taką i badamy,
+ która z nich jest bardziej opłacana.
+ -To jest fajne, że powiedziała, że badamy
+ i to przeważnie jest zaplanowane przez jakiś tam
+ dział produktowy, przez marketing
+ i tak dalej, którzy gdzieś tam
+ siedzą te tęgie głowy i wymyślają,
+ co by tu zrobić, żeby nasi programiści mieli
+ co robić, a przy okazji
+ jak sprzedać ten nasz produkt albo
+ usługę albo cokolwiek tam robimy na tej naszej
+ aplikacji. Więc te
+ działania, to też miejmy na uwadze,
+ że to nie jest tak, aaa, sprawdźmy tylko, co
+ będzie lepiej działać, tylko to zawsze za tym idzie
+ jakaś decyzja biznesowa, nie?
+ Która ma pomóc nam,
+ też w zarabianiu pieniędzy, bo do tego to się
+ potem sprowadza. -W większości przypadków
+ to
+ analityka produktowa, podobnie jak analityka
+ aplikacji, ma prosty cel
+ sprawić, żeby to działało lepiej
+ albo niższym kosztem, albo generowało
+ właśnie większy przechód,
+ nie? W przypadku analityki aplikacji
+ to zazwyczaj chodzi o to, żeby aplikacja działała
+ stabilniej, wydajniej,
+ może właśnie generowała,
+ wymagała mniejszych zasobów
+ po to, żeby było taniej,
+ nie? A w przypadku
+ analityki produktowej chodzi o to, żeby
+ konwersja była po prostu jak najwyższa,
+ nie?
+ I wiesz, zbudowanie takiego
+ digital experience,
+ nie?
+ Takiego,
+ no, doświadczenia,
+ specjalnego doświadczenia dla
+ użytkownika, nie?
+ I to jest taki, powiedziałbym,
+ ostateczny
+ cel wszystkich tych
+ rozwiązań, nie? Żeby użytkownik był po prostu
+ zadowolony i w sumie, żebyśmy też byli zadowoleni
+ z tego, jak nasz system działa, nie?
+ No i żeby był używalny.
+ A i tam ojta.
+ Kto by się przejmował?
+ Ojojoj. Tak.
+ No ale właśnie to, co powiedziałaś, DXP,
+ to jest taki fajny skrót, który coraz częściej się
+ pojawia w zapytaniach
+ od klientów, czy
+ w ofertach pracy itd.
+ To jest ciekawe, bo kiedyś
+ widziałem
+ 5-6 lat temu,
+ jako jedna ze specjalizacji
+ na AWS-ie,
+ dla partnerów, że możesz być specjalistą
+ od wdrażania DXP, nie?
+ I wtedy rozumiałem to, że
+ jesteś po prostu firmą, która potrafi robić
+ aplikacje webowe, nie?
+ Trochę, trochę się myliłem.
+ Troszeczkę tam tyci tyci.
+ Tyle, nie? Bo okazuje się, że to nie do końca
+ jest to. W sensie, to też jest to,
+ ale trochę na innym
+ poziomie, nie?
+ Że pod tym pięknym skrótem,
+ jakim jest DXP,
+ to tak naprawdę
+ kryje się wszystko związane
+ z budowaniem
+ produktów
+ cyfrowych, nie?
+ Taki digital
+ experience, nie?
+ Czyli zarówno potrafienie
+ zbudowania aplikacji,
+ jak i potem rozplanowania,
+ jak te user journey
+ mają wyglądać, jakie
+ rzeczy powinniśmy mierzyć,
+ jaka analityka powinna być
+ w personalizowaniu tej
+ podróży użytkownika, nie? Bo to nie jest tak,
+ że DXP i analityka
+ produktowa to jest 1 do 1 to samo,
+ nie? Ale można
+ powiedzieć, że jedno wynika z drugiego,
+ bo jedno przynosi dane
+ do drugiego, a
+ potem te dane są wykorzystywane w
+ konkretny sposób, na przykład, nie wiem,
+ w przypadku DXP
+ w podstawie analityki produktowej
+ i tych wszystkich pięknych plików Cookies,
+ które za nami chodzą,
+ nagle
+ strona jest w stanie zrobić jakieś
+ takie spersonalizowane doświadczenie,
+ typu, że jak
+ kupiłem kiełbaski, to wie, że
+ będę dorzucać prawdopodobnie keczub i
+ musztardę. Tak, dokładnie, dokładnie,
+ to jest super. To jest taki fajny
+ przykład kiedyś, ale to już właśnie
+ spoza świata IT,
+ Target amerykański,
+ Amerykański O'Shaugh,
+ profilował
+ użytkowników i
+ tak ich profilował, że analizował,
+ co kupowali i jakieś kobiecie,
+ która jeszcze nawet nie wiedziała, że jest
+ w ciąży, już wysyłali
+ ulotki i reklamy
+ z produktami dla dzieci i po
+ tym, ona dopiero się tam dowiedziała,
+ że ją profilują i tak dalej, się okazało, że była
+ w ciąży faktycznie i wyszło im, że
+ statystycznie ludzie, którzy kupują te produkty,
+ co ona, są już w ciąży
+ albo za chwilę będą.
+ Ja nawet mam slogan jak samowy dla nich, wiemy o tobie
+ wszystko. No, dokładnie, dokładnie,
+ no także
+ to DxP jest dokładnie, dokładnie tym,
+ czym jest to
+ profilowanie ludzi, wiesz, po tym,
+ co kupują w sklepach, no to patrzymy tutaj,
+ jak się zachowują w naszej aplikacji
+ i tak naprawdę chcemy, żeby te ich
+ doświadczenia były jak najlepsze. Czy my na tym
+ zarabiamy, to jest inny temat,
+ ale te doświadczenia, właśnie to, co powiedziałaś,
+ kupiłeś kiełbaski, to może jednak musztarda,
+ a może coś tam, albo
+ też jest te sytuacje, gdzie
+ kupujesz, nie wiem, karmę dla kota,
+ dla psa, czy cokolwiek innego i ci za
+ chwilę wyślą przypomnienie, hej,
+ twoja karmę już się powinna kończyć, może być
+ załóżę kolejną, nie? To też jest
+ niezłe, wiem jak, raczej
+ widzę, jak działa analityka na
+ Airbnb, generalnie
+ na stronach takich podróżniczych
+ turystycznych, jak widzą,
+ że przez długi czas nigdzie
+ nie pojechałeś w ich
+ mniemaniu, bo są w stanie wyciągnąć tylko te dane
+ na podstawie systemu, to
+ poleci info, że
+ hej, dawno
+ nigdzie nie byłeś, może czas
+ gdzieś się wybrać, tutaj kierunki
+ specjalnie dla ciebie handpicked
+ na boktawie twoich doświadczeń.
+ No, booking ma też to, jak
+ na przykład wyszukujesz, nie wiem,
+ siądziesz dzisiaj i sobie poszukasz czegoś na marze,
+ za poziń to olejesz, zjesz, a dobra, nie jadę,
+ oni ci przypomną, że szukałeś.
+ No, także hej, słuchaj,
+ w marcu zwolniło się miejsce w świetnym hotelu
+ w super cenie, nie?
+ No i wiesz, to wszystko tak naprawdę wynika
+ właśnie z wyłapywania
+ pewnych rzeczy, nie?
+ Ja przez długi czas myślałem,
+ że wiesz, że to są jakieś super zakodzone
+ flowy
+ użytkowników, tam ktoś to
+ robi, nie, to jest mega prosta rzecz.
+ Jeżeli podepniecie sobie
+ jakieś rozwiązanie
+ analityki produktowej,
+ podepniecie odpowiednie eventy,
+ czyli w stylu, że wiecie, ten i ten
+ użytkownik, jak, nie wiem,
+ dodaje coś do koszyka,
+ to ma to trafić do tej apki
+ i następnie tą,
+ te narzędzie do analityki produktowej,
+ podepniecie z innym SAS-em,
+ na przykład reCombi do
+ rekomendacji, to macie dokładnie
+ ketchup i musztardę,
+ nie? I okazuje się, że to jest
+ tak proste do zrobienia
+ obecnie, jeżeli się zna
+ odpowiednie narzędzia i to, jaka jest
+ między nimi interakcja, że wcale nie wymaga
+ to ogromnej ilości nakładu
+ ani czasu, ani kodu. Oczywiście
+ to jest takie rozwiązanie w wersji basic,
+ jeżeli potrzebujecie Netflixa, to kodzicie
+ Netflixa, ale jeżeli
+ potrzebujecie coś, żeby zacząć,
+ to są do tego świetne narzędzia. Tak, zacząć
+ i zrozumieć, trochę
+ właśnie popatrzeć od tej strony
+ takiej innej, nie tylko
+ od kodzenia tej aplikacji, ale faktycznie
+ od tego, jak ci użytkownicy tutaj
+ wystają i co możemy dla nich zrobić tak naprawdę
+ lepiej, nie?
+ Nawet to, co powiedziałeś wcześniej, nie?
+ Te hot jar,
+ clarity, dużo jest
+ tych platform tak naprawdę, które można wykorzystywać.
+ To są fajne narzędzia,
+ natomiast trzeba pamiętać, że te narzędzia
+ są bardziej po to, żeby nagrywać
+ pewne
+ sposób poruszania się
+ użytkownika po stronie. To wam nie daje
+ tych wszystkich informacji, o których my
+ mówimy, czyli eventów,
+ kto, gdzie, klikał, po co,
+ jak to się ma w kontekście
+ nie ma tej historii.
+ To jest jeden z elementów,
+ natomiast narzędzia, o którym
+ my mówimy, one najczęściej mają
+ to nagrywanie, nałożone
+ na całą historię,
+ że potem macie piękny
+ timeline, że widzicie tutaj kliknął,
+ tutaj zrobił to, tu zrobił to, tu zrobił
+ to, tutaj wyszedł.
+ I teraz dlaczego?
+ Szukasz po prostu podobnych ludzi, którzy zrobili
+ dokładnie to samo i na tej podstawie
+ zaczynasz rozkminiać. Czemu,
+ jak ktoś kupił,
+ do korzyka wrzucił kiełbaski
+ i zobaczył,
+ że nie ma majonezu kieleckiego,
+ to wychodzi z lejka?
+ Tak. Czy majonez
+ jest tym problemem, czy kiełbaska?
+ No dokładnie, dokładnie. Albo wiesz,
+ czy na przykład, nie wiem, rejestrowanie konta
+ zniechęca ludzi,
+ albo wiesz, wypełniają tylko trzy pierwsze pola
+ w formularz, a później jak widzą, ile tych pól jest,
+ już im się nie chce. Może trzeba
+ rozbić ten formularz na mniejsze elementy,
+ może nie potrzebujemy wszystkich danych.
+ Ja jestem tą osobą, która jak widzi formularz
+ i widzi, że
+ jest next, klikam next i potem widzę,
+ że znowu jest taki je*utny formularz,
+ to wychodzę. Bo
+ formularz powinien być po płatności.
+ Formularz powinien
+ mieć opcję skip later.
+ Tak. Ale stary,
+ jak już zapłacisz,
+ to wypełnisz ten formularz, bo nie chcesz
+ się anulować transakcji i tak dalej, nie?
+ Dlatego to tak powinno działać.
+ Płacę, wypełniam.
+ Jeszcze jest jedna rzecz, którą
+ zauważyłem, nie? Że dużo
+ użytkowników
+ na etapie rejestracji,
+ na którą patrzę. Jeżeli
+ nie ma możliwości utworzenia
+ konta przez Facebooka, Google'a,
+ albo inne coś, to
+ mnie się już nawet nie chce klikać, bo
+ znowu będę musiał wymyślać hasło,
+ inne takie rzeczy. Nie, to nawet nie ma takiej opcji, stary.
+ To nawet...
+ Pomimo, że mam one password,
+ tak mi się nie chce wymyślać tego hasła.
+ W sensie kliknąć, żeby wymyśliło za mnie, nie?
+ Wiesz co, kupowałem
+ parę razy rzeczy jakieś tam w Stanach.
+ Kurczę, nie pamiętam teraz platformy, które obsługuje
+ te wszystkie e-komersy do płatności. Później sprawdzę
+ najwyżej. No to tam
+ jest tak, że masz pierwszy przycisk, to jest Paypal
+ i tam nie robisz nic. Po prostu Paypal bierze twój
+ adres z Paypala, wszystko wypełnia za ciebie
+ i nic nie musisz wypełniać. Albo masz
+ or i podaj
+ manualnie. Myślałem, że ten jako przykład
+ podasz Chinę, że jedynie co musisz
+ zrobić, to spojrzeć w kamerę i już zapłacisz.
+ [śmiech]
+ To jest przyszłość.
+ Pomyślisz, stary.
+ Wiesz, tak, stoisz
+ obok ciebie jakiś kolega i mówisz, no chodź
+ tu, chodź tu, chodź tu.
+ [śmiech] Patrz na wprost.
+ [śmiech] Dziękuję.
+ [śmiech] O nie, znowu
+ buty do biegania. [śmiech]
+ Kochani nie chciałem, naprawdę.
+ Ale widzisz, jaka tam musi być personalizacja
+ doświadczenia, nie? Od razu ci
+ po twarzy wyłapuje i wie co powiesz. Stary, przecież oni wszyscy wyglądają tak samo.
+ To jest w ogóle. No dobra, ale
+ to jest... Tam jest
+ random, kto za to płaci. To jest...
+ [śmiech] To jest potencjał
+ na "easy journey".
+ A widzisz, a my musimy jakieś pliki cookies,
+ które dodatkowo prawdopodobnie
+ za niedługo znikną. Tutaj od razu
+ mówimy taką ciekawą rzecz,
+ że są już sposoby na to, żeby
+ robić analitykę bardziej behawioralną,
+ nieopartą o cookies.
+ Więc nawet gdyby zniknęły cookies,
+ to są serwisy, które
+ mają tak naprawdę...
+ Radzą sobie bez tego. Tak, dokładnie, które sobie radzą
+ bez tego. Więc to wcale nie jest tak, że
+ jak zniknęłyby
+ kompletnie pliki cookies, albo
+ nie mogłyby ze sobą gadać, bo tutaj tak naprawdę
+ cała zabawa polegała na tym, że nie mogą ze sobą gadać,
+ to że ta analityka by znikła?
+ Nie. Będzie działać
+ troszkę inaczej, będzie o wiele mocniej
+ bazować
+ na zachowaniach takich
+ behawioralnych osób
+ Twoich użytkowników na Twojej
+ stronie, więc tym bardziej będziesz
+ potrzebował mieć dane
+ z Twojej strony, eventy, wszystko wiedzieć,
+ co się dzieje, kto co robi, dlaczego
+ to robi, jaka jest korelacja między
+ różnymi zakupami
+ albo, nie wiem, typami
+ konwersji, bo nie będziesz mógł tego
+ dostać z jakichś tam zewnętrznych
+ serwisów typu, nie wiem,
+ Google. Ja myślę, że
+ sytuacje wprowadzone przez Unię Europejską
+ po prostu napędzają
+ twórczość też.
+ No i tak, tak, tu sposób
+ omijania.
+ Już kiedyś o tym gadaliśmy,
+ ten
+ słynny już
+ w wojnie deepfake kontra
+ systemy wyłapujące
+ deepfake'i.
+ To są ciekawe bardzo tematy.
+ Natomiast ja bym powiedział,
+ że to jest taki temat, to jest
+ taki obszar, którego
+ do tej pory rzadko
+ kiedyby powiedział, tak mocno
+ puszowaliśmy, że warto się nim zainteresować.
+ Natomiast uważam, że na tym etapie
+ to jest jedna z takich rzeczy,
+ która, jeżeli ktoś
+ ją posiada, ktoś ma tą wiedzę,
+ to to może być bardzo wyróżniająca
+ się umiejętność.
+ I też dodajmy, że tu nie trzeba być
+ turbo ekspertem z tego, nie? Po prostu
+ testujcie to, jak to działa, jak to wdrożyć
+ w waszej aplikacji, bo patrzymy tutaj też z perspektywy
+ dewelopera, a nie jakiegoś tam produktowca
+ też tak naprawdę.
+ Więc z perspektywy dewelopera
+ znać te narzędzia, wiedzieć jak je implementować,
+ wiedzieć w których miejscach
+ aplikacji warto je implementować.
+ Niekoniecznie musicie umieć czytać te dane,
+ bo to już jest inna
+ specjalizacja, ale cała ta
+ implementacja to jest
+ wiedza, którą warto
+ pokazać, a nie jest to jakieś tam
+ trudne, nie? - Dokładnie,
+ że to jest coś, co naprawdę warto
+ się zainteresować. Na pewno to będzie pomocne
+ w takiej też codziennej pracy
+ przy projekcie, żeby rozumieć,
+ wiesz, co się właściwie dzieje,
+ dlaczego pewne decyzje podejmujemy
+ w taki, a nie inny sposób.
+ - No i można sobie nabyć jakieś punkty
+ u Produkta Unera albo
+ kogokolwiek innego. - O, dokładnie. Nagle rzucasz
+ nas w tym, na jakimś
+ refinemencie, użyjmy Amplitude.
+ - A czemu my tu nie mamy Amplitude? Ej.
+ - Słuchajcie, w Amplitude to będziecie widzieć
+ to, to, to i to, co wy tu chcecie tu macie tam od razu.
+ A Amplitude? Nie słyszałem.
+ Pokaż to. - I nagle stajesz się specjalistą Amplitude
+ w filmie. Nie wiem, czy
+ to jest dobre, czy złe.
+ - Może żeby być
+ niezastępowalnym czy coś tam. - Tak,
+ dokładnie. Tyle
+ tych checkboxów
+ odhaczy, że w sumie
+ okaże się, że jesteś jedyną osobą, która
+ zna wszystkie te aplikacje dziwaczne. - No, a
+ później, wiesz, jak mają kogoś zwolnić, no nie, dobra,
+ ten zna Amplitude. - Ten zna Amplitude.
+ - On zostaje, on zostaje, on jest ważny.
+ - No, to się przyda.
+ - Więc wiecie, że ten miły mac ten, ten też możemy
+ zakończyć. Pamiętajcie,
+ jeżeli będziecie znać Amplitude, albo
+ inną platformę.
+ - Nie próbujemy niczego, może być Mixpanel,
+ Full Story. - Tak, tak, tak. Naprawdę,
+ wszystkie są bardzo podobne, nie? I
+ to jak sobie w ogóle weźmiecie, poczytacie,
+ to na
+ necie jest ton artykułów, dlaczego
+ użyć A, a nie B, dlaczego
+ użyć B, a nie A. To jest
+ odwyższa konkurencja, natomiast
+ ideowo, praktycznie
+ wszystkie te systemy są bardzo
+ do siebie zbliżone.
+ Więc jeszcze raz, myślę, że na tym
+ możemy zakończyć dzisiejszy odcinek.
+ Dzięki wielkie wszystkim
+ za
+ wysłuchanie nas. Tak jak
+ mówię, w razie gdybyście mieli jakieś pytania
+ związane właśnie z tą analityką produkcją, to
+ w ramach naszych
+ możliwości jesteśmy w stanie
+ z Andrzejem tutaj trochę pomóc. Nie
+ jesteśmy specjalistami w tym temacie,
+ natomiast niedawno musieliśmy
+ się trochę bardziej tym
+ zainteresować, żeby zrozumieć o co właściwie
+ chodzi i dlaczego... - Na pewno będziemy w stanie Was
+ pokierować w tym gdzieś tam,
+ gdzie macie się udać, żeby się tego
+ nauczyć. - Dokładnie, dokładnie.
+ W takim razie, dzięki wielkie i do
+ usłyszenia. - Cześć.

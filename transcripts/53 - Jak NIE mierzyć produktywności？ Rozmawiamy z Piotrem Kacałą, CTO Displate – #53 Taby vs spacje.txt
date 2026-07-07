@@ -1,0 +1,555 @@
+ W tym odcinku będzie o mierzeniu produktywności, powiemy o tym czym produktywność jest, ale również o tym czym ona nie jest.
+ Następnie przejdziemy przez dwa popularne rozwiązania do jej mierzenia Dora oraz Space oraz powiemy w jaki sposób można je zaimplementować w swojej firmie.
+ Na zakończenie będzie trochę o tym na co należy uważać wdrażając te frameworki w swojej organizacji. Zapraszamy.
+ Witam wszystkich w kolejnym odcinku Taby vs Spacie. Adam Polak, Andrzej Wsetrzański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy naszym klientom budować aplikacje Cloud Native.
+ No i przy tej okazji co zdobywamy niezłe doświadczenie. To doświadczenie potem staramy się przekazywać innym i właśnie od tego jest ten podcast.
+ Andrzej, fajną rzecz ostatnio przeczytałem. Jestem pewien, że Cię ucieszy.
+ Zaskocz mnie.
+ 100 linii dziennie, 5 do 6 godzin kodzenia, 5 commitów plus minus i jeden pull request. To są metryki średnio dobrego dewelopera.
+ Jak tam u Ciebie to wygląda?
+ Do zrobienia. Mogę te 5 commitów nawet zrobić w godzinę jak chcesz.
+ Ja myślę, że tych 100 linii to też napiszę bez problemu. Otworzę sobie chat GPT i powiem, żeby tam mi wygenerowało taką i taką funkcję albo przerobiło tą funkcję z 5 linii na 50 albo nawet więcej. To tak chwila.
+ Więc myślę, że spełniamy te metryki.
+ Natomiast to jest właśnie takawy temat. Bo co? Bo mierzenie efekty produktywności, mierzenie tak naprawdę wydajności też deweloperów.
+ Albo w ogóle całego procesu nawet.
+ Wydaje mi się, że same te linijki to chyba nam nie wystarczy.
+ No myślę, że pewnie nie. To jest prawdopodobnie dość zaawansowany proces. Dlatego dzisiaj zaprosiliśmy gościa. Gościa, który może nam troszkę więcej powiedzieć o tym, jak tak naprawdę taką produktywność mierzyć.
+ Jest z nami Piotro Kacała, CT of Displate. Piotrek, miło nam Cię witać. Miło nam Cię powitać.
+ Miło mi. Cześć wszystkim.
+ Piotrek, tak, na sam początek. Troszkę o sobie, troszkę o Displate. Czym się zajmujecie? Bo zajmujecie się w sumie bardzo fajną rzeczą. Wszyscy w tym pokoju wiedzą, kto tu jest prawdziwym fanem.
+ Tak, ja nazywam się Piotr Kacała. Ja jestem w Displate'cie CTO od 2020, również członkiem zarządu. Łącznie prawie 20 lat budowania produktów, zespołów budujących produkty. 10 lat pewnie ponad jako inżynier.
+ Trochę front-endowy, trochę back-endowy. Także ja jeszcze pamiętam czasy, kiedy nas nazywali webmasterami albo informatykami.
+ Nasz gość. Tak, nasz gość. Taki sam dziaders jak my.
+ Moja mama do tej pory myśli, że stawiamy Windowsy, panowie, tak że...
+ Ja na każdym spotkaniu rodzinnym musi paść pytanie "Ej, Adaś, a mógłbyś tam coś spojrzeć na komputer, bo tam Windows i coś?"
+ Spoglądasz i pomagasz niestety. Tak, tak, tak. No trzeba, no. Rodzinie się nie odmawia.
+ Trzeba kupić nowe wtedy mówisz i...
+ Ewentualnie mówię "musicie kupić Maca".
+ Kontrowersyjne teraz, tak, ale to prawda. Ja wcześniej 8 lat spędziłem w Goc.com i w CD Projektcie.
+ Wspomniałeś o Displaycie, więc też może kilka słów tutaj powiem.
+ My jesteśmy taką firmą trochę wariatów. 10 lat temu nasi fan też powiedzieli, że ktoś będzie w ogóle zainteresowany czymś takim,
+ jak metalowe plakaty i też będzie sobie w stanie na tej podstawie tworzyć jakieś tam kolekcje.
+ Jesteśmy po 10 latach. W tym roku obchodzimy okrągłą dziesiątą rocznicę.
+ Dziękujemy. I okazało się, że rzeczywiście trafili jakby w sedno.
+ Jesteśmy teraz globalnym marketplacem sprzedającym ten oto unikalny produkt,
+ który a kamerami bierzeta, czyli metalowe plakaty z różnymi fakturami, różnymi wzorami.
+ Dużo prawie 2 miliony wzorów, duże zaufanie brandów Disney, Marvel, Disney.
+ Właśnie to jest najfajniejsza rzecz, którą myślę, że warto tutaj podkreślić, że teraz to ja praktycznie was widzę wszędzie,
+ bo mieliście współpracę z szeregiem różnych youtuberów takich znanych na prawdę cały świat,
+ albo nawet może nie wiedzieliście, że ci youtuberzy tak naprawdę wykorzystują jako tło wasze plakaty.
+ To strasznie się zrobiło popularne. Ja w ogóle na was też trafiłem, bo w ogóle byłem zaskoczony.
+ Rok albo dwa lata temu ja na co dzień grałem, znaczy grałem, teraz już rzadziej gram World of Warcraft.
+ Było coś takiego jak Road to World First i wydaje mi się, że byliście sponsorem jednego teamu,
+ albo przynajmniej go wspomagaliście. Teamu tak i generalnie było to ciekawe widzieć,
+ jak polska firma jest wspominana na streamie tego teamu, praktycznie non stop, że tutaj ten displayed,
+ tu to displayed i ja tak patrzę, mówię no fajnie.
+ Tak, no trzeba przyznać, że ja jestem szalenie dumny z tego, że jestem w zespole i rzeczywiście uważam,
+ że jest to unikalny produkt i jest się z tego cieszyć, bo tych plakatów sprzedanych w tym całym świecie
+ już mamy ponad 6 milionów dużo zasadzonych drzew przez to,
+ bo za każdego displayeda sadzimy drzewo, więc też chcemy oddawać tutaj.
+ Powiedziałeś polska firma, mało osób o tym wie, że displayed jest rzeczywiście polską firmą.
+ Właśnie myślę, że to jest trochę powie… bo ja też byłem na początku zaskoczony,
+ bo pierw zobaczyłem was właśnie na takim YouTubie zagranicznym, więc trochę tak, no sorry,
+ ale naturalnie jak widzę, że jest coś na YouTubie zagranicznym, to zakładam, to raczej jest coś zagranicznego,
+ po czym w którymś momencie wchodzę na stronę, kupuję i patrzę, ale przesyłkę dostaję z Polski,
+ i tak, co jest, coś tu nie gra. No dobra, ale czekaj, bo plakaty, no ja dzisiaj je
+ zobaczyłem pierwszy raz na żywo, 10 na 10, no rewelacja, no ale gdzie w tym wszystkim jest IT?
+ No właśnie, paradoksalnie my jesteśmy firmą technologiczną w tym wszystkim,
+ mamy dwie fabryki w Polsce, które też trzeba jakby obsługiwać, ten proces cały
+ developmentu plakatu sprzedaży, tego wszystkiego generowania,
+ a też nie wchodząc jakby w kwestie AI-owe, które coraz głośniej się na świecie wydarzają.
+ Także 70 osób w okolicach to jest stricte jakby nasz dział inżynieringu, produktu,
+ designu i wszystkie takie satelickie działa, które wspomagają tutaj technologię, także.
+ No właśnie, bo to jest zaskakujące, wydaje mi się, że też ludzie nie do końca sobie
+ zdają sprawę, jak dużo pracy takiej technologicznej stoi za, wiesz, faktycznie
+ fizycznym produktem później. Jakiej pracy? Uploadujesz obrazek i działa.
+ No tak, stoi mi kodu pięć godzin za cel. No właśnie, tutaj ciekawy temat
+ z mierzeniem tej produktywności. No ale właśnie, ja Cię znam jeszcze z jednej rzeczy,
+ nie tylko z Displate, ale również z takiej inicjatywy Product Blocks. O co tu chodzi?
+ Tak, Product Blocks to projekt, który zacząłem w tym roku i on składa się tak naprawdę
+ z dwóch części, a niedługo z trzech części. Po pierwsze to jest taka mapa
+ stu praktyk, którą ja stworzyłem na potrzeby trochę edukacyjne, jak dobrze
+ budować organizację produktowo-techniczną. Po drugie jest to newsletter, który bierze
+ każdy z tych elementów mapy i opisuje go troszeczkę szerzej, tak? Dzisiaj będziemy
+ mówili sobie pewnie o takich frameworkach jak Dora, jak Space, to można znaleźć
+ na tej mapie i tam jest taka instrukcja oprócz tego czym jest Dora, czym jest Space,
+ jak to wprowadzić w siebie w organizację. I trzeci element, który chciałbym po godzinach
+ i po nocach, po weekendach sobie kończę i tutaj jakby klepię te sto linii kod moich,
+ to jest taka inicjatywa, którą ja nazywam Products Cards i ona ma troszeczkę te praktyki
+ zamienić taką karciankę, którą bylibyście w stanie grać ze swoimi zespołami,
+ na retrospekcji, czyli zaczynać się od znalezienia problemu, który jest kartą de facto,
+ kartą potworów powiedzmy i do tej karty macie karty rozwiązań, czyli przykładem problem,
+ który chcielibyście na przykład u siebie naprawić w zespole, to jest, macie bardzo duży dług
+ techniczny, tak? I są przynajmniej siedem strategii jak rozwiązać ten program i ja
+ chciałbym zarówno pokazać i ten problem, siedem tych strategii i dać wam możliwość
+ dyskutowania na temat tego, która strategia jest.
+ Ja już tutaj widzę potencjał, Andrzej, otwieramy retro i nagle ja mówię,
+ jak ja wam deadline'em.
+ Dobre, biorę kradnę to siebie, tak. Także wszystkich zapraszam.
+ Adres to jest produktmyślnikblogs.com, ale możecie też znaleźć mnie na LinkedInie
+ i tam pewnie gdzieś linki się znajdą.
+ Na pewno link też dorzucimy pod wideo na YouTubie, więc na spokojnie,
+ jeżeli po prostu nie będziecie mogli go zobaczyć na Spotify'u, to wejdźcie sobie
+ potem na YouTuba i tam tak naprawdę od razu sobie wyklikacie.
+ No ale właśnie, to wróćmy może do głównego tematu, produktywność.
+ Czym jest produktywność?
+ Powiedziałbym, że nie ma jednej definicji produktywności i...
+ Myślałem, że zaczniesz od "to zależy", tak?
+ A, mielibyśmy, wiesz, bingo.
+ Bingo, bo to zależy, właśnie.
+ Nie ma jednej definicji produktywności.
+ Definicja, którą ja lubię stosować, to jest umiejętność powtarzalnego dostarczania
+ wartości dla biznesu i użytkowników przez zespoły.
+ I teraz spróbuję się jakby prawym klikiem rozbić to.
+ Co to oznacza w praktyce?
+ To, że zespoły dostarczają i to, że zespoły dostarczają wartość.
+ I teraz idąc dalej, klikując się w te dwa elementy,
+ musimy sobie zadać pytanie, co się musi zadziać,
+ żeby zespoły dostarczały coś często i dostarczały wartość.
+ Bo nie wszystko, co dostarczymy, dostarczy nam wartość, tak?
+ Są organizacje, w których ten, kto głośniej krzyknie,
+ tego feature wejdzie na produkcję.
+ Więc szczególnie w tych.
+ I żeby to musiało działać, to musimy mieć tak.
+ Dobrą platformę do CI/CD. Musimy mieć zwinne zespoły,
+ które są w stanie jakby niewielkie inkrementy wrzucać na produkcję.
+ Przez chwilę myślałem, że zwinne zespoły to znaczy, że muszą być wysportowane.
+ Muszą być wysportowane też, tak?
+ O FIT możesz mieć z tym problem czasami.
+ Dbaj się o zdrowie.
+ Dokładnie.
+ Doga i te sprawy, gimnastyka, tak?
+ Plecki potem mogą boleć inaczej, więc żeby pisać te stolini kodu,
+ to trzeba być zdrowym.
+ Musicie mieć, szczególnie że 5 godzin musisz.
+ Tak, 5 godzin, dokładnie.
+ Musicie mieć zespoły, które potrafią ze sobą rozmawiać
+ i potrafią rozmawiać z innymi zespołami.
+ Musicie mieć czas na pracę, czyli nie siedzieć tylko na spotkaniach, tak?
+ Także ja mogę mówić i mówić.
+ Chodzi o to, że ta lista jest długa i to do czego dążę,
+ to jest to, że nie ma jednej metryki, która definiuje produktywność
+ i wszystkie firmy, które próbują zrobić inaczej,
+ często kończą z tym, że ludzie są zdemotywowani tym mierzeniem produktywności
+ i nie wychodzi to nikomu na dole.
+ Właśnie kiedyś miałem taką okazję, żeby więcej po prostu zgłębić tematy
+ związane z ogólnie z mierzeniem, nazwijmy to, metrykami produktowymi
+ i jest takie właśnie powiedzenie, że niektórzy myślą, że istnieje taka metryka
+ "one metric that matters", że po prostu to jest złoty, święty graal,
+ tutaj każdy po prostu idzie w tym kierunku
+ albo cała firma znajdzie sobie tą jedną metrykę.
+ Jest coś takiego jak North Star Metric, ale to nie jest ta jedna metryka,
+ to tak naprawdę jest zbiór szeregu różnych rzeczy,
+ które ostatecznie można zreprezentować jako coś,
+ ale tak naprawdę składa się na to kilkanaście,
+ czasami kilkadziesiąt różnych mniejszych wartości,
+ które tak naprawdę bazują na tym, żeby je dobrze balansować.
+ I to, co teraz ty mówisz, to bardzo mi to przypomina,
+ że to nie jest tak, że jasne, możemy się skupić na przykład na mierzeniu linii kodu.
+ - Ale tak, tylko wiesz, dokąd nas to doprowadzi.
+ - No tak, ja wiem dokąd nas to doprowadzi.
+ Jestem w stanie wygenerować bardzo dobry, długi kod,
+ który będzie robić praktycznie to samo co jedna linia.
+ - No właśnie, a z mojego doświadczenia większość seniorów bardziej usuwa ten kod niż go daje,
+ więc to jest pewien paradoks.
+ - To jest właśnie problematyczne, bo to znaczy, że są niewydajni.
+ Nie spełniają tego głównego punktu średnia i wydajności do opery.
+ Ale tutaj z drugiej strony bardzo fajną rzecz powiedziałaś,
+ dowożenie tej wartości to musi iść w parze.
+ Produktywność równa się do dowożenia wartości dla mnie.
+ To jest po prostu kwintesencja dla mnie tego wszystkiego, co powiedziałeś.
+ To można w tym jednym zdaniu załatwić.
+ - Ja tutaj też mam dosyć twardą opinię,
+ że zespoły produktowe, zespoły techniczne istnieją po to, żeby dostarczać wartość.
+ Nie jesteśmy po to, żeby wypluwać linijki kodu,
+ nie jesteśmy po to, żeby wypluwać funkcjonalności,
+ nie jesteśmy fabryką funkcjonalności, tylko jesteśmy ludźmi,
+ którzy są dobrze opłacani, więc miejmy nadzieję, że utalentowani,
+ ale którzy są w stanie rzeczywiście tą wartość dostarczać.
+ I zachęcam do tego, żeby tak traktować swoje zespoły techniczne,
+ a nie traktować ich jako osoby, którym wrzucacie karty.
+ Weźcie mi, nakodujcie coś takiego.
+ Ja tutaj wrzucę taką szpilkę, zanim przejdziemy do tematu,
+ jak tak naprawdę można taką wydajność, produktywność mierzyć.
+ To, co teraz powiedziałeś, że zespoły mają dostarczać wartość,
+ a jednocześnie chwilę wcześniej było, że problemem może być dług techniczny.
+ Jak to się ma? Bo na wielu forach czytałem coś takiego,
+ że myślę, że naturalnie wszyscy wiedzą, że w każdym projekcie jest dług techniczny.
+ Mieliśmy też fajny odcinek o tym, że dług techniczny to będzie zawsze
+ i po prostu trzeba sobie z nim radzić.
+ W naszym wypadku proponowaliśmy, że można po prostu planować go.
+ Ale jak to wygląda z punktu widzenia takiej firmy produktowej,
+ albo jaką radę byś mógł dać innym w radzeniu sobie z długiem technicznym,
+ żeby deweloperzy, bo większość jednak mam wrażenie, że ma taki myśl,
+ taką ideę w głowie, że z tym długiem to się nic nie będzie robiło.
+ Bo biznes powie, że nie, bo to nie jest wartość.
+ Powiedziałbym, że po pierwsze dojrzałe firmy techniczne
+ muszą dbać o dług techniczny ze względu na to, że się zatrzymają.
+ I teraz dojrzali liderzy wiedzą o tym, że nawet jeżeli im się to nie podoba,
+ bo chcieliby pracować na funkcjonalnościach, które są "new shiny objects",
+ to i tak powinni to robić. Ale to jest jakby mało użyteczna rada,
+ szczerze powiedziawszy. Znajdźcie lepszy liderów.
+ Więc to, do czego zachęcam, to jest to, żeby próbować połączyć dług techniczny
+ z metrykami wartościowymi. I da się to spokojnie zrobić.
+ Wyobraźmy sobie, że przez dług techniczny częstotliwość naszych deploymentów spada.
+ Ergo nie jesteśmy w stanie szybciej dostarczać wartość.
+ Można to zmierzyć lead time'em i powiedzieć, że jeżeli naprawimy X,
+ to nasz lead time się zmieni. Spróbować zamodelować to,
+ więc w ciągu roku będziemy dostarczać więcej funkcjonalności.
+ I pokusiłbym się nawet po to, ja robiłem takie kalkulacje,
+ żeby na kolanie spróbować powiedzieć, że tyle nam to pieniędzy przyniesie
+ przy aktualnej bazie użytkowników. Inny przykład byłby taki.
+ Performance naszej strony, czas ładowania wynosi 5 sekund.
+ Obniżymy to do 2 i teraz wiemy, że czas ładowania strony, jeżeli ma 5 sekund,
+ wpływa dosyć mocno na konwersje, czyli to, jak chętnie użytkownicy kupują.
+ Myślę, że bardzo. Jakby to było 5 sekund, to nie wiem, czy bym wytrzymał, żeby...
+ Dokładnie, dokładnie tak. Więc jeżeli mówimy językiem korzyści biznesowych,
+ który jesteśmy w stanie zrobić, połączyć po prostu to wszystko,
+ to jakby mówimy o czymś zupełnie innym, czyli wtedy ta refaktoryzacja,
+ to jest tak naprawdę projekt produktowy.
+ Ale jeżeli nie jesteśmy w stanie uargumentować w dobry sposób długu technicznego,
+ bo tak też się zdarza, inżynierowie lubią po prostu nadinżynierować różne rzeczy
+ czyli spłacać dług techniczny do spłaty długu technicznego, to to nie jest dla mnie dług,
+ który powinniśmy spłacać. Jest pewna część długu, o którego nie musimy spłacać.
+ Właśnie to jest coś, co my z Andrzejem powiedzieliśmy jakiś czas temu,
+ że długiem tak naprawdę... Dobra, z długiem się nie walczy, bardziej się nim zarządza,
+ a po prostu i decyduje się, które z tych problemów są istotne
+ i dadzą nam właśnie korzyści biznesowe, a które to są rzeczy, z którymi po prostu możemy żyć.
+ To, co powiedziałaś na początku z deploymentem, to na przykład do mnie bardzo przemawia.
+ Bo jeżeli... Wielu my się w firmach mamy CI/CD, więc widzimy ten czas,
+ natomiast niewiele firm patrzy, jak ten czas buildu rośnie z czasem.
+ Na początku było dwie minuty, a teraz jest dwie godziny.
+ I wszyscy myślą, że po prostu zawsze tak było, że zawsze było dwie godziny.
+ A teraz to ma dość duży wpływ na wydajność organizacji,
+ bo teraz załóżmy, że musimy bardzo szybko wdrożyć jakąś poprawkę.
+ To znaczy, że dwie godziny ona zajmie minimum.
+ Przy założeniu, że nie musimy nic skodzić, po prostu mamy siksa dwie godziny.
+ I też przy założeniu, że masz jeden zespół i nie zapychać się ta kolejkę.
+ Tak, dokładnie.
+ I przy założeniu, że za pierwszym razem dobrze poszło i nie trzeba robić tego dwa razy.
+ Tutaj tych punktów jest ogrom i to pokazuje właśnie, że są aspekty, które warto śledzić.
+ No i właśnie, wchodzimy do tego punktu, jak tak naprawdę taką produktywność, wydajność można mierzyć.
+ Czy to jest po prostu takie nasze widzimisie, czy wręcz możemy coś wykorzystywać.
+ Tu miałeś na początku takie skróty Dora i Space.
+ Domyślam się, że to może mieć coś wspólnego.
+ Tak, ja może spróbuje to też pokazać na przykładzie Displate'a, jak my to robimy.
+ Bo my rzeczywiście korzystamy do mierzenia produktywności naszych zespołów różnych metryk,
+ które ocierają się o Dora i ocierają się o Space, czyli dwa frameworki.
+ Zacznę może od tego pierwszego, bo jeżeli miałbym sugerować rozpoczęcie swojej podróży z mierzeniem produktywności,
+ to wyszedłbym od Dora.
+ Czym jest Dora? Dora jest frameworkiem, który mierzy efektywność procesu wydawania.
+ To jest framework, który został rozpowszechniony w 2016 przez State of DevOps Report
+ i później w bardzo fajnej książce, którą polecam, Accelerate,
+ który wszedł na salony IT i Dora promuje małe zmiany, często wydawane,
+ czyli dosyć blisko zespołów zwinnych, scramowych.
+ Dora jest akronimem, który rozwija się do Digital Operations Resilience Act.
+ Nie ma to większego znaczenia. To są tak naprawdę cztery metryki.
+ Deployment Frequency, czyli częstotliwość deploymentów, czyli jak często jesteśmy w stanie dostarczać funkcjonalności,
+ niewartość, funkcjonalności na produkcję.
+ MTTR, czyli Mean Time To Restore, czyli jak długo zespołowi zajmuje recovery z jakiegoś produkcyjnego babola.
+ Change Failure Rate, czyli z wszystkich wydań, które sobie produkcyjnie wdrożyliśmy,
+ ile miało jakieś defekty, ile musieliśmy wycofać, ile miało defekty, ile oznaczamy jako defektowe,
+ może z częścią nic nie zrobiliśmy.
+ Elite Time, czyli ile średnio zespół potrzebuje dni, miejmy nadzieję, czasami godzin,
+ uśredniając wszystkie zadania, żeby od rozpoczęcia pracy nad daną funkcją,
+ czyli jeżeli myślimy sobie o GYSZE, to przesunięcie do In Progress, dostać się na produkcję,
+ przesunięcie do Dan przy założeniu, że Definition of Dan to jest coś wylądowało na produkcji.
+ I Dora głównie mierzy output, czyli aktywność, którą mamy przy samym procesie wydawania,
+ czyli jest dosyć blisko DevOps SIG, ogólno powiedzianej.
+ I to jest fajne, jeżeli jesteście jeszcze na drodze do continuous delivery,
+ próbujecie sobie uzwinnić zespoły, jeszcze może pracujecie w takim udawanym agile'u,
+ albo w ogóle w waterfall'u, także to ma wtedy bardzo fajną wartość.
+ Natomiast jeżeli już to robicie, to wtedy warto zainteresować się space'em.
+ Natomiast Dora... jakiś czas temu wydaje mi się, że narzędzia typu...
+ chyba Bitbucket, chyba Atlasian wprowadził coś takiego jak Compass do swoich...
+ albo zamierza wprowadził. To jest tak naprawdę soft, który ma właśnie na podstawie Geary i repo
+ zbierać dokładnie te metryki, które powiedziałaś, reprezentować je w postaci graficznej,
+ bo większość tych metryk tutaj... tak żeby trochę słuchaczom dać taki kontekst,
+ większość tych metryk tak naprawdę to jest prawidłowe zbieranie danych czy to z waszego repozytorium,
+ czy właśnie z narzędzia do trackowania task'ów i zobrazowanie je w sumie w jakimś jednym miejscu,
+ albo wyobrazowanie ich w jakiś sposób, bo prawdopodobnie to macie,
+ tylko po prostu tych wartości nigdy nie wykorzystujecie albo sobie ich nie liczycie.
+ - No to jest rzecz, która jest. - Dokładnie.
+ - To jest rzecz i trzeba zacząć to mierzyć i czytać te dane, nie?
+ - I teraz te dane najprawdopodobniej jak się wklikacie to znajdziecie sobie i w Gisze, i w Githubie, i w GitLabie.
+ Są też specjalne narzędzia Linear B, chociaż Plural Side Flow, które skupiają się na tych rzeczach
+ i wklikują się w nie coraz mocniej.
+ - Czyli bo lead time, podając przykład, tak, można rozbić sobie niżej, tak?
+ Bo lead time mówi od in progress do down, czyli mamy fazę review, mamy fazę testowania, mamy fazę wdrożenia,
+ więc tam są takie mikrofazy wewnątrz i te narzędzia w tym pomagają.
+ Ale też, żeby się troszeczkę narzędziówką tutaj nie zasłaniać, to je można zrobić ręcznie.
+ W sensie można sobie naprawdę od dzisiaj, kiedy słyszycie te słowa, usiądziecie dwa tygodnie, ustalicie,
+ z których narzędzi możecie wyczytywać te rzeczy i jesteście w stanie za dwa tygodnie mieć pierwszy raport,
+ na początku w Excelu pewnie, ale zacząć sobie jakby te snapshoty zbierać.
+ I to uważam, że jest wartościowe, nie jest to trudne do zrobienia i to jest...
+ Dobra, a to ja bym miał tu pytanie. A są jakieś takie idealne wartości? Jesteśmy w stanie tu jakoś przewidzieć
+ albo, wiesz, cel, do którego byśmy dążyli?
+ Są benchmarki, jeżeli chodzi na przykład o lead time. LinearBee daje takie raporty i tam daje ci możliwość
+ tak naprawdę zmierzenia swojego lead time'u, czyli ile dni masz i pokazuje, czy jesteś nie OK, OK,
+ czy jesteś jakby w topie wszystkich firm. Więc tak, są takie benchmarki, natomiast one są dosyć kontekstowe,
+ więc też warto wiedzieć, jak wygląda dobro, ale jakoś tak super mocno się musiało sugerować.
+ Ale tak, ale tak, ważne jest to, że jest ten punkt odniesienia, bo ja mogę zacząć zbierać te dane
+ i jeżeli ja nie będę mieć punktu odniesienia, ile ten lead time średnio powinien wynosić przy produkcie
+ takiej, jak robię, czy przy taskach takiej, jak robię, no to te dane mi też nie za wiele dadzą, nie?
+ Ale jak mam punkt odniesienia, no to wtedy jest super.
+ Tak, więc powiedziałbym, że dobre zespoły produktowe, może inaczej, świetne zespoły produktowe, takie topowe
+ zespoły produktowe powinny wydawać codziennie, tak, na produkcję. Ale minimum, które warto sobie ustawić,
+ to jest raz na sprint coś ląduje nam na produkcji wartościowego, coś z czego użytkownicy korzystają,
+ czyli to nie jest, że tak powiem, pod feature flagą, czy, czy nie jest to zmiana tekstu, ale mamy rzeczywiście wartość dostarczoną
+ i absolutnie da się to zrobić i to w sumie, to w sumie ma sens, nie? Bo wiecie, to się łączy bezpośrednio z tym,
+ jak ma działać Scrum, jak ma działać Agile, że po to mamy sprint, żeby na końcu wydać, tak naprawdę przynieść jakąś wartość
+ i skoro jej nie przynoszę, czyli nie robię deploymentu na samym końcu, nie wydaję tego na produkcję,
+ no to znaczy, że ten sprint, no...
+ Ten sprint był źle zaplanowany.
+ Tylko co jest ciekawe, Dora nie mówi, Dora mówi o wdrożeniach, Dora mówi o lead time, Dora mówi o częstotliwości deploymentów,
+ ale Dora nie mówi, czy to co wdrożyłeś daje efekt i tutaj wchodzi nam space. No właśnie, bo space w taki szeroki sposób
+ podchodzi do produktywności. Ja trochę się odniosę do tego, co mówiłem wcześniej, że, że ta definicja powinna być szeroka,
+ bo mówimy o tym, jak zespoły działają, jak się ludzie ze sobą komunikują, ile deploymentów jest,
+ także tam są te metryki outputowe również, ale space jest akronimem, który rozwija się do pięciu obszarów.
+ S, czyli Satisfaction and Wellbeing, jak wasze zespoły czują się szczęśliwe i to jest taka metryka,
+ musicie po prostu spytać swoich zespołów, jak się czują i to są grupy metryczne.
+ Potem się wklika, może w każdą metrykę podam przykład metryk per grupa, także przejdźmy sobie na razie przez same te grupy,
+ więc mamy S, Satisfaction and Wellbeing, mamy P, czyli Performance i tutaj mówimy o tym outcomeie,
+ czyli czy te nasze wdrożenia dają jakikolwiek rezultat, czyli czy mamy więcej użytkowników, czy oni częściej do nas przychodzą,
+ czy wykorzystują dane funkcjonalności. Czyli np. NPS może być taką metryką tutaj, zadowolenie klientów końcowych z tego...
+ Tak, dokładnie. NPS jest taką dywanową metryką, która mówi o tym, jak zmierzamy jako produkt.
+ Innym przykładem takiej metryki może być np. to, że wdrażając daną funkcjonalność, sprawdzamy ile klientów z tego korzysta.
+ I czy ta funkcjonalność zwiększa nam np. konwersje, średnią wartość koszyka i to są metryki, które patrzymy sobie w tym P, czyli w Performance.
+ I to są moim zdaniem kluczowe metryki dla zespołów produktowych i rzadko które zespoły te metryki mierzą.
+ Częściej zespoły techniczne mierzą właśnie sobie te obszary typu DORA, czyli aktywność i to jest ta trzecia grupa metryczna,
+ czyli ilość commitów, ilość code review, ilość PR-ów, ilość buildów, ilość deploymentów.
+ To są dobre metryki do mierzenia, ale to nie są jedyne metryki, na które powinniśmy patrzeć.
+ Więc mamy SPA.
+ SPA, tak. SPA. Dobrze się zaczyna. Andrzej, twoje klimaty.
+ Jedziemy z tym.
+ PC to jest Collaboration and Communication i to jest grupa metryk, która mówi nam o tym, czy zespoły są w stanie ze sobą rozmawiać.
+ Czyli nie tylko ile mamy pool requestów, ale jak wygląda współpraca w ramach tych pool requestów, tak?
+ I to jest metryka bardziej jakościowa. Musimy po prostu spytać ludzi.
+ Widzimy, że średnio macie, średnio spędzacie w code review tyle dni, godzin.
+ Widzimy, ile tych pool requestów jest i to jest activity, ale teraz czy uważacie, że mamy dobry code review?
+ Znam zespoły, które robiły bardzo szybko code review, bo nikt na to nie patrzył tak naprawdę, a prawie automatycznie sobie...
+ Tak. Czy są console logi? Nie ma. Dobra, akcept.
+ Dokładnie. Podpinasz e-jaja automatycznie, approved, jeżeli się wszystko zgadzało, patrzyło na schemat.
+ Do tej pory, jak nie było console logów, to jest ten auto approved. Dziękuję. Auto merch nawet da się zrobić.
+ No właśnie. Ale w momencie, kiedy te rzeczy wychodziły na produkcję, no to jakaś koszmarna ilość błędów.
+ Mimo tego, że świetny czas jakby w review, bardzo krótki, ale nieistniejąca współpraca wewnątrz z poł.
+ Czyli tutaj typami metric to jest lead time, który również jest w Dora. Jest cycle time, czyli od momentu, kiedy ktoś przyjdzie z pomysłem,
+ czyli mamy jeszcze fazę planowania, fazę refinementu, dogadywanie się właśnie, product design engineering. To rozszerza troszeczkę lead time,
+ do momentu, kiedy coś wyląduje na produkcji. Albo chociażby takie onboardingowe metryki, typu mamy nowego członka zespołu.
+ Ile czasu do jego pierwszego komita w dniach. Bo to nam mówi troszeczkę o tym, jak mu zespół pomaga, ale też jaką mamy dokumentację, jaką mamy narzędziówkę.
+ To akurat moim zdaniem wydaje się dość ważną metryką, bo jednak teamy potrafią rosnąć, ludzie potrafią się wymieniać.
+ I teraz najważniejsze jest, żeby ta wymiana, ten handoff tak naprawdę był jak najszybszy. Jeżeli w ciągu moment do pierwszego komita nowego pracownika to jest miesiąc czasu,
+ to znaczy, że przez miesiąc technicznie ta osoba nie jest w stanie wspomóc zespół, żeby coś fajnego wdrożyć.
+ Dokładnie tak. I tutaj też ten ostatni obszar metryczny, czyli efficiency and flow, dokładnie o tym mówi. Czyli liczy ilość handoffów w procesie.
+ Jeżeli pracujemy nad jedną funkcjonalnością i nagle mamy dwa zespoły, które muszą ze sobą współpracować, to ten proces będzie po prostu dłuższy.
+ Mówimy o ilości czasu inżynierów na spotkaniach chociażby. Są organizacje, które mają naprawdę dużą ilość spotkań, nieefektywnych spotkań.
+ Ja nie jestem zdania, że wszystkie spotkania są złe, ale nieefektywne spotkania są złe na pewno. Szczególnie w kontekście inżynierów.
+ Ilość, może taka nawet wewnętrzna percepcja pozostawania w tym flow. No żeby nie mieć tego kontekst switchingu tak dużego. Dokładnie tak.
+ Możesz mieć 5 spotkań, ale co innego będzie jak będziesz miał 5 spotkań pod rząd i później sobie siądziesz i kodzisz, a co innego jak będziesz pół godziny kodził spotkanie, pół godziny kodzisz spotkanie.
+ A ciągle musimy wyrobić 5 godzin. Tak, a i napisać stoliki kody. Więc na którymś spotkaniu już zaczyna szkodzić. Czyli ten obszar mierzy właśnie taką umiejętność z powodu pozostawiania w tym flow.
+ Czyli mamy tę fazę taką planowania, rozmawiania ze sobą, ale mamy też taką fazę, że po prostu siadamy i robimy. I jesteśmy w stanie się skupić na naszej robocie.
+ Nikt nie przychodzi i nam mówi weźcie, zróbcie jeszcze coś tam. I na tym polega space. Tak, czyli mamy 5 obszarów, które mają swoje metryki wewnątrz.
+ Space nie definiuje jakie to są metryki, ale definiuje te obszary. Czyli jeszcze raz. Satisfaction and well-being, performance, activity, collaboration and communication oraz efficiency and flow. Space. No brzmi skomplikowanie, tak bym powiedział.
+ Że teraz jak wymieniałeś sposoby, jak to mierzyć, to niektóre rzeczy na przykład wydawały mi się oczywiste, bo mówię ok, dobra, to można zmierzyć podpinając się po jakieś repo, zautomatyzować, ale niektóre to właśnie są takie rzeczy, które wprost mówisz, że żeby to zmierzyć to trzeba zapytać zespołu, że trzeba coś pogadać, że trzeba tutaj kogoś tak trochę, żeby subiektywnie w swoim zdaniem ocenił, czy jest dobrze, czy jest źle.
+ Jeszcze inne metryki wymagają tak naprawdę, żeby chociażby te hand-offy, żeby to ktoś jednak mimo wszystko w jakiś sposób trakował. I teraz od razu, wiesz, moja pierwsza myśl. Skoro o tym mówisz, to prawdopodobnie to wdrażaliście.
+ Tak, tak. Mamy i cały czas wdrażamy, bo tak naprawdę to jest model, który ewoluuje. Pewne metryki działają lepiej, pewne metryki działają gorzej, ale no właśnie chyba istotą też Space'a, i warto to jeszcze raz podkreślić, jest to, że mówimy o performance'ie zespołów, czyli jeżeli zmierzymy tylko maszyny, tak, czyli linijki kodu, ilość deploymentów i tak dalej, to w ogóle nie mówimy o ludziach, a ludzie są w zespołach i głównie z ludzi płynie performacja.
+ Mnie się mega podobało, że w Space'ie jest zawarty właśnie ten Satisfaction and Well-being, że to nie jest tylko, wiesz, takie automatyzacja, jak szybko klepiesz kod, tylko tak naprawdę to jest OK. Czy to, że ten kod tak szybko klepiesz, czy jednak to jest też coś, co, nie wiem, daje ci satysfakcję, nie daje ci radość i czy to nie jest tak, że…
+ Bo domyślam się, że ten pierwszy punkt, to m.in. on jest też po to, żeby w pewnym stopniu trakować ryzyko wypalenia się kogoś, bo to dokładnie tak brzmi, że patrzysz, OK, powiedz mi, jak się czujesz, powiedz mi, czy, nie wiem, to, co wykorzystujemy w tym momencie, czy twoim zdaniem to jest OK, czy jak w ogóle się czujesz w tym projekcie, jak w ogóle czujesz się w tym produkcie.
+ Tak, ale też, żeby ten drugi skrajny przypadek zidentyfikować, czyli jest coś, czym ja się strasznie jaram. Ludzie, którzy są zajarani tematami, działają superproduktywnie.
+ To są ludzie, którzy nie mogą się doczekać, aż przyjdą do pracy i zaczną na czymś pracować. To jest ten efekt, który chcemy wywołać w zespołach i stąd się bierze produktywnie.
+ OK, a jak ludzie reagują na to? Jak słyszą metryki, to ja się spotkałem z tym, że to jest po prostu zmrożenie, od razu jest nie itd.
+ Będą nam patrzeć na ręce, będą właśnie patrzeć, ile linii kodu piszemy dziennie.
+ No i czasami mają słuszność, bo dużo zależy od kultury organizacji, w której jesteście.
+ Te metryki, te obszary, o których tutaj mówimy, one dobrze działają w takiej dojrzałej organizacji menadżerskiej, gdzie patrzymy na taki humanistyczny aspekt zespołów.
+ I nie patrzymy tylko na metryki, bo mimo tego, że Space i Dora to jest dosyć holistyczne, takie szerokie podejście do tego wszystkiego, to jest mnóstwo rzeczy, których nie wyczytacie w tych metrykach.
+ Podam przykład, w jaki sposób nawet z wykorzystaniem Dora i Space pokryć przypadek, w którym mamy spotkanie inżynierów i oni siedzą i jakby rozkminiają sobie i inżynierek,
+ i rozkminiają sobie w jaki sposób ustawić architekturę dla nowego rozwiązania, po czym wchodzi po dwóch godzinach spóźniony senior i mówi, ale po co my to w ogóle robimy?
+ I ma rację, tak? I teraz w jaki sposób zmierzyć ten efekt tego seniora na spotkaniach? No nie da się.
+ No popsuł spotkanie.
+ Na pewno mniej linii jak kodu będzie to do odsaczenia.
+ No dokładnie, no i jak wyrobimy normy?
+ Więc no praca w zespołach to coś więcej niż ilość linii jak kodu i ilość linii jak kodu też paradoksalnie jest dosyć mocno sprzeżona z satysfakcją ludzi.
+ To pokazuje, sorry Andrzej, tak wejdę Ci, to pokazuje, że po prostu dla mnie, żeby tak ślepo nie patrzeć w metryki.
+ My często o tym mówimy, że metryki, dowolne metryki to tak naprawdę są trochę takie lampki, że tutaj może być na czerwono, tu może być na czerwono, tu na zielono, tu na zielono.
+ I teraz chodzi o to, żeby to przeanalizować, jednocześnie wziąć wszystkie rzeczy dookoła, których nie mierzymy, bo na przykład nie jesteśmy w stanie tego jakoś sensownie zmierzyć, a jednocześnie o tym wiemy.
+ I tutaj wchodzi ta rola, nazwijmy to właśnie menadżera albo osoby, która te metryki potem analizuje, żeby zrozumiała, w tym kontekście, taki trochę kontekst nadajemy, to te metryki prawdopodobnie są dobre.
+ Bo wydarzyło się to i to, akurat w tym momencie te metryki są na czerwono, bo wiemy, że ten zespół w ogóle ma przebudowę przez najbliższe dwa, trzy tygodnie i po prostu tak będzie.
+ Nie pokonamy tego. I wydaje mi się, że ludzie najbardziej się obawiają, to zauważyłem tak trochę też po przykładzie projektu, gdzie my pracowaliśmy.
+ Największa obawa metryk to jest właśnie takie, że przyjdzie ktoś, kto będzie nimi grać jak joker, jak taką magiczną kartę.
+ No i ja tu widzę, że w zeszłym tygodniu nie wyrobiłeś magicznych stulini kodu i pracowałeś tylko trzy godziny 58 minut.
+ No właśnie to jest ta największa obawa, ale to powiedz mi teraz tak, kto korzysta z tych metryk u Was?
+ Zespoły, zdecydowanie. Staramy się tworzyć kulturę głębokiego zaufania do zespołów i te metryki, te obszary metryczne jakby wtedy dobrze działają.
+ Oczywiście my zaproponowaliśmy te metryki, mówię tutaj jakby o leadershipie, jakby produktu inżynieringu. To też jest trochę nasza rola, żeby pokazywać zespołom, jak samo organizować siebie.
+ Ale właśnie taka jest rola tych metryk, żeby zespoły na bazie tych sygnałów, które wiedzą, były w stanie jakoś zareagować na to.
+ Więc my jako management raczej patrzymy jak nam działa cała organizacja niż jak działają poszczególne zespoły.
+ Raczej nie staramy się porównywać zespołów do siebie, a szczególnie nie jak działają jednostki, ponieważ gdzieś tam podstawową dla mnie taką jednostką w organizacjach technicznych nie jest jednostka jako człowiek,
+ tylko są zespoły pełne ludzi i ci ludzie jakby uzupełniają siebie, mają relacje ze sobą i tak moim zdaniem należy podchodzić do mierzenia tego wszystkiego.
+ Są organizacje, w których ludzie próbują zmierzyć, to jest proste, ładnie wyglądające i wykorzystać to tak jak mówiliście jako takie jokery.
+ Moja rada jest taka, no uciekajcie z tamtych organizacji albo zainwestujcie w lepszych menadżerów.
+ Tak, ale tutaj Piotr jeszcze powiedział fajną rzecz, że patrzymy na zespoły, nie na jednostki.
+ Ja to też trochę rozumiem tak, że jeżeli coś tam nie działa, to po prostu źle zrobiliśmy ten zespół.
+ Ten zespół po prostu może my nieodpowiednio dobraliśmy ludzi z tego zespołu, bo jedna osoba będzie, osoba X, osobą Y może się nie zgadać, ale osobą Z będą stworzyli świetny duet, w którym będą dowozić tej wartości 500 linii kodu dziennie.
+ Albo po prostu, wracając do tego, co Piotr powiedział wcześniej, jeżeli ktoś nie jara się danym tematem i wrzucimy go do projektu, do zespołu, który robi coś, co w ogóle nie jest zgodne z jego ideałami, to naturalnie może się okazać, że ta osoba nie będzie aż tak produktywna.
+ To jest fajne, że patrzymy na szereg różnych metryk i teraz kluczem, to co cały czas wydaje mi się, że tutaj próbujemy powiedzieć, to jest taka trochę transparentność, żeby zespoł cały czas te metryki widział, miał w nich wgląd, mógł je śledzić, a nie, że nagle ktoś przychodzi po 5 miesiącach, wiecie, od 5 miesięcy was mierzymy.
+ Ty to w ogóle za mało tych pull requestów robisz.
+ No właśnie, jest takie fajne powiedzenie, że najczęściej problemem nie jest człowiek, a jest proces. Tak, więc tak jak tutaj Andrzeju mówiłeś, czasami to jest złe dobrane kompetencje, czasami nie wytłumaczyliśmy zespołowi, po co oni mają w ogóle to robić, czasami zespoł się kompletnie nie zgada z tym, że mają to robić i to, jakby będziecie widzieli na tych metrykach, tylko to nie jest problem zespołu, nie zawsze to jest problem zespołu.
+ A z drugiej strony, to też jest tak może, żeby pokazać właśnie deweloperom, słuchaczom naszym, gdzie płynie prawdziwa wartość z tych metryk, chociażby z tych metryk typu Dora, zacznijmy nawet od tych najbardziej takich technicznych.
+ Bardzo często mówi się, że retro jest właśnie takim miejscem, żeby przegadać jak nam poszedł ostatni sprint i tak dalej. Ja często widziałem takie retro, które nie są wartościowe, po prostu przechodzimy, klepiemy się po pleckach, dobrze, poszło, ekstra, dowieźliśmy, nara.
+ Podczas gdy dla mnie właśnie taki wgląd w te metryki, otwieram sobie taki dashboard albo w ogóle cokolwiek, Excela, otwieram sobie Excela albo nawet repo i patrzę, wiecie, od mniej więcej od 8 tygodni co tydzień wzrasta nam czas buildu.
+ W tym chwile dojdziemy do takiego progu, że nie będziemy wydawać, nie będziemy merge'ować rzeczy tam praktycznie natychmiastowo, tylko po prostu będziemy czekać pół dnia na build, żeby przeszedć i dopiero wtedy możemy zmerge'ować.
+ To spowoduje, że nasza taka realna efektywność znacznie spadnie. No i jak spadnie ta efektywność, to pewnie nasz menedżer się obudzi, spojrzy na to i przyjdzie do nas i powie "Ej, co wy odwalacie?".
+ To jest w ogóle bardzo fajny impuls albo wsad do retrospekcji, żeby zaczynać sobie od przejścia, jak to u nas w jakimś tam okresie czasu wyglądało.
+ Oczywiście sprint do sprintu może wyglądać inaczej, także też poza porównywaniem sprintów warto sobie patrzeć na to w szerszym horyzoncie, pewne metryki zmieniają się naprawdę w dłuższym czasie, więc też nie należy się denerwować, że lead time nam nie wzrasta o 50% miesiąc w miesiąc.
+ Ale na przykład można patrzeć na trend i wtedy już to widać. Ja to zauważyłem u nas w jednym projekcie, bo po prostu sobie mierzyłem, rzeczywiście patrzyłem, zrobiłem sobie taki wykresik czasu, bildu ile trwa.
+ I jakbym porównował tydzień do tygodnia, to w sumie jest taki sam, praktycznie taki sam. Tam różni się dwudziestoma sekundami, ale jak porównam sobie to w okresie jednego miesiąca albo trzech miesięcy, to nagle widzę, że te 30 sekund to się tak naprawdę dodaje przez dłuższy czas i to na początku to były dwie minuty, a teraz jest osiem.
+ I zespoły są w stanie wziąć jakąś metrykę na warsztat, powiedzieć, teraz chcemy się skupiać na tym i optymalizować się dookoła tego, bo to też nie jest tak, że wiecie, zarzućcie się dwudziestoma metrykami i zwariujecie.
+ Tu musi być jakaś tutaj strategia, że w tym momencie skupiamy się na tym, to daje nam największą wartość. Ja w ogóle jak sobie myślę o tym, dlaczego zespoły mają mierzyć swoją efektywność, to lubię to porównować do takiej pętli, bo tak, jeżeli, bo co robimy de facto? My dbamy o to, żeby jutro było lepsze, tak metaforycznie.
+ Jeżeli jutro jest lepsze, jeżeli nasza efektywność wzrasta, to to powinno przy tej definicji oczywiście, o której mówiłem, czyli że jesteśmy w stanie w sposób ciągły zwiększać output i outcome tego, co robimy, czyli ilość aktywności i efekty naszej pracy przy tej definicji, no to tak.
+ Jeżeli zwiększamy sobie efektywność w ramach tych dwóch powiedzmy obszarów, to powinniśmy widzieć pozytywny efekt w naszych, w zachowaniach naszych klientów, czyli więcej osób powinno korzystać z naszego produktu, albo częściej powinni bywać na naszej stronie i tak dalej, i tak dalej.
+ Albo i teraz już z tego bardzo wiele osób czerpie satysfakcję. Jesteśmy tutaj po to i mamy szczęście jako branża być na tyle dobrze opłacani, że już pieniądze nie są wszyscy, dla części osób przynajmniej.
+ I co za tym idzie? Więc to, że jakby mamy pozytywny wpływ na świat, już jest satysfakcją samą w sobie. Ale idźmy dalej, tak? Jeżeli mamy więcej klientów, to nasz biznes również rośnie, biznes się cieszy, więc miejmy nadzieję, że to również, że tak powiem, przekłada się na dobrostan zespołów i pojedynczych jednostek i wracamy jakby mamy całą tętlę.
+ Tak, dokładnie. To jest taki cykl, nie? Że jeżeli, w sumie to jest dobry slogan polityczny, może się tak na pewno na wybory iść, żeby jutro było lepsze.
+ Ja jestem bardzo daleki od polityki, proszę mnie w tym momencie.
+ Tak, nie, nie będę. Ale ja bym tu dodał, to co powiedziałeś to jest rewelacja. Ja ci powiem, jak prowadzimy rekrutację nawet z ludźmi, albo nie wiem, mieszamy ludzi w zespołach u nas, bo jest taka konieczność z nami, to pytanie, czy to będzie projekt, z którego będą korzystać ludzie,
+ czy wiecie, czy to jest jakiś MVP, jest bardzo częsty. Developerzy chcą robić coś, co realnie będzie używane przez społeczeństwo tak naprawdę. Im większy produkt, tym bardziej się z tego cieszą.
+ Ale tu bym dodał jeszcze jedno pytanie. Czy jak zespoły pracują z tymi statystykami, nie pojawia się tam czasami jakiś element takiej rywalizacji między członkami zespołu, że patrzą sobie na te PR-ki, albo na te komity? Nie ma czegoś takiego?
+ Skłamałbym, gdybym powiedział, że nie ma. Czasami jest. Czasami generalnie taka zdrowa rywalizacja nie jest niczym złym. I to może być takie dopingujące zespołów do tego, żeby być lepszym.
+ Inżynierowie, inżynierki lubią rozwiązywać problemy, więc jak im dacie problem w postaci, zoptymalizujcie mi tę metrykę, to oni się skupią na tym problemie. Oni nie będą próbować znajdywać problemów dookoła siebie, więc to jest fajne w tym przypadku.
+ Tak, tak. Ja jak najbardziej uważam to za plus, bo patrząc na te rzeczy, to jest też jakieś takie koło napędowe i coś cię motywuje zawsze. W ogóle mówi się o kilku fazach takiego formułowania zespołu, bo mówi się o fazie forming, norming, storming, performing.
+ I teraz nawet mówi się tak, że ta faza storming jest przez te wszystkie cztery fazy dostępna, czyli jest taka zdrowa rywalizacja w zespole, taka zdrowa gamifikacja, tak jak tutaj powiedziałeś, czyli chcemy lepiej, mamy metryki, chcemy je optymalizować, byleby to było zdrowe.
+ Bylebyśmy nie mieli tych metryk jakoś bardzo mocno powiązanych z premią czy z czymkolwiek innym, bo ludzie też obchodzą metryki, każdą metrykę da się już.
+ Tak, tak. Andrzej, ja pamiętam, my mieliśmy fajną rywalizację, który błąd wynikał, który był wynikiem błędu front-endu, back-endu. Podczas review patrzyliśmy, fajnie działało.
+ I to jeszcze w czasach jak byliśmy developerami. To była niezła motywacja, żeby potem naprawiać te błędy, bo następnym razem żeby nie przegrać.
+ Żeby zrobić ten błąd tak, żeby jednak wyszło, że to wina back-endu. Tak, więc niech to ma tylko zdrowe takie. Tak, jak najbardziej.
+ Nie porównujmy Velocity zespołu do zespołu. Nie, nie, nie. Właśnie chciałem tutaj patrzeć na Velocity zespołu zespołu, tylko czy właśnie wewnątrz tego zespołu,
+ mamy tutaj do zrobienia coś, coś, coś. Jedziemy patrzymy na te statystyki. Gdybyśmy się to dowieźli, to będziemy mieć wiesz tam zieloną lampkę, nie? Bardziej w tę stronę.
+ No ale właśnie, żeby wiesz w ogóle zespoły mogły to robić, to muszą to jakoś widzieć. Zastanawia mnie narzędziowo, jak do tego podchodzicie?
+ Czy to są jakieś dashboardy wygenerowane, nie wiem, w jakiś system, a w jakich aplikacjach? Czy bardziej po prostu Excel?
+ To może ja przejdę przez kilka metryk, które mamy, bo one pokażą jakie tam narzędzia są pod spodem i wtedy odpowiem ci na to pytanie.
+ Więc to tak naprawdę, pod co wy podczepiacie metrykę, czy to jest S, P, A, C, to nie ma większego znaczenia. Ważne jest to, żeby mieć dobrą reprezentację metryk per obszar.
+ Więc to co, pomijam na razie metryki techniczne, takie stricte techniczne, które też mierzymy i skupię się na tych metrykach spaceowych.
+ Jeżeli chodzi o Satisfaction Wellbeing, może też dam parę inspiracji, jakie metryki można w w miarę prosty sposób sobie wrzucić, to my mierzymy puls zespołów,
+ korzystamy z narzędzia, które nazywa się 15.5 do zadawania takiego tygodniowego pytania "Jak się czujesz?" i dodatkowo tam są dwa pytania, wysyłamy to raz na tydzień.
+ Wypełnienie takiej ankiety zajmuję inżynierom i innym członkom zespołu, bo to jest nie tylko dla inżynieringu, dosłownie 5 minut, potem my sobie zbieramy.
+ I to jest fajny materiał potem na one-on-one. Jeżeli widzicie, że ktoś ma cały czas, stawia jedynkę, dwójkę, to jest sygnał dla menadżera do tego, że coś tam warto jakby z tym pogadać.
+ No właśnie, kolejną metryką, którą sobie mierzymy jest retencja, czyli jak często ludzie decydują się, żeby odejść od zespołu.
+ Są jakieś takie średnie okresy, w których inżynierowie zostają jakby w organizacjach, gdzieś tam, pewnie w kolicach 3 lat teraz to wygląda, chociaż pewnie się to powoli, powoli skraca.
+ I co wpływa na retencję? Po pierwsze ten puls, po drugie taka ogólna satysfakcja z pracy, więc staramy się poza tym pulsem pytać, robić taką NPS-ową ankietę.
+ Czy rekomendowałbyś nas jako miejsce do pracy, czyli mamy detraktorów albo atraktorów, to sobie mierzymy.
+ Jeżeli chodzi o performance, no to tutaj zespoły produktowe, każdy ma swój zestaw metryk, którymi się przyglądam. Na jednego z zespołu to jest jak często jeden klient powraca, żeby kupić displayta.
+ Jest to raz na miesiąc, jest to raz na 3 miesiące, raz na 6 miesięcy. Generalnie im częściej, tym lepiej.
+ Próbuję sobie policzyć moją wartość, więc...
+ No właśnie, tak, bo displayty też ma takie walory kolekcyjne, więc sporo osób kupuje sobie displayty i wcale ich nie wiesz, a mają takie skrzynie, trochę jak winyle.
+ I sobie wymieniają, dosyć łatwo się to wymienia. Więc każdy zespół mierzy to sobie. Mamy jakieś takie dywanowe metryki typu NPS czy inne.
+ Czy adopcja na przykład searcha, ile osób korzysta z samej wyszukiwarki i tak dalej. To są główne metryki performanceowe zespołów produktowych.
+ Jeżeli chodzi o activity, no to tutaj mierzymy sobie ilość story pointów dostarczonych, ilość incydentów, które mamy na produkcji, ilość buildów, które wypuszczamy, ilość PR-ek i tak dalej, i tak dalej.
+ Także tutaj sporo z tej platformy takiej CRCD sobie wyciągamy.
+ Jeżeli chodzi o communication, collaboration, match time PR-owy, pull request-owy, ale też satysfakcję z tego review, tak jak mówiłem.
+ Satysfakcję z konkretnych spotkań. Mamy ileś tam spotkań. Staramy się raz na jakiś czas po spotkaniu wysłać taką ankietę.
+ Co moglibyśmy zrobić lepiej? Czy czujesz, że to spotkanie przynosi ci wartość i jeżeli czujemy, że ono nie przynosi nam wartości, to albo je ucinamy, albo staramy się je zreformatować, albo zmniejszamy grupę, która na tym spotkaniu występuje.
+ Mierzymy też NPS między zespołami. Pytamy po prostu o konkretne, jak wam się współpracuje z zespołami w ramach produktu inżynieringu, jak wam się współpracuje z innymi departamentami.
+ To jest dosyć proste jakby do ogrania sobie zwykłym Google Formem. Mamy jakieś konkretne narzędzia przez to, ale pokazuje, że jest trochę takiej kreatywności w tym, że naprawdę jutro można sobie usiąść i oprzeć większość z tych metryk trochę chałupniczo.
+ To się słabo skaluje docelowo, ale żeby zacząć to jest super. Także uważam, że nie ma wymówki, żeby dzisiaj nie usiąść, jeżeli chcę to zrobić, bo za dwa tygodnie ma gotowy dashboard.
+ A narzędzie nie powinno być tutaj blokerem. Tak, dokładnie. Więc mierzymy sobie oczywiście lead time, mierzymy sobie cycle time, mierzymy sobie zrozumienie strategii, czy ludzie rozumieją czym jest strategia i to jest znowu jakby od jeden do pięć, czy rozumiesz, tak.
+ Nie da się tego lepiej moim zdaniem ograć. Jeżeli chodzi o efficiency and flow, to patrzymy na kalendarze zespołów i mierzymy ile mają takiego poszatkowanego dnia, a ile mają takich slotów na fokus, tak.
+ Uważam, że jeżeli chodzi o inżynierów i inżynierki, no to przynajmniej kilka godzin w ciągu dnia takie osoby powinny mieć albo mieć taki model, że mamy jeden dzień spotkań i kilka dni po prostu na tę pracę głęboko.
+ Oczywiście tak myślałem, bo w kilku projektach, jak pracowałem jeszcze za czasów, jak właśnie byłem deweloperem, to zauważyłem, że o wiele bardziej efektywne przynajmniej dla mnie i dla ludzi, z którymi pracowałem, było, że właśnie ustawialiśmy sobie, że nie wiem, na przykład czwartek to był dzień wycięty, robiliśmy całą serię wszystkich spotkań niezbędnych.
+ W środę, bodajże pamiętam, mieliśmy sprint review, resztę mieliśmy w czwartek poustawiany retro planingi i tak dalej i potem już praktycznie każdy dzień to daily i tylko co jakiś czas tam refinement jako takie spotkanie ciągłe, cykliczne co jakiś czas.
+ A tak to praktycznie non stop mieliśmy ten czas takiego deep focus, że mogliśmy po prostu non stop robić 5 godzin.
+ Tak, ale chciałbym dodać jeszcze, że pamiętajmy, że czasami mogą się pojawić spotkania spoza projektu, że też powinniśmy na to patrzeć. Im większa organizacja tych spotkań może być więcej.
+ Tak, dokładnie, więc staramy się tak holistycznie po prostu. Jest tam jeszcze kilka dodatkowych metryk, bo nie wiem, mierzymy performance strony przez Google Insights i jakieś takie inne rzeczy.
+ I teraz źródła tych danych to jest najczęściej Gira, najczęściej GitLab, z którego my korzystamy i szereg jakichś takich technicznych, tam New Relic, część rzeczy mamy w Elastiku i później jest to agregowane do jednego dashboardu.
+ My korzystamy z kody do dokumentacji, to jest taki inny notion, taki inny confluence, do tego żeby mieć to w jednym miejscu.
+ I mamy to jakby, mamy kilka widoków, mamy taki ogólny widok organizacyjny, czyli jak wszystkie zespoły w sumie, jak wygląda lead time na przykład dla wszystkich zespołów.
+ I mamy też darbory zespołowe, na które zespół jest w stanie sobie powiedzieć, OK, nasz lead time wynosi tyle. Każdy ma dostęp do każdego z tych dashboardów.
+ Jest pełna transparentia jeżeli chodzi o każdą dowolną tą metrykę, obliczając w to metryki satysfakcji, bo tutaj dodam jedną istotną rzecz, jeżeli chcecie mierzyć satysfakcję swoich pracowników, to musicie mieć przestrzeń na to, żeby ją zmieniać.
+ Jeżeli będziecie ludzi pytać jak się czujesz i będziecie słyszeli źle i nie będziecie nic z tym robić, to lepiej nie mieszcie tego.
+ Udzielicie się, a dla ludzi, którzy są w organizacjach, których nic się z tym nie robi, to lepiej uciekajcie z tych organizacji.
+ Ale ma to sens. Ja bym się tak spodziewał, że jeżeli przez dłuższy czas widzisz, że nic się nie zmienia, pomimo że o tym mówisz i mówisz otwarcie, że czujesz się źle, to to będzie problem.
+ I że naturalnym jest, że jeżeli decydujemy się na coś, że będziemy to mierzyć, nawet najgłupszą wartość, którą sobie wybierzemy, to że jesteśmy w stanie też ją zmienić, w razie czego pozytywnie.
+ Tak, ale to właśnie to, co mówisz o tym. Jak się czujesz, jeżeli jest ci źle, to każdy, kto to mierzy powinien wiedzieć, jeżeli jest mu źle, to to nie potrwa długo. Albo on odejdzie, albo po prostu będzie źle performował i tak dalej, więc to będzie złe dla wszystkich.
+ Oczywiście, oczywiście. Więc musimy coś z tym zrobić. To są fajne też sygnały dla menedżerów, takie policjalne sygnały autentycznie, że komuś jest źle w organizacji. I teraz menedżerze, to jest twoja praca, żeby coś z tym zrobić.
+ Więc trochę wam opowiedziałem o metrykach, które mierzymy. Mogę wam powiedzieć, jakich metryk nie mierzymy, a które wspomnieliście na samym początku.
+ Nie mierzymy ilości linie kodu per inżynier. Amatorzy. Nie liczymy ilości dupogodzin, bo tak nazwę te 5 godzin przysiedziane, że tak powiem, przy kodowaniu.
+ Nie mierzymy, czy nie porównujemy sobie velocity zespołów, bo każdy to velocity sobie ustala inaczej. Można bardzo łatwo to obejść. Nie zachęcam do mierzenia czegoś takiego.
+ I mierzymy szeroko. To jest istotne, tak? Czyli jeżeli liczylibyśmy tylko częstotliwość deploymentów i skupiali się na tym, to gwarantuję wam, że zespoły znajdą sposób, żeby…
+ Tak, dokładnie. Każdą metrykę da się zoptymalizować. Jest to bardzo proste.
+ Kiedy każdy commit będzie lodował na produkcję, one będą wszystkie ukryte pod jakąś feature-flagą. Jest pewna wartość w tym wszystkim, ale dla użytkownika końcowego, dla biznesu wartość jest zerowa.
+ Nie, to totalnie się zgadzam. To jest to, co mówiliśmy na początku. Gdybyśmy optymalizowali pod ilość linii kodu, to od razu jesteśmy w stanie znaleźć rozwiązanie, jak pisać więcej.
+ Czy to będzie wartościowe nie ma znaczenia. Po prostu będziemy pisać więcej.
+ To linii kodów, 10 minut i resztę do pół godzin na YouTubie.
+ Także oprócz tego, że mierzymy te metryki, to mamy jakiś tam szereg spotkań. Wspomniałeś o retrospekcji, które są jedne ze spotkań, na których patrzymy na te rzeczy.
+ Mamy kilka rodzajów retrospekcji, bo mamy, oczywiście zespoły mają swoje retrospekcje, ale mamy jakieś takie poszczególne grupy. Mamy na przykład grupę inżynierii menadżerów, która raz na dwa tygodnie sobie przechodzimy przez te metryki, 3 razy na miesiąc już teraz.
+ Bo nie trzeba dziennie patrzeć na te wszystkie rzeczy. Tutaj raczej liczy się trend, raczej liczy się jakaś taka długoterminowa strategia, co chcemy z tym zrobić.
+ No i w oparciu o to mówimy sobie, to jest dla nas ważne, na tym chcemy się skupiać przez najbliższe 6 miesięcy, 12 miesięcy i dookoła tego tworzymy sobie jakąś tam strategię.
+ Wydaje mi się, że to jest właśnie takie bardzo dobre podsumowanie, że jeżeli po pierwsze, jeżeli będziemy coś mierzyć, to bądźcie pewni, że jesteście w stanie to zmienić. A po drugie, żeby właśnie nie skupiać się na jednej rzeczy, tylko właśnie patrzeć na to szeroko i patrzeć na trend, a nie, nie wiem, stresować się, że danego dnia wszystkie, nie wiem, wskaźniki są technicznie naczerwone, bo nagle się okaże, że jak spojrzymy na, spojrzymy szeroko, spojrzymy na konkretny okres czasu,
+ to okaże się, że to tak naprawdę był tylko taki mały spike w dół, a przez cały czas to idziemy w górę jednak, nie?
+ Dodałbym jeszcze, żeby próbować czytać między wierszami, bo nawet jak sobie oprzyjemy to całkiem fajną ilością całkiem fajnych metryk, to znowu tutaj jakby kompozycja zespołu, czasami ktoś ma po prostu gorszy dzień, jesteśmy ludźmi, nie?
+ Dokładnie, to jest to, co powiedzieliśmy na samym początku, nie, że te metryki to nie powinna być taka, nie wiem, ostateczna, pełna decyzyjność po ich stronie, tylko bardziej no, ok, to są sygnały, my jeszcze wiemy o wszystkim innym dookoła, rozumiemy kontekst i patrząc, zbierając to wszystko do kupy, podejmujemy wtedy decyzje, nie?
+ Także menadżerowie słuchający, ufajcie swoim zespołom, a jeżeli nie ufacie, to zastanówcie się, czemu nie ufacie i czemu zatrudniliście ludzi, których nie ufacie.
+ Budujmy kulturę zaufania, bo w tej kulturze dobre zespoły są w stanie przetpać, wszyscy będą szczęśliwi, życie jest zbyt krótkie, żeby być nieszczęśliwi.
+ I wysoki poziom transparentności, jeżeli chodzi o metryki, nie trzymajcie ich dla siebie, ja wiem, że wielu z was ma te metryki, wiem, i trzymacie je tylko po to, żeby zagrać tym jokerem, a to się nie sprawdzi.
+ Tak, ja bym dodał jeszcze jedną ważną rzecz dla właśnie wszystkich inżynierów i inżynierek, że te metryki są tak naprawdę dla was, nie? To nie jest bad na was, tylko to jest po to, żebyście wy mogli z tego korzystać i żeby wam się lepiej pracowało, tak naprawdę i będziecie mieli większą świadomość tego, co robicie.
+ Oczywiście, mówi się dużo teraz o tej kulturze bycia data driven, ja bym powiedział, że tutaj może ładniejszym semantycznie słowem jest data inspired, czyli nie kierujcie się tylko danymi, ale inspirujcie się danymi,
+ bo te dane pomogą wam być lepszym wszystkim, co robicie i de facto, patrząc, optymalizując te rzeczy, zespoły powinny być szczęśliwsze, klienci, biznes i wy powinniście być szczęśliwi, w zależności od tego, co was motywuje.
+ Jeżeli motywują was pieniądze, jeżeli będziecie działali efektywniej, też będziecie prawdopodobnie, mam nadzieję, no tak to powinno działać, widzieć to jakby na waszym paychecku, ale bardzo możliwe,
+ że już w tym aspekcie dostarczania czegoś wartościowego dla świata, dla klientów, już znajdziecie te motywacje i efektywność jest drogą do tego, żeby tam się znaleźć.
+ Data inspired, ja też znam stwierdzenie data informed, jesteśmy nieźli z data, ostatnimi czasami, ostatnio się podszkoliliśmy z Andrzejem znacznie.
+ Piotrek, to w takim razie ja bardzo dziękuję ci za ten cały szereg informacji o tym właśnie, jak mierzyć, jak działa produktywność w Displate. Mam nadzieję, że to będzie taki dobry push dla wszystkich,
+ zarówno inżynierów, ale też managerów, żeby właśnie spróbować wejść w ten temat. Wiem, że jest na to, jest to bardzo taki szeroki obszar i jest na to też w sumie parcie,
+ bo coraz częściej jak bywam na konferencjach, to wiele osób o to podpytuje, jak to wygląda. Widzimy też wśród wielu firm, że właśnie pytają się, jak wygląda takie mierzenie,
+ czy to w naszej organizacji, czy w ich organizacji, czy w innych organizacjach, więc widać, że powoli idziemy w tym kierunku, żeby właśnie coś takiego wdrażać.
+ Tylko chodzi o to, żeby to wdrożyć dobrze, a nie właśnie próbować skupić się, nie wiem, linię kodu, będę to dalej pchać, linię kodu, najważniejsza metryka, nie. Ona gdzieś tam może być.
+ Może nawet nie być wartościowa, ale jest ich więcej.
+ Sam proces wdrażania takich metryk to jest na pewno coś, w co powinniście angażować zespoły. One powinny czuć, że to są ich metryki i wcale nie jest tak trudno zacząć.
+ Jeszcze raz takie zadanie domowe, jesteście w stanie pięć metryk z tych pięciu obszarów, weźcie jedną metrykę z każdego obszaru i za dwa tygodnie macie gotowy dashboard nawet we KSEL-u, zmierzcie lead time, zmierzcie happiness, wyślijcie po prostu Google Forma, prześledźcie swojego Google Analyticsa, zobaczcie, jakie tam są metryki, którymi chcecie się znaleźć. Będziecie naprawdę w dużo lepszym miejscu do celu.
+ A jeżeli w tym momencie nie wiecie jak zacząć, to śmiało piszcie do nas podcast@tsh.io lub na LinkedIny, mój Piotra, Andrzeja.
+ Zapraszamy, chyba możemy oczywiście.
+ Oczywiście, oczywiście. Jeżeli jesteście zainteresowani też tym tematem, ja przypomnę, ja piszę o takich rzeczach na produktmyślnikblogs.com, także temat też efektywności zespołów jest nam poruszany, więc zapraszamy.
+ Dokładnie, więc w takim razie jeszcze raz dzięki wielkie. Mam nadzieję, że było fajnie.
+ Było super.
+ Nam się bardzo podobało.
+ Tak, to było super, sobie wytniemy i damy sobie wiesz, testimonials.
+ Było super. Wszystkie rzeczy da się powiedzieć w sposób prosty, więc pod co tutaj przeintelektualizować. Było super, kochani.
+ Super.
+ Ja zachęcam wszystkich naszych słuchaczy do pozostawienia łapki w górę, suby, lajki, dzwoneczek.
+ Tak, o właśnie.
+ Dzwoneczek. Zapominamy o dzwoneczku teraz, ale dzwoneczek, bo jeżeli to są treści, których chcecie słuchać, to my zbieramy dane również na ten temat.
+ I robimy sobie z tego metryki.
+ I robimy sobie z tego potem analizę i decydujemy, co tak naprawdę, na czym warto się skupić.
+ Jeszcze raz dzięki wszystkim za ten odcinek i do usłyszenia.
+ Ale jeszcze, zanim zakończymy, pytanie. Jak to jest z tymi tabami i spacjami panowie?
+ Racja, za prawie zapomniałem, ale tak.
+ Nawet mamy to zapisane, że zawsze pytamy.
+ No dokładnie, bo ten podcast to taby versus spacje.
+ Teraz, no właśnie.
+ To taby czy spacje?
+ Najpierw ja was pytam, taby czy spacje.
+ A, to nie, nie, bo my mamy odpowiedź.
+ Mamy odpowiedź. Nasza odpowiedź jest dość zabiła.
+ Dobrze, to zacznę od mojej w takim wypadku.
+ Słuchajcie, pytanie jest niepotrzebne, bo taby to jakby wiemy.
+ Pod spacją po prostu strasznie dużo okruszków, chipsów się zbiera.
+ Dlatego pytanie jest nie na miejscu i są to taby.
+ Tylko i wyłącznie taby.
+ Ale, bo my też taby, które finalnie pod spodem są konwertowane na spacje.
+ Konsensus mógłby być taki, że taby w dni parzyste i spacje w dnie parzyste.
+ Ale wciskamy tylko taby, żeby.
+ Nie no, ja wciskam tylko taba.
+ No, bo tab jest bliżej po prostu i szybciej.
+ No i te chipsy faktycznie.
+ Ale czy ktoś pomyślał o chipsy?
+ Nie, nie, nie. Jesteś pierwszy.
+ To będzie kolejny argument.
+ Będziemy mogli potem to wykorzystywać przy rozmowie z innymi.
+ Że tutaj ktoś wspomniał o chipsach, ale to rzeczywiście jest.
+ W sumie tab mi się nigdy nie popsuł, a spacja tak.
+ Dokładnie tak.
+ Super.
+ I tym miłym akcentem możemy zakończyć odcinek.
+ Dzięki wielkie.
+ Wytrzymaliście do końca.
+ I co? Do następnego odcinka.
+ Cześć.
+ Cześć wszystkim.

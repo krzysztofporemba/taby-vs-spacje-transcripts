@@ -1,0 +1,487 @@
+ Tak, bo oni ten Deadline ustalili bez porozumienia z nami.
+ No tak, bo ten głupi bank, który powiedział, że na wtedy i wtedy musi być w całej Europie
+ dowieziona ta rzecz, no to nie pogadali z zespołem i wiecach.
+ Ostatnio właśnie zauważyłem zresztą, że pan, który dzielił się tym, że Agile is dead,
+ na prawdę sprzedawał swoją nową usługę, jaką jest Agile 2, więc to widzę, że...
+ Pamiętajcie, dobry marketing to podstawa.
+ Mar Agile nie żyje Agile.
+ Najważniejsza jest groźba słowna.
+ Zrobisz to na dzisiaj, czy chcesz wiesz,
+ czy inaczej chcesz porozumiać.
+ Witam wszystkich w kolejnym odcinku Tab wersus Spacie.
+ Adam Polak, Andrzej Wysoczański.
+ Codziennie pracujemy w The Software House, gdzie budujemy fajne appki, a po godzinach
+ dzielimy się wiedzą właśnie w tym podcastie.
+ Andrzej, wiesz jaką wiedzą dzisiaj się podzielimy?
+ Coś wspominałeś o jakimś Agilu, o zwinności?
+ Myślałem, że powiesz użyteczną po prostu.
+ Zaraz, użyteczną.
+ Ma być ciekawie, a nie użytecznie.
+ Dokładnie i dzisiejszy odcinek będzie ciekawy, bo poruszymy ten temat, który jest
+ zadający od dawien dawna, a mianowicie, czy Agile naprawdę ma sens.
+ No chyba ma sens, skoro tyle ludzi go używa.
+ Pewnie ma. My go używamy.
+ Dużo firm go używa.
+ Wiele firm wiemy, że przeszło na Agile jakiś czas temu.
+ O tak, no.
+ Żeby ratować projekty.
+ Tak, tak. To jest jakaś firma z przyszłością związana.
+ Tak, taka firma robiąca fajne gry.
+ No ale właśnie wiesz, jedno to my.
+ Fajnie zaprosić do tego tematu również kogoś z zewnątrz.
+ Gościa, który specjalizuje się w tym temacie, który się tym interesuje.
+ No i właśnie dlatego jest z nami Adam Kamiński, City of Beefing i Daily Board.
+ Adam, dla naszych gości prawdopodobnie nie jesteś jakąś bardzo rozpoznawalną postacią.
+ Jeszcze? Jeszcze.
+ Po tym odcinku, wiesz, twój LinkedIn cały jest zapchany wiadomościami na 100%.
+ W szczególności w tym konkretnym temacie.
+ I myślę, że wszystkich interesują tak naprawdę dwie rzeczy.
+ Czym się zajmujesz?
+ Czym zajmuje się Beefing, Daily Board?
+ Ale również, dlaczego tak naprawdę zaprosiliśmy akurat ciebie?
+ No właśnie, co masz wspólnego z tym Agilem?
+ To, że jesteś zwinny i tak dalej, to ok.
+ To widać.
+ Tak, dobrze zbudowany, wysportowany.
+ Proszę Jan, o tym dziękuję.
+ Odpowiadając na pytanie, skąd ten temat i dlaczego, dlaczego tutaj jesteśmy.
+ Moja przygoda w software developmentem zaczęła się w przypadku wielu osób gdzieś w
+ okolicach liceum, ale takim pierwszym poważnym miejscem, do którego trafiłem była
+ firma Fandom, która ma w Poznaniu oddział inżynierski z San Francisco.
+ I tam pierwszy raz zetknąłem się z tzw.
+ profesjonalnym programowaniem, czyli to już są zespoły, to już są procesy i faktycznie
+ wydajemy prawdziwe pieniądze na robienie prawdziwych pieniędzy.
+ I tam na początku pracowałem jako software developer, ale zainteresowałem się tym
+ tematem zarządzania, zarządzania z zespołem.
+ Widziałem zawsze jakichś takich,
+ może jakieś takie niedoskonałości w procesach, które, które realizowaliśmy.
+ I często udawało mi się
+ wyłapać, dlaczego ludzie nie potrafią się ze sobą dogadać.
+ No i to było takie dwa czynniki, które sprawiły, że zacząłem bardziej interesować się
+ zacząłem interesować się skramem, takim bardziej kanonicznym. No i na pewnym etapie doszedłem do wniosku, że trudno będzie znaleźć miejsce, w którym będę miał przestrzeń na wszystkie swoje pomysły i wszystkie swoje eksperymenty.
+ I gdzieś na pewnym etapie podjąłem decyzję o tym, żeby poszukać możliwości zrobienia czegoś swojego. No i to była w sumie zabawna historia, bo podjąłem wieczorem, leżąc w łóżku, taką decyzję, że "jadłora, jestem gotów, zaczynam odkładać kasę, żeby odejść".
+ I następnego dnia zadzwonił mój przyjaciel, "słuchaj stary, jest taki temat, trzeba pomóc lekarzom w Polsce, bo oni się przygotowują do lekarskiego egzaminu końcowego, mam pomysł, co możemy zrobić".
+ Więc stwierdziłem "ok, dobra, wszechświecie, rozumiem, wysyłasz mi sygnał, to jest to".
+ Patrzcie, jaki American Dream, nie? Tak śpisz sobie, tutaj nogę, o, pojawia się. Robi start-up, boom! Nie, naprawdę, powiem wam, że to był taki silny sygnał, który stwierdziłem, że nie mogę go zignorować.
+ Zobaczcie, punkt pierwszy, oznaczamy, jeżeli chcecie robić, mieć jakieś takie poletko, taki sandbox do testowania, załóżcie firmę.
+ Zdecydowanie, bo to dużo zmienia. No i beefing, oficjalnie ruszyliśmy w 2017 roku, od tego czasu nasza skala działań się całkiem rozrosła.
+ Teraz firmy już pracuje prawie 100 osób, co prawda ten dział technologiczny jest to raczej mniejszy w tym całym kontekście, ale mamy tam całkiem dużą, tak, pozłożoność tych operacji.
+ I myślę, że fakt, że ostatecznie nie muszę nikogo pytać, czy mogę czegoś spróbować, bardzo pomógł w tym, żeby wypróbować wiele z takich rozwiązań, które często są pisywane w tym, moim zdaniem przynajmniej, gdzieś tam w tym kanonicznym, czy to Scramie, czy Agile.
+ Ale jeżeli się wczytać tak między wierszami i rzeczywiście starać się zrozumieć, dlaczego coś ma sens i nie kopiować tylko ceremonii, praktyk, tylko starać się rzeczywiście uchwycić znaczenie, no to można się zorientować, że jest wiele do zmiany w większości zespołów i to jest naprawdę dużo pracy.
+ Myślę tak po tych paru latach i feedbacku jaki zbieram od zespołu i tego, w jaki sposób rozmawiamy o tym, co robimy, że udało się zrealizować wiele z tych pomysłów.
+ A jednocześnie, wiadomo, rozmawiam z ludźmi, którzy zajmują się softem na co dzień, czy to w rolach menadżerskich, czy to w rolach deweloperskich, no i zbieram sobie te różne opinie na temat tego, co działa, co nie działa.
+ No i z tego zrodził się taki pomysł na porozmawianie o może tych mniej oczywistych czynnikach, które wpływają na to, że Agile jest, istnieje, ale jest postrzegany jako nieefektywny.
+ Nawet niektórzy pokusili się już o stwierdzenie, że jest martwy. Ostatnio właśnie zauważyłem zresztą, że pan, który dzielił się tym, że Agile jest is dead, tak naprawdę sprzedawał swoją nową usługę, jaką jest Agile 2.
+ Dobry marketing to podstawa. Ale wiesz, ja się totalnie z tobą zgadzam, że ostatnio ten trend bardzo nabrał na sile, trochę taki, powiedziałbym, niechęć do Agila.
+ Jak zapytasz deweloperów albo wejdziesz na jakąś grupę deweloperską, to jeden z najczęściej pojawiających się tematów to jest tak naprawdę hate na Scrama, na Kanbana, na wszystkie tak naprawdę metodyki zwinne.
+ Natomiast jak wejdziesz głębiej, co tak naprawdę ludzi najbardziej tam boli, to wcale nie jest fakt, że ta metodyka jest, tylko w wielu aspektach to jest nieefektywne wykorzystanie pewnych mechanizmów.
+ Na przykład, że robimy sobie daily tylko po to, żeby było daily. Takie traktowanie, u nas to kilka razy pamiętam, się nawet pojawiało, daily jako spowiedź, że wchodzisz i tu dzień dobry.
+ Robiłem to, to, to i to.
+ Tak, checklista, to, to, to i to, dzisiaj będę robić to i to i nie mam problemów, dziękuję, następny.
+ Tak, tak, tak. No dokładnie, to jest to, to, to, co mówisz, pokazuje, tak, myślę, że właśnie zgadzam się z tym stwierdzeniem, że większość osób nie ma, może albo ich, ich niechęci.
+ Do Agile'a właśnie wynika bardziej z niechęci do nieefektywności, wynika z niechęci do marnowania czasu, co jest zrozumiałe, bo czas jest naszym ograniczonym zasobem, więc jeżeli mamy poczucie, że go zwyczajnie marnujemy, no to w naturalny sposób zaczynamy tę niechęć gdzieś tam kierować.
+ Często w stronę pierwszych rzeczy, które wydaje nam się, że, że są przyczyną tej, tej, tej nieefektywności i no niestety mam wrażenie, że Agile się staje tutaj trochę takim kozłem ofiarnym w ostatnim czasie.
+ Natomiast no dalej musimy czego, jeśli nie to, no to, to co?
+ Tak, ale właśnie, bo to, to, to fajnie powiedziałaś. Ty odszedłeś z firmy, żeby robić Agile zgodnie z jakimiś tam swoimi przekonaniami i ja się bardzo często spotykam rozmawiając z deweloperami z innych firm, czy z naszych, że czy używacie Scrum'a u siebie w firmie?
+ No tak, używam, ale wiesz, my tego Scrum'a to dostosowaliśmy pod nas, nie? I fakt faktem, moim zdaniem, każda firma bierze podstawy tego Scrum'a i stara się go dostosowywać pod swoją branżę, pod swoje działania i tak dalej.
+ I faktycznie nie zawsze jest to zrobione tak, jak powinno być, bo to, co mówiłeś, że ludzie patrzą literalnie na te rzeczy, a nie na to, jaką to wartość ma przynosić i z tym się zgadzam w stu procentach. I ty jesteś na to też świetnym przykładem.
+ Gdzie jesteś w firmie, która korzysta z jakiegoś Scrum'a, który nie powinien być jakimś, tylko powinien być Scrum'em, tak? I idziesz w swoją stronę, bo chcesz z tego korzystać w bardziej efektywny sposób, nie?
+ I wydaje mi się, że tak to działa gdzieś tam w tym naszym świecie IT, że Scrum jest ok, ale nie wszędzie.
+ Wiesz co, ja myślę, że jak na to patrzę, to, że jeśli chcesz się uczyć na błędach innych osób, a to jest najlepszy sposób, żeby nie popełnić błędów samemu tych błędów, a jeżeli nie marnujesz czasu na popełnianie swoich błędów, no to możesz pójść w tym samym czasie zdecydowanie dalej. Więc myślę, że ja tak patrzę na całą wiedzę, która jest dostępna na temat Hell Scrum'a.
+ Te rzeczy nie powstały bez powodu. Ktoś zaobserwował jakieś problemy, zaproponował jakieś rozwiązanie i no to o tym się w ogóle mówi już od dawna, nie?
+ Że taki cargo cult, tak? Czyli to, że po prostu kopujemy tylko same praktyki, bez rozumienia, do nikąd nie prowadzi, ale w tym kontekście tym bardziej bym to podkreślił, nie?
+ Że w ogóle biffing cała historia takiego, można powiedzieć, zaczęła się od tego, że na początek wyrzuciłem wszystkie procesy, które znałem.
+ Zaczęliśmy zupełnie bez niczego i stwierdziliśmy, że będziemy obserwować, jakie problemy nam się pojawią i tylko wtedy jak się pojawią, zaczniemy je rozwiązywać.
+ I do czego ostatecznie doszliśmy? Doszliśmy do Scrum'a. Bo on wyłapał jakby i mapuje ci pewne problemy, które po prostu w funkcjonowaniu zespołu ci się pojawią, nie?
+ Pojawi ci się potrzeba tego, żeby no powiedzmy schodzić z tą granularnością planowania z jakiegoś takiego bardzo wysokiego poziomu na ten poziom średnioterminowy i na ten krótkoterminowy.
+ Pojawi się potrzeba, żeby pogadać raz na jakiś czas o tym, nie tylko nad czym pracujemy, ale jak pracujemy. Pojawi się potrzeba tego, żeby update'ować swoich interesariuszy z stakeholderów, jeżeli chodzi o to, co w ogóle będziemy robić.
+ I dać im też taką przestrzeń, gdzie oni wiedzą, że mogą przyjść i zakomunikować jakieś istotne zdarzenia, wymagania, które nas będą czekały.
+ Prędzej czy później dochodzisz do tego, że właściwie zaczynasz realizować różne z, no nazwijmy to tych ceremonii, może to takie kiepskie słowo, ale tych praktyk.
+ Zaczynasz rozwiązywać te problemy, nie? Więc w tym samym ja w swoim własnym jakimś tam życiu przekonałem się co do tego, że problemy zostały zidentyfikowane dobrze.
+ Z praktykami można się zgadać, bądź nie, natomiast nie ma co moim zdaniem wymyślać koła na nowo i myśleć, że teraz, nie wiem, znajdziemy jakiś zupełnie inny system.
+ Taki, że to jest jeszcze coś, co odkryje i nagle to będzie taki złoty środek, bo wydaje mi się, że to jak pracujemy wynika bardziej z natury ludzkiej i tego, że po prostu te pewne problemy, one są bardzo powtarzalne i pojawią się w każdej sytuacji, w której musimy synchronizować swoją pracę w jakimś większym kontekście i pracować zespołowo.
+ Natomiast powiedziałaś jedną fajną rzecz, że u was to tak naprawdę wyszło od potrzeby do rozwiązania, gdzie w większości firm tak naprawdę Scrum jest wdrażany pierw jako rozwiązanie, a w sumie nawet jeszcze nie do końca wiemy, czy na pewno mamy te konkretne potrzeby.
+ I podejrzewam, że to też w waszym wypadku mocno wpłynęło na to, że użyteczność tych konkretnych praktyk jest dostosowana do tego, co naprawdę potrzebowaliście, że sposób w jaki ich prowadzicie, sposób w jaki przekazujecie informacje podczas daily,
+ sposób w jaki prowadzicie sprint review, sposób w jaki prowadzicie, nie wiem, retrospektywy są tak naprawdę wynikiem tego, że była konkretna potrzeba i teraz czujemy, że w taki sposób możemy to rozwiązać.
+ Gdzie domyślnie tak naprawdę sam Scrum nie narzuca sposobu realizacji tych praktyk. Scrum tylko mówi, że coś takiego powinno być.
+ Jak to zrealizujecie, to już jest wasz problem, nazwijmy to, gdzie jednak są pewne utarte standardy i czasami mam wrażenie, że wszyscy próbujemy, jak jest ta zabawka dla dzieci,
+ że są różne kształty i są bloczki, to próbujemy jednak ten kwadracik wrzucić do tego trójkącika i mówimy, to wejdzie.
+ A może się okazać, że to jednak nie jest idealnie dopasowany sposób prowadzenia, na przykład daily dla tego zespołu, dla tej sytuacji, dla tej firmy. Może to powinno wyglądać troszkę inaczej.
+ Myślę, że tutaj dotykasz bardzo ważnego aspektu, który jest w ogóle, tak jak czytam sobie na bieżąco tę krytykę, która naprawdę teraz się zrobiła bardzo głośna. Rozmawialiśmy sobie przed podcastem, że jak zgłaszałem ten temat kilka miesięcy temu, to jeszcze nie był dla mnie taki mainstream.
+ Natomiast mam wrażenie, że od kilku tygodni, co wchodzę na LinkedIn, co wchodzę na Twitter, to właściwie widzę głównie... Głównie te tematy. A potajemnie Adam tam dorzuca węgla.
+ Jak przyjadą chłopaki z tabuów, to będzie super temat, idealnie. Ale będzie na czasie. Także jedną z takich podstawowych krytyk, które się dziś tam pojawiają, to jest to właśnie, że Scrum nie zdefiniował żadnego dobrego wzorca i to jest jakiś problem.
+ Bo jeżeli są osoby, które są już doświadczone, mają pewien zestaw praktyk po prostu przyjętych, tak jak na przykład w naszym przypadku, to nie jest tak, że my już próbujemy pewne problemy rozwiązywać co trzy miesiące na inny sposób.
+ Tylko po to, żeby uzasadnić dla samej sztuki. To jest taka trochę sztuka dla sztuki, że czasami się po prostu zmienia te procesy, bo coś trzeba robić. A są pewne po prostu sprawdzone praktyki, które po prostu sobie wypracowaliśmy, one działają.
+ Natomiast faktycznie, jeżeli zespoły są mniej doświadczone i brakuje tych dobrych wzorców, to wtedy zaczyna się takie pole do interpretacji. Brakuje może takiego trochę startera. Jeżeli nie wiesz od czego zacząć, zacznij od tego.
+ Ale pamiętaj o tym, żeby zadawać sobie pytanie dlaczego za każdym razem. Dlaczego my to robimy? Czy my widzimy w tym wartość? Czy potrafimy ją wyciągnąć? Jeżeli nie potrafimy, to dlaczego?
+ Czy dlatego, że nie wierzymy w tę praktykę tak naprawdę? Czy nie wiemy jak ją zaimplementować w naszym funkcjonowaniu?
+ Dam taki ciekawy przykład. Ja pamiętam, że jak pierwszy raz spotkałem się ze Scrum'em, pierwszy raz miałem w ogóle jakiekolwiek Daily, to zostałem nauczony, że są te trzy główne pytania, spotykamy się, każdy na nie odpowiada. Dla mnie to było tak trochę bez sensu, bo spoko, ja odpowiem na te pytania, ale jaki tak naprawdę jest głębszy sens tego? Każdy to odpowiada, odbębni czeklista, dziękuję, nara.
+ Dopiero jakiś czas później, jak zaczęliśmy wprowadzać troszkę inne praktyki, to nie było tylko takie, że się spotykamy i odpowiadamy sobie, tylko naprawdę patrzymy, ok, cel jest taki i taki, tutaj są zadania, czy te zadania idą do przodu?
+ Czy ja rzeczywiście, wiesz, realizuję najlepszą rzecz, jaką mogę w danym momencie, żeby zrealizować ten cel? Czy to, co teraz, nie wiem, zrobię dzisiaj, to naprawdę nas do tego celu przybliży? Czy ja tak naprawdę realizuję coś, co jest kompletnie odcięte obok, tylko dlatego, że zostałem takie taski i żebym miał co robić, nie?
+ No właśnie, bo to jest to, że często gdzieś tam nie zastanawiają się ludzie w projekcie nad tym, co my tak naprawdę chcemy dowieźć, jaki mamy cel? Ok, mamy sprint i mamy dowieźć tyle i tyle tasków w sprintie.
+ Taski dowozimy przecież, nie?
+ To jest nasz cel. Ale tu bym jeszcze chciał wrzucić, uważasz, że dobrą praktyką by było właśnie dla takich firm, które widzą, że mają problem z tym scramem, gdzie deweloperzy są z tego niezadowoleni, czy tam w ogóle całe zespoły projektowe są niezadowoleni, czy niedobrze by było robić taką inwentaryzację, taki restart tego scramu i wiesz, ok, wywalamy to i jedziemy takie jak beefing i sprawdzamy, co my tak naprawdę z tego potrzebujemy, żeby tak mocno się nad tym zastanowić,
+ gdzie my jesteśmy w tym naszym procesie zarządzania projektem?
+ Na pewno bym rozważył to w sytuacji, w której jest ta wątpliwość w zespole czy w liderach, czy to wszystko ma sens, nie? Jeżeli nie jest tak, że my rzeczywiście świadomie wiedzieliśmy, po co wprowadzamy różne praktyki,
+ tylko przeszczepiliśmy coś, ale w sumie teraz po jakimś czasie się orientujemy, że są jakieś rzeczy, które nie nas uwierają, pewnie, zróbcie reset, nie?
+ Jeden z takich eksperymentów, który kiedyś mnie zainspirował, jeden z project menadżerów Wiki, w fandomie teraz, jak tego się nazywa, robił taki eksperyment, że robił z zespołem jednodniowe sprinty, żeby nauczyć ich jakby całego tego takiego cyklu i wyłapać ten sposób myślenia w ogóle na poziomie czegoś, co jest trochę bardziej ogarnialne umysłem, czyli jednego dnia, nie tam dwóch tygodni, że już nie pamiętamy, co się w ogóle działo i wypracować pewne nawyki.
+ Na takim mikropoziomie, więc to jest jeden z przykładów, jak można do tego tematu podejść, ale myślę, że tak, można zrobić po prostu reset, spróbować przez chwilę pofunksjonować w takiej anarchii, oczywiście trzeba być na to bainny, bo to nie można na to przestać, ale czasem lepiej jest na chwilę się zatrzymać i poświęcić krótkofalową efektywność, dlatego, żeby właśnie w dłuższej perspektywie ta inwestycja się spłaciła i spróbować zobaczyć faktycznie, jak się funkcjonuje.
+ Jeżeli wasz produkt, wasz projekt, wasz team jest w stanie obejść pewne rzeczy, albo macie lepsze sposoby na to, żeby zrealizować tak naprawdę bardziej daną potrzebę, to dlaczego nie? Jeżeli ona mniej kosztuje czasu, a daje wystarczająco dobry rezultat, przynajmniej na ten moment, to macie złoty środek.
+ My tak mocno mówimy Scrum, Scrum, Scrum, Agile to nie tylko Scrum, Agile to jest tak naprawdę coś o wiele szerszego, gdybym teraz cię zapytał, nazwijmy to główny opis, reguła, zasada, czym tak naprawdę jest Agile? Co jest taki motto, to co byś powiedział?
+ Myślałbym, że to jest pierwsza linika Agile Manifesto, czyli naszym najwyższym priorytetem jest to, żeby dowodzić największą możliwość wartość w jak najkrótszym czasie.
+ No właśnie.
+ To jest podstawa, czyli takie powiedzmy równanie na efektywność, to jest ilość razy jakość przez czas. I to optymalizowanie tego współczynnika, to jest podstawą wszystkiego.
+ I teraz Agile jest tego tak naprawdę tylko jakimś zestawem pomysłów, które, no jak wiemy wszyscy, one się pojawiły w reakcji na zastany wcześniej, stan, który wyszło na to, że był bardzo nieefektywny w kontakcie software developmentu, gdzie chyba takim największym wezwaniem jest to, że zwykle w software spróbujemy odtworzyć procesy, które wydarzają się w świecie rzeczywistym.
+ No i tutaj już rozpoznawanie tej domeny biznesowe i mapowanie tych procesów to jest zagadnienie trochę z innych obszarów. Innych gości na pewno w Polsce moglibyście zaprosić, którzy mają dużo do powiedzenia na ten temat i są we wszystkich podcastach.
+ Natomiast gdzieś ostatecznie, jak już mamy dobrze zmapowany ten proces, to ten proces biznesowy, to ten proces sam dowożenia tego i dzielenia na coś, co jesteś w stanie ogarnąć umysłem i co jednocześnie można stwierdzić, że z najwyższym prawdopodobieństwem jest najlepszym kolejnym krokiem.
+ Bo to już jest ta sztuka, którą tak jak ja tu rozumiem przynajmniej Agile starał się opisać. Czyli żeby mieć ten, tak myślę, w długiej perspektywie wiecie do czego dążymy, a w krótkiej perspektywie starać się robić następny najlepszy możliwy krok, który mamy gdzieś tam najbardziej rozpoznany.
+ I na przykład, przepraszam tylko, żeby to jeszcze kończąc, bo chciałem wrócić do tego, co Adam mówiłeś na temat Daily, bo moim zdaniem Daily to jest taki w ogóle sztandarowy przykład i trochę jest drugą częścią mojej historii, bo wspomnieliście o tym, że…
+ Wiedziałem.
+ Wiedziałem jest też.
+ Jest briefing, ale jest też Daily World, Daily World taki powiedzmy side project, który jest efektem kilku lat już takiego eksperymentowania z zespołami w kontekście prowadzenia Daily.
+ Takie moje pierwsze doświadczenia z Daily były mniej więcej takie jak twoje, jak powiem Adam. I co więcej, jak już przyjąłem taką rolę Scrum Mastera w fandomie, byłem taki dumny z tego, no i zacząłem przyglądać się, już wiedziałem, że to jest moja odpowiedzialność, więc muszę się przyglądać tam jak to wygląda.
+ No jedna z takich pierwszych rzeczy, która sobie uświadomiłem to jest to, że my się spotykamy na Daily, rozmawiamy o rzeczach, padają jakieś zobowiązania, jakieś obietnice zespołu względem siebie i przechodzimy następnego dnia i połowy nikt nie pamięta.
+ A ja wiem, że nie pamiętają, bo ja je zapisałem, a o nich nikt nie zapisali, więc zacząłem sobie myśleć, no to w jaki sposób my możemy stwierdzić, czy poprzedni dzień w ogóle miał sens, czy poszedł dobrze, jeżeli połowy rzeczy nawet nie powie, czy nawet nie pamiętamy, nie wspomnieliśmy.
+ To była pierwsza iteracja Daily Boarda, czyli po prostu, wiecie, prosta tabelka dni i lista. Spiszmy tylko to, co obiecaliśmy. No i ten pomysł ewoluował w międzyczasie, stosowałem go już później w BeFink też zespołami, które nie zajmują się rozwojem softu, tylko po prostu czy administracją, marketingiem, czy innymi rzeczami.
+ I jedna z rzeczy, które sobie właśnie uświadomiłem, to jest to, że jest to w pewnym sensie taka trochę uniwersalna praktyka, że ten dzień, który mamy przed sobą, to jest taki najmniejszy odcinek czasu, na którym właśnie ma sens się zsynchronizować.
+ W tym sensie uważam, że jedynym istotnym pytaniem na Daily jest, jak możemy możliwie efektywnie wykorzystać najbliższe 24 godziny jako zespół. Nie ma żadnego innego pytania, które powinno nam przyświecać. Wszystkie pozostałe są pomocnicze. Jeżeli ma sens porozmawiać o tym, co się wydarzyło wczoraj, bo to pomoże nam odpowiedzieć na to pytanie dzisiaj, to super. Jeżeli nie, to nie ma znaczenia, bo to się już wydarzyło, chyba że faktycznie jest z tego jakiś tam insight.
+ Ale znowu, jeżeli jest insight z tego, co się wydarzyło wczoraj, to znaczy, że lepiej pomoże nam to odpowiedzieć na pytanie, jak na efektywniej możemy zagospodarować najbliższe 24 godziny.
+ I z tych praktyk i trochę z potrzeby powrotu do kodowania właśnie zrobił się Daily Board, który udało mi się wciągnąć co-fundera i teraz sobie po prostu wchamy ten projekt jako narzędzie dla zespołu, które ma pomóc w tym, żeby to Daily miało sens. Żebyśmy byli w stanie spisać swoje zobowiązania i następnego dnia stwierdzić, ok, te rzeczy się udało, tych się nie udało, co możemy zrobić jako zespół, żeby możliwie, efektywnie wykorzystać najbliższe 24 godziny.
+ Jeśli słuchacze z tego podcastu mają zapamiętać jakąkolwiek jedną rzecz, ja wiem, że z każdego podcastu się zapamiętuje jedną myśl, to moja propozycja jest właśnie taka, żeby to był highlight, że jeśli zacząć jakąś taką transformację, to zaczynasz ją od tego jednego dnia.
+ Bo to tych pojedynczych dni mamy najwięcej w roku, więc jeżeli jakby zrobisz improvement w swoim daily i sfokusujesz się na tym, żeby odpowiedzieć na to pytanie, to to już jest pierwszy super krok do tego, żeby...
+ Ja się sto procentowo zgadzam, wiesz, typowy sprint to jest 10 daily, to jest spotkanie, które odbywa się najczęściej, to jest spotkanie, które najczęściej ma nakreślić ten konkretny dzień, co się w nim wydarzy i zaplanować go.
+ Jeżeli to spotkanie jest do niczego, to cała reszta nie ma znaczenia, cała reszta prawdopodobnie też będzie do niczego.
+ No, ale uważam, że to jest pierwszy krok, zastanowić się, żeby ten dzień był jak najbardziej efektywny, dogadać to na daily, tylko pamiętajcie, żeby później te rzeczy z daily realizować, nie?
+ To jest taki drugi krok, który jest bardzo ważny, nie?
+ To jest ciekawy punkt, który złapałem, że właśnie, wiesz, pamiętam jak byłem deweloperem, pamiętałem moją niechęć do commitmentu.
+ I jak pierwsze, co tak sobie myślałem, o, jak ja bym teraz dosłyszał, że to ma być zanotowane, napisane, to w mojej głowie mam taką myśl, no, to pewnie znajdzie się człowiek,
+ który przez cały dzień teraz będzie mnie męczyć i pytać się, are we there yet?
+ Jak tam idzie? Skończyłeś? Dobrze idzie? Dobrze? Dobrze? Masz jakiś problem? Nie? Nie? Ok.
+ A kiedy, czemu myślisz, że nie zrobiłeś?
+ Kiedy będzie? Będzie na koniec dnia? Zrobiłeś komita?
+ Pamiętasz, co rano mówiłeś? Także dzisiaj będzie.
+ Tak, no i tutaj dotykasz, no myślę, że już powoli w taki naturalny sposób przeszliśmy do tej rozmowy o tym, co moim zdaniem zabija Agile, nie?
+ W takim codziennym funkcjonowaniu. I to nie są te rzeczy oczywiste, nie? Bo mamy tych głośnych zabójców, można powiedzieć, Agile, którzy są tak, no, to są rzeczy w kontrze do których Agile powstał, nie?
+ Więc już wszyscy wiedzą, że tak, nie może być micromanagementu, no, że nie może być planowania z góry i wielkiej dokumentacji, bo ona się potem nie broni i w zderzeniu z rzeczywistością,
+ że nie można projektować softu w izolacji od klienta i jego potrzeb. No, to są takie raczej rzeczy oczywi… z jednej strony oczywiste, z drugiej strony też są różne wątpliwości, co to znaczy micromanagement, nie?
+ Też można by było na ten temat dyskutować. No, natomiast są właśnie też tacy cisi i cisi zabójcy, nie? I myślę, że jednym z tych, który jest często poruszany, ale też jest u podstaw wszystkich chyba trochę pozostałych,
+ no, to jest ta kultura organizacji, nie? Że Agile nie rozwiąże ci problemu braku zaufania w zespole, nie? To nie jest narzędzie do tego, a jeżeli masz problem z brakiem zaufania takiego bazowego pomiędzy
+ czy to członkami zespołu, czy to leadership'em a zespołem, to żadna metodyka, którą nie zainstalujesz, czy zainstalujesz Agile 1, czy Agile 2.0, czy Agile 3.0, czy Management 3.0, czy jakieś inne rozwiązania, one nie rozwiążą tych problemów.
+ Tutaj na przykład jedno z takich moich lubionych książek, które są fajnym punktem wyjścia z pięć dysfunkcji pracy zespołowej, bardzo popularna książka Patryka Lęczyniego, no i tam od zaufania zaczyna się budować wszystko, nie?
+ I teraz, tutaj mówiąc szczerze, z jakimiś, na przykład spotykamy się problemami, na przykład czasem proponując daily board i rozmawiając właśnie z różnymi, no, liderami, osobami, które mogą zdecydować o tym, żeby to wdrożyć w firmie, no to jedna z rzeczy jest właśnie związana z takim poczuciem, ależ to jest, ależ to jest micromanagement.
+ Ale tak, ale tak. Ale serio, to była moja pierwsza myśl. Nie tak mówię, że ty mnie nie tak mówiła. Trochę tak zalatuję taki micromanagement. W sensie inaczej, wiem, że to nie jest micromanagement, ale jednocześnie wiem, że potencjalnie wiele osób mogłoby to wykorzystać w taki sposób, bez problemu, nie?
+ I teraz pytanie, czy sam fakt, że młotka możesz użyć do tego, żeby kogoś zabić, powoduje, że... No właśnie. Tak, tak. Tak jak mówię, jeżeli masz problem z kulturą w organizacji, to każde narzędzie będzie do tego wykorzystywane, nie?
+ I faktycznie myślę, że to, co w jakimś stopniu zabija Errol, to jest to, że w związku z tym mamy taką niechęć do spisywania jakichkolwiek komitmentu, że ostatecznie wszystko się rozłazi. Wszystko jest takie niedokreślone, niedokreślona jest odpowiedzialność, niedokreślone są terminy, nikt się nie chce do niczego skomitować, ale problemem nie jest w tym wszystkim Errol, problemem jest kultura, w której, powiedzmy, niedowiesienie czegoś nie jest punktem wyjścia do rozmowy.
+ Tylko jest przyczyną problemów. Tak, ale wiesz, tutaj jest tak naprawdę o wiele więcej, nie? Bo wiesz, to co powiedziałaś, że wszystko jest takie ogólne, tak niedopowiedziane. Ja znam zespoły, które tak budowały cel sprintu, że nieważne co się wydarzy w tym sprintie, oni go dowiozą. Tak, tak, tak. To jest myślę, że...
+ Właśnie i to jest to, znowu możemy wrócić do tego początku, nie? Bo to nie jest szukanie rozwiązań naszych problemów, tylko próba dostosowania się do tego scrama, tak? Mamy dowieźć sprint, to ułożymy sobie ten sprint, tak? Żeby sobie go dowieźć. My nie dowozimy wtedy wartości, nie?
+ Myślę, że to jest takie, że scrama wykorzystywane jako, jakby powiedzieć, trochę taka poduszka bezpieczeństwa, tak? Jakby, jeżeli ktoś nam będzie zarzucał, że my, na przykład, dlaczego się nie możecie jakoś bardziej skomitować, dlaczego się nie możecie określić, to zawsze będzie, no bo my robimy agile, tak? To jest agile development, nie możemy się do niczego skomitować, bo musimy być reaktywni, zwinni i otwarci na zmiany w każdym momencie.
+ Więc jak się za bardzo skomitujemy, no to jak zareagujemy na zmianę, nie? Ale myślę, że w wielu, wielu przypadkach ten sposób myślenia jest po prostu trochę taką linią obrony na kulturę, która no temu po prostu nie sprzyja, nie?
+ Więc z tego, co ja też tak słucham, co mówisz, nie? To żeby Scrum efektywnie działał, to tak naprawdę w pierwszej kolejności musi być jakiś poziom zaufania zbudowany, żeby, wiesz, i jedna i druga strona ufała tej, żeby sobie wzajemnie tak naprawdę ufały, że ok, skoro zrobiliśmy taki i taki komitment, to to się wydarzy.
+ Jeżeli to się nie wydarzy, to też wiemy, dlaczego to się nie wydarzyło, a nie, że właśnie wchodzimy, bo ten, wiesz, dla mnie na przykład micromanagement w wielu firmach to tak naprawdę jest wynik właśnie tego, że pojawił się ten brak zaufania, że gdzieś na jakimś etapie, nie wiem, mieliśmy coś super ważnego dowieźć, nie dowiedzieliśmy pierwszy, drugi, trzeci, czwarty rok, raz i nagle pojawia się, wiesz, mechanizm obronny w postaci ok, musimy bardziej tutaj pilnować, co się dzieje, nie?
+ Tak, tak, tak. No i, wiesz, bo myślę, że w ogóle taką fajną paralelą dlatego, w jaki sposób możemy myśleć o organizacji zespołów jest sport i jeden właśnie CTO, przepraszam, wtedy był VP of Engineering w Wiki, sam był im piłkarzem.
+ Pamiętam, że kiedyś w jednej takiej rozmowie lubiliśmy sobie zawsze zostać po godzinach, lubiliśmy zwykle sami w biurze i sobie właśnie rozmawialiśmy na różne tematy. Kiedyś właśnie powiedział, że jego zdaniem większość ludzi w branży nie potrafi pracować zespołowo, bo nigdy nie pracowali w dobrym zespole.
+ On ma pewne doświadczenie tego, w jaki sposób może wyglądać organizacja zespołu w miejscu, które… ten sport jest bardzo często używany, bo tamte metryki są takie bardzo oczywiste. Wiadomo, że masz, tu masz jedne punkty, masz drugie punkty, jeżeli jedne są większe od drugich, to ta drużyna wygrała, koniec, nie?
+ To jest bardzo takie fajne środowisko do robienia, czy to prowadzenie jakichś obserwacji na temat dynamiki pracy zespołu. Ja akurat bardziej się interesuję NBA i tam… kiedyś sobie właśnie tak pomyślałem, nie?
+ Micro-management. Zobaczcie, na przykład jeżeli jest time-out i schodzi zespół, rozmawia ze swoim trenerem, co oni mają tam narysowane? Oni mają konkretne schematy akcji, które… których są nauczeni, oni mają konkretne wzorce w głowie i można by powiedzieć, no to jest taki micro-management, że mówi trener i teraz zagracie…
+ To idzie. Ale co się dzieje, kiedy mecz się zaczyna? Trener zostaje za linią końcową, a to w rękach tych ludzi pozostaje to, żeby na mikro-poziomie to rzeczywiście zrealizować, nie? I oni to realizują już jako… już jako zespół.
+ Dla mnie to jest taka… taki całkiem, no, dobry… dobra właśnie paralela do tego, w jaki sposób można myśleć o tym, dlaczego mimo wszystko warto się dogadać, w jaki sposób my jako zespół jesteśmy w stanie zmaximalizować wartość w ciągu następnego dnia.
+ I to dogadanie się powinno wyjść od tego oczywiście celu, który chcemy zrealizować, ale też od tego, w jaki sposób my zalokujemy nasz czas. Nie? No jeżeli na przykład powiemy sobie, no dobra, no to to będzie dzisiaj done, nie?
+ A co to znaczy done? No żeby to było done, to ktoś musi to zakodować. Żeby ktoś… po tym jak ktoś to zakoduje, ktoś musi zrobić review. Jeżeli ktoś zrobi review, to prawdopodobnie ktoś musi to przetestować, albo przynajmniej, nie wiem, klepnąć, różne są tam praktyki.
+ I jeszcze trzeba to zrealizować, nie? Więc kiedy zaczniesz rozkładać te wszystkie kroki na czynniki pierwsze i do tego wszystkiego dorzuci się jeszcze fakt, że zespół nie pracuje nad jedną rzeczą, zwykle tylko na przykład mamy coś rozpoczętego, coś mamy, coś musimy rozpocząć, jest 6 czy 7 równoległych tematów, nikt nie jest w stanie utrzymać w ramie, w trakcie spotkania w głowie tych wszystkich zależności.
+ To jest niemożliwe, żeby złapać to, czy my rzeczywiście jako zespół jesteśmy w stanie dowieźć te rzeczy. Bo nagle, kiedy zaczniesz to, spróbujesz to rozpisać, zróbcie sobie taki eksperyment, spróbujcie sobie to rozpisać, nie wiem, na siadce tam powiedzmy dwugodzinnej, tak?
+ Na przykład, nie wiem, do 10, do 12, do 14, ale mówię, wy wewnętrznie jako zespół, tak? To jest bardzo istotne w kontekście tej w kontrze do micromanagementu wewnętrznej. I zobaczcie, czy rzeczy, które myśleliście, że jesteście w stanie zrobić, czy kiedy rozpiszecie, kto mógłby w ogóle hipotetycznie przynajmniej się tym zająć, czy to jest w ogóle fizycznie możliwe.
+ Bo bardzo często okazuje się, że no to doprowadzimy tu, no to tu, to tu, to tu, to tu. Ale potem nie ma tak naprawdę komu tego zrobić, nie? Bo kiedy ja będę gotowy z tym, żeby coś było do code review, to nie będzie nikogo, kto będzie się mógł tu zająć, nie?
+ To jest brak tej odpowiedzialności zespołowej wtedy, bo wtedy pojawia się taki developer, który pracuje bardzo niezespołowo i to on ci powie, dobra, dobra, to dzisiaj będzie w review.
+ I potem to już go to nie obchodzi, bo wiesz, jego task się zamyka na review, a niech się kto inny martwi tym, żeby zrobić to review, żeby dać do testu, żeby to zrevisować itd.
+ Wracamy do kultury.
+ I znowu właśnie wraca ta kultura i ten mindset musi być taki, że tu cały team musi się zastanowić nad każdym jednym zadaniem na dany dzień, żeby być w stanie się skomitować, hej, to dzisiaj będzie dowiezione, nie?
+ No tak i wiesz, i to też może wpływać na to, co inne osoby powinny prawdopodobnie zrobić tego dnia, nie, że wiesz, ja zawsze będę wyciągać ten przykład, nie?
+ Pomimo, że byłem back-endowcem, wiedziałem, że w razie czego mogę wejść zrobić coś na front-endzie, nie?
+ Jak widziałem po prostu, że na boardzie był jeden task, który wymagał jakiegoś tam prostych rzeczy front-endowych, nasz front-endowiec był totalnie zajęty.
+ Widzę, że jest praktycznie, nie wiem, jedna poprawka wchodzi w code review, możemy testować, zamkniemy tego taska, dowieziemy jakiś tam ważny feature na produkcję, nie?
+ To mówię, okej, dobra, siądę do tego, zrobię to, nie?
+ Nie będę robić tam nowego taska, domknę to, zajmie mi to tam, nie wiem, godzinę dłużej niż front-endowcowi, bo będę musiał coś rozkminić, ale to zrobię.
+ Ale dowiemy wartość, nie?
+ Ale to dowiozę, nie?
+ Tylko, wiecie, to jest to spojrzenie takie szersze, żeby patrzeć, nie że zamykam swoją część zadania, że nie rozbijam tego zadania, że to ma robić front-end to back-end, tylko, okej, jako zespół mamy dowieźć to zadanie, jak to zrobimy, co jest potrzebne od konkretnych członków.
+ I ta, wiesz, to porównanie do sportu dla mnie, wiesz, to mega na mnie działa, nie? Bo tak wracając jeszcze do tej koszykówki, trener fajnie w przerwie coś tam powie, wychodzimy na boisko, zaczynamy grać, były pewne przewidywania, jak będzie grać team po stronie przeciwnej, a team po stronie przeciwnej mówi, ale sorry, ale my zagramy teraz inaczej, naraf.
+ No tak, i wtedy jest potrzebny ktoś, kto to złapie wszystko za mordę, tak zwaną, i po prostu zmieni tą taktrykę w trakcie gry, żeby tą wartość dowieźć, nie? To musi być zespół.
+ Tak, tak, więc kto to musi zrobić? Tak, musi to zrobić zespół, okej, może być tam lider i tak dalej, ale wiesz, ale to i tak dalej musi zrobić zespół. Tak, musi być wyposażony w odpowiednie narzędzia i wiedzę o tym. No w przypadku sportu cel jest oczywisty, natomiast tam jest trochę łatwiej, natomiast myślę, że to jest jakaś tam duża trudność później, którą my w naszej branży mamy, czyli to, jeżeli zespół nie wie, co jest ważne, nie jest w stanie samodzielnie dojść do tu priorytetów takich niskopoziomowych, drogą drogi.
+ Dedukcji od tych wysokopoziomowych, no to zasadniczo albo będzie paraliż, albo będzie, albo po prostu będzie chaos, nie? Wszyscy po prostu ludzie pójdą w różną stronę i...
+ Ale to wiesz, ja mogę jeszcze wrócić właśnie do tej koszykówki, akurat mój młodszy syn gra w koszykówkę i mieli zmianę trenera, który wiesz, świeży gość przyszedł i on musi zarządzić tym zespołem.
+ Oni pojechali na mecz jakiś swój ligowy i on nie wiedział kto tam co gra, bo to był, on znał ich tydzień, nie? I my jako rodzice siedzieliśmy na widowni i mówimy,
+ nie poznajemy naszych dzieci, nie? Wiesz, zabrakło im tego dyrygenta, który im powie, tu robicie to, tu robicie to, tu robicie to. Oni znają te wszystkie swoje zagrywki,
+ mają to wszystko wiesz, poustawiane w głowie, ale oni nie mają tego szerszego spojrzenia. To są małe dzieci, nie? Oni nie mają tego szerszego spojrzenia, żeby się zastanowić,
+ jaką zagrywkę w danym momencie zrobić, nie? I w tym projekcie jest tak samo. Mamy tego lidera, mamy tych przywódców, że tak powiem, którzy mają ten szerszy
+ konspekt i przekładają to wszystko na ten zespół, którego celem jest dowiedzenie tej wartości, nie? I faktycznie oni się muszą komitować zawsze razem
+ jako zespół. Tam nie może być jeden będzie robił to, drugi tamto, nie, bo to nie da nam tej wartości, nie? Tak, no i dotykasz tego, co właśnie u Lęczemiego jest tym szczytem piramidy,
+ gdzie on buduje te pięć dysfunkcji. Na samej górze jest to przedkładanie celów indywidualnych ponad cele zespołu, więc myślę, że osobny temat na osobną rozmowę,
+ to jest to w jaki sposób moglibyśmy ten zespół w ogóle zbudować. Natomiast myślę, że dotknęłeś jeszcze jednego ważnego tematu, który gdzieś tam się przewinął w naszych notatkach
+ i rozmowach przed tą dzisiejszą rozmową, że właśnie tego leadershipu. Myślę, że taki, gdyby wskazać jeszcze taki jeden z obszarów, w których moim zdaniem,
+ dla których hegel kuleje, myślę, że to jest jakieś zdewaluowanie roli lidera w wielu miejscach. Jest zasadniczo, myślę, że są takie dwa extrema, jeżeli chodzi o postrzeganie
+ menadżerów, liderów w projektach. Jeden to jest ten... Złokonieczny. To jest ten mikro menadżer, którego tak wszyscy się boją, więc duża liczba osób, które moim zdaniem
+ mają bardzo dobre intencje i chcą postawić na samą organizację zespołu i chcą po prostu być dobrymi menadżerami. Myślę, że to wynika w stu procentach z dobrych intencji,
+ ale tak bardzo nie chcą być tym pierwszym, że przestają być liderem w ogóle. Zaczynają być, nie wiem, krążyć trochę wokół tego zespołu, czasem coś napiszą,
+ czasem coś podpowiedzą, ale nie mają takiej, myślę, odwagi czy przekonania do tego, żeby czasem... Nie potrafią tupnąć nową. Myślę, że można by było tak to napisać.
+ Znaczy, myślę, że raczej bym to budował w obszarze działania z przekonaniem i poprowadzenia tego zespołu w jakimś określonym kierunku.
+ Ale to jest dobre stwierdzenie poprowadzenia, bo tutaj znowu są skrajności, bo możemy prowadzić zespół stojąc za nim i uderzając batem, a możemy stać na przodzie zespołu
+ i tak naprawdę go prowadzić, że "hej, chodźmy wspólnie, idziemy na północ". I to jest ogromna różnica, jak to się robi. Ten micromanagement na przykład dla mnie bardziej kojarzy się z batem,
+ że po prostu jestem z tyłu, patrzę sobie na tabelkę i mówię "ty", nie dowiozłeś. Natomiast bycie z przodu to jest właśnie bycie takim prawdziwym liderem,
+ ok, idziemy w tym kierunku, nie? Jak tam zbaczamy, ok, kompasik, 30 kroków w prawo, idziemy znowu na wprost, nie?
+ Tak, to jest właśnie to szuka, nie wiesz, słuchaj, widzę, że nie dowiedziesz tego taska, nie? Co możemy zrobić, żebyśmy go jednak dowieźli?
+ To już jest pierwsza rzecz, którą bym zwrócił uwagę. Andrzej, to jest pytanie, nie, bo jak zaczynasz rozmowę od "że nie dowieziesz", to już w sensie,
+ wiesz, co chodzi z hipotezą, nie? Tak, tak, tak, tak, tak. Czy jest wszystko ok, tak? Tak. Czy w jakiś sposób możemy pomóc?
+ To jak tu możemy zadziałać, nie? Ale wiesz, że właśnie myślę, że odnowując się do tego obrazka, o którym powiedziałeś, że masz bat i że masz tego lidera,
+ ja myślę, że tam, ja bym go zaktualizował o trzecią postawę, gdzie próbujesz się wmieszać w tłum, czyli powinieneś być liderem zespołu,
+ ale boisz się przyjąć odpowiedzialność, często dlatego, że jeżeli będziesz działał z jakimś przekonaniem, w jakimś kierunku, to możesz się mylić. Rysyko.
+ Rysyko. A dla mnie, wiesz, odpowiedzialność i ryzyko to jest druga strona tej samej monety, nie? Więc to jest ryzyko.
+ Więc wielu osób, żeby nie być mikro menadżerem, ale jednocześnie unikając tego, tego, tego, te wyzięcia odpowiedzialności za to, żeby jakiś kierunek zaproponować,
+ albo przynajmniej zbudować jakieś, jakieś zaangażowanie, jakąś ekscytację wokół, wokół określonej wizji, po prostu próbuje się wmieszać w swój zespół,
+ on nie będzie przeszkadzać, jak chcecie, zdecydujcie i tak dalej, nie? To jest taka, taka postawa, która moim zdaniem ostatecznie powoduje, że no tak, że zespół się rozwierza, nie?
+ Brakuje trochę takiego spoiwa, jeżeli nie ma kierunku, który nas gdzieś tam przynajmniej stara się zebrać gdzieś tam do kupy, no to w naturalny sposób...
+ No to jest właśnie brak tego trenera, nie? To jest właśnie brak tego trenera, który ma tą szerszą perspektywę i jest w stanie pokierować tym zespołem w ten czy inny sposób, nie?
+ I tu im podpowiedzieć, hej, słuchajcie, tu się zaraz, kurczę, tu przegramy ten mecz, nie? Musimy zmienić trochę tą taktykę, nie?
+ Tak, i myślę, że tak to, co do czego to prowadzi w dłuższym terminie, to jest to, że takie zespoły, w których tam powiedzmy sama organizacja tak naprawdę została przesunięta do ekstremum,
+ mają bardzo dużą trudność z tym, żeby zrobić duże rzeczy wymagające długofalowej wiary, długofalowego planowania, ale też długofalowej wiary w to, żeby coś zrealizować.
+ Bo masz w każdym zespole, jak tylko się pojawiają 3, 4, 5, 6 osób, to już są sprzeczne opinie. Jedni uważają, że należy zrobić to, inni uważają, że należy zrobić tamto. I teraz problem i powód, dla którego potrzebujemy liderów nie jest taki, że te decyzje są łatwe do ustalenia.
+ Często jest tak, że po prostu trzeba wybrać określone trade-offy. I to nie jest tak, że jak wyrzucisz wszystkie informacje na stół, wszystkie osoby na to spojrzą, bo to jest trochę taka idealistyczne, mi się wydaje, myślenie, które się przewinęło trochę w tych takich trendach, typu Holokracja.
+ Tak, że dojdziemy jakimś cudem do jednego kierunku, a tak prawdopodobnie nie będzie.
+ Dużo na spokojnie poznany. Wyrzucasz informacje na stół i jest takie przekonanie, że jeżeli ludzie nie dochodzą do tych samych wniosków, to znaczy, że trzeba dorzucić więcej informacji.
+ Natomiast to jest niemożliwe, bo ostatecznie na wszystkie nasze decyzje i preferencje wpływa cały nasz zestaw doświadczeń życiowych, wpływają nasze przekonania, przybyła nasza osobowość, rzeczy, które są absolutnie niezmienialne.
+ Więc ludzie będą patrzeć na te same rzeczy i nie wiem, w zależności od tego, jaką mają awersję czy brak awersji do ryzyka, będą chcieli podejmować inne działania.
+ My to zauważyliśmy u nas w firmie. Wiesz, w jednym projekcie sami super fajni deweloperzy mogą być, ale każdy ten sam problem rozwiąże na 15 różnych sposobów. Każdy z tych rozwiązań jest dobre, żeby nie było.
+ Ale nie rozwiążemy tego problemu na te 15 sposobów. Musimy wybrać jeden. I teraz musi być ktoś, kto na jakimś etapie wejdzie i powie "Hej, ze wszystkich rzeczy, które mamy dostępne wybierzemy tą".
+ Wiem, że będą takie trade-offy, wiem, że będą takie ryzyka, ale nie wiem, z mojego doświadczenia wychodzi, że to rozwiązanie będzie najlepsze, bo pełne wytłumaczenie i idziemy w tym kierunku.
+ Wszyscy spojrzenie "Dobra, jedziemy". Ale ostatecznie ktoś musi zdecydować. I to samo się pojawia, bo tak zrobiliśmy, taki piękny trochę segway, to zahaczyliśmy o te decyzje, natomiast to się też sprowadza do tego, do sposobu, w jaki pracujemy.
+ Bo o ile podejmowanie decyzji architektonicznej, wszyscy wiedzą, że "No dobra, na coś się musimy zdecydować", to jest oczywiste. Natomiast jak zaczynamy wchodzić w temat tego, jak my pracujemy,
+ co swoją drogą ja zaczynam coraz bardziej obserwować, że to jest dla ludzi element lifestyle'u. Sposób, w jaki ja pracuję, to jest trochę element mojej tożsamości, trochę mnie. Co jest jakimś wyzwaniem sprzedażowym do daily board'a, bo my nie sprzedajemy tylko app'ki, my sprzedajemy pewien lifestyle, pewien sposób myślenia.
+ I z czym się spotykamy, to tak jak Adam, ty miałeś pierwszy odruch, że ja pracuję w jakiś sposób, jeżeli mam go zmienić, to pierwszy krok, to muszę przyznać, że można w nim coś poprawić. Więc jeżeli dochodzimy do rozmawiania na temat sposobu pracy w zespole, to tamte emocje są dużo, dużo większe, bo ludzie się utożsamiają ze sposobem, w jaki pracują.
+ I większość liderów, z moich obserwacji, albo są ludzie, którzy po prostu nie próbując, działają na zasadzie rozkazu, a nie na zasadzie inspiracji, więc to jest jeden typ, a drugi po prostu boi się ruszyć tego procesu, boi się nawet narzucić jakiegoś eksperymentu.
+ Bo może być gorzej.
+ Tak, bo może być gorzej, plus to jest taki obszar, gdzie ludzie są bardzo, bardzo, bardzo defensywni. No i ostatecznie tkwimy w takim zgniłym czymś, tym zgniłym agile, więc myślę, że jakby podsumować może właśnie trochę ten punkt, to mi się wydaje, że w kontekście sposobu, w jaki pracujemy, tam też są potrzebne często odważne decyzje, też jest potrzebne umówienie się rzeczywiście na coś.
+ No i myślę, że tutaj ta rola liderów jest niezwykle istotna, żeby spróbować to zaufać trochę swojej intuicji i jeśli obawiacie się w sposóbu, w jaki to zespół odbierze, albo że to ostatecznie może się nie udać, to tak to przedstawcie.
+ No traktujmy tego eksperymentu. Natomiast wszyscy się zgadzamy co do tego, że tu jest jakiś problem, że czujemy, że tu gdzieś marnujemy czas, tu coś nie działa. No to jakie mamy pomysły? Dobra, to zacznijmy od tego, jeżeli nie zadziała pierwszy, wybierzmy drugi.
+ Tak więc to, jeżeli tylko ten proces myślowy będzie w pełni transparentny i zespół będzie czuł, że ma możliwość konsultacji i wpływu na to, jakie tam, jakie rozwiązania zostaną wybrane, czy jakie będą spróbowane przynajmniej,
+ a ostatecznie wspólnie na zasadzie transparentnych metryk zostanie stwierdzone, czy coś zadziałało, czy nie zadziałało, no to wtedy nie ma tego takiego, z mojego właśnie doświadczenia, poczucia, że coś zostało narzucone.
+ No właśnie, to jest to. To cały czas miałem w głowie, że my tu nie mówimy o tym, żeby, nie wiem, wprowadzać dyktaturę do projektu, że jest jedna osoba, która mówi zawsze, że idziemy w lewo, to jest ta osoba ma tak naprawdę na podstawie propozycji, możliwych rozwiązań, które są do wyboru wskazać, tak naprawdę być takim trochę sędzią, okej, to, to, to, nie, że jeżeli, bo wiesz, nie mówię, że nie ma takich sytuacji, że zespół całościowo wspólnie dojdzie tak naprawdę do tego samego wyboru.
+ Do tego samego wniosku, że robimy to tak i tak i to jest okej, nie? Natomiast to nie są te sytuacje problematyczne. Tak, to nie są te sytuacje problematyczne, właśnie, nie ma te cyjli do podjęcia.
+ Ale to, to ważne, nie można tego narzucać, tylko właśnie trzeba to wypracować wspólnie z zespołem, nie? To jest to clue, nie? Że to powinna być wspólna praca, wspólne zastanowienie się nad rozwiązaniem danego problemu i okej, mamy 5 osób w zespole i każda chce to rozwiązać w inny sposób, przegadajmy.
+ I ja mówię, dobra, próbujemy najpierw opcję pierwszą, nie? Jak się uda poprawić ten proces, no to super, jesteśmy w domu, idziemy w tym kierunku, nie?
+ Myślę, że też, dotknęliśmy też tego, takiego aspektu sameorganizacji, który, no właśnie, on jest taki, taki często, mam wrażenie, że traktowany jako narzędzie, a nie, a nie cel, czyli, że najpierw zrobimy sameorganizację i to rozwiąże nasze problemy.
+ Nie działa to w ten sposób, nie? To sameorganizacja to jest coś, co wypracowujesz i moim zdaniem w każdym teamie od zera, nawet jak masz superdoświadczonych ludzi, mogli nawet pracować w jednej firmie, ale pracowali jakiś tam w innych teamach, będą normalnie przechodzić całą dynamikę formowania się z zespołu, z ustalaniem hierarchii swojego miejsca w zasadzie i tak dalej, więc nawet tam, do tej sameorganizacji trzeba doprowadzić, nie?
+ No i sameorganizacja, myślę, że to jest taka rzecz, która się pojawia, gdy już cele są tak zinternalizowane przez zespół, to znowu jest argument za tym, żeby teamy były jednak bardziej stabilne, jeżeli chodzi o to, czym się zajmują, no bo jeżeli przeskakujesz z tematu na temat, to nie masz kiedy tej wiedzy zinternalizować, więc wiedza jest zinternalizowana, relacje są poukładane w zespole, zaufanie jest zbudowane zarówno, jeżeli chodzi o komunikację między leadershipem, a zespołem, jak i w samym zespole.
+ I tak naprawdę sameorganizacja jest takim, jeżeli oczywiście się to puści, tak, bo można, lider może po prostu nie puści ze względu na swoje własne ograniczenia, czy niedoskonałości, ale jeżeli się to puści, to to jest taki moment, do którego się po prostu dochodzi i to się bardziej wydarza.
+ Ale to nie jest jakaś jedna rzecz, że sameorganizacja to nie znaczy, że to przestajemy wam mówić, co robić, tylko sameorganizacja to jest taki bardzo naturalny flow, w które wpada zespół, który jest właśnie w pełni poinformowany i poukładany na poziomie procesu.
+ Wszyscy wiedzą, gdzie są jakie, czyje granice, w jaki sposób się komunikujemy, czego, co jest komu potrzebne i wtedy to się może wydarzyć, nie?
+ No i potem wchodzi taki menedżer i rzuca magiczne stwierdzenie, wiecie co, mamy deadline za dwa tygodnie.
+ Jak tamta wasza sameorganizacja?
+ Sameorganizujecie się z dowiedzeniem tego?
+ I myślę, że ostatecznie zespół, który jest realnie samo zorganizowany, będzie dużo bardziej odporny na tego typu sytuacje. No ale to powiedzmy dotykamy tego tematu deadline'ów i tej niechęci w ogóle, tego powodu, dla którego myślę, że agile też jest taki tak często postrzegany, jako taka strasznie rozlazła metodyka, że nie da się niczego ustalić.
+ Myślę, że tak jak często deweloperzy nowocześnie zapominają, że ich aplikacje nie działają w próżni, tylko tam są jakieś fizyczne maszyny, które mają jakieś fizyczne hardware'owe ograniczenia i jeżeli się tych rzeczy nie wie, to pewnego poziomu w rozwiązywaniu problemów deweloperskich się po prostu nie przekroczy.
+ Tak samo wydaje mi się, że jest organizacją zespołów technologicznych, które ja mam wrażenie, że czasem ludzie myślą, że one działają w izolacji, że to nie jest tak, że jest jakaś firma, która zarabia określone pieniądze z określonych działań i to czy pewne rzeczy będą na czas czy nie będą ma po prostu duże znaczenie.
+ Myślę, że to nie jest tak, że nikt tego nie rozumie na takim powierzchownym poziomie, ale takiego głębokiego zrozumienia tego, że jeśli my jako firma teraz cała organizacja mamy być efektywni, to tak, to wszyscy liderzy powinni dążyć do tego, żeby zmaksymalizować te synchronizacje pomiędzy zespołami i czasem jest to potrzebne.
+ Musimy się na coś dogadać. Są pewne określone windows of opportunity, które są w świecie zewnętrznym, na które nawet te zespoły nie mają wpływu i trzeba spróbować ich użyć.
+ My jesteśmy tego tutaj przykładem w Befink, bo funkcjonujemy na rynku edukacyjnym. Rynek edukacyjny rok się nie mierzy od stycznia do grudnia, tylko od października do września, od września do sierpnia, więc są pewne określone wydarzenia, które determinują to, czy będziemy w stanie coś realizować, czy nie, czy to przyniesie wartość, czy to nie przyniesie wartości. Kolejne okno na przykład jest za rok.
+ Tak samo praktycznie każda branża ma jakieś takie okno. Ja pamiętam, jak budowaliśmy systemy finansowe, to wiedzieliśmy, że w ciągu roku chyba były tylko 2 czy 3 okna, żeby dostać certyfikację na wykonywanie przelewów SEPA.
+ Albo się zmieścisz, albo czekasz do września. Nie masz wyboru. Panowie, jest taki deadline i teraz trzeba wykminić jakim cudem zrobimy, żeby to dowieźć w tym czasie, co jest potrzebne.
+ Powiedzcie, zastanówmy się, powiedzcie, co jest potrzebne i spróbujemy to ogarnąć.
+ No i wiesz, wiemy, tutaj takim często właśnie oczywistym powodem, dla którego te inicjatywy się nie udają, jest to, że sprzedaż znowu naobiecywała.
+ Sprzedaż naobiecywała, nikt tego z nami nie skonsultował. To jest oczywiste problem, wydaje mi się, że nikomu nie trzeba tłumaczyć.
+ Natomiast są sytuacje, w których myślę, że jest otwartość ze strony pozostałych zespołów, żeby przekazać wszystkie informacje.
+ Natomiast jest ten opór, znowu się cofamy do tego niechęci do komitmentów, przez to, że to jest w jakimś stopniu akceptowane i jest akceptowane, bo jest używane ten magiczne hasło.
+ My jesteśmy agile, więc nam tutaj proszę nie micromanageować i nie mówić nam, że musimy zdążyć na jakąś datę.
+ Będzie, kiedy będzie.
+ To powoduje, że raz, że agile jest na poziomie organizacyjnym postrzegany negatywnie, ale myślę, że też ostatecznie powoduje mniejszą satysfakcję z tego, co się robi.
+ Myślę, że każdy z nas doświadczył takiej sytuacji, w której udało się dowieźć te rzeczy na czas.
+ Mieliśmy poczucie pełnej synchronizacji zresztą firmy. Była ta wdzięczność ze strony pozostałych zespołów, była wdzięczność ze strony klientów i obserwowanie w ogóle tej wartości,
+ tego, że ona się rzeczywiście wydarzyła i coś zaistniało.
+ Więc myślę, że ostatecznie takie unikanie tego ciężaru odpowiedzialności jest prostą drogą do takiego wypalenia zawodowego i takiego poczucia takiej rozluzowości bez sensu.
+ Nie będziesz miał tego poczucia sukcesu nigdy. Jak nie masz tego deadline'u, nie masz tego celu itd., po prostu robisz, żeby robić, to jest bardzo złe.
+ Wszedł ten feature na produkcję, nic się nie wydarzyło, no dobra, okej.
+ Słuchajcie, jak wielu jest nawet wczoraj gdzieś tam na subreddicie właśnie Polska, scrollując gdzieś trafiłem na wątek gościa, który mówi, że pracuje tam iluśnaście lat w branży IT.
+ I po prostu nie ma dosyć, nie ma dosyć, jakby żadne pieniądze już w tym momencie nie przekonują do tego, żeby w tym tkwić, bo po prostu ma poczucie bez sensu.
+ Na przykład gdzieś tam trybem. I myślę, że oczywiście znowu, jest bardzo wiele powodów na takiego stanu, zaczęłaby było zacząć od kultury organizacji itd., itd.
+ Ale myślę, że nawet w zespołach, w których już pewne problemy na poziomie organizacji są rozwiązane, to jeżeli jest jakiś taki pewien poziom rozlazłości w codziennym funkcjonowaniu zespołu,
+ można wpaść w bardzo, bardzo podobny efekt. No i tak, taki aspekt tego, że udało nam się, wiecie, Deadline jest trochę jak czarny charakter w książce czy w historii.
+ Z jednej strony się go nie lubi, w cudzysłowie, ale wiemy, że on musi istnieć do tego, żeby bohater mógł wzrosnąć, żebyśmy mogli zaobserwować jego podróż i żeby na koniec mógł mieć ten sukces, na który czekamy.
+ Kim byłby Batman bez Jokera?
+ Kim byłby Batman bez Jokera? I teraz tak, kim byłby deweloper bez Deadlinów?
+ No dokładnie, no.
+ Możesz lubić rzeczy, jakieś tam próżni wychodzą sobie. Ale ostatecznie, wiesz, jeżeli, nawet jeżeli tych Deadlinów nie ma zewnętrznych, to pytanie, czy nie powinniśmy sobie ich wyznaczyć wewnętrznie?
+ To jest mega stwierdzenie. Jedną z rzeczy, o których my zawsze mówimy, to zawsze jest Deadline, nie? Wy możecie, jakimś cudem możecie się okazać, że o tym nie wiecie, ale jestem pewien, że na pewno jest jakiś Deadline, nie?
+ Tylko teraz trzeba wejść, zgłębić, dowiedzieć się, czy to jest Deadline narzucony z zewnątrz, czy to jest Deadline narzucony wewnątrz, czy to jest, nie wiem, czy to jest jakoś powiązane z czymś innym.
+ Albo, że, nie wiem, jest jakiś taki punkt czasu, gdzie, nie wiem, PO, product manager naprawdę chciałby to dostać, ale tego, nie wiem, nie zamienia w słowa i nie mówi, że, nie wiem, nie podał tej magicznej daty, nie?
+ Deadline jest zawsze.
+ Deadline jest zawsze i zawsze jest jakiś minimalny scope i to są rzeczy, o których trzeba gdzieś tam wyjść. No i to toczenie często bardzo pomagają po prostu skuteczne pytania, nie?
+ Tak jak mówisz, zamiast pytać, jaki jest Deadline, można zapytać, kiedy będzie moment, że jeżeli dostarczymy to po tej dacie, to stwierdzi, że to w ogóle nie miało sensu i to była porażka, nie?
+ Jeżeli pytasz interesariuszy o minimalny scope na przykład, nie? To można zadać pytanie, no to jakie są wasze minimalne wymagania?
+ A można zadać pytanie, czy są rzeczy, bez których, jeżeli ich nie będzie, to na przykład przesuniecie premierę wszystkiego rok, nie? Jeżeli tak, to wiemy, że to jest nasz minimalny scope.
+ A jeżeli na przykład nie będzie tego i co, nie ma tego, załóżmy, przesuwacie wszystko o miesiąc czy nie? No nie, nie przesuwamy. No to znaczy, że to nie jest minimalny scope, nie?
+ Więc odpowiednie pytania są w stanie naprowadzić, takie pytania jeszcze z perspektywy konsekwencji są cię w stanie naprowadzić na to, w czym się tak naprawdę poruszasz, nie? Ale wracając trochę do tego Deadline'u w tym wszystkim, nie?
+ Ostatecznie to jest najlepsze narzędzie do priorytetyzacji, nie? Jeżeli nie jesteś w stanie, bo wiemy, jakby gdzieś kanonicznie nawet się mówi o tym, że powinno się pracować przede wszystkim na scope, nie?
+ Że to jest taka rzecz, którą my jako deweloperzy w Agilus, zwłaszcza, powinniśmy opanować do perfekcji. To jest to, żeby wykrajać ten minimalny scope, dowozić rzeczy, które są możliwie małą działającą rzeczą, adresującą jakąś potrzebę, nie?
+ W takiej klasycznej, powiedzmy, wiedzy project managementowej masz ten taki ostrosób project managerski, gdzie masz tam czas, zakres, jakość i zasoby, tak? I zasadniczo wiesz, że musisz jeden z tych czynników uwolnić, żeby być w nim w stanie manipulować, nie?
+ Ale jeżeli uwolnisz ten jeden zakres, no to przynajmniej na jakimś poziomie powinieneś zamrozić te pozostałe, żeby móc efektywnie sobie odpowiedzieć na pytanie, jaka jest rzeczywiście priorytetyzacja, co jest ważne. Jeżeli damy sobie tyle czasu, to inne rzeczy zupełnie są ważne, inne rzeczy możemy zrealizować, niż kiedy damy sobie połowę tego czasu na przykład, nie?
+ Więc te deadline, myślę, że one mają, przy tym, że mają złą sławę, są jednocześnie niezbędnym narzędziem do tego, żeby być w stanie efektywnie pracować jako zespół, nie?
+ Więc jeżeli znowu mielibyśmy to podsumować jakimś tam takim jednym stwierdzeniem, to jest to, że to unikanie deadline'u warto sobie zadać pytanie, dlaczego ich nie lubimy, czy nie lubimy ich dlatego właśnie, bo kultura organizacji powoduje, że mamy z tego powodu problemy, czy nie lubimy ich dlatego, że tak naprawdę są niewygodne, ale to nie znaczy, że są niepożyteczne, nie?
+ Właśnie ja się tutaj totalnie zgadzam, nie? Bo pamiętam jeszcze za czasów deweloperskich, nie? Deadline to naprawdę, wiesz, była ta, kurde, i teraz znowu będzie trzeba się męczyć tam w ciągu tego miesiąca.
+ Albo najlepsze stwierdzenie, tak, bo oni ten deadline ustalili bez porozumienia z nami.
+ No tak, no, bo ten głupi bank, który powiedział, że wtedy i wtedy musi być w całej Europie dowieziona ta rzecz, no to nie pogadali zespołem i wiecach.
+ Jak oni mogli?
+ Oprócz banku mieliśmy jeszcze inne tam, wiesz, często jest tak, że na przykład, nie wiem, klient ma już jakieś wykupione właśnie kampanie marketingowe, reklama w telewizji i tak dalej.
+ Tak, dokładnie. No i co z tego? To mógł nas wcześniej zapytać, czy my to dowiedzieli na ten czas, nie?
+ No, więc myślę, że tak. No jest w tym wszystkim coś takiego, że no takie panujące przekonanie później, które się rodzi, nie?
+ Że ostatecznie deweloperzy to są, to jest grupa, w jakimś sensie, no, deweloperzy, ogólnie osoby zajmujące się rozwojem produktów cyfrowych, nie?
+ To nie jest jakaś grupa, na której nie zawsze można polegać, właśnie, która wydaje się, że są trochę z innego świata, a wręcz mam czasem wrażenie, że te zespoły deweloperskie czasem wręcz mają jakiś taki poziom dumy z tego.
+ Tak, zgadzam się, zgadzam się.
+ Ale kiedyś nad tym zastanowić, gdyby to oni mieli wziąć odpowiedzialność w takim wysokopóziomowym zadowiedzianie tych wszystkich rzeczy, no to się staje bardzo oczywiste,
+ że musimy, jeżeli, są pewne rzeczy, które trzeba zaplanować trochę od końca, wszystko co robimy, mówię, nie, działa w próżni, ono działa w jakimś konkretnym timelineie, na którym funkcjonujemy.
+ I dalej, jeżeli my chcemy funkcjonować też efektywnie jako zespół, to nawet jeżeli tego timelineu nie mamy gdzieś tam w zewnątrz, to bez jakiegokolwiek punktu odniesienia nie jesteśmy w stanie nic twierdzić,
+ jeżeli chodzi o to, co jest ważne, a co co nie, bo to, co jest ważne bezpośrednio pochodną tego, a ile mamy na to czasu.
+ Tak, natomiast, żeby tak naprawdę do tego dojść, to trzeba rozmawiać, a to automatycznie wprowadza nas w taki, powiedzmy to, szeroki temat związany kompetencji miękkich, szkolenie w tym obszarze.
+ Lubię tego stwierdzenia. Umiejętności miękkich. Umiejętności współpracy i komunikacji. Może być tak. Myślę, że u nas w branży jest z tym ciekawe.
+ Na pewno jest z tym ciekawe. No tak zauważyłem taki trend, że dopiero od może roku, dwóch zaczęło to tak wychodzić bardziej na wierzch, żeby rzeczywiście, że te szkolenia mają sens,
+ że praktykowanie, że uczenie ludzi w jakiś sposób rozmawiać albo współpracować, no pojawia się w końcu na rynku, ale przez długi, długi czas, no Andrzej, ja myślę, że myśl.
+ Tak, to było wiesz. Za naszych czasów to... Kto miał gadać, to już był od razu level wyżej. To był ten sposób na sprzedaż. Senior.
+ O, no my rozmawiasz, dobra. Wielkiego. Wiem, że to jest dla mnie trochę niesamowite, jak, można powiedzieć, niechęcią. Czy czasem się ten aspekt komunikacji, nie, może, jaką jest obdarzany w supposed development'cie,
+ albo która branża jest bardziej świadoma tego, jakie problemy może, jakie problemy może powodować problem z komunikacją mikroserwisów na przykład, nie?
+ W sensie są bardzo oczywiste paralele waszej codziennej pracy, które pokazują, że nie ma znaczenia, że ten serwis na przykład jest niesamowicie wydajny i po prostu robi rzeczy najlepiej na świecie.
+ W ogóle Netflix takiego nie ma, nikt takiego nie ma, ale jeżeli są problemy z komunikacją z innymi serwisami, to cała wasza app'ka jako całość po prostu jest nieefektywna, mogłaby być poprawiona, nie?
+ Nie ma znaczenia to, że ten jeden punkt, ostatecznie cały ten wasz stack, cały wasz system jest tak silny jak najsłabsze ogniwo gdzieś tam w tym systemie, a często tym ogniwem jest właśnie ta komunikacja.
+ I myślę, że to jest taka już może bardziej wysokopoziomowa rzecz jeżeli chodzi, a jednocześnie najbardziej podstawowa, jeżeli chodzi o funkcjonowanie właśnie w zespole, nie?
+ No bo jeżeli my chcemy w jakikolwiek sposób zacząć pracować nad tymi kwestiami, o których mówiliśmy, nad tym leadership'em, nad tą niechęcią do komitmentu,
+ to musimy się nauczyć ze sobą rozmawiać w sposób, który no właśnie będzie skoncentrowany na przede wszystkim na rozwiązaniu problemu, a nie na szukań u winnych, nie na polityce, nie na tym, żeby zaspokajać swoje…
+ Nie, bo ty się nie znasz.
+ Czy ego, czy coś innego.
+ To jest po drugiej stronie w ogóle, wiesz.
+ No właśnie.
+ A, bo to wina biznesu, to zawsze biznes.
+ No właśnie, biznes też coś tam wymyślił.
+ No więc nietrenowanie tych umiejętności współpracy, mówię, no ja bym to porównał w taki najbardziej najprostszy sposób, nie?
+ To jest tak właśnie dokładnie, jakbyście robili serwisy, a totalnie olali networking, nie?
+ Stwierdzili, że to jest w ogóle nieistotne, nie?
+ To tak.
+ Jeżeli to powoduje w Was jakiś takie odruch, jakieś oburzenie, to tak samo powinno Was oburzać to, że nie pracujecie nad współpracą i komunikacją w zespole, nie?
+ Ale, no, wydaje mi się właśnie, że całość tematów, które dzisiaj poruszyliśmy od samego początku i rozwiązywanie tych problemów, które możemy spotkać,
+ wszystko się finalnie skupia na tej komunikacji, nie?
+ Jeśli w zespole nie będziemy potrafili rozmawiać, na odpowiednim poziomie też powiedzmy sobie szczerze, i traktować się jako zespół,
+ no to te wszystkie rzeczy, o których dzisiaj mówiliśmy, no to one nie będą działać, nie?
+ Tak, dlatego jednocześnie wspomniałem, z jednej strony to jest taka rzecz trochę najwyżej poziomowa, najbardziej high-levelowa, jeżeli chodzi o działanie,
+ ale też najbardziej podstawowe, no bo jak jeżeli na chwilę odwrócimy, albo na chwilę, nie wiem, najlepiej na zawsze,
+ odwrócimy inne metody zachęcania ludzi do tego, żeby robili to, co chcesz w pewnym sensie, czyli baty wszelkiego rodzaju, groźby itd.,
+ to jedyne, co ci zostaje jest to jest komunikacja, to jest jedyny sposób, w jaki możesz przekonać inne osoby do tego, żeby spróbowały wesprzeć twoją wizję,
+ twój pomysł na to, jak rzeczy powinny być zrobione i jednocześnie dowiedzieć się, jakie mają.
+ Najważniejsza jest groźba słowna. Zrobisz to na dzisiaj, czy chcesz, wiesz, czy inaczej chcesz rozmawiać?
+ No i teraz jeżeli chodzi o te komunikacje, mamy dwa aspekty, nie? Z jednej strony to jest aspekt jakościowy, drugi to jest ilościowy.
+ Jakościowy to jest to, czy potrafimy się rzeczywiście komunikować, no i tutaj jeżeli od czegoś warto byłoby zacząć, to myślę, że w ogóle takie zasady efektywnego
+ budowania komunikatów to jest jakiś tam jeden obszar, drugi to jest komunikacja bez przemocy, czyli umiejętność komunikowania się z perspektywy tzw. nienegocjowalnej, nie?
+ Czyli ja bardziej mówię o tym, czego ja potrzebuję i w jaki sposób odbieram tę sytuację i co bym chciał osiągnąć, nie?
+ Bo to są rzeczy, których ty jako był rozmówca nie jesteś w stanie w żaden sposób podważyć, bo jeżeli ja np. zacznę od tego, że przykład z naszego i tam wcześniejszych chyba z jakiegoś początku, nie?
+ Ty się z tym nie wyrobisz, to ja mogę powiedzieć "nie, no wyrobię się", a ty możesz "nie, nie wyrobisz się", a ja mogę powiedzieć "nie, no wyrobię się".
+ I tak możemy gadać do końca dnia, nie? Natomiast jeżeli zaczniesz od tego, że słuchaj mam wątpliwości co do tego, czy uda się tutaj zrealizować ten temat, nie?
+ Powiedz, w jakim miejscu to jest, ale jest mi to potrzebne, bo to i to i to i to i to, nie?
+ Więc od razu dajesz pełen kontekst, mówisz dlaczego jest ci to, jest ci to potrzebne i to jest punkt wyjścia faktycznie do rozmowy, nie?
+ Więc tutaj powiedzmy mamy ten jeden obszar jakościowy, na którym możemy pracować, ale ten ilościowy jest równie ważny.
+ Ilościowy to znaczy tego ile i jak często się, jakby ile komunikatów wysyłamy i jak często, nie? Czyli znowu to jest jakaś tam niechęć do tego, żeby jeżeli mamy niechęć do zobowiązań, to mamy również niechęć do tego, żeby update'ować pozostałych o swoich postępach.
+ No bo, no bo dlaczego, nie? No tak, tutaj coś zadeklaruję, najmniej jak się da, potem po prostu się gdzieś tam rozpłynę, nikt mnie nie zapyta, to ja też nie powiem, nie? Jakoś to będzie, nie?
+ Będzie taki, kolejny dzień upłynie, nie? W tym wszystkim. Natomiast w zespole, gdzie faktycznie wszyscy biorą odpowiedzialność za cele zespołowe, to odpowiedzialność czują, że ją mają, bo mają też odpowiedni poziom autonomii do tego, żeby działać.
+ I wiedzą, że jak oni tego nie zrobią, to nie wiem, ja nie przyjdę i nie powiem, że to dobra, no to teraz zróbcie to i to, nie? Tylko po prostu mają wewnętrzną potrzebę tego, żeby rzeczy, żeby cele były osiągnięte. No to w tym momencie ten, ten poziom komunikacji, która jest potrzebna, zupełnie się zmienia, nie?
+ No bo, mówię, jeżeli wyszliśmy z daily z jakimś pomysłem na to, jak na efektywnie wykorzystać najbliższe 24 godziny, 90% dni wygląda tak, że ten plan się w jakimś stopniu zaczyna rozjeżdżać. To wiadomo, czy to w drugą stronę, czyli albo ja jestem wcześniej wolny, albo coś się przedłużyło. To jest normalna sprawa, tak? Jesteśmy w 100% tak z tym świadomi.
+ Teraz kluczowe jest to, co się dzieje w tym momencie, nie? I znowu takie, takie, takie, takie porównanie, którego używałem gdzieś tam w pracy z zespołem, to jest, wyobraźcie sobie, że jesteśmy komandosami, którzy gdzieś tam lecą na misje. I jest moment, w którym my jesteśmy jeszcze wszyscy razem, ale potem się zaczynamy rozchodzić, nie? No bo każdy idzie w inną stronę, każdy ma tam inny wektor ataku, który musi obsłużyć. No i teraz wyobraźcie sobie, że jesteście w tym, przepraszam, w tym ciemnym lesie, nic nie widać.
+ i zakładacie, że wasi współtowarzysze, wasz zespół, oni gdzieś tam są. I przychodzi pewna określona godzina, wtedy mieliście się skomunikować, ale ten komunikat nie przychodzi.
+ Co się dzieje? Nie wiadomo. Żyją, nie żyją. Trzeba im pomóc, nie trzeba im pomóc. Nie wiadomo, nie wiadomo co się dzieje. Albo w ogóle, nie umawiacie się na żadną komunikację.
+ To ty nie masz żadnego pojęcia, czy to co teraz kolejny krok, który wykonasz, czy on rzeczywiście was do czegokolwiek przybliża, czy nie.
+ Teraz w czasach pracy zdalnej to już w ogóle jest bardziej, to porównanie jest bardziej prawdziwe niż u mnie. Bo jeszcze kiedyś, jak siedzieliśmy w jednym zespole i każdy wierząco komentował,
+ to znowu, tutaj muszę do tej klasy wejść, no to jak wiem, że wchodzę do tej klasy, to już wiem gdzie on jest mniej więcej. A teraz, kiedy pracujemy wszyscy zdalnie, no to wychodzimy z Delhi, jest cisza, cisza weterze.
+ Więc i myśląc o tym, że znowu zakładając, że naprawdę chcemy być efektywnym zespołem, w sensie naprawdę chcemy być tymi Delta Force, nie chcemy być po prostu przeciętnymi, szeregowymi z koluszek,
+ tylko naprawdę chcemy być top of the top, to jeżeli odłączycie tę komunikację w ciągu dnia, taką bieżącą, nawet update'owanie tylko po to, żeby się powiedzieć, że tak wszystko idzie zgodnie z planem, po jakimś czasie,
+ no to będzie cały czas jakaś ilość cykli mózgowych, które moglibyśmy poświęcać na rozwiązanie problemu, bo ona będzie poświęcana na to, żeby się zastanawiać co się dzieje wreszcie zespołu,
+ czy jakby idzie dobrze, nie idzie dobrze, pomóc komuś, nie pomóc komuś. Także jeżeli chodzi o ten aspekt komunikacyjny znowu podsumowując, często rozmawiamy głównie o tym aspekcie jakościowym,
+ ale myślę, że ten aspekt ilościowy, żeby go sobie wewnętrznie w zespole przegadać, kiedy, w jakich momentach się komunikujemy, czy robimy sobie jakiś taki tam check-in w ciągu dnia,
+ żeby mieć taki powiedzmy punkt, gdzie wszyscy stwierdzamy, ok, dobra, to to jest moment, żeby, jeżeli uda mi się osiągnąć te i te rzeczy do tego momentu, no to dam znać, że wszystko jest ok,
+ jeżeli nie, no to mówię, dobra, ok, to zaczyna się rozjeżdżać, bo jeżeli rzeczy się zaczynają rozjeżdżać, to tobie, a macie poukładany naprawdę dobry plan zespołowy,
+ gdzie te wzajemne zależności zostały złapane, to teraz to jest kaskada znowu, tobie się przesunie jedno i komuś innemu znowu się...
+ - To jest to, o czym wcześniej rozmawialiśmy, nie, to nie jest praca jednej osoby. - Nie.
+ - To pójdzie do review, a ktoś inny musi to review zrobić, ktoś to musi przetestować, zreleasować i ten cały plan się zacznie sypać w momencie jednego.
+ - I to może być ok, nie, i możecie stwierdzić, rzeczywiście to nie jest naprawdę zupełnie naturalne, nie, powiedziałem bym, że pewnie z 90% nic kończy się jakiegoś rodzaju przesunięciem,
+ ale teraz, jeżeli ja wiem na przykład dwie godziny wcześniej od ciebie, że nie dostarczysz mi tego do review, no to ja na przykład wiem, że...
+ - Mogę zrobić coś innego. - Tak, mogę zrobić coś innego, znowu.
+ Lepiej, efektywniej wykorzystać te aktualne 24 godziny, ten timeline, na którym w tym momencie operujemy, nie?
+ - Wiesz, to jest akurat mega, mega informacja, bo jedne z bardziej efektywnych zespołów, które widziałem, no to to były właśnie zespoły, które, wiesz,
+ jak ktoś skończył taska, pomimo że na daily powiedział, że zajmie mi to cały dzień, skończył go po trzech godzinach, mówi "ej, jestem wolny", nie, mam komuś pomóc, czy tam, nie wiem, zająć się tym i tym zadaniem, nie?
+ Tam w ciągu chwili ludzie odpisują "no, wiesz co, ja jestem, widzę, że to będzie trudniejsze, jak możesz to weź, nie wiem, dzwoń się ze mną, pogadajmy", nie?
+ No i widać po prostu, że tam, gdzie ta komunikacja jest w takim trybie ciągłym, nie, że nie traktują, wiesz, przechodzimy na dziewiątą na daily, 15 minut pogadamy, widzimy się za 24 godziny, nie?
+ Tylko, że jednak rzeczywiście to jest tam na bieżąco, nie wiem, ktoś, wiesz, głupia rzecz, nie, nie wiem, coś się wydarzyło w domu, musisz wyjść, nie, to znaczy, że masz jakieś zadania, to znaczy, że prawdopodobnie to nie było na pewno przewidziane,
+ to znaczy, że będzie jakieś przesunięcie, ale przynajmniej, wiesz, informujesz o tym "hej, będzie takie i takie przesunięcie, bo muszę wyjść, bo nie wiem, tam muszę iść do Urzędu Miasta", nie?
+ Bo urząd skarbowy zadzwonił, no jak urząd skarbowy dzwoni, to się idzie, no i wiesz, nagle wszyscy o tym wiedzą, okej, dobra, wiemy, gdzie jesteśmy, update szybki, okej, jak bardzo to wpłynie na mnie, jest okej, dobra, lecimy dalej, nie?
+ No i tutaj może zrobię taki płynny segway i właśnie w tym pomaga Daily Board, nie, że jeżeli masz spisane te rzeczy i one są łatwe do przeorganizowania, takie było założenie, no to to po prostu jest chwila, nie, bo można łatwo sprawdzić, w jaki sposób ta jedna rzecz zależy od innych, bo jeżeli próbowałeś utrzymać to w głowie i zapamiętać, jestem na 100 milionów procent pewien, że nie pamiętasz o 13, wszystkich zobowiązań, wszystkich osób i nie jesteś w stanie wykonać tej mentalnej operacji po przestawiania tych zależności, nie jesteś w stanie, nie? Także, tak trochę odnosząc się do tego.
+ Odnosząc się do tego.
+ Odnosząc się właśnie do tego, co mówiłeś, to tak, dokładnie tak to może wyglądać, ale no to dotknąłeś tej ważnej rzeczy, nie, że ostatecznie wszystko bierze się z tego, że my sobie teraz rozmawiamy o zespole, który z założenia jest po prostu zaangażowany, czyli są osoby, które cieszą się, że będą razem współpracować, nie, że czują, że chcą wykorzystać ten czas właśnie możliwie, efektywnie i że moim celem nie jest tylko to, żeby zrobić bare minimum, tylko żeby faktycznie, nie?
+ Żeby faktycznie dowieźć, dowieźć, dowieźć więcej, nie? I kultura organizacji, nie?
+ No i znowu.
+ Do tego nie dojdziemy. Aczkolwiek, wiecie, nawet lokalne zmiany mogą spowodować to znowu też takie doświadczenia, że te rzeczy, o których rozmawiamy, one w większości wiążą się z jakimś dyskomfortem, bo dyskomfort się pojawia zawsze, kiedy jakby z utartych ścieżek, którymi funkcjonujemy, gdzie to jest ta zasada
+ najmniejsze, linii najmniejszego oporu obowiązuje, zaczynamy to zmieniać, to w naturalny sposób pojawia się dodatkowy poziom wysiłku, nie? No nasze ewolucje nie jesteśmy tak ukształtowani, że tego wysiłku można powiedzieć, że trochę staramy się na poziomie intuicyjnym, instynktownym unikać, no bo on jest związany z większym wydatkiem energetycznym, a musimy konserwować energię, żeby przetrwać zimę, nie? No tylko, że już to nie są już te czasy, że teraz rzeczywiście, powiedzmy, że zima nam na razie przynajmniej nie zagraża
+ i ten dyskomfort jednocześnie jest jedynym, jedynym, znaczy zaakceptowanie tego dyskomfortu jest jedyne, znaczy jest konieczne do tego, żeby wydarzył się proces uczenia, wydarzył się proces rozwoju, nie? Więc to jakby już zupełnie, spinając klamrą wszystkie rzeczy, o których się rozmawialiśmy, próbując je wdrażać, czy jeżeli zaczniecie nad nimi pracować, to potraktowanie dyskomfortu jako sygnału, że
+ następuje proces uczenia, to jest jakiś taki fundament do tego, żeby się zacząć nim w ogóle, w ogóle cieszyć, nie? Bo jeżeli będziemy unikali dyskomfortu, bo jeżeli jest dyskomfort, to znaczy, że to jest źle, to znaczy, że to nie idzie, to nie działa, nie, nie, to nie działa, to znaczy, że właśnie przez jakiś czas, zanim zostaną wypracowane nowe nawyki i nowy, woda popłynie nową stroną, musicie włożyć jakąś energię i będzie, przez chwilę będzie gorzej, zawsze, prawie zawsze jest tak,
+ że przez chwilę jest gorzej, nie? No i tu wtedy ta rola lidera się gdzieś tam mocno objawia, nie? Że jeżeli lider jest na tyle przekonany, żeby jakby zainspirować zespół do tego, żeby wytrwać w tej chwili, w tym czasie, przeprowadzić ich przez ten czas i rzeczywiście ostatecznie lądujemy w lepszym miejscu, no to w ten sposób się też buduje potem ten poziom zaufania do lidera.
+ Wiesz, jest takie stwierdzenie, że początki są zawsze trudne, no i to jest prawda, no na początku jak wchodzimy z jakąś zmianą, no to będzie trochę chaos, nie wiem, jeżeli ktoś uczył się kiedyś nowego języka, to na początku to jest tragedia, dopiero jak w którymś momencie ci to przeskoczy, że zaczynasz myśleć w tym języku, to nagle czujesz, że okej, w końcu możesz mówić normalnie, a nie, że tłumaczysz sobie z polskiego na angielski, z angielskiego na japoński i dopiero mówisz po japońsku, nie?
+ Dopiero zaczynasz żyć i oddychać i właściwie myślisz obrazami, a język wychodzi w taki naprawy sposób.
+ I im było trudniej i doszliśmy do jakiegoś sukcesu, to zawsze potem się to wspomina.
+ W większym satysfakcji.
+ Tak, wow, to, żeśmy zrobili, nie? To zawsze jest.
+ Więc chłopaki, myślę, że możemy mieć mega satysfakcję po tym odcinku.
+ Dużo tak naprawdę przegadaliśmy, przez dużo rzeczy przeszliśmy. Ja wiem, że angel jest istotne, ale w tym podcastie jest jeszcze jedno istotne pytanie.
+ No właśnie, jak to z tobą jest? Toby czy spacje?
+ No, tak jak z tymi liderami, nie? Wszyscy szukają, jakby myślą o tym w kategoriach pewnej dychotomii.
+ Ja myślę, że szukam trzeciej drogi i po prostu nie wcinam w ogóle.
+ Ja lubię, jak są rzeczy wyrównane do lewej.
+ No wariat.
+ Jak dawno kodziłeś?
+ Wczoraj wieczorem.
+ I tu wiesz, wszystko do lewej.
+ Ale co? A wy jak w Worda odpalacie, to czy w czym kodicie?
+ Nie, nie, my w Notepadzie.
+ W Notepadzie, no.
+ Ci co lepsi, to Notepad ++.
+ Okej, no to tam macie w ogóle automatyczne wyrównywanie do lewej, to jest super.
+ Tak, dokładnie.
+ Kiedyś taki program ściągnąłem właśnie, nie wiem, niby z Microsoftu, taki fajny do kodowania,
+ ale po prostu wszystko wcinał automatycznie, strasznie to denerwowało.
+ Szybko włożyłem do Worda.
+ Bardzo dobrze.
+ No i przecież wiemy, w czym daily board jest na stronie.
+ Wiesz, my z Andrzejem to w ogóle jesteśmy wychowani na programowaniu na kartce papieru.
+ Ty, mój dzieciak w liceum teraz uczy się pajdona na kartce papieru, co dla mnie było po prostu szaleństwem w dzisiejszy czas.
+ A matoty mają te? Takie znaczki też muszą robić, że spacje są w tym miejscu?
+ Tak, tak, tak.
+ Super.
+ Ale w ogóle ten ciekawy case, którego dotknąłeś, to jest temat na osobną rozmowę.
+ Ale warto, czy warto pracować powiedzmy z kartką papieru, ale metaforycznie bardziej chodzi o to,
+ żeby trenować jakieś zapamiętywanie pewnych elementów języka czy pewne poszczególne paterny.
+ I w jaki sposób to może mieć teraz wpływ na to?
+ Ale wiesz co, my jesteśmy już w jakimś tam odpowiednim wieku, bym tak powiedział.
+ I my się uczyliśmy na kartce papieru i zobaczcie, co my jesteśmy fajni, nie wiem, czy dzisiejsze, czy te nowe pokolenie.
+ Uczyliście się na kartce papieru, zanim to było modne.
+ Niech te nowe pokolenie deweloperów będzie tak fajnie jak my.
+ Proszę Andrzej, nie idźmy w tym kierunku.
+ Przez chwilę miałem wrażenie, że powiesz, że my już to przeżyliśmy, to teraz do podcastu zaprosimy twojego syna.
+ Nie, nie, nie. Porozmawiać o NBA i o kodowaniu.
+ O kodowaniu kartce papieru.
+ I jeden chodzi do niej gra, to musiałbym dwóch wiedzieć.
+ No widzisz, przyjechaliśmy do Poznania, ale aż dwóch w jednym.
+ Chłopaki, dzięki wielkie za tę rozmowę.
+ Tutaj Adam, mega fajnie się z tobą rozmawiało, mega dobry temat, dużo wiedzy.
+ Myślę, że nasi słuchacze śmiało po prostu wyciągną z tego bardzo wiele.
+ Myślę, że też nasi pracownicy z tego bardzo wiele.
+ Tak, będziemy z tego korzystać na pewno.
+ Dokładnie, potraktujemy to jako on-boarding.
+ Można cytować.
+ Tak jak mówiliśmy kiedyś na początku, wszystko co tu powiedziałeś będzie wykorzystane przeciwko tobie.
+ Ale zapraszamy na Daily Board na pewno, przetestujcie, zobaczymy czy to jest tak fajne jak tutaj Adam nam zapowiadał.
+ Ja już tam lekko zerknąłem i myślę, że jest, że jest, co tu stałoś.
+ W razie czego, gdybyście mieli jakiekolwiek pytania, no to śmiało, można mnie znaleźć na LinkedIn, napisać.
+ Dokładnie.
+ Są pewne rzeczy, które na pewno są w jakimś stopniu kontrowersyjne i też chętnie bym się dowiedział jakie będą wasze reakcje, czy wasze pytania.
+ Właśnie dodanie tego kontekstu do całego tego sposobu zrobienia tego daily inaczej, myślę, że duży plus.
+ Dokładnie, dokładnie. Więc jeszcze raz dzięki wielkie. Naszych słuchaczy zapraszam na kolejne odcinki i do usłyszenia.
+ Do usłyszenia. Cześć.

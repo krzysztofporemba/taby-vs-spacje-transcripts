@@ -1,0 +1,1297 @@
+ W jaki sposób budujemy zespoły?
+ W dzisiejszym odcinku będzie o tym, na jakie cechy patrzą menedżerowie projektując nowy zespół.
+ Będzie o tym, jak w dobie pracy zdalnej zajmować się team buildingiem.
+ Będzie również o tym, jak autonomia może wpływać pozytywnie na wydajność i samopoczucie zespołu,
+ ale jednocześnie czasami potrafi być problemem.
+ Witam wszystkich w kolejnym odcinku Tab wersus Spacie. Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy jako tech menedżerowie w The Software House,
+ gdzie pomagamy naszym klientom budować w Wysocie wyspecjalizowane aplikacje cloud-native.
+ Zbieramy od nich wiedzę, zbieramy doświadczenie i to doświadczenie przekazujemy na codzież.
+ Podcaście. Dokładniej tym podcaście.
+ Dokładniej tym podcaście.
+ Dzisiaj będzie ciekawy temat, bo będzie o budowaniu zespołu.
+ Wiesz, co jest najważniejsze w budowaniu zespołu?
+ No ludzie.
+ Tak, ja też się nauczyłem jeszcze jednej rzeczy. Breaking Bad mnie tego nauczyło.
+ Ok, brzmi interesująco.
+ Tak, bo najważniejsza jest chemia.
+ O, tak.
+ Chemia jest najważniejsza, Andrzej, pamiętaj.
+ Zespół bez chemii nie działa, tego uczy Breaking Bad.
+ Zgadzam się w stu procentach.
+ Jeżeli ktoś nie wie, Netflix można obejrzeć. Chyba ciągle leci.
+ Cały czas jest.
+ Natomiast to, my na co dzień budujemy również zespoły.
+ Zbudowaliśmy już chyba już kilka.
+ Tak jest. Nawet więcej niż kilka.
+ Prawdopodobnie więcej niż kilka.
+ No ale to jest tylko nasz punkt widzenia, dlatego potrzebny jest inny punkt widzenia.
+ Tak, no zawsze potrzebujemy kogoś, kto buduje zespoły i ma trochę więcej wiedzy na ten temat, pewnie niż my.
+ Dokładnie. Dlatego dzisiaj mamy gościa specjalnego.
+ Jest z nami Marek Będkowski, software development manager z Tesco Technologies.
+ Marek, bardzo miło nam się powitać.
+ Cześć wszystkim.
+ Cześć Marek.
+ Mi również bardzo miło, dzięki za zaproszenie.
+ No zaraz zobaczymy, czy nam podziękujesz.
+ Zobaczymy, gdzie dojdziemy w tym podcastie.
+ Marek, tak na początek troszkę o sobie, czym się zajmujesz w Tesco,
+ ale też czym Tesco zajmuje się tak naprawdę tutaj na rynku.
+ Bo myślę, że to jest taka wielka niewiadoma dla wielu osób, które słucha nasz podcast.
+ Zgadzę się.
+ No faktycznie wielu ludzi kojarzy Tesco z marką, która zniknęła z polskiego rynku.
+ Ja sam jak aplikowałem do Tesco, to byłem zaskoczony.
+ Mówię, zaraz, zaraz coś mi tu nie gra.
+ Ale przyznaj się, jak aplikowałeś, to chciałeś przejść po e-zakupy i te sprawy.
+ No właśnie nie.
+ Myślałem, że uda mi się trafić.
+ Nie, nie, nie.
+ To, ale to może, czemu ja przychodziłem, to możemy przejść dalej.
+ Natomiast, no też byłem zaskoczony i też się pojawiają te pytania bardzo często.
+ Natomiast Tesco Technology to robi wszystko to, co jest technologią w Tesco.
+ Czyli zaczynając od takich prostych rzeczy jak API restowe.
+ Może też zabrzmi prosto API do autentykacji czy kasy sklepowe.
+ A kończąc na takich rzeczach jak jakieś rozwiązania logistyczne, optymalizowanie tras, paczki.
+ Czyli w sumie takie wszystko, co jest związane z waszą taką pracą, działalnością samego Tesco.
+ Bo powiem ci, to jest ciekawe.
+ Jestem szczęście przekonany, że na przykład kasy to w ogóle robi ktoś kompletnie zewnętrzny.
+ Logistyka, że to jest jakieś gotowe rozwiązanie kupione.
+ A tutaj nagle się okazuje, że dużą część tych rzeczy, prawdopodobnie, to tak naprawdę zrobiliście sami.
+ Tak jest, dokładnie.
+ Parę lat temu ktoś podjął decyzję.
+ Wydaje mi się, że to większość takich firm obecnie to robi.
+ Bo jak pracowałem w banku, to też podjęli taką decyzję, żeby traktować już nie jako oprogramowanie,
+ nie jako koszt, tylko jako potencjalny zyscz, jako przewagę konkurencyjną.
+ No i to się wiąże właśnie ze wszystkimi aspektami działalności.
+ Jako stopniowo, oczywiście wiadomo, że Tesco to jest firma z historią,
+ więc tego się nie da zrobić w ciągu jednego dnia.
+ Ale stopniowo właśnie idziemy w tym kierunku, żeby jak najwięcej tego, co mamy było wyprodukowane,
+ stworzone przez nas, ale też żeby wiedza, która powstała przy tworzeniu tego oprogramowania,
+ też była wewnątrz firmy.
+ Właśnie myślę, że ta wiedza to jest dość istotny punkt.
+ Wiedza, która prawdopodobnie też zostaje w zespołach.
+ I myślę, że jak już jesteśmy przez zespołach, to warto zadać to pytanie na dzień dobry.
+ Czego szuka taki SDM?
+ No właśnie, to jest...
+ I na tym możemy zakończyć odcinek.
+ Szuka szczęścia, to jest prawidłowa odpowiedź.
+ Szuka szczęścia, no to prawda, bo znalezienie właściwych ludzi to jest trudna droga.
+ Natomiast ja tam...
+ Kiedyś byłem przekonany o tym, że sukces w branży IT jest związany tylko i wyłącznie z tym, jak się programuje.
+ Więc bardzo szeroko eksplorowałem różne tematy z różnymi frameworkami, różnymi narzędziami, różnymi technologiami.
+ Ale później sobie zdałem sprawę, że to jednak nie jest to, że tak naprawdę przecież o rozróżnienie między grupą ludzi a zespołem to decydują tej przewadze.
+ Często pojawia się ten słowo "efekt synergii", którego niektórzy nie lubią, ale to właśnie o to chodzi.
+ Żeby suma tych członków tworzyła coś więcej niż oni pojedynczo.
+ Czyli ta chemia.
+ Chemia, dokładnie. Breaking Bad.
+ Teraz wiesz, wszyscy na lekcjach chemii będą uważać. Nauczyciele chemii powinni mi dziękować.
+ I pamiętajcie, bądźcie Wolterem.
+ Nie Jessim.
+ Dobra, połączyłem fakty. Dokładnie, bądźcie Wolterem.
+ Możecie zacząć odnoszenia kapelusza.
+ Możecie jak najbardziej zacząć odnoszenia kapelusza, to jest najprostsza rzecz. Potem chemia.
+ Co mi zrobiliście? Teraz żona się będzie żalić, że siedzi i ogląda.
+ Będziesz oglądał.
+ Wiesz, to jest element tutorialu, onboardingu, wdrożenia.
+ Musisz poznać, czym jest dobry zespół. Tak naprawdę.
+ Jesteśmy dobrzy w kopywaniu ludzi.
+ Ale właśnie, synergia. Z tego, co ja zrozumiałem, to wcale nie jest istotne.
+ Może to nie jest najlepszy sposób znajdywania osób, które są dokładnie takie same.
+ Tylko bardziej chodzi o to, żeby się to już uzupełniały.
+ Że każdy z członków ma jakieś kompetencje, które można powiedzieć, tak jak te puzle.
+ Są do siebie dopasowane trochę. Tu się uzupełniamy, tu się uzupełniamy.
+ I razem tworzymy, budujemy taki ładny obraz, który ostatecznie ma dowieźć produkt, dowieźć projekt.
+ Natomiast pytanie, czy tak jest zawsze? Czy rzeczywiście ta rzeczywistość jest taka, jak ładnie sobie to opisujemy?
+ Właśnie różnie to bywa, bo do tego, co ty mówisz, Adam, to musielibyśmy mieć, to ja na studiach robiłem, tzw. assessment center, czyli zadania grupowe.
+ Musielibyśmy dowiedzieć, jak ten w danej grupie ludzi, czyli potencjalnie w naszym zespole, ten człowiek funkcjonuje na podstawie wybranych, prostych zadań.
+ Natomiast w rekrutacji skupiłem się zwyczajnie na rozmowach 1 na 1, bo te zadania grupowe są trudne do zrobienia.
+ A druga sprawa, żeby mieć ludzi, którzy są w stanie to ocenić, to ci ludzie też muszą przejść specjalne szkolenie.
+ I uważam, że tak na co dzień to może być dla większości organizacji niewykonalne.
+ Także skupiamy się na tym, żeby znaleźć właściwe osobę i sprawdzić, czy ona jest w stanie nam podać przykłady pewnych zachowań, na podstawie których możemy stwierdzić, że faktycznie będzie pasować do naszej wizji zespołu.
+ No właśnie chciałem zapytać, istnieje coś takiego u was, jak kandydat idealny?
+ Nie, bo jakby mamy, rozmawialiśmy też przed odcinkiem, mamy tam potencjalnie cztery, no niezależne od siebie, obszary, które badamy, do tego one są jakoś tam jeszcze podzielone.
+ I do tego mamy, szczególnie w przypadku tych właśnie zachowań, mamy przykłady jakieś tam, więc ten spektrum jest dość duży, czy tam ten zbiór.
+ No i każdy będzie trochę inaczej, natomiast no mamy takie podstawowe rzeczy, na które zwracamy uwagę, a cała reszta to jest jakiś tam dodatek.
+ Dawaj jedną rzecz wystrać słuchaczom.
+ Jedną rzecz, to nastawienie na zadania, czy nastawienie na ludzi.
+ O.
+ To ja miałem takiego kandydata, którym pytam się, czy miał jakieś trudne sytuacje.
+ A on mówi, właściwie to nie ja miałem, tylko miał mój junior, a ja mówię, no jak to junior? No bo on mi zgłosiłem PR, a on tam zaczął mi komentować i tak dalej, a ja to w końcu zamknąłem.
+ A ja mówię, ale tak nie rozwiązałeś jego komentarze i tak dalej? Nie, bo to nie było czasu na to.
+ A poza tym, bo tam rozmawialiśmy dalej, koniec końców powiedział, że ten tak naprawdę początkujący to on, jemu jako doświadczonemu, powinien być wdzięczny za to, że on mu poświęca czas.
+ A ja tak siedzę i mówię, oj chyba się to dogadzało.
+ Wiecie, bo po to jest wymyślony poziom junior, regular i senior, żeby były kasty. Przecież tak jest, nie?
+ I żeby on musiał prosić w ogóle, tak?
+ Ale to tak, junior mogę?
+ Powinieneś przyjść pisem na prośba, wysłana mailem, podpisana tutaj, wiesz, uroczyście proszę o to, czy mogę zgłosić komentarz.
+ I dopiero jak dostaniesz, akcepta, tak, możesz zgłosić komentarz, to go piszesz.
+ Ewentualnie ten komentarz jeszcze musi przejść wstępną w weryfikacji, bo pamiętajcie, komentarz jest publiczny, nie?
+ Więc to już jest, to może być szkalowanie, nie?
+ To trzeba, trzeba o tym pamiętać.
+ Nie, ale tak na serio, żebyście nie myśleli, że to jest prawda.
+ Adam, wstawaj.
+ Wyjdź. Nie, znaczy ja się totalnie zgadzam.
+ W ogóle, kiedyś miałem takie przemyślenie, jak nowa osoba przychodzi do firmy, do wolnej firmy, to pierwszy miesiąc, to jest najlepszy miesiąc, żeby ona proponowała pewne zmiany,
+ albo pewne swój punkt widzenia, bo wtedy jeszcze nie jest przeprocesowana, przemaglowana przez obecną firmę, że, wiecie, jej mindset jeszcze nie jest zmieniony, ukształtowany.
+ Zazwyczaj na samym początku mamy pewne takie aspekty, że porównujemy, jak było w innej firmie, jak było, jak tutaj jest, nie?
+ Potem w kliniczmencie to znika.
+ I to jest chyba największa wartość, którą w ogóle junior, albo w ogóle ktokolwiek przychodzący do nowej firmy może wnieść.
+ I to jest też zadanie z punktu widzenia, na przykład, mojego Andrzeja, twojego, żeby wyciągnąć z tej osoby, ok, daj jakiś taki feedback.
+ My, na przykład, u nas mamy coś takiego, że na okresie próbnym właśnie prosimy nowe osoby, ej, mówcie nam wszystko, co jest inaczej niż w twojej poprzedniej firmie, nie?
+ Żebyśmy wiedzieli, czy czasem nie ma czegoś, co my możemy usprawnić. I to samo się tyczy właśnie PR-ek, to samo się tyczy takiej współpracy z zespołem, nie?
+ Bo to ktoś może powiedzieć, że u nich inaczej wyglądał proces code review, ktoś może podrzucić, że oni to inaczej kodzili.
+ I teraz, jeżeli nie ma tej swobody komunikacji, takiej, no, takiej, takiej pełnej transparentności, braku tej, nie wiem, takiego komfortu, że ktoś się, na przykład, boi, że jak napisze coś, to ja nie wiem.
+ To dużo tracimy, dużo tej wartości tak na pewno może nam zniknąć, nie?
+ No, także ten okres próbny czerpiemy w dwie strony, od niej, od nas, my od niej.
+ Są organizacje, które to formalizują. To w jednej, której byłem, to faktycznie było na koniec.
+ Każdy przychodzący pracownik wiedział o tym, że na koniec będzie miał do wypełnienia pewien formularz.
+ Gdzie musi dać feedback? Co byś zmienił w naszej firmie?
+ Co byś zmienił, co zauważyłeś, co ci się nie podoba itd.
+ Na podstawie formularza zadecydujemy, czy przedłużymy z tobą umowę.
+ Nie, to było miękkie, tak że chyba w tym stanu nie szli.
+ Wiesz, to zamiast ubierać to w formalizm, że trzeba tam jakiś formularz wypełnić, testy, to mówisz, na samym końcu masz napisać esej na tysiąc słów.
+ No, ale to można w ten sposób podejść, tak, może nie koniecznie na tysiąc słów.
+ Mamy tak, że mamy instrukcję wdrożeniową, którą bardzo sobie wszyscy chwalą, bardzo chwalą.
+ I zawsze na samym początku, jeszcze nawet jak ktoś nie ma dostępu, żeby tam edytować, to jest informacja, jak skończysz, to to, co się nie zgadza, masz zapisać.
+ Ale to jest świetne, to jest świetny pomysł.
+ Akurat jeżeli macie tak zrobiony onboarding, to naprawdę czapki z głów, bo to wbrew tym, co się wydaje, mało która organizacja ma dobrze ograny onboarding.
+ Bardzo często, jak rozmawialiśmy z kandydatami, to było no co, dostałem kompa, powiedziane, tu jest twój komputer, to są twoje zadania, rób.
+ Albo znajdź sobie komputer.
+ O, i biurko.
+ Ale patrz, patrz, patrz, to jest, to jest dobre, takie zadanie, styl dżungla, nie?
+ Musisz pierw opalować komputer, potem musisz opalować biurko i je poskładać.
+ Ja musiałem poskładać biurko, jak przyszedłem do TNSK.
+ Ja też składałem biurko.
+ I najgorszy, najgorszy jest to, połowa ludzi się ze mnie śmiałe.
+ No wiesz, pierwszy dzień w pracy, ja byłem dość zestresowany, skręcam to biurko i nie zauważyłem podkładek pod śrubki.
+ To ty byłeś w tobą sobą, Jezu.
+ Przewierciłem śrubę na drogą stronę.
+ Andrzej, Andrzej, ale wiesz, że o tobie, to potem byłeś podawany jako przykład, ja się cieszę, że jednak z nami zostałeś, bo było bardzo ryzykownie, że już by cię nie było w którymś momencie.
+ CTO jechał kupić mi nowy blat.
+ A nie, bo ludziom zawsze trzeba dać drugą szansę.
+ Jestem, jestem.
+ Pamiętaj, to biurko, to jest wiesz, to jest metafora, nie?
+ To biurko oznacza jak podchodzić, z jaką dokładnością podchodzisz do projektu.
+ Spokojnie, dlatego jesteś menedżerem.
+ Dlatego jesteś menedżerem.
+ Wiedziałem, że to biurko się kiedyś tam nie zanieściło.
+ Musi wrócić, nie?
+ To jest ten dzień, nie?
+ Tak jak miałem takiego znajomego w Niemczech, on mówi.
+ No i potem, jak zostałem menedżerem, spotkałem mojego kolega programista i mówi,
+ w końcu jesteśmy we właściwych miejscach.
+ Ja jako programista i ty jako menadżer.
+ Także takie rzeczy to trochę zostają na dużo.
+ Zdarza się, no niestety.
+ No ale dobra, wróćmy sobie do tematu.
+ Cały czas oczywiście tutaj mówimy o budowaniu zespołu.
+ Jest jedna rzecz, która wydaje mi się, że trochę nam to utrudniła ostatnimi czasy.
+ Od mniej więcej dwóch lat, tak?
+ Wydaje mi się, że głównie, dawniej większość z nas jednak była zorganizowana w jednym miejscu,
+ w jednym biurze, ewentualnie w kilku biurach.
+ Teraz ten aspekt taki budowania naprawdę, wiesz, takiego połączenia zespołu stał się bardziej skomplikowany.
+ Przynajmniej wielu tak mówi.
+ Bo pracujemy zdalnie.
+ I to tak naprawdę bardzo, bardzo zdalnie.
+ Nie, że ktoś, wiesz...
+ Dwa dni z domu.
+ Dwa dni tu, tylko potrafimy tak naprawdę być w kompletnie innych rejonach Polski,
+ oddaleni o kilkaset kilometrów, nie?
+ Jak sobie radzicie z tym?
+ No właśnie, tu proszę się, uważam bardzo ważny aspekt.
+ Czyli tego, że teraz dużo trudniej zdobyć przyjaciół w pracy.
+ Szczególnie pracując zdalnie.
+ Natomiast ja uważam, że jeżeli ktoś był taką bardzo zamkniętą osobą,
+ lubił sobie zakładać słuchaweczki na uszy i tak dalej,
+ no to jakby forma pracy nie robi żadnej różnicy.
+ On chce mieć święty spokój.
+ Chce po prostu robić swoją pracę.
+ Tak, dokładnie.
+ Natomiast, no, i takich ludzi raczej, przynajmniej my, staramy się unikać, tak?
+ Czyli stawiamy do takich, którzy, no, te komunikacje mają na pewnym poziomie
+ i są w stanie udowodnić to nam jakimiś przykładami ze swojej pracy.
+ Natomiast my też staramy się przenieść z tego modelu takiego,
+ że trzeba wszystko robić razem,
+ czyli tam przekładając na język nasz, komputerowy synchronicznie,
+ na tę komunikację synchroniczną, tak?
+ Czyli do tego mamy jakieś zdalne toole online, do tego mamy...
+ Przygotowujemy sobie zadania też niezależnie
+ i zmniejszamy liczbę tych koniecznych interakcji.
+ Natomiast to jest kwestia tego, żeby zbudować zaufanie do siebie nawzajem.
+ I to, jak później ludzie to zaufanie zbudują,
+ to to, czy chcą ze sobą rozmawiać, czy chcą się spotkać,
+ czy chcą spędzić czas jakoś na trochę innych tematach,
+ niż tylko tematy zawodowe, to wychodzi organicznie.
+ - A są jakieś takie rzeczy, które zauważyliście,
+ że na przykład działają bardzo fajnie przy takiej budowaniu tego zaufania?
+ Jakieś takie, wiesz, podejścia, sposoby, które na przykład wykorzystujecie?
+ - To chyba wszyscy się musieli nauczyć, tak?
+ Że razem z pracą zdalną to nie da się koledze zerknąć w biurko,
+ co on robi, ewentualnie dowiedzieć się, czy mogę mu pomóc, tak?
+ Ja miałem standardową praktykę, że zaglądałem, czy jest dużo czerwonych linii,
+ bo akurat w Czawie jest tak, że jak ktoś ma błąd, to one się podświetlają na czerwono.
+ I jak ten mój kolega utknął tam przez dwie godziny,
+ no to w końcu przesiadałem się do niego i mu płakałem, tak?
+ - Wiesz, ja jeszcze pamiętam, u nas za czasów, jak pracowaliśmy właśnie z biura,
+ to wiesz, my byliśmy, nie my mieliśmy open space, ale tak naprawdę to były takie mniejsze pokoiki
+ i zazwyczaj było tak, że te zespoły były tak połączone blisko siebie, nie?
+ Więc moim standardem było oczywiście, wiesz, każdy programista musi mieć fotel na kółkach
+ i niektórzy myślą, że te kółka są po to, żeby sobie jeździć, tak się ruszać.
+ Nie, one są po to, żeby zrobić takie odbicie się, 180 stopni i od razu trafić do kolegi.
+ - Tak, i podjechali do kolegi. - To jest prawdziwa sztuka. Ty najlepsi, prawdziwy senior to potrafi.
+ Junior musi się tego dopiero nauczyć, ale prawdziwy senior zrobi tak, że to będzie wymierzone co do centymetra.
+ - Jak barman piwo. - Dokładnie, dokładnie.
+ To jest doświadczenie, które się zdobywa z czasem, nie?
+ - Zgadzam się. - Tak.
+ - I jak to posiadasz, to potem możesz tak bardzo szybko pomóc koledze, bo tu...
+ - Już wejdziesz tą PR-kę, nawet do końca nie musisz czytać, już jedziesz, nie?
+ - Tak, już jedziesz, nie?
+ Tak odpychasz się tą nóżką i jesteś. I nagle tak tu, tu, tu, tu, tu.
+ Tu, tu, tu, tu, tu. Wszystko tak naprawdę da się w tym momencie zrobić, nie?
+ Natomiast co teraz jedynym narzędziem, które posiadamy w razie czego,
+ no to jest jakiś share screen, łączenie komunikacja asynchroniczna,
+ czy to na Slacku, czy na Teamsach, czy na dowolnie innym tak naprawdę komunikatorze.
+ Natomiast to jest tylko ten aspekt kodu, nie?
+ Ja się zastanawiam, czy macie jakieś techniki, które sprawiają tak naprawdę
+ też budowania tej relacji takiej, nazwijmy to nie tylko, okej, ja ci sprawdzę kod,
+ ty mi sprawdzisz kod, ale właśnie też takiej bliskości, taki typowy team building, nie?
+ - Taki team building online? - Mhm.
+ - Nie, to chyba takich aktywności stricte nie mamy.
+ Znaczy, ja byłem w zespole, który realizował takie aktywności
+ i to wychodziło dla mnie trochę sztucznie.
+ Ja uważam, że ten rodzaj idealny, taki zespół, który faktycznie, w którym jest zaufanie,
+ który jest zespołem, a nie grupa ludzi, którzy się spotykają,
+ a później jak, to ja zawsze ostatnio podaję ten żarcik,
+ co robi Polak po wygranych Mistrzostwach Świata przez Polską na reprezentację.
+ Wyłącza konsolę.
+ No i to tak trochę nasza praca ostatnio wygląda.
+ Więc staram się jakby, no i to myśmy też się wdzwoniali na takie jakieś gry,
+ GeoSert jest fajny, GeoGesser, czy jakieś piłkarzyki online.
+ Natomiast to też było tak, że ludzie to wybadało trochę sztucznie,
+ więc ja uważam, że najlepiej jest trochę przeplatać, żeby nie skupiać się tak,
+ albo nie usiłować cały czas być takim super zawodowym.
+ Czyli faktycznie poruszać jakieś takie elementy, które są dookoła,
+ są częścią naszego życia. Relatywnie oczywiście to musi być zbilansowane,
+ czy zbalansowane, ale to jest dla mnie klucz.
+ No to są chyba te wszystkie rozmowy, które normalnie w biurze odbywają się
+ w kuchni, przy kawie, gdzieś tam, wiesz, spotkać się na korytarzu,
+ a co tam słychać, no spoko, spoko, nie, byłem wczoraj na rowerze albo coś, nie?
+ No faktycznie jak siedzisz i piszesz ten kod, to może tego brakować
+ i warto chyba o tym, żeby ludzie też o tym pamiętali
+ i próbowali sobie gdzieś tam te rozmowy robić.
+ My mamy na przykład takie spotkania, które się nazywają "kawką"
+ i tam sobie przychodzi kto chce. Albo ludzie sobie sami się zdzwoniają,
+ albo mamy takiego bota losującego na spotkania.
+ - Donat. - Donata, no.
+ Wiesz, i on losuje osoby. Czasem to wyjdzie lepiej, czasem to wyjdzie gorzej,
+ ale jest taka namiastka tej normalności wtedy, nie?
+ Najświetniej, że to jest, jak po raz kolejny
+ trafię na tego samego gościa przypadkiem, bo to jest totalnie losowe.
+ - Tak. - No, niektórych to już naprawdę dobrze znam.
+ Aha, czyli ok, czyli symulecie takie losowe spotkania na korytarzu.
+ Tak jakbyś dokładnie, dokładnie coś takiego.
+ Wiesz, to działa tak, że jest appka podpięta do Slacka na konkretny kanał.
+ Wszystkie osoby, które chcą brać w tym udział, są na tym kanale.
+ Raz na dwa tygodnie, ta magiczna appka losuje dwie osoby
+ i łączy ze sobą, hej, ty i ty, tak, ty i ty, ustalcie sobie spotkanie, nie?
+ I wiesz, i to nie mówi się rozmowa o pracy, nie?
+ To najlepiej jakby to było, wiesz, pi tu, pi tu, nie?
+ Zazwyczaj w ogóle, wiesz, myślę, że wy też już macie taką skalę.
+ Dawniej, no, my wszyscy się znaliśmy u nas w TSH,
+ ale teraz już nie ma opcji, żebyśmy tak naprawdę tutaj każdą osobę w firmie znali.
+ Więc bardzo często jest tak, że zachęcamy nowe osoby,
+ które przychodzą dopiero do firmy, żeby właśnie dołączyły do tego kanału,
+ bo na pewno poznają kogoś, kogo się nie spodziewają.
+ Na przykład będą mieli, wiesz, okazję pogadać z CEO albo z CTO, nie?
+ Bo ci ludzie też tam są, nie?
+ I to nie są wtedy, wiesz, rozmowy, czasami nawet, wiesz, jest tak śmiesznie,
+ że osoby, które się łączą, to w sumie zanim się połączyły z naszym CEO,
+ to w sumie nawet nie wiedziały, że to jest nasz CEO.
+ Spotkali się na przykład na tym, na korytarzu.
+ Mamy taką anegdotki, wiesz, że dwie osoby się spotkały tutaj.
+ Nasz CEO się pyta, a czym ty się zajmujesz u nas, nie?
+ Tam ktoś mówi, no, ja robię to, to, to, a ten gość, a ty czym?
+ Robię rzeczy, nie?
+ I czas później, wiesz, patrzy, a tu gość na prezentacji tam,
+ na zakończenie roku pojawia się, no, tutaj ten skupiczek.
+ Ten gość, który robił rzeczy, nie?
+ Wiecie co, u nas też na prezentacji wdrożeniowej są tam CEO, czy tam zarządy i tak dalej.
+ I to jakby na początku jest tyle informacji, że to po prostu się zapamiętuje, nie?
+ Tak, dokładnie, nie?
+ I wiesz, nagle taki szok, nie?
+ Dzień dobry.
+ Ale właśnie takie małe rzeczy, właśnie takie, troszkę takie budowanie relacji.
+ Ja znam też u nas zespoły, które właśnie co jakiś czas próbowały sobie grać w jakieś gry.
+ Znam też zespoły, które zamiast grać w gry, potrafiły na przykład mieć otwarty kanał na,
+ czy to Discordzie, czy na, jak to się nazywa? Hadlu, tak? Na Hadlu na Slacku.
+ Czyli wiesz, taki po prostu jakby otwarty, po prostu otwartą rozmowę i...
+ Ktoś tam się dołączy.
+ Cały czas po prostu sobie siedziały, tak?
+ I sobie tutaj, tutaj sobie kodzisz, a tam sobie pitu pitu.
+ O tym, o tamtym, nie?
+ Jak ktoś mówi, kurczę, ale mam problem, nie?
+ To ktoś inny mówi, no to weź, pokaż.
+ Zobaczymy.
+ No to widzicie to, jak dołączałem do poprzedniej dużej organizacji,
+ to znowuż ja się zdzwoniałem ludzi, żeby zrobić per programming.
+ No, no dokładnie, nie?
+ Bo ja byłem pierwszym, byłem jedyną osobą, która dołączyła zdalnie.
+ Oni się wszyscy znali, więc ja byłem tym, co mu się jakoś inicjować te kontakty.
+ Ale to też jest ciekawy myk, nie?
+ Właśnie dołączenie, budowanie takiej relacji w zespole, który wcale nie jest zdalny,
+ gdzie ty jesteś jedyną osobą zdalną.
+ To jest ogromne wyzwanie, szczególności jeżeli tamten zespół nie jest przyzwyczajony do takiej komunikacji.
+ No tak, właśnie to jest to jeden z elementów, o którym zacząłem mówić, tak?
+ Czyli umożliwianie tych samodzielnego dostępu do materiałów.
+ To ja w swoich zespołach zawsze mówię, to spoko, nawet jak tu się spotykamy w biurze,
+ bo mamy tu pracę hybrydową, to dobrze, że ustaliliśmy,
+ ale to wszystko musi się znaleźć na nośniku czy medium, który jest dostępny dla wszystkich.
+ To, że ustalimy tutaj na żywo, to jest po prostu za mało.
+ Tak.
+ To się nazywa notatki.
+ No tak, ale to są z jednej strony notatki, a z drugiej strony takie online, tak?
+ Czyli to nie było w czyimś zeszyciku.
+ Może być sobie notowane w danym momencie, ale to musi w końcu...
+ To się nazywa confluence.
+ Tak jest.
+ [śmiech]
+ Brawo Andrzej.
+ [śmiech]
+ Wgadza się, natomiast no u nas w związku z tym, że taka jakaś tam skala,
+ no to my tak naprawdę zaczynamy dopiero z tym confluencem.
+ Zaczynamy to jest parę lat u nas.
+ [śmiech]
+ Ale w związku z tym, że ludzie pracują po 20 lat w Tesco i więcej...
+ Szanujecie sobie czas po prostu.
+ To oni się muszą przyzwyczaić do tego confluence z całego pakietu microsoft'owego.
+ Więc to jest droga, to nie jest tak.
+ To jest droga.
+ Znaczy ja to nawet widzę po nas, wiesz.
+ Myśmy kiedyś byli na base campie, pamiętam?
+ Andrzej, pamiętasz jeszcze?
+ Tak.
+ No i w którymś momencie po prostu była wielka migracja właśnie na confluence.
+ To mega dużo czasu zajęło, żeby ludzie się przyzwyczaili do tego,
+ że na confluence jest wszystko.
+ I w pierwszej kolejności, czasami lepiej jest zadać pytanie na confluence,
+ w sensie użyć wyszukiwarki,
+ a dopiero potem zadać je gdzieś indziej,
+ bo większość osób prawdopodobnie powie ci,
+ to jest na confluence, a wpisz to i to.
+ [śmiech]
+ Jest już u nas właśnie ten zespół,
+ co wam mówimy na początku, że robi na autentykację.
+ To jest zespół, co się zgłaszam do ich SD-man.
+ Mówi Marek, przypominam tylko, że mamy link do tego na confluence.
+ [śmiech]
+ Ja mam, w ogóle teraz mnie naszło.
+ Ciekawy, czy jest odpowiednik "Let me google it for you"
+ na "Let me confluence it for you".
+ [śmiech]
+ Ale to masz rację,
+ ja już też się ostatnio tego nauczyłem
+ i bardzo sobie cenię to.
+ Fakt, że jakby jak rośnie skala,
+ to trochę też ilość szumu się zwiększa,
+ ale nawet wyszukanie pojedynczego słowa na confluence
+ i sprawdzenie trzech, czterech, pierwszych wyników,
+ to jest wystarczające, nie trzeba pytać.
+ Dużo osób myśli, że to wyszukiwanie tam jest toporne.
+ Ono naprawdę bardzo dobrze działa.
+ W szczególności, jeżeli dodajecie jakieś tagi do tych artykułów.
+ Mamy "spaces" znowu,
+ więc można sobie też odfiltrować i tak dalej.
+ To już jest takie zawężenie, że praktycznie od razu to widać.
+ Ale to jest mega droga,
+ żeby dojść tak naprawdę do tego,
+ przekonać wszystkich ludzi, zbudować kulturę,
+ że automatycznie po prostu, OK,
+ pierw confluence, dopiero potem dalej.
+ To inne pytanie.
+ Tak, tak, tak.
+ Ale widzisz, właśnie do tego zmierzam,
+ bo jednocześnie chcemy, żeby ci ludzie budowali sobie relacje,
+ a trochę te interakcje się zmniejszają.
+ Ja szukam trochę innych obszarów,
+ których można by te relacje pogłębiać.
+ Czyli jak ktoś stworzył dokument,
+ ten właśnie new joiner,
+ to przychodzi początkujący, od razu widzi, kto go stworzył.
+ Może przyjść podziękować osobiście.
+ Dzięki, przydało się.
+ Dziękuję, że stworzyłeś ten dokument.
+ Tak, dokładnie.
+ Znaczy tak było.
+ Teraz mieliśmy dwóch nowych i faktycznie na retro powiedzieli,
+ super dokumentacja, dziękujemy, że ją przygotowaliście.
+ Fajnie.
+ Ale nie muszą tego wysyłać mailem formalnie, co nie?
+ Nie, nie, nie, nie.
+ To było właśnie takie bardzo organiczne.
+ Z dewu dochodzony.
+ [śmiech]
+ Drogi Marku, patrz, wysłałem.
+ [śmiech]
+ Bardzo ci dziękuję, że stworzyłeś ten dokument.
+ Skorzystałem i będę polecał.
+ [śmiech]
+ Czego szuka SDM?
+ [śmiech]
+ Dobra, ale to jest tylko jeden z aspektów.
+ Takie właśnie relacje.
+ Kiedyś w jednym z poprzednich odcinków
+ padło takie stwierdzenie,
+ że głównym zadań każdego zespołu
+ jest produkowanie, wytwarzanie.
+ I padło ciekawe stwierdzenie,
+ że zadowolenie zespołu rośnie
+ wraz z taką większą autonomicznością,
+ możliwością podejmowania decyzji.
+ Jak to wygląda u was?
+ To jest jeden z aspektów,
+ na który ludzie często zwracają uwagę.
+ Szczególnie jak mają doświadczenie w takich modelach autokratycznych,
+ autorytarnych czy paternalistycznych.
+ Sztereożytny szef i on decyduje o wszystkim.
+ Ja byłem w takim filmie
+ i on później chyba też zauważył,
+ że to trzeba zmienić.
+ I to ta możliwość współdziału
+ czy samodzielnego realizowania zadań,
+ to było jeden z elementów zgłaszanych.
+ Natomiast tu bym uważał
+ z takim zero-jedynkowym postrzeganiem rzeczywistości.
+ Bo jest, nie wiem czy przypomnę sobie,
+ jest firma w Krakowie
+ i jej chyba CEO mówił,
+ że ludzie dążyli do tego.
+ Niekoniecznie organizacji turkusowej,
+ bo tam nie podobało mu się część założeń.
+ Ale mówił, że dążyli do tego modelu
+ takiej organizacji progresywnej.
+ Czyli że faktycznie zwiększać autonomię
+ jak najbardziej do takich,
+ o tym mówił, radykalnych form.
+ I okazało się, że to się nie udało.
+ W sensie bez jakichś ram
+ ludzie okazało się, że byli zdezorientowani.
+ Nie wiedzieli nawet co mają robić,
+ czego mogą, czego nie mogą.
+ Ale to jest ciekawe doświadczenie.
+ Znaczy, moim zdaniem to trochę zależy od osoby.
+ Wiesz, jeżeli ktoś,
+ jeżeli jest firma,
+ która właśnie jak wdrażała
+ turkus u siebie,
+ to jest dość istotne.
+ Ona na samym początku powiedziała,
+ co się wydarzy,
+ jakie będą oczekiwania od tych osób
+ i wszystkie osoby, które już teraz czują,
+ że nie będą pasować,
+ że potrzebują właśnie tych ram,
+ to powinny podjąć tę decyzję, odejść,
+ oni się nimi zaopiekują,
+ i tak dalej, i tak dalej,
+ ale że to nie zadziała.
+ I moim zdaniem, akurat tutaj,
+ w kontekście właśnie,
+ to jest istotne, żeby ludzie przechodzący do firmy
+ rozumieli, jak ta firma,
+ jak ta organizacja będzie działać,
+ jaka jest kultura tej firmy.
+ I tak naprawdę dobierali sobie to pod to,
+ jak oni będą się odnajdywać.
+ Jeżeli ktoś potrzebuje pewne ramy naprawdę,
+ to moim zdaniem powinien szukać firmy,
+ która to zaoferuje.
+ Właśnie takiej bardzo,
+ bardzo, bardzo, bardzo rozbudowanej
+ samodzielności, decyzyjności
+ w każdym możliwym obszarze.
+ I to jest właśnie Turkus.
+ No ale to też ma swoje stadia,
+ czyli dostaje się na początku ktoś,
+ kto cię kieruje i tak dalej,
+ to nie jest tak, że się zaczyna od razu,
+ poza tym nie wszystkie decyzje się podejmuje.
+ Można, ale zazwyczaj ludzie nie chcą,
+ bo są za krótko w organizacji.
+ Tam właśnie on podało sporo przykładów takich,
+ że to jakby mają już rozgryzione,
+ ale w radykalnej autonomii to może też
+ zdecydowanie coś, z czego musieli się wycofywać.
+ Ja na przykład jestem wielkim fanem tego,
+ że zespół
+ podejmuje decyzje, albo bardziej
+ proponuje, wychodzi
+ z propozycją,
+ ale jest ktoś, kto trochę wyżej,
+ tak jakby doświadczeniem, waliduje,
+ do kogo mogą przyjść i powiedzieć,
+ "Ej, mamy taki pomysł. Chcemy zrobić to, to, to."
+ Spójrz na to,
+ spójrz na to i powiedz mi,
+ czy jest tutaj coś, co się może wywalić.
+ Nie?
+ No tak, właśnie to jest jeden z elementów,
+ który powinno się robić, tak?
+ Czyli zachęcać ludzi do tego, żeby oni
+ proponowali, jak najbardziej się angażowali
+ w ten proces. Natomiast mi się już parę razy
+ zdarzyło, że przychodzi właśnie
+ może niekoniecznie
+ zespół, ale
+ jakby ja musiałem równoważyć trochę,
+ to się nazywa chyba równowaga grup
+ dystrybucy, grup konwersacyjnych.
+ Czyli żeby faktycznie wszyscy mogli powiedzieć
+ tyle samo w czasie spotkań,
+ to też uważam, jest element budowania, zaufania,
+ natomiast ta jedna osoba zgłaszyła dużo pomysłów.
+ I ja mówię, "A czy wiesz,
+ że do Twojego pomysłu są
+ 4 alternatywy?"
+ A on mówi, "Nie, nie wiem jakie."
+ [śmiech]
+ Bo to, co chcesz robić, to było kiedyś tak realizowane
+ teraz, tak, to tu możesz, tu możesz, tamtą stronę pójść.
+ Aha!
+ I to, co robisz, wcale nie jest
+ najlepsze, tak? Bo są różne tam
+ odcienie, tak?
+ Wybieramy najlepsze rozwiązanie do danego
+ problemu w danej chwili.
+ Tak. A nie, że to jest jakiś
+ super idea, bo że to nam rozwiąże.
+ Dokładnie, dokładnie. I
+ ale właśnie dla mnie to znaczy, że Ty byłeś tym
+ takim walidatorem. I ja właśnie to nazywam taką
+ walidacją. U nas to
+ często robią właśnie hedzi architekci,
+ ewentualnie bardzo tam lidzi,
+ bardziej zaawansowane osoby,
+ nie? Ale, że po prostu
+ dla mnie to też jest trochę taki komfort psychiczny
+ osoby, która zgłasza propozycje,
+ że ona jest pewna, że w razie
+ czego jest ktoś, kto
+ postara się sprawdzić,
+ że to naprawdę jest to, czego
+ oczekujemy. Szciągasz tą, wiesz,
+ tą taką totalną odpowiedzialność.
+ Zawsze ta osoba będzie "Om mi
+ pozwolił". To jest to poczucie bezpieczeństwa.
+ Nie wiem, czy znacie tego
+ amerykańskiego psychologa węgierskiego
+ pochodzenia, Heka Szwili,
+ Mika Szwili. W każdym razie on stworzył coś
+ takiego, a ideę flow znacie.
+ No, to on stworzył pięć
+ kryteriów, które pozwalają w ten stan
+ być. No i między innymi to, co mówisz,
+ to jest jedno z nich, to jest poczucie bezpieczeństwa.
+ Czyli wiem, że to, co zrobię, nie zepsuje
+ się, nie? Że ktoś jest, kto mi może pomóc.
+ A ja właśnie byłem w takiej
+ organizacji, w której dla dzień dobry
+ przychodzę pierwszego dnia i mówię,
+ to mam tutaj jakąś zmianę. No dobra, dobra, to wrzucaj,
+ wrzucaj. A ja tak, ale nikt
+ na to nie chce spojrzeć,
+ nikt mi tu nie pomoże, nikt
+ mnie nakieruje. Spokojnie, spokojnie.
+ Jak się skopie, to mamy twój numer telefonu.
+ Będziemy dzwonić. Będziemy dzwonić.
+ Ale nie, to, to widać.
+ Po prostu to jest jedna z taka, dla mnie
+ bardzo istotna kwestia budowania zespołu,
+ zapewnienie bezpieczeństwa. To jest
+ bardzo często widoczne w organizacjach, które
+ mają
+ kulturę.
+ Oboże, jak to się nazywało?
+ Kulturę, która tak naprawdę promuje
+ wyciąganie wniosków na podstawie
+ błędów. Takie
+ failure culture, coś w tym stylu.
+ Generalnie zasada polega na tym, że
+ nie jesteśmy karceni
+ za błędy. Z błędów tak naprawdę
+ wyciągamy wnioski, wyciągamy
+ lekcje i na podstawie tego
+ podejmujemy decyzję w przyszłości i też
+ innym pozwalamy podejmować na podstawie
+ tego
+ wyciągnąć pewne doświadczenie,
+ które tak naprawdę potem może w całej
+ organizacji działać. Tak, to jest właśnie jeden z elementów,
+ który jest bardzo ważny w tej autonomii, żeby
+ faktycznie się zgodzić na to
+ i tu wielu ludzi ma z tym problem, że ludzie
+ popełnią błąd. Tak. Albo
+ że nawet że zrobią coś inaczej, tak.
+ I to właśnie słuchając tych podcastów
+ o liderach, to ja myślałem, że tylko ja tak
+ miałem.
+ Myślałem, że tylko ja sprawdzam teraz potencjalnych
+ kandydatów na naszych, bo ja najwyżej mogę
+ weryfikować kandydatów na SDM-ów.
+ Ale też zawsze próbuję
+ w tym kierunku sprawdzić,
+ czy możesz się pogodzić z tym, że ktoś robi
+ inaczej, tak. Czy możesz się pogodzić
+ z tym, że już ten kod to nie będzie taki
+ wycacany przez ciebie, tak. Że to
+ musisz... I to nie jest łatwe zawsze.
+ No właśnie to jest super trudne, nie?
+ Wiesz, że zrobisz najlepiej. Tak, tak.
+ Jeszcze, wiesz, jeszcze
+ to poczucie, że pozwolisz
+ komuś coś zrobić, a potem potajemnie
+ wejdziesz do tego repozytorium i to przeoraś
+ całe, nie? Wstyd się przyznać, ale
+ robiłem to.
+ Myślę, że
+ każdy kiedyś był w takiej
+ sytuacji, spokojnie. Myślę, że każdy kiedyś
+ coś takiego zrobił. Ale to też jest lekcja,
+ której potem się uczy, że okej, dobra,
+ to czasami lepiej...
+ Niech ten ktoś zrobi to po swojemu.
+ Czasami lepiej, żeby mu się
+ ta noga jednak potknęła, ale ty, wiesz,
+ kiedy trzeba podejść i tak naprawdę
+ go tutaj podnieść, okej?
+ Tak, czy jakimś amortyzatorem, dokładnie.
+ Bo to po prostu...
+ No taka jest szkoła rzeczy,
+ nie? I też właśnie ten perfekcjonizm
+ w dewelopmencie
+ to jest coś, co dla nas bardziej często jest
+ czerwoną flagą przy rekrutacji. Jeżeli widzimy,
+ że ktoś jest za bardzo perfekcyjny,
+ że naprawdę będzie walczyć
+ o swoje, będzie trochę...
+ Ostatni kroplik, jednak to jakieś
+ drobiazgi, nie? Tak, że będzie trochę takim pitbulem
+ broniącym, wiesz, tam swoje
+ małe pieski, nie? Nie wypuścimy tego
+ na produkcję, nie obchodzi mnie, że jutro będzie reklama
+ w telewizji. Macie to poprawić.
+ No, no, widzicie, zaczęliśmy
+ o tym mówić, nie? Że bardzo łatwo jest znaleźć ludzi, którzy
+ są super techniczni. Tak.
+ A ci, którzy mają szerszy kontekst,
+ albo chcą go mieć, tak? Bo może nie było
+ okazji, tak? Ale może chcą go mieć.
+ I już widać, że nawet na poziomie tych swoich
+ zadań są w stanie się dokadywać,
+ czy jakieś tam rzeczy niekoniecznie
+ idealnie robić, tak?
+ To już jest taki element, który
+ jest, no, dobrym prognostykiem.
+ Natomiast jest
+ pewna sytuacja, kiedy
+ w sumie właśnie bym taką osobę, która,
+ wiesz, jest trochę perfekcjonistą, osobę,
+ która potrafi się
+ właśnie skupić bardziej na biznesie,
+ wziął,
+ ale też to są dwie osoby tak naprawdę,
+ wrzucił do jednego typu i one się trochę
+ pełniają. Oczywiście wymaga to trochę
+ tarcia, to jest ten etap, wiesz,
+ budowanie zespołu, forming, storming,
+ norming i performing.
+ Czasami zatrzyma się na stormingu.
+ No niektóre małżeństwa cały czas krwią w tym,
+ na tym etapie. Jest tak, tak.
+ Budowanie zespołu to
+ pewna forma
+ małżeństwa, tylko nie ma
+ obrączek, ale jak
+ najbardziej można. Ale można.
+ No, buduje się poniekąd relację taką trochę intymną,
+ tak? Bo trzeba trochę o sobie wiedzieć.
+ Na przykład ja się tam dowiaduję, ja często
+ mówię, że trenuję tam
+ z masą własnego ciała, nagrywam filmiki
+ na Instagrama i tak dalej, i tak dalej.
+ I tak kolego mówi,
+ ale czekaj, ja też robię dwieście pompek.
+ No kurczę, w ogóle nie wiedziałem, bo taki
+ z mojej budowy, delikatnie.
+ Robisz dwieście pompek?
+ No, no, sobie tak. Robisz dwieście.
+ Dobra, mamy to nagrane, dwieście pompek.
+ Nie, nie ja, mój kolega.
+ Po odcinku sprawdzimy.
+ Wrzucimy na Insta.
+ Chodziło mi o to, że mamy taką rozmowę.
+ Ja mówię o swoich i nagle
+ właśnie dowiedziałem się, że człowiek,
+ którego mnie podejrzewało to, że tak
+ ambitnie podchodzi do tematu takich
+ ćwiczeń, nie? To też ćwiczę, także.
+ Okej.
+ No, fajnie, dwieście pompek brzmi
+ ciekawie. Brzmi jak?
+ Szukam miejscu.
+ Ja nie zrobię, od razu mówię.
+ Ty, na stole. Ja nie zrobię.
+ Panie rękę wam mogę pokazać, ale pompki nie.
+ Nie, nie, nie.
+ Panowie, spokojnie.
+ Wpadło tylko dwieście pompek.
+ Nie było podanej czasu, pamiętajcie.
+ Najważniejsze jest, do kiedy jest deadline.
+ A nie...
+ Do końca sprintu.
+ To ile trwa sprint i do kiedy.
+ Dwieście pompek w ciągu tygodnia.
+ Myślę, że bez problemu każdy z nas
+ zrobi. Spokojnie.
+ Tego na Instagrama nie wrzucimy.
+ Ale dostanie na rękę.
+ Tego, tego ładnego bannera.
+ Tesco.
+ My ci będziemy trzymać za nogi.
+ No, ale właśnie.
+ Wiecie.
+ To są
+ wszystko takie elementy,
+ powiedziałbym, dość krytyczne w którymś
+ momencie. To pokazuje w ogóle,
+ dla mnie to jest
+ bardzo ciekawe,
+ że tu w sumie mało co na razie padło
+ o jakiejkolwiek technologii.
+ Raczej skupiliśmy się na takich elementach
+ budowania zespołu, aspekty miękkie,
+ komunikacja. To pokazuje, że to są takie rzeczy,
+ na które prawdopodobnie...
+ Rzeczy, które w myśl wielu deweloperów w ogóle
+ nie bierze pod uwagę, że
+ jak bardzo się na to patrzy.
+ Padło tu chyba dziesięć razy już
+ takie stwierdzenie. Znaleźć kogoś dobrego
+ technologicznie, to w sumie jest w miarę łatwo.
+ Znaleźć kogoś, kto będzie
+ miał fajną synergię z zespołem,
+ kto będzie się dobrze komunikować, to jest wyzwanie.
+ I tak coraz bardziej widać, że ta
+ szala, taka,
+ wiesz, ten balans
+ technologia, skille miękkie coraz bardziej,
+ w szczególności im wyższy poziom, tak zakładam,
+ idzie w kierunku, okej, skille miękkie
+ zaczynają być coraz, coraz to bardziej
+ istotne i są to takim
+ elementem, który no
+ prawdopodobnie powinniśmy w sumie
+ priorytetyzować na
+ pewnym etapie.
+ Dobra, to
+ ale przejdźmy może trochę tak bardziej w ten aspekt
+ technologiczny, nie?
+ Co dla was jako Tesco,
+ na przykład w tym momencie, gdybyście mieli
+ szukać kogoś tak od strony
+ technologicznej, byłoby najbardziej istotne?
+ No, faktycznie
+ mamy te elementy, które
+ weryfikują tą twardą wiedzę,
+ to w zależności mamy dwa obszary
+ głównie wyróżnione, czyli mamy backend i frontend.
+ Frontend to JavaScripty,
+ Reacty, a backend to Java.
+ Więc mamy zadania, które
+ faktycznie
+ czy tak też próbujemy naszą rekrutację
+ ustalić, żeby w ciągu godziny ktoś był w stanie
+ to zrobić. To nie ma być jakieś takie...
+ Ja kiedyś dostałem do rekrutacji jakiś taki turbo algorytm
+ i mówię, dobra, to ja chyba podziękuję,
+ nie? Bo to
+ jest też część dla mnie informacji
+ o firmie, nie? - Sorry, że ci przerwę, ale
+ te turbo algorytmy
+ nie były w Turbo Pascalu. - Nie, nie, nie.
+ - OK, to jest pierwsze pytanie.
+ A teraz drugie pytanie.
+ Czy te algorytmy były w Wordzie
+ albo na kartce papieru? - Nie, to był Hacker
+ Rank akurat.
+ Ale zdarzyło mi się też to,
+ właśnie myślę, że o to pytasz,
+ to zdarzyło mi się kiedyś, że ktoś powiedział,
+ no to teraz będziemy sprawdzać tok Twojego
+ rozumowania, nie? Dlatego nagrywamy
+ ten cały tam, jak będziesz pisał.
+ No i ja się tam rozpisałem i tak dalej, zrobiłem
+ ładnie, dodałem jakieś komentarze, tra la la,
+ a w odpowiedzi odstałem,
+ no, nie spodobało nam się.
+ Ja mówię, ale to coś od tego toku rozumowania,
+ czy coś byście mi napisali, nie? - Super
+ feedback. - Ale
+ czy to było w ogóle? - Nie.
+ (śmiech)
+ - Dobrze ci poszło.
+ - Dobrze ci poszło.
+ - Odzwonimy do pana.
+ - Jednak ci się udało. - Nie, to raczej chyba,
+ jak dobrze poszło, to nikt nie oczekuje
+ jakichś szczegółów, ale jak się jest odrzuconym,
+ to się oczekuje. - A tu prawda,
+ a tu prawda jest tak.
+ - No, także.
+ No i to jest to właśnie, tak mówimy,
+ dwa obszary mamy i ten, jakby w związku
+ z tym, że trzy obszary dla
+ stanowiska, trzy obszary sprawdzamy,
+ to to nie jest jakieś super głęboko, nie?
+ Czyli zakładamy, że
+ ktoś na pewnym etapie, jak rozwiąże
+ nasze zadanie i ma dobry toku rozumowania,
+ czyli właśnie, nie wiem, podejście do testów,
+ czy w czasie tej rozmowy będzie
+ w stanie dopytywać
+ o pewne rzeczy, które nie były dane wprost.
+ - To teraz mam tutaj
+ prawdziwą bombę, to jest standardowe pytanie,
+ Andrzej, ale zabiorę ci je.
+ Mieliście już okazję,
+ albo mieliście już taką sytuację,
+ że ktoś na rekrutacji przyszedł
+ i się zapytał, czy może wykorzystywać chat GPT?
+ - Chyba jeszcze nie.
+ - No, już miałem.
+ - Mieliśmy. - No, proszę.
+ - Ciekawe doświadczenie. - Tak.
+ Bo my mamy akurat live coding też
+ na rekrutacji, tylko to jest taki live coding,
+ gdzie możesz korzystać z wszystkiego,
+ z czego chcesz. Dokumentacja,
+ Stack Overflow, Google itd., nie?
+ - No, ale to jest taka idea, jak normalne warunki pracy.
+ - Dokładnie to masz sprawdzić.
+ - I to nie są też żadne algorytmy,
+ to są do napisania w reakcie, trochę styl,
+ koniec.
+ No i był raz gość,
+ gdzie my podczas tego live codingu już rozmawiamy.
+ To jest taki wstęp do rozmowy technicznej, tak naprawdę.
+ No i modyfikujemy
+ ten live coding w trakcie i mówimy mu,
+ dobra, słuchaj, a teraz
+ czy znasz coś takiego jak higher order component?
+ Nie, no i no tak.
+ No dobra, umiesz tego użyć tam w funkcyjnym
+ komponencie w reakcie? On, hmm, nie wiem.
+ A czy mogę użyć czata GPT?
+ Ja tak, hmm, to był pierwszy raz
+ i pozwoliliśmy mu, no ale właśnie tam
+ gość napisał,
+ jak użyć
+ wzorca higher order component
+ w funkcyjnym komponencie reakcji?
+ No i dostał wyciągną z dokumentacji,
+ z przykładem, no i potrafił to sobie
+ zaimplementować do kodu, nie?
+ - No to może jeszcze tak
+ poprawnie, tak? - Tak, bo wiesz,
+ no ja by tam wkleił kod, nie, dobra,
+ zrobi z tego higher order component, no to okej.
+ - Nie no, my chyba w ogóle mamy taką regułę,
+ że na początku mówimy o tym, że
+ jeżeli będziesz używać czata GPT jako
+ asystenta, to spoko, a jeżeli wykleisz
+ całe zadanie, to to jest bez sensu,
+ bo my wiemy, no dobra, my jesteśmy świadomi,
+ że nasze zadanie jest na tyle proste, że
+ gdyby ktoś je wkleił, to miałbym to zrobić,
+ ale to nie chodzi o to, chodzi o właśnie
+ zbadanie bardziej sposobu myślenia,
+ sposobu działania, co, czy
+ jeżeli ten ktoś się zablokuje w danym momencie,
+ to czy będzie potrafił znaleźć
+ odpowiedź w jakiś sposób, dawniej
+ korzystaliśmy ze Stack Overflow,
+ teraz coraz częściej widać, że
+ ludzie jednak przechodzą na czat GPT
+ i tak naprawdę w oparciu niego
+ coś tam
+ robią, przynajmniej jeżeli chodzi o
+ zadawanie pytań, że staje się to
+ coraz bardziej popularne. - Ja uważam, że to
+ zdrowe podejście, bo pamiętam, jak kiedyś
+ ja też na rozmowie miałem taki, jakiś tam test
+ i akurat w Java się
+ różne
+ systemy liczbowe w różny sposób wyraża
+ i wcale nie trzeba było znać konkretnej odpowiedzi,
+ bo ją można było bardzo szybko znać, tylko świadomość tego,
+ że jest inny system liczbowy.
+ I odpowiedź to można było
+ tak znaleźć. - I ktoś nie pozwoli.
+ - Dokładnie, no bez sensu.
+ Albo miałem pytania
+ odnośnie tego i w końcu mówię do tego rekrutera,
+ ale po co ty się mnie o to pytasz, skoro
+ to jest dokumentacja, otwórzmy dokumentację,
+ sprawdzimy sobie, idziemy dalej. Czy chcesz
+ coś wiedzieć?
+ - Ja pamiętam jedną moją rekrutację,
+ bardzo ciekawe doświadczenie.
+ Właśnie dostaję do zrobienia jakiś
+ algorytm, zadanie typu
+ tutaj masz jakieś dane,
+ weź na podstawie
+ tych danych, wyznacz to, to, to i to.
+ I pamiętam, moje pierwsze podejście
+ było takie.
+ Okej, czy to ma być,
+ czy będziecie oceniać, czy to jest ładnie,
+ czy będziecie oceniać, czy wynik jest
+ poprawny, wie?
+ - To ja kiedyś też zadałem pytanie
+ na rekrutację, bo było
+ relatywnie proste i pytam się tego,
+ kto ją prowadzi. Mówię,
+ jak chcesz rozwiązanie? A on mówi
+ "działające".
+ - O, prawidłowa odpowiedź.
+ - Jak było "działające", to on mówi
+ "a teraz to drugie, o którym myślałeś,
+ podejście". A to były dwa.
+ - A to nie, to wiesz, to ja miałem szczęście,
+ bo po prostu tylko powiedziane, że
+ chodzi o wynik,
+ to mówię "okej, dobra, jedziemy".
+ - Jedziemy.
+ Ale to, wiecie co, to ja też
+ kiedyś tak rekrutowałem, bo pytam się,
+ jak byś zrobił to, nie? I ktoś się pyta,
+ jak to ma być, no ma działać. No więc oczywiście
+ to był "blood force" i tak dalej.
+ Mówię, a teraz tego tysiąca masz milion elementów,
+ co się stanie? No to nie zadziała.
+ No to chciałem, żeby ktoś mi powiedział o planie,
+ co zrobi, nie? Ok, to najpierw testy,
+ później dlaczego konkretnie
+ nie działa, później jakieś mierniki tego,
+ kiedy będzie działać i tak dalej i tak dalej, nie?
+ Niekoniecznie pierwszym etapem rozwoju
+ naszego było kodowanie.
+ - To generalnie takie
+ badanie sposobu
+ myślenia i rozwiązywania problemu,
+ to jest zawsze ciekawe na rekrutacji,
+ jeżeli coś takiego się robi, nie? Że nie tylko
+ patrzeć na to, żeby ktoś...
+ Bo... Żeby było śmiesznie.
+ Nawet osoba, która nie rozwiąże problemu,
+ bo nie wiem, gdzieś tam jakiś głupi błąd
+ popełniła, ale miała dobre tog myślenia i wiemy,
+ że ten tog myślenia jest poprawny, prawdopodobnie
+ też może się dostać, nie? Bo...
+ - Tak, tak.
+ - Jeżeli dobrze myślała i prawdopodobnie
+ pod wpływem stresu tutaj
+ coś, jakąś głupotę
+ zrobiła, a widzimy, że to rozwiązanie
+ na pewno doprowadzi, nie wiem, na bazie naszych doświadczeń,
+ wiemy, że to rozwiązanie doprowadzi
+ do poprawnego rozwiązania, no to po co ją
+ skreślać, nie? - Znaczy, my to już
+ robimy tak, że traktujemy ten live coding
+ trochę tak jak ten per program.
+ My tam cały czas jesteśmy, my z tymi osobami
+ rozmawiamy i jak widzimy, że faktycznie to idzie dobrze,
+ tylko jest tam jakieś
+ takie małe niedopowiedzenie,
+ to podpowiadamy po prostu, nie? - Jezu, Andrzej,
+ jeżeli prowadzicie tą rozmowę tak, jak my prowadzimy
+ ten podcast, to ja widzę, że tam
+ niezłe o w tobie.
+ - Ale to akurat może być na plus.
+ - Ale tak, wtedy przynajmniej wiemy, czy jest
+ chemia, o której
+ zaczęliśmy dzisiaj.
+ - Taka prośba do wszystkich
+ osób, które miały rekrutację z Andrzejem,
+ proszę mi napisać, jak bardzo
+ schodzicie na off-top.
+ - Ja się wyłączam na live coding.
+ - Bardzo wiecie, to są te dyskusje, w związku z tym,
+ że mamy trzy obszary, no to u nas też jest
+ później, tak naprawdę trzeba podjąć decyzję.
+ I to nie jest tak, że to jest jakieś takie,
+ mamy jakąś tam skalę, no ale później
+ przychodzi ktoś i mówi, wiecie co,
+ no faktycznie tam w tym zadaniu ktoś
+ zrobił błąd, ale ja pamiętam siebie z tego zadania
+ i dokładnie w tym samym miejscu
+ zrobiłem błąd, bo byłem zestresowany.
+ I była rekomendacja jednak na go,
+ tak, że wszystko było poza tym w porządku
+ i ten człowiek się nadaje.
+ - Jezu, ja ostatnio się dostałem
+ do mojego przypadkiem
+ do zadania, które ja rozwiązywałem
+ osiem czy tam dziewięć lat temu,
+ jak przychodziłem do TSH.
+ Co więcej...
+ Właśnie to jest przypadek,
+ że przeglądasz jakieś dokumenty,
+ dostajesz jakieś maile i nagle
+ to odkrywasz. I to jest takie...
+ Jeszcze widzisz, kto cię oceniał
+ i widzisz, co tam napisał, nie?
+ Najgorzej. - Bo to jest jeszcze...
+ Jeszcze na początku to nie, ale chyba
+ najgorzej to jest tej góry na zasiek,
+ jest ta krzywa Krogera Duninga, nie?
+ Czyli na początku piszemy prosty kod,
+ na końcu ona tam nie idzie do góry, jest ucięta.
+ I na końcu naszej drogi mniej więcej, nie?
+ Bo już wiemy, że tam nie ma sensu
+ tak kombinować.
+ To jest ten moment, kiedy wiemy, że tam
+ będziemy obsługiwać tysiąc przypadków.
+ Jakbym znalazł swój
+ z tego okresu, to uważam, że
+ mogłoby być najgorzej. - Ale powiem ci,
+ ja uważam, że byłem sprytny.
+ Specjalnie zostawiłem jedno miejsce takie
+ zrobione kijowo, bo wiedziałem, że
+ dzięki temu o to będą pytać.
+ [śmiech]
+ - Dobre, dobre. - Przewyślade.
+ - Mi się też zdarzyło, że ktoś mi mówił,
+ ale czekaj, ty tam tak chodzisz
+ po tych stringach, czemu nie regularki?
+ I dobrze, że zapytali o to na rozmowie
+ już po tym, jak to zadanie było usłane.
+ Bo ja mówię, słuchajcie, te regularki
+ to ja kiedyś pisałem gramatykę w tym.
+ Już jak nie muszę, to nie używam.
+ [śmiech]
+ - Widzicie, tu
+ rada dla osób przechodzących rekrutację.
+ Kombinujcie,
+ zostawiajcie miejsca pod pytania.
+ [śmiech]
+ Tutaj najważniejsze to zaplanować sobie.
+ - Dobry plan. - Dobry plan, tak.
+ - Ale słuchaj, jeżeli umiesz zrobić dobry plan
+ na rekrutację, umiesz się do tego przygotować,
+ to tak samo dobrze będziesz pracował z klientami później.
+ - Oczywiście bez znajomości zadań wcześniej tak,
+ bo są tacy, którzy lubią na skrócie.
+ [śmiech]
+ Bo to ja kiedyś tak mówiłem, tak.
+ Ktoś mówił, ale słabo tej osobie poszło.
+ Ja mówię, poszło ogólnie dobrze,
+ a to, że się łamała w pewnych elementach
+ pokazy było dla mnie ewidentnym przejawem
+ tego, że to było nowe.
+ Że ta osoba nie widziała wcześniej tego zadania,
+ więc miała ten lekki tam poziom stresu.
+ I mówię, to jak najbardziej na plus.
+ - Dokładnie.
+ Stres zawsze będzie,
+ natomiast ja jestem pod wrażeniem tego,
+ co się tutaj dzieje dzisiaj.
+ Totalnie bezstresowe spotkanie.
+ [śmiech]
+ - Nawet suchary na początku leciały przed nagraniem.
+ - Leciały, natomiast musi
+ pojawić się ten element stresu.
+ Jest to pytanie, które wszystkich łamie.
+ - Tak jest.
+ - Podkaz nazywa się tak, a nie inaczej.
+ - Znaczy nazywa się taby versus spacy.
+ Nie nazywa się tak, a nie inaczej, ale...
+ - Tak, a nie inaczej.
+ - Wiecie, ile razy mi się zdarza
+ oglądać swoje prezentacje
+ i zauważyć, że zrobiłem ten szybki przeskocz,
+ jak ludzie się mogą pogubić?
+ - Ale to jest świetne, widzisz? Tak, a nie inaczej.
+ To było jak należy kodzić.
+ [śmiech]
+ Jedyna słuszna droga. Łamięmy, to zależy.
+ Ale byśmy mieli na Instagramie wejście.
+ - Tak, a nie inaczej.
+ - Tak, a nie inaczej.
+ - Trzeba oczywiście odpowiednio wbić, żeby te grupy,
+ które zawsze się kłócą, żeby przyszły, nie?
+ [śmiech]
+ - Spokojnie, to znowu
+ liczę, że nasi słuchacze
+ podrzucą nam grupy, które mogą najlepiej
+ ze sobą walczyć. My zadbamy o to, żeby tutaj się pojawiły takie.
+ - Tak. - Nazwijmy to...
+ Kiedyś my mieliśmy
+ taki pomysł, TSH Octagon.
+ Dalej możemy to
+ zreanimować. - Miało tak być.
+ - No ale nazywamy się taby versus spacie.
+ Jak to jest u Was?
+ Taby czy spacie?
+ - Znaczy, ja osobiście
+ spację,
+ ale tylko jeżeli jakiś automat zamieni mi taby na spację.
+ [śmiech]
+ - Dobre. - Prawidłowa odpowiedź.
+ - Dobre, dobre. - Prawidłowa odpowiedź.
+ A co właśnie, przy automatach jesteśmy. Jak tam pretier w Java?
+ - Nie ma. [śmiech]
+ Ale w Kotlinie jest.
+ [śmiech]
+ - 1.0.
+ Tym oto akcentem kończymy
+ i rozwiązujemy...
+ Właśnie rozwiązaliśmy największą zagwostkę,
+ co jest lepsze, JavaScript czy Java. Dziękuję.
+ [śmiech]
+ Pozamiatane. [śmiech]
+ Nie.
+ My chyba też
+ ostatnio o tym gadaliśmy, że my w sumie
+ jesteśmy na spacjach, ale zazwyczaj klikamy taby.
+ - Klikamy taby, które są zamieniane na spacie.
+ - Dokładnie. - Tylko automatycznie, bo jednak
+ jedno kliknięcie jest łatwiejsze, nie do wstryknięcia w korektory.
+ - Tak, tak. Potem można walczyć o to
+ ile spacji na tab.
+ - Tak, ale to sobie ustawiasz pretierze.
+ - To już są detale, to już są detale. Najważniejsze,
+ że widać, że jesteśmy z tego samego zespołu,
+ z tego klimu, rozumiemy się.
+ - Tak, dokładnie.
+ - To jest jedna z tych rzeczy, którą trzeba wstępnie
+ ustalić, opisać i nie bacać.
+ [śmiech]
+ - To może być ciekawe pytanie na rekrutacji.
+ Taby czy spacie? I teraz ktoś
+ zadaje, że jak ktoś mówi taby,
+ a czy będziesz mógł przejść na spacie? Nie.
+ 5 minut, koniec rozmowy.
+ [śmiech]
+ - Ale ja zadaję takie pytania w tym stylu, nie?
+ Bo często się ludzie dziwią, że ja mówię singleton,
+ antypater, nie? Jak zadaję pytania,
+ ogólnie miałem kiedyś flow z wzorcami.
+ No i jak ktoś mówi singleton,
+ ja mówię, ale to pattern czy antypater?
+ I oczekuję, że ktoś mi zrobi dyskusję.
+ Właśnie tak teraz, nie? OK, mam pewne powody,
+ żeby iść w tę stronę. Ale ogólnie to nie ma znaczenia.
+ [śmiech]
+ - Bo najważniejsze na dobrej
+ rozmowie rekrutacyjnej, to
+ trochę się pokłócić. - Tak jest.
+ - Trzeba pokazać z punktu punktu widzenia.
+ Zgadza się, byli za dużo.
+ - Trzeba to wyważyć. - Dokładnie.
+ Trochę tu, trochę tam, tak jak w tym podcastie.
+ Marku, wielkie
+ dzięki za
+ tą rozmowę. Myślę, że
+ była bardzo wartościowa dla
+ wszystkich naszych słuchaczy. O wiele
+ szerszy kontekst, niż
+ się spodziewaliśmy, żeby tak naprawdę będziemy
+ tu mówić. W szczególności
+ te kwestie miękkie, w szczególności właśnie
+ sposoby, co jest
+ istotne z punktu widzenia rekrutacji.
+ Ja, jak rozpoczynałem tę rozmowę,
+ to trochę miałem
+ wrażenie, trochę tak obstawiałem,
+ że to tylko my z Andrzejem, jesteśmy trochę
+ tacy spaczeni, ale wydaje, widzimy, że
+ jest nas trzech, już trzech mużkieterów.
+ - Jest nas więcej.
+ - Jest nas. - Będą nas miliony.
+ - Wszystko przed nami.
+ To jeszcze raz dzięki wielkie
+ za ten dzisiejszy podcast.
+ Andrzej,
+ do naszych słuchaczy. - Suby, like i
+ komentarze.
+ - I dzwoneczek.
+ - Chcielibyśmy też podziękować za zaproszenie.
+ - Zaczekaj, zaraz będziemy dziękować.
+ Musimy, wiesz, nabić sobie tutaj
+ statystyki. - Statystyki najważniejsze,
+ pamiętaj. Suby,
+ like, komentarze,
+ też oczywiście pytania.
+ Zarówno do nas, jak i
+ do Marka zrobimy forward,
+ jeżeli jakieś pytanie się pojawi.
+ - Bardzo chętnie odpowiem.
+ - Podcast@tsh.io,
+ można też na LinkedInach
+ naszej trójki.
+ - Chyba, że Marek nie chce, to po prostu was
+ ignoruje.
+ - Nie, nie, piszcie, piszcie.
+ - Marek ma fajne suchary,
+ tak że piszcie do niego suchary.
+ - Tak, dokładnie. Zacznijcie od prośba
+ o suchara i zobaczymy,
+ jaki ma zasób, tak naprawdę.
+ Znamy jeden,
+ więc w sumie, wiesz,
+ każdemu może dawać ten sam, oni się nie skapną.
+ Gorzej, jak dwa razy ktoś zapytał.
+ - Był nowy, był nowy? No nie, jeszcze nie był.
+ - Ale jest jeszcze jedno miejsce,
+ spokojnie można wejść również na naszego
+ Discord@tsh.io/programowanko.
+ Całe community
+ dla wszystkich osób, które
+ kodzą, które programują,
+ albo które chcą programować, jak najbardziej
+ można wejść pogadać, tam jestem i ja,
+ i Andrzej, może będzie też Marek.
+ - Zapraszamy. - Zapraszamy,
+ każdego zapraszamy. No i co,
+ tak jeszcze na koniec, dzięki wielkie.
+ - Dzięki wielkie zapraszanie,
+ to była czysta przyjemność.
+ - Na początku
+ było to pytanie, więc teraz
+ na zakończenie, było okej?
+ - No była bomba.
+ - Wow, super. - Tak,
+ to nagranie wykorzystamy do promowania
+ podcastu. - Przychodźcie do nas,
+ jest super.
+ - Dokładnie tak będzie, wszystkim
+ będziemy to posyłać, wiecie, tutaj mamy
+ te, testimoniałów, nie?
+ Rekomendacje.
+ Marek Bętkowski, przychodźcie,
+ przychodźcie do nas, jest super.
+ - Była bomba, ale to nie brzmi dobrze.
+ Ostatnio na prezentacji
+ mówimy, że coś wybuchło i chyba ludzie nie zrozumieli,
+ że to taka abstrakcja trochę.
+ - Cieszę się, że nie jesteśmy
+ teraz w Warszawie, ostatnio jak byłem w Warszawie
+ było ćwiczenie antytoristyczne, mielibyśmy
+ problem.
+ Natomiast nie jesteśmy, jesteśmy w Krakowie,
+ tutaj jest bezpiecznie,
+ najwyraźniej, więc możemy
+ powiedzieć tak, jest fajnie.
+ To co chłopaki, dzięki wielkie
+ i do usłyszenia. - Cześć.
+ - Cześć, dzięki.

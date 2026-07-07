@@ -1,0 +1,365 @@
+ Witam Cię w podcaście "Tabby vs. Spacie".
+ Miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszysz dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef dział Frontend w The Software House.
+ Andrzej, wiele razy dostawaliśmy taką, nazwijmy to odpowiedź, pytanie,
+ w sumie bardziej pytanie, co tak naprawdę na różnych etapach swojej kariery
+ deweloper, programista powinien potrafić?
+ Czyli takie, wiesz, jakiego typu projekty, jaką wiedzę powinienem pozyskiwać
+ wraz ze swoją taką ścieżką kariery?
+ Często to nazywają side projecty, często to jest nazywane w przeróżny sposób.
+ I zastanawiam się, czy możemy dać naszym słuchaczom końcu odpowiedź na to pytanie.
+ Myślę, że możemy. Jesteśmy na to gotowi.
+ Tak, zebraliśmy całe nasze doświadczenie, wszystkie dziesiątki lat programowania
+ tylko po to, żeby teraz móc odpowiedzieć na to piękne pytanie, co muszę wiedzieć.
+ No właśnie, więc teraz tak, co musisz wiedzieć, jeśli chodzi o side projekty.
+ Czym są tak naprawdę te side projekty, to jest pierwsze pytanie.
+ No dla mnie te side projekty to są wszystkie rzeczy, które robisz poza swoim głównym zajęciem.
+ Projekty, które pozwalają Ci się rozwijać i uczyć nowych rzeczy.
+ Bo tu właśnie bym powiedział taką rzecz, która wydaje mi się, że w naszej branży
+ w większości przypadków jest, większość z nas jest świadoma tego.
+ Natomiast prawdopodobnie warto wiedzieć, że nieważne jak fajny będziesz miał projekt,
+ to prawdopodobnie w tym projekcie nie zdobędziesz wszystkich niezbędnych umiejętności,
+ wszystkich niezbędnych skilli.
+ Tak, w pewnym momencie wiesz, w pewnym momencie nauczysz się już wszystkiego,
+ czego mogłeś się nauczyć w tym projekcie.
+ Tak.
+ I po prostu idzie już wykonywanie pewnych działań, które robisz już automatycznie
+ i przestajesz poznawać nowe technologie, nowe rozwiązania i tak dalej.
+ I co więcej, może się okazać, że nawet jak zmienisz projekt,
+ to ciężko ci będzie znaleźć projekt z tymi konkretnymi rzeczami,
+ które warto, żebyś się nauczył.
+ To jest praktycznie, często to jest niewykonalne, często to może się wykluczać,
+ że żeby mieć coś fajnego, to jednocześnie będziesz miał szereg rzeczy,
+ które cię będą wkurzać.
+ No tak wygląda nasza praca na co dzień.
+ Tak, i właśnie po to wymyślono coś takiego, żeby robić sobie jakieś rzeczy
+ dla przyjemności, coś tam na boku sobie próbować poznawać, jakieś aspekty.
+ I teraz wydaje mi się, że ciężko jest powiedzieć dokładne typy,
+ jakie aplikacje, wiesz, jakie systemy zbudować.
+ Ja bardziej bym do tego podchodził tak, wiesz, od strony pewnych obszarów,
+ które warto sobie zagospodarować jakąś tam wiedzą, jakimś doświadczeniem, nie?
+ Bo większość z nas, no, prawdopodobnie, jasne, możemy patrzeć na to takie, wiesz,
+ obszary typu DevOps, front-end, back-end, nie?
+ Natomiast to są też takie dość szerokie, powiedziałbym, obszary i jeżeli będziemy
+ specjalizować w danej działce, no to oczywistym jest, że te projekty powinny
+ trochę na czymś innym się skupiać, nie?
+ No, mów, mów.
+ I dla mnie, wiesz, tak naprawdę zrozumienie, czego dokładnie...
+ Zrobienie sobie swego rodzaju takiej, jakbym to nazwał, trochę mind mapy, nie?
+ Może być ciekawe, że wiesz, że wiem, okej, jestem tu, potrafię te rzeczy,
+ tego nie potrafię, nie? Takie, wiesz, lewa, prawa, nie?
+ I teraz co zrobić, żebyś tego nauczyć?
+ Co zrobić, żeby to po lewej stało, pojawiło się nagle po prawej?
+ Ale dla mnie najważniejsze w tych całych projektach jest to, że to są rzeczy,
+ które powinni ci dawać fan, nie?
+ Bo jak coś daje fan, to łatwiej się tego nauczyć.
+ A najłatwiej się uczyć czegoś przez robienie tego, nie?
+ Okej, poczytamy sobie teorię, możemy poznać jakieś tam ważne informacje,
+ ale jednak zrobienie jakiegoś projektu, napisanie aplikacji,
+ jakiegoś narzędzia, czegokolwiek, co tobie da fan, będzie bardziej rozwijające,
+ niż jak masz coś zrobić, wiesz, za karę albo przymusowo.
+ Generalnie powiedziałbym, że fajne site-projekty to są takie,
+ które jesteś w stanie potem jakoś sobie wykorzystać, nie?
+ Tak, a i przeważnie tak się dzieje, że te site-projekty to są takie rzeczy,
+ które, hmm, może bym sobie zautomatyzował coś w swojej pracy,
+ hmm, może bym, nie wiem, zrobił sobie jakieś narzędzie do czegoś, nie?
+ To jestem pewien, że właśnie, wiesz, dla mnie takimi rzeczami,
+ które fajnie, żeby w którymś momencie się nauczyć,
+ w które fajnie, żeby w którymś momencie pozyskać, to są, wiesz, rzeczy typu, wiesz,
+ jak zaczynasz jako nowo, nowy deweloper w świecie back-endu,
+ no to co, prawdopodobnie postawisz, potrafisz postawić jakiś endpoint,
+ potrafisz postawić jakiś serwerek prosty,
+ natomiast prawdopodobnie jest szereg rzeczy, z którymi raczej nie masz doświadczenia, nie?
+ I dla mnie dużo, część z tych rzeczy to są, nie wiem,
+ tematy związane chociażby z różnymi rodzajami baz danych, nie?
+ Nie tylko Mongo, ale też zrozumienie baz relacyjnych, nie?
+ Ale bardzo często są to też takie tematy związane z infrastrukturą czy,
+ czy tak z tym obszarem DevOps.
+ Jestem ciekaw, ile osób, ile z naszych słuchaczy, którzy na przykład są,
+ dopiero zaczynają swoją przygodę, naprawdę potrafi od zera to, co stworzyło,
+ postawić gdzieś.
+ Nie używając wercela.
+ Nie używając wercela, nie?
+ Ale, wiesz, albo jakiegoś Heroku, po prostu potrafić to postawić od zera, nawet wyklikać.
+ Nie mówię o Infrastructure as Code, mówię o wyklikaniu, nie?
+ I dla mnie na przykład pierwszym punktem, pierwszym takim, nazwijmy to, site projectem,
+ który uważam, że każdy junior powinien być w stanie zrobić,
+ to potrafić zautomatyzować deployment swojej aplikacji, nie?
+ Czyli, wiesz, jakiś Circle, jakieś Bitbucket Pipelines, GitHub Actions
+ i wrzucić to gdzieś, nawet jakimś zwyczajnym webhookiem połączonym do repo,
+ tak żeby to się po prostu automatycznie deployowało.
+ Tak, ale i to jest, wiesz, to jest fajna wiedza, bo często jak pójdziesz do firmy
+ i dołączysz już do istnienia tego projektu, to te wszystkie rzeczy są po prostu skonfigurowane.
+ Tak.
+ Albo zajmują się tym osoby, które naprawdę mają doświadczenie, no bo powiedzmy sobie szczerze,
+ no raczej zrobi to jakiś senior, który ma w tym doświadczenie,
+ żebyśmy mieli pewność, że to będzie działać, nie?
+ Prawdopodobieństwo, że będziesz na nowo setupować właśnie te jakieś pipeline'y jest dość niski.
+ Może się okazać, że praktycznie od samego początku jest to schowane w jakimś starterze,
+ w jakimś boilerplate'ie, a jednak potem po jakimś czasie pojawi się konieczność,
+ że musisz coś tam zmienić.
+ I wtedy czarna magia, bo to dalej nie rzuca.
+ Nie wiesz, dokładnie, nie rozumiesz tego procesu.
+ I teraz wiesz, ja na przykład jestem wielkim fanem, że ok,
+ zrób sobie najprostsze API jakie masz, zrób sobie najprostsze frontend jaki masz, nie?
+ I teraz postaw to, ale tak dobrze, nie?
+ Tak, i żeby działało.
+ Tak, i żeby działało, nie? Weź, nie wiem, app'kę SPA,
+ postaw na jakiejś S3 z CloudFrontem, nie?
+ Zrób do tego deployment o pipeline'y, zacznij od tego, nie? Tyle, nie?
+ I jak to zrobisz, to to jest dobry fundament teraz,
+ żeby próbować rozwijać, poznawać kolejne rzeczy.
+ Dokładnie, i może coś, wiesz, dla mnie w tych side-projektach rzeczy,
+ które robimy sami, które mogą nie działać, albo możemy je robić dłużej,
+ bo po prostu uczymy się też czasami metodą prób i błędów,
+ zawsze mają, wiesz, gdzieś taki trigger, że o kurczę, tu jest jeszcze coś takiego,
+ to może bym sobie poszedł dalej.
+ I ten łańcuch, taki, wiesz, poznawania nowych rzeczy po prostu ciągle się powiększa.
+ Ciekawy, taką historię z życia mojego, powiem ci.
+ Jak przychodziłem do TSH jako programista PHP, to w projekcie miałem Behata.
+ Ja totalnie nie wiedziałem, jak działa Behat,
+ więc moim side-projectem w domu było, OK, poznać, zrozumieć tak dogłębnie,
+ jak działa Behat, żeby móc efektywnie w nim developować.
+ Jak przychodziłem do TSH też, to to były czasy, kiedy w sumie my nie mieliśmy CI/CD.
+ Pamiętam, że to, w ogóle wtedy to były jeszcze czasy wagranta przed kontenerami, nie?
+ I pamiętam, że CI/CD po raz pierwszy, tak efektywnie,
+ to nauczyłem się, jak zrobić takie pełne continuous deployment,
+ taki w pełni zautomatyzowany, mniej więcej 2 lata po tym, jak dołączyłem do firmy.
+ I to też był side-project, nie?
+ Że pamiętam, wtedy jeszcze było takie narzędzie shipable, które specjalnie jest, które chcieliśmy poznać
+ i właściwie postawiłem sobie za cel, że OK, z pomocą shipable zrobię w pełni deployment, wiesz,
+ kontenerizacja aplikacji, zbudowanie obrazu, wypchanie go, wejście na serwer, pobranie go i tak dalej, i tak dalej.
+ I działało.
+ I działało. I z tego byłem mega zadowolony, że udało mi się to samemu wyczaić
+ i po tym, jak to raz zrobiłem, to już powsze czasy, nieważne, gdzie to CI robiliśmy,
+ to wiedziałem, jak to działa, wiedziałem, co trzeba zrobić, wszystkie kroki na pamięć,
+ bo narzędzie się zmienia, ale idea pozostaje ta sama. I to samo jest z wieloma innymi obszarami.
+ Dlatego właśnie mówię, że fajnie jest na dzień dobry zrozumieć, czego się nie wie.
+ Tak. No ta lista to jest bardzo istotny element, taką listę sobie przygotować, rzeczy, których nie wiemy.
+ I na początku ona może być bardzo duża i ciągle rosnąć.
+ Teraz drugi taki ważny punkt tutaj jest, będzie taki, że jak mamy już listę
+ i mamy coś, co wiemy, co chcemy zrobić, to potrzebujemy mieć kogoś, kto nam zweryfikuje,
+ czy to zrobiliśmy ok. To może być ktoś totalnie z zewnątrz, to może być, nie wiem,
+ możecie wejść na naszego Discorda i tam po prostu poprosić, żeby ktoś wam wspomógł, ocenił.
+ Myślę, że znajdziemy tam bez problemu osoby, które to zrobią.
+ Właśnie kogoś u was w pracy, jak znacie jakąś osobę, którą patrzycie na nią,
+ jak jakiś supermistrz, nie, Yoda, to warto po prostu ją wciągnąć,
+ żeby nie zrobiła wam jakiś code review, coś podrzuciła, powiedziała, czy to jest dobry kierunek.
+ Bo teraz chodzi też o to, żeby uczyć się na błędach, to trzeba wiedzieć, że coś w ogóle jest błędem.
+ Jeżeli coś pierwszy raz robicie, to jedyne źródła informacji, to jesteście wy sami.
+ Co raczej jest dość nieobiektywne.
+ Stack Overflow i Chat GPT.
+ Dokładnie. Z tych trzech myślę, że Chat GPT też wcale nie jest najlepszą opcją, prawdopodobnie,
+ ale Stack Overflow już myślę, że jest ok.
+ Natomiast nie wiem, jak szybko teraz jest z odpowiedziami na Stack Overflow.
+ To jest ten odwieczny problem.
+ Suma summarum chodzi teraz o to, żeby po prostu też dostać pewien feedback.
+ I z tym feedbackiem wracacie tak naprawdę do swojego projektu.
+ Na tej podstawie wiecie, ok, idziemy w dobrym kierunku.
+ To tak naprawdę są takie trzy najprostsze reguły, które nam są potrzebne,
+ żeby Site Project, jakaś rzecz, której chcemy się nauczyć, była efektywna.
+ No dobra, a teraz jeszcze tak bym poruszył taki wątek dla osób już bardziej doświadczonych.
+ Bo tu się skupiliśmy tak naprawdę na początkowej drodze itd.
+ Chociaż może nie tylko, bo te nowe rzeczy powinny przynajmniej się pojawiać cały czas.
+ Ta lista tak naprawdę po lewej stronie nie powinna znikać nigdy.
+ Bo jak już tam nic nie będzie, to już nie mamy czego się uczyć tak naprawdę.
+ A jednak ten nasz świat w IT ciągle się pojawia coś nowego,
+ więc fajnie sobie tam dodawać nowe rzeczy.
+ Ale ja bym jeszcze rozważył takie coś, jak np. dołączenie do jakichś open source'ów,
+ do projektów, wiesz, gdzie masz już właśnie te community,
+ masz tych ludzi, z którymi możesz podyskutować na jakieś tematy, nie?
+ Więc open source'y są ciekawym punktem i tu się zgodzę.
+ Natomiast wydaje mi się, że to jest bardziej fajne ze względu na doświadczenie,
+ żeby zobaczyć jak się pracuje po prostu przy takim czymś.
+ Bo pamiętajcie, że projekty open source'owe w większości przypadków,
+ to co widzimy na zewnątrz, to jest tak naprawdę tylko nazwijmy ta fasada główna, nie?
+ To są jakieś klienty, jakiś framework i coś w tym stylu.
+ Nie do końca jest powiedziane, że to będą rzeczy,
+ które potem będą dla was wartościowe bezpośrednio w projekcie.
+ Bo jak często budujecie framework w projekcie,
+ jak często budujecie kolejną bibliotekę, coś w tym stylu, nie?
+ Okazuje się, że to może nie być aż tak wartościowe.
+ Natomiast współpraca z takim community i zrozumienie po prostu jak to funkcjonuje,
+ to może być fajne doświadczenie z innego powodu.
+ Gdybyście w przyszłości chcieli wydać własną bibliotekę,
+ to zrozumienie po prostu na jakiej zasadzie takie community funkcjonuje,
+ jak je może nawet zbudować, nie?
+ To jest fajne doświadczenie. Ja kilka takich projektów w ramach TSH,
+ internalowych, open source'owych miałem okazję robić
+ i jest to ciekawe doświadczenie. W szczególności, jak się pojawiają, wiecie,
+ pierwsze issues, komentarze, pull requests, osób, które nie są od was z firmy.
+ To jest miłe przeżycie.
+ To już jest fajnie, nie? To już wiesz, że coś, co zrobiłeś, to hej, ktoś z tego korzysta.
+ Jest tak, jest tak. Ale ewentualnie, jak po raz pierwszy dostaniecie wrzuceni
+ do listy ciekawych projektów na JavaScript Weekly bądź Node Weekly, to jest tak, ok?
+ Zrobiłem coś, ok, działa.
+ Zrobiłem coś, działa. Teraz wszyscy będą to używać, będzie przerąbane.
+ To się teraz zaczną i szusy.
+ Natomiast dla osób bardziej zaawansowanych, ale też w sumie dla początkujących
+ i też dla tych średnich, bym powiedział, jest inna taka dość istotna rzecz,
+ skąd w ogóle czerpać pomysły na to, czym warto się zainteresować,
+ czego warto się nauczyć. Bo to widzę, że często, domyślam się, że to pytanie do nas
+ trafiło nie dlatego, że ktoś nie wie, jak zacząć, tylko prawdopodobnie,
+ że też ciężko określić, jakie tak naprawdę rzeczy warto, w jakich warto się nauczyć.
+ Teraz, ja wam może powiem, jakie jest moje główne źródło.
+ Ja tak naprawdę mam dwa. Jedno to jest medium. Jeżeli ktoś ma, tak teraz będzie pseudo reklama,
+ jeżeli ktoś ma wersję premium, to da się to bardzo łatwajnie spersonalizować.
+ I dosłownie się dostaje artykuły, które są dostosowane do naszych preferencji.
+ I w tych artykułach są ciekawe rzeczy. Częściej bądź rzadziej,
+ ja najczęściej dostaję teraz jakieś rzeczy związane z chmurą, z architekturą,
+ z AI, z data driven, coś w tym stylu. Kiedyś dostawałem inne.
+ Wszystko zależy od tego, co aktualnie klikam i czytam.
+ I to jest fajne, że to się dzieje na bieżąco. Natomiast mam drugie źródło informacji.
+ I ono jest dość, powiedziałbym, interesujące. To są oferty pracy.
+ Najfajniej zobaczyć, co się używa, patrząc na oferty innych firm.
+ Bo technicznie właśnie w tych ofertach będziecie mieli taką weryfikację,
+ OK, rynek potrzebuje tego i tego. Ostatnio z ciekawych rzeczy, które znalazłem,
+ to jest na przykład Hex. Hex to jest narzędzie do budowania dashboardów,
+ wizualizacji w systemach opartych o dane. I nie poznałbym go,
+ gdybym przypadkiem nie trafił, tak z ciekawości przeglądał oferty data inżyniera gdzieś.
+ I o takich, czy to bibliotekach, frameworkach, bazar danych, typach narzędzi,
+ na pewno bym nie wiedział, gdybym tego nie robił. Więc ja jednak polecam wam
+ chociażby przeglądać sobie, żeby zobaczyć... Nie interesuje mnie treść.
+ Interesuje mnie ten, wiecie, ten na samym końcu...
+ Wymagania, co trzeba umieć.
+ Tak, co trzeba umieć. I przeglądam po prostu od lewej do prawej, OK, z góry do dołu,
+ to, to, to, to, to, to i sobie te narzędzia, których kompletnie nie znam, to sobie zapisuję.
+ No i warto zobaczyć, na czym pracuje świat tak naprawdę, tak?
+ Tak.
+ Bo nie musimy się skupiać tylko na ofertach, wiecie, w Polsce, możemy patrzeć na oferty
+ na całym świecie.
+ Dokładnie.
+ I wtedy widać, jakie narzędzia są używane.
+ I na tej podstawie na przykład wiem, że, wiesz, kolejnymi moimi, takimi głównymi
+ miejscami, gdzie będę chciał się pobawić, to jest Dash, to jest Hex, to są temat
+ związany z tak zwanym Zero ETL, że wszystkie te, że to są kierunki, w którymi będę chciał
+ coś sobie zrobić, nie? Jakiś wewnętrzną swoją prywatną rzecz, a potem próbować to wdrożyć
+ bezpośrednio do firmy.
+ No, jeżeli będzie fajne.
+ Jeżeli będzie fajne, bo jeżeli nie, to to odrzucę, nie? To bardzo szybko jestem właśnie teraz,
+ o, kolejny punkt. Trzeba nauczyć się decydować, czy coś jest spoko, czy nie, wyrabiać sobie opinie.
+ Tak, no bo po co robić coś co raz, nie? Da nam jakieś, nie wiem, boosta, jeśli chodzi o pracę
+ na co dzień, coś, czego w ogóle nie wykorzystamy, coś, co nie będzie sprawiało nam przyjemności,
+ to ta technologia po prostu nie jest dla nas, nie?
+ I teraz, wiesz, załóżmy, że nie jesteś już juniorem front-endu, tylko przeszedłeś na jakiś
+ poziom wyżej. Co byś komuś takiemu powiedział, że okej, umiesz już deployować tą aplikację,
+ umiesz zrobić jakiś prost landing page, co powinno być kolejną rzeczą, którą ta osoba się nauczy?
+ Wiesz co, na dzień dzisiejszy na pewno sprawdzenie performansu, na pewno testy, na pewno server site rendering, nie?
+ Ta lista może być zależna od tego, co robisz na co dzień tak naprawdę, ale też bym chyba wychodził
+ z założeń takich, patrzyłbym, okej, nie jestem już juniorem, dobra, czyli patrzyłbym po prostu na to,
+ co się dzieje na rynku. I tak jak powiedziałem, ten performance i ten Next.js to są rzeczy na pewno,
+ które się teraz dzieją. To nie musi być stricte Next.js, nie?
+ Właśnie bardziej chodzi o ID, server site rendering, bo możesz tak naprawdę używać Sveldkita tego samego,
+ możesz używać Angulara, możesz używać Nuxta, tak?
+ Chodzi o to, o...
+ Chodzi o to, że jeżeli większość twoich API, które budujesz teraz, to są SPA-ki, to naturalnie powinieneś zacząć używać SSR.
+ Jeżeli nie miałeś nigdy do czynienia z static site generation, to powinieneś zacząć to robić, nie?
+ Chodzi o to, żeby sobie robić taki suplement, takie uzupełnianie.
+ I wtedy wiesz, i tak naprawdę to będzie nosiło ze sobą kolejne rzeczy. Jak sobie weźmiesz taki właśnie
+ server site rendering, to tam zaraz się pojawi zupełnie inny deployment niż robiłeś do tej pory, nie?
+ Czy ten server site generation, jeżeli jeszcze używasz właśnie czegoś hybrydowego,
+ tak jak Next.js, czyli masz i to, i to, to część aplikacji deployujesz tutaj, część tutaj.
+ Dokładnie, nie? I potem właśnie wchodzą znowu sposoby deploymentu tych aplikacji, nie?
+ Że do tej pory, jak robiłeś SPA-kę, to deployowałeś sobie wszystko jako static na S3-kę.
+ Tak.
+ A teraz nagrywasz Nexta i nie możesz. Musi się nauczyć w pewnym stopniu konteneryzacji, nie?
+ Musi się nauczyć, jak działają albo jakiś Amplify na AWS-ie na przykład, albo jakiś Fargate, ECS-y.
+ Tak, żeby po prostu potrafić tą aplikację zbudować. I to jest wyższy poziom, żeby nie było.
+ Tak. I wiesz, i każda ta technologia, z której będziesz się uczył, będzie niosła ze sobą wymagania takie poboczne, nie?
+ Bo to nie jest tak, że wszystko robimy tak samo. Nie, nie, nie. To tak nie działa, nie?
+ Właśnie ten deployment to jest bardzo fajna rzecz, ale testy też będą trochę inaczej działać, nie?
+ Więc wiesz, poznawanie nowej technologii to nie jest dzień, to nie jest dwa, nie?
+ Jasne. Wiesz, powiedziałeś testy, nie? Według wszystkich danych tam większość ludzi pisze unity, pisze testy integracyjne.
+ Mało kto pisze end-to-end. Tak. Chociaż już się to trochę zmieni.
+ Tak, ale właśnie prawdopodobnie to też jest rzecz, że jeżeli masz jakiś swój stary projekt, stronkę statika, reactową,
+ dopisz do niej testy, czy to w Cypressie, czy w Playwrightie, czy w Selenium, w czymkolwiek.
+ Naucz się idei testowania, potknij się na tym, bo prawdopodobnie szybko odkryje, że im więcej dodajesz rzeczy, tym bardziej te testy się wysypują.
+ Więc jak pisać testy end-to-end, które są na tyle bezpieczne, albo ile procent powinno, ile app'ki powinno być otestowane tym end-to-end,
+ żeby nie musieć za każdym razem orać znowu tych wszystkich testów, nie?
+ Naucz się, jak fajnie wdrażać tę aplikację, tzw. zero downtime deployment blue-green, nie?
+ Czyli wiesz, jak zrobić, żeby app'ka, jeżeli się coś wywali, to żeby wróciła do poprzedniej wersji.
+ To są już bardzo zaawansowane koncepty, to nie jest coś, co nie wiem...
+ Uczysz się od razu, nie?
+ Tak, to nie jest coś, czego typowy junior czy regular nauczy się w pierwszego dnia.
+ Podejrzewam, że większość seniorów nie wie, jak to działa i prawdopodobnie dlatego powinni się tego nauczyć, nie?
+ Tak, ale właśnie to cały czas pokazuje, że ten rozwój jest non stop, nie?
+ Ciągle będzie coś nowego.
+ W którymś momencie, na przykład z punktu widzenia back-endowca, nie? Skoro umiesz robić API oparte o, nie wiem, nest.js albo expressa,
+ to teraz powinnaś się nauczyć jakiejś wersji funkcji Cloud Functions, Azure Functions, Lambdy. Czemu?
+ Bo chodzi o to, żeby zwachlarz możliwości mieć szerszy, żeby rozumieć, że od teraz, OK, jak pojawia się jakiś problem do rozwiązania,
+ nie muszę wszystko robić tym zwyczajnym API restowym, tylko może jednak zróbmy to na lambdach, bo będzie bardziej opłacalne kosztowo itd.
+ Ale musisz to wiedzieć wcześniej. Musiałeś mieć tą wiedzę, nie?
+ Dokładnie, nie? I analogicznie wiesz, w którymś momencie jasne, wszyscy na prawo i lewo teraz mówimy DDDDD.
+ Naucz się tego DDD, naucz się jak to robić, weź sobie jakąś domenę swoją, jakiś bardziej rozbudowany przypadek, zobacz jak to działa
+ i potem jestem pewien, że będziesz w stanie wciągnąć pewne aspekty DDD do dowolnego projektu.
+ Naucz się bardziej zaawansowanych architektur, nie? Nie rób tylko MVC, tylko na przykład zrób projekt, który będzie oparty o architekturę warstwową,
+ gdzie te warstwy naprawdę będą móc się odseparowane. Zrób w którymś momencie projekt oparty o CQRS-a,
+ tylko zanim zaczniesz go robić, to zobacz sobie, weź poznaj czym naprawdę jest CQRS,
+ że ile jest etapów albo typów CQRS-a, bo to nie jest tak, że od razu musisz wchodzić w dwie różne odseparowane kompletnie dziwne bazy danych,
+ tylko są pewne wersje pośrednie, które dalej będą CQRS-em, ale będą łatwiej wdrażalne w dowolny typ aplikacji.
+ Dopiero wtedy, jak masz pełen pogląd, to możesz powiedzieć, okej, w zależności od typu apki, czy, nie wiem, startujemy teraz taki projekt,
+ to architektura będzie taka, jak będzie ewoluować, to będziemy szli w tym kierunku powoli, a nie, że od razu wrzucamy wszystkie armaty,
+ a tak naprawdę my tam chcemy tylko, nie wiem, jabłuszko zestrzelić.
+ No, dokładnie, dokładnie. Także ta wiedza jest bardzo potrzebna w codziennej pracy później, więc te site projekty, jak widać, są mega warteściowe,
+ tylko dobierajmy je też z głową.
+ Tak, tu trzeba dobierać z głową, dlatego ja właśnie lubię taką progresję, nie, dlatego mówiłem, że zaczynasz od, wiesz, jakiejś mini statika,
+ który, wiesz, wystawia tam parę rzeczy, robisz do niego testy automatyczne, ewoluujesz go w kontekście, w kierunku SSR-a,
+ dodajesz konteneryzację, masz już to fajnie zdeployowane, okej, super, ekstra, idziesz coraz dalej, tą infrę zamieniasz w końcu w Infrastructure as Code,
+ używasz jakiejś Pulumi, CloudFormation, Terraforma, coś w tym stylu, żeby to zautomatyzować, żeby kolejne środowiska deployować w poprawny sposób.
+ Przy okazji uczysz się też, jak wygląda proces, nie, że nie robisz wszystko na jednym środowisku na produkcji, tylko masz, wiesz,
+ jakieś środowisko deweloperskie, staging, czasami uład, production, nie, i co oznacza każdy z tych skrótów, jakie to są środowiska,
+ po co one są, nie, tu mówimy, wiesz, ja mówię o front-endzie, ale potem backend dokładnie to samo robi, nie, robisz coś normalnie,
+ wchodzisz w sensie skonteneryzowane, potem wrobisz to w serverlessie, progresja uczenia się, nie, a jak to poznasz tą swoją główną ścieżkę,
+ to potem wchodzisz w data inżynierki. - Tak, ale właśnie wiesz, co chodzi, to jest, dobra, bo tu się skupiliśmy właśnie też tak, okej,
+ tu się uczymy tych rzeczy ciągle ze swojej, że tak powiem, bajki, ale przecież nikt ci nie broni jako side project uczyć się,
+ nie wiem, backendowych rzeczy, uczyć się jakiegoś właśnie Pythona, zupełnie czegokolwiek innego, to i też ci, wiesz, otworzy umysł
+ i spojrzenie na inne technologie. - Prawda jest taka, żeby dobrze poznać problemy drugiej strony, no to trzeba trochę w tej drugiej stronie robić, nie,
+ żeby inaczej na front-end i problemy front-endu patrzy backendowiec, który coś tam robił na front-endzie i analogicznie inaczej front-end
+ patrzy na rzeczy backendowe, kiedy coś tam robił, bo wie, co się kryje pod spodem, wie, że czasami ta zmiana jednego pola to nie jest...
+ - To nie jest jeden if. - Tak, to nie jest jeden if, że to jest coś bardziej skomplikowanego i że teraz, okej, to też pozwala nam dać taki dodatkowy
+ kontekst do potencjalnych estimacji, nie, że sami możemy z tej drugiej warstwy wejść i powiedzieć, wiecie co, wydaje mi się, że to będzie więcej,
+ bo to, to, to i to, czy braliście to pod uwagę? - Tak, bo my tego nie przerobimy po swojej stronie, wiecie, będziecie musieli to zrobić u siebie, nie?
+ - To jest taki kompletnie inny kontekst i ja cały czas będę mówić, nie, że side-projekty powinny uzupełniać to, co robimy, nie, powinny uzupełniać
+ nasze braki. Te braki, jasne, do pewnego stopnia, moim zdaniem mniej więcej tak do poziomu dewelopera, takiego mocnego deva, raczej są związane
+ z twoją główną ścieżką, ale od któregoś momentu to tak naprawdę lepiej uzupełniać sobie kompetencje obok, nie, z innych rzeczy, które uważamy
+ zawartościowe, czyli na przykład, wiesz, front-end, data engineering, akurat DevOps, ja nie rozumiem DevOps jako, wiesz, obszaru, ja rozumiem DevOps
+ jako jednak kulturę i jest to dla mnie po prostu część mojej głównej ścieżki, niezależnie od tego, czy to jest front-end, czy to jest backend,
+ czy to jest data engineering, uważam, że każdy powinien być w stanie zdeployować swoje rzeczy, nie, i to jest...
+ Tak, to jest must have.
+ I to jest główna ścieżka i nie nazywajmy tego, że muszę się nauczyć, muszę zdobyć kompetencje DevOpsowe, nie, muszę się po prostu nauczyć...
+ Deploymentu.
+ Deploymentu, nie, i kompetencje DevOpsowe to jest coś innego, gdyby ktoś, nie wiem, przyszedł do mnie, że ma poznać, nie wiem, tam Kubernetesa,
+ aspekty security, jakieś bardzo zaawansowane tematy związane z monitoringiem i tak dalej, z jakimiś narzędziami, okej, spoko, to jest DevOps.
+ Ale poza tym to nie. Dlatego wydaje mi się, że kwintesencją tego odcinka jest tak naprawdę, wiesz, zrobienie tej listy rzeczy,
+ których się jeszcze nie wie i które trzeba tak naprawdę poznać, a następnie, wiesz, bierzesz tą listę i dobierasz sobie, okej,
+ tym projektem mogę zrobić to, to, to, to, mogę się tego nauczyć, a tym tego, tego i tego i zrobienie sobie takiej, trochę powiedziałbym,
+ z priorytetyzowanej listy kolejności co, kiedy i jak się nauczę.
+ Tak, ja bym tu dodał jeszcze, że warto właśnie wychodzić od technologii czy tam, nie wiem, powiedzmy, chce się nauczyć server site renderingu
+ i teraz co im będzie potrzebne do tego, żeby się nauczyć tego tematu, nie wiem, będzie to Next, będzie, o dobra, mam Next, co dalej?
+ Okej, nie wiem, jak zrobić deployment Next, a jak zrobić coś tam, napisać testy, więc ta lista będzie rosła,
+ ale ona też będzie rosła naturalnie w momencie, kiedy będziemy zaczynali uczyć danego zagadnienia.
+ No, dokładnie tak jest, dlatego ja mogę tylko zachęcić wszystkich naszych słuchaczy, że jeżeli macie problem z taką listą albo,
+ nie wiem, nie wiecie gdzie zacząć, ktoś miał do nas uderzcie na, na Discordzie, ewentualnie przygotujcie swoje listy
+ i możecie nam podesłać do weryfikacji, my na bazie naszych doświadczeń jesteśmy w stanie prawdopodobnie Was ukierunkować.
+ Na pewno Wam trochę pomożemy, postaramy się nie przeszkodzić.
+ No, na pewno nie będziemy przeszkadzać.
+ Co, co, myślę, że na tym możemy skończyć ten odcinek, standardowo, no, jeżeli ktoś chciałby się z nami skontaktować,
+ podcast@tsh.io/uszanowanko, programowanko, nie uszanowanko, a tsh.io/programowanko, dokładnie.
+ Standardowo też w komentarzach zostawiajcie pomysły na kolejne odcinki.
+ Ostatnio widziałem, że na kanale podcastowym na Discordzie zrobiło się dość aktywnie.
+ Kilka ostatnich tematów jest dość mocno dyskutowanych, nie dyskutacyjnych, dyskutowanych.
+ No, dużo osób o nich opowiada, co bardzo nas cieszy.
+ Natomiast, tak jak wiemy, zbieramy dane, więc wszelkiego rodzaju kliknięcia i łapki w górę,
+ subskrypcje jak najbardziej nam.
+ Tak, zapraszamy, dajcie nam wszystko, co macie, w sensie wszystkie łapki, wszystkie komentarze,
+ pomysły też wrzucajcie w komentarzach, nam to bardzo pomaga gdzieś tam w tworzeniu nowego contentu.
+ No i co, do zobaczenia, do usłyszenia następnym razem.
+ Do usłyszenia.
+ Cześć.
+ Cześć.

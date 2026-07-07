@@ -1,0 +1,344 @@
+ Cześć, słuchasz podcastu taby versus spacje od The Software House.
+ Miejsca, gdzie rozmawiamy o tym, co dzieje się w świecie developmentu i IT.
+ Usiądź wygodnie, zapnij pasy i bądź na bieżąco z tym, co napędza dzisiejszą technologię.
+ Subskrybuj nasz podcast, żeby być na bieżąco z nowymi odcinkami.
+ Witam wszystkich w kolejnym odcinku taby versus spacje. Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie budujemy fajne aplikacje webowe, a po godzinach dzielimy się całą wiedzą.
+ Dzisiaj podzielimy się wiedzą z ciekawego zakresu, bo optymalizacji.
+ Tak jest, optymalizacji, performansu i innych ciekawych rzeczy, które robimy w aplikacjach, żeby biznes był szczęśliwy.
+ Tak, żeby biznes był szczęśliwy, ale też żeby użytkownicy mogli je używać w normalny sposób.
+ Tak, no.
+ A nie przejmować się za każdym razem, kiedy otwierasz stronę i ładuje się 20 minut, nie?
+ No, już dawno nie byłem na takiej stronie, chociaż.
+ Ja nie byłem i nie chciałbym być. Natomiast, wiesz, właśnie padło tutaj to stwierdzenie, strona internetowa.
+ To jest w ogóle ciekawy temat, co tak szeroko pojęta optymalizacja, bo jeszcze jakiś czas temu to gdybyś mi rzucił stwierdzenie
+ "optymalizacja", to bym zaczął z tobą rozmawiać o back-endzie, serwerach, architekturze back-endu, nie?
+ Jak to wszystko sprawić, żeby to było szybsze? No, historia trochę jest inna, nie?
+ No tak, trochę to pokazuje, że ta optymalizacja, cały ten performans został przeniesiony w zupełnie inne miejsce,
+ ale to też trochę przez to, że duża część aplikacji też została przeniesiona w inne miejsce, tak naprawdę.
+ Cała, wszystkie te SPA, nie SPA, działają w przeglądarkach użytkownika, więc trzeba było coś wymyślić, żeby to działało szybko, tak?
+ No, jest tak, ja ty wiesz, kiedyś, no to co, stronka to tylko wyświetlała jakieś tam proste rzeczy, zazwyczaj statyczne.
+ Obecnie dochodzą jakieś animacje, dochodzą rzeczy interaktywne, no jest to o wiele mocniej przesunięte na tą część front-endową,
+ niż kiedykolwiek było. Tak, do tego jeszcze wiesz, no jednak dane to są rzeczy, które przychodzimy do Internetu,
+ więc te dane też trzeba raz, że gdzieś tam zawsze skumulować, potem powyświetlać użytkownikowi w jakiś przejrzysty sposób.
+ No więc czasami te strony mogą ważyć dość dużo.
+ Polecam otworzyć sobie zakładkę Networks i odpalić po prostu jakąś stronę w trybie deweloperskim i zobaczyć, jak to wygląda.
+ No, tam kilka megabajtów to wcale nie musi być takie zaskakujące, nie?
+ Ale mamy coraz szybszy Internet, więc wiesz. Tak, dokładnie, też to zauważyłem, że rozmiar stron rośnie tak równolegle do szybkości Internetu.
+ Więc może jak będziemy robić wolne strony, to Internet będzie coraz szybszy.
+ Tak, dokładnie, myślę, że tak myślą i ci providerzy Internetu, tak?
+ Ej, nie działa mi ta strona, zróbcie szybszy Internet.
+ Nowa oferta 2TB. No, ale dobra, bo właśnie powiedziałaś fajną rzecz też o tych animacjach, o tych rzeczach.
+ No, tutaj też jest pełne pole do optymalizacji, jak kiedyś rzucaliśmy, nie wiem, jQuery i masę jakichś innych rzeczy i to się po prostu ładowało i ściągało.
+ JQuery zawsze żywe, to jest piękne narzędzie. To teraz musimy patrzeć nawet na takie rzeczy, w jaki sposób renderujemy na przykład CSS-y,
+ w sensie czy używamy CSS in JS, czy jakiś CSS modules itd., nie?
+ Okazuje się, że wiesz, że są takie mało znaczące rzeczy, przynajmniej na pierwszy rzut oka, jak sobie na nie tak, no, wybór, nie wiem,
+ chociażby frameworka, wybór biblioteki, nie? Bo framework to już, dobra, to już jest coś dużego, nie? Ale wybór głupiej biblioteki,
+ czy coś robisz z pomocą takiego narzędzia, czy takiego, czy w ogóle, że używasz jakąś bibliotekę, okazuje się, że będzie miało
+ znaczący wpływ na wydajność całej aplikacji i to nawet możecie sobie nie zdawać sprawy, jak duży jest to wpływ, nie?
+ Tak, kiedyś patrzyliśmy tylko, żeby ta biblioteka spełniała nasze wymagania techniczne, żebyśmy dzięki niej mogli wykonać jakieś tam rzeczy
+ w łatwiejszy sposób, żebyśmy nie musieli pisać czegoś dookoła itd., nie? A teraz musimy patrzeć, że jeszcze musimy mieć dobry performance, nie?
+ No i właśnie, nie? Wiesz, musimy patrzeć, nie? Po co właściwie to robimy, nie? Bo z jednej strony to tutaj, wiesz, ja i Ty powiedzieliśmy,
+ że zadowolenie użytkownika, zadowolenie biznesu, ale co tak naprawdę tutaj jest najbardziej kluczowe?
+ Znaczy to jest też to, co ja trochę powiedziałem na początku, że tak naprawdę, żeby ten biznes był zadowolony, nie?
+ Bo to się wszystko potem przekłada na to, jak my będziemy pozycjonowani w wyszukiwarkach internetowych, nie?
+ To jest jedna z rzeczy, czyli te tak zwane SEO, do którego mamy masę, masę gdzieś tam metryk, pod które robimy. Druga rzecz,
+ jeśli chodzi o biznes, to właśnie łatwość i szybkość dokonywania jakichś tam transakcji, zakupów itd., korzystania z tej aplikacji,
+ żeby nam Ci ludzie nie uciekali z tego, nie? Widzicie, taki prosty przykład. Jak używacie aplikacji mobilnych, nie?
+ To, nie wiem, na przykład, nie wiem, robię jakąś aplikację, chcę coś kupić i widzę, że przez jakiś czas to tam kręci się
+ mega długo, to prawdopodobnie wyjdę z tej strony i to oleję, nie? Jeżeli mam tyle czekać, to znajdę inną stronę.
+ Jest wystarczająco dobra konkurencja, żebym mógł po prostu wykorzystać coś innego, szybszego, co będzie działać, nie?
+ Bo to jest, jedna rzecz to jest komfort zakupów, a druga rzecz to ludzie tracą trochę zaufanie do danej marki, w sensie marki,
+ może nie marki, tylko do danego sklepu, do danej aplikacji itd., jeżeli to działa wolno, to znaczy, że coś tam może być nie tak.
+ Czy jak ja będę dokonywał płatności, czy tam się coś nie wysypie, czy znowu się nie będzie kręcić to kółko przez 15 minut
+ i mi nie pobierze pieniędzy, a potem będę wisiał na infolinii przez 3 dni, żeby się dowiedzieć, gdzie ten przelow jest, nie?
+ To jest wiesz, to budowanie zaufania, to się może wydawać takie dziwne, ale jeśli coś działa niesprawnie, to to zaufanie momentalnie leci.
+ Wiesz, właśnie kiedyś były takie ciekawe informacje o tym, że sprawienie, zredukowanie czasu renderowania tam o 100 milisekund
+ w niektórych biznesach, w szczególności e-commerce'ach czy biznesach bardzo mocno bazujących na aktywności internetowej użytkowników
+ potrafi dać ogromny wzrost przychodów, tylko dlatego, że użytkownicy widzą, że coś działa szybciej.
+ Wiesz, nawet takie techniki jak optimistic rendering, że w sumie to nie wiemy, czy to przeszło, ale pokazujemy, że to jednak przeszło
+ i w najgorszym wypadku potem to okazuje się, że jednak nie przeszło, ale generalnie takie pozytywne informacje po to, żeby przyspieszyć proces,
+ bo to sprzedaje, nie?
+ Tak, ale w optimistic rendering czasami się zdarza na stacjach Orlenu, bo teraz tam możesz płacić z aplikacji.
+ Właśnie słuchałem ostatnio, jak gość zapłacił apką z Orlenu, dostał powiadomienie, że płatność przeszła, no i pojechał.
+ Zapłacił, zapaliwał, wiesz, podchodzisz, skanujesz sobie QR-kod, płacisz i jedziesz, nie musisz wchodzić do stacji.
+ No i miesiąc po tym zdarzeniu zapłukał do niego dzielnicowy, że jednak pan nie zapłacił, nie?
+ Jak nie zapłaciłem? Ja tutaj i ten. No faktycznie faktura mi nie przyszła na maila, nie?
+ No ale zadzwonił na tę stację, zapłacił im zaraz blikiem czy czymś i nie było problemu, ale właśnie to jest taki optimistic rendering.
+ Uważam, że tam był bug po prostu, to nie był optimistic rendering, ale tak, wiem o czym mówisz.
+ To jest najlepszy edge case, optimistic rendering ever, nie?
+ Natomiast generalnie po prostu widać, że dużo technik idzie właśnie w tym kierunku, żeby sprawić, że użytkownik ma taki komfort
+ wykorzystywania aplikacji, działania z nią, tak że ma wrażenie, że wszystko idzie nawet płynniej niż tak naprawdę pod spodem idzie, nie?
+ Tak, no bo to jest to, co mówiliśmy, walczymy o konwersje, o zaangażowanie użytkownika i OSEO.
+ To są takie trzy rzeczy, nie? Ale żeby to sprawdzać, to też potrzebujemy metryk.
+ No i te metryki zawierają się w tak zwanym Core Web Vitals, tych metryk tam trochę jest, od, nie wiem, jakiś LCP, FID, CLS i tak dalej.
+ Tak jak mówię, tych metryk trochę jest, ale one wszystkie skupiają się na tym, żeby mierzyć wydajność strony,
+ mierzyć jak szybko ta strona się ładuje, jak szybko się gdzieś tam pierwszy byte załadował, jak szybko użytkownik zobaczył cokolwiek na ekranie,
+ bo też bardzo złą praktyką jest to, że po prostu widzisz biały ekran wchodząc na stronę, bo gdzieś tam się z tyłu coś ładuje.
+ Ja tam lubię takie stronki wchodzę, biały ekran. Najlepiej to jest, jeżeli jeszcze jest loader, który też jest biały.
+ Tak, tak.
+ Więc jak se zaznaczyś, to widzisz, ale jak nie, to...
+ No, to muszę dark mode wtedy jakoś wymusić. No, ale właśnie te Core Web Vitals, no to jest taka esencja tak naprawdę tych wszystkich metryk.
+ Najprostsza opcja, żeby sobie to przetestować w swojej aplikacji, no to oczywiście są DevTools'y w Chrome'ie, aczkolwiek tych narzędzi jest też dużo więcej,
+ jakieś tam GT Metrics i tak dalej. Często właśnie jest to mylone, że te Core Web Vitals to jest Google Chrome. Nie, że to są te DevTools'y.
+ Nie, nie. To jest zbiór tych wszystkich metryk, które możemy mierzyć w różnych sposób w różnych aplikacjach, no ale ta podstawowa daje nam bardzo, bardzo duże możliwości.
+ No, ale też wydaje mi się, że, wiesz, takim najpopularniejszym tool'em, nawet nam to wyszło ostatnio w jednej ankiecie, to jest jednak Lighthouse.
+ Tak, no oczywiście to jest... Stary, nie musisz nic instalować, po prostu odpalasz Chroma i robisz klik, nie?
+ Dokładnie.
+ I masz wszystko jak na tacy.
+ I nagle magicie, wszystkie te, wszystkie Core Web Vitals są widoczne, pokazane, gdzie tak naprawdę powinieneś być, żeby to było optymalne,
+ a jeszcze na końcu dostaniesz propozycję, co powinieneś mniej więcej poprawić, przynajmniej takie najbardziej oczywiste rzeczy, bo jest dużo nieoczywistych.
+ Ja na przykład te wspomniane wcześniej wykorzystanie, inne podejście do CSS'ów nagle może powodować, że wasza stronka renderuje się o wiele szybciej.
+ Tylko dlatego, że, nie wiem, porzuciliście styled component na rzecz CSS modules albo w ogóle olaliście jakiekolwiek biblioteki i zaczęliście po prostu wykorzystywać stare, dobre...
+ Zwykłe CSS'y.
+ Zwykłe CSS'y.
+ Hell yeah.
+ Nie, ale to są właśnie ciekawe techniki optymalizacji, nie? Okazuje się, że to naprawdę ma ogromne znaczenie, że bardzo często, wiesz, my się tutaj śmiejemy z tego z jQuery,
+ ale jest potencjalnie możliwa sytuacja, że jQuery może się okazać lepsze niż wszystko inne, nie? I że będzie miało kompletnie lepszą wydajność w tym konkretnym use case'ie.
+ Tak, tak. No właśnie, to jest to, że musimy... Wiesz, trochę nawiążę do tych poprzednich odcinków, które nagrywaliśmy, ale skończyło się to takie ładowanie w tej aplikacji
+ wszystkiego, co najnowsze, co nam się podoba i tak dalej, tylko musimy bardzo mocno się zastanowić, co my robimy i co my chcemy osiągnąć z tego punktu biznesowego.
+ I mamy to osiągnąć jak najtańszym kosztem, ale żeby przynosiło efekty takie, jak są potrzebne, nie? I tutaj faktycznie ten performance jest jednym z tych składników,
+ na które biznes patrzy teraz bardzo mocno, nie? To nie jest już jakaś taka rzecz, która jest "O, dobra, tam performance, performance". Teraz każdy klient,
+ który praktycznie przychodzi do nas, pyta o performance aplikacji. Czy jesteśmy w stanie mu zapewnić jakiś tam poziom tego performance'u?
+ Albo jak na to patrzymy, jak to optymalizujemy, nie? Tak, i bardzo często to jest, wiesz, troszkę ukryte pod takim pojęciem, że SEO jest dla nas istotne, nie?
+ Ostatecznie, tak naprawdę, jak sobie efektywnie spojrzycie na to, co jest brane pod uwagę przy pozycjonowaniu, to wydajność też jest jednym z tych elementów, nie?
+ I jeżeli któryś z tych elementów, który wykorzystujecie, wasz score Lighthouse'a jest bardzo zaniżony z jakiegoś powodu, to szybko okaże się,
+ że wasza strona wcale nie będzie zdobywać takiej pozycji, jakiej powinna. I teraz są branże, gdzie to ma ogromne znaczenie.
+ Jeżeli, nie wiem, macie sklep, e-commerce, wszystko, co jest tak naprawdę powiązane, że ta strona jest waszym takim głównym punktem sprzedażowym,
+ pozycjonuje was tak naprawdę na rynku, no to wszelkiego rodzaju optymalizacje na tym poziomie nagle okażą się krytyczne. To już nie jest tak, że fajnie to zrobić,
+ będzie w 100% krytyczne. Tak, tak, tak, tak. Ja się zgadzam z tym jak najbardziej. No ale przechodząc jeszcze do tego SEO, czasami mam wrażenie,
+ że to SEO spada już na dalszy plan właśnie przez nawet Google AdSense i tak dalej, te wszystkie reklamy, bo teraz i tak jak wpisujesz zapytanie do Google'a,
+ to najpierw masz siedem pierwszych pozycji, to jest reklama, dopiero później pojawiają się jakieś wyniki bez reklam. Ja już jestem tak leniwy,
+ że się nawet nie chcę skorować do tych niższych wyników, aczkolwiek myślę, że jak są jakieś tam nietypowe zapytania, to jednak tych reklam
+ będzie dużo mniej. No i właśnie ten performance i co za tym idzie, po tym pojawiają się kolejne rzeczy, typu na przykład accessibility,
+ o którym na pewno jeszcze nagramy niejeden odcinek, bo już nagrywaliśmy, także zapraszamy, można poszukać, jak się uda, to podlinkujemy gdzieś na dole,
+ ale i to też jest sprawdzane w tych DevTools'ach, nie? Także to nie jest tylko tak, że ten Lighthouse pokaże nam jedną rzecz i tak dalej,
+ ale bardzo ważne, żeby na to zwracać uwagę. Czyli dlatego w ogóle, wiesz, patrzenie na Lighthouse'a w takim trybie ciągłym, powiedziałbym, nie że sobie tylko tam,
+ nie wiem, zrobimy za pierwszym razem, przed deploy'em spojrzymy i coś tam poprawimy, tylko jednak można powiedzieć, że wręcz zapinamy go w pewien nasz proces
+ dewelopmentu, że wdrażamy jakoś feature, patrzymy jak on wpłynie na Lighthouse'a, jak te metryki się zmienią. Dokładnie. To jest bardzo, bardzo dobry pomysł
+ generalnie, nie? Tak, ogólnie, to już wiele razy powtarzane przez nas, opieranie swojej pracy na metrykach, czy to zarządzania, projektu zarządzania,
+ firmą zarządzania, czymkolwiek. Tak samo te metryki wydajności, one też mogą być jakimś wyznacznikiem i sugerować jakieś zmiany nawet na poziomie biznesowym.
+ Albo mieć jakieś, nie lubię tych słów, ale KPI na te metryki narzucane przez biznes, tak? Bo oni wiedzą, że musimy mieć taką i taką wydajność,
+ tyle i tyle punktów tutaj uzyskanych, tyle i tyle tutaj uzyskanych, żeby nasz biznes zarabiał kasę, nie? Więc to sprawdzanie i to tak jak mówisz,
+ to może być ciągłe patrzenie na Lighthouse'a, można sobie zaimplementować jakieś inne rozwiązania. Ważne, żeby to mierzyć i te metryki mieć zawsze
+ gdzieś pod ręką, bo naprawdę jedna mała zmiana w kodzie może nam te metryki po prostu rozwalić. I jeżeli nie będziemy tego monitorować na bieżąco,
+ to w pewnym momencie możemy się obudzić z przysłowiową ręką w nocniku i wtedy będziemy szukać, co tak naprawdę się zadziałało przez ostatnie 3 miesiące,
+ że metryki nam spadły tak bardzo, nie?
+ Widzicie, tu zmiany w kodzie to jedno, nie? Ale pamiętajcie, że bardzo często na stronach zapewne instalujecie coś takiego jak GTM.
+ O.
+ I czasami to nawet nie jest zmiana w kodzie, przynajmniej waszym kodzie, w sensie w repo. To jest zmiana, która przyszła z zewnątrz, nie?
+ Dodaliśmy jakiś skrypt, dodaliśmy jakiś dodatkowy mechanizm przez GTM-a. To tak naprawdę jest wstrzykiwane bezpośrednio do strony, jest odpalane.
+ Super fajne narzędzie dla marketingowców bardzo często używają, natomiast trzeba pamiętać, że jak to tam w Spidermanie mówiono,
+ z wielką mocą wiąże się wielka odpowiedzialność. Tutaj ta odpowiedzialność potrafi być bardzo wyniszczająca,
+ jeżeli wrzucimy skrypt, który nam przyblokuje całą stronę, to zobaczymy takie piękne z zero na Lighthouse'ie.
+ O.
+ O, popsuło się.
+ No.
+ No i wiecie, akurat te przypadki, ja pamiętam, mieliśmy taką akcję, że wszyscy się zastanawiali, czemu nagle Lighthouse się pogorszył.
+ Jak nie wiadomo, czemu to winna marketingu.
+ Nikt nie wie, co jest, bo zmian w kodzie nie było. Zaczęliśmy pewne zmiany tak nawet proaktywnie wycofywać,
+ sprawdzać w poprzednich wersjach, czy jest lepiej, czy nie. Cały czas okazuje się, że jest to samo.
+ Nikt nie wie, co jest winne, aż w końcu ktoś wpadł na genialny pomysł, żeby podpytać się, czy coś było dodawane do GTM-a.
+ I się okazało, że tak, rzeczywiście, że był skrypt, który w swojej prostocie miał jakiś błąd, który powodował, że w pewnych sytuacjach ta strona
+ trochę się długo ładowała, czyli przez trochę mam na myśli, że...
+ Trochę za długo.
+ Trochę o wiele za długo, tak z 10-15 sekund za długo.
+ Oj tam, oj tam. Jak kocha, to poczeka.
+ Też tak myśleliśmy, najwyraźniej klienci nie do końca darzą nas takim uczuciem.
+ Ale na to też jest fajny, fajny trik. Może nie na tego GTM-a, bo to chyba tam nie jest sprawdzane,
+ ale można też Lighthouse'a sobie wpiąć tego konsolowego do pipeline'ów i np. build ci nie pójdzie, jeżeli nie będzie score na odpowiednim poziomie.
+ No w ogóle właśnie posiadanie metriki score na odpowiednim poziomie to ciekawa opowieść, bo też mieliśmy taki przypadek, gdzie nie ze względu na SEO,
+ nie ze względu na jakiejś tam kwestii optymalizacji strony musieliśmy osiągać konkretny score, ale ze względu na tzw. trusted web applications.
+ To była, żeby móc taką aplikację opublikować w sklepie Google'a, to trzeba mieć chyba minimum 80.
+ 80 albo 85, już teraz nie pamiętam.
+ Coś w tym stylu. No i okazuje się, że to wcale nie jest takie trywialne, żeby przy typowej aplikacji webowej tak po prostu out of the box mieć te rozwiązania.
+ No, wiesz co? Wchodzi cały zestaw podejść, technik, narzędzi, które po prostu trzeba stosować po to, żeby w ogóle myśleć o takim wyniku, nie?
+ Bo wiesz, taki prosty przykład, najpopularniejsze podejścia framework'i, które stosujemy typu SPA, React, Angular, Vue.
+ Tak długo, jeżeli są jako wersja SPA, to prawdopodobnie nie osiągną wielu tych metryk na takim poziomie.
+ Tak, out of the box to jest dość trudne.
+ Tak, my tam robiliśmy Reacta, jeszcze zapinaliśmy Nexta do części rzeczy.
+ Nexta, cache'owanie, prerenderingi, wszystko.
+ Dokładnie, ale to jest jedna rzecz, tylko trzeba pamiętać, że wymagania Lighthouse'a i przyznawanie tych punktów itd.
+ dalej i mierzenie tych metryk w czasie się też zmieniają, nie? To nie jest tak, że dzisiaj sobie zrobicie apkę, która ma 80-85 punktów
+ i macie 100% pewności, że za pół roku to będzie dalej to samo, nie ruszając z tej aplikacji.
+ Nie, bo mogą się zmienić algorytmy, jakieś inne sprawdzanie czegokolwiek tam przez Google'a i wtedy no sorry, spadło ci na 79, to już na razie, nie?
+ Tak, że to też jest to, to o czym tam wcześniej mówiliśmy, żeby ta ciągła optymalizacja i ciągłe mierzenie tych metryk, nie?
+ Ale to ja wiem, gdybyśmy mieli na przykład wskazać komuś takie pierwsze kroki optymalizacji, że gdybyśmy mieli wiesz,
+ właśnie zrobić stronę, która celuje w duży wynik na Lighthouse'ie, to co byśmy powiedzieli?
+ No to pierwsze, co to ja bym strzelał pewnie w server site rendering, to jest must have. SSR, ewentualnie jakieś SSG, generalnie
+ albo generowanie już statyczne, albo generowanie po prostu na serverze. Dokładnie. Totalnie się zgadzam, nie?
+ No jeżeli nie mamy dużo tam zmian, to faktycznie to SSG, a jak nie, to SSR, to to jest pierwsza rzecz. Druga rzecz, sprawdzenie tego Lighthouse'a,
+ która nam tam powypruwa te rzeczy, ale na pewno musimy zwrócić uwagę na optymalizację obrazków, na pewno musimy zwrócić uwagę
+ na optymalizację fontów, na pewno musimy zwrócić uwagę na optymalizację CSS-ów. To są takie trzy ważne rzeczy, które zawsze,
+ zawsze jak tego nie zrobimy się wysypią, nie? Ja zrzucę jeszcze jedną informację, musimy zwrócić uwagę na optymalizację back-endu.
+ To było oczywiste, ja myślałem, że wy zawsze macie wszystko zoptymalizowane. Tak, jasne. Tam na back-endzie zawsze jest kolorowo.
+ Tak, tak. Także są takie te podstawowe rzeczy. My mamy nawet u nas na blogu taki fajny artykuł, jeśli chodzi o tą optymalizację.
+ Oj, dobrze pamiętam, Marcin Kurka to pisał, więc można sobie tam poszukać u nas na blogu, jak sobie zrobić dobrze ten performance w swojej
+ aplikacji. I tam są właśnie te wszystkie elementy poruszone. I my to po prostu też w swoich aplikacjach robimy, nie? Więc mamy też to narzucone
+ odgórnie, deweloperzy muszą na to patrzeć. Nawet jak klient o to nie poprosi, to musimy na to patrzeć.
+ To jest generalnie ciekawy temat, bo jak niedawno robiliśmy właśnie, zbieraliśmy odpowiedzi i ankietowaliśmy nawet CEO-sów,
+ CTO-sów do state of front-end. To właśnie jednym z takich najbardziej popularnych tematów, którymi chcą się zajmować albo na które będą
+ patrzeć, to jest właśnie optymalizacja/performance. Tam w ogóle widać ciekawe liczby i migracje, że w najbliższym czasie to prawdopodobnie
+ będziemy przechodzić na Nexta, Nuxta, Sveldkit. - Ale tutaj bez spoilerów. - Nie będzie spoilerów, po prostu są pewne rzeczy,
+ które można zauważyć, że tak community jako całość o wiele mocniej patrzy teraz na te narzędzia takie bardziej serwerowe,
+ co bym powiedział, czyli wszelkiego rodzaju Nexty, Nuxty, Sveldkity, wspomniane kiedyś przez nas dawno temu Astro.
+ Wszystkie tego typu narzędzia tak naprawdę zaczynają właśnie z kolejny poziom swojej popularności i to jest mega mocno zauważalne
+ po prostu jako nawet taki długofalowy cel. Więc jeżeli do tej pory nie interesowaliście się właśnie tymi zagadnieniami,
+ to szczerze to jest właśnie ten moment, żeby w to wejść i zacząć po prostu zbierać tą wiedzę, zacząć się interesować,
+ bo bardzo jest to coś, co na pewno bardzo się przyda w większości aplikacji, które obecnie budujemy.
+ No tak i to jest rzecz, którą można robić zawsze i ona się nie kończy, że tak powiem, w sensie jeżeli macie bardzo zły performance
+ swojej aplikacji, no to wow, to możecie, macie teraz pole do manewru, super, możecie nawet iść do biznesu i powiedzieć,
+ hej, słuchajcie, wiecie co, bo jest taki trend na rynku, że jednak wszyscy patrzą na ten performance,
+ bo te szybkie aplikacje to zarabiają więcej kasy, więc powinniście na to popatrzeć, a w drugą stronę jeżeli macie dobry performance,
+ no to na pewno o tym wiecie, że ten performance trzeba monitorować właśnie cały czas i optymalizować tą aplikację pod to,
+ co się dzieje tak naprawdę w webie. No i co, i trzeba po prostu zakasać rękawy i brać się do roboty z tym performancem.
+ No i właśnie zbadanie tych tajników Nexta to jest w ogóle też ciekawy temat. Niedawno chłopaki z Your Next Store opublikowali
+ tak naprawdę całe to swoje rozwiązanie, sklep, który bazuje tak naprawdę na API Stripe'a jako open source.
+ Można sobie zobaczyć, co tam fajnego zrobili, jakim cudem osiągnęli tak wysokie poziomy wydajności,
+ bo to akurat jest bardzo ciekawe, ale w szczególności dla osób, które do tej pory nie miały do czynienia z takimi rozwiązaniami,
+ żeby trochę podejrzeć pewne techniki, które właśnie można wykorzystować nie tylko w aplikacjach e-commerce'owych,
+ ale właśnie też w aplikacjach, nie wiem, nawet back-office'owych. Między innymi tam ten wspomniany optimistic rendering jest wykorzystywany.
+ Ale tu fajną rzecz też powiedziałaś, w aplikacjach back-office'owych, bo back-office i performance to zawsze było...
+ Będą się tam ludzie logować? Tak, to po co tam performance?
+ Znaczy to nawet na back-endzie słyszę. To jest back-office, tak. Ile tam będzie ludzi? Z tego korzystać? 5? Ok.
+ Serwery wytrzymają.
+ No, ale też się trochę jednak od tego odchodzi i tam też się na to patrzy, żeby te aplikacje działały przyjemnie.
+ Czemu też mocno wspominamy o tym Nextie? Next jest mega zoptymalizowany pod performance. Jeśli jeszcze do tego używacie Wersela,
+ to już w ogóle jest top. Ale są tam też od razu rzeczy właśnie do optymalizacji obrazków, do jakiejś dobrej minifikacji
+ tych wszystkich plików i tak dalej. To macie out of the box.
+ Tak, rzeczy typu partial pre-rendering, takie techniki, które powodują, że dla ujuzera ta appka, pomimo że wcale
+ nie musi działać szybciej, wydaje się, że działa szybciej.
+ Tak, tak, tak. Więc to jest też fajne, że właśnie out of the box. I nawet jak ktoś nie chce używać Nexta,
+ to warto sobie przejrzeć nawet całą tą dokumentację i popatrzeć, co tam jest postosowane i zastosować te rozwiązania
+ u siebie w aplikacji już, czy to będzie Vue, czy to będzie Angular, Svelte, cokolwiek tam będziecie używać.
+ Ale fajnie sobie to podejrzeć, bo Next i chłopaki z Nexta zrobiły to na świetnym poziomie.
+ Next to jedno. Wiecie, jeżeli jesteście ze świata właśnie Svelte, to SvelteKit. Jeżeli jesteście ze świata Vue,
+ to na stopie ten Nuxt. To są takie rzeczy, które... Jeżeli się specjalizujecie w którymś z frameworków,
+ to musicie znać taką alternatywę SSR w tym świecie, w tym ekosystemie, bo inaczej
+ bardzo szybko się zastopujecie. Obecnie takie robienie typowych aplikacji SPA, SPA,
+ no jest coraz rzadsze tak naprawdę. Nawet często właśnie te back-offices to o wiele efektywniej jest
+ po prostu zrobić od razu na Nextie, zdeployować potem na jakimś Werselu, czy gdziekolwiek indziej,
+ ale mieć pewność, że po prostu to będzie miało już odpowiednią wydajność, w sumie niskim kosztem w tym momencie.
+ Tak, tak właśnie to jest ważne, że ten koszt nie jest duży tak naprawdę. Jutro jest dzisiaj, czy co?
+ No ale właśnie, jest jeszcze jeden trend, który nas tutaj może zainteresować w kontekście
+ optymalizacji aplikacji webowych. No code.
+ O.
+ Wiesz, są serwisy typu na przykład WebView, które są stworzone po to, żeby sobie wyklikać stronę,
+ które z założenia powinny być super zoptymalizowane. Mamy też jakieś rozwiązania typu Bubble,
+ mamy rozwiązania, które tak naprawdę z założenia mają nam zbudować całą aplikację w o wiele szybszy sposób.
+ No i teraz pytanie, jak to się ma do wydajności takich aplikacji?
+ No właśnie, to wiesz, że ja nie jestem dużym fanem no code, jeśli chodzi o rozwiązania front-endowe,
+ ale do back-endu jak najbardziej.
+ Tak, tak jak no code, to tylko back-end.
+ To tylko back-end, więc no można to stosować. Szczerze nie robiłem takich testów wydajnościowych
+ na tych aplikacjach no code'owych. One z założenia powinny być zoptymalizowane pod dobry performance, nie?
+ Wiesz, w teorii większość tych aplikacji, to są albo SPI-ki, albo SSG w większości przypadków, więc technicznie
+ powinny mieć dobrą efektywność. Tak naprawdę kluczem tutaj do słabszej efektywności może być kwestia,
+ co tak naprawdę jest dorzucane, czy to w JS-ach, czy to w skryptach, czy to... Ile tak naprawdę ta strona waży, nie?
+ Bo mieliśmy taki przykład, gdzie właśnie jedna ze stronek wygenerowana właśnie no code'owo,
+ o to okazało się, że z jakiegoś powodu dokleja dwa razy pełny framework, pełnego Reacta, nie?
+ To miało swoją tam wadę. No i też mieliśmy taki przykład, gdzie przez to, że potrzebowaliśmy na tych stronkach
+ dogrywać jakby zewnętrzne komponenty, które były share'owane tam przez np. jakiś komponent wyszukiwania,
+ no to okazuje się, że dopiero po tym jak strona była załadowana, to mogliśmy pokazywać ten komponent,
+ co wpływało na Lighthouse'a bardzo mocno, bo okazuje się, że wiecie, wyobraźcie sobie, że macie stronę główną
+ i na samym środku macie ogromny prostokąt, który w którymś momencie zamieni się w wyszukiwarkę.
+ No i okazuje się, że jeden z metryk Core Web Vitals to jest takie, wiecie, largest contentful paint.
+ Tak.
+ No i okazuje się, że ten prostokąt to było tak, nie wiem, 30-40% strony i nagle się zmienia.
+ No. No i właśnie ja nie hejtuję pomysłu na no-code, low-code itd. Super pomysł.
+ Tylko brak możliwości ingerowania w to na takim poziomie, jakbyśmy chcieli, jeżeli zależy nam właśnie na takich rzeczach
+ jak performance, jakbyśmy bardziej chcieli tam ingerować w to, co się dzieje pod spodem, to to nam to uniemożliwia, nie?
+ Ale dlatego mówię, czasami to rozwiązanie jest ok, nie?
+ Wiesz, ja bym powiedział, że...
+ To jest spoko, tylko jak już masz coś turbo, turbo zaawansowanego albo mega ci zależy na jakimś customowym,
+ na customowych rzeczach albo właśnie na performance, no to musisz zawierzyć tej platformie, na której to budujesz.
+ No tak, ale tak bym, to jest akurat dobrze powiedziane, nie? Bo ja bym więc powiedział, że jeżeli w pierwszej kolejności
+ zależy ci na time to market, to pewnie bym się nawet nie zastanawiał, nie?
+ Wyklepanie czegoś custom, to jest ogromny czas, to jest mega dużo roboty, a jednocześnie w sumie nie masz pewności,
+ czy na pewno to będzie ostatecznie to, co ma być, więc to jest trochę wyrzucenie czasami kasy w błoto.
+ No a z drugiej strony sprawdzenie szybko potencjału, sprawdzenie, czy to działa.
+ Na samym początku, no to nie jest tak, że już od day zero musicie mieć performance na 90% na lighthouseie, nie?
+ Nie.
+ To jest tak naprawdę chodzi o to, żeby w którymś momencie mieć to już bardzo, jak już wiemy, jak wszystko będzie działać,
+ jak to ma wyglądać, jak ten produkt ma tak naprawdę funkcjonować, to żeby mieć to dobrze rozpykane, nie?
+ Tak, no, ale właśnie to jest to i przychodzą na stację klienci, którzy mają już ten biznes rozpykany, już im to działa,
+ ale właśnie te rozwiązania zaczynają ich blokować i to jest idealny moment na przepisanie tego, nie?
+ Masz biznes, masz kasę, to nie działa, w sensie ogranicza mnie to już na tyle, że muszę to napisać na nowo i to jest super, nie?
+ Dokładnie, nie? I wtedy właśnie robisz konkretne analizy, patrzysz właśnie na lighthouse, patrzysz, co tak naprawdę było blokujące na tej stronie.
+ Nagle odkrywasz po prostu jakieś takie smaczki typu, że prawdopodobnie CSS blokują, wielkość bibliotek, może właśnie jakieś zewnętrzne komponenty.
+ Analizujesz, co tak naprawdę realnie jest potrzebne na tej stronie, które rzeczy można przenieść właśnie na renderowanie
+ bezpośrednio na serwerze, które można w inny sposób modyfikować, czy na pewno ta największa część strony głównej musi się zmieniać po czterech sekundach,
+ czy nie może po prostu od razu...
+ Po siedmiu.
+ Dokładnie, czy nie może po siedmiu, może wtedy lighthouse w ogóle nie zdąży na to spojrzeć.
+ Może mówimy taki tak, wiesz, do lighthouse'a, nie? Do not look.
+ Dokładnie jak w ten. Tak jak działają hot jar'y. Lighthouse no.
+ No. Jest, jest.
+ Ciekawe, czy ktoś w końcu na to wpadnie, żeby właśnie próbować uszukiwać lighthouse'a w taki efektywny sposób. Tak jak kiedyś, wiesz, robiło się te dodatkowe keywords w kolorze tła.
+ Albo z index minus 9999, nie? Albo margin top jeszcze, wiesz.
+ Tak, to mogą być ciekawe czasy.
+ Znaczy nie ma takiej rzeczy, z którą ludzie sobie nie poradzą, nie? Po prostu będzie to... Każde takie ograniczenie albo wymóg pobudza kreatywność u ludzi,
+ więc ja jestem jak najbardziej optymistyczny na to patrzę.
+ Z czym?
+ Tak, z drugiej strony każdy taki... Każda taka kreatywność pobudza też twórców narzędzi sprawdzających wydajność strony, żeby jeszcze bardziej zaostrzyć wymagania.
+ No.
+ Wiesz, kiedyś, ja pamiętam za takich "ho, ho, ho" dawno temu, zdobycie tego score'u lighthouse'a tam na 80, to wcale nie było takie trudne.
+ No.
+ Bo tam nie były sprawa, te wymagania nie były tak wyśrubowane, że nie wiem, strona musi się ładować w 100 milisekund, nie?
+ No.
+ Teraz już nie żyjemy w tych czasach.
+ To jest dziwne. Ale, bo nie poruszyliśmy jeszcze jednej ważnej rzeczy, też patrzymy trochę z perspektywy, nie wiem, na przykład Europy, Polski, Stanów,
+ gdzieś, gdzie mamy dostęp do szybkiego internetu, ale musimy pamiętać o tym, że jest masa lokacji na świecie, gdzie ten internet nie jest taki super, nie?
+ O.
+ I to też jest mega istotne, żeby ci ludzie mieli dostęp do naszych aplikacji, którymi udostępniamy. No chyba, że robimy aplikacje tylko dla jakiejś tam określonej lokalizacji,
+ no to jest łatwiejsze. Ale nawet w Polsce są dalej dziury z dostępem do internetu, że komórka nie ma takiego zasięgu, jakbyśmy chcieli mieć.
+ Tak, jeżeli potrzebujecie to w jakiś sposób przetestować, zapraszam, trasa Warszawa-Gliwice w Pendolino, co jakiś czas spokojnie będziecie mogli symulować brak internetu,
+ albo internet prawie zerowy.
+ No, także to jest, wiesz, i o tym właśnie nie powiedzieliśmy, a wydaje mi się, że to też jest mega istotna rzecz, że te aplikacje muszą być zoptymalizowane też
+ dla takich urządzeń, które tego internetu mają.
+ I to jest mega ciekawy case. Kiedyś mieliśmy okazję budować dość duży, znaczący portal do wyszukiwania lotów i jeden z oddziałów,
+ jeden z większych rynków tego portalu był w Brazylii, albo ogólnie w Ameryce Południowej, ale tak naprawdę większość to była Brazylia.
+ I okazuje się, że w tamtych czasach, to było tak, nie wiem, z sześć, siedem, osiem lat temu, w tamtych czasach to, czyli, wiecie, tak...
+ 2016, 2017.
+ Ostatnio jak Wina Daury wyginęła.
+ Za niedługo tak będziemy mogli mówić.
+ To bardzo dużo osób w tamtych regionach ciągle wykorzystywała właśnie, wiecie, komórki na GPRS.
+ To ci, co nie wiedzą, to jest taka bardzo ciekawa, stara technologia z porażająco szybkim internetem.
+ Do 56 kilobitych.
+ Dokładnie, może nawet, może troszkę więcej w porywach, nie? Ale generalnie, no, nie działało to super szybko.
+ I teraz wyobraźcie sobie, że macie na takim internecie załadować obecny, obecną jakąkolwiek stronę, nie?
+ Wiecie, tam pod spodem mamy w genegóre, jak tam, mamy tony bibliotek, nie?
+ Jak ja czasami patrzę po prostu ile danych jest ładowanych obecnie, to wiesz, nie przerażają mnie już te wartości 2, 3, 4, 5 mega, nie?
+ Natomiast gdybym miał to załadować na takim telefoniku, to bym się załamał.
+ Tak, tak, ja się z tobą zgadzam. Ja nie muszę jechać do Brazylii, bo koło mojego domu jest właśnie taka dziura z zasięgu.
+ Stary, to jest po prostu 200 metrów kwadratowe wycięte z zasięgu i najgorzej, bo tam mam bankomat.
+ Na przykład nie mogę sobie tam podjechać i patrz komat i nie mogę sobie dać, wiesz, otwórz zdalnie albo wypłacić kasy blikiem.
+ Stary, bo to nie działa. Ja muszę albo skanować ten QR-Code, albo wypłacić kasy normalnie kartą, nie?
+ Wcofam się po prostu, wiesz, o 100 lat wstecz.
+ No, widzisz Andrzej, no to po prostu będziesz zawsze...
+ Musisz się przeprowadzić po prostu.
+ Nie no, zawsze będziesz miał styczność z tymi staroświeckimi technologiami.
+ Ale ja już jestem stary, więc czuję się jak ryba w wodzie.
+ Najważniejsze to, wiesz, taki powrót do korzeni, nie? Stare, dobre technologie. Już teraz to zauważamy, taki powrót do SSR, nie?
+ Dokładnie, dokładnie. Brawo, w końcu to jest moje realnie.
+ Koło, wiesz, koło się zatoczyło teraz. Ciekawe, kiedy znowu wymyślimy SPA.
+ Za 10 lat SPA. Spokojnie, wszystko przed nam.
+ Ja wiem, bo teraz widzisz, teraz wchodzą AMR na Windowsy. Ponoć te Snapdragony jeszcze takie nie za szybkie.
+ Ale jak te komputery będą wydajnościowo lepsze, to wtedy będziemy mogli znowu wrócić do SPA, więc da im 5 lat, nie?
+ Myślę, że właśnie tą grubą rozkminą Andrzej rozplanował już te wszystkie zmiany technologiczne, jakie będą tutaj w najbliższych latach.
+ Już pełna roadmapa, Gartner i cała reszta to pewnie tutaj konsultacje.
+ Mamy to. No, stary, wiem, że wiem, czyje akcje kupować.
+ Wszystko rozplanowane. Myślę, że właśnie tym akcentem w sumie możemy domknąć ten odcinek.
+ Dużo od tej optymalizacji dzisiaj padło. W takim bardzo dużym skrócie myślę, że warto zapamiętać te wszystkie nazwy, które padły.
+ Lighthouse, Core Web Vitals. Wszystkie techniki typu framework'i Next, Nurtz, FeldKit, SSR, SSG.
+ No i jeszcze raz zachęcam Your Next Store zobaczyć sobie, spojrzeć na kod, przeanalizować, jak to tak naprawdę działa, bo naprawdę kawał dobrej roboty.
+ Tak, a ja wszystkich frontasi jeszcze zapraszam na naszego bloga, gdzie też mamy chyba 2 albo 3 artykuły dotyczące tego performansu, jak to optymalizować w Nextie, jak to optymalizować w Reakcie itd.
+ Także jak sobie tam wyszukacie, albo może nawet, jak będziemy publikować ten odcinek, to się uda podlinkować tam jakieś artykuły od nas,
+ które mogą być taką kontynuacją tego odcinka i rozwinięciem już bardziej takim technicznym rozwinięciem.
+ A jeżeli byście potrzebowali też troszkę więcej informacji, to pewnie śmiało można uderzyć do Andrzeja,
+ ewentualnie napisać do nas na podcast@tsh.io lub zostawić komentarz, to na pewno jak tylko zobaczymy to odezwiemy się i odpowiemy.
+ Pewnie, o performansie możemy gadać i gadać.
+ O i możemy długo. W takim razie co, dzięki wielkie i do usłyszenia.
+ Cześć.
+ Zasubskrybuj nasz podcast, żeby nie przegapić kolejnych odcinków, a w komentarzu daj znać, co najbardziej Ci się podobało.
+ Chcesz się z nami skontaktować? Napisz do nas maila na podcast@tsh.io.

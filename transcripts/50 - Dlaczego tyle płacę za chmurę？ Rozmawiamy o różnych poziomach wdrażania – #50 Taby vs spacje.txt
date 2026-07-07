@@ -1,0 +1,172 @@
+ Witam wszystkich w kolejnym odcinku Taby vs Spacie. Adam Polak, VP of Technology w The Software House.
+ Andrzej Wstyczański, szef dział Frontend w The Software House.
+ Andrzej, jakiś czas temu rozmawialiśmy o chmurze, ale nie rozmawialiśmy o tym, jakie tak naprawdę są możliwości wchodzenia w chmurę.
+ Nie wiem, czy sobie zdajesz sprawę, a przynajmniej ja tak zauważyłem, że bardzo dużo osób myśląc chmura od razu łączy ją
+ albo z narzędziami typu Serverless, jakieś Lambdy funkcje, albo z maszynami wirtualnymi, jakieś droplety, jakieś VM-ki postawione na OVH czy gdzieś indziej.
+ Jeszcze się spotkałem z takim wyznacznikiem chmury, że jak już tam można sobie przesuwać dynamicznie zasoby, jakie są dostępne, to wtedy znaczy, że to jest chmura.
+ No tak, wiesz, brzmi to sensownie. Chmura zazwyczaj jest łączona z tą magiczną elastycznością, więc jeżeli masz suwaczki, to znaczy, że jesteś w chmurze.
+ Dokładnie.
+ No, ale ja myślę, że naszym zadaniem tutaj jednak jest w końcu pokazać, jak to tak naprawdę wygląda i przejść przez wszystkie takie możliwości, jakie są tak naprawdę, nazwijmy to poziomy wdrożenia w chmurę, albo gdzie tak naprawdę ostatecznie można dojść, korzystając z różnych takich systemów, z różnych rozwiązań.
+ I to jest fajne, bo to tak naprawdę odnosi się w sumie do każdego providera takiego publicznego chmury Azure, OGCP czy AWS. Niezależnie od tego, gdzie jesteście, to wszędzie mniej więcej działa to w podobny sposób.
+ I z tego, co ja pamiętam, to jest chyba pięć takich głównych podziałów, które się stosuje.
+ Takie rozwiązania, które nazywają się Infrastructure as a Service. I to są tak naprawdę wszystkie rzeczy, które, jeżeli wykorzystacie z dropletów na DigitalOcean, to to jest Infrastructure as a Service.
+ Jeżeli znacie EC2 na AWS, to Infrastructure as a Service. Tak naprawdę co, VMK to jest...
+ Właśnie, chciałem powiedzieć, wszystkie maszyny wirtualne to są tak zwane IAS-y.
+ I to jest ten taki poziom, który ja podejrzewam, że każdy z nas wcześniej czy później przeżył kiedyś.
+ Albo przeżyje.
+ Albo przeżyje, tak. Może kiedyś dojdziemy do sytuacji, że nie będziemy musieli.
+ To może być akurat prawda, bo coraz częściej widzimy, że idziemy coraz bardziej w innym kierunku. Wraz z wejściem Dockera, z wejściem takiej konteneryzacji pojawiło się coś takiego jak Container as a Service.
+ Bardzo często pojawia się ta nazwa ECS, Elastic Container Service, na AWSie. Bardzo często widać podobne systemy w innych chmurach, gdzie po prostu, wiesz, mając obraz, mając bardziej aplikacje
+ z reprezentowaną na przykład tym słynnym plikiem Docker Compose, tak naprawdę deployujesz kontenery, one się tam magicznie same robią. Nie musisz setupować tych VM-ek, nie musisz setupować tych serwerów, tam jest po prostu czary.
+ Tak, wiesz, jak sobie to skonfigurujesz u siebie na compie, masz tego Dockera i wrzucisz to na tą chmurę, to masz tą pewność, że to powinno tam działać i nie musisz się przejmować tymi maszynami wirtualnymi, które trzeba pokonfigurować itd.
+ Cieszę się, że powiedziałaś powinno.
+ No powinno.
+ Powinno, powinno.
+ Jesteśmy w świecie programistycznym, okej.
+ Tak, powinniśmy zmienić nazwę na "to zależy".
+ Albo "powinno działać".
+ Wiesz jak jest, są dwie szkoły.
+ Zgadzam się, nie? I wiesz, natomiast ten Container as a Service to nie jest ta rzecz, która powiedziałbym dalej jest taka najbardziej przystępna dla deweloperów, bo idąc dalej, każdy na pewno zna taką platformę na H.
+ Kojarzysz Heroku?
+ Tak, kojarzę.
+ A wiesz co ono reprezentuje? Jakiego typu platformą to jest?
+ Heroku to będzie PAS?
+ Tak, Heroku to jest PAS, to jest Platform as a Service, czyli w praktyce to jest taki system, gdzie ty nie musisz setupować nic. Ty tylko tak naprawdę mówisz, będzie mi potrzebna baza, tutaj jest moja aplikacja, tu jest mój kod.
+ Ty sobie sam możesz wyczaić, czy on jest na PHP, czy on jest na Node, czy to jest Ruby, czy to jest Java, czy to w ogóle jest jakaś gotowa platforma typu Drupal, jakaś Presta Shop, cokolwiek.
+ Wrzucasz to w ten system i on magicznie ma to postawić. Oczywiście tam są pewne aspekty konfiguracyjne.
+ Pamiętam, że w Heroku trzeba było mieć taki specjalny plik, który definiował pewne ustawienia.
+ Ale nie było to trudne. Ja jako froncy umiałem z tym poradzić, postawić bazę na Heroku, bo wychodziło najtaniej.
+ I właśnie to jest ciekawy myk, bo bardzo często pasy są najtańsze i tych pasów obecnie jest więcej. Ja kojarzę coś takiego, co się nazywa render, kojarzę coś takiego, co się nazywa flight scope.
+ Jest coś takiego, co się nazywa Railway. To są takie pasy, które pozwalają wam bardzo łatwo postawić aplikacje. No ja akurat kojarzę te, które pozwalają szybko postawić aplikacje node'owe.
+ Ale jest ich więcej. Praktycznie pod każdą dowolną platformę można znaleźć fajne rzeczy i na pewno, no nie ukrywajmy, będą prawdopodobnie tańsze niż typowa chmura, pomimo że stoją na typowej chmurze.
+ Tak, ale tam jest ta chyba zależność, że to jest fajne i tanie na początku. Ale jak zaczyna rosnąć, to koszty rosną niewspółmiernie do tego, co ci będzie tam potrzebne.
+ To jest chyba później, zresztą na tym jest zarobek tam, a na początku jest fajnie, bo jest tanią i uważam, że to jest fair, bo wiesz, przetestujesz sobie biznes. Heroku czy ktokolwiek inny dał ci możliwość taniego hostowania swojego serwisu w łatwy sposób, a jak ci się udaje biznes, no to te koszty po prostu tam rosną.
+ Ale ja bym to traktował też trochę jako twojego własnego devopsa, który ci tam trochę ogarnia te wszystkie rzeczy i za to płacisz dodatkowo.
+ To co teraz właśnie powiedziałeś, to jest sto procentowo prawda, bo ideą różnych poziomów wdrażania w chmurę jest właśnie, powiedziałbym, eliminowanie dodatkowej pracy, dodatkowych osób, które są potrzebne, żeby nam pomóc to zbudować. O tym fajnie będzie za chwilę powiedzieć, jak przejdziemy przez wszystkie możliwe opcje, żeby zrozumieć, które w jakiś sposób nas będą ograniczać.
+ Bo pass to jeszcze nie jest końcówka, pas to nie jest ten ostateczna opcja. Trochę wyżej jest jeszcze function as a service i to jest to, co znamy wszyscy jako serverless. Czyli wręcz tu mam mój kod, tu jest moja funkcja, weź zrób, żeby to działało, koniec.
+ Ale nawet to nie jest tym ostatecznym, nazwijmy to ostateczną formą chmury, bo ostateczna forma to jest dosłownie oddanie całej aplikacji komuś innemu. Słynny SAS, Software as a Service.
+ Czyli po co ja mam coś budować? Nie wiem, wykorzystajmy jakieś istniejące API, które gdzieś tam istnieje i niech oni się przejmują tym, że to trzeba hostować.
+ I właśnie teraz to, co myślę, że w naszej pracy takiej codziennej jest ciekawe, to że my trochę musimy się nauczyć żonglować kiedy, którą z tych opcji wykorzystać i dlaczego. Jakie są plusy, jakie są minusy. I ty już trochę o tym zacząłeś mówić.
+ Ale wiesz, jak byś na przykład robił na front jakiegoś Reacta, to nie jest problem. Wrzucasz sobie na ES3, ustawiasz jakieś CloudFronty. A jak tam u ciebie Adam na back-endzie?
+ U mnie jest super, natomiast ja mam kontrę, bo chciałbym się zapytać, jak tam Next.js?
+ Ale ja powiedziałem, że Reacta bez server-side renderingu. No, jak już pojawia się server-side rendering, to już jest trudniej. Macie Versela, ale czasami jednak trzeba samemu go postawić, albo czasami mu trzeba coś bardziej elastycznego.
+ Bo taki tip dla osób, które nie wiedzą Versel, to taki system, który jest właśnie od twórców Nexta, który pozwala bardzo fajnie, wydajnie to setupować. Natomiast dobrze, żebyście wiedzieli, że jest pewien próg, kiedy Versel przestaje być...
+ To co Andrzej wspomniał, te systemy to jest... Versel jest takim pasem tak naprawdę. I w pewnym momencie wszystkie te systemy mają taki próg, kiedy ich opłacalność przestaje być taka spoko.
+ I to nie rośnie w taki sposób, wiecie, liniowy, tylko to rośnie w sposób bardzo, powiedziałbym, w którymś momencie wykładniczy. I to jest często moment, kiedy ktoś zastanawia się, czy nie przejść jednak na jakieś standardowe rozwiązanie, no i wtedy już jest problem.
+ Bierzesz sobie jakiegoś ogarniętego pomocnika, który wszystko ładnie poukłada tam, no i działa, nie?
+ No właśnie, tylko to, co teraz wspomniałeś, bierzesz sobie pomocnika. Dla mnie zawsze wybór tych rozwiązań, czyli idziemy w IaaS, Kas, Paas, Faas, Saas, to jest tak naprawdę decyzja taka, nazwijmy to trochę projektowa, na co sobie możemy pozwolić.
+ Czy będziemy mieli osoby, które będą mogły w pełni zarządzać, właśnie pomagać nam w zarządzaniu infrastrukturą i takim setupem całego środowiska, czy raczej wszystko będzie na nas, na deweloperach.
+ Im bardziej to idzie w stronę zarządzania Infrom, tym bardziej sobie możemy pozwalać na Container as a Service, na jakieś ECS-y, EKS-y, tego typu rozwiązania. A im bardziej idziemy w kierunku, że to my musimy sami ogarniać całość, tym bardziej, powiedziałbym, że powinniśmy raczej używać właśnie Platform as a Service, jakiś Function as a Service.
+ Iść po prostu w kierunku tego takiego, to co nazwałeś, płacisz trochę więcej, ale nie musisz zajmować się tym całym zarządzaniem, monitorowaniem, masz to wszystko tak jakby wbudowane po prostu w Platformę.
+ Wiesz, no ale to trzeba sobie zdać z tego sprawę, że no dlatego to tyle kosztuje i to jest ten koszt, bo potem ludzie się czasami zastanawiają, o, czemu to jest takie drogie, no kurczę, bo masz masę obowiązków mniej, płacisz po prostu za to, że ktoś to robi za Ciebie.
+ No, także ja jestem, ja jestem fanem i uważam, że te koszty są do poniesienia przez każdego. OK, bo jeżeli już musisz ponosić te duże koszty, to znaczy, że twoja aplikacja już jest na tyle duża, że powinna robić kasę.
+ To jest ta główna zależność biznesowa, tak bym to nazwał, i to jest w ogóle sposób, w jaki bardzo często się tłumaczy koszty chmury. W ogóle miałem niedawno ciekawą rozmowę, gdzie właśnie finansom jeden z naszych klientów tłumaczył, skąd biorą się te koszty chmury.
+ I właśnie na tym przykładzie pokazania, że patrzcie, im więcej będziemy mieli klientów, tym więcej będziemy płacili za chmurę, to skumali sobie, że to jest marża.
+ To jest po prostu nic innego jak marża. I że trzeba po prostu tak na to patrzeć, że te koszty chmury powinny rosnąć systematycznie. I analogicznie, tak jak rosną koszty chmury, to prawdopodobnie rośnie nasze wykorzystanie.
+ Wtedy trzeba troszkę zrozumieć, jaki poziom elastyczności, takiej decyzyjności potrzebujemy. Bo ja bym odseparował te wszystkie rozwiązania na dwie grupy.
+ Grupę, którą ja bym nazwał "startupowo MVP", czyli jak szybko wdrażać kod, jak szybko dewelopować, jak zrobić te słynne MVP w 100 dni. Jest takie podejście, że po 100 dniach powinnaś mieć fajne MVP, które można testować.
+ I pod tym ukryłbym właśnie wszystkie platforme ze serwis, pod tym ukryłbym wszystkie funkcje ze serwis, jakieś SAS-y, czyli wiesz, budowanie MVP, składając różne klocki gotowe.
+ Koszt prawdopodobnie tego będzie trochę wyższy na początku, takie infrastrukturalnie, ale będziemy mieli większą wydajność dewelopmentu, bo nie będziemy musieli myśleć o milionie różnych rzeczy pod spodem.
+ Po prostu powiem, tu jest mój kod, niech on się pojawi na środowisku. I to jest fajne, bo ostatnio robiłem taki gruby research różnych platform.
+ I nawet nie wiedziałem, że wszystkie pasy, przynajmniej większość pasów na które patrzyłem, właśnie Flight, Scope, właśnie Railway, właśnie Render, wiesz, że one mają od razu wbudowane na przykład takie coś, co się nazywa "preview environment"?
+ Wiesz co, wiedziałem, że jest to na Werselu i wiedziałem, że jest to bodajże na Netlify'u też było takie coś, no ale nie testowałem tych innych. Także to jest dla mnie spoko. Dla mnie to jest mega.
+ To jest coś, co normalnie budując, że za każdym razem jak robisz PR to setupuje ci się kompletnie odseparowany na środowisko, to zazwyczaj to wcale nie jest taka prosta rzecz do zrobienia, jeżeli mówimy o pełnej izolacji, gdzie tam po prostu dostajemy to out of the box.
+ Oczywiście pod spodem jest Kubernetes, taka jest prawda, to myślę, że wszyscy sobie możemy spokojnie zdawać sprawę, że technicznie cała ta zabawa z pasami, właśnie jakimiś Heroku, nie Heroku, to pod spodem jest prawdopodobnie Kubernetes, który tam setupuje pody, node'y i sobie to spokojnie zarządza.
+ Natomiast to jest ta część, której my nie musimy robić, po prostu nie potrzebujemy mieć do tego osoby i bardzo często startupy w ogóle nie chcą tego robić, przynajmniej na tym początkowym etapie.
+ Problem zaczyna się trochę w innym miejscu, bo większa wydajność developmentu zazwyczaj oznacza poniesienie jakiejś tam, zgodzenie się na jakieś kompromisy i tak naprawdę poniesienie tego kosztu mniejszej elastyczności.
+ Bo zazwyczaj na tych platformach jesteś uzależniony od tego, co daje inwentarz, jeżeli czegoś nie ma, to nie ma, prawdopodobnie nie ma i nie będzie.
+ Chyba, że odpowiednio dużo użytkowników da łapkę w górę, to wtedy może się pojawi.
+ I wtedy tak naprawdę pojawia się ta decyzja, ok, przechodzimy z platform SEService, na container SEService, na coś bardziej zarządzalnego, jakiś ECS, EKS, może nawet na infrastructure SEService.
+ To jest taki typowy cykl życia, bym powiedział, trochę aplikacji. To będzie bardziej kosztowne, bo będzie trzeba mieć dewelopera albo DevOpsa, który tym zarządza, ale z drugiej strony będziesz miał pełną kontrolę.
+ Tak, no i wiesz, to co powiedziałeś, początkowa faza, ok, robimy to, żeby to szybko uruchomić, żeby to działało, no ale jak już robimy coś porządnego, że tak nazwijmy to, albo właśnie wchodzimy w kolejny etap tego projektu naszego, no to wszystko rośnie.
+ Koszty obsługi, koszty zarządzania tym, liczymy też na to, że przychody będą rosły razem z kosztami, no i to się ze sobą później wiąże, czyli jeżeli robimy coś dużego, no to idziemy w coś, nad czym mamy większą kontrolę.
+ To jest taki, powiedziałbym, naturalny cykl życia aplikacji, że w którymś momencie trzeba po prostu podjąć tą magiczną decyzję. Natomiast to, ja bym jednak ustawił taką ogólną zasadę i to jest coś, co myślę, że warto o tym pamiętać.
+ Kiedy my zaczynaliśmy swoją przygodę z IT, to nie było takich systemów. To były komputery pod biurkiem z Linuxem. Desłownie. Moim pasem był desktop, który pod spodem miał wgranego Linuxa, na którego wchodziłem przez SSH, ewentualnie wgrywało się pliki FTP.
+ I to był taki high-end, bo można było dyskietkami. Potem się pojawiły serwery dostępne do kupienia w necie. No ale tak, to były inne czasy.
+ No i właśnie. Ja bym powiedział, że to co teraz na przykład ja widzę, że staramy się unikać, nawet u nas, nawet w SSH i edukować naszych klientów, to jednak ucieczka trochę od tego infrastructure as a service.
+ To jest ryzykowne. To jest tak naprawdę proszenie się o to, że naprawdę trzeba mieć administratora systemu. Bo poziom, o którym mówimy na infrastructure as a service, to jest tak naprawdę powiedzenie, że hej, wy macie mi tylko, w sensie jakiś dostawca, macie mi tylko zapewnić sprzęt, czyli jeżeli się tam, nie wiem, proces popsuje, to macie go wymienić, jeżeli się popsuje pamięć, to macie ją wymienić i tak dalej, że to ma działać.
+ Ale wszystkie inne kwestie typu wiecie, system operacyjny, bezpieczeństwo i tak dalej są na was. Często tym zapominamy.
+ Tak, to jest jedna rzecz. Też musimy pamiętać, że są faktycznie takie przypadki, gdzie to jest wymagane przez prawo na przykład. Jakieś tam serwery, nie wiem, czy to bankowe, czy jakieś inne, nie wiem, jakieś kwestie bezpieczeństwa RODO, Nierodo, co tam sobie ludzie powymyślają. Izolacja tych danych. No i wtedy to ma sens.
+ Znaczy, trochę bym się nie zgodził, bo wiesz, izolacja danych oznacza bardziej, że baza danych gdzieś musi być. Częściej w przypadku systemów bankowych pojawi się, że to musi być on-premise, czyli w ogóle, że musisz mieć właśnie dedyka pod biurkiem.
+ Tak, tak, tak, tak. A nie, że musisz mieć infrastructure w VM-kę postawioną na droplecie czy gdzieś indziej. Ja bardziej jestem bardzo niefanem tego rozwiązania. Żeby sobie po prostu wynajmować VM-kę po to, żeby setupować całą aplikację.
+ Głównie przez to, że jeżeli was się budujecie, wiesz, fajny przykład, system bankowy i postawicie go na VM-ce, to na 100 będziecie musieli za każdym razem pilnować tych update'ów systemowych, podbijać wszystkie paczki, wszystkie luki bezpieczeństwa. Tego nikt za was nie zrobi.
+ W przypadku EAS-a, w przypadku Platforma as a Service i Container as a Service i wszystkich od w sumie Container as a Service w górę robi to za was dostawca rozwiązania. I ma taki obowiązek, że musi to zrobić.
+ Więc to jest dobrze rozumieć, które rzeczy, kto za co odpowiada. I infrastructure as a Service to jest dosłownie coś w stylu, że nie macie już tego komputera pod biurkiem, on gdzieś tam jest, gdzieś w chmurze, ale dalej to wy za ten komputer dbacie.
+ Wy musicie powgrzewać wszystkie paczki, musicie sobie wgrać ręcznie dokera. Jeżeli nie da się wgrać dokera, musicie go skompilować ze źródeł. Jeżeli kompilacja ze źródeł jest coś takiego.
+ Jeżeli są jakieś problemy wydajnościowe, to wy też musicie tam odpowiednie rzeczy pokonfigurować. Jakieś Firewalle, nie Firewalle. Generalnie dostajesz tak naprawdę pudełko, puszkę, która jest pusta i musisz teraz ją wypełnić czymś.
+ Kawałek szafy serwerowej, która gdzieś tam stoi w jakimś datacenter i masz, baw się. Tak, to jest ten wycinek 10 cm na 10 cm. My to zgasimy jak budynek się zapali. To ci zagwarantujemy i podepniemy to do internetu.
+ Dokładnie tak jest. Dlatego na przykład ja jestem bardzo niefanem IAS-a. Ja jestem o wiele większym fanem pasów obecnie i function as a service, gdzie każdy z nich ma swoje wady, każdy z nich ma swoje zalety.
+ Oddajemy pewien poziom elastyczności, ale dla mnie ten koszt jakby miał porównać ile oddaje, a ile zyskuje jest jednak bardzo na plus, na stronę ile zyskuje.
+ Ale to tak czy tak nie zmienia faktu, że my jako deweloperzy, w sensie ja i ty, powiedziałbym deweloperzy starej daty. Musimy to po raz kolejny powtórzyć.
+ Dziadersy. Dziadersy, dokładnie. To zaczęliśmy jednak właśnie od infrastructure as a service. A teraz zastanawiam się, czy gdybyś na przykład teraz komuś proponował jak ma zacząć tą przygodę z chmurą, to czy dalej byś powiedział, że powinien zacząć od tego?
+ Nie. Nie, uważam, że to nie da mu żadnej wartości tak naprawdę. Spoko, coś się dowie, coś się nauczy, ale da mu to więcej problemów niż zysku.
+ Także jeżeli to był front-end developer, to na pewno bym mu polecał zacząć od Versela, Netlify'a i w tym kierunku iść, bo powiedzmy sobie jeszcze, że te appy frontowe nie są na początku, nie mają wielkiego ruchu, więc tam można się nauczyć nie robić sobie dodatkowego problemu.
+ Ewentualnie poszedłbym potem w jakieś już deployowanie na AWS'a czy to z S3, pokonfigurowanie sobie jakiś cloud frontów i kolejnym etapem to już byłby Next i tam szukania rozwiązań, jak to poprawnie skonfigurować, bo tam zaraz ci dojdą jeszcze jakieś Edge Lambdy, tutaj jakiś server-side rendering, tutaj server-side generated strony i tam już też naprawdę można się nieźle pobawić.
+ Ale tak, na początek na pewno bym polecał Versela i powiem ci z ludźmi, z którymi rozmawiam i czy rekrutacje, jakie w TSH przeprowadzam, większość front-end developerów, czy to którzy zaczynają swoją przygodę, czy to ci, którzy już trochę lat doświadczenia mają.
+ Pytanie o deployment, tak, na Versela potrafię sobie zdeployować apkę. Także jest to na tyle proste i na tyle fajne, że wydaje mi się, że to jest wybór numer jeden i tak na razie zostanie chyba.
+ Ja z Versela jeszcze korzystałem jak on się nazywał Cite i powiem ci, czasami mam jakieś stare projekty, które sobie odpalam i tak odpalam Cite i wiesz, i wchodzę na stronę Cite'a, o nie wiem, przecież tej strony już nie ma. I dopiero podała, przecież to już Versel. Także ja jestem fanem i naprawdę polecam.
+ No, znaczy ja totalnie się zgadzam. Widzę, że w szczególności Versel na front-endzie to jest taki first choice obecnie i prawdopodobnie nie polecałbym nikomu wchodzenia w, że postaw sobie VM'kę, spróbuj tam deployować.
+ I zresztą to samo jest z back-endem. Kiedyś jak ja zaczynałem to rzeczywiście mówiłem, jeżeli chcesz sobie zdeployować stronkę to kup sobie VM'kę na OVH, postaw i wejdź tam zainstaluj i będzie działać.
+ Ale powiem ci, jakieś tam parę lat temu, niedużo, ja gdzieś potrzebowałem jakąś app'kę swoją zrobić, to dobra, idę na AWS'a i pierwsza myśl, dobra EC2, to będzie to.
+ Ja nie będę ukrywać, 8-9 lat temu, jak setupowałem jedną app'kę dla poprzedniej firmy, to pierwszym wyborem były EC2, po prostu były proste, tylko że wtedy nie było innych wyborów, praktycznie nie było innych wyborów.
+ Obecnie, jak ktoś do mnie przychodzi i się pyta co setupować, co wykorzystać do postawienia API back-endowego na AWS'ie, to powiem apprunner, bo apprunner staje się takim odpowiednikiem Heroku na AWS'ie dosłownie.
+ I gdyby ktoś powiedział, że nie chce być na AWS'ie, to też bym powiedział, spoko, Railway, Render, FlightScope, Heroku już coraz mniej, bo Heroku chyba wyeliminowało darmowy plan.
+ Tak, tak, tak, ja dostałem jakiś czas od nich maila, że albo sobie upgrade'uję, albo te moje app'ki, które mam tam postawione idą. Dobra, niech idą.
+ Mówisz, postanowiłeś podjąć tą trudną decyzję, jednak nie przynosiły takiego zysku biznesowego.
+ Jednak nie.
+ Ale my na back-end'zie mamy jeszcze jedną opcję, bo PaaS ma sens tylko wtedy, kiedy stawiacie API na ekspresie, na nestie, jakimś, o Boże, jak to się nazywało, jest nest, jest ekspres i fastify.
+ Też jak setupujecie właśnie jakieś app'ki w Pythonie, w Ruby, dot.net, Java, to jasne, wtedy PaaS'y mają sens.
+ Ale nawet nie ze wszystkimi tutaj, bo jeżeli tak naprawdę nie korzystacie z jakiegoś frameworka, który dosłownie działa jak serwer HTTP, to ja prawdopodobnie bym polecał zacząć jednak od, i to może być kontrowersyjne, od function as a service i po prostu zacząć od LAMPT.
+ Bo LAMPT albo Cloud Functions albo Azure Functions, bo te rozwiązania po prostu eliminują wam trzy czwarte roboty, którą byście mieli gdziekolwiek indziej.
+ Postawienie głupiego API na LAMPT, takiego prostego API, to jest ściągnięcie jakiegoś frameworka, czy to SST, czy SAM, czy na przykład serverless framework i kliknięcie deploy.
+ Jestem w stanie postawić API w trzy minuty, takie które będzie działać.
+ Bez żadnej dodatkowej roboty, bez żadnej dodatkowej roboty. I to jest fajne, to jest fajne, to od razu widać te zmiany.
+ Da się też skonfigurować te narzędzia, bo to jest fajne, że narzędzia są ciekawe, że da się je zrobić tak, że działają rodem jak webpack.
+ Że wiesz, piszesz kod, a on od razu jest zdeployowany. I co ciekawe, ja ten wniosek dopiero wyciągnąłem po tym, jak jeden z front-endowców zaczął używać LAMPT.
+ Bo pamiętam, wiesz, kiedyś był taki zamysł, że front-endowcom łatwiej wejść w Nest.js lub Expressa.
+ I powoli zaczynam się łamać i uważać, że tak nie jest.
+ Chłopaki słyszycie?
+ W sensie inaczej. Czekaj, czekaj, czekaj.
+ Powoli zaczynam się łamać i mówić, że wcale nie jest im łatwiej wejść w te rozwiązania, bo potem nie potrafią ich zdeployować.
+ Natomiast jest im łatwiej pokonać trochę ten mur serverlessa, ale potem w ogóle o tym nie myśleć o deployu, tylko od razu mieć to gotowe.
+ I ten próg wejścia jest minimalnie większy, ale bardzo szybko się spłaca.
+ I to zobaczyłem po prostu na kilku frontach, którzy zaczęli robić API na lambdach.
+ I to nie boi ziemia tempo developmentu, które mieli przed, jak robili właśnie na API expressowe czy inne, kontra API serverlessowe.
+ Pomimo, że narzędzia i podejścia są praktycznie jeden do jeden tożsame.
+ Ta kwestia, wiesz, że nie trzeba myśleć o infrze, nie trzeba myśleć o deploymentie.
+ To jest super, nie?
+ To eliminuje wszystko. I właśnie dlatego będę bronić tego podejścia, że jakbyście mieli zaczynać od czegoś,
+ to albo pass, albo fast. To są jedyne dwie słuszne opcje. Albo function as a service, albo platform as a service.
+ Jak się czujecie już pewnie, to dopiero wtedy kombinujcie z tym, żeby zacząć rozumieć, nie wiem, jak działa ECS,
+ jak działa takie setupowanie bardzo rozbudowanych kontenerów.
+ Tak, bo stracicie na to dużo czasu, dużo energii, dużo nerwów, a finalnie będziecie mieć to samo, co na passie.
+ Dokładnie tak będzie. A prawdopodobnie nawet mniej w początkowym okresie, bo wiecie,
+ pasy to nie tylko kod. To jest monitoring, to są te preview environment, to jest pewien poziom security.
+ To jest dużo takich rzeczy, których prawdopodobnie na początku nie myślicie, a okaże się bardzo szybko, że będziecie je potrzebować.
+ To out of the box dostajemy nawet na AWS'owym apranerze, na cloudranie GCP'owym itd.
+ Wszystko to tak naprawdę tam będzie. Ale prawdopodobnie nie dostaniecie tego out of the box, jeżeli zdecydujecie się na ECS'a,
+ na AKS'a, EKS'a, Google Kubernetes Engine, Cloud Kubernetes Engine na GCP'ie itd.
+ No właśnie. A ciekawy jestem, czego wy używacie tak naprawdę na co dzień, deployując swoje aplikacje.
+ Dam sobie obciąć paznokcie, że front-endowcy będą pisać w komentarzach albo na Discordzie, że to wersel.
+ Ale czujesz tak bezpiecznie, Andrzej? Czemu tylko paznokcie?
+ Bo ktoś może chcieć mi zrobić nazwę i napisać nieprawda.
+ Nie no, Andrzej, ale nie możesz nie ufać naszym słuchaczom.
+ Nie no, ja im ufam. W stu procentach. Ufam, że w stu procentach będą chcieli mi zrobić sobie jaja.
+ No ale ciekawe, jak to właśnie wygląda na back-endzie, bo tu jest dużo więcej tych zawiłości, możliwości itd.
+ I to by było bardzo ciekawe zobaczyć, jak wy sobie z tym radzicie.
+ Dokładnie. Dokładnie, ja się zgadzam. Bardzo chętnie bym chciał usłyszeć, czy to zobaczyć na naszym Discordzie, czy w komentarzach,
+ jakich platform do deployowania aplikacji wy wykorzystujecie, jakie serwisy, ewentualnie jakie rozwiązania.
+ Bo my tu wymieniliśmy tylko kilka, a jednak tych rozwiązań wiemy, że na pewno są setki i fajnie byłoby poznać ich plusy i minusy.
+ Właśnie po to, żeby tak trochę odblokować tą wiedzę o tym, co tak naprawdę teraz można wykorzystywać do deploymentu.
+ Bo prawdopodobnie nie ma złych rozwiązań. Prawdopodobnie każde z nich sprawdza się w konkretnych sytuacjach i warto wiedzieć po prostu dlaczego.
+ Warto wiedzieć, tak jak my to zawsze tutaj mówimy, rozszerzać ten swój pas Batmana i ten toolbox, który sobie tak naprawdę tutaj budujemy.
+ Jeszcze dzisiaj o harcerzach nic nie mówiłeś.
+ To nie będzie dzisiaj o harcerzach. Dzisiaj o harcerzach nie będzie.
+ Dobra Andrzej, myślę, że na tym możemy powoli kończyć nasz odcinek. Mam nadzieję, że wyciągniecie z niego właśnie to takie typowe mięso.
+ I w szczególności zachęcam do pobawienia się właśnie pasami. Wszystkimi tymi pasami, które tutaj dzisiaj wspomnieliśmy.
+ No i tak jak powiedzieliśmy, jeżeli macie od czegoś zaczynać, to albo Function as a Service, albo Platform as a Service,
+ albo Pass as a Service. Albo Platform as a Service, albo Function as a Service. I właśnie te rozwiązania spróbować po prostu zmasterować i dopiero potem iść tak naprawdę poziom wyżej.
+ Zarówno na front-endzie, jak i na back-endzie nie ma znaczenia i tu, i tu. Tak naprawdę wszystkie te rozwiązania są możliwe do wykorzystania.
+ Standardowo zachęcamy was do zostawiania komentarzy, do podsyłania maili na podcast małpa.tsh.io, do dołączenia do nas na community.tsh.io/programowanko
+ i komunikowania się z nami bezpośrednio. Można też standardowo wykorzystywać LinkedIna i ja, i Andrzej. Jesteśmy dość aktywni i odpisujemy na bieżąco.
+ No i co? Standardowo łapki w górę, suby, lajki, komentarze. Coś tam jeszcze było? Chyba wszystko. Chyba wszystko. Dzięki wielkie za ten odcinek i do usłyszenia. Cześć.

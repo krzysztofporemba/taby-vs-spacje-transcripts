@@ -1,0 +1,360 @@
+ HTMX to jest właśnie troszeczkę powrót w tym kierunku.
+ - Ukłon do dinozaurów programu, nie? - Ukłon do dinozaurów, czyli dla nas.
+ To już tutaj mamy dowolność tak naprawdę, bo możemy jakikolwiek...
+ - Byle to wypluło HTM-a. - Przyznaj się, robisz to z M-em?
+ Ha, ha, ha, nie.
+ Nie, M to jest zupełnie inna bajka.
+ W pewnych kombinacjach trigeruje się nie jeden raz,
+ tylko dziesięć razy i się w ogóle nakłada.
+ I w którymś momencie tę odpowiedź, ten request do back-endu to nie leci co dziesięć milise...
+ tam nie wiem, sto milisekund, tylko w sumie co milisekundę i się wywala przeglądarka.
+ - Rozwywala się. - Tak.
+ Bakiem też może do DOS-a dostać, nie, bo...
+ Wiecie, to brzmi trochę abstrakcyjnie, nie?
+ - Ale to są naprawdę prawdziwe case, które kiedyś widziałem. - Tak, tak.
+ (muzyka)
+ Witam wszystkich w kolejnym odcinku Taby vs. Spacie.
+ - Adam Polak. - Andrzej Wysoczański.
+ Codziennie pracujemy w The Software House,
+ gdzie budujemy fajne aplikacje chmurowe i webowe.
+ - Tak jest. - Dokładnie.
+ A dodatkowo dzielimy się całą taką wiedzą i biznesową i techniczną właśnie w tym podcastie.
+ I dzisiaj w sumie będzie o technicznym temacie.
+ Tak, na pewno bardzo technicznym, ale chyba nie będziemy wchodzić aż tak bardzo w szczegóły.
+ - Chociaż zobaczymy. - Zobaczymy, nie wiem.
+ Ja przez cały weekend ćwiczyłem na worku bokserskim, żeby tutaj dobre ciosy wymierzyć,
+ bo to jest temat, który bardzo mnie się podoba, bo będziemy bić w coś, co...
+ Mam doświadczenie.
+ Czekaj, co ty lubisz bić?
+ W co?
+ Co? Andrzej, trzymajmy się.
+ Ja jestem wielkim fanem frontendu, wszyscy o tym wiedzą.
+ Tak, wiemy, wiemy bardzo, a ja jestem wielkim fanem backendu, więc dzisiaj mamy idealny temat,
+ bo porozmawiamy trochę o przerzucaniu frontendu na backend i dodawaniu styli.
+ O, tak bym to mówił.
+ W sumie racja, tak, dokładnie, czyli moje ulubione tapetowanie.
+ Tak, tak, czyli coś, czego będziesz się musiał wkrótce nauczyć w końcu.
+ Spokojnie, ja swój kierunek już zmieniłem, teraz ostatnio zajmuję się gen.ai.
+ Okej, okej, dobra.
+ Więc specjalnie stwierdziłem, że jak widzę, w którym kierunku idzie frontend i backend, to się ewakuuje.
+ Może to jest dobry ruch, ale porozmawiamy dzisiaj o HTMX albo HTMX.
+ No i ja nie jestem jakimś twardym zawodnikiem, który będzie się tutaj z tobą pojedynkował w tym temacie,
+ dlatego zaprosiłem do podcastu zawodnika, który jest z mojego teamu frontendowego, aczkolwiek backend też poruszy.
+ Dlatego ja się trochę cieszę, że zaprosiłeś właśnie tą osobę, bo chciałbym tylko przypomnieć, że przez długi czas robił rzeczy backendowe.
+ Nieważne, stanowisko ma wpisane frontend.
+ Stanowisko nie ma znaczenia, liczy się stan umysłu.
+ Tak jest, ale jest dzisiaj z nami Wiktor, Toporek, Król Elma i wszystkiego, co jest związane z programowaniem.
+ I TypeScripta.
+ TypeScripta frontu, backendu i czego ty go sobie będziecie chcieli. Cześć, Wiktor.
+ Cześć, cześć, miło mi. Myślę, że możemy powiedzieć witamy ponownie.
+ Tak, Wiktor nie jest na nas pierwszy raz. Podlinkujemy też poprzedni odcinek z Wiktorem.
+ Pamiętam, że ludzie nas prosili, żeby Wiktor był ponownie.
+ Tak, tak, tak. No, że widzisz, jesteś popularny dzięki komu tutaj.
+ Dokładnie, community, wiesz, taby versus spacje, domaga się więcej Wiktora, więc Wiktor się pojawia.
+ Wnowu w temacie, który będzie kontrowersyjny.
+ Co? No, najlepsza osoba do takich tematów.
+ No właśnie, Wiktor, HTMX. Co to właściwie jest?
+ Co to jest, co to jest? No, nie ukrywam, że trochę na tym frontendzie nam się tutaj tego, mamy troszeczkę dość tego JavaScriptu.
+ Trochę problemów w nim mamy, no bo tutaj coraz, coraz więcej, coraz, już wiele lat mamy taki, taki problem, że nam puchną.
+ Jakim byśmy to frameworku nie pisali? Czy to, jak to były te początki Angulara?
+ Potem, potem wiadomo, tam rozpropagował się bardziej ten React i inne tego typu frameworki.
+ Trochę zaczęliśmy tutaj mieć różnych problemów, a HTMX to ja bym powiedział tak pokrótce, że to jest troszkę ukłon w kierunku tego, co już było wcześniej, jeszcze zanim mieliśmy te skomplikowane SPA-ki.
+ Może ktoś jeszcze pamięta te czasy, jak mieliśmy taki stack typowo, na przykład PHP, tutaj zwykły HTML, gdzieś tam wysyłaliśmy jakieś formularze.
+ Jak chce, trochę jQuery.
+ Jest jQuery w końcu.
+ Czekałem na to.
+ No i tak, AJAX to już było, to było już coś. AJAX to już jest Web 2.0.
+ Tak, tak.
+ I HTMX to jest właśnie troszeczkę powrót w tym kierunku.
+ Ukłon do dinozaurów programu, nie?
+ Czyli dla nas.
+ Trochę właśnie ukłon kierunku też w ogóle HTML, bo tak naprawdę od HTML5 praktycznie mało się wydarzyło w jakichś takich większych zmian.
+ Więcej tych przeglądalek się tam zmienia na poziomie jakiegoś API dostępnego, mamy różne urządzenia.
+ A tutaj, no, HTML praktycznie zostaliśmy na tym etapie, że tylko dodaliśmy tam jakieś nowe tagi, które łatwiej są, ulepszają troszeczkę nam...
+ Struktury.
+ Struktury, tak, tak, strukturę.
+ A tymczasem na przykład nie jestem pewien czy dzisiejsi deweloperzy w ogóle są, czy pamiętają albo czy w ogóle wiedzą, że można na przykład komunikować się z back-endem bez użycia JS-a na przykład.
+ Bez użycia Axiosa.
+ No.
+ Sorry, bez użycia fetch-a, bo teraz to fetch.
+ A już nie powiem o tym, że w ogóle może nie być tym JS-a, bo mamy na przykład formularze, no i mamy zwykłe linki, chociażby mogą nam zrobić getta.
+ I właśnie HTMLx to jest próba jakby zastanowienia się nad tym, co jakbyśmy oddali więcej władzy temu HTMLowi i bez tego JS-a i może takie zastanowienie się może jak mógłby teoretycznie na przykład wyglądać taki HTML6, nie?
+ Który by spełniał nasze, to co potrzebujemy w naszych aplikacjach, nie?
+ Dla mnie to jest właśnie super spojrzenie, nie? Że jakby mógł wyglądać taki web development w świecie, gdzie wcale nie potrzebowalibyśmy, nie wiem, za każdym razem budować jakiejś abstrakcji na HTTP, żeby móc sobie robić endpointy, jakąś komunikację.
+ Wiecie, nawet jak używamy Axiosa, nawet jak używamy jakiejś, nie wiem, React Query, jakichś bibliotek do tego, to to dalej widać, że po prostu mega dużo takiego boilerplate'u musimy robić, bo znowu trzeba stworzyć klienta, podpiąć, wykonać tam, nie wiem, request postowy, coś w tym stylu.
+ Bardzo dużo takiego niepotrzebnego kodu tworzymy.
+ Na samym początku powiedziałaś właśnie, że, wiesz, że powstawały nowe framework i tak dalej. Ja nie wiem, czy pamiętacie jaki był kiedyś taki, taka obietnica, jak pojawił się, jak pojawił się React, jak te komponenty na początku wtedy wyglądało, co tak naprawdę React robił albo do czego był promowany, jeszcze zanim tak naprawdę weszliśmy w cały ten świat, robimy ogromne SPA'ki, nie?
+ Pamiętam pierwsze przykłady na stronie Reacta, jakie były, tam bodajże chyba był albo kalkulator, albo jakiś kanter, coś w tym stylu.
+ Tak, kanter zawsze był i kalkulator.
+ I pamiętam jak to wtedy, wiesz, tak patrzysz na to mówisz, o jakie fajne, takie modularne, nie? Takie proste.
+ Można przenosić.
+ Można przenosić, nie? A teraz tak spojrzę na obecne appki i tak, o jakie fajne, proste.
+ A czy tak, no powiedzmy sobie szczerze, skomplikowalność dzisiejszych aplikacji frontendowych sięga już naprawdę sufitów, nie?
+ Jest tak.
+ Nie wiem, czy jesteśmy to w stanie jeszcze bardziej skomplikować. Na pewno jesteśmy, dobra, to na pewno jesteśmy.
+ Nie wierzysz frontendowcy.
+ Nie no, wierzę w to, że są w stanie upraszczać swoją pracę, a niekoniecznie ją komplikować. I może faktycznie dochodzimy już do takiego momentu, że
+ hej, kurczę, może da się to zrobić prościej, nie? Może nie musimy aż tak kombinować, żeby wyświetlić tą tabelkę z danymi.
+ Dokładnie, nie? Może nie potrzeba, wiesz, aż tyle dodatkowych rzeczy, żeby wysłać formularz, żeby, nie wiem, wysłać jakieś dane, nie?
+ Może da się to zrobić jakiś prościej, nie? Bo tak, żeby tu, wiesz, ustawić pewien ton, nie? Tak naprawdę HTML to nic innego, jak dodanie
+ pewnych dodatkowych atrybutów do HTML-a, które w dużym uproszczeniu pozwalają nam obsługiwać pewną komunikację pomiędzy aplikacją a serwerem, łącznie z tym, że potrafią nam
+ zastępować pewne, nie wiem, takie gotowe, sprawdzone patterny typu, nie wiem, renderujemy coś na serwerze, ma się pojawić na back-endzie, nie?
+ Ma się pojawić na front-endzie. Tu nie lecą JSON-y, tylko dostajemy od razu gotowy kawałek kodu, który sobie gdzieś tam w odpowiednim miejscu w naszym pliku HTML
+ wyświetlamy, nie? To bardziej w tym kierunku idziemy. No dobra, ale tak patrząc na to, no i teraz zastanówmy się, OK, prosta strona, jestem w stanie sobie to wyobrazić,
+ używamy jakiegoś HTML-a, ale co w przypadku, jak mamy jakąś dość zaawansowaną aplikację? Jak w takim przypadku sobie moglibyśmy radzić bez tego JavaScriptu,
+ bez tego skomplikowania SPA-ek itd.? To właśnie też zależy od tego, ile tej logiki potrzeba nam na kliencie tak naprawdę, nie? No bo jeśli, no generalnie,
+ jeśli byśmy chcieli zbudować na przykład jakieś, nie wiem, coś a la Google Mapsy, gdzie jest dużo interakcji, no to wiadomo, że takie rozwiązanie się nie sprawdzi,
+ bo to jest po prostu rozwiązanie, które jakby przerzuca więcej na back-end i no, też on działa w ten sposób, HMX, że zapinamy się na jakiś tam event, to znaczy jakieś zdarzenia gdzieś tam
+ w tym domie, no ale pytanie teraz, czy jest sens na przykład, nie wiem, przy ruszeniu myszki, żeby za każdym razem jakiś request leciał, nie? No, dokładnie. Więc to już jest właśnie rola klienta.
+ Tylko też z drugiej strony pytanie, ile z tych rzeczy, które zrobimy na kliencie, czy naprawdę tego potrzebujemy? Czy niektóre rzeczy jakieś takie wodotyrskie na przykład czasami chcemy zrobić?
+ To czy to nie można po prostu jakimś CSS-em ogarnąć czasami, koniecznie potrzebujemy do tego JS-a? Wiesz, ja bym na to spojrzał z takiej perspektywy, że jest kilka rzeczy,
+ które bym powiedział, że w obecnej formie HTMLX-a jako pojedynczej biblioteki na pewno byłyby mega ciężkie do wyskalowania, nie? Fajny przykład podałeś, że można, że to działa na eventach, nie?
+ Natomiast to ma też pewne ograniczenia, nie? Bo jednym z takich głównych eventów, które tam się pojawia, jest event do konfigurowania requestu, nie?
+ I teraz wyobraźcie sobie, że jesteście na jednej stronce i macie konfigurować jeden request, to spoko, ale my zazwyczaj, jak jesteśmy na jednej stronce, to nie robimy jednego requestu,
+ tylko robimy, nie wiem, tam 20 powiedzmy, nie? Albo w różnych kombinacjach, ich może być więcej lub mniej. I teraz dalej masz ten jeden event, nie?
+ I wyskalowanie tego wymaga jednak trochę zmiany podejścia, jakichś patternów, które pozwalałyby to robić, utrzymywać, bo nie wyobrażam sobie, że, wiecie, mam jedną funkcję do obsługi
+ i nagle robię ifa, że if to jest to i to, to zrób to, a jeżeli to, to zrób tamto.
+ Trafny punkt, jeśli chcemy, ale tutaj znowu to sporadza się do tego, że tutaj chcemy jednak jakąś logikę mieć, że np. te requesty nie mogą sobie iść tak, jak są zadeklarowane, tylko chcielibyśmy, no dobry przykład to jest np.
+ jeśli byśmy chcieli, w przypadku logowania np. chcielibyśmy robić to przez header na przykład, nie? No to trzeba jakiś JS jest jednak potrzebny tutaj, jakiś tam interceptor musimy napisać, który będzie nam
+ gdzieś dokładał do tych requestów ten token na przykład, którym się zalogowaliśmy, nie?
+ I analogicznie, wiesz, że jeżeli dostajesz, bo HTML pozwala też przyjmować, wiesz, normalne JSON-y, nie? Dostajemy JSON-y i reagujemy na nie, nie? Natomiast to oznacza, że wtedy prawdopodobnie potrzebowalibyśmy jakiejś mapery, nie?
+ I teraz, wiesz, to jest takie, wiesz, im bardziej coś skomplikowanego będziemy musieli robić, tym więcej tego JS-a i tak będziemy musieli mieć.
+ Natomiast to dla mnie nie jest problem. Dla mnie bardziej problemem jest, że wtedy tak naprawdę i tak wejdziemy znowu do takiej, w którymś momencie do takiej pozycji, że i tak będziemy musieli sobie to opakować w jakiś pseudo framework albo jakąś architekturę, żeby móc tak naprawdę, tylko tym razem nie będziemy budować tego kodu, takiego nazwijmy to komunikacyjnego, tylko bardziej będziemy budować częściej ten kod taki, nie wiem, procesujący, mapujący rzeczy, nie?
+ No okej, zaraz znowu dojdziemy do momentu, gdzie potrzebujemy jakiś framework i łatwiej będzie użyć gotowego frameworka, który już to wszystko ma, nie? I znowu zatoczymy koło i za pięć lat od wejścia htmx-a wrócimy do Reacta, Angulara, View, Svelte i innych frameworków, nie?
+ Dlatego ja patrzę na trochę inne cechy fajne, które mi się podobają w htmx-ie i to są takie trzy cechy, nie? Pierwsza rzecz, że to jest standardowy myk, że każda nowa biblioteka uczy się na błędach poprzednika albo rozumie jakie rzeczy będą wymagane, oczekiwane, nie?
+ Do tej pory, jak potrzebowaliście robić requesty do API i podpiąć WebSockety, to zapewniam was, że już macie dwie biblioteki, które używacie, nie?
+ No okej, no.
+ Jak używacie server-side eventy, to jest trochę łatwiej, ale no to raczej nie jest aż tak popularne, więc raczej mamy WebSockety, nie?
+ To jest dla mnie fajne w htmx-ie, że ma, to wsparcie działa w różny sposób, jest w becie, ale że ma od razu tak naprawdę wybudowane, powiedzmy, te nowoczesne sposoby komunikacji, nie?
+ Druga rzecz, która mnie się podoba, to jest prostota zaimplementowania pewnych patternów, które stosujemy dość często, nie?
+ Paterny typu long-polling, patterny typu jakieś cykliczne odpytywanie out of the box. Jasne, to możemy też mieć w Accio się zaimplementować sobie jakimś interceptorem czy czymś, nie?
+ Da się to zrobić, będzie wymagało dodania jakiejś dodatkowej libki na 99%.
+ Tak, sorry Andrzej, ja jestem cięty ostatnio na lipki, nie? Ta lipka pewnie będzie miała tam is-even albo is-ot pod spodem, jak wszystkie lipki, ale summa summarum po prostu będziemy musieli dodać trochę kodu, nie?
+ I to też jest ok, bo to sprawia, że lipki się używa po to, żeby było szybciej dostarczane, nie?
+ Natomiast, wiesz, dla mnie po prostu te pewne powiedzmy takie oczami back-endowca, rzeczy, które po prostu mogę mieć od razu są dla mnie mega, mega, mega fajne.
+ A to, co na końcu do mnie przemawia w pewny sposób, nie użyłbym tego oczywiście teraz w naszych najbardziej kluczowych aplikacjach w TSH i dla naszych klientów.
+ Uważam, że to nie jest jeszcze ten moment, ale widzę takie światełko w takim tunelu, nie?
+ Że gdzieś tam jest ta możliwość, że w przyszłości uda mi się w końcu zbudować taki naprawdę superprzenoszalny komponent, nie?
+ Że zbuduję sobie, nie wiem, formularz kontaktowy, który będzie miało HTML, jedyne, co to będę musiał zmieniać w tym formularzu, to jest URL w atrybucie, a wszystko inne będzie od razu gotowe,
+ bo sobie jeszcze tam podepnę tailwinda, że to będzie już wyglądać.
+ Kiedyś działały strony zbudowane na HTML-u i PHP.
+ I to było dobre. I to było dobre, bo wiesz, dla mnie na przykład bardzo często stronki od strony takiej biznesowej to powinny być klocki, nie?
+ A jedyne, co się powinno zmieniać, to design, nie? A funkcjonalność, jest wiele takich modułów, które są bardzo powtarzalne.
+ Jakbyśmy wzięli nasze, wiecie, stronki, które budujemy, to czym się różni najczęściej tabelka w jednym miejscu od drugiego, nie?
+ Najczęściej w takich, nie wiem, back-office'owych aplikacjach te tabelki to jest 1 do 1 to samo, dlatego powstał, nie wiem, jakiś XJS kiedyś w przeszłości, nie?
+ Bo to jest kurczę praktycznie to samo. Różni się ilość kolumn i może, że tutaj jest opcja usuń, a tutaj tej opcji usuń nie ma, tu jest edycja, tu nie ma, nie?
+ Koniec, nie?
+ Tak, właśnie po prostu potwierdzasz swoją wypowiedzią tą, że HTMX jest stworzony dla back-endowców.
+ A ja bym tu dorzucił jeszcze jedną rzecz, taką ciekawą, na co możemy też zwrócić uwagę z punktu widzenia właśnie też dewelopera.
+ Na przykład debagowanie, nie? Jeśli kompilujemy sobie jakąś appkę na przykład, czy to właśnie w Nextie, czy w jakimkolwiek frameworku, to wszystko nam się sprowadza do takiego właśnie skompilowanego JS'a
+ i tak naprawdę, kurczę, JS powstał z tą myślą, że to będzie taki tylko dodatek, nie?
+ Tak, to miała być przyprawa. A tutaj mamy taki zminifokowany kod, który gdzieś tam jest poszatkowany i teraz dużą zalecą JS'a było to, że tak naprawdę odkąd na przykład zyskaliśmy te dyftulsy,
+ że możemy sobie tam gdzieś na przykład w konsoli coś tam porobić, nie? A tutaj mamy, żeby zobaczyć jakiś efekt, musimy odpalać jakiegoś właśnie, musimy w ogóle mamy ten step całej kompilacji, mamy jakieś buildy
+ i mnie na przykład męczy takie problemy typu, że tam w webpacku coś tam się nie dogaduje, na przykład gdzieś tu mamy jakąś wtyczkę, która tam gdzieś nam kompiluje jakieś SVG do komponentu reactowego,
+ ale na przykład w tym projekcie mamy jeszcze jakąś inną libkę i to nam się kłóci i potem debugujemy takie rzeczy, a tutaj mamy uproszczenie, że mamy, tak naprawdę patrzymy na to jak zwykły HTML,
+ który bardziej deklaratywnie na to patrzymy, nie? W ten sposób może.
+ Wiktor, musiał mieć po prostu trudnego task'a u siebie w projekcie.
+ Z jednej strony, bo też żeby tutaj oddać taki, tak mówić prawdę, nie? Nie powiem, że debugowanie tego HTML jest najbardziej przyjemne.
+ Szczerze, jeżeli gdybym wziął, gdybym porównał debugowania HTML do debugowania niektórych sytuacji reactowych, kiedy masz za sobą i to jest ważne, masz za sobą cały React DevTools'y ze całym, wiesz, setem narzędzi,
+ to pewnie bym powiedział, że no w sumie nieźle się go debuguje, ale gdybym to wywalił, gdybym wyeliminował to kompletnie.
+ Ale to jest część tego framework'a.
+ Dobra, to analogicznie ja zaraz mogę zbudować sobie tool'a do debugowania HTML.
+ Tak, ja się zgadzam tutaj jak najbardziej. Zgadzam się z tym jak najbardziej.
+ Pytanie, czy w ogóle tego HTML chcemy debugować, nie? Bo to już moim zdaniem to już jest coś nie tak, to nie jest już dobre rozkosowanie.
+ To jest wina wakendu.
+ Żebyś wiedział.
+ Ale tak będzie, nie? To jest prawda.
+ Tak, no bo też, właśnie to jest ciekawy też temat jak testować takie aplikacje, nie?
+ No bo tutaj, co będziemy testować? Czy tak naprawdę tutaj, czy to jest sens testować jakiś deklaratywny widok?
+ Czy może lepiej jest testować, większy sens miałoby testować te same te requesty, nie?
+ Czyli co back-end nam zwraca, nie?
+ Tak, tak.
+ Bo tak naprawdę tutaj nie ma...
+ Tu nie ma czego testować, no.
+ Wiesz, i w praktyce tak naprawdę mówimy, że przenosimy dużą część testów na back-end,
+ który prawdopodobnie i tak to testuje, bo bardzo często najpopularniej, wiesz, my i tak testujemy wszystkie end-pointy, które mamy wystawione, nie?
+ Czy dane są poprawne.
+ Na froncie nam wtedy zostają testy end-to-end, żeby to, wiesz, było przeklikane, czy faktycznie działa i tyle, nie?
+ No wiecie, tak szczerze, co robi HTML, jakie ma feature, nie? Robić requesty dowolne HTTP, walidować dane wysyłane w tych requestach, nie?
+ Podmieniać te...
+ Elementy.
+ Podmieniać elementy, ewentualnie wyświetlać pewnymi kondycjonalami jakieś loadingi i tak dalej, czyli tego typu rzeczy.
+ Tak, jakieś płynne przejścia ewentualnie.
+ Tak, jakieś płynne przejścia, nie?
+ Dla mnie to jest, wiesz, wszystko to, co kiedyś sobie mogliśmy, wiesz, opakowywać właśnie w jakiś Axios adapter albo inne coś,
+ plus jakieś tam smaczki związane właśnie z taką logiką, że za moich czasów, jak jeszcze był Redux, to...
+ Ej, Redux wcale nie jest.
+ Dobra, to jak się go bardzo często używało, to to jest to, co zazwyczaj się miało w jakimś tam stanie i kontenerze, że jeżeli się zmieni to, to podmień to, nie?
+ I to jest dokładnie to samo, co mamy teraz w tym, w HTMXie i eliminuje nam, jeżeli mamy tam, jak to się nazywa, infinite scroll, tak?
+ Jak mamy ten loader, tak naprawdę, wiesz, że scrollujemy, nie?
+ No to eliminuje nam konieczność wgrania libki do tego, nie?
+ Bo praktycznie, automatycznie potrafi to obsługiwać, tam są pewne triki, jak to robić, historię, wszystkie te rzeczy też zyskujemy, nie?
+ Więc to jest takie coś, co tak naprawdę to nam daje.
+ Tam nie ma w ogóle jakiejś takiej, gdybyśmy mieli logikę biznesową na froncie, jakąś konkretną, wiesz, logikę domenową, to oczywiście tego nie ma, to by trzeba było implementować, więc dalej to by zostało.
+ Ale obecny standard, który tak dość często widziałem w wielu aplikacjach, to jest, żeby właśnie tą aplikację taką domenową i tak separować trochę od tego frameworka, nie trzymać go mocno spiętego, tylko jednak tak...
+ Out, nie? Więc to też był taki normalny JS, który pisaliśmy, nie?
+ No okej, no ja tego htmx'a widzę też, wiesz, w takim kontekście wszystkich landing page'y, WordPress'a nowej wersji, łączenia tego z CMS'ami, story block'ami i tak dalej, nie?
+ Gdybym miał teraz budować landing, to zresztą mieliśmy taką rozmowę, nie? Że mieliśmy coś prostego do zbudowania i wiesz, i dosłownie się zastanawiałeś.
+ Tak, dosłownie się zastanawiałem, czy chcę mi się teraz setupować całego React'a z jakimiś webpackami, innymi shitami, zamiast po prostu se walnę po prostu htmx'a, tu se poustawiam, zrobię ten czysty html.
+ To chyba wystarczy go wrzucić i...
+ I dziękuję, nie? Done, nie?
+ Właśnie, a czy któryś z was, bo ja się przyznaję, że nie, sprawdzał albo poczytał coś na temat performance'u i jaką się ma w stosunku do innych rzeczy typu Next, server site rendering'em, jakieś Nuxty i tak dalej?
+ To jest jakoś dobre pytanie, nie? Bo wiesz, perspektywy wszystkich framework'ów typu Nuxt, typu React Angular, no to jednak mamy tą obietnicę, że Shadow DOM jest lepszy niż...
+ Tak, w Ferrari wśród domów.
+ Tak, w Ferrari wśród domów, a tutaj jednak operujemy bezpośrednio na normalnych obiektach, natomiast tu jest ta różnica moim zdaniem, że jednak mówimy o czymś, co się będzie w większości i renderowało i działo na back-endzie, nie?
+ Więc nie mamy jakichś takich liczb, bo jednak nikt tego nie wykorzystał bardzo efektywnie na większą skalę.
+ Też benchmarki kłamią.
+ A benchmarki też kłamią.
+ Natomiast ja jednak bym się nie spodziewał i to może być zaskoczenie, ale jednak bym obstawiał, że wersja, która jest obecnie wcale nie będzie...
+ Nie będzie szybsza i właśnie do tego...
+ Aż tak szybsza.
+ Tak, jednak tutaj dostajemy cały kod do wyrenderowania i tak dalej. W przypadku jakiejś SPA-ki dostajemy JSONa, przeważnie, nie?
+ Czyli dostajemy JSONa, którego sobie gdzieś tam podmieniamy sobie parę elementów w tym Shadow DOMie, więc tutaj faktycznie ten performance to może nie być klucz.
+ Raczej bym się skupiał tutaj, że łatwość i prędkość tworzenia tych aplikacji będzie grała kluczową rolę, nie?
+ No i wiecie, tu jest jeszcze jeden aspekt.
+ Znaczy, to akurat w tej sytuacji prawdopodobnie działałoby dobrze.
+ To jest aspekt, no...
+ Nie bez powodu mamy Nexta, mamy Nuxta, mamy wersję serwerową Angulara właśnie pod SEO, nie?
+ Tu, no, większość tych requestów, które, jeżeli byśmy przypadkiem schowali sobie wszystko za Ajaxem, no to wracamy do punktu wejścia, wszyscy wiemy, gdzie, jak to działało, nie?
+ Natomiast, no, żeby nie było.
+ Tu mamy pewną kontrolę, bo na początku musimy tę stronę wyrenderować, więc już na dzień dobry możemy tak naprawdę, powiedziałbym, wziąć ten aspekt SEO pod uwagę, od razu wszystko ładnie wyrenderowane.
+ Pierwszy widok, wszystkie dane ma, serwer tutaj załatwia sprawę, wchodzimy na następną stronę, ona...
+ Zależy się od tego, jak do tego podejdziemy, no to albo będziemy obsługiwać ten aspekt automatycznie, albo nie, nie?
+ Że ten request, nie wiem, że dane się wyrenderują lub nie.
+ Natomiast znowu to jest tak naprawdę wielki powrót, ogromny powrót do czasów PHP, tak jak powiedzieliście, PHP, HTML i jQuery do dodawania smaczków, nie?
+ Tak, to jest twig na sterydach, powiedzmy ze szczerze.
+ Do tego się to sprowadza.
+ No tak, no tutaj jeśli mamy właśnie Nexta, to jest taki back-end-for-front-ends trochę, nie? Bo jakby back-endowcy nie mogą nie rozumieć tych problemów, czasami nie mają też doświadczenia czasami z problemami takimi typowo frontowymi, których nie da się czasami załatwić po samej stronie klienckiej, nie? I to jest też taki dosyć ważny punkt.
+ Tylko też, też ja bym też zapytał od tej strony, czy czasami, czy my potrzebujemy API jakiegoś, czy nie potrzebujemy też API, bo czasami jest też tak, że budujemy coś dwa razy, bo przykładowo robimy, chociażby z punktu widzenia np. typowania, coś na back-endzie dając tam wypluwamy.
+ I też na front-endzie musimy to gdzieś tam właśnie ten JSON przepasować i zdarzają się takie problemy, że jakiś tam kontrakt jest gdzieś zepsuty i front-end czegoś oczekuje, czego tak naprawdę nie powinien mieć.
+ No jakiś undefined gdzieś tam nam się wyrenderuje albo jakiś nam na front-ie, gdzie nie spodziewaliśmy się.
+ I teraz pytanie właśnie, czy my chcemy czasami sobie dokładać tej roboty, że i tu, i tu próbujemy utrzymać jakieś właśnie np. czy to jakieś typowanie, czy np. jeśli często się też rozwiązuje w ten sposób, że gdzieś tam jakiegoś GraphQL-a się dodaje.
+ I tutaj kolejny problem nam dochodzi, bo tutaj back-end musi zezwolić na jakieś query i front-end, jakby dużo logiki jest po stronie front-endu, który gdzieś musi zbudować te zapytanie.
+ Ale teraz pytanie np. z punktu widzenia security, czy my przypadkiem gdzieś tam nie zrobimy jakiejś takiej luki, że front-end teoretycznie może o coś więcej zapytać niż powinien i to nam przejdzie.
+ A tutaj jakby gdybyśmy to wszystko sobie przenieśli na back-end i renderujemy sobie tylko HTML od razu, no to ta sprawa nam tutaj odpada, upraszcza nam się, bo praktycznie nie musimy parsować żadnego JSONa, możemy po prostu jakąś tabelkę wyrzucić np. na ekran, gdzieś tam przez AJAX-a.
+ I odpada nam wiele takich rzeczy po drodze. Tylko że z drugiej strony, a co w przypadku gdy mamy np. jakąś appkę mobilną, która jak nie ma WebView, to z tym HTMLem nie może nic zrobić, więc z jednej strony fajnie mieć API, bo ono jest też gotowe do integracji do czegoś innego niż tylko przeglądarka.
+ Ale jeśli np. coś jest tylko powinno być wyświetlane w przeglądarce, to warto się zastanowić czasami czy dodawanie tyle tego boilerplate'u zarówno po stronie back-endu i po stronie front-endu, czyli żeby te dane sobie przeszły z jednej strony na drugą, tutaj dużo kodu nam tutaj musi być.
+ - To jest ciekawe spostrzeżenie. - To jest bardzo ciekawe spostrzeżenie, ale powiedziałbym, że ono trochę współgra z trendem. Od jakiegoś czasu widzimy coś takiego, że Next niby był robiony jako back-end for front-end, ale coraz częściej widać, że to tak naprawdę powoli idzie w takie rozwiązanie full-stackowe.
+ - Tak. - Że po prostu cała app'ka na Next'ie done. I robione wszystko tak naprawdę w jednej bazie kodu, nie kombinujemy, że tutaj jakaś separacja SPI, coś tam. I dopiero tak naprawdę w momencie, kiedy okazuje się, że, nie wiem, budujemy kolejny system, który musi się komunikować z tym oryginalnym, to zaczynamy się zastanawiać, OK, jak zbudować API. Albo czy jest potrzebne API, jak się dobrać do tych danych, lub wystawiamy w obrębie Next'a po prostu znowu jakiś zestaw danych, ale to raczej jest komunikacja,
+ częściej back-end back-end niż komunikacja back-end front-end. - Też Next jest takim jakby bezpieczniejszym w związaniu, bo na wszystko jesteśmy gotowi praktycznie, bo mamy i front-end i back-end. Możemy sobie w każdej chwili coś dopisać, jak tylko chcemy.
+ - No tak, prawda, jest taka, że w Next'ie dalej masz pod spodem eXpressa, więc tak naprawdę możesz zrobić cokolwiek. Wystarczy się dobrać do serowera i dziękuję. - Ten JS jest po prostu w szczęście i tyle.
+ - Natomiast to jest mega dobre spostrzeżenie, bo tak jak mówię, rynek trochę weryfikuje ostatnio, coraz częściej widać, że nie zawsze ten front-end musi być bardzo separowany. Wiecie, nie wiem, czy śledzicie trochę, jak wygląda rozwój wielu aplikacji, czy to Java, czy .net, tamte podejście, że dobra, masz Angular, ale ten Angular jest o wiele bardziej zaszyty w tę część tak jakby back-endową mimo wszystko.
+ Jest, dalej się mocno utrzymuje, nie? Że to dalej jest tak naprawdę wszystko renderowane z tej jednej aplikacji webowej, a nie takim podejściem, że tu masz SPI-eykę jedną, drugą, trzecią, spinasz to API, jednym, drugim, trzecim, nie? I potem właśnie dochodzisz do tego etapu takiego rozjazdu.
+ I pod tym względem właśnie to, co znowu powiedziałaś, nie? Że ten HMX to może być taka odpowiedź, takie coś dla back-endowców, to ja się nie zdziwię, jak w którymś momencie właśnie, nie wiem, twig zacznie automatycznie dodawać, któryś update twiga zacznie dodawać właśnie tego typu feature, albo nie wiem, któryś z szablonów ten platek dla node'a, dla PHP'a po prostu podchwyci ten temat.
+ Tak jak wiecie, teraz są niezłe integracje Laravel z Vue, tak, może powstaną po prostu bardziej, nazwijmy to, generyczne integracje, dowolny framework HTMLX, nie? I zyskujemy na tym dużo, nie?
+ No, w tym kierunku jak najbardziej, nie?
+ Nie wiem, czy WordPress jeszcze używa jQuery, ale mogliby się zastanowić, żeby nie.
+ Znaczy, też właśnie ciekawy punkt to to, jeśli na przykład zwrócimy uwagę na też inne języki, nie? Programowania, bo tutaj właśnie w Nextcie na przykład to się, no, wiadomo, zamykamy się w JSie, nie? Praktycznie, bo...
+ I zamykamy się w reakcie.
+ I w reakcie, nie? A w przypadku HTMLX, to już tutaj mamy dowolność tak naprawdę, bo możemy jakikolwiek, byle to wypluło HTML.
+ Przyznam się, że nie jesz to z elementem?
+ Nie.
+ Nie, to jest zupełnie inna bajka.
+ Ale właśnie, no, HTML, właśnie, jeśli ten język potrafi wypluć właśnie HTML, to praktycznie możemy się z nim dogadać, nie?
+ I to jest też ukłon zdrową w stronę back-endowców, tylko pytanie też, czy back-endowcy chcą tam pisać tego HTML, a tak...
+ Ja bym powiedział, że przez to, że back-endowcy nie chcą, to właśnie takie rozwiązania są spoko, nie?
+ Bo, wiesz, bo to jest kwestia dla mnie, wiesz, ja patrzę z perspektywy HTMLa, czyli tam, wiesz, po prostu dodać DIVA czy coś, to ja dodam.
+ Ja się nie chcę bawić ze samym.
+ Tak, tak, tak.
+ Ale właśnie, no, pytanie, czy to nie jest znowu krok w to, żeby ludzie z powrotem byli tymi web-developerami, czyli takimi full-stackami, którzy będą w stanie ogarnąć wszystko?
+ Było takie słowo ten webmaster jeszcze kiedyś.
+ Webmaster, przepraszam, poszedłem trochę dalej. Webmasterami i właśnie, czy znowu nie będzie tej sytuacji, że ta osoba ma być odpowiedzialna za to, że ta aplikacja działa, nie?
+ I pytanie, czy to nie będzie też powodowało u firm i instytucji, które finansują wszystkie startupy, też już o tym rozmawialiśmy,
+ że w tym kierunku to spychamy, skoro możemy tą rzecz zrobić jedną osobą, a nie dwoma, tylko ją bardziej wykwalifikować w tym temacie, żeby była w stanie obsłużyć te dwie części, może to jest jakiś, wiesz, kierunek?
+ Są obszary, są projekty, które będą wymagały mega wyspecjalizowanego składu zespołów, nie?
+ Przedmam na myśli, że naprawdę, wiesz, musi być bardzo wyspecjalizowany front-endowy, bo nie wiem, mamy jakieś ogromne, skomplikowane operacje po stronie klienckiej związane, nie wiem, z optymalizacją czy to jakichś CSS-ów, czy w ogóle wyglądu, designu,
+ że trzeba naprawdę zejść do poziomu takiego, że trzeba znaleźć mega mocno API, przeglądarki, żeby to, wiecie, wycisnąć w 101%, nie?
+ Też to, że mamy różne przeglądarki, nie?
+ Tak, tak, tak. Ale ile jest takich projektów, gdzie trzeba to wyciągnąć w 101% i 101% na back-endzie, nie?
+ Bo to są dla mnie na przykład takie fajne miejsca, gdzie potencjalnie biorę najlepszego back-endowca, najlepszego front-endowca ever, nie?
+ Jeżeli buduję zwyczajny back-office albo kolejną aplikację, która po prostu, wiesz, ma obsługiwać tam, nie wiem, coś w stylu CRM-a czy tego typu rzeczy, takie krudy,
+ to o wiele bardziej dla mnie efektywnym z punktu widzenia biznesu byłoby full stack, który mi weźmie ten problem, rozwiąże całościowo, nie?
+ A nie, że okej, muszę wziąć sobie back-endowca, front-endowca, jeden będzie budować sobie SPA, drugi będzie sobie budować back-end API.
+ Muszą się pomiędzyczasie dogadać ze sobą?
+ Nie dogadają się.
+ I jeszcze oczywiście okazuje się na końcu, bo odchodzimy od tego i bardzo się tutaj cieszę, że na końcu się jeszcze okazuje, że muszę mieć gościa, który mi to zdeployuje, nie?
+ Dzięki w ogóle ten czas powoli mija, więc idziemy w kierunku, gdzie wszyscy już potrafią deployować, no ale do niedawna było troszkę inaczej, nie?
+ I teraz ja dalej jestem wielkim fanem tego, że jeżeli naprawdę jest potrzebny wyspecjalizowany gość, bo mamy problem, który jest bardzo specyficzny
+ i potrzebujemy najlepszego gościa w tym temacie, to to ma sens, nie?
+ Ale naprawdę, odpowiedzmy sobie, czy w większości, tak nie wiem, dużej części aplikacji, które budujemy, naprawdę potrzebujemy aż tak wyspecjalizowanych gości?
+ No nie, właśnie nie, to jest dobre, ale to o czym mówisz tutaj o tej specjalizacji, że wiesz, tu musi front-endowiec znać te całe API przeglądarki,
+ musi być dobry w CSS-y i tak dalej, ale wcale nie musi być dobry właśnie w całą komunikację z back-endem dzięki temu i tak dalej.
+ On po prostu od back-endu dostaje HTML, które są tam już wyplute i gościu, zrób z tym wszystko, co potrzebujesz, nie?
+ Więc wtedy te zespoły też można budować trochę inaczej i na przykład ten front-end mógłby się zmienić na specjalizację taką, żeby się właśnie w tych przeglądarkowych rzeczach
+ specjalizować w CSS-ach, taki trochę powrót znowu do korzeni, nie?
+ Wiesz, mnie czasami teraz przeraża mimo wszystko, za każdym razem, jak wiesz, pojawia się ten temat, no i wiecie, teraz tutaj przy tej obsługie tego requestu
+ musicie zrobić jakiegoś retrya albo sprawić, żeby to było odpalane co trzy razy i teraz wszyscy kombinują, dają tam, nie wiem, jakieś set timeouty, set interwale,
+ potem okazuje się, że tam jest bug, wyłapuje to QA, ok, wracamy do tego, zastanawiamy się, czemu to nie działa, w którymś momencie okazuje się, że mamy race condition,
+ bo ten set interwale to w pewnych kombinacjach trigeruje się nie jeden raz, tylko dziesięć razy i się w ogóle nakłada i w którymś momencie tą odpowiedź,
+ ten request do back-endu to nie leci co dziesięć milisekund, tam nie wiem, sto milisekund, tylko w sumie co milisekundę i się roz... wywala przeglądarka.
+ - Rozwywala się. - Tak.
+ - Back-end też może do DDoS-a dostać, nie? - Wiecie, to brzmi trochę abstrakcyjnie, nie? Ale to są naprawdę prawdziwe case, które kiedyś widziałem, nie?
+ I wiecie, to jest... jak nagle potrafię... dla mnie wiesz, z mojej perspektywy, jeżeli jestem w stanie to wywalić i dać po prostu kontrolę nad tym czemuś,
+ gdzie ja mu napiszę, powtarzaj to co dwie sekundy i to będzie działać, bo to jest sprawdzone i działa, to ja powiem, biorę to w ciemno.
+ No, to ma to sens, ma to sens, więc może to idzie w dobrym kierunku. Znaczy, stalmy jedną rzecz, ja nie jestem wielkim fanem HTMX-a, raczej stoję w opozycji.
+ - To jest ciekawe, bo w swojej sposobu, jaki teraz mówisz, to na razie wynika, że... - Wiem, wiem, wiem.
+ - ...że Cię przekonujemy. - Wiem, właśnie, dlatego chciałem wyjaśnić tę sprawę raz na zawsze.
+ Na dzień dzisiejszy nie jestem fanem HTMX-a, ale kierunek, w jakim zmierza cały świat tego programowania itd., to mnie przekonuje.
+ Ja nie mówię, że to HTMX będzie tym, wiesz, prekursorem i dzięki niemu wszystko się zmieni, ale posprzątanie tego trochę byłoby dla mnie czymś fajnym.
+ Zauważ, że już nie ma tak dużo frameworków na front-endzie, już nie ma, ten żart już nie jest aktualny, że co dziesięć minut powstaje nowy framework itd.
+ - Jest tak, bo wchodzicie w dojrzałość po prostu. - Tak, i to się zaczyna uspokajać. I właśnie uważam, że teraz jest ten moment, gdzie powinniśmy to posprzątać i jakoś ułożyć tą pracę na nowo.
+ - Ja bym powiedział, że HTMX tak może właśnie nie jest to ta technologia, być może, ale zadaje właśnie te takie ciekawe pytania. - Dokładnie.
+ - Stwarza takie wyzwanie na zasadzie, czy my nie przekombinowaliśmy trochę. - Dokładnie.
+ - Wiecie, bo to nie jest przypadek, że ktoś odkopał, odkopał, bo pamiętajmy, że to jest stare. HTMX nie jest nowy.
+ Jeżeli ktoś myśli, że to powstało, nie wiem, trzy miesiące, to zapraszam do sprawdzenia historii, to jest od lat.
+ - Tak, to powstało dziesięć lat temu. Sprawdzałem to, Wiktor też to sprawdzał. Dziesięć lat temu to powstało, więc to nie jest nowa rzecz.
+ - Ale moment, w którym ktoś to odkopał, to jest, wiecie, trochę jak archeologia, nie? Moment, kiedy ktoś to odkopał, to jest moment, kiedy, kurde, dużo rzeczy robimy, jakiś takich niepotrzebnych, może coś będzie fajne.
+ I nagle okazuje się, że lipka w niektórych rankingach jest na drugim miejscu pod reactem popularności, momentalnie.
+ I to pokazuje pewien trend, że co tak naprawdę może ludzi boleć. I czy to jest ta lipka, która to naprawi? Może nie.
+ Może niektóre frameworki wezmą sobie to do serca i po prostu pozmieniają pewne rzeczy. Może jakaś inna lipka stwierdzi, że trzeba coś zmienić.
+ Może organizacja zajmująca się HTML-em stwierdzi, kurde, w sumie to nie jest zły pomysł, żeby coś takiego spróbować zrobić, nie?
+ I w pewnym stopniu to, wiesz, ustandaryzować. Natomiast ktoś po prostu fajnie, że zaczął tą dyskusję, nie?
+ - Tak, tak. Bo właśnie to, co Wiktor powiedział, że to zadaje takie pytania, że no, dzięki temu tutaj o tym rozmawiamy w ogóle, nie?
+ No, to jest zmiana bardzo potrzebna, moim zdaniem, nie? - Tak, bo wiecie, czy ja bym użył HTML w projekcie dla naszych klientów?
+ Nie. Czy użyłbym w projektach jakichś takich mniejszych landingach, które potrzebujemy na potrzeby TSH? Pewnie tak, nie?
+ Pewnie bym to wykorzystał, nie? Natomiast do niedawna, to nieważne co bym budował, to bym powiedział "dobra, react", nie?
+ Teraz, powiedzmy, mam trochę wybór właśnie od strony takiej czy chce mi się bawić z tym reactem na tym poziomie,
+ czy to jest na tyle skomplikowane, żeby potrzebuję reacta, view, angulara, cokolwiek, czy jednak mogę po prostu użyć coś łatwiejszego, nie?
+ Ciekawa też jest ta kolaboracja HCMX-a z Astro, którą też niedawno po prostu wyczailiśmy, że jest coś takiego.
+ To też pokazuje, że Astro Frame, który tak naprawdę ma być właśnie takim uproszczeniem pewnych rzeczy, próbuje promować ten mechanizm, nie?
+ No tak, zaraz się pojawi właśnie jakiś trend. Róbmy rzeczy prosto. No jak coś, to hashtag na rzecz dowodzenia.
+ Ale w ogóle dałeś mi dużo do myślenia, bo ja oczywiście nie wiedziałem o tych, że to jest stara rzecz, że to ma ponad 10 lat,
+ bo się zastanawiałem właśnie, jakim cudem ChatGPT mi tak dobrze podpowiada, a tu się okazuje, że właśnie przez to, że to jest stare, to on o tym wie,
+ bo tak ChatGPT nieźle podpowiada. Myślę, że to jest fajna dyskusja, tak fajne rzeczy tutaj wyszły.
+ Wychodzi na to, że co, jednak powoli może wracamy do korzeni. W końcu poczujesz się młodo.
+ W końcu, nie? W końcu wracamy do tego, od czego zaczęliśmy i może, tak ten Andrzej, naszym celem na ten rok powinno być zapewnienie,
+ że stanowisko Webmaster wróci do łask.
+ O, nie, to ja propsuję, ja propsuję jak najbardziej.
+ Wszyscy Webmaster.
+ Ale i zrobimy, wiesz, i to będzie taki kolejny level, będziesz miał seniora, później masz architekta.
+ A potem jesteś Webmaster.
+ A później jesteś Webmaster, to już jest, wiesz, poziom ostateczny.
+ Dokładnie, to jest ładniejsza nazwa na full stacka, to znaczy, że umiesz całego weba.
+ Całego.
+ Tu widzę, Wiktor się cieszy.
+ Wiktor się rozmarzył.
+ Przypomniały mi się czasy, stary.
+ Przypomniały mi się te czasy, jak właśnie się tam w PHP MyAdminie coś grzebało.
+ A to dla mnie to dalej jest trażniejsza, spokojnie. Zapraszam na backend.
+ Jak chcecie się pobawić w PHP MyAdminie albo Adminerze, to tylko u nas.
+ Chłopaki, myślę, że tym akcentem możemy powoli kończyć ten odcinek.
+ Nie pytamy Wiktora o taby i spacje, chyba, że coś się zmieniło, bo już go pytaliśmy w poprzednim odcinku.
+ Nie pamiętam, co powiedziałem.
+ O, to możemy sprawdzić teraz, czy jesteś wierny swoim przekonaniom.
+ I odsłuchamy poprzedni odcinek. To taby czy spacje?
+ Spacje.
+ Myślę, że nic się nie zmieniło.
+ Ja tutaj jeszcze dodałbym, że Wiktor oprócz tego, że jest świetny w programowaniu, kocha Elma i niedługo będzie webmasterem.
+ Robi też gry w Elmie, OpenGL-u i czym się tylko da.
+ Więc pewnie gdzieś tam podlinkujemy jego twórczość pod tym odcinkiem.
+ Standardowo, jeżeli ktoś jest zainteresowany zgłębieniem wiedzy elmowskiej, to pisać do Wiktora.
+ On jest jednym z dwóch osób na świecie, którzy programują w Elmie, a on i twórca Elma.
+ To prosimy wszystkich programistów Elma pod tym filmikiem albo zostawić komentarz, albo wysłać do nas maila.
+ Pozdrowienia dla Wiktora.
+ Chłopaki, jeszcze raz, dzięki wielkie Wiktor za podzielenie się tutaj z nami tą ogromną wiedzą.
+ Dzięki wielkie Andrzej i dzięki wielkie wszyscy słuchacze.
+ I dziękujemy Tobie Adamie.
+ Bardzo dziękuję.
+ I do zobaczenia w następnym odcinku.
+ I do zobaczenia.
+ Cześć.

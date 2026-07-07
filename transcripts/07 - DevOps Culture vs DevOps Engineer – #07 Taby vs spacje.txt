@@ -1,0 +1,250 @@
+ Witam Cię w podcastie "Tabby vs. Spacie",
+ miejscu, gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać, co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ I Andrzej Wysoczański, szef dział Frontend w The Software House.
+ Andrzej, co najmniej od czterech, pięciu odcinków,
+ praktycznie non-stop mówimy o tematach związanych DevOps.
+ Chociażby tak minimalnie, ale zawsze o to zahaczamy.
+ I myślę, że w końcu nadszedł ten czas, że tak dokładnie...
+ Cały odcinek ten było święcimy.
+ Tak, dokładnie, też się cieszę.
+ W końcu musimy tak naprawdę wyjaśnić, o co kaman z tym DevOps.
+ I jak to w ogóle działa.
+ Dobra, świetny temat.
+ Na pewno dużo ludzi będzie zachwyconym tym, co dzisiaj powiemy.
+ Mam nadzieję, że niektórzy będą też nie zachwycani.
+ Tam było lekki sarkasm.
+ No dobra, ale tak właściwie, czym w ogóle jest DevOps?
+ Jak Ty rozumiesz DevOps?
+ O co to w ogóle jest?
+ Znaczy, mam powiedzieć, jak to rozumiem, czy jak to działa na co dzień.
+ Nie, no, powiedz, jak to rozumiesz.
+ Znaczy, wiesz, ja jestem z tej szkoły, że DevOps to jest po prostu ten gość od serwerów.
+ Tak, ja mam takie przeświadczenia i tak zostałem nauczony.
+ Aczkolwiek przygotowując się troszkę do tego odcinka, wiem, że nie do końca mam rację.
+ I na pewno teraz zbombardujemy tą opinię.
+ Ale tak, potocznie można brać pod uwagę, że to jest taki programista od serwerów.
+ Coś tam na tym serwerze poprogramuje, jakieś tam deploymenty ogarnie, jakieś dokery, niedokery, kubernetsy i tak dalej.
+ Czyli taka ładniejsza, nowoczesna nazwa, administratora serwerów.
+ Dokładnie, dokładnie.
+ I to jest ciekawe, bo bardzo wiele osób właśnie patrzy w taki sposób na DevOpsa, nie?
+ Że to jest ten gość, że "Hej, postaw mi DigitalOcean, jakiś droplet".
+ Nie, no, chyba już się nie miała to DevOpsa po DigitalOcean, nie?
+ Dobra, to teraz postaw mi instancję na AWSie.
+ O, dokładnie, no.
+ Brzmi ładnie i nowocześnie, nie?
+ Ale tak, wiele osób tak myśli, a okazuje się, że DevOps to jest wyszło tak naprawdę z kompletnie z innego obszaru powiązań, nie?
+ Bo DevOps, jak nazwa wskazuje, to jest development i operations, nie?
+ - Tak jest. - Czyli DevOps, nie?
+ I teraz, zawała polega na tym, że z jednej strony mamy development i to są wszyscy ci, co klepią kod, wszyscy programiści, nie?
+ Budujemy aplikacje.
+ A z drugiej strony mamy operations i przez operations często, tak naprawdę, jest określane właśnie wszystko, co jest związane z wdrożeniami, z infrastrukturą i tak dalej, i tak dalej, nie?
+ I teraz, co się okazuje, w wielu firmach, przynajmniej w przeszłości, było tak, że jest ten team, który sobie tworzy klepie kod i jest ten team, który zarządza infrastrukturą i że oni ze sobą nie gadają.
+ No tak, no bo wiadomo, że administratorzy, czyli nasi DevOpsy, raczej mają zamknięte drzwi do pokoju.
+ Tak, tak, to jest ten stereotypowo piwnica i te sprawy.
+ No ale naprawdę często tak było, że ten team deweloperski tak naprawdę dostarczał paczkę, mówił, że tutaj jest gotowy kod i wy to macie jakoś wrzucić na proda, nie?
+ Albo na staging, albo coś, nie?
+ I szli do teamu operations, operations to mówiło, że ok, my to wrzucimy za dwa tygodnie.
+ Stawiasz piwo, czy coś tam.
+ Za dwa tygodnie, nie? Super, nie?
+ I tak powstało DevOps, nie? DevOps, czyli taki most pomiędzy właśnie tym operations, czyli tymi rzeczami związanymi z improv i tak dalej, a z teamem deweloperskim, nie?
+ I DevOps tak naprawdę w dużej mierze w wielu organizacjach miał odpowiadać za tą komunikację, za pomaganie przy wdrożeniach, za pewność, że docelowo to jest zapewne pewien level automatyzacji, nie?
+ Właśnie, że to się dzieje tak naprawdę bardziej automatycznie, a nie, że za każdym razem muszę wziąć tą paczuszkę, iść do innego zespołu i powiedzieć im, ej, zróbcie to teraz, nie?
+ Bo to by była nudna robota, nie?
+ Dokładnie.
+ Natomiast w wielu organizacjach prawdopodobnie tak to nie działa i wiele organizacji też, no, helpi się, że ma coś takiego jak kulturę DevOps.
+ A to już jest chyba zupełnie co innego.
+ No nie, no kultura DevOps to przecież posiadanie DevOpsów, nie?
+ Tak.
+ Fajnie, gdyby tak było, co nie?
+ To by było idealnie.
+ Mamy kulturę DevOpsów, mamy DevOpsów. No okazuje się, że to jest coś więcej.
+ I teraz kultura DevOps to jest właśnie prawdopodobnie święty graal dla wszystkich organizacji, nie?
+ Tak, to jest ideał, do którego dążymy.
+ To jest ideał, do którego wszyscy dążą.
+ I to jest sytuacja, kiedy cała, cały wasz zespół, deweloperski, nieważne co wdrażają w jakiej skali, to jest aplikacja, jest w stanie od A do Z wziąć odpowiedzialność za pełny proces, nie?
+ I ten proces to nie jest tylko zebranie wymagań, zakodzenie i tyle, to jest też zbudowanie takiej aplikacji, nie?
+ Czyli zrobienie na przykład obrazu dokerowego, to jest przetestowanie tej aplikacji, to jest też utrzymanie jej wersjonowania, to jest też wdrożenie, czyli zrobienie deploymentu, przygotowanie infrastruktury, automatyzacja, monitorowanie, czyli wszelkiego rodzaju narzędzia typu grafana, logi i tak dalej.
+ I to tak naprawdę tworzy taką pętlę, która wraca z powrotem do punktu, że OK, wracamy do etapu planowania i znowu tworzenia kolejnych tych, kolejnych elementów, nie?
+ No, to jest idealne rozwiązanie, nie?
+ Masz zespół, który ci robi wszystko, A do Z, nie ma żadnych problemów komunikacyjnych, działa pięknie.
+ To jest ciekawe, bo gdybyśmy cofnęli się tak parę lat wstecz…
+ Parę czy paręnaście, była to?
+ No paręnaście, paręnaście lat wstecz, to okazuje się, że wielu z nas, wielu deweloperów było takimi osobami.
+ Tak, tak, bo kiedyś byli też web-deweloperzy, którzy robili wszystko od A do Z i potem zostali programistami, czy to frontu, czy backendu, ale te umiejętności gdzieś tam zawsze były potrzebne, nie?
+ Zawsze tak było, że no, taki web-deweloper, no albo ktoś zajmujący się musiał po prostu być w stanie tą aplikację samodzielnie zdeployować, nie?
+ Tak, musiał ją zrobić, zdeployować i sprawdzić czy działa, nie?
+ Tak.
+ Czyli te wszystkie trzy najważniejsze aspekty, nie?
+ Tak, dokładnie, nie?
+ Oczywiście to nie wyglądało tak jak obecnie, w tamtych czasach raczej mało kto korzystał z jakiegoś, nie? Przestrzeżacza z code.
+ Nie, wtedy się korzystało z FTPa.
+ Tak, z FTPa i wszystko było na VPS-ach, więc trzeba było samemu te Ubuntu zainstalować, nie?
+ No, to już był level wyżej, nie?
+ Natomiast tak, no mniej więcej tak to wyglądało.
+ Teraz tak naprawdę wchodzimy w etap, gdzie DevOps wymaga nie tylko zarządzania serwerami, ale też właśnie rozumienia tych narzędzi do automatyzacji, nie?
+ Tak.
+ I to jest ciekawe jak to wpływa na zespół, nie? Bo o co mi chodzi, nie?
+ Ostatecznym celem jest jednak, żeby, no, biorę sobie team, kilku front-endowców, kilku back-endowców, testera i tak dalej i chciałbym mieć pewność, że oni sami postawią CI/CD, nie?
+ Tak.
+ Podepną pipeline'y, zrobią testowanie automatyczne, skonteneryzują aplikację, wdrożą ją w taki sposób jaki jest potrzebny, nie wiem czy to, w taki sposób jaki jest potrzebny do odpowiedniej, do uzyskania odpowiedniej skali dla odpowiedniego poziomu, nie?
+ Takiego poziomu zadowolenia klienta, nie?
+ Bo różne tak naprawdę aplikacje mają różne wymagania, nie?
+ I widziałeś kiedyś taką firmę, która tak działa, że zespół naprawdę sam od A do Z potrafi wykonać.
+ No, jeżeli to jest firma, która składa się tylko z jednego zespołu i są tam wszystkie potrzebne kompetencje, ale tak to ciężko, ciężko, ciężko zrobić to tak, żeby to była jedna, żeby w firmie był taki zespół.
+ Tak, i to jest, to jest interesujące, bo różne firmy w różny sposób tak naprawdę podchodzą do DevOps.
+ Widziałem firmę, gdzie cały zespół, istnieje zespół DevOps po prostu, nie? Jest on tak naprawdę odcięty od zespołu deweloperskiego, dostaje po prostu taski zespołu deweloperskiego, że hej, postawcie nam to, to, to i to, nie? Czyli trochę tak wracamy do takiego etapu, że…
+ Do tej piwnicy.
+ Tak, operations, development, nie? Z DevOps niewiele ma wspólnego, natomiast mamy tam DevOps inżynierów, bo…
+ To oni wam to zdeployują, to idźcie, nie?
+ Tak, bo rynek tak to określił, nie? Oni też mają tam wszystkie rzeczy wam porobić i bla, bla, bla, nie?
+ Natomiast jest to o tyle ciekawe, że często te zespoły DevOps są złożone z ludzi o różnych kompetencjach, nie? Bo okazuje się, że DevOps jako działka jest bardzo szerokim tematem, nie?
+ Że jest to taki temat, który łączy ze sobą też pewne aspekty bezpieczeństwa, pewne aspekty… No, to bardzo, no, raczej jedno z ważniejszych też rzeczy tam, nie? Tak, to, to ostatnio, no, słyszymy coraz częściej, że tutaj jakieś security, tutaj jakieś włamy, no właśnie DevOps w kompetencjach DevOps jest między innymi też dbanie o to, żeby aplikacja była bezpieczna, nie?
+ I często się buduje tak zwany team z DevOps, który tak naprawdę pod spodem jest… Team security. Takim, taką hydrą, że ma ileś głów, nie? Jedną z nich jest team security, inną jest team od infrastruktury, jest jeszcze jakiś team od automatyzacji, team od chmury, nie?
+ Że nagle okazuje się, że masz po prostu ilość różnych kompetencji w takim zespole i on musi działać jako jedność, żeby doradzać innym zespołom, nie? To ma jakąś wartość.
+ Na pewno. No, są firmy, które tak działają, najwyraźniej to funkcjonuje. Natomiast co najfajniejszym rozwiązaniem to by było móc zainwestować w DevOpsa, który, no co, propaguje tą wiedzę w dół, nie?
+ Tak, żeby zespoły mogły to robić sami, nie? Dokładnie. Z konsultacją lub bez, bo to są wiadomo, w zależności od złożoności danego problemu, no?
+ No i właśnie, to jest ciekawy aspekt pracy właśnie DevOpsa, bo co tak naprawdę taka osoba powinna robić, nie? Często wyobrażamy sobie, że to jest osoba, która właśnie ma, nie wiem, wejść, wdrożyć jakiś kod na produkcję, postawić…
+ Dokładnie. No, przecież to wiadomo, że to on ma zrobić deploy, nie? I to ma działać, żeby działało na produkcji, żeby się nic nie wysypywało i działało szybko i ładnie i było bezpieczne.
+ A okazuje się, że tak naprawdę głównym zadaniem takiej osoby powinno być sprawianie, żeby inni w organizacji mogli to robić samodzielnie szybciej, nie?
+ Czyli teoretycznie powinni przygotowywać jakieś paczki, nie paczki, startery, nie startery, rzeczy, które ułatwią pracę zespołom.
+ Tak, dokładnie, nie? W szczególności fajnie to widać, może być to fajnie widoczne w firmach produktowych, nie? Gdzie bardzo często robimy rzeczy w pewnym zamkniętym staku, w pewnym jest on dość powtarzalny i że jesteśmy w stanie pewne rzeczy reużywać, nie?
+ I w takich sytuacjach, jeżeli mamy ustandaryzowany sposób, nie wiem, że na przykład wszyscy wdrażamy zawsze aplikacje na Kubernetesie, to jesteśmy w stanie tak przygotować nasze pewne gotowe rozwiązania, że postawienie nowego mikroserwisu przykładowo łącznie z deploymentem zajmuje dwa dni.
+ No i tak naprawdę ta automatyzacja to jest to, co powinien robić dział Devo. Sprawiać, żebyśmy wiesz, mogli dewelopować szybciej, wydajniej, z mniejszą ilością okazji.
+ No dla mnie to przekonuje.
+ Natomiast to wymaga oczywiście dużego poziomu edukacji, nie? Bo zauważ, nie? Nagle dochodzą nowe narzędzia, które musi wykorzystywać zespół, nie?
+ Nagle, przykładowo, ostatnio gadaliśmy o Nextie, nie? Nagle front-end musi posiadać kompetencje kontenaryzacji albo deploymentu w jakiś sposób.
+ Nagle się okazuje, że trzeba wychodzić po zapewne strefy komfortu.
+ Dobra, a ja bym tutaj się teraz zapytał właśnie, jeśli chodzi o te narzędzia. No a co myślisz o takich narzędziach właśnie jak Versel, jak Netlify, które nam to trochę jednak ułatwiają?
+ I to jest właśnie też quintessencja devote, żeby dobierać takie narzędzia, które są odpowiednie dla organizacji, które pomagają pewne rzeczy uprościć.
+ Bo wiesz, te narzędzia nie wzięły się z niczego, nie? One prawdopodobnie ludzie, którzy zatem stoją, stwierdzili, że kurczę, ten ten tematy związane z infrom, z robieniem tego na dobrym, z automatyzacją są trudne.
+ Tak, dokładnie. I ludzie mają z tym problem i w takim razie potrzebujemy to jakoś uprościć, nie? I tym oto sposobem powstaje Netlify, które podłączasz do swojego repo hukami i działa, nie?
+ I masz deployment albo CI/CD, cokolwiek, nie? No właśnie, czyli teoretycznie teraz patrząc na te narzędzia, idealnym rozwiązaniem by było, żeby devopsi w organizacji robili takie narzędzia,
+ ja nie mówię, że one mają wyglądać głębowe i tak dalej, ale żeby robili takie narzędzia, które w łatwy sposób pozwolą teamom robić deployment.
+ Tak, wiele z tych narzędzi, które teraz powiedziałeś, tak naprawdę są stworzone dla organizacji, dla firm, które nie mają devopsów. Właśnie po to, żeby ich zespoły mogły korzystać z pracy devopsów gdzieś indziej.
+ Dokładnie. AWS, który niby jest skomplikowany, ich głównym motto od zawsze było sprawianie, żeby osoby, które nie są techniczne mogły bez problemu deployować swoje aplikacje.
+ I okazuje się, że to jest możliwe, że taka osoba jest w stanie wejść w ten panel, wyklikać pewne rzeczy, połączyć i będzie działać.
+ - Jest tak. - Może nie będzie miała automatyzacji na poziomie Infrastructure as Code, że wiesz, napisze sobie teraz formy, helmy, cokolwiek, nie? Cloud formation.
+ Ale będzie miała tą postawioną, tą infrastrukturę i ona będzie do pewnego poziomu wyskalowana, gotowa i tak dalej.
+ Natomiast osoby bardziej doświadczone wejdą i jak w razie czego wykorzystają jej trochę inne narzędzia z tej puli i zbudują coś, co jest, nie wiem, jeszcze bardziej stabilne produkcyjnie,
+ jeszcze bardziej... - Dobra, ale jak już przy tym jesteśmy, ok, na froncie powiedzmy sobie szczerze, na froncie nie jest to aż takie trudne, nie, czy tam jakiś Amplify na AWS, czy właśnie ten Versel.
+ Dobra, a jak się to ma później w odniesieniu do kasy? Nie jest to gdzieś tam też ryzykowne właśnie, że teamy mogą, nie wiem, nabić nagle rachunki na kilkadziesiąt tysięcy dolarów, bo coś źle zrobiły?
+ No jasne, że tak jest. No nie, trzeba pamiętać, że oddanie odpowiedzialności za infrastrukturę, za zarządzanie nią zewnętrznej firmie powoduje, że, no, przez zewnętrzną firmę ja mam na myśli AWS na przykład, nie?
+ - No tak, tak, tak. - Że, no, te rachunki będą rosły wraz ze zużyciem, nie? Więc to na naszym trochę, po naszej stronie jest pilnowanie, czy to ustawianie sobie jakiś alertów, alarmów, żeby wiedzieć tak naprawdę ile aktualnie wydajemy, ile będziemy wydawać i przewidywać pewne po prostu kwestie tutaj.
+ I to jest też coś, co w firmach bardzo często też robią devopsi, nie? Że... No właśnie, bo to chciałem poruszyć, nie? Kto powinien być za to odpowiedzialny w firmie, nie? Czy zespół, czy devops, czy jakiś menadżer?
+ Moje zdanie jest troszkę inne niż w większości przypadków to wygląda, nie? Bo w wielu firmach widzę, że to robi devops i ja na przykład się z tym nie zgadzam, nie? Bo moim zdaniem to powinien robić albo zespół, albo zespół w połączeniu z product onerem.
+ Generalnie zespół powinien pilnować całościowo aplikacji, którą zbudował, nie? I śledzić, że jeżeli po ich... W ogóle ciekawym mykiem jest robienie sobie takich snapshotów albo takich tagów, w którym miejscu mieliśmy release i obserwowanie, czy nasz release tak wpłynął na koszty, czy zaczęły one rosnąć, czy spadać.
+ Jeżeli zaczęły rosnąć, to dlaczego? Żeby właśnie zdecydować, czy czasem nie powinniśmy czegoś zmienić, żeby było inaczej zrobione, nie? Mieliśmy taki przypadek w firmie, gdzie po jednym deploy'u okazało się, że koszty nam wzrosły tam 15-20% i okazało się, że to jest związane z konkretną rzeczą, którą tam dodaliśmy, nie? I teraz, gdybyśmy tego nie obserwowali, to prawdopodobnie byśmy nabijali o wiele większe rachunki niż byśmy potrzebowali, nie?
+ No tak, no i tu się stąd zgadza, że to powinien robić zespół, nie? Bo nie wiem, czy osoba, ten administrator tak naprawdę, tych serwerów, czyli ten nasz DevOps jest w stanie to wyłapać zawsze, nie?
+ No na pewno nie. Znaczy...
+ Inaczej, może wyłapie, ale znalezienie problemu już będzie dla niego zdecydowanie trudniejsze niż dla zespołu, nie?
+ Ja wiem, że najczęściej takie osoby po prostu tylko sygnalizują, że jest taka sytuacja, nie? Natomiast, tak jak mówię, nie? Idealną sytuacją i to jest coś, do czego wszyscy powinniśmy dążyć i dlatego na przykład na wielu rozmowach rekrutacyjnych czy w wielu projektach pojawia się ten temat kultury DevOps i tego, że od programistów zaczynamy coraz mocniej wymagać tego, żeby takie osoby potrafiły postawić od zerasji.
+ To jest tylko CI. Mamy do tego narzędzia, jest Bitbucket, Pipelines, jest GitHub Actions, jest CircleCI, nie?
+ Ok, dobra. No bo teraz my już coraz więcej wymagamy od tych deweloperów, tak? Że umieli to, to, to, to, to w kulturze DevOps. Najlepiej, żeby umieli wszystko tak naprawdę z każdego miejsca, czyli co? My chcemy, żeby oni wszyscy byli nagle fullstackami?
+ I właściwie to też jest ciekawe, bo od DevOps'a do fullstacka nie jest daleko. Natomiast nie każdy DevOps jest fullstackiem, nie każdy, kto pracuje w kulturze DevOps jest fullstackiem, bo nie każdy fullstack zna naprawdę wszystkie rejony, nie?
+ Znam definicję fullstacka, że to jest front-end i back-end, koniec, nie? Ale nie deployment, front-end i back-end, nie? Czyli ktoś, kto potrafi zrobić Reacta i ktoś, kto potrafi na przykład w naszym robić expressa, API, nie? Albo PHP'a.
+ A prawdopodobnie jedyna słuszna, może nie jedyna słuszna, ale najbardziej bliska definicja prawdziwego fullstacka to jest, że ktoś, kto potrafi te rzeczy zrobić, ale też je potrafi wdrożyć, nie? Że to jest pełny, potrafi przejść przez pełny cykl developmentu, nie?
+ DevOps, ktoś, kto pracuje w kulturze DevOps nie musi być fullstackiem, bo może być dalej związany z back-endem, nie? I rozumieć tylko pełny cykl drożenia back-endowego, nie?
+ Nie musi mieć doświadczenia, żeby to samo teraz zrobić na front-endzie, nie? To nie jest jego odpowiedzialność. Natomiast jeżeli ktoś jest fullstackiem, no to powinien umieć to zrobić i tu, i tu.
+ I tu, i tu, OK. Dobra, no ale w kulturze DevOps też fajnie jakby na przykład ten back-endowiec wiedział, co na tym frontzie się dzieje, a front-endowiec żeby wiedział, co na tym back-endzie się dzieje.
+ Prawdopodobnie tak.
+ Ja nie mówię, że on musi tam kodzić, nie? Ale mieć to pojęcie i chociaż znać jakieś podstawy i zasady, które tam obowiązują w tej działce, którego nie dotyczy, nie?
+ Prawdopodobnie tak. Znaczy to też wchodzimy trochę w samoorganizujące się zespoły, nie? I ten słynny, który kiedyś chyba wspomnieliśmy, T-shape development, jak tak naprawdę prowadzić swoją karierę,
+ w jakich kierunkach tak naprawdę się rozwijać, że wszędzie warto coś tam wiedzieć. Nie trzeba być mistrzem, ale...
+ Ale warto wiedzieć, no.
+ No, ale fajnie się tam trochę pomoczyć, zobaczyć po prostu jak to wygląda, nie?
+ DevOps natomiast, tak jak mówię, nie? DevOps to jest kultura, gdzie ty jako, jako developer potrafisz zrobić pełny cykl swojej aplikacji, nie? Od A do Z, nie?
+ I dlatego warto uczyć się tematów związanych z kontyneryzacją, dlatego warto uczyć się tematów związanych z terraformem, dlatego warto uczyć się jakichś chociażby podstaw wdrażania rzeczy na chmurę, nie?
+ Na AWS-ie, Upraner, ECS, Elastic Beanstalk, to mogą być ciekawe rozwiązania, takie w miarę proste, które pozwalają komuś praktycznie dowolną aplikację zdeployować, nie?
+ To też jest powód, dla którego serverless bardzo mocno rośnie, nie? Bo serverless jako technologia odpowiada na potrzeby, że chcemy jak najłatwiej postawić środowiska, nie?
+ I nie wymaga jakiegoś rocket science, po prostu serverless deploy, koniec.
+ No, dokładnie, no, to jest super, nie? Ja jestem wielkim fanem rozwiązań deploymentów jednolinikowych.
+ Dobra, okej. A gdzie w tym wszystkim są developerzy i jak oni na to patrzą? Z Twojego doświadczenia, jak byśmy tak powiedzieć.
+ No, słuchajcie, chłopaki, też mamy kulturę DevOps, będzie super.
+ Oj, to nigdy nie jest super, nie? To ostatecznie jest fajne, to fajnie jest widzieć, że możemy w końcu, wiesz, bez zatrzymania coś developować, nie?
+ Natomiast to jest bardzo trudny temat, nie? I wydaje mi się, że to jest też mocno powiązane od tego, gdzie developerzy byli, zanim pojawił się ten temat, żeby to wprowadzić, nie?
+ I tu musimy sobie trochę rozbić, myślę, ten świat na trzy grupy, bo to nie jest wcale takie proste, specjalnie rozbijemy go na trzy grupy, bo pierwsza grupa to są back-endowcy, nie?
+ O, dobra. Złokonieczne.
+ Złokonieczne, tak, ale to złokonieczne okazuje się, że oni są trochę do przodu, bo na co dzień pracują zazwyczaj z dokerami.
+ Dużo tej infra i po prostu setupowali już jakieś baski i tak dalej.
+ Z doświadczenia wiem, że nawet front-endowcy, jak potrzebują coś zdeployować, to idą do back-endowcy.
+ Tak. I back-endowcy są obecnie prawdopodobnie najbliżej prawdziwej kultury DevOps, wystarczy, że ich się podszkoli.
+ W większości takich, nie mówię, że zawsze, nie? Bo nie każdy zna dokera dalej, ale ten doker, jednak ta kontrryzacja, to jest temat, który bardzo mocno rośnie, nie?
+ I okazuje się, że back-endowcy są trochę do przodu, nie? Że im łatwiej jest wejść teraz, nauczyć się terraforma, nauczyć się pewnych rzeczy chmurowych, pewnych rozwiązań i dziękuję, mamy gotowe, nie?
+ Dokładnie. No, zgadzam się tutaj z tym.
+ Pogadać trochę z DevOpsami i oni im wskażą po prostu kierunek, jak ich to zrobią, nie?
+ No bo przecież back-endowcy są zawsze bliżej serwera, nie?
+ No, dokładnie.
+ Dokładnie, nie?
+ No, z drugiej strony trochę dalej mamy front-end, nie? I front-end tu też teraz jest trochę rozdzielony, nie?
+ Front-end na przykład bardzo dużo czerpie z... Jeżeli chodzi o takie wdrożenia stron statycznych, normalnych, to to jest bardzo prosto dla frontów, nie?
+ To jest... Tam nie ma nic strasznego, no.
+ Problemem jest kierunek, w który teraz coraz mocniej idziemy, nie?
+ SSR.
+ Że to jest SSR i to już wymaga konteneryzacji.
+ Tak.
+ Natomiast pojawiają się narzędzia, które to uproszczają, nie? Versel na przykład, nie?
+ Na przykład Amplify.
+ Natomiast to nie są rozwiązania, które są taką, nie wiem, rozwiązaniem wszystkich problemów, nie?
+ I prawdopodobnie dojdziemy powoli i będziemy szli w kierunku, gdzie front-end będzie się również musiał nauczyć konteneryzacji do pewnego poziomu.
+ Albo tu będzie ogromna rola devopsów, żeby zbudować front-endowcom narzędzia, które pozwolą im w łatwy sposób deployować takie rzeczy, nie?
+ Chodzi o... Głównie chodzi o Nexta, o SSR.
+ Żeby to uproszczyć do takiego poziomu, że jak mamy gotowca, to po prostu lecimy i to działa, nie?
+ No, to jest wiesz, SSR, później przychodzi łączenie SSR-a z SSG, zaraz się pojawią jakieś Edge-lambdy, które będą się przekierowywać to tu, to tam.
+ Dokładnie.
+ Tak, to jest zawsze gdzieś tam już bardziej skomplikowane niż wrzucenie sobie Reacta na S3, nie?
+ Natomiast, tak jak mówiłem, front-end nie jest jeszcze aż tak daleko w tych tematach, nie? Najdalej moim zdaniem w tym momencie, od tego takiej typowej kultury devops, jest wszystko, co związane z testami automatycznymi.
+ Bo bardzo często te testy się odpala wcale nie w chmurze, albo nie na, nie wiem, na jakimś CIU, tylko odpala się je lokalnie.
+ I to jest brutalna rzeczywistość, że jeżeli tak to wygląda, to testerzy automatyczni są najdalej z tej całej ekipy.
+ Natomiast patrząc na to, jak wygląda kultura devops, albo co jest elementem kultury devops, czyli automatyzacja, powinni być prawdopodobnie najbliżej.
+ Tak, tak. No, to oni powinni ładnie setupować nasze CI/CD.
+ Tak, raczej generalnie prawdopodobnie, raczej prawdopodobnie, na 100% tester automatyczny, albo ogólnie quality assurance, nie?
+ Bo tak nie nazywamy tego testerem, tylko to jest tak na pewne zapewnienie jakości.
+ To jest ten zespół, który powinien dbać o to, że nic nie przechodzi dalej.
+ I tutaj właśnie wchodzi ta automatyzacja CI/CD bardzo często, nie?
+ I to jest fajne, jeżeli to jest w pełni zautomatyzowane, często to będzie wymagać właśnie jakiejś kontenaryzacji.
+ Szczególności teraz, kiedy tam coraz częściej wchodzimy w jakieś cypressy, playwrighty, puppeteery, nie?
+ Selenium to już tak coraz rzadziej jest używane.
+ Selenium, co?
+ I to jest tak naprawdę, jeżeli wypełnimy wszystkie te trzy warstwy, czyli tak naprawdę jeżeli patrzycie na waszą firmę,
+ to żeby wprowadzić prawdziwą kulturę DevOps, to wszyscy, firmie, cały ten zespół związany z developmentem,
+ no powinien mieć pewien pogląd na to, jak deployować rzeczy, jak kontenaryzować rzeczy, jakie narzędzia w ogóle możemy wykorzystywać.
+ To nie znaczy, że każdy musi być w tym mistrzem, ale każdy musi rozumieć ten toolset, który jest uznany za standard w danej firmie, nie?
+ I od tego właśnie są DevOpsy, żeby to nauczyć.
+ Ok, super. Znaczy, najważniejsze pytanie, Adam.
+ Co ty o tym myślisz? Bo ja od razu powiem, że ja jestem na tak.
+ Ja to kupuję od razu w stu procentach, gdybyśmy mieli takie zespoły w firmie, które w tej kulturze DevOps będą w stanie działać.
+ DevOpsów, którzy będą szkolić naszych deweloperów właśnie z tej architektury i przygotują im wszystkie rozwiązania, które ułatwiają im codzienną pracę, to ja to kupuję.
+ Ja generalnie jestem wielkim fanem tego, żeby zespół sam dbał o infre, ewentualnie konsultował właśnie z DevOpsami.
+ I jedyny przypadek, kiedy uważam, że fajnie mieć DevOpsa tak naprawdę w pełni poświęconego na sto procent temu projektowi, to jest, kiedy pojawiają się narzędzia bardziej zaawansowane.
+ Na przykład Kubernetes, nie? Kubernetes jednak wymaga po prostu bardzo często, są narzędzia typu garden, które mają to uprościć, nie?
+ Ale Kubernetes jednak już na przykład wymaga takiego zarządzania samym tym klastrem, nie?
+ I wtedy fajnie mieć dedykowaną osobę do tego. Natomiast w większości przypadków, no to jednak zespół w pewnym, przynajmniej na aplikacjach, no jeżeli budujemy aplikację na skalę Google bądź Netflix,
+ no to prawdopodobnie będziemy mieli zespół SRE, a nie DevOps, nie? Zespół, który dba o to, żeby te usługi rzeczywiście się utrzymywały, nie padały i tak dalej, nie?
+ Natomiast jeżeli nie budujemy tego, takiej rozwiązania, taką skalę, no to uważam, że zespół sam powinien być w stanie o to zadbać, nie? Przynajmniej do poziomu stagingu.
+ To jest takie moje absolutne minimum, nie? Żeby przynajmniej staging sam zespół wystawiał, nie?
+ Zgadzam się, to super.
+ No, więc co teraz? Nic tylko wdrażać kulturę DevOps w swoich organizacjach.
+ Wdrożenie kultury DevOps nie znaczy zatrudnieniem DevOpsa.
+ Tak, dokładnie. To znaczy coś więcej, trzeba tak naprawdę przeszkodzić wszystkie osoby też dookoła, trzeba nauczyć swoich developerów,
+ trzeba też w ogóle prawdopodobnie, w wielu przypadkach trzeba w ogóle zmienić kulturę pracy, bo to okazuje się, że będzie funkcjonować kompletnie inaczej.
+ Tak. No i bardzo dużego zaangażowania i chęci ze strony DevOpsów.
+ Tak, dokładnie.
+ Czyli otwieramy drzwi chłopaki i działamy.
+ Tak, dokładnie tak. I tym miłym akcentem otwartych drzwi i komunikacji myślę, że możemy zakończyć.
+ Jeszcze raz dzięki wielkie za wysłuchanie nas, co standardowo.
+ Suby, lajki, komentarze, nie wiem, co tam się jeszcze robi w tych nowych mediach.
+ Tak, ostatnio dostaliśmy statystyki i jesteśmy bardzo szczęśliwi z tego, ile osób tak naprawdę nas słucha i subskrybuje.
+ Widzimy, że te cyferki rosną, a to znaczy, że również z naszej strony rośnie zaangażowanie.
+ Tak jest.
+ Natomiast standardowo, jeżeli macie jakieś tematy, pytania, to śmiało możecie pisać do nas na maila.
+ podcast@tsh.io
+ Tak, dokładnie. Standardowo tutaj będziemy odpisywać i starać się po prostu wykorzystywać te tematy.
+ No a na razie co? Dzięki wielkie i do usłyszenia.
+ Cześć.
+ [MUZYKA]

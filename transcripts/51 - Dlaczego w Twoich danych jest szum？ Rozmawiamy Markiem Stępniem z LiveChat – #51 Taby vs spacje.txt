@@ -1,0 +1,733 @@
+ W dzisiejszym odcinku wracamy do świata danych.
+ Będzie o tym, czym różni się bycie data-driven od data-informed
+ i dlaczego wiele firm, które myślą, że jest data-driven, wcale nie jest.
+ Następnie przejdziemy przez to, w jaki sposób wykorzystać zebrane dane.
+ Przejdziemy tutaj przez przykład live-chata,
+ a na samym końcu powiemy o tym, czym jest NordStar Metric
+ i dlaczego warto zastanowić się nad wdrożeniem właśnie tej metriki w swojej firmie.
+ Zapraszamy!
+ Witam wszystkich w kolejnym odcinku TAB vs. Spacie. Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy naszym klientom
+ tworzyć wysoce skalowalne aplikacje cloud-native.
+ No i całe doświadczenie, które zdobywamy na tych projektach,
+ pracując z naszymi klientami, staramy się przekazywać innym właśnie w tym podcastie.
+ Andrzej, data-driven, kojarzysz taki temat?
+ Kojarzę, ale nie jestem ekspertem.
+ No właśnie, ja wiem tylko o tym, że polega to tak naprawdę na wyciąganiu wniosków na podstawie danych.
+ Dane, które pierw trzeba zebrać, to potrafimy robić.
+ Tak, to zbieramy cały czas w naszym podcastie, z komentarzy, z wiadomości, super.
+ Dokładnie, potem wyciągamy na tej podstawie wnioski,
+ czy chcecie nas słuchać, czy nie chcecie nas słuchać, czy dane tematy są fajne, czy nie.
+ Natomiast to nie jest ta skala, o której chcemy tutaj porozmawiać.
+ Chcemy porozmawiać o czymś o wiele szerszym.
+ Chcemy również pogadać o tym, jakie tak naprawdę rzeczy można na podstawie tych danych ostatecznie wyciągać.
+ Mamy dzisiaj gościa specjalnego.
+ Jest z nami Marek Stępień, head of data z firmy LiveChat.
+ Bardzo nam Cię miło powitać, Marek.
+ Cześć, cześć, cześć.
+ Marek, tak na początek, bo myślę, że jednak ludzie kojarzą raczej LiveChat,
+ ale mimo wszystko może fajnie powiedzieć trochę o sobie, czym się zajmujesz,
+ czym tak naprawdę zajmuje się head of data w LiveChatie.
+ No i o tym, co tak naprawdę robi LiveChat.
+ OK, jeśli chodzi o mnie, to ja w LiveChatie jestem od około trzech lat.
+ Tutaj zacząłem budować na początku tę komórkę analityczną.
+ Później udało nam się do tego jeszcze dograć AI.
+ Jeszcze przed wybuchem czatu GPT, także byliśmy trochę wcześniej,
+ bo tych danych my mamy tak naprawdę bardzo dużo.
+ I tak jak mówiliście, zbieranie danych to też nie jest do końca sztuka,
+ ale zbieramy ich bardzo dużo i w nich jest też bardzo duża wartość,
+ którą chcieliśmy wykorzystać, prawda?
+ Bo wydaje mi się, że dużo firm może nawet nie być świadomy tego,
+ jak dużo danych może mieć.
+ Ja to powiem tak trochę na naszym przykładzie.
+ My jesteśmy software house'em i przez długi, długi czas to w sumie byliśmy nieświadomi,
+ ile informacji my posiadamy, bo z jednej strony możemy mieć informacje o tym,
+ jakie umiejętności mają nasi ludzie, w jakich projektach byli,
+ czyli z czym tak naprawdę pracowali.
+ Z drugiej strony możemy mieć informacje sprzedażowe,
+ czyli na przykład o co w ogóle nas pytają, nie?
+ I okazuje się, że przynajmniej ja mam takie spostrzeżenie,
+ że większość firm, które jest na rynku, tak naprawdę dane ma,
+ pytanie czy je zbiera, a po drugie pytanie czy wie co potem z nimi zrobić.
+ I tu się pojawia takie, wiesz, moje pierwsze pytanie, nie?
+ Data driven, co to tak naprawdę oznacza?
+ To znaczy ja bardzo ten termin biorę bardzo dosłownie i nie jestem jego największym fanem.
+ To lubimy.
+ Dlatego, że jakby data driven trochę nie daje ci żadnej furtki,
+ jeśli sobie pomyślisz o tym, że jesteś data driven,
+ nie daje ci żadnej furtki na to, żeby podjąć decyzje poza wpływem danych, prawda?
+ I wtedy jesteśmy zamknięci tylko na to, co nam mówią dane
+ i troszeczkę jakby można sobie w ten sposób usprawiedliwiać brak furtki
+ albo trochę wyjście poza pudełko.
+ Ja za to wolę bardzo takie też popularne pojęcie, data informed,
+ czyli jakby mamy te dane, wiemy co z nich wynika
+ i podejmujemy tę decyzję mając świadomość tego, co może pójść nie tak.
+ Czyli na przykład wiemy, że tutaj dane mówią nam,
+ że powinniśmy wypuścić integrację między dwoma produktami,
+ ale jest jakaś inna okazja, na przykład której nie mamy danych
+ i podejmujemy tą decyzję znając konsekwencje.
+ Fajnie też wtedy informować organizację o tym, z jakimi konsekwencjami to się wiąże
+ i jakie jesteśmy w stanie ponieść, prawda?
+ No bo to są takie bety, nie?
+ No i to bardzo wydaje mi się, to daje dużą furtkę dla innowacyjności też wtedy, prawda?
+ Bo data driven można się zamknąć.
+ - No tak. - To mi brzmi w ogóle w taki sposób,
+ że data driven to jest taki wysoki poziom automatyzacji wręcz,
+ że jeżeli dane mówią A, no to robimy A, nie ma opcji, żebyśmy coś tam zmienili, nie?
+ Natomiast data informed to jest bardziej OK.
+ Dane mówią A, spoko, ale my też wiemy, że tutaj są takie, takie, takie punkty,
+ albo jest pewna wiedza, którą posiadamy, albo, nie wiem, intuicja nawet, nie?
+ I jednak mówimy OK, dobra, to pomimo, że mamy świadomość tych danych,
+ to i tak zrobimy inaczej, nie?
+ Ale jesteśmy świadomi ryzyka, sami ponosimy konsekwencje,
+ sami podejmujemy tą decyzję, nie?
+ I to jest dla mnie takie, że powiedziałbym nawet troszkę bardziej ludzkie podejście
+ w tym momencie, w tym data informed i tak jak o tym powiedziałeś,
+ to ja mam takie postrzeżenie, nie?
+ Bo przykładowo ja na przykład byłem pewien, że my jako TSH przez jakiś czas
+ właśnie idziemy w kierunku data driven, a im bardziej to,
+ więc im dłużej opowiadałeś o tym, pomimo, że to było tylko kilka sekund, nie?
+ To jednak uważam, że my jesteśmy data informed.
+ - Zgadzam, czyli na pewno nie jesteśmy data driven,
+ bo znaczy ja sobie nie wyobrażam czasami w takiej firmie jak nasza
+ opierać się tylko na danych, nie?
+ Że przy firmie usługowej, no byłoby to ciężko, te rzeczy,
+ te okazje gdzieś tam do, nie wiem, stworzenia, wykonania jakiejś usługi
+ czasami nie będą w ogóle oparte o dane, nie?
+ - No tak, moglibyście zobaczyć, że jest coś,
+ co jest bardzo popularne na rynku i musicie zrobić dokładnie to samo, nie?
+ Bo to jest popularne, ale intuicja albo doświadczenie tak naprawdę,
+ czyli też jakiś zestaw informacji, który zebraliście,
+ ale nie jest kwantyfikowany, a nigdzie stworowany w takiej formie,
+ mówi wam, jakby podpowiada wam w głowie coś innego.
+ - No właśnie, że na przykład, nie wiem, śledzimy rynek, nie?
+ I widzimy, że albo przewidujemy, bo to jest bardziej przewidywanie,
+ to nie jest pewne, nie?
+ Ale przewidujemy, że na przykład, nie wiem, za dwa lata
+ taka i taka technologia będzie istotna, nie?
+ Nie wiem, czy ktokolwiek przewidział, że w ciągu paru miesięcy
+ Generative AI zejdzie z poziomu takiego do takiego, nie?
+ Ale pewnie były takie firmy, które w to wierzyły
+ i prawdopodobnie teraz są zwycięzcami, nie?
+ - Trzeba sprawdzić, kto kupuje aukcje OpenAI,
+ będziesz wiedział, kto w to wierzy.
+ - Jeszcze mówię, bardzo taką analogię do tego Informed i Driven.
+ Rozmawiałem o niej w sumie z moim bratem,
+ jak dostałem od was zaproszenie, wiedziałem, że trochę o tym będziemy rozmawiać.
+ Jakby Formuła 1, nie?
+ Mamy auta, mamy kierowców i to, co robią kierowcy,
+ to oni są jakby cały czas na łączach ze swoim działem,
+ ze swoim inżynierem wyścigowym i w ogóle z całym zespołem
+ są uczunikowani, także mają pełną informacji.
+ I mogłoby się wydawać, że oni są Data Driven,
+ ale oni są Data Informed tak naprawdę,
+ bo im mówi inżynier wyścigowy, a to oni jednak robią zakręty, wiecie,
+ chodzą z jakąś prędkością i czują, z jaką mogą wejść
+ na podstawie swojego doświadczenia.
+ Plus na przykład też dają feedback w drugą stronę,
+ że sprawdźcie mi przednie skrzydło, nie?
+ Mimo, że czujnik nie pokazują, że tam coś się nie tak.
+ - Tak, ale właśnie to teraz mi właśnie tak odświeżyło pamięć,
+ bo pamiętam właśnie, był kiedyś fajny wywiad z Robertem Kubicą.
+ Robert przez długi czas tak naprawdę pracował jako taki konsultant,
+ tester pojazdów i miał te dane, on przeglądał te dane,
+ ale to on ostatecznie mówił, ok, tutaj, nie wiem,
+ trzeba coś tam dokręcić, tutaj coś ustawić inaczej.
+ Dla niego bardziej te dane były takim trochę mapą, sposobem nawigacji,
+ ale ostatecznie decyzja, ok, ster w lewo, ster w prawo,
+ o to ostatecznie on mówił, nie?
+ I to on tak naprawdę kierował, sterował tym,
+ żeby potem na podstawie kolejnej iteracji danych, ok,
+ jest lepiej, jest gorzej, dobra, nie?
+ To jednak tutaj troszkę w lewo, to nie był automat, nie?
+ Bo podejrzewam, że gdyby ktoś chciał, to pewnie byłoby w stanie zrobić system,
+ który na podstawie danych z wszystkich czujników, które są w bolidach,
+ nie, tak naprawdę zbiera i jakoś, nie wiem,
+ magiczne AI automatycznie próbuje to wszystkie tam śrubki dokręcać,
+ jakiegoś robota, zbudować, nie, Iron Man 2.0, sorry, 4.0, prawdopodobnie.
+ - 3.5. - Kiedyś, kiedyś brałem udziału w takich,
+ jeszcze na studiach prowadziłem taki zespół Formuła Student,
+ bo ja w ogóle jestem z wykształcenia zupełnie gdzie indziej niż teraz jestem.
+ - Jesteś z wykształcenia Formułu.
+ - Tak, tak, jestem z wykształcenia Formułu.
+ I tam były zawody takich bolidów,
+ nie tylko prowadzonych przez kierowcę, ale też właśnie autonomicznych,
+ które miały wyznaczony tor i miały same pojechać przez ten tor, nie?
+ Czyli tak to było data driven wyścigi, nie?
+ I tam kto lepszy zrobi algorytm, który przeprowadzi?
+ - To samo, to samo są przecież też walki robotów.
+ I to też przecież, to są roboty pełni autonomiczne, nie?
+ Które, jest arena, kiedyś leciało na Discovery, pamiętam,
+ byłem wielkim fanem tego programu.
+ - Tylko czekaj, bo co będzie alternatywą do tego?
+ Jakieś Fame MMA, czy coś takiego?
+ - No oni już nie są chyba data informed, nie?
+ - Raczej nie, raczej nie, raczej nie.
+ - Za to w Formule 1 właśnie, jeszcze nawiązując,
+ data driven według mnie jest projektowanie i konstruowanie.
+ Znaczy, no w dużej większości tam na pewno też są eksperci,
+ którzy doświadczeniem podejmują jakąś troszeczkę inną decyzję,
+ niż może im pokazać jakaś analiza przepływów powietrza, nie?
+ Ale jakby projektowanie już jest bardziej driven
+ i ja też mam nadzieję, że takie z samochodami,
+ którymi się poruszamy, bo się czuję pewni troszeczkę.
+ - Coś w tym jest.
+ Myślę, że wielu słuchaczy na pewno będzie również zgadzać się z tą opinią.
+ Natomiast odejdźmy teraz, dobra, mamy już ten podział data driven, data informed.
+ Wejdźmy teraz bardziej w dane, nie?
+ Czyli w jaki sposób, albo w ogóle jakie dane na podstawie,
+ czy to przykład na przykład live chat, czy swojego doświadczenia,
+ uważasz, że warto zbierać?
+ Albo w ogóle jak je zbierać, jak do tego podejść?
+ - Tak naprawdę może się wydawać, że warto zbierać wszystkie dane,
+ tylko że w tym momencie, kiedy możemy zmierzyć tak naprawdę wszystko,
+ a szczególnie w produktach techowych, w SaaSach itd.,
+ no to tych danych jest za dużo, żeby je zbierać.
+ My jako live chat jesteśmy też dobrym przykładem tego,
+ że my moglibyśmy zbierać tych danych w nieskończoność,
+ a tak naprawdę w końcu skończy się miejsce, żeby opłacalnie to robić, prawda?
+ Bo tego jest bardzo dużo, my mamy 4 miliony konwersacji na dzień.
+ Tak że tego tekstu, którym możemy operować jest bardzo dużo.
+ Oczywiście wszystko, jesteśmy tutaj powiązani umowami,
+ tak że niektóre rzeczy możemy wykorzystać, niektóre nie.
+ Robimy to zawsze dla dobra klientów,
+ ale tutaj musieliśmy bardzo ważyć w pewnym momencie też, co zbierać, nie?
+ I możemy zbierać właśnie to, co pytałeś,
+ możemy zbierać dane zarówno to, co się dzieje pod spodem, tak?
+ Czyli bardziej te eventy i te wydarzenia backendowe.
+ One są często fajną weryfikacją, dlatego to się dzieje na froncie, nie?
+ Tak naprawdę teraz, no,
+ żaden produkt prawdopodobnie nie jest w stanie dobrze wystartować
+ bez narzędzi typu Amplitude albo Hip,
+ które pokazują ci, co twój klient, jaką się zachowuje na froncie,
+ szczególnie na skali, jakby możemy robić wywiady,
+ możemy robić różne, różne researchowe badania,
+ ale to nam nie przedstawi, no, przedstawi statystycznie skalę,
+ ale nie przedstawi nam tej prawdziwej skali, co się dzieje na froncie, nie?
+ No i tutaj też się można wpaść bardzo w pułapkę,
+ bo my korzystamy na przykład z Amplitude'a
+ i widzimy, jakie eventy się wydarzają na tym froncie, nie?
+ Tylko trzeba być dość precyzyjnym w tym, jaki to rzeczywiście jest event
+ i czy ten event rzeczywiście ma wartość, nie?
+ Czy to nie jest krok za wcześnie albo krok za późno, nie?
+ Później możemy sobie różnego rodzaju kohorty, lejki tworzyć
+ i patrzeć, gdzie nam odpada pewna grupa klientów,
+ jakie akcje są najczęściej powtarzalne,
+ żeby zaoszędzić czasu, ułatwić tę pracę.
+ - Wiesz, ja kiedyś słyszałem taką teorię,
+ że wiele firm tak naprawdę zaczyna zbierać dane,
+ które będą im potrzebne tak naprawdę, nie wiem, za 5, 6, 7 lat, nie?
+ Bo jak je za późno zacznie zbierać,
+ no to potem nie będziesz mógł wyciągać wniosków, nie?
+ I zauważyłem, że u nas, tylko my to robiliśmy nieświadomie.
+ TSH to robił bardzo nieświadomie.
+ Po prostu mieliśmy te dane, nie?
+ Pochowane w jakichś spreadsheetach, arkuszach i dziwnym trafem
+ z jakiegoś powodu nikt tych archiwalnych spreadsheetów nie usuwał.
+ Więc to jest jedyny powód, dla którego nam te dane zostały.
+ Więc teraz po prostu możemy je załadować.
+ Ale teraz widzę właśnie, że jest taki trend,
+ że firmy bardzo szybko myślą o tym, okej, robimy produkt
+ i praktycznie od razu, okej, zbieramy dane.
+ One się kiedyś przydadzą, pewnie, może.
+ Może tak, a może nie.
+ No, niektóre dane, no, są też różne rodzaje storage'u.
+ Możemy mieć cold i hot storage, czyli dane,
+ do których chcemy mieć dostęp jakiś szybszy i bardziej sprawny,
+ albo takie, które gdzieś tam sobie czekają.
+ Ale też łatwo wpaść w takie FOMO, nie?
+ Czyli moment, w którym zbieramy te dane,
+ bo a nóż się przydadzą i to jest pułapka.
+ Ale tak, dokładnie to tak brzmi, nie?
+ Bo w którymś momencie, wiesz, ja sobie tak wyobrażam,
+ dobra, zebraliśmy dane z pięciu ostatnich lat.
+ Nie, tutaj wszystko, nie?
+ Nawet, nie wiem, współrzędne ruchu myszką na ekranie, nie?
+ Dosłownie znam każdy ruch mojego usera, wszystko, co tam robił,
+ każdą metrikę na serwerze i tak dalej, nie?
+ I teraz dla mnie na przykład w którymś momencie mam taką obawę,
+ że ilość tych danych będzie tak ogromna,
+ że jak ja to dam Andrzejowi sobie albo jakimś deweloperowi,
+ ej, tutaj macie dane, tutaj macie rzeczy,
+ teraz wyciągnijcie z nich wnioski.
+ Oni na to spojrzą, tak?
+ I, nie wiem, zrobią milion wykresów i nagle mają to wszystko śledzić, nie?
+ I czuję taki, wiesz, taką przerost informacji w którymś momencie,
+ że może się pojawić, nie?
+ Albo nadmiar, nie?
+ No dobra, ale czy jest jakiś taki złoty środek, które dane zbierać?
+ Najpierw dajcie te dane analitykowi, a nie temu deweloperowi.
+ To będzie pierwszy dobry krok.
+ Dobry punkt.
+ To będzie dobry krok.
+ To będzie dobry krok.
+ A drugie to, dobry przykład jakby,
+ mówisz, że byśmy zbierali wszystkie ruchy myszką kogoś na ekranie, nie?
+ No ale co z tego, jak za chwilę może myszki nie być, nie?
+ I po co ci te dane z ruchów myszką?
+ No właśnie.
+ To są niepotrzebne, wtedy najlepiej się ich pozbyć i już na nie nie patrzeć,
+ bo oni tylko wprowadzają tak zwany szum.
+ Zresztą szum jest w każdych danych, nie?
+ Tylko pytanie w jakiej skali, ale zawsze się znajdzie.
+ Znajdzie się też danych bajas, nie?
+ Czyli, że dane są w jakimś stopniu ukierunkowane
+ i na to też, no nie mamy wpływu i one zawsze będą zbajasowane,
+ tylko trzeba sobie z tym radzić w jakiś sposób, mieć tego świadomość.
+ I tutaj wchodzi po raz kolejny data inform, nie?
+ Że jakby widzisz, co się dzieje z danych, ale możesz,
+ wiesz jakieś, znasz rzeczy, że ta próbka była robiona na takich i takich licencjach.
+ U nas na przykład w przypadku analityki
+ często pojawia się to rozgraniczenie między licencjami,
+ w zależności od tego ile licencja ma agentów, nie?
+ No bo jak mamy licencję, która ma jednego agenta,
+ to jednocześnie jest agentem, adminem, onerem,
+ każdą rolę ma tak naprawdę.
+ I później mamy po drugiej stronie licencję, która ma tysiąc agentów
+ i tam już te role są inne.
+ I teraz porównywanie tysiąca licencji z jednym sitem,
+ nazwijmy to, z jednym one account
+ i jedną licencję z tysiącem sitów,
+ no to wydaje się, że mamy dwa tysiące jakby tych samych próbek danych,
+ a one są jednak inne, nie?
+ I świadomość tego, że właśnie mamy do czynienia
+ z takim zróżnicowaniem w tych danych, bardzo, bardzo pomaga, nie?
+ - No ale właśnie, wiesz, daliśmy analitykowi dane.
+ Teraz co taki analityk nam z tego wyciągnie?
+ W sensie, wiesz, chodzi mi o to, że ostatecznie na podstawie tych danych,
+ tak mi się wydaje, w pewnym stopniu kierunkowana jest cała organizacja, nie?
+ I tu dalej mam takie obawy,
+ że jeżeli jest ogromny dashboard,
+ stu wskaźników, stu różnych informacji albo tysiąca,
+ bo w sumie pewnie można by było tyle wyciągnąć, nie?
+ Reprezentacja, raczej ilość reprezentacji danych jest nieskończona.
+ Każdy może zrobić cokolwiek.
+ To może być tak naprawdę ostatecznie trudne do zrozumienia
+ przez, no nazwijmy to, typowych ludzi, którzy już pracują w firmie
+ i na tej podstawie mają podejmować jakieś wnioski, nie?
+ Jak tak naprawdę można to rozwiązać?
+ - Tak jak powiedziałeś, no możemy zrobić już wielowymiarowe matryce,
+ daleko wyjść poza trzy wymiary, które będą totalnie niezrozumiałe, prawda?
+ Szczególnie w AI czy tam ML, za część, jak to nazwiemy.
+ No i tutaj właśnie wchodzi ten analityk, który...
+ No i tak w zależności od skali też firmy, prawda?
+ Można mieć, my nie mamy, ale można mieć biznes analityka,
+ który zaczyna tłumaczyć te wymagania biznesu,
+ co biznes w tamtym momencie chce się dowiedzieć,
+ albo produkt, co się chce dowiedzieć.
+ I następnie analityk przygotowuje taki zestaw danych,
+ jest to osoba pośrednia, która pomaga jakby skroić te findingi
+ pod use case produktu.
+ U nas w tej roli nie ma.
+ Mamy na tyle sprawnych, sprawne działa analityczne,
+ że potrafi zrozumieć bardzo dobrze potrzeby produktu,
+ tak na przykład pomóc zrozumieć te potrzeby produktu,
+ powiedzieć co jest dostępne w danych w tym momencie,
+ no i na podstawie tych, i dać jakieś findingi jeśli chodzi o te dane.
+ No i też można zbierać, my zbieramy bardzo dużo danych,
+ ale często zbieramy te, których nie potrzebujemy,
+ a nie zbieramy tych, które potrzebujemy, nie?
+ No i sztuka tutaj jest taka, że ok, chcemy zrobić ten feature,
+ ale za bardzo nie mamy danych na ten i ten temat,
+ żeby powiedzieć nam, czy to usprawnienie rzeczywiście zadziała,
+ albo zadziałało nawet.
+ Nieraz się tak zdarza, że zbieramy dane,
+ zaczynamy zbierać dane dopiero po czymś, nie?
+ Okaz, no są takie przypadki, to jest wszędzie.
+ I wtedy trzeba zacząć dociągać te dane
+ i patrzeć jak ta dynamika się zmienia, nie?
+ No ale właśnie, ostatecznie dane są po to,
+ żeby też trochę kierunkować organizację, nie?
+ I słyszałem takie pojęcie jak Nordstar.
+ I jestem pewien, że jesteś w stanie nam opowiedzieć, co to jest.
+ Tak, Nordstar to gwiazda północna,
+ Nordstar metric to taka właśnie metryka gwiazdy północnej,
+ czyli to, w jakim kierunku chcemy podążać,
+ coś, co zawsze będzie nam wyznaczało ten cel.
+ No i organizacje, tak jak mówiłeś, bardzo lubią to,
+ albo nie lubią, mają go za dużo, to pojęcie,
+ i starają się wyznaczyć taką metrykę,
+ za którą będzie organizacja szła.
+ To nie zawsze musi być super biznesowo efektywna metryka,
+ ale fajną, ja bardzo lubię w niej tą cechę,
+ w której to zrzesza ludzi jakby i troszeczkę kieruje nas,
+ jakby pomaga obrać jeden kierunek,
+ albo jakby walczyć na jednym froncie,
+ grać do jednej bramki, nie?
+ Że wiemy, gdzie ta bramka jest.
+ I ona niekoniecznie musi być jakaś super poprawna,
+ ją oczywiście można zmienić, nie tak jak gwiazdę północną,
+ ale można ją zmienić i można sobie z nią eksperymentować.
+ W zależności od momentu rozwoju produktu,
+ właśnie to się zmienia częściej lub rzadziej,
+ bo z tym też się eksperymentuje, nie?
+ No właśnie, widziałem ciekawe przykłady.
+ Przykład był, wiesz, są strony,
+ gdzie wpisujesz Nordstar metric, examples
+ i nagle dostajesz milion przykładów
+ dla różnych branż, różnych produktów.
+ Gdzieś tam było, że Booking,
+ Booking.com to tak naprawdę ilość zarezerwowanych nocy,
+ podobnie Airbnb.
+ W niektórych widziałem, że jest
+ średnia ilość aktywnych użytkowników miesięcznie.
+ W niektórych widziałem, że są to na przykład w przypadku Spotify,
+ ilość odsłuchanych minut piosenek per użytkownik, nie?
+ Nawet nie per użytkownik, tylko w sumie
+ sumarycznie w ciągu miesiąca, nie?
+ I to, dla mnie na przykład to jest ciekawe,
+ jeżeli jesteśmy w stanie to skorelować biznesowo, nie?
+ To jest taka w sumie prosta liczba, którą dajesz potem pracownikom
+ i na tej podstawie sobie w sumie
+ sami mogą w pewnym stopniu wyznaczyć,
+ czy jest dobrze, czy jest źle, czy jest lepiej niż było w zeszłym miesiącu,
+ 5 miesięcy temu, 10 miesięcy temu,
+ o ile oczywiście masz te dane historyczne
+ i o ile oczywiście te dane są poprawne, nie?
+ - O, to też jest dobry punkt z opraw.
+ - Natomiast dla mnie na przykład to jest o tyle ciekawe,
+ bo Internet Internetem w necie to wszystko jest proste.
+ Jak wpiszę, jaki przykład,
+ podaj mi przykład Nordstara dla takiej i takiej firmy,
+ to na pewno coś znajdę, nie?
+ No, ale jak w ogóle wygląda taki proces wdrażania?
+ Czy to naprawdę jest takie proste, że, nie wiem,
+ siadamy z Andrzejem i patrzymy po sobie,
+ myślimy "hm, TSH, TSH, okej, wiemy, to będzie to".
+ - A bo w LiveChat nie wiem, co to może być.
+ 10 słów na godzinę.
+ [śmiech]
+ - No, to nie jest takie proste.
+ Szczególnie LiveChat, który w tym momencie,
+ to nie jest jeden produkt, czyli LiveChat,
+ tylko to jest w tym momencie już 5, jak nie 6 produktów oficjalnie,
+ czyli mamy jeszcze Chatbota, mamy jeszcze Headless,
+ mamy Knowledge Base, Helbless to jest system tiketowy,
+ Knowledge Base to jest Knowledge Base,
+ w sumie Helbless to jest Helbless i Chatbot to jest Chatbot.
+ Mamy jeszcze Open Widgets i taki mały produkt Insights.
+ I teraz to nie jest takie proste właśnie,
+ bo jedna metryka, na którą miałyby mieć wpływ te wszystkie produkty,
+ wiadomo, każdy z nich stara się w jakiś sposób pomóc jakiejś firmie
+ mieć lepszą interakcję ze swoim klientem.
+ Można w ten sposób i interakcję to było nasz pierwszy bet tak naprawdę na Northstar,
+ który sfailował niestety, co było fajną lekcją,
+ bo zrobiliśmy to w małym gronie względnie, ustaliliśmy tą metrykę,
+ zaczęliśmy jej rozmawiać, wydawała nam się ona całkiem okej
+ i były interakcje, były interakcje zarówno przez tikety,
+ zarówno przez właśnie Chatbota, jako czaty, przez LiveChat,
+ no tylko że tam oprócz tego, że interakcja jest nierówna interakcji,
+ bo my obsługujemy firmy Telecomy ze Stanów czy jakieś medtechy ze Stanów,
+ z Europy i jakieś biznesy rozrywkowe z Azji, prawda?
+ I Chat czatowi nierówny, prawda?
+ Jeśli powiemy o interakcji jako o jednym czacie,
+ no to mamy nagle Chat, który trwa pół godziny, a tu mamy taki,
+ co trwa parę sekund i teraz czy one obydwa w ten sam sposób
+ kontribują do tej metryki? Jeśli to są interakcje, to tak.
+ I teraz jeśli my chcemy podążać za tą metryką,
+ to jeśli chcemy zwiększać ilość interakcji,
+ no to ładujmy wszystko w te mało jakościowe czaty,
+ no bo ich możemy nabić najwięcej, nie?
+ Z analiz właśnie, bo też ważne podczas rozmowy o tej metryki,
+ to nie było takie, że sobie wzięliśmy ją z czapy,
+ tylko zaczęliśmy od analizy, patrzyliśmy jakie zachowania klientów
+ wpływają nam na retencję, zmniejszają czern
+ i wtedy wiedzieliśmy, że okej, rzeczywiście jak ludzie mają więcej czatów,
+ no to bardziej widać, że już mają za sobą ten aha moment w naszym narzędziu
+ i zaczynamy z nią korzystać, bo to jest korzystanie tak naprawdę,
+ to po co robimy ten software.
+ I tak, no i zaczęły się właśnie te podważania, o których mówiłem,
+ jakby to nie było do końca aż tak, nie było wystarczająco szerokie grono,
+ żeby dostać bain organizacji w tą metrykę
+ i też wydaje mi się, że nie zbudowaliśmy odpowiedniego story dookoła,
+ a to jest ważne, jakby to jak mówiłem, żeby organizacja podążała za tym,
+ no to ważna jest ta narracja wokół, prawda?
+ I musieliśmy tę metrykę porzucić.
+ Też wygląda to wreszcie.
+ Ale śledzimy ją nadal, bo to jest fajne.
+ Znam nie w ogóle, wiesz, wszystkie metryki są wartościowe, żeby nie było.
+ Natomiast właśnie wydaje mi się, że największym wyzwaniem przy North Starze
+ jest naprawdę wdrożenie w taki sposób, żeby cała organizacja za tym podążała.
+ Jeżeli to jest mała firma, to podejrzewam, że to jest łatwiejsze,
+ bo mniej osób łatwiej przekonać, łatwiej to rozpropagować.
+ Podejrzewam, że u nas 300 z kawałkiem osób, coś ponad 300,
+ to już by było niezłe wyzwanie, nie?
+ Bo to już jest osobne działy, które są trochę od siebie oddalone, nie?
+ To nie jest tak, że, nie wiem, jesteśmy w jednym miejscu nawet.
+ Im bardziej jesteśmy rozproszeni, tym trudniej pewne.
+ Nawet to widać, jak się wdraża zmiany, nie?
+ Bo North Star dla mnie to byłby po prostu kolejna taka wdrożenie zmiany do organizacji,
+ pewnej zmiany do organizacji.
+ No i to są na pewno takie długofalowe procesy, nie?
+ Nie będzie to łatwe, żeby wszystkich na tym samym poziomie przeszkolić,
+ żeby oni to dobrze zrozumieli, nie?
+ Tak, natomiast to, co wydaje mi się, że jest tutaj rzeczywiście największą wartością,
+ to jest właśnie ten cel ostateczny, że można ukierunkować po prostu tą organizację,
+ że wszyscy rozumieją, OK, to jest nasz cel.
+ Natomiast fajną rzecz powiedziałaś, nie?
+ Że, przynajmniej tak między słowami to wyczytałem,
+ że to wcale nie jest tak, że ta metryka obowiązkowo musi być jedna na całą organizację,
+ jeżeli macie wiele produktów, nie?
+ Zgadza się, nie powinna. To był jeden właśnie z błędów.
+ Ciężko jest zrobić właśnie tą jedną metrykę, mając tyle produktów.
+ I jak im, mówię, każdy kolejny produkt troszeczkę bardziej odpływał od tej metryki,
+ dajmy na to interakcji, też fajna rzecz, fajna, nie fajna,
+ nie powinno musieć się przeszkodzić kogoś z metryki Northstar, nie?
+ To powinna być metryka bardzo łatwo zrozumiająca, jest jeden punkt z check-listy,
+ gdzie nie powinno być tak, że to jest jakieś tam ogromne wyliczenie i coś,
+ co wymaga, wiecie, grzebania w kłodzie, żeby wiedzieć o co w tym chodzi, nie?
+ Ja sobie wyobraziłem, że wiesz, Northstar to jest taka super ekstra,
+ rozbudowana całka i każdy musi się nauczyć ją wyliczyć, nie?
+ No, brzmi fajnie. Ciekawe, no.
+ U was może być liczba tabów albo liczba spacji.
+ Ktoś kiedyś próbował kwantyfikować kod ilością, programistów ilością linii kodu,
+ które napisali i wyszło na to, że to jednak nie była najlepsza metryka.
+ Tak, tak, tak, tak. To takie podejście consultingowe trochę, nie?
+ Z którym też miałem do czynienia.
+ Nie, to nie jest dobre. Tak jak Spotify przytoczony.
+ Oni mieli tą metrykę związaną z ilością odtworzonych piosenek powyżej jakiegoś czasu przez chwilę.
+ Oni też bardzo często zmieniają ją, no bo w momencie,
+ jak skupiasz organizację wokół jednej metryki, no to jeśli rzeczywiście to dobrze działa,
+ no to ta metryka zaczyna być naprawdę drajwowana w górę i w pewnym momencie warto ją zmienić,
+ bo widzisz, że ona jest naprawdę zoptymalizowana i chcesz zoptymalizować pod coś innego.
+ I tutaj wracając do tego Spotify'a, to oni mają drugi produkt podcastów.
+ I prawda, jak bardzo wartościowa jest ta metryka przesłuchanych dwóch minut dla podcastów?
+ No w ogóle, nie? Bo to samo intro tak naprawdę przejdzie.
+ Tak, dokładnie.
+ A u nas to z pięć intr z początku, nie?
+ Tak, tu trzeba sobie zrobić próby, trzeba się parę razy pomylić.
+ Dobrze, że nie ma nagrań z backstage'y, nie?
+ Ale taka jest prawda, nie? Tu jeszcze jeden wniosek można wysnuć.
+ Jeżeli cała organizacja idzie w konkretną metrykę, jasne, to optymalizujemy ją, ona jest istotna.
+ Natomiast ja widzę takie ryzyko, że jeżeli ta metryka jednak jest błędna
+ i my tak naprawdę całą organizacją w nią idziemy, to tak naprawdę to jest takie boostowanie
+ jeszcze mocniej, potencjalnie tego błędu, który tak naprawdę się pojawił.
+ Skoro wiesz, jak ja na przykład teraz poszedł do mnie do działu i powiedział,
+ OK, od teraz wszyscy mamy klepać jak najwięcej kodu, nie?
+ Bo to jest najważniejsza metryka, ilość.
+ To ja chcę robić translację.
+ Jestem pewien, że każdy by znalazł sposób na to, żeby momentalnie zwiększyć tę metrykę.
+ Szczególnie teraz, nie?
+ Ja bym nawet mógł się kontribuować dla nich.
+ Myślę, że to nie jest skomplikowane, są do tego narzędzia specjalne.
+ Dokładnie, pewne są, które pomagają.
+ Można mu też temu narzędziu na przykład powiedzieć, że chce się, żeby to było nie tam w 100 linikach kodu, tylko w 10 tysiącach.
+ Da się to zrobić, da się to zrobić.
+ A teraz czy to będzie wartościowe, nie?
+ Chodzi o to, że to jest ryzyko, które widzę, że jeżeli wybierzemy albo nie podejdziemy do tego tak właśnie kokowo,
+ bo z tego co zrozumiałem, to wy właśnie zrobiliście takie kroczki.
+ Pierw metryka, patrzymy czy to działa, ok, decyzja, lewo, prawo, idziemy w danym kierunku.
+ Natomiast jeżeli byśmy zrobili takie all-in, tutaj wszystkie żetony stawiam na dziesiątkę czarne.
+ Tak, to tutaj znowu bardzo dobrym, bardzo fajnie o tym mówi Reforge.
+ Oni pokazali, mieli taki artykuł, który właśnie pokazywał, że śledzenie, to się nazywało OMTM, One Metric That Matters,
+ to nie jest dobra droga, to się wydaje logiczne, ale chyba warto o tym powiedzieć,
+ że jak mamy tego North Star'a, to nie śledzimy tylko jednej metryki.
+ Wokół North Star to jest jakby jedno miejsce i to jest zarówno leading, jak i lagging metric, czyli to jest metryka,
+ która driwuje jakąś inną metrykę, ale która też wynika z innych metryk, nie?
+ Czyli jakby mamy input metrics po lewej stronie, już mieli planszę, to by tutaj było po lewej stronie
+ i też w materiach warsztatowych, które można znaleźć, też jest właśnie po lewej stronie jest input metrics,
+ czyli metryki, które wpływają w jakiś sposób na tą metrykę North Star.
+ Jeszcze jak macie analityków, to wtedy możecie sobie policzyć, jak bardzo jakim współczynnikiem
+ kontribują one do tej jednej metryki i warto śledzić wszystkie input metrics, bo wiesz co się dzieje?
+ I później masz mid long term business effect, czyli jak ta metryka rzeczywiście North Star'u,
+ która nie powinna być związana tak naprawdę z performancem twojego biznesu, bo to jest coś innego,
+ wpływa na ten performance. I z racji, że ten North Star jest i leading i lagging,
+ oni podawali też właśnie w reforge'u w tym artykule bardzo fajny przykład, sawanny.
+ I chcesz mieć, zarządzasz, spróbujmy, sawanną i chcesz mieć tam jakby, ona ma być atrakcyjna.
+ Żeby była atrakcyjna, to musisz mieć dużo lwów, przypójmy. Jeśli będziesz śledził tylko populację lwów,
+ to bardzo szybko ci populacja antylop spadnie, bo będziesz optymalizował wszystko pod te lwy,
+ a one muszą coś jeść, one zaraz ci wybiją całe swoje jedzenie i już jakby sawanna ci umiera.
+ Także warto śledzić bardziej populacji antylop, również populacji lwów i to iluć turystów przyjeżdża ich oglądać.
+ Teraz polecę takim boomerskim stwierdzeniem. Przypomina mi, to były takie gry, jak byłem młodszy.
+ Tycoon. To mi przypomina Tycoony. Milion statystyk, tutaj więcej tego.
+ Był chyba taki miasteczko, we swojej miasteczko budowało chyba Rollercoaster Tycoon.
+ Tutaj, że kolejki to podbijały to, ale sprawiały, że inni tam się bali i milion tak naprawdę danych balansujesz
+ tylko po to, żeby ostatecznie to przynosiło konkretne revenue.
+ Ja też mam w głowie ten szum tych dzieci, które tam chodzą do takich dźwięk, nie? Jak on zostaje.
+ Są tylko szum tych jeżdżących na Rollercoasterze i krzyki.
+ Tak, tak, tak. Ekstra to było.
+ Można to też odnieść do czegoś innego. Właśnie jak powiedziałeś, że to nie jest jedyna metryka w ogóle, że śledzenie jednej metryki prawdopodobnie może nas zgubić.
+ My kiedyś zainteresowaliśmy się bardzo takim frameworkiem do mierzenia wydajności, efektywności inżynieringu, developmentu, space.
+ I to jest właśnie framework, który po pierwsze ma pięć. Każda literka to jest osobna przestrzeń, a potem jeszcze to się jeszcze bardziej dzieli.
+ Żeby każdą z tych, każdy tych obszarów zmierzyć, to potrzebujesz mieć jeszcze inne metryki.
+ Ale suma sumarą to jest między innymi po to, żeby właśnie nie wpaść w ten bajazd, że linie kodu są najbardziej wartościową metryką, ewentualnie ilość wystawionych PR-ek.
+ To też można, to też się da oszukać, tylko że tak naprawdę zbierasz właśnie cały szereg różnych tam danych od zadowolenia osób w projekcie, w firmie, zadowolenia klientów końcowych, czyli NPS, NPS.
+ Dopiero na samym końcu gdzieś tam też są właśnie te metryki związane z tych test developmentem. Między innymi może być ilość linii kodu albo ilość commitów, ale to nie jest najważniejsza metryka tam.
+ Tak naprawdę żadna z nich nie jest najważniejsza. Bardziej chodzi o to, żeby suma sumarą to zbalansować, żeby to doprowadzić do tego, że to ma sens, że to działa wydajnie.
+ I to wydaje mi się, że dla wielu osób, które nas słuchają może być też ciekawa lekcja właśnie, że stawianie wszystkiego na jedną jedyną metrykę prawdopodobnie może nie być najlepszym wyjściem, chyba że ta metryka wynika właśnie z szeregu innych, tak jak powiedziałeś.
+ Tak, to w ogóle to jest podejście workshopowe i moglibyśmy o tym rozmawiać naprawdę długo i pewnie byśmy pobili rekord długości waszego podcastu, ale na przykład jedną z pierwszych rzeczy, które się robi podczas takiego warsztatu to identyfikuje się w jaką grę się gra.
+ Czyli czy chodzi o to, to jest attention game nazywa, czyli na przykład wszystko social media, w większości oni chcą, żeby jak najwięcej atencji tam poświęcić, to będzie coś wokół tego. Później mamy transaction game, czyli że chcemy, żeby ktoś skończył transakcją jakąś, czyli pewnie jakieś e-commerce i mamy też performance game, czyli chcemy żeby ktoś załatwił sprawę.
+ No i w przypadku na przykład live chat'a, no to my, jak mówimy o interakcjach, to po części moglibyśmy wpadać trochę w to attention game, bo chcemy, żeby jak najwięcej tego attention, ale tak naprawdę to prawdopodobnie jesteśmy w tym performance game, czyli chcemy załatwić, chcemy żeby agent załatwił sprawę ze swoim klientem i na tym to chcemy mu ułatwić, tej osobie rozmawiającej.
+ Właśnie wiesz, jak zadałeś na samym początku pytanie Andrzejowi, czy byłby w stanie wskazać, co jest waszą metriką, to ja właśnie przez chwilę się tak zastanawiałem, czy o wiele bardziej nie byłoby wartościowe takie, czy to narzędzie rzeczywiście efektywnie pomaga zrealizować cele.
+ Bo ja was porównywałem trochę do, my mamy takie narzędzie, a przynajmniej budujemy takie narzędzie, które na podstawie właśnie zebranych danych na temat jakich mamy pracowników, jakie mamy projekty, jakie projekty przychodzą, co zrobiliśmy i tak dalej, że jest w stanie dobrać w pewnym stopniu ludzi pod projekt.
+ I sposób w jaki to tak naprawdę, żeby to było wartościowe ostatecznie, żebym powiedział, że to działa, to tak naprawdę potrzebuję mieć jakieś osoby, które to używają, które mi powiedzą, czy naprawdę by te osoby naprawdę przydzieliły.
+ Czyli jeżeli to narzędzie proponuje Andrzeja i mnie, czy naprawdę byśmy byli w tym projekcie, gdyby ten ktoś sam spróbował to zrobić. Ewentualnie mieć właśnie dwie grupy, jedna, która próbuje to manualnie rozpracować, a druga, która wpisuje magiczne mam taki projekt, blablabla, enter.
+ To jest ciekawe, możemy na chwilę zawrócić do tego, jakie dane warto zbierać. W naszym przypadku, w przypadku tekstu, kiedy zbieramy jakiś czat, widzimy jakieś linijki wypowiedzi, no to samo coś nam już jest i samo to nam daje jakąś informację,
+ ale szereg cech tej danej, tego datapointu dookoła dałby nam dużo więcej. Czyli na przykład w momencie, kiedy wiemy, że to zdanie wyraża, ma jakiś tam sentyment, albo buduje większe zaufanie, albo świadczy o tym, że ktoś potrzebuje pomocy, no to to są takie labelki tak naprawdę, które zwiększają wartość tych danych.
+ Także to też jest trochę do tej wartości danych, że im więcej mamy kontekstu wokół jednego datapointu, tym lepiej. I jakby tutaj nie ilość, a jakość zaczyna robić różnicę w tym momencie.
+ Wiecie, to jest różnica między wami a nami, bo właśnie wy macie taki otwarty tekst w przypadku czatu. Gdzie my raczej już mamy, powiedziałbym, też ustrukturyzowane dane, bo zazwyczaj mamy aplikacje, które przechowywują umiejętności, to wszystko da się ładnie...
+ Dlatego mówię, że mamy o wiele łatwiej. Nudziłbyś się po tygodniu u nas po prostu. Anonimizacja tego. Wszystko ładnie, pięknie, tabelki, teraz tylko trzeba to połączyć, zbudować soft.
+ A u was właśnie jednak to jest bardziej wyłapywanie trochę kontekstu, sentymentu, nawet sposobu pisania danego człowieka i zastanowienie się, czy on teraz jest wkurzony i czy jest wkurzony bardzo, czy jest tak wkurzony tak średnio, a czy można być pozytywnie wkurzony?
+ Na szczęście mamy też emoji, które troszeczkę pomagają i wykorzystanie emoji można też śledzić tak naprawdę. Emoji właśnie też są ciekawe, bo my w jednym projekcie wykorzystywaliśmy właśnie emoji do bardziej śledzenia, jak bardzo publiczność jest zadowolona z tego, co się dzieje teraz na ekranie.
+ I to nawet widać bardzo, to chyba nawet jest w tych, we wszystkich Twitchach i tak dalej, te wybuchowe emoji, że tam nagle tak uaa, lecą serduszka, nie?
+ No tutaj serduszek nie ma, ale możecie dawać lajki.
+ Nie, ale właśnie to też kiedyś zauważyłem, że często jest wykorzystywane właśnie potem do celów analitycznych, żeby badać na przykład, czy dane wystąpienie rzeczywiście było ostatecznie dobre, wartościowe, czy ludziom się podobało.
+ Jest mi ciekaw, czy teraz, jeżeli wiesz, na przykład są jakieś wystąpienia publiczne, czy są już systemy, które nagrywając publikę na podstawie wyrazu twarzy wyłapują, czy jak to jest odbierane?
+ Ciekawe, jakby na pewno jest to bardzo możliwe, bo nawet jak sobie włączymy w Google Chrome eMita i włączymy sobie te różne nakładki, to widać, że kamera śledzi wszystko łącznie z ruchem gałek ocznych i jestem prawie pewien, że da się to zrobić.
+ Tak, my się nie zajmujemy wideo, także nie korzystam. Myślimy tekstem, który wydaje się prostszy, a jednak.
+ To ja tutaj rzucę, jeżeli ktoś z naszych słuchaczy zna taki system, to niech nam podeśle. My z Andrzejem z chęcią przetestujemy, a potem spróbujemy zaprosić tą osobę, która to zrobiła do podcastu.
+ Przetestujemy naszych gościach, że będziemy potem wiedzieć przez ten system, czy ten gość był zadowolony, czy nie, czy nas zaszukiwał.
+ Ale patrz jak to jest idealne, bo w sumie nagranie z kamer mamy.
+ Czyli będziecie wiedzieć czy to pytanie, które zdaliście, czy ono było dobre, czy nie. Dokładnie. Andrzej, ty to masz głowę.
+ No ale właśnie, wydaje mi się, że coraz bardziej idziemy teraz wchodzimy w ten temat taki ejajowy.
+ Jak to naprawdę wykorzystać? Dobra, mamy dane, mamy już analityka, mamy zebrane konkretne metryki.
+ I teraz, gdzie w tym wszystkim można wykorzystać właśnie, albo jak i czy wy też tak naprawdę to robicie,
+ wykorzystać właśnie systemy ejajowe wspomagające właśnie, nie wiem, czy to do podejmowania danych, czy co tak naprawdę można tutaj zrobić?
+ Tak, to jak masz analitykę, to potrzebujesz jeszcze inżynierę danych, żeby mieć do nich dostęp w jakiś rozsądny sposób.
+ To my, to my.
+ I później potrzebujesz jeszcze data scientist, czyli naukowca, który pomoże z jakimś modelem.
+ No albo kogoś sprytnego, kto się podepnie pod API. Przybyliśmy OpenAI, jeśli oczywiście możesz wysyłać tam dane, prawda?
+ No bo tutaj jeden z waszych podcastów, który słuchałem właśnie był o tym, kto jest właścicielem tych danych, co kto może robić, jak wyślemy coś, prawda?
+ No OpenAI, generalnie wysyłanie danych to jest ciekawy temat.
+ W szczególności, że tam też zależy, jest mocno zależne od tego, co wykorzystujesz do wysyłania, bo jest troszkę inaczej to działa, jeżeli używasz API, a kompletnie inaczej, jeżeli używasz czata.
+ Tak, tego playgroundu ich, no. To jest zupełnie, no tam pewnie dzieją się różne rzeczy, nie, o których, o których firmy nie wiedzą i tam był ten case jakiś czas temu właśnie z manem OpenAI we Włoszech.
+ Tak, gdzie wyciekło jakieś rozmowy, no bo da się zrobić te różne jailbreak'i, nie?
+ I też jakiś czas temu Samsung w ogóle wystawił zakaz, że ich pracownicy nie mogą używać już czatu.
+ Tak, przy czym we Włoszech OpenAI bardzo dobrze sobie z tym poradził, bo już chyba są z powrotem od jakiegoś czasu i no i jakby te wszystkie checkpointy, które tam były, odhaczyli.
+ Tak, że no można sobie z tym poradzić, nie? Tylko trzeba być, tylko chyba posłuchali tak, jak trzeba i zrobili to, co należy, jeśli chodzi o privacy.
+ No wydaje mi się, że tutaj wiesz, największą taką obawą i to nawet widzę, wiesz, z wieloma osobami, z którymi rozmawiamy, to jest właśnie taka obawa, że czy ja na pewno chcę wysyłać moje dane do jakiegoś zewnętrznego podmiotu, który będzie...
+ W sumie, no bo oni powiedzą mi, że tych danych nie wykorzystają do niczego, ale czy naprawdę tak będzie, jaką mam gwarancję, nie ma takiej trochę, powiedziałbym, transparentności, co tak naprawdę z tymi danymi się dzieje i co potem mogę...
+ Wiesz, taki fajny przykład niedawno dałem, nie? Że jak jesteś zarejestrowany chyba w Biku, to za każdym razem jak bank cię weryfikuje, sprawdza twoją złożność kredytową, to masz informację, że ktoś cię zweryfikował, nie?
+ Części masz też podgląd do tych danych, możesz sobie sprawdzić, jak to tam wygląda i tak dalej, nie? Z drugiej strony, w przypadku OpenAI'a, ja niestety nie mam podglądu do tych danych. Tak naprawdę, co, wysyłam je przez API, coś się dzieje i w sumie nie wiem, co tam się pod spodem stało. Nie są w stanie widzieć tej ścieżki, przez co...
+ - Znaczy, wiesz, że jeżeli wysyłasz je przez czatę, to oni to wpiszą wprost, że oni te dane sobie mogą wykorzystywać do dalszej nauki i tak dalej, więc muszą je sobie zapisywać.
+ - No i np. nie wiemy, jak to działa w przypadku już bezpośrednio API, nie? Dużo rzeczy może być mówione, ale czy tak jest za prawdę, nie? I teraz ten brak transparentności wydaje mi się, że wiele firm przeraża, natomiast OpenAI nie jest jedynym rozwiązaniem, nie? Żeby nie było, bo są, już widziałem, że są modele LLMowe, które można hostować sobie samemu, w swojej własnej, nawet on premisach, jak tam, gdziekolwiek się chce, właśnie po to, żeby w pewnym stopniu to ominąć. Też widziałem, że teraz
+ AWS zaczął eksperymentować, zaczął już budować serwis, który będzie możliwy właśnie, chyba to się będzie nazywać... o, zapomniałem, zapomniałem nazwy, ale generalnie to jest serwis jeszcze w becie, który właśnie będzie pozwalał na budowanie właśnie systemów opartych o właśnie LLM-a pod wyszukiwanie, pod jakieś podpowiadanie.
+ Zastosowania tak naprawdę różne, nie? Nie jest jeszcze dostępny w pełni publicznie, wiedziałem, że dopiero można się zapisywać, no, ale pewnie to jest kwestia, wiesz, miesięcy, żeby było już ogólnodostępne. I chyba Google też z Bardem zaczyna się mocno otwierać, natomiast Bard, no...
+ Znaczy Google ma bardzo fajną platformę też do takiego, jak to powiedzieć, self-served AI, Vertex, to jest ich trzecie już podejście do tego i to wygląda naprawdę obiecująco. I właśnie przy okazji chyba tego boomu na OpenAI, pamiętam, że robili jakąś zmianę, że coś tam dodatkowo dodawali, żeby to było właśnie jeszcze łatwiejsze, bardziej przestępne. Tak, jeszcze właśnie nie ma dostępu takiej fajnej funkcji, nazywało to gen-app-builder, tam totalnie bardzo szybko można bywać.
+ Bardzo szybko można było swojego czata zrobić jeszcze na swoich dań dotrenowanych, póki co jest tylko na YouTube, ale wydaje mi się, że niedługo może się to zmienić.
+ Ale to, musimy zadać to pytanie, to w takim razie live chat, EAI, jak to u was wygląda?
+ No my mamy dużo danych, prawda, także możemy na tych danych różne modele próbować dotrenować, wszystko robimy, znaczy większość robimy rzeczy wewnętrznie, także staramy się, żeby te modele były hostowane u nas, korzystamy z Google'a, także próbujemy w ten sposób te dane trzymać jakby cały czas zamknięte u nas, także to wszystko, bardzo dbamy o bezpieczeństwo, jesteśmy też jako zespół Data, bardzo świadomi tego.
+ Co się z nimi dzieje, prawda, także bardzo o to dbamy.
+ Eksperymentujemy sobie z OpenAI'em w różnych miejscach, no i jeśli coś działa naprawdę dobrze, no to wtedy staramy się zrobić też coś takiego bardziej skrójonego, co sami jesteśmy w stanie dotrenować, prawda?
+ Ja ostatnio widzę, że właśnie coraz więcej firm eksperymentuje, teraz też ciekawym mykiem będą, tak podejrzewam, że mogą być właśnie plug-iny OpenAI'owe. Niestety jeszcze nie jestem w becie, jeżeli ktoś mnie słucha to chciałbym być w becie. Tak się wykorzystuję.
+ Dajcie Adama do bety.
+ No ale to oraz generalnie właśnie możliwość podpinania się pod rozwijania, albo dania dostępu internetu do czatu GPT, to wydaje się taki trochę trend teraz właśnie, żeby próbować rozwinąć to narzędzie i tak naprawdę dać mu jeszcze więcej możliwości niż jest obecnie, więc nie dziwię się tak szczerze.
+ Tak, no jakby u nas jest dużo też okazji, widzimy też dużo miejsc, w których ta komunikacja tekstowa właśnie, no wiemy jak się rozmawia przez komunikatory i ludzie tak nieraz rozmawiają i po jednej i po drugiej stronie, także usprawnienie tej komunikacji, jakieś zapobieganie literówką, rzeczy związane z tłumaczeniami na żywo, jakieś dostosowanie tonu wypowiedzi pod coś, to są rzeczy, które już naprawdę są dostępne.
+ U nas a jeszcze więcej, więcej jest jest w drodze.
+ Nie zawsze najbardziej po prostu dla mnie każdy każdy czad to w szczególności my na co dzień używamy slaka nie i to czego mi na przykład obecnie brakuje w slaku to jest takie, żeby slak był bezpośrednio podłączony do całej mojej bazy wiedzy i tak naprawdę mógł mi w pewnym stopniu kontekstowo podpowiadać albo dawać odpowiedzi na pewne pytania,
+ które ja zadaję, bo wiesz to czekam na to, ale jestem pewien, że za chwilę się pojawi, że ktoś wpadnie na to, żeby podpiąć pod slaka jakiś właśnie open AI czy coś w tym stylu, gdzie ja będę zadawać otwarcie pytanie, a to będąc podpięte do mojej jakiegoś mojego źródła danych będzie sobie tam analizować, katalogować i nagle będzie mi podsuwać odpowiednie odpowiedzi.
+ To rozwiąże Andrzej mój i twój problem.
+ Za każdym razem jak ludzie nas się pytają, gdzie coś jest albo jak coś zrobić.
+ No bo będzie za nas odpowiadał.
+ Już w tym momencie możecie dotrynować model Confluensem na przykład, podpiąć sobie bota slakowego i totalnie mieć te odpowiedzi i my mamy takie właśnie eksperymentalne rozwiązania, w których jakieś pytania są z automatu odpowiadane.
+ Tu już wiemy z kim zaraz będziemy rozmawiać.
+ Znaczy już rozmawiamy, ale zaraz przejdziemy do szczegółów.
+ Dobra, ale właśnie mówisz, że macie eksperymentalne rzeczy, a macie jakieś inicjatywy, gdzie tworzycie jakieś eksperymentalne rzeczy i tak dalej, nie wiem.
+ Tak, tak. Mamy oprócz tego live chat.
+ Jakiś czas temu udało nam się przesiąść, dołożyć do nas domenę text.com, co było bardzo fajnym wydarzeniem.
+ I teraz zarówno pod live chatem, jak i pod text, ale teraz pod text jest dużo większym fokusem na właśnie AI.
+ Mamy taki inkubator, w którym pomagamy ludziom z pomysłem, jakimiś early stage startupom w tym, żeby rozwinąć razem z nimi rozwiązania właśnie oparte na tekście.
+ Czyli, no bo text.com, lubimy takie nazwy, live chat to live chat, text, text, the software house. Także dobry mecz.
+ I właśnie pomagamy zarówno wiedzą, doświadczeniem, mentorami naprawdę, wiedzą tak naprawdę taką wprost, bo mamy praktyków, którzy totalnie się dają z tymi ludźmi, pomagają rozwinąć to rozwiązanie
+ i doprowadzić do czegoś, co może się przydać, czy to u nas, czy nie u nas tak naprawdę. Także tam jest dużo kierów, to jest bardzo otwarta jakby taka inicjatywa, tak że można z niej wyjść, gdzie się chce.
+ Jak w ogóle wygląda taki proces? Po prostu mogę z dowolnym pomysłem przyjść do was i, znaczy dowolnym pomysłem związanym tam z konkretnym, konkretnym zastosowaniem przyjść do was i po prostu, nie wiem, przeanalizujecie i pomożecie? Czy to, nie wiem, jest jakiś proces?
+ Nie ma czeklisty jakby pomysłów, na które czekamy, tak że ktoś przychodzi do nas z pomysłem, to my zaczynamy rozmawiać i jeśli jesteśmy w stanie, to pomagamy i pomagamy do momentu, w którym jesteśmy w stanie pomóc, bo w pewnym momencie też nie jesteśmy w stanie pomóc.
+ No i takie organizacje później mogą tą wiedzę sobie wykorzystywać w różnych miejscach. Mamy takie przykłady, w których właśnie nawet Chatbot jest takim przykładem, w którym to nie była inicjatywa, która wyrosła jakby, że ktoś wymyślił, zróbmy Chatbota, dwie osoby zrobią Chatbota, nie, tylko przyszła do nas grupa osób z pomysłem i to właśnie skończyło się teraz na produkcie, który jest naprawdę takim pełnoprawnym, dobrym rozwiązaniem.
+ Super, czyli trzeba mieć dobrą nazwę i fajny pomysł. Tak, taką, która jest self-descriptive. Tak, jak ktoś chce konsultacje z prawie nazwy, to Live Chat, The Software House. Tak, tak, tak. Mamy doświadczenie.
+ Tylko podcast nie ma takiej... Szkoda, no mogliśmy to nazwać po prostu podcast. Albo The Podcast. Albo możemy teraz już, wiesz, The Live Podcast i byśmy byli połączeni z wami. No tak, zapraszam do inkubator.
+ Andrzej, zapisuj. Swoją drogą, nie wiem, przysłyszeliście właśnie kawałki podcastów wygenerowanych przez AI, gdzie Joe Rogan rozmawiał ze Stevem Jobsem chyba. Ekstra, jakby niektóre momenty są takie, że zastanawiasz się, czy to się wyglądało.
+ Jak Biden z Obamą i z kimś jeszcze, i z Trumpem grają w CS-a. Tak. To było całkiem zabawne. Andrzej, ja myślę, że my za rok naprawdę musimy zrobić odcinek prima-prilisowy. I go wygenerujemy. Wygenerujemy go, tak, zrobimy deepfake'a. Będzie wszystko.
+ Jakość danych też tutaj jest swoją drogą. W tym przykładzie, gdzie właśnie grają w tego CS-a Obama, Biden i Trump. Tam ciekawy jest case jakości danych, bo możecie zauważyć, że z tych trzech głosów najgorzej wypada Trump.
+ Najgorzej jest odwzorowany, dlatego że model jest nauczony, żeby ten output był poprawny gramatycznie, a Trump nie mówi poprawdzie gramatycznie. Dlatego z tej jego rozmowy, tej jego wypowiedzi wygenerowane nie brzmią jak on, bo on mówi źle.
+ A ja i chcę mówić dobrze. Także możemy zobaczyć, jakby to było, gdyby rzeczywiście mówił poprawnie, ale to jakby czas się go odróżnia. Czyli wychodzi na to, że AI nie zawsze jest takie nieomelne. Musi mieć dobry zestaw danych.
+ Donald Trump, gdyby tutaj teraz był, to byłby dumny z siebie, że jest niepodrabialny. To też jest jakiś sposób na uodpornienie się na AI. Może on to dobrze wiedział. Może tak. Na pewno. Na pewno ma udziały w Open AI. Na pewno tak był.
+ Trochę już rozmawiamy. Myślę, że to jest dobry moment, żeby zebrać takie podsumowanie całościowo. Co tak naprawdę dzisiaj, przez to dzisiaj tak naprawdę przeszliśmy. Przede wszystkim pierwszy punkt data informed.
+ Tak, teraz tutaj zobaczysz wszyscy będą mówili nie. My już nie jesteśmy data driven. Data informed. Marek powiedział, że jesteśmy data informed. Jesteśmy data informed. Przede wszystkim data driven, data informed różnicę o tym, że jednak prawdopodobnie większość z nas, większość firm, które pracuje, prawdopodobnie jest data informed.
+ Mimo wszystko, że podejmujemy decyzję świadomie na podstawie danych, a nie, że tak naprawdę automatycznie jak zobaczymy, że dane mówią iść w lewo, to idziemy w lewo i tak naprawdę nie mamy wyboru.
+ No i potem myślę, że chyba najważniejsza informacja z dzisiejszego dnia, że nie warto podążać za jedną metryką, tylko jedną, która nie jest składową wielu. Tylko tak naprawdę lepiej właśnie szukać takich miar, które obrazują różne aspekty i ostatecznie tak naprawdę balansować to.
+ Bawić się w taką grę, żeby wszystko było na odpowiednim poziomie bądź na poziomie, na którym aktualnie chcemy, żeby było. Bo jedną metrykę możemy przede wszystkim mocniej podbić, potem drugą, trzecią, czwartą.
+ Bawić się w tego rollercoaster Taikuna.
+ Albo zjadać te antylopy na Sawanie.
+ Na przykład?
+ Balansować Sawannę. Tu trzeba uważać.
+ No i co? Ostatni punkt taki dla mnie przynajmniej dość bardzo istotny to, że jeżeli ktoś ma pomysł, jak wykorzystać fajną, jak zbudować fajny produkt oparty o tekst, oparty o metody przetwarzania, to idziemy do live chatu.
+ Tak, zapraszamy.
+ My to dalej coś wymyślimy i przyjdziemy.
+ Dobra, dobra.
+ Nie wiem, co wymyślimy. Spokojnie. Rzucimy temat. Myślę, że mamy potencjał.
+ Tak, coś się znajdziemy.
+ Takie ustrukturyzowane nabory pewnie będą cykliczne, ale tak to zawsze welcome.
+ Ja myślałem, że my tak trochę tymi drzwiami możemy wejść teraz.
+ Dobra.
+ My od Marka.
+ Tak będziemy wchodzić teraz za każdemu. My od Marka.
+ Przekażę.
+ Alek Dejta kojarzy cię.
+ Dobra, ale jest jeszcze jedno pytanie.
+ Dobra.
+ Najtrudniejsze. Podcast nazywa się, jak się nazywa?
+ Nie, podcast się nie nazywa, jak się nazywa. Podcast się nazywa Tabby vs Spacie.
+ Tak, Tabby vs Spacie. My z Andrzejem tutaj już kiedyś postanowiliśmy, że jesteśmy z konkretnego teamu.
+ Wyszło na to, że jesteśmy z teamu Spacie, który klika tabby.
+ Nie, jesteśmy z teamu Tabby, który konwertuje się na Spacie.
+ No dobra, praktycznie na to samo.
+ [śmiech]
+ Marek, a jak jest u was?
+ Ja jestem Spacie. Ja jestem Spacie, ale nie powiem za wszystkich.
+ [śmiech]
+ Nie, do tej pory, chcę tutaj tak zaznaczyć, wygrywają Spacie.
+ Tak, albo Tabby, które są konwertowane na Spacie.
+ Stateczny format, dane, które zbieramy, pokazują, że większość osób, które przychodził tego podcastu jest za Spaciami.
+ Mieliśmy tylko jedną osobę do tej pory, która była 100% Tabby.
+ Tak było.
+ Więc to pokazuje. Na koniec roku opublikujemy statystyki.
+ Tak, zrobimy, zbierzemy data i damy je inżynierowi, analitykowi.
+ Pierw, potem data inżynier, a potem jeszcze musimy mieć data scientista.
+ Taka kolejność, pamiętaj Andrzej.
+ Marek, wielkie dzięki za to, że wytrwałeś z nami tą godzinę.
+ To już godzina.
+ Tak, to już godzina.
+ Szybko, nie?
+ Ja co chwilę tak patrzę, z dla pewności, gdzie tak naprawdę jesteśmy.
+ Jak widać, było o czym rozmawiać.
+ Dzięki wielkie za kawał wiedzy właśnie na temat metric, na temat bycia data driven, data informed.
+ Myślę, że dla wszystkich naszych słuchaczy to będzie wartościowe.
+ Na pewno wyciągną z tego dużo ciekawych informacji.
+ Jeszcze raz, dzięki, że tak naprawdę tutaj jesteś.
+ Dziękuję również, bardzo było miło. Super, dzięki.
+ Kilka razy musieliśmy zacząć od początku, ale to też są fajne doświadczenia.
+ Tak, przynajmniej wiesz, jak się nazywasz.
+ Tak, tak.
+ Jest tak.
+ Natomiast co, my, Andrzej, standardowo zachęcamy wszystkich osób,
+ wszystkie osoby, które nas słuchają do zostawiania lajków, komentarzy.
+ Jeżeli macie jakieś pytania dotyczące tematu,
+ to możecie pisać śmiało do nas na podcast@tsh.io.
+ Możecie też pisać na Linkedinie, ale możecie też pisać na naszej grupie na Discordzie
+ tsh.io/programowanko, gdzie na pewno jestem ja, na pewno jest Andrzej.
+ W razie, gdyby były pytania do Marka, to od razu je forwardujemy.
+ Tak, możecie mnie na Linkedinie znaleźć.
+ Tak, i Marek też powinien dołączyć do naszego Discorda, jak mu się będzie chciało.
+ O ile będzie mu się chciało.
+ Jak będę miał czas, to tak.
+ Nie wymuszamy.
+ Generalnie fajnie po prostu tam być, w razie, gdyby były jakieś pytania.
+ Natomiast, jak mówię, najfajniejszym źródłem jednak jest komunikacja bezpośrednia.
+ Linkedineter, jak powiedzą Marek, można tutaj uderzać.
+ I teraz wszyscy MLOpsi z całej Polski będą do Marka pisać.
+ Tak, tak. Komunikacja najlepsza, jaka tekstowa, wiadomo, tekstko.
+ [śmiech]
+ Hej, a masz jeszcze jakąś swoją stronę, gdzie można do Ciebie napisać przez live chata, czy nie?
+ Do mnie przez live chata? Nie, nieraz mamy shifty na support, czy naszym live chatowym.
+ Także każdy tak naprawdę robi taki dogfooding, że trochę rozmawia z naszymi klientami.
+ Ale to musieli być czwarta.
+ Można nawet jak na support nie wystarczyć. Ja do Marka chciałem.
+ Wiesz co, jak będziesz nad tekstką, to jest duża szansa, że naszego CEO złapiesz.
+ O, no to zapraszamy.
+ [śmiech]
+ Oj, mam nadzieję, że to nie będzie teraz spam, Andrzej.
+ Poradzi sobie.
+ To spokojnie możecie pisać.
+ Myślę, że to już wszystko w dzisiejszym odcinku.
+ W takim razie dzięki wielkie i do usłyszenia.
+ Cześć, dzięki.

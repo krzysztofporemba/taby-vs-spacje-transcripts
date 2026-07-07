@@ -1,0 +1,519 @@
+ A jednocześnie za mną 10 osób z telefonem patrzy co tam się dzieje u mnie.
+ I kupują zdrabki do PlayStation.
+ I mi kibicują żeby tego średnika tam dodać.
+ Ten błąd to wiesz już się wywaliła cała aplikacja. Restart nie wie tam wiesz.
+ Krytyczny pyk. 500 poleciała. Koniec świata.
+ Normalne zawsze wina back-endu.
+ Natomiast oczywiście są z tym problemy. Nie wiem czy pamiętasz jak budowaliśmy systemy dla fintechów.
+ Sensitive data.
+ No to jest problematyczna rzecz. Na szczęście bardziej u was niż u nas.
+ Witam wszystkich w kolejnym odcinku Tab w Versus Spacie. Adam Polak. Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House gdzie budujemy w Wysoce skalowalne i utrzymywalne aplikacje webowe.
+ A po godzinach dzielimy się całą wiedzą którą zarezywamy przy tych projektach właśnie w tym podcastie.
+ Andrzej dzisiaj specjalnie zacząłem ten temat utrzymywalne.
+ Bo jest taka jedna rzecz która będzie bardzo istotna jeżeli chcemy zbudować apkę która jest prosta w utrzymaniu.
+ Wiesz co to jest?
+ Nie używanie jQuery.
+ Ja tam jestem dalej wielkim fanem jQuery więc nie rozumiem o czym mówisz.
+ Ja wiem o czym mówisz Adam. Bardziej chodzi ci o to żebyśmy wiedzieli co z tą aplikacją się dzieje.
+ No dokładnie bo prawdziwy problem to nie jest jak ta aplikacja działa.
+ Jak działa to wszyscy są zadowoleni, szczęśliwi. Kasa leci i jest super.
+ Prawdziwy problem zaczyna się w momencie kiedy ta aplikacja nie działa albo zaczyna się z nią dziać coś zaskakującego.
+ I najgorsze jest jak nie wiemy dlaczego nie działa i co się z nią dzieje.
+ No nie no wtedy bierzesz urlop na żądanie.
+ No wiadomo.
+ Ale nie jest tak.
+ Najgorsze jest to że wywala ci się apka wchodzisz na produkcję patrzę że tam nic nie ma.
+ Zero informacji nic.
+ Totalnie nie wiesz co się dzieje.
+ I wtedy zaczyna się zastanawiać czego mi brakuje.
+ No wtedy brakuje ci na pewno logów.
+ Ja bym powiedział nawet szerzej.
+ Jest taki cały temat który ja bym go nazwał widoczność aplikacji.
+ Obserwowalność tak zwane obserwabilite.
+ Czyli w jaki sposób jesteśmy w stanie monitorować aktualny stan naszej aplikacji.
+ Tego co się dzieje i w razie czego jeżeli coś pójdzie nie tak to prześledzić pełną ścieżkę tego co się działo.
+ Co doprowadziło do konkretnego błędu i w jaki sposób tak naprawdę możemy to zareagować.
+ W jaki sposób możemy to naprawić.
+ Wydaje się błaha rzecz ale jednak na aplikacji która działa produkcyjnie dość istotna.
+ Na papierze to każdy z nas wrzuca przecież konsol loga gdzieś.
+ Wiadomo ale czyścimy go przed tym przed pójście na produkcję.
+ Ale to tylko na tym tylko na froncie jak odpalacie.
+ Wasze konsol logi latają cały czas.
+ Tak nasze konsol logi to tam my się nie przejmujemy.
+ Nie musimy się przejmować.
+ To tylko u was chodzi o to żeby w konsoli tam nie było.
+ No tak tak tak.
+ Wiesz na tym na na back-end to nawet proszą o to żeby tam więcej logów było.
+ No dobre dobre.
+ Ale wiesz logi to jest jeden jeden z mechanizmów które można wykorzystywać.
+ Ale tych mechanizmów jest o wiele więcej.
+ Takie chociażby proste rzeczy jak wiesz metryki.
+ Jakieś informacje o tym ile pamięci nam jeszcze zostało dostępnej.
+ Co się w ogóle tam dzieje na tym serwerze z tą aplikacją.
+ Dokładnie.
+ Czy ta maszyna na której to hostujemy czy ona już umiera.
+ Czy jeszcze nie.
+ Czy jeszcze jakimś cudem przeżyje tych dodatkowych 100 tysięcy userów.
+ I właśnie o tym cały szeroki ten temat chciałbym żebyśmy dzisiaj przegadali.
+ Od tego co warto logować.
+ Jak wyglądają dobre logi.
+ Przez wszelkiego rodzaju metryki monitorinki daszbordy co warto wyświetlać.
+ Co będzie tutaj tak naprawdę warto wykorzystywać.
+ I co można zrobić żeby to podejście chociaż trochę zautomatyzować.
+ No to jedziemy.
+ No to jedziemy.
+ Ja jestem wielkim fanem logów.
+ I mam taką historię pamiętam kiedyś deployujemy aplikację.
+ Wywala się oczywiście produkcja.
+ I teraz wiesz jakie jedyne trzy logi widziałem w systemie jak się wszystko wywaliło.
+ KB is connected.
+ Command started.
+ I tyle.
+ No a co potrzebujesz więcej.
+ Ja też nie wiem.
+ Nie działa.
+ No nie działa.
+ I chwilę potem na dole widziałem błąd tak żeby nie było.
+ Ten błąd to wiesz już się wywaliła cała aplikacja.
+ Restart nie wiesz tam krytyczny pyk 500 poleciała.
+ Koniec świata.
+ Normalne zawsze wina backendu.
+ Co się może wysypać na froncie.
+ Co tam się może wysypać.
+ Pamięć.
+ Ojejku jejku.
+ Ostatnio widziałem jak wygląda zużycie pamięci na moim macu.
+ Jak odpaliłem chroma w kilku zakładkach.
+ Po prostu zrobiłeś to źle.
+ Dokładnie to jest też umiejętność prawidłowego odpalania chroma.
+ Dokładnie.
+ No ale wracając do logów.
+ Co tak naprawdę.
+ Albo jak tak naprawdę naszym zdaniem powinien wyglądać fajny wartościowy log.
+ Co on powinien zawierać.
+ Taka informacja którą chcemy wylogować.
+ Zresztą to co powiedziałeś o tych komendach.
+ To co tam tak naprawdę się działo krok po kroku.
+ Żeby to też zawierało informacje nie tylko że coś zostało uruchomione.
+ Tylko co dokładnie zostało uruchomione.
+ Czy jakieś zależności też gdzieś tam wystartowały razem z tym.
+ I co tam się działo.
+ Żeby to było odczytelne dla deweloperów tak naprawdę.
+ Dla mnie jest taki fajny przykład.
+ Bardzo często w wielu aplikacjach śledzimy coś takiego jak intencje użytkownika.
+ Tak zwane są komendy.
+ Są handlery tych komend.
+ Nawet jeżeli tego nie mamy to będziemy mieli jakiś serwis.
+ Jakaś operacja biznesowa jest odpalona.
+ Dla przykładu tworzymy nowego użytkownika.
+ Albo nie wiem.
+ Rozpoczynamy nową płatność.
+ Jakieś całe takie flow biznesowe rezerwacji biletu koncertowego.
+ To co dla mnie tak naprawdę w tym logu jest istotne.
+ To co ja bym chciał na przykład wiedzieć.
+ To że ten proces został rozpoczęty.
+ Przez kogo został ten proces rozpoczęty.
+ Żeby to połączyć jakoś.
+ Jeżeli już wiem jakieś operacje aktualizacji tego procesu robił.
+ To chciałbym na przykład wiedzieć co dokładnie aktualizowałem.
+ Jakiś idik.
+ Jakie wartości próbuję zmienić.
+ Żeby ten log pozwalał mi w razie czego.
+ W sumie odtworzyć tą samą sytuację.
+ Albo ten sam przypadek na moim lokalnym środowisku.
+ Tak no i zgadzam się.
+ Na front-end będzie bardzo podobnie.
+ Ja bardzo bym chciał wiedzieć co użytkownik klikał.
+ Gdzie się tam.
+ Jak wypełnił formularz i tak dalej.
+ Jakie dostałem zwrotki z back-endu.
+ Co ja wysłałem do tego back-endu.
+ Żebym faktycznie był w stanie odtworzyć.
+ To też po tej stronie frontowej.
+ I zobaczyć czy jakieś błędy z JavaScriptu poleciały.
+ Czy właśnie nie było jakiegoś wycieku pamięci.
+ Albo jakichś innych rzeczy.
+ I to jest właśnie fajna rzecz.
+ Bo ja pamiętam kiedyś.
+ Za czasów Reduxa.
+ To był cały ten zestaw takich narzędzi.
+ Gdzie jak wykorzystywałeś akcję.
+ To było widać wszystko dokładnie.
+ Co się działo.
+ Jakie dane.
+ Można było nawet robić ten time traveling wtedy.
+ Że tam przeciągnąć ten.
+ A teraz też są takie pod kontekst.
+ Nawet już są zrobione.
+ Ale to są właśnie fajne rzeczy.
+ Które wzbogacają taką naprawdę widoczność.
+ I monitorowalność aplikacji.
+ Bo pokazują Ci wszystko.
+ Pełną historię.
+ No i tak.
+ I to jest bardzo ważne właśnie na front-endzie.
+ Żeby nauczyć się tych DevTools.
+ Który właśnie daje Ci ten nieszczęsny Chrome.
+ O którym wspomniałeś.
+ Że Ci zabiera pamięć w komputerze.
+ No ale mnogość danych jakie tam możemy wyświetlać.
+ Czy to nawet w Lighthouse.
+ Który jest też tak naprawdę.
+ W którym możemy też sobie zbierać jakieś metryki.
+ I patrzeć na wydajność strony.
+ Co się dzieje.
+ Co się odpala.
+ Co jest ładowane.
+ Także to jest must have tak naprawdę na front-endzie.
+ Wiesz.
+ Dla nas tak naprawdę.
+ Tu trzeba zrozumieć jedną rzecz.
+ Że dopóki jesteście na środowisku lokalnym.
+ Powiedziałbym nawet jak jesteście na stagingowym.
+ To tak naprawdę co.
+ Możecie sobie wejść na to środowisko.
+ Tam coś porobić.
+ Potestować.
+ Macie dostęp do tych danych zazwyczaj.
+ W przypadku produkcji.
+ Tak naprawdę baza to dla was powinna być totalnie niedostępna.
+ Tak naprawdę większość tych takich rzeczy.
+ Żeby wejść gdzieś i coś sprawdzić.
+ Już jest niewykonalna.
+ Więc jedynym tak naprawdę waszym źródłem informacji.
+ O tym co się aktualnie dzieje.
+ No to jest to.
+ Co zdecydowaliście się upublicznić właśnie w formie logów.
+ I teraz jeżeli widzicie.
+ Bo to widzę bardzo często jest właśnie takim problemem.
+ Te logi często są tworzone.
+ Po tym jak pierwszy raz wystąpiła jakaś sytuacja.
+ Jakiś błąd.
+ I nagle wtedy jest OK.
+ Dobra co mamy zrobić.
+ Jak to zalogować.
+ Ja wyznaję taką zasadę.
+ Że jeżeli mamy proces biznesowy.
+ Właśnie zamknięte w jakiejś komendy handlary.
+ To takie absolutne minimum dla mnie.
+ To jest wiedzieć co było na wejściu.
+ I wiedzieć co wchodziło.
+ Co zostało odpalone dla jakiegoś tam.
+ Jakiegoś zestawu danych.
+ I jak wchodzę w jakieś inne istotne elementy.
+ Przez istotne mam na myśli.
+ Które np. nam rozdzielają to flow coraz bardziej.
+ Robią nam właśnie jakieś aspekty decyzyjne.
+ To wiedzieć w którą ścieżkę poszedłem.
+ Czy było to w lewo.
+ Czy było to w prawo.
+ Bo wtedy jestem w stanie.
+ Tak naprawdę na podstawie tych logów.
+ Odbudować sobie pewien proces.
+ W jaki sposób ten request był przetwarzany.
+ U nas jeszcze dochodzą na froncie rzeczy związane z urządzeniem użytkownika.
+ Czy to był komputer.
+ Czy to była komórka.
+ Jaki system operacyjny.
+ Jaka przeglądarka.
+ Jaka rozdzielczość.
+ Dokładnie. Czasami to może być lodówka.
+ Czasami może to być lodówka.
+ Mogę ci powiedzieć taką fajną anegdotę.
+ Kiedyś mieliśmy przypadek w projekcie dla klienta z Arabii Saudyjskiej.
+ Ciągle się wyświetlało źle jakiś tekst po arabsku.
+ U jednego z użytkowników.
+ Sprawdziliśmy wszystkie tłumaczenia.
+ Sprawdziliśmy dosłownie wszystko.
+ Czy w kodzie czegoś nie ma.
+ Czy nawet w bazie danych coś nie zostało zaszyte.
+ Zajęło nam to parę dni.
+ W końcu P.O. tego projektu wsiadł w samochód.
+ Pojechał 200 km do tego użytkownika.
+ Do niego do biura.
+ Wsiadł z nim do komputera.
+ Okazało się, że użytkownik wchodził na angielską wersję strony.
+ Tłumaczył ją przy pomocy wtyczki Google Translate.
+ Google Translate w tym jednym przypadku tą jedną literę gdzieś tam podmieniał.
+ A to zmieniało zupełnie sens zdania.
+ Ty masz wypełnić wniosek o prawo jazdy.
+ A tam było pytanie czy chcesz wypełnić wniosek o jabłko.
+ To była totalnie taka abstrakcja.
+ Wiesz, afera niesamowita.
+ Ale po pewnym czasie dopiero doszliśmy do tego, że to jest po prostu przez tą wtyczkę powodowane.
+ Więc tutaj na froncie te wszystkie błędy mogą być powodowane w ogóle przez zewnętrzne rzeczy.
+ I to też jest dla nas ważna informacja.
+ Jakie na przykład wtyczki w przeglądarce były uruchomione.
+ Właśnie tak sobie myślałem.
+ Że dla was właśnie świadomość jakie wtyczki, co takich rzeczy, które mogą wpływać bezpośrednio na działanie aplikacji, ale z zewnątrz.
+ Bo to nie jest takie odizolowane środowisko jak back-end w tym momencie.
+ Co tak naprawdę tutaj może być?
+ Bo ja wielokrotnie widziałem sytuacje, gdy ktoś...
+ Powiedziałbym, u was stwierdzenie "u mnie działa" nabiera nowego poziomu znaczenia.
+ Znaczy u nas pierwsza rzecz jest "no dobra, uruchomiłeś to w trybie incognito".
+ Tryb incognito jest o tyle fajny, że on wyłącza wszystkie dodatki, wszystkie plug-iny, wszystkie wtyczki i tak dalej.
+ I jeżeli tam działa, no to już mamy jakiś punkt zaczepienia.
+ Już wiemy, że to może być powodowane przez coś, o czym nie mamy zielonego pojęcia, bo ktoś może mieć coś zainstalowane.
+ No i często jest to szukanie igły w stoku ściana, żeby znaleźć jakieś takie rozwiązanie.
+ No, tylko właśnie, wiesz, te informacje wszystkie muszą jakoś do nas trafić w jakiejś postaci.
+ Czy to właśnie w postaci logów, czy w postaci jakichś danych.
+ I trzeba je zebrać do jednego miejsca.
+ I to, co ja widzę, to bardzo często właśnie brakuje tego, wiesz, spójnego, spójnej przestrzeni.
+ Że, nie wiem, błędy back-endu są tu, błędy czegoś innego są tu.
+ Albo jak jest kilka serwisów, to to nie jest połączone.
+ Wiesz, postawienie prostego narzędzia, grafana z jakimś pluginem, stack ELK, wykorzystanie cloudwatcha na Amazonie,
+ czy odpowiedniej usługi do agregowania logów w jednej przestrzeni właśnie po to, żeby potem, wiesz, filtrować, analizować.
+ Jasne, to wymaga trochę roboty, bo to np. wymaga pewnej standardizacji tego, jak te logi będą ustrukturyzowane.
+ Trzeba mieć jakiś standard pod siebie zrobiony.
+ Ale suma sumarą, potem masz pełną możliwość wyszukiwania prostej korelacji.
+ Jak masz mikroserwisy, to jeszcze, wiesz, tematy związane z tak zwanym, jest coś takiego jak tracing.
+ Czyli, wiesz, prześledzenie pełnej ścieżki requestu, to się robi na podstawie logów.
+ - No tak, inaczej tego nie zrobisz. - No właśnie, nie?
+ Łączysz je ze sobą odpowiednim idkiem i jesteś w stanie, okej, połączyć to z tym, z tym, z tym.
+ - Tu i tu się wysypało, nie? - Tak, i nagle masz pełen timeline, nie?
+ Natomiast oczywiście są z tym problemy, nie? Nie wiem, czy pamiętasz, jak budowaliśmy systemy dla fintechów.
+ Sensitive data.
+ No, to jest problematyczna rzecz, na szczęście bardziej u was niż u nas.
+ No, a nie powiedziałbym, bo, wiesz, rozmawialiśmy tutaj, że jednym z takich punktów jest coś możliwego,
+ w razie pod względu tego, co użytkownicy robili, nie?
+ No tak, dobra, to, co robili i to, co wpisali w formularz dla nas, to też jest bardzo istotne.
+ No właśnie, nie? I tutaj, wiesz, jakieś hotjary, nie hotjary podpinamy jednak, żeby móc w pewnym stopniu śladzić sesję użytkowników, nawet je nagrywać.
+ No, ale jednak trzeba poukrywać dane summa summarum, nie?
+ I ten sam problem jest u nas, nie?
+ Jeżeli trafiają do nas jakieś informacje, jest odpalana jakaś komenda, no to takie chamskie konsol, log, obiektu, całej komendy...
+ No, nie.
+ Może nie być najlepszym pomysłem, pomimo, że da nam wszystkich cały zestaw danych, które potrzebujemy. Tutaj się zgadza.
+ No, znaczy, wiesz, no, anonimizacja sensy... Boże, wrażliwych pól po prostu, nie? W tych zestawach danych.
+ I to jest ciekawy temat, bo to jest bardzo często pomijane. Są logery, które mają to wbudowane jako taki dodatkowy feature, że właśnie można podać klucze, które będą poukrywane.
+ Ale zazwyczaj jest to taki temat, który trzeba bardzo wcześnie podłapać i tak naprawdę zaimplementować sobie to albo samemu, albo właśnie znaleźć logera, który coś takiego posiada.
+ Tak, i od początku, bo uwierzcie mi, zapomnijcie o jakimś jednym polu, gdzie na przykład było imię, nazwisko, data urodzenia, numer, konta albo CV/Found w kartie kredytowej.
+ Widziałem systemy, gdzie właśnie właściciel karty, numer karty i CCW latały na prawo-lewo.
+ Dobrze, że coraz popularniejszy jest 3DS i uwierzytelnianie tam 2FA. Wszystkie dane dotyczące karty to miałem tak, wiesz, ładnie wypisane w logach.
+ O tym też często zapominamy, że do tych logów dostęp mamy nie tylko my.
+ Tak. Nigdy nie wiemy, kto przejmie po nas tą aplikację i tak dalej, czy nie wiem, deweloper nie będzie sobie siedział w restauracji z otwartym laptopem i sobie czytał jakiś tam logów.
+ No wiesz, sytuacja z dzisiaj.
+ No dokładnie, dlatego mi tak to przyszło do głowy.
+ Kiedy sobie siedzimy w restauracji, tutaj jemy lunch, widzimy za nami otwarty laptop, praktycznie niepilnowany.
+ I czytamy wszystkie menu.
+ Tak naprawdę telefon, zoom. Obecnie technologia jest taka, że bez problemu nikt nawet nie widzi, nie uważa, że to jest podejrzane, że gościu z telefonem stoi w kierunku tego komputera.
+ Jak najbardziej możliwe, tak naprawdę można wszystko odczytać.
+ No dokładnie.
+ Ale wyobraź sobie, że w logach, w których masz numer karty. Tak, bo pracuję sobie remote, jestem w restauracji, digital nomad i te sprawy.
+ A jednocześnie za mną 10 osób z telefonem patrzy, co tam się dzieje u mnie.
+ I kupują zdrabki do PlayStation.
+ I mi kibicują, żeby tego średnika tam dodać.
+ Nie, ale to często widać. Ja się zgadzam właśnie, że temu tym bardziej. Wiesz, też ta świadomość, że przykład z restauracją może jest trochę mocno naciągnięty.
+ Ale no jeździsz w pociągu nawet.
+ Pociąg, ale wiesz, nawet u nas, nawet w pracy nie zawsze jest tak, że wszyscy deweloperzy powinni mieć dostęp do wszystkich danych, pomimo, że do wszystkich danych w logach.
+ I taki przykład. Szczególności projekty, które pracują na danych medycznych.
+ Tam bardzo często dostęp do tych informacji stricte medycznych, które będą w logach w pewnym stopniu, albo mogą się znaleźć przypadkiem w logach, powinni mieć tylko deweloperzy, którzy mają certyfikację HIPAA.
+ Bardzo często mało kto ma tą certyfikację, więc często jest to na przykład, wiesz, jeden deweloper na cały projekt, dwóch na cały projekt.
+ I to oni powinni mieć wgląd w te najbardziej, wiesz, wymagające logi, a nie cały zespół, cała organizacja.
+ Teraz wyobraź sobie, że twoje dane medyczne latają po jakimś software house, latają po jakimś cloud watchu, czy coś dowolna osoba sobie tam wchodzi, patrzy.
+ Dlatego jednak ta obfuskacja tych danych jest mega istotna, ale jednocześnie musimy mieć to zagregowane w jednym miejscu, żeby móc tym efektywniej pracować.
+ Wiesz, mówiliśmy też wcześniej o tym, że tak naprawdę deweloperzy rzadko kiedy mają dostęp do danych produkcyjnych.
+ Właśnie poprzez log, jeżeli nie mamy tej anonimizacji, ten dostęp im się wtedy udziela, a po coś one są zabezpieczone te dane na tej produkcji.
+ Natomiast to jest ciekawe połączenie, bo deweloperzy sami muszą wiedzieć o tym, że mają to zanonimizować, żeby dostać dostęp do logów, które są im potrzebne.
+ Więc to jest taka pętla i jednocześnie chcemy, żeby tych logów było jak najwięcej, żeby miały taki poziom szczegółowości, żeby można było rozwiązywać dowolny problem, prześledzić całą ścieżkę.
+ Ale z drugiej strony trzeba ograniczyć to do tych danych, które nie są wrażliwe i teraz per aplikacja okaże się, że różne dane są wrażliwe.
+ I teraz wchodzimy w ten kontekst biznesowy, że to jest istotne, żeby zrozumieć, czy ta informacja będzie wrażliwa, czy nie.
+ W jednych aplikacjach może się okazać, że imię i nazwisko w ogóle nie jest daną wrażliwą w tym momencie.
+ W tym momencie tak. No ale wiesz, tutaj będą nam jeszcze jakieś rzeczy związane z RODO i tak dalej.
+ No ale właśnie logi, powiedziałbym, że to jest ten fundament, który pozwala nam debagować, jak już coś pójdzie nie tak.
+ Zbierać te informacje.
+ Tak, ale bardzo często to chcemy w ogóle wiedzieć, czy coś pójdzie nie tak za chwilę, albo czy...
+ No to jest idealnie, czy coś pójdzie nie tak za chwilę.
+ No tak, to jest wiesz, to jest super sprawa dostać taki SMS, wiesz, halo.
+ Siadaj do kompa.
+ Halo, za minutę się wywalał, wiesz, taka maszyna, serwerek ci nagrywa.
+ Ale taki AI by było super, wiesz, co chodzi, bo ok, zaraz do tego przejdziemy, że te narzędzia są, ale właśnie żeby to tak zrobić w taki sposób.
+ No siema Adam, no wiem, że jest późno, ale kurde, została mi jakaś minuta 30 i się posypię.
+ Tak, jeszcze to takim miłym głosem.
+ Siadaj szybko do kompa.
+ Przepraszam, że do ciebie dzwonię, ale tutaj będzie taki problem za 15 minut.
+ Weź sobie tam zrób kawkę na spokojnie.
+ No siadaj, ja ci pomogę.
+ Ale wiesz, nawet do tego nie trzeba AI, nie, bo to, o czym ja mówię, to tak naprawdę są, wiesz, głupie, proste metryki i ich wizualizacja na wykresach, nie.
+ Jeżeli masz, wiesz, prosta rzecz, jeżeli budujesz system, który będzie przetwarzać dużą ilość danych, nie, i widzisz, że takie twoje wykorzystanie CPU prawie sięga 100%, tam jest na poziomie 80%.
+ No to już możesz wiedzieć, że ten reaktor tego nie wytrzyma.
+ I widzisz, że rośnie, i że rośnie, wiesz, nie jakoś tam, wiesz, skokowo, tylko naprawdę stabilnie, no to możesz być pewien, że nawet sobie to wyliczysz na prosta matematyka, nie, funkcję, nie.
+ No to urlop na żądanie.
+ Tak, dokładnie, to znaczy, że za 3 dni muszę zgłosić urlop.
+ Albo to naprawić.
+ Albo to naprawić, no trzeba ten zdecydować, wyliczyć, co jest bardziej możliwe, nie.
+ Czy dostanę urlop, czy to, że zdążę naprawić, bo to, że muszę to naprawić, to jest inny temat.
+ Nie, ale wiesz, właśnie dla mnie wszelkiego rodzaju metryki to jest ciekawy punkt, nie, i wiesz, o ile na, o kilku rzeczach już tu powiedzieliśmy, nie, że warto śledzić wykorzystanie CPU, warto śledzić wykorzystanie pamięci, nie.
+ Na back-endzie, ile RAM-u mamy jeszcze dostępne, nie, albo czy to w ogóle czasem nie jest tak, że nam cyklicznie rośnie to wykorzystanie, bo jeżeli rośnie cały czas, to prawdopodobnie mamy jakiś memory leak.
+ Albo coraz więcej użytkowników, bo reklama w telewizji poleciała.
+ Ale pamięć i tak powinna być wcześniej czy później zwalniana, nie, więc prawdopodobnie mamy memory leak, nie, i to jest, jest taki fajny pattern, nie wiem czy, czy to widziałeś kiedyś.
+ Po czym rozpoznać bardzo prosto memory leka, że jeżeli ci się budują takie ząbki, wiesz, trójkącik zero, trójkącik zero, no to masz memory leak.
+ Gdzieś jest.
+ Sto procent, nawet nie musisz na to patrzeć, nie, i wiesz, mierzenie takich rzeczy, mierzenie dostępnego storage'a dla baz danych, nie, czy mamy już, nie wiem, mamy bazę, gdzie możemy przechowywać 80 giga,
+ mamy 79, no to chyba to jest ten moment.
+ Tak, tak, trzeba dołożyć pendrive'a do tego serwera.
+ Śledzenie rzeczy typu, ile mamy informacji o błędach przykładowo, nie, albo nawet, nie wiem, jakieś czasy odpowiedzi, nie, czasy trafania najbardziej zbudowanych zapytań do bazy danych, nie.
+ Wszystkie te dane są po to, żeby pomóc nam po pierwsze optymalizować, nie, ale też pomagają nam właśnie przeciwdziałać temu, że za chwilę coś się wywali, nie.
+ No tak, jesteśmy w stanie na tym w jakikolwiek sposób zapanować tak naprawdę, nie.
+ No, dokładnie, nie, wiesz, ja sobie nie wyobrażam sytuacji, kiedy za każdym razem jestem zaskakiwany, że, nie wiem, kończy się pamięć, nie.
+ Wiesz, za pierwszym razem spoko, to jest zapomniało się, ale za drugim, za trzecim, za czwartym to już, no kurde, znowu.
+ No, dokładnie, a czy wiesz, bo to się trochę bierze tak, że jak to się wiąże z pieniędzmi, to się bardziej na to zwraca uwagę, nie, do momentu, kiedy to nie zaboli finansowo czasami, to się na to nie patrzy.
+ To jest analogiczny przykład jak do monitorowania zużycia zasobów na AWS, nie, to jest dokładnie to, o czym mówiliśmy, mam parę odcinków temu.
+ Więc tutaj, wiesz, jeżeli deweloperzy będą nauczeni tego, że muszą to monitorować, właśnie sprawdzać te metryki, bo coś to może powodować, no to wtedy, wtedy to zaczyna działać po prostu.
+ Bardzo, bardzo doceniam debów, którzy zbudowali sobie swego rodzaju taki, wiesz, rytuał, że przechodzisz na, nie wiem, 8.30, nie, realnie zaczynasz pracować tak, wiesz, kodzić od 9, ale te 30 minut to sobie robisz kawkę,
+ siadasz tą kawką do kompa, odpalaś sobie logi w aplikacji, scrollujesz trochę, patrzysz, czy tam się nic nie wywalało w ostatnim czasie, filtrujesz sobie te, które są critical albo jakieś error, są różne poziomy widoczności,
+ wchodzisz sobie na dashboard z metrykami, patrzysz, wiesz, pełny ten, normalnie jak w matrixie, nie, rzucaj sobie to wszystko na ścianę, nie, i patrzysz, nie, jak to wygląda w tym momencie, nie.
+ O, i tutaj, uch, tu już się coś dzieje.
+ Uch, procesor się kończy, zaraz będzie się podpali, nie?
+ No, ale tak, no, robimy to wszędzie, wiesz, przykład też jest dzisiaj, rozmawiałem z chłopakami w kuchni, tam kupili sobie jakieś nowe zegarki Garmina,
+ i tam, o, dostałeś dzisiaj maila, jak się czujesz? Ja mówię, chłopaki, bo już się musicie pytać o zegarkę, jak się czujecie? A oni, wiesz...
+ Halo, bazach.
+ Ja też mówię, no, pytasz się o zegarkę, czy możesz iść pobiegać? A on mówi, no tak, tak, zegarek mi mówi, że dzisiaj powinienem odpoczywać, nie?
+ No.
+ I oni dostają jakiegoś maila codziennie rano, wiesz, z podsumowaniem jakimiś tam statystykami, i wiesz, i siedzą i to przeglądają, nie?
+ I to jest dokładnie ta sama zasada.
+ Tak.
+ Siadasz, przeglądasz, patrzysz, co się dzieje z twoim serwerem, nie?
+ Ale dokładnie wszystko, to jest twoja aplikacja, którą zarządzasz, no, to naturalnym jest, że powinieneś wiedzieć, OK, codziennie, co się wydarzyło.
+ Tak, tak.
+ Czy są jakieś sytuacje, które mogą się nagle wydarzyć? Czy są jakieś powody do zaniepokojenia, że, wiesz, pamięć nam rośnie od dwóch tygodni i w ogóle nam nie spada w dół?
+ I teraz, czy to jest poprawna, wiesz, poprawna sytuacja, że, nie wiem, rzeczywiście ta ilość aktywnych użytkowników non stop nam rośnie, co powoduje, że nie będziemy mieli tego takiego baseline'a wystawionego, czy jednak naprawdę mamy, zrobiliśmy jakiś deploy tydzień temu i od tego czasu widzimy, że ta pamięć rośnie.
+ Czy idzie za tym hajs, czy nie idzie, to jest pytanie.
+ No tak, wiesz, i to są rzeczy, na które warto patrzeć. I teraz, jeżeli nie masz metryk, nie masz, wiesz, są fajne narzędzia, jest gra FANA, są przeróżne dashboardy, nawet w CloudWatch można sobie to też skonfigurować.
+ Są systemy, które pomagają budować takie OpenTelemetry, Prometeusz, tego typu tak naprawdę systemy, które pozwalają nam zagregować, wystawić nawet nasze własne customowe metryki i następnie je, wiesz, wyeksponować w jakiejś bardziej zjadliwej formie.
+ I robisz sobie rytuał, że wchodzisz rano do projektu, odpalasz to, patrzysz, nawet kurcze, możesz to na daily puścić. Nie chcę zobaczyć na daily, czy wszyscy spojrzymy na ten wykresik, ok, jest spoko, widzimy, że wieczorem się nic dziwnego nie działa, aplikacja jest stabilna.
+ A szczególnie, wiesz, takie rzeczy powinny być zawsze po deployu monitorowane jeszcze bardziej, nie? No bo to wiadomo, jeżeli mamy rzadko deploy, co nie powinno być, nie wiem, powinno być takiego aż miejsce, jeżeli mamy aplikację, którą ciągle rozwijamy, no ale może być tak, że mamy właśnie ten deploy bardzo rzadko, nie wiem, czasami raz na miesiąc, dwa, trzy, no to faktycznie po deployu, no to wszyscy powinni patrzeć na te metryki, czy tam nic się nie dzieje w tych najbliższych dniach przynajmniej, nie?
+ Wiesz, jedno to jest patrzeć na metryki, nie? Natomiast ja potrafię zrozumieć, że, wiesz, nie jesteśmy w stanie patrzeć na nie non stop, nie? Natomiast tutaj wtedy wchodzimy w ten kolejny poziom, jakim dla mnie jest swego rodzaju automatyzacja, nie?
+ Bo jedno to wiedzieć o tym, że coś poszło już nie tak, coś się wywaliło, nie, że przykładowo bardzo popularnym rozwiązaniem jest podpięcie Sentry, nie? I wiesz, nagle na maila dostajesz informacje, ale kto normalny patrzy na maila?
+ Dobrze jak klient patrzy na Sentry, nie? Dobrze jak klient patrzy na Sentry, no ale załóżmy, że mamy Sentry, poleciało na maila, nikt normalny na maila nie patrzy, tydzień później ktoś się budzi, ty widzieliście ile mamy maili w spamie, więc ja wyznaję prostą zasadę, nie, że komunikaty o błędach powinny być na tym sposobie, powinny wykorzystywać ten sposób komunikacji, który jest najbardziej naturalny dla zespołu, nie?
+ I teraz, jeżeli wykorzystujemy Slacka, to naturalnym jest, że błędy powinny lecieć na Slacka, nie? Natomiast fakt, że te błędy tam lecą, to nie znaczy, że mamy fajny proces, bo fajny proces to jest taki, że moment kiedy pojawia się błąd, to ktoś przechwytuje ten błąd, ktoś z zespołu patrzy na to i chociażby tam, nie wiem, daje kurde emoji, że sprawdzone, albo nie wiem, komentarz, że ok, to jest dlatego i dlatego, chodzi o to, żeby było jakieś wytłumaczenie, nie?
+ Bardzo często widzę, że, wiesz, są kanały, lecą na nich błędy, nikt nie reaguje, po czym wchodzi jakaś jedna osoba, wiesz, jakiś, nie wiem, architekt, pisze tam tekst, "ej, ktoś na to patrzy" i nagle wszyscy się rzucają.
+ No, najgorzej są kanały, gdzie jest wszystko. Każdy commit, każdy, wiesz, każdy deploy, każdy, bo to się wtedy gubi, dlatego to powinno być też w odpowiedni sposób ustawione.
+ Tak, dlatego dla mnie właśnie te kanały związane z takim alertowaniem błędów to powinien być kompletnie inny kanał, nie? To jest kanał, który jeżeli tam pojawia się wiadomość, to momentalnie trzeba wejść i zobaczyć co się dzieje.
+ To jest kanał o wysokim priorytecie.
+ Tak, bo to na pewno nie jest sytuacja, że tam ktoś napisał "hej" i pomachał rączką. To aplikacja powiedziała "panowie, sprawdzam". "Hej, wewaliłam się". Co tam słychać u was, zespole deweloperski?
+ Nie, ale właśnie ta automatyzacja na takim poziomie komunikacji, żeby też dostawać, nie? Bo to Slack powiedziałbym jest takim przyjemnym narzędziem, w sensie komunikator, to może być Teams, to może być cokolwiek, to jest przyjemne rozwiązanie, nie?
+ Bo to jest takie rozwiązanie nieinwazyjne, tak bym to nazwał, nie?
+ Tak.
+ Bo są bardziej rozbudowane narzędzia, nie? Jeżeli na przykład mamy pewność, że potrzebujemy naprawdę reakcji, wiesz, konkretnej, w konkretnym czasie, jakieś SLA tak zwane, nie?
+ No to są do tego narzędzia. Jest Guard Duty, sorry, Pager Duty, jest OBS Genie na przykład, nie? Narzędzia, które są stworzone po to, żeby wręcz zbudować, tak ustrukturyzować proces...
+ Reakcji na błąd.
+ Tak, tak, tak. Taki proces eskalacji, nie? Coś w tym stylu, nie? Że pojawia się błąd, jeżeli jest kategoryzowany, że to jest błąd takiego i takiego poziomu, to jest informowana pierwsza osoba, jeżeli ta osoba w ciągu N czasu nie odpowie, to kolejna osoba.
+ Kolejna, kolejna. Nasz pan cudowość do prezesa i ta pierwsza osoba ma najbardziej feloniny.
+ Dokładnie.
+ Więc jeżeli używacie OBS Genie bądź Pager Duty, pamiętajcie, nie doprowadzamy do tego, żeby doszło do prezesa.
+ Albo prezesa numer podejmę błędnie.
+ Tego nie robimy.
+ Albo wtedy możecie, wiesz, zamiast prezesa podać numer żony, dziewczyny, kogokolwiek, kto was na pewno obudzi, nie?
+ Oj, to myślę, że jednak prezes lepszy.
+ To myślę, że ja jednak to zostawię prezesa, wiesz.
+ Z dwojga złego.
+ No w sumie, dobra, no.
+ Wiesz, prezes nie ma patelni.
+ No nie ma. On tam krzyknie parę razy tylko "Ale tak to się nasłuchasz?".
+ Potem koledzy zobaczą, jak wyglądasz, czemu jesteś taki poobijany i co powiesz, nie?
+ A, bo nie dobierałem telefonu na pierwszej linii.
+ Powiesz, że był bug na produkcji?
+ Bo bug był za duży, nie?
+ Ale wiesz, to pokazuje właśnie, że ten monitoring, ta świadomość tego, co się dzieje w aplikacji, jest naprawdę istotna.
+ I że to musi właśnie, to jest wielopoziomowe.
+ To nie jest tylko takie, że dopiszę sobie logi do aplikacji, jakiekolwiek logi, które będą bezwartościowe.
+ Tylko, żeby dojść do tego poziomu, że właśnie coś cię poinformuje, że się wywaliło na takim naprawdę dobrym poziomie,
+ no to potrzebujesz mieć wartościowe logi, potrzebujesz mieć wartościowe metryki.
+ Te metryki też cię mogą poinformować o tym, że "Hej, za 8 godzin zabraknie nam zesobów przy takim poziomie zużycia, weźcie, zareagujcie".
+ I wtedy właśnie wchodzi, wiesz, automatyzacja, wtedy może wejść OBS Genie, które automatycznie wyśle powiadomienie do, nie wiem, do DevOpsa,
+ do kogoś, kto ma dostęp do infrastruktury, żeby, no, czasu zareagować, nie?
+ Bez takich narzędzi, to nie wyobrażam sobie, żebyśmy mogli, no, efektywnie, wiesz...
+ Nie, aplikacjami, które są na produkcji, a jeszcze, wiesz, no, musimy sobie zdawać tę sprawę, że to jest zawsze biznes, tak?
+ To jest, to musi działać, bo to zarabia pieniądze, albo to musi działać, bo to obsługuje, nie wiem, użytkowników z danego kraju,
+ bo to jest jakaś aplikacja rządowa. Nie, o, mieliśmy tam jakieś przypadki takie, wiesz, u nas też, że, nie wiem, nie działały jakieś M Obywatel czy coś takiego, nie?
+ I cały Internet huczał, że nie mogą dowodu odpalić, nie?
+ I ja huczałem dlatego, że automatycznie, bo sobie zaktualizowałem, no, i straciłem dostęp do wszystkich tych, wiesz, elektronicznych rzeczy,
+ które tam były, bo się zalogować nie mogłem przez trzy dni.
+ No, no, no, właśnie, ale, wiesz, no, no to może być trochę inny przypadek, nie?
+ Bo to była aktualizacja, nie?
+ To jest taki przypadek, które, to, to nawet nie, wiesz, to jest dla mnie podobny przypadek, co sprzedaż biletów na koncert Taylor Swift albo Edda Shirana, nie?
+ Że jednak prawdopodobnie jesteś przekonany, że w momencie, kiedy to odpali, ruch będzie taki, że to się i tak wywala.
+ Tak, to jest normalne.
+ Więc tutaj ta informacja o tym, żeby te dostawać, te informacje o błędach, ona może nie być aż tak na tym poziomie już istotna, nie?
+ Natomiast ja bardziej patrzę, wiesz, na takie przypadki, kiedy nie spodziewasz się tego ruchu.
+ Tak.
+ Nagle ten ruch się pojawia, nikt nie wie, dlaczego się pojawia, ale aplikacja już teraz wie, że jak to tak dalej będzie wyglądać, to się wywale za x czasu,
+ albo że zaraz może się okazać, że mamy niewystarczającą ilość zasobów, bo procesor zaraz padnie, albo że nagle nieuczekiwanie mamy znaczącą ilość odrzuceń z jakiegoś innego serwisu, bo na przykład, wiesz, osiągnęliśmy limity, nie?
+ Taki ciekawy przykład, który dzisiaj dostałem, nie?
+ Przeglądam sobie logi z naszej hurtowni danych, nie?
+ Patrzę, z jakiegoś powodu na kanale pojawiały się tak wyrywkowo cały jakiś czas błędy, nie?
+ Że coś, jakiś tam flow, jakiś ETL, jakiś proces przetwarzania nie przeszedł, nie?
+ Wiem jaki, wchodzę w logi, my używamy step functions, więc jak kliknę sobie w step functions, to widzę dokładnie, wiesz, na którym kroku się to wywaliło, to jest wysoki poziom takiej, wiesz, observability.
+ Widzę jakie dane, widzę dlaczego, klikam w konkretny krok i co widzę?
+ Informację o tym, że osiągnęliśmy limity zapisów na daną minutę w Google'u.
+ I teraz, co to dla mnie jest za informacja? To jest dla mnie informacja, że ok, doszliśmy do takiego poziomu, że prawdopodobnie będzie konieczna pewna zmiana architektoniczna, nie?
+ Że trzeba będzie dodać jakieś kolejkowanie, będzie trzeba dodać jakiś dodatkowy bufor przed spreadsheetami, żeby to rate limitować, nie?
+ Żebyśmy w konkretnym okienku danej minuty nie przekraczali tych limitów, nie?
+ Ale gdybym nie miał logów, gdybym nie miał właśnie takiego poziomu observability, żeby apka mnie poinformowała "Ej, wywaliłam się".
+ Dlaczego się wywaliłam, gdzie się wywaliłam, jakie dane miałem, jaki jest powód tego błędu, nie?
+ To prawdopodobnie jedyne, co bym wiedział, to że coś tam nie działa, nie?
+ No spoko, nie działa.
+ Wiedziałbyś albo byś nie wiedział.
+ No tak, teraz problem jest taki, że przeze mnie zespół deweloperski będzie miał co robić, no.
+ Oni jeszcze nie wiedzą.
+ No to pozdrowienia dla zespołu deweloperskiego.
+ Pozdrawiamy zespół DWH.
+ Bawcie się dobrze.
+ Wiesz, to jest temat, który wyszedł do nas od deweloperów, nie?
+ To nie jest temat, na który my wpadliśmy, to jest temat, który po prostu nasza społeczność, nasi słuchacze tak naprawdę sami zaproponowali, żebyśmy trochę o tym poupowiadali, nie?
+ Więc widać, że to jest istotne, że ludzi to interesuje.
+ Tak, to jest bardzo istotne.
+ Im więcej mamy tej pracy i tych projektów na produkcji, tym bardziej sobie zdajemy sprawę z tego, jak ważny jest ten monitoring i przeciwdziałanie tym wszystkim jakimś problemom, które się gdzieś tam pojawiają, nie?
+ Każdego powoli gdzieś to w końcu dotknie, nie?
+ I lepiej przeciwdziałać niż się później, wiesz, męczyć i nie wiedzieć co się stało z aplikacją, nie?
+ To jest dla mnie największe przerażenie, które ostatnio miałem, to jest właśnie odkrycie, że jednak częściej ten temat związany z monitoringiem, logowaniem robimy po fakcie.
+ Niż w trakcie dewelopmentu.
+ Niż w trakcie dewelopmentu, nie?
+ Że nie bierzemy tego pod uwagę.
+ Co ciekawe, ostatnio analizowałem bardzo dokładnie Well-Architected Framework z AWS.
+ I tam jest cała seria, chyba 15 podpunktów właśnie o monitorowaniu, o agregowaniu logów, o w ogóle ustaleniu czegoś takiego w organizacji, jakie są właśnie baseline, nie?
+ Że jakie są takie minimalne wartości albo maksymalne wartości, do których zmierzamy i co się powinno wydarzyć potem, nie?
+ To jest ciekawa wiedza, więc jeżeli nie interesowaliście się nigdy właśnie o tym Well-Architected Review na AWSie, to zalecam sobie po prostu odpalić i zobaczyć jak to wygląda.
+ Bo to jest coś, co znacznie wykracza poza takie, jeżeli myślimy o architektura, to mamy na myśli, że kod, tutaj jakieś połączenia, nie? Tam są bardzo dużo fajnych rzeczy procesowych, nie?
+ Tak. No i tu fajną też rzecz powiedziałaś, pamiętajcie, to, że tylko logujecie i sprawdzacie cytometryki, to jest jedno, trzeba mieć też te procedury, jak potem z tym działać.
+ Jak już wiemy, co się dzieje, no to warto mieć jakiś plan na to.
+ Wiesz, prosty przykład procedury, nie? Pojawia się błąd na kanale alertowym, co się z tym ma stanąć, nie? Co się ma podziać, nie?
+ W jednych firmach to będzie ok, ktoś musi tam dać łapkę, w innych będzie ktoś musi dać komentarz, wiesz, czy innych się okaże, że musi być stworzony kanał, gdzie zapraszamy ludzi, którzy będą dyskutować...
+ Tak, tiket, cokolwiek, nie?
+ Kwestia tak naprawdę waszej organizacji, zdecydowania, co jest dla was najlepsze, natomiast musi być pewien proces, który określa, ok, jak się wywali to, to co się ma podziać.
+ Jak się pojawi taka informacja, że nie wiem, zaraz zabraknie nam pamięci, to jaka jest procedura, nie? Bo to ktoś będzie musiał wyeskalować wyżej, nie?
+ Czy to będzie DevOps, czy to będzie developer, czy to będzie PM, ktokolwiek, nie? Ktoś musi podnieść ten temat, nie?
+ W ogóle powinny być jeszcze takie, wiesz co, testowe procedury, w sensie, wiesz, tak jak masz test alarmów przeciwpożarowego, nie? To powinni sobie deweloperzy robić raz na miesiąc.
+ I to cię zaskoczy. To jest ciekawy temat. Znowu wrócę do Well-Architected Review. W wielu punktach tam pojawia się coś takiego jak Game Day.
+ I ja myślałem, że, wiesz, Game Day to jest... - To z tym siadamy i gramy, no. - No tak, Diablo czy coś, nie? Ewentualnie, że nie wiem, to są jakieś, wiesz, eksperymenty, nie?
+ Nie, nie, nie, te Game Day to jest właśnie... - Takie testowe, tak. - ...że symulujemy, że hej, mamy błąd na produkcji i mać, cała procedura ma być odegrana, nie?
+ To jest super. - To jest tak naprawdę, wiesz, właśnie taki testowy fire alarm, nie? Fire drill, nie? Zobaczyć po prostu, co się tak naprawdę podzieje, nie?
+ No to jest trochę tak samo jak zrobienie kopii bezpieczeństwa, której nigdy nie odtwarzasz testowo.
+ Albo najsłynniejszy przypadek. Wiesz, że te systemy, procedury disaster recovery powinny być testowane? - No powinny być.
+ - To znaczy, że raz na jakiś czas powinieneś wszystko wywalić i od nowa postawić. - No. - Oczywiście tak nie możesz zrobić, ale że powinieneś to obok wszystko tak naprawdę odtworzyć, nie?
+ - Tak, no bo to, że masz świadomych, że masz kopię, to niekoniecznie znaczy, że ona będzie działać.
+ Znowu przykład z naszej hurtowni danych. Mamy szereg flow, które pozwalają mi w dowolnym momencie odtworzyć dane, czy to z data lake'a, czy z dowolnych innych systemów, z którymi się łączymy, nie?
+ Kilka razy się już złapałem na tym, że pomimo, że cały system działa, tak losowo chciałem odtworzyć coś i nie zadziałało.
+ I na przykład kiedyś nie zadziałało dlatego, że moment, kiedy te procedury były robione, to nie mieliśmy takiej ilości danych, więc nie były przystosowane do skali.
+ I nagle wiesz, odpalasz to, kiedyś to odpaliłeś, działało dla, nie wiem, tam wiesz, 100 tysięcy rekordów, teraz tych rekordów masz 100 milionów i okazuje się, że to już nie działa.
+ I tak hmm, ciekawe. No dlatego tak ważne jest to właśnie sprawdzanie tego, nie? I tutaj faktycznie przy tych metrykach też bym się starał wprowadzić przy tych procedurach taki test raz na jakiś czas.
+ No dokładnie wiesz, symulujesz pewną metrykę, że hej, nie wiem, zwiększył nam się poziom wykorzystania CPU do 90%, co się dzieje, nie?
+ Prześledźmy całą procedurę, odegrajmy całą scenkę, zróbmy taska dla devopsów, oznaczmy go, że to jest, nie wiem, test run, bla, bla, bla.
+ Devopsy wiedzą, że to jest test run, też mają po swojej stronie zareagować analogicznie, nie? Też zrobić całą tą procedurę i nagle wiesz, cały proces testujesz.
+ Powiem ci, tyle rzeczy, ile jest w tym review, AWS World Architects review, takich interesujących, to dawno nie widziałem, nie?
+ Więc polecam wszystkim, jeżeli jeszcze nie widzieliście, naprawdę śmiało wchodzicie na swoją konsolkę AWS-a, klikacie, to się chyba nazywa właśnie AWS World Architects,
+ to wygląda tak jakby to był normalny serwis na AWS-ie, klikacie, odpalacie, zobaczcie sobie jak to wygląda, nie?
+ Polecam, Adam Polak. Polecam, Adam Polak.
+ Andrzej, myślę, że chyba przeszliśmy przez wszystkie obszary. Myślę, że tak.
+ Myślę, że na tym tak na pewno możemy tutaj kończyć. Dzisiaj nie mamy żadnego gościa, więc tabu w versus pacje nie będzie.
+ Ja dalej swoich preferencji nie zdążyłem. Ja również, więc.
+ Ja dalej są takie same. Natomiast jeżeli ktokolwiek właśnie chciałby pogadać, czy to World Architects review, czy o observability,
+ czy o tym jak wdrażać fajne systemy monitorowania aplikacji, to śmiało piszcie do nas na podcast@tshio,
+ śmiało piszcie do nas na LinkedIn, również na Discordzie, tshio/programowanko, no i oczywiście komentarze, wszystkie lajki, nielajki, śmiało po prostu...
+ Zostawcie nam subskrypcję.
+ Będziemy na bieżąco odpowiadać, będziemy też doradzać, jeżeli to jest temat, który Was interesuje.
+ Jak najbardziej po prostu jesteśmy tutaj otwarci, żeby Wam pomóc, jeżeli np. jesteście na etapie dopiero wdrażania tego tematu do Waszego projektu.
+ Jasne, piszcie, odpowiemy, pomożymy.
+ No, to co Andrzej? Myślę, że na tym możemy kończyć. Dzięki wielkie wszystkim i do usłyszenia.
+ Cześć.

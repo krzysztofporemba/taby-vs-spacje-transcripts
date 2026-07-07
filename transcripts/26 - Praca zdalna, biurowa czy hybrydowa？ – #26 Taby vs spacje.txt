@@ -1,0 +1,258 @@
+ Witam Cię w podcaście "Tabby vs. Spacie",
+ miejscu, gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać, co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef działu front-end w The Software House.
+ Andrzej, pamiętasz, co się wydarzyło mniej więcej w 2020 roku?
+ Dobrze kojarzę?
+ Tak, jakiś Chińczyk zjadł nie topele.
+ Tak, dokładnie o tym mówię.
+ I to zrobiło pewną rewolucję w sposobie naszej pracy, co nie?
+ Nie nazwam tego rewolucją, może ewolucją.
+ Dobra, dla Ciebie to może jest tylko ewolucja.
+ Ty i tak w tym biurze bywałeś dość rzadko.
+ Nie, nie rzadko bywałem w tym biurze dwa razy w tygodniu.
+ Okej, no to ja teraz tak może bywam.
+ Natomiast jest to pewna zmiana, która miała miejsce, myślę, że w większości firm,
+ w większości organizacji, a mianowicie w przejście na w sumie pracę zdalną,
+ no powiedziałbym w większości firm, które znam.
+ I to, o czym dzisiaj chciałbym, żebyśmy pogadali, to właśnie o aspektach
+ praca zdalna kontra praca jednak z biura, a może nawet coś innego, nie?
+ Może jest jeszcze jakieś inne rozwiązanie.
+ Dobrze, zaraz dowiemy.
+ Zaraz się dowiemy, tak tylko po reklamach.
+ A wy w komentarzach napiszcie nam, jak wy pracujecie zdalnie czy jednak lokalnie?
+ Jak najbardziej, to też jest fajny pomysł.
+ No ale dobra, to wróćmy do głównego tematu.
+ Andrzej, jak ty teraz pracujesz na co dzień?
+ Ja na co dzień pracuję szybko i sprawnie, ale 100% zdalnie.
+ Tak, widzę to po zadaniach, pogadamy po tym nagraniu.
+ 100% zdalnie oprócz nagrywania podcastu.
+ No właśnie i wcześniej powiedziałaś, że i tak pracowałeś dość zdalnie już wcześniej.
+ Wcześniej pracowałem w tym trybie tzw. hybrydowym, czyli trochę jeździłem,
+ trochę zostawałem w domu i tak to wyglądało.
+ A pracowałeś kiedykolwiek z biura na miejscu?
+ 100%?
+ Tak, 100%.
+ Tak, pracowałem.
+ I jak porównujesz te dwa aspekty, te dwa sposoby pracy?
+ Wiesz co, jest to zupełnie inna praca i szczerze, nie wiem jak to teraz porównać.
+ Wiesz, ja bym na to spojrzał tak, że jest kilka takich istotnych wytycznych,
+ że możemy porównywać sposób pracy pod względem produktywności, współpracy w zespole, w projekcie,
+ jakichś takich aspektach komfortu generalnie.
+ No ja i ty możemy spokojnie porównywać również z aspektami takimi menedżerskimi,
+ zarządzania zespołami ludzi.
+ No i też jest oczywiście ten aspekt taki well-beingowy, nie?
+ Ok, no to lecimy może po kolei, tak jak też już wspomniałeś tutaj.
+ Produktywność, bo to jest chyba ta rzecz, o którą najbardziej się boją pracodawcy, wysyłając ludzi do pracy zdalnej.
+ No w moim przypadku była ta produktywność aż wzrastała, jak byłem w domu,
+ czyli miałem mniej tych bodźców takich dookoła, które mogły mnie rozproszyć od pracy, czyli typu spotkanie.
+ Kończyło się po prostu jak zakończyłem spotkanie na Zoomie, a nie było potem jeszcze jakiegoś jakiegoś ploteczek, jakiejś kawusi itd.
+ No ale właśnie wydaje mi się, że to będzie ciekawy aspekt, bo właśnie kosztem produktywności
+ podbudowywałeś aspekt well-beingu w pewnym stopniu, nie?
+ I teraz można powiedzieć, że tą decyzją, że pracujesz teraz zdalnie sprawiłeś, że ok, masz większą produktywność, nie?
+ Ale jednocześnie ten aspekt taki well-beingowy, albo socjalizowania się, no to spadł prawie do zera, pewnie.
+ Tak, tu się zgodzę. Chociaż wiesz co, na początku, jak większość ludzi zaczęła pracować zdalnie, czyli w tym 2020 roku,
+ to jakoś sobie z tym wszystkim poradziliśmy. Robiliśmy sobie, wiesz, jakieś kawki na Zoomie itd., które zostały tak naprawdę do dzisiaj,
+ więc ten aspekt sobie przenieśliśmy tak naprawdę w świat wirtualny. Ale z kolei wracając do produktywności,
+ to to też ma pewne granice, przynajmniej w moim przypadku. U mnie ta produktywność była wysoka,
+ ale doszedłem do takiego poziomu, gdzie przestawałem czuć, że jestem w domu i ciągle byłem w pracy,
+ więc po prostu wynająłem w sobie biuro i chodziłem do biura.
+ Właśnie to jest taki ciekawy myk, nie, że jak chodzisz do biura, to masz ten moment zamknięcia drzwi, nie?
+ Jestem w pracy, jestem w domu, masz tą taką, nazwijmy to, sztywną granicę. W przypadku, gdy nawet jeżeli masz wydzielony pokój,
+ to dalej jesteś w domu, dzieci mogą wpaść, no, ktokolwiek, kto mieszka, po prostu może wpaść do pokoju, coś tam powiedzieć.
+ Jasne, możesz sobie postawić przed drzwiami ten znak, nie wchodzić, ale...
+ Powiem ci z mojego doświadczenia jeszcze nawet samo to, że, nie wiem, robisz sobie kawę, będąc w domu,
+ pracując w domu, robisz sobie kawę, nie wiem, kanapkę, cokolwiek, to w czasie weekendu robiąc tą kawę,
+ mam te same doświadczenie, jak podczas tygodnia będąc w pracy, nie?
+ Więc zaciera się w pewnym momencie ta granica, jestem w pracy czy jestem w domu, jestem w pracy czy jestem w domu, nie?
+ Ja też spojrzę na to od takiego aspektu menedżera trochę, moment, kiedy przeszliśmy na pracę zdalną,
+ to naprawdę wchodzi ogromne zaufanie co do produktywności i to teraz to może zabrzmieć strasznie, nie?
+ Że dawniej po prostu jak się chciało sprawdzić, czy ktoś coś naprawdę robi, to może wystarczyło się przejść po biurze, nie?
+ Tak.
+ Teraz, no w sumie tego nie jesteś w stanie sprawdzić.
+ A czyli jasne, mogę napisać na slaku, podpytać się o coś, ale to, czy ktoś ci odpisze, to jest troszkę inna kwestia, nie?
+ I kiedy?
+ Tak, no to tylko wiesz, no z drugiej strony zawsze możesz popatrzeć na to, co ktoś zrobił danego dnia.
+ No tak, tylko właśnie widzisz, dla mnie to jest takie opóźniona odpowiedź, nie?
+ I tak ja się zgadzam, że bardzo wyewoluowały te narzędzia mające tak naprawdę zbierać dane na temat efektywności i produktywności pracy.
+ Coraz więcej firm widzę właśnie, że prosi nas o zbieranie pewnych informacji, nie?
+ Na przykład ile czasu poświęcamy na aspekty związane z Code Review, ile czasu poświęcamy na jakieś spotkania, ile czasu poświęcamy na efektywną implementację.
+ Właśnie po to, żeby to jeszcze bardziej optymalizować, nie?
+ Bo jak byliśmy wszyscy w biurze, to w dowolnym momencie można było podejść i powiedzieć, ej chłopaki, bo tutaj jest deploy do zrobienia.
+ Tak, dokładnie.
+ A teraz jasne, możemy to wrzucić na slaku, ale aktywność, pytanie czy będzie, w sensie czy to zostanie odebrane, już nie jest w naszej gestii, już nie jesteśmy w stanie tego zweryfikować, nie?
+ I widzę, widzę tą ogromną zmianę i to jest też taka zmiana właśnie, że menadżerowie muszą się nauczyć naprawdę ufać zespołom i do tego stopnia, że to jest taki, nazwijmy to leap of faith, nie?
+ Że naprawdę jest to, zaczyna to być jedną z bardziej istotnych kwestii w takiej produktywności zespołów.
+ Wiesz co, zgadzam się tutaj jak najbardziej z tym, tutaj to, co bym jeszcze dodał, że nawet jak nie mamy jakichś właśnie narzędzi do mierzenia i tak dalej, to to bardzo szybko wychodzi, że ktoś po prostu nie ma tej produktywności.
+ Ja nie chcę mówić, że ktoś się obija czy coś, bo to nie jest tak, że hej, od jutra pracujesz w domu i ktoś po prostu będzie pracował dokładnie tak samo jak z biura, bo to naprawdę zależy od osoby.
+ Niektórzy mają do tego predyspozycje, niektórzy nie mają do tego predyspozycji, nie potrafią się skupić w domu, wszystkie domowe rzeczy ich zaczynają rozpraszać i tak dalej.
+ Więc faktycznie ja miałem u siebie w dziale parę takich przypadków, gdzie osoby po prostu produktywność spadała do zera, no i walczyliśmy z tym jakoś, nie?
+ Próbowaliśmy to zmieniać, nawet przyjeżdżaliśmy do biura razem i tak dalej, więc da się z tym, da się z tym uporać, ale trzeba brać pod uwagę, że może być to problem.
+ No właśnie, no i to jest taka, wchodzimy tak naprawdę płynnie w aspekt współpracy w zespole, nie?
+ Dawniej siedzieliśmy w jednym praktycznie pomieszczeniu albo blisko siebie, spotkania w jednej salce, nie?
+ Wszyscy jesteśmy, widzimy się, dyskutujemy, teraz tak naprawdę robimy wszystko zdalnie, nie?
+ I jak to wpływa tak naprawdę twoim zdaniem na taką współpracę? Zresztą my też możemy po sobie powiedzieć, nie?
+ Dawniej Hedzi byli większość, przynajmniej w jednym pokoju, nagle po prostu jesteśmy rozrzuceni po całej Polsce.
+ Tak, zgadzam się. Znaczy wiesz co, dla mnie osobiście, tak jak mówię, no nie było to straszne, bo już wcześniej pracowałem dużo zdalnie,
+ więc mi też było łatwiej, wiesz, dla mnie nie było różnicy, czy mam spotkanie na Zoomie, czy mam spotkanie w salce, nie?
+ I może dzięki temu, że większość z naszych pracowników miała taką możliwość, że mogła sobie pracować, hybrydowo tak naprawdę, bo tak żeśmy pracowali,
+ to my już byliśmy trochę tego nauczeni, nie? Czyli te spotkania online, wcześniej było tak, że nie wiem, część zespołu jest zdalnie, część zespołu jest na miejscu.
+ Też mamy te doświadczenia z pracy z klientem, bo klient 99,9% jest zdalnie, chyba że robimy projekt wewnętrzny i to my jesteśmy klientem.
+ Ale jesteśmy nauczeni tej pracy na Zoomie, więc to nie było takie trudne, ale brakowało trochę tych, brakuje wiesz czego, tego właśnie podejścia do kogoś,
+ "Hej, słuchaj, mam taki problem", nie? Omówienia na szybko jakiegoś case'a.
+ Teraz powiedzmy, pewne narzędzia zaczęły to doganiać, bo w slaku mamy hadla, nie? Więc jest to łatwiej rozwiązać, natomiast taka jest prawda,
+ że dawniej można było podejść z kimś z lapkiem do kompa, albo po prostu z zaramienia mu powiedzieć, co tutaj robili źle, co trzeba poprawić,
+ a teraz albo trzeba share'ować screena, albo podłączać się przez collaboration tool'e, nie? Jest to troszkę bardziej skomplikowane mimo wszystko.
+ I w moim odczuciu mniej efektywne, albo może mniej wygodne.
+ Jest, jest tak, jest tak. Ja to widzę, że...
+ Ja bardzo to lubiałem, nie? I to w jedną i drugą stronę. Na przykład jak ja robiłem komuś code review, to ja lubiałem podejść do tej osoby i z nią po prostu porozmawiać,
+ ja słuchaj to, co to, co to jest, nie? A to super, na przykład, nie?
+ No, czyli ja się zgadzam, ja się zgadzam. Jest jeszcze w ogóle jeden aspekt, który wydaje mi się, że straciliśmy właśnie po tym, jak przeszliśmy w zdalność.
+ To jest team building. Łatwiej było tak naprawdę ten zespół sprawić, żeby on był zespołem niż obecnie, nie?
+ Obecnie jasne, możemy robić właśnie jakieś aktywności online, nie? No, ale to nie jest to samo.
+ To nie jest to samo. To nic nie zastąpi ci tak naprawdę siedzenia 8 godzin w jednym pomieszczeniu razem, nie?
+ No, dokładnie.
+ W bardzo dużej liczbie przypadków ten zespół razem je obiad, czy tam jakiś lan, czy tak dalej.
+ Tak, dokładnie. Zgadzają się, zgadują się na konkretne aktywności wspólnie, nie?
+ Tak.
+ A zdalnie, to te 8 godzin, to oni może poświęcą w tygodniu na wspólnych spotkaniach na Zoomie, nie?
+ Może, nie?
+ No. I to jest ta różnica, więc tutaj jak najbardziej, wiesz, nie mówię, że to jest jakieś problematyczne,
+ ale jeśli chodzi o ten właśnie team building, o to takie zżycie zespołowe, to na pewno jest ono dużo mniejsze niż jak zespoły były razem w biurze.
+ Tak. Natomiast jedno jest pewne, teraz łatwiej o takie, nazwijmy to, postawienie takich sztywnych barier, że teraz pracuje i nikt ci nie będzie przeszkadzać, nie?
+ Bo dawniej, pamiętam właśnie przez to, że byliśmy wszyscy w jednym pokoju na przykład, no to jak chciałeś się skupić na pracy, a tam...
+ Wiem, że kiedyś siedziałeś ze mną w pokoju.
+ Akurat nie mówię o tobie, czekaj, nie mówię o tobie, ale kojarzę osoby, które jak coś musiałem zrobić, to wystarczyło, że wyszedłem z tych bardziej na korytarz i już wszyscy wiedzieli, że mają siedzieć cicho.
+ Pamiętam takie sytuacje, serio.
+ Tak, ale ja ci powiem, ja nie będę tego ukrywał, że są takie momenty w pracy, że tych śmiechów jest po prostu co niemiara.
+ Tak.
+ Jak dobrze jest, jak większość osób się zsynchronizuje i śmieje się w tym samym czasie.
+ Dokładnie.
+ Jak gorzej jest, jak to idzie falami.
+ Tak, dlatego trzeba sobie załatwić to pomodoro i teraz jest czas na śmianie, czas na pracę.
+ Ale to ja widzę, jak bardzo właśnie musiały wyewoluować te wszystkie narzędzia, na przykład narzędzia i procesy, tak bym to powiedział, że pewne dawniej, jasne, pracowaliśmy hybrydowo, ale dla nas ten Slack, pomimo, że był ważny, to to nie było tak, że jednak uważałeś na niego, żeby odczytywać go non stop.
+ Teraz, przez to, że jesteśmy 100% zdalnie, to wiesz, wszystkie jakieś takie dobre praktyki pracy zdalnej powprowadzane, że informujemy, jak na przykład nas długo nie będzie przy tym, przy kompie, żeby ludzie się nie wkurzali, że nikt nie odpisuje.
+ Tak.
+ Wcześniej po prostu się podchodziło "Ej, słuchajcie, wychodzę na godzinę".
+ Tak, dokładnie.
+ Albo po prostu ci widzieli, że nie macie przy kompie, na twoim stanowisku, więc ok, to cię nie ma, nie będę uderzać, nie będę pisać do tej osoby.
+ A tu teraz tego nie widać, nie?
+ No i to też w sumie wchodzi, idąc dalej właśnie w te aspekty well-beingowe, nie?
+ Nie wiem, czy miałeś takie odczucie.
+ Wcześniej już powiedzieli właśnie, że takie zaburzenie, co jest pracą, co jest domem, ja też tak miałem, nie?
+ I dlatego właśnie w którymś momencie zacząłem częściej przyjeżdżać do biura i w sumie dalej tak w biurze jestem ze dwa, czasami trzy razy w tygodniu, jeżeli trzeba, nie?
+ Bo to mi pozwala się odciąć, nie?
+ Ale też taki, ja pamiętam na początku, na samym początku tej całej pandemii, to bardzo ciężko było znaleźć ten balans pomiędzy czasem spędzanym w domu, a czasem spędzanym w pracy.
+ Bo w sumie co? Wstajesz rano, otwierasz kompa, jesteś w pracy i w sumie dopóki go nie zamkniesz, to jesteś w pracy.
+ A jeszcze pamięć, w stanach mieszkania miałem tak, że w ogóle kompa miałem w sypialni, więc jak tylko wstawałem, to miałem kompa, nie?
+ Już piłem kawę już przy tym kompie.
+ No właśnie.
+ I kończyłem dzień siedząc przy kompie, więc jak szedłem spać, to tak naprawdę zamykałem kompa, więc o, wyszedłem z pracy, nie?
+ Dla mnie ten aspekt well-beingowy, który najbardziej moim zdaniem zaważył o tym, że przyjeżdżam po prostu do biura, to jest to, żeby mieć takie sztywne rozgraniczenie praca dom, no ale też właśnie trochę taka socjalizacja, nie?
+ Że jednak siedzenie cały czas w domu, w zamkniętym pomieszczeniu, to nie wiem czy wiesz, w Japonii jest taka nazwa na takie osoby w ogóle, to jest choroba, stan chyba hikikimori, coś w tym stylu się nazywa.
+ To są generalnie osoby, które nie wychodzą w ogóle z domu.
+ Ok.
+ W ogóle, po prostu jesteś cały czas w tej swojej przestrzeni domowej, nie?
+ No, to już jest przerąbane.
+ I powiem ci, ja przez chwilę się tak czułem, jak właśnie to wszystko się zaczęło, nie?
+ Ale to ja to, o kurcze, jeszcze jak była pandemia w ogóle, jak, czy to chyba zakazane słowo, to...
+ Ja to stawałem do głowy stary, wiesz, żona, dzieci i ja jeszcze ciągle w pracy, nie?
+ No właśnie, nie?
+ I wiesz, to dla mnie właśnie na pracy zdalnej, ten z well-beingu fajna rzecz, to było to, że nie trzeba było dojeżdżać do biura, nie?
+ Tak.
+ Natomiast bardzo dużo rzeczy zauważyłem, że jednak tak spadło mi na minus, nie?
+ W sensie, no po prostu było, nie było to fajne.
+ Bo mimo, że komfort pracy, żeby nie było, to jest super, nie? Kompletnie inny poziom, w domu masz rzeczy, których w biurze na pewno nie masz, nie?
+ Ale wiesz, nawet zjedzenie czegoś, wiesz, masz swoją kuchnię, masz wszystko, nie?
+ No właśnie, wszystko. Masz kuchnię, masz całą swoją lodówkę, możesz cokolwiek w dowolnym momencie zamówić i ci dowiozą.
+ Masz wszystkie rzeczy, swój fotel skonfigurowany pod ciebie konkretnej marki, 10 monitorów, jeżeli potrzebujesz, nie?
+ Masz biurko takie, jakie sobie marzysz, takiej wielkości, że możesz tam wrzucić z dwa komputery i jeszcze tego.
+ I konsolę.
+ Jeszcze konsolę, dokładnie, tak, nie? Ale to są te aspekty komfortu, nie?
+ No ja się zgadzam jak najbardziej, nie? Tylko właśnie, no ja jestem tym przypadkiem, że ja już dostawałem do głowy w domu i po prostu wynająłem sobie biuro.
+ Bo jednak do naszego biura firmowego ja mam 100 km.
+ No tak, no to odpada.
+ Więc też to dojeżdżanie to jest dla mnie czasami po prostu kupa czasu. Dlatego, wiesz, wynają sobie biuro lokalnie, to nie jest jakiś tam wielki koszt.
+ I żeby chociaż wyjść z tego domu, to chodziłem sobie do swojego biura, nie? Także to jest na pewno, wiesz, przewietrza mi to głowę i też dobrze wpływa mi na pracę, nie?
+ Znaczy, ja zauważyłem, że ten model taki 100% w domu po pewnym czasie zaczyna być ciężki. Natomiast co by nie mówić, well-being jest coś, co jest mega super wartościowe pracując zdalnie.
+ Technicznie nie ma znaczenia z którego miejsca tak naprawdę dzwonisz. Z którego pracujesz, dzwonisz, pracujesz, nie?
+ No tak. Bo w dowolnym momencie, nie wiem, możemy sobie pojechać do Portugalii, pracować z Hiszpanii. Jak chcemy, tak chcemy, nie?
+ No dokładnie, to jest, wiesz, to nam pozwala na właśnie te workation itd. To nam daje bardzo, bardzo dużo możliwości, nie?
+ W ogóle spada ci ograniczenie czegoś takiego, że musisz być w danym miejscu w oddanej godzinie, nie?
+ Bo tak naprawdę z tym się wiąże praca z biura. Tutaj możesz być w dowolnym miejscu na świecie. No godziny to już jakoś musisz sobie tam rozprosować, nie?
+ No tak, godziny zazwyczaj trzeba, ale tu bardzo często wchodzi tak naprawdę, wiesz, elastyczny czas pracy. Trochę pracujesz wcześniej, trochę pracujesz później.
+ I summa summarum tak długo, jeżeli jest jakiś tam overlap, to okazuje się, że wszystko jest możliwe, nie?
+ Natomiast, no co by nie mówić, no tego zgraniczenie praca, dom staje się ciężkie.
+ No a jeszcze tutaj wiesz co, no aspekt w drugą stronę, czyli biznesowy i dla firmy. No uważam, że nam to też dało bardzo duży, bardzo duży taki boost, jeśli chodzi o liczbę pracowników, o to jak możemy zatrudniać.
+ To myślę, że to jest nie, nie kwestionowalne, nie? Że z punktu widzenia biznesowego praca zdalna i w ogóle nieprzewiązanie takie mocne do biura powoduje, że po prostu można rosnąć.
+ Tak. Wykładniczo. No myśmy byli świadomi tego, że mamy ograniczenie ilości osób, które mogą pracować w biurze i praktycznie je osiągaliśmy, po czym nagle to ograniczenie zostało ściągnięte jedną decyzją, nie?
+ Tak. I od tego momentu tak naprawdę sky is the limit, nie? Dosłownie, nie? Tak to w praktyce działa, nie? A to miast to jednocześnie powoduje o wiele większe utrudnienie i wyzwanie tak naprawdę w postaci jak zarządzać ludźmi, których masz zdalnie, nie?
+ Masz zespoły, które liczą po 60-70 osób albo i więcej, nie? I teraz dawniej miałeś je na miejscu, łatwo było tak naprawdę, nie wiem, zebrać tą, względnie łatwo było zebrać tą ekipę, przekazać jakiś komunikat.
+ Tylko te ekipy też były mniejsze, nie? Też były mniejsze.
+ No właśnie. I tutaj wydaje mi się, że zarządzanie tak dużą liczbą osób lokalnie, że tak powiem, też byłoby trochę utrudnione. No weź, zbierz właśnie tak jak mówisz. Na froncie jest teraz chyba 70 osób, nie? Zbierz 70 osób w jednej salce, nie?
+ Znaczy nie zebrałbym tego w salce, pewnie byśmy wykorzystali, wiesz, w jadalni pewnie byśmy się zebrali, nie? No tak, tylko, wiesz, no potrzebuje, nie wiem, godzinę sobie pogadać i tak dalej, no to te 70 osób to już jest ciężkie, nie?
+ Logistyka jest trudniejsza, nie? Ale fakt, że możesz to zebrać i przekazać w taki konkretny sposób, że możesz tak naprawdę wszystkie problemy tych ludzi rozwiązywać trochę łatwiej, prawda, znaczy w trochę inny sposób był mega wartościowy, no i też ten kontakt face to face, nie?
+ Z drugiej strony ja się zgadzam, logistyka tego była masakryczna, ja sobie nie wyobrażam teraz, gdybyśmy mieli pracować właśnie około 300 osób w tym biurze, bo po pierwsze by nam salek zbrakło, byłyby co chwilę zajęte, nie?
+ Nie byłoby miejsca, gdzie byśmy mogli zrobić jakieś takie spotkanie jeden na jeden, prawdopodobnie każdy head by musiał mieć swoje własne biuro, nie?
+ Bo to jest jedyna opcja, żebyś mógł pogadać one on one, nie? Że od strony właśnie tego to praca zdalna znowu nam dużo dała, natomiast na pewno i teraz to też ma swoją zaletę, nie?
+ Bo w dowolnym momencie mogę, okej, ktoś się potrzebuje ze mną zdzwonić, no to ja się zdzwoniam, nie? Bo nie mam tego ograniczenia w postaci, że muszę znaleźć salkę, nie?
+ Tak, tylko to jest pyk i już, nie? I rozmawiamy, bo jesteśmy na spotkaniu, no ale to... Natomiast właśnie nie masz też takiej, dawniej mieliśmy większą moim zdaniem możliwość sprawczą,
+ że przez coś to było na miejscu, jak ktoś powiedział, że potrzebuje laptopa, to ja szedłem z nim do składzika i brałem laptopa, nie? Tu jest twój laptop, nie?
+ Teraz, jedyne co mogę powiedzieć, hej, to musisz napisać do tej osoby i zgłosić, że potrzebujesz laptopa. - Tam jest taki formularz, jego wypełnij i tak. - Tak, tak, tak. I tak to możesz zrobić, ten laptop będzie u ciebie za 1-2 dni, nie?
+ No, ale ja potrzebuję go na teraz. Sorry, no can do, nie? - No to przyjeżdżaj do biura. - Dokładnie, przyjeżdżaj do biura, to ci go damy, nie?
+ Także tak, zgadam się jak najbardziej. No ale wiesz, jeśli chodzi właśnie o to zarządzanie jeszcze, to też mi się wydaje, że to się udało zrobić. Te spotkania są w miarę płynne, każdy wie, jak to wygląda.
+ Mamy jakąś formułę tych spotkań, więc myślę, że to jest całkiem okej. Do tego jeszcze właśnie te rzeczy integracyjne typu jakieś tam, wiesz, spotkanie, pogadanie sobie o jakimś tam rzeczach niezwiązanych z pracą,
+ bo postaramy się też takie spotkania robić, czy tam gramy sobie w jakieś gierki online przez 15-20 minut. No jest to jakiś substytut tej socjalizacji.
+ To jest substytut, ewidentnie.
+ Nie jest to to samo, no ale działamy z tym, co mamy, nie?
+ Jest tak, to jest tak naprawdę wykorzystanie różnych możliwości technicznych, które teraz mamy, nie?
+ Generalnie, ta praca zdalna, co wpłynęła praktycznie na każdy nasz obszar, bo nawet rekrutacja, to pamiętam, jak wszystkie rozmowy były w biurze face to face, trzy osoby w salce, to też dawało pewien limit.
+ Ja sobie teraz nie wyobrażam, gdybyśmy mieli tyle rozmów prowadzić, co prowadziliśmy wtedy.
+ Nie ma szans, co ty?
+ Znaczy, na odwój, tyle rozmów, co prowadzimy teraz, prowadzić wtedy, nie? To by się z salki nie wyobrażało. Salki by nie wystrało, na pewno byśmy nie mieli takiej przepustowości, nie?
+ Także tak, na pewno to, to akurat bym powiedział, że się zmieniło na duży plus.
+ To się zmieniło na plus, natomiast to też prowadziło pewne wymogi w przypadku kandydatów, bo nagle zaczęliśmy patrzeć na jakość połączenia, że to, nagle coś, co wcześniej nie miało znaczenia, nagle jest najbardziej znaczącym aspektem.
+ Tak, wcześniej w ogóle na to nie patrzyłeś. Masz słaby net, to przecież chodzisz do góry.
+ Ja nikogo nie pytałem o to, jaki ma internet, nie? A teraz nie muszę nawet pytać, tylko widzę, nie? Wiesz, jak cię przerywa, no to z tym internetem, to trzeba będzie coś zrobić, wiesz o tym, nie?
+ Ale u mnie się nie da.
+ Ale się nie da, no to się nie da.
+ No to niestety praca zdalna może nie jest dla ciebie.
+ No, tak prawdopodobnie by mogło być.
+ No.
+ Jednak to była ogromna zmiana, nie? I teraz pytanie, jaki widzimy kierunek? Gdzie to w ogóle będzie podążać, nie?
+ To znaczy, ja ci powiem tak, bo patrzę też na branża IT, jeśli chodzi o tą pracę zdalną. My byliśmy w pewnym stopniu do tego przygotowani, nie?
+ Nawet, już mówię tutaj o firmach, które nie miały pracy zdalnej, tej hybrydowej, ale jednak pracowali z klientami zdalnie, nie?
+ Więc my już jakąś tam wiedzę mieliśmy, byliśmy do tego przygotowani, ale dla mnie bardzo dużym zaskoczeniem było to, że duże korporacje, duże firmy, niezwiązane z IT,
+ jakieś wiesz branży ubezpieczeniowe itd. też przeszły na pracę zdalną i nie zamierzają wracać, nie? Wrócili w jakimś tam stopniu, czyli wprowadzili tę pracę hybrydową,
+ ale nie wiem, czy policzyli koszty, czy zobaczyli, że to jednak działa i było jakieś te przełamanie w głowie, hej, ci ludzie w domu też jednak pracują, to nie jest tak, że…
+ Z tego co ja widzę, to bardzo dużo firm zostało, przeszło ostatecznie na hybrydę, natomiast ta hybryda bardzo często jest wynikiem nie tego, że firmy to wymuszają,
+ tylko ja zauważyłem, że ludzie sami chcą hybrydy, że doszło do tego stopnia, że mieliśmy kandydatów, którzy przyszli do nas dlatego, że jednak ciągle mieliśmy biura,
+ w których mogli w razie czego pracować. Tak, jak najbardziej i ta hybryda jest bardzo ważna, bo firma 100% zdalna, ja bym się chyba nie przekonał,
+ żeby tak wiesz, żeby 100% zdalnie, w sensie, inaczej ja potrzebuję właśnie wyjść z domu itd., pogadać z ludźmi i bla, bla, bla, ja po prostu tego potrzebuję w pracy,
+ rozumiem, że są ludzie, którzy tego totalnie nie potrzebują, ale ta hybryda, że nie masz odebranej tej możliwości przyjścia do biura, to jest mega ważne.
+ To jest ta różnica, nie, że pamiętasz, kiedyś w wielu firmach trzeba było zgłaszać, że będziesz na zdalnej, teraz tak naprawdę to zgłaszasz, że będziesz w biurze.
+ Żebyś nie był sam czasem. Dokładnie. I to widać, to widać, że to coraz bardziej idzie w tym kierunku, że jasne, mamy jakieś przestrzenie,
+ często to mogą być jakieś co-walkingi obecnie, to nie muszą być całe biura wyposażone, ale że mamy taką możliwość, żeby popracować właśnie wspólnie gdzieś,
+ pospotykać się z ludźmi, bo jednak widać, że ludzie tego potrzebują. Także przyszłość na pewno stoi przed pracą zdalną i to nie tylko branży IT,
+ ale jednak z możliwością spotkania się z innymi, czyli tak się by nie dało. Ja się zgadzam, że tak, że moim zdaniem to hybryda będzie tym, co będzie najbardziej przyszłościowe.
+ I nie stoprezentowa praca taka zdalna-zdalna, jasne, to będzie popularne wśród wielu osób, natomiast, no to tak ja mówię, to tak jak ty też powiedziałaś,
+ zależy mocno od preferencji danej osoby, nie? Jak bardzo ten aspekt socjalny jest dla kogoś istotny, nie?
+ I czy zapewnia go sobie w pracy, czy poza nią?
+ Tak, dokładnie i czy zapewnia go sobie w pracy, czy poza nią, tak, czy siak, to, to, no, zawsze można to jakoś substytutować.
+ Jej, mamy werdyk, to jest niespodziewane.
+ Tak, dawno nie było, dawno nie było, w końcu, w końcu udało się coś, coś ustalić. Ja na zakończenie bardzo dziękuję wszystkim, że nas wysłuchaliście.
+ Tak jak Andrzej powiedział tam o wiele wcześniej, na samym początku, dajcie znać w komentarzach jak wy pracujecie i dlaczego i jak zamierzacie pracować w przyszłości, nie?
+ Analogicznie możecie to zrobić albo przez maila na podcast@tsh.io.
+ W komentarzach.
+ W komentarzach, na naszym Discordzie, programowanko, tsh.io/programowanko. Jak najbardziej są to, są to fajne rzeczy, żebyśmy mogli tak naprawdę podyskutować. Też zachęcamy was do wrzucania propozycji nowych tematów, kolejnych tematów, o których chcielibyście, żebyśmy pogadali, żebyśmy je poruszyli i przedstawili taki nasz punkt widzenia, jak to tak naprawdę wygląda.
+ No i co? Jeszcze raz, dzięki wielkie. Czekamy na subskrypcje, lajki.
+ Tak, lajki, tonety i tak dalej. Zapraszamy do wszystkiego.
+ Dokładnie. I do usłyszenia.
+ Cześć.
+ Cześć.
+ [TEST]

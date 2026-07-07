@@ -1,0 +1,306 @@
+ Witam Cię w podcaście "Tabby vs. Spacie",
+ miejscu, gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać, co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef dział front-end w The Software House.
+ Andrzej, kojarzysz takie pojęcie jak clean architecture?
+ Pierwsze słyszę.
+ Ja też, możemy zakończyć.
+ A tak na serio, myślę, że kojarzysz.
+ Myślę, że tak.
+ Jeden z naszych słuchaczy podrzucił nam właśnie taki temat, tutaj pozdrowienia dla Adriana.
+ Podrzucił nam temat, żebyśmy właśnie porozmawiali na temat clean architecture,
+ a my natomiast trochę ten temat zniekształcimy i porozmawiamy o tym,
+ co jest lepsze, clean architecture czy YOLO architecture?
+ Nice.
+ Więc może zacznijmy od takiego prostego pytania.
+ Czym w ogóle dla Ciebie jest architektura?
+ Architektura? No to możemy to określić na przykład zbiorem zasad,
+ z którymi się będziemy kierować podczas tworzenia aplikacji.
+ I to fajnie, że o tym powiedziałem, że to jest bardziej zbiór zasad,
+ bo mam wrażenie, że taka ogólna świadomość jest taka,
+ że architektura to są tylko te aspekty techniczne,
+ że to jakie tam baski używamy, jakie języki, jaką technologię,
+ a pomija się te aspekty takie niektóre procesowe,
+ które też są częścią architektury w tym momencie.
+ Ale to chyba się bierze z tego, jak nawet spojrzeć gdzieś tam na ten clean architecture,
+ to był Uncle Bob, dobrze pamiętam te nasze takie, wiesz, kolorowe kółko z wszystkimi warstwami.
+ Ja nie pamiętam, czy tam jest poruszana ta kwestia właśnie poza kodem, nie?
+ No tak jest, w sumie właśnie ta książka, z której to się wywodzi,
+ ona jednak jest bardzo mocno nastawiona na tworzenie aplikacji, tworzenie kodu,
+ na taką, powiedziałbym, architekturę aplikacji, a nie architekturę rozwiązania.
+ Dokładnie.
+ Natomiast dla nas architektura to jest coś o wiele szerszego.
+ To są wszystkie decyzje, które tak naprawdę podjęliśmy,
+ że na przykład używamy taką bibliotekę, bo to, to, to i to,
+ albo że zdecydujemy się na to, że na razie wykorzystamy jakieś rozwiązanie,
+ nie wiem, no code, low code, bo takie i takie są powody tego, nie?
+ Tak, no i musimy się, inaczej podjąć tę decyzję musimy zespołową,
+ zawsze zespół musi podjąć tę decyzję, spisać ją,
+ no i według tych zasad gry musimy tworzyć tą naszą aplikację, nie?
+ No dokładnie.
+ To teraz pytanie, czy można nie mieć architektury w ogóle w swojej aplikacji?
+ Można nie wiedzieć, że się ją ma.
+ I to jest świetne określenie, nie?
+ Bo ja wyznaję taką prostą szkołę, albo ty panujesz nad swoją architekturą,
+ albo ta architektura w sumie panuje nad tobą,
+ bo ty nawet nie wiesz, jakie decyzje podejmujesz, nie?
+ Tylko tak naprawdę wybieramy sobie jakieś losowe rzeczy,
+ nie było to jakoś postalone, przegadane, zanotowane,
+ tylko po prostu wszystko się tak dzieje, właśnie takie, jak my to nazywamy YOLO, nie?
+ Tak, ale wiesz, zawsze w tym YOLO później się ucierają jakieś standardy,
+ jakieś pomysły, którymi dalej dążymy i tworzymy tę aplikację, nie?
+ Więc w sumie wychodzi na to, że każda aplikacja ma architekturę.
+ Natomiast pytanie, czy my śledzimy wszystkie decyzje, które zostały podjęte
+ i wiemy, dlaczego one zostały podjęte?
+ Bo ja bardzo często w projektach słyszałem coś takiego na moje pytanie,
+ dlaczego używacie to i to?
+ W sumie to nie wiem, ktoś tam kiedyś to podjął, nie?
+ No właśnie, czyli tak naprawdę ważne jest panowanie nad tym architekturą, nie?
+ I teraz pytanie, mamy jakieś narzędzia, które pozwalają nam panować nad właśnie taką architekturą całościowo?
+ Najprostszym narzędziem może być tutaj nawet kartka i długopis.
+ No dokładnie, czyli tak naprawdę notowanie tych wszystkich rzeczy.
+ Jest takie rozwiązanie, jedni nazywają je decision record,
+ drugi inni architecture decision record, czyli ADR.
+ To jest nic innego, jak w dużym uproszczeniu możecie sobie wypowiedzieć, że macie plik MD
+ w Bitbackecie, w Repozytorium, gdzie po prostu wrzucacie tabelkę, nie?
+ Co, kiedy, dlaczego, kto to podjął, jaki był skład zespołu, który to podejmował
+ i opis, jakie są konsekwencje tej decyzji.
+ No dokładnie, fajne, to jest bardzo fajne rozwiązanie.
+ Może jakiś przykład taki dobry, nie wiem, na przykład zostawiamy ten kawałek legacy
+ kodu albo używamy dalej starej biblioteki.
+ Ja znam właśnie kilka takich przykładów, że właśnie zostawiamy do komunikacji z
+ bazą danych, wykorzystujemy taką i taką bibliotekę, bo, nie?
+ Mimo tego, że już jest nowa wersja i tak dalej i tak dalej, ale wdrożenie nowej wersji
+ przyczyni się nam do, nie wiem, wzrostu jakości aplikacji.
+ Albo gdzieś na początku projektu była podjęta decyzja, że całość aplikacji
+ tworzymy zgodnie z zasadami modularnego monolitu i poniżej podlinkowany zestaw
+ wszystkich reguł, których mamy się trzymać, nie?
+ I to powodowało, to narzuca pewne schematy, pewne, co prawda ograniczenia,
+ ale jednocześnie, bardziej bym to nazwał nie ograniczeniami, tylko ramami, nie?
+ Gdzie tak naprawdę możemy się poruszać w jakimś takim szerszym obszarze, nie?
+ I sprawia, że cały system, cały zespół deweloperski wie po prostu,
+ dokąd zmierzamy, jak to zrobić, nie?
+ Natomiast to w ogóle nie odpowiada na pytanie, jak to zrobimy, nie?
+ To są tylko, to są reguły, które…
+ Reguły, dokładnie.
+ Którymi będziemy się stosować, do których będziemy się stosować pewne decyzje, nie?
+ Natomiast ja też często się spotkałem z tym, że dobra architektura musi być udokumentowana.
+ No ale to jest to, o czym właśnie rozmawiamy, nie?
+ Tak, to jest jeden z elementów, ale też drugi.
+ Taka prawdziwa dokumentacja rozwiązania, nie?
+ Wysoko poziomowa, na kilku etapach pokazująca nam, co tak naprawdę budujemy,
+ jaki jest kontekst rozwiązania, jak do tego dojdziemy
+ i potem wchodząca wręcz w takie pojedyncze już komponenty, nie?
+ Dla mnie na przykład dobra architektura, to jest taka, która ma jakąś formę,
+ również ma jakąś reprezentację graficzną, jakąś reprezentację diagramową.
+ I kiedyś spotkałem się z takim rozwiązaniem, jak notacja C4, nie wiem, czy kojarzysz.
+ Tak, to jest to wybuchowa rzecz u architektów.
+ Tak, dokładnie, to jest najbardziej wybuchowa rzecz u architektów.
+ W praktyce chodzi o po prostu diagramy wielopoziomowe C4, bo z poziomy są cztery.
+ Jest poziom kontekstu, nie?
+ Poziom, który oznacza taki wysokopoziomowy diagram dla biznesu,
+ co tak naprawdę ta aplikacja robi, co to jest za system.
+ Poziom kontenerów, który obrazuje nam bardziej,
+ jak to będzie się od strony takiej troszkę infrastrukturalnej będzie stworzone.
+ Np. jakie technologie są wykorzystywane itd.
+ I poziom komponentów, który wchodzi już w konkretny kontener,
+ jak on będzie tak naprawdę zaimplementowany.
+ No a na samym dole jeszcze jest poziom kodu.
+ Takie rozwiązanie warstwowe, nie?
+ Warstwowe jak...
+ Jak cebula.
+ Jak ogry.
+ Jak ogry, dokładnie.
+ No dobra, okej, ale ja bym chciał tu jeszcze odpowiedzieć na jedno pytanie.
+ Jeśli chodzi o samo, to clean architecture, tak?
+ Jakbyśmy się troszeczkę przykleili do tego, do tego Uncle Boba.
+ I czy to jest taka jedyna słuszna już od tej strony techniczna,
+ od tej strony aplikacji architektura, która jest warta uwagi?
+ Czy jednak są jakieś inne?
+ Znaczy ja bym powiedział też tutaj inaczej, że w większości wypadków ta czysta architektura,
+ ja bym oczył od tego, co mówi Uncle Bob.
+ Bo dla mnie to jest pewien koncept, nie?
+ Coś w tym stylu.
+ Bo to naprawdę kluczem tej architektury są wcześniej wspomniane warstwy, nie?
+ To po prostu są warstwy, które odpowiadają za jakąś część implementacji naszego systemu.
+ Jakaś warstwa aplikacji, warstwa use case'ów, często warstwa domenowa, warstwa infrastruktury.
+ I w zależności od implementacji tego konceptu, to będą, te warstwy będą różne.
+ Natomiast idea jest prosta.
+ Warstwy, które mają po prostu konkretne zadanie, wrzucamy do nich konkretne elementy,
+ dzięki czemu nie jesteśmy od siebie tak wzajemnie mocno uzależnieni.
+ I na przykład celem dobrej architektury w wielu aspektach jest pewne uniezależnienie się od framework'ów, nie?
+ O, super, że to podasz.
+ I wiesz, jak spojrzymy teraz, clean architecture to jest jedno, nie?
+ Czyli mamy architekturę warstwową, też znaną są warstwy.
+ Mamy też Onion Architecture, która też ma warstwy, nie?
+ Nagle okazuje się, że mamy też Hexagonala, który ma warstwy i zwany jest również portami i adapterami.
+ Generalnie okazuje się, że wszystkie architektury takie, nazwijmy to aplikacji typu Enterprise, są podzielone.
+ Nawet jak robimy głupiego kruda, to jeżeli będziemy się trzymać tej idei, że mamy to odseparowane,
+ są pewne warstwy, warstwa dostępu do danych, warstwa aplikacyjna, warstwa UI,
+ to okaże się, że ta aplikacja będzie o wiele bardziej prosta do utrzymywania w przyszłości, pomimo że będzie się rozrastać.
+ Może to być najgorszy monolith ever, tak długo jak będziemy się trzymali pewnych warstw, okaże się, że on i tak będzie spoko.
+ Tak, ja się tutaj zgadzam z tym. Ale fajnie, że tu wspomniałeś właśnie tym odcięciu się od frameworka,
+ że to jest jedna też zasad tego Clean Architecture tak naprawdę. Ok, na froncie możemy trochę z tym powalczyć,
+ możemy robić ślepko komponenty, możemy robić mikrofronty, ale tak nie do końca jesteśmy w stanie się odciąć na przykład od frameworka.
+ Właśnie front-end dla mnie zawsze był trochę nie wiadomo, jak tak naprawdę powinno to wyglądać na front-endzie.
+ Kiedyś spotkałem się z ciekawym rozwiązaniem, że czysta architektura na front-endzie również ma warstwy.
+ Nie odetnie nasz od frameworka w stu procentach, natomiast jednocześnie spowoduje, że na przykład teraz do Reacta
+ już od jakiegoś czasu zagościł to rozwiązanie z hookami. I to, co ja zauważyłem, to kiedyś na przykład mieliśmy bardzo dużo Reduxa.
+ I pomimo ogromnego hejtu na Reduxa, to Redux wprowadzał pewne warstwy, bo komunikacja z API była kompletnie w innym miejscu niż wykorzystywane dane.
+ Okazało się, że tak naprawdę React był tylko po to, żeby wizualizować, a nie było całej logiki.
+ A to, co zauważyłem jakiś czas temu, to, że bardzo często w efektach czy wszelakich tak naprawdę hookach zaczęliśmy wrzucać kod, którego tam nie powinno być.
+ Tak. Znaczy, zgodzę się z tobą. No ja jestem jeszcze wychowany na Reduxie i nawet dużo wcześniej, ale ja zawsze wolę mieć to odseparowane, nie?
+ Czyli tą nawet samą komunikację z API. Lubię mieć to odseparowane.
+ Dokładnie, że jest jakaś, to się często nazywa data access layer, coś w tym stylu. I ja właśnie widzę, że wszystkie te koncepty, pomimo że może nie są wprost,
+ bo tak, celem czystej architektury jest odseparowanie się od frameworka, ale jednocześnie nie ma sensu odseparowywać się od frameworka, jeżeli nie widzimy w ogóle opcji, że będziemy go zmieniać.
+ No tak. Bądźmy szczerzy, nie?
+ Ale ja bym wszedł tutaj troszeczkę, troszeczkę niżej, bo jesteśmy w stanie na przykład, wszedłem tutaj do poziomu biblioteki, na przykład rozwiązań UI-owych.
+ Czyli nie wiem, czy to material, czy anti-design. I w tym momencie jesteśmy w stanie się zabezpieczyć, wiesz, robić sobie komponenty, które będą ovrapowywane dopiero tymi UI-owymi rzeczami.
+ I tak naprawdę może być taka sytuacja, że będziemy musieli zmienić ten UI za jakiś czas. Nie? Czyli ta nasza logika, jakkolwiek brzmi logika na froncie, zostanie odseparowana.
+ I możemy sobie swobodnie wymieniać później te biblioteki.
+ Dla mnie to brzmi jak takie porty i adaptery na front-end, takie hexagonal trochę.
+ No także tak, ta architektura też się tam pojawia. No i później już możemy mieć właśnie te mikrofronty i tak dalej, to już jest kolejna jakaś tam warstwa abstrakcji.
+ No a jak się to ma do back-endu, jeżeli na przykład używamy Ekspresa?
+ My myślę, że mamy trochę łatwiej, bo w przypadku dobrej architektury opartej o architekturę warstwową,
+ cała komunikacja z frameworkiem, czy to z jakimiś bibliotekami powinna zakończyć się na tej warstwie tam, nazwijmy to warstwę UI.
+ To jest warstwa, gdzie przychodzi nam request, a potem cała reszta tak naprawdę już jest przetwarzana, czy to w jakiś serwisach, czy to w jakiś handlerach i tak dalej.
+ My mało kiedy tworzymy aplikacje, które przetwarzają rzeczy bezpośrednio w kontrolerach, które przetwarzają rzeczy wykorzystując jakieś rozwiązania znane z frameworków.
+ Tutaj Ekspres pod tym względem, moim zdaniem, jest o wiele łatwiejszy do odseparowania się niż taki naprawdę fully-fledged framework, jak Nest.js, jak symfony,
+ jak jawowy spring, takie kobyły. I tutaj tak naprawdę takim najciekawszym elementem, który pozwala nam się odseparować, to jest to słynne DDD, tak zwane Domain Driven Design.
+ Kiedy wynosimy całą logikę biznesową w bardziej skomplikowanych aplikacjach, bo to nie jest do aplikacji prostych, w bardziej skomplikowanych aplikacjach wynosimy do takiej osobnej
+ paczki, osobnej warstwy, która steruje nam całą logiką biznesową, ona kompletnie jest uniezależniona od frameworka, mógłbym ją wyciągnąć, przenieść do gdzie indziej kompletnie,
+ nawet jeżeli bym przekonwertował kod, to w sumie do innego języka, przynajmniej takie jest założenie, i wokół mnie zbudować na nowo właśnie te połączenia aplikacyjne.
+ I technicznie nam to powinno działać z out of the box. Ok, dobra, bo tu miałbym teraz takie troszeczkę pytanie. W ekspresie możemy sobie bardzo mocno panować nad tą architekturą.
+ Ekspres nam aż tak dużo tego nie narzuca. A czy właśnie dla osób, które mają jednak trochę mniej styczności z tworzeniem architektury, z planowaniem dobrze aplikacji,
+ czy dla takiej osoby nie będzie łatwiejszym rozwiązaniem wybór jakiegoś frameworka, który ci tą architekturę narzuca odgórnie?
+ Framework sam w sobie nie narzuca architektury. Framework, jak już to bym powiedział, narzuca strukturę. Ok, dobra.
+ I architektura to jest coś kompletnie innego. Można mieć framework, który narzuczy nam konkretną strukturę katalogów, którą będziemy musieli pilnować, a i tak mieć architekturę warstwową, która powoduje, że jesteśmy od niego uniezależnieni.
+ Tak naprawdę to, czy mamy architekturę czystą, która jest właśnie, pozwala nam na podmianę różnych interfejsów, to będzie zależało tylko od nas. I od tego, jak bardzo my będziemy wykorzystywać właśnie rzeczy, które są niezależne od frameworka,
+ przykładowo zamiast typować po jakimś repozytorium ORM-a, robić sobie interfejsy. Wtedy będziemy mogli to wymienić. Przykładowo zamiast wykorzystywać jakieś rzeczy typowo frameworkowych,
+ korzystać z dependency injection, do wstrzykiwania właśnie interfejsów, które są implementowane przez te rzeczy frameworkowe, budowanie różnych adapterów. Na takiej zasadzie np. działa Hexagona,
+ że mamy port, który jest technicznie interfejsem i mamy adapter, który opakowuje nam coś, tak jak ty opowiedziałeś, że macie jakiś komponent, opakowujecie go, ale interfejs jakiś macie, wiecie, że po prostu wyjściem tego ma być to i to.
+ Albo wejściem ma być to i to. I na tej zasadzie tak naprawdę budowanie aplikacji, korzystając z tych fajnych wzorców projektowych, czyli właśnie adapter, jakiś bridge, kompozycja, dependency injection, fabryki.
+ To są wszystko te na pewno wzorce, które moc do takiej czystej architekturze na pewno będziecie wykorzystywać. I odseparowanie od siebie właśnie tej logiki biznesowej, czyli właśnie domeny tak zwanej, od tej części typowo frameworkowej.
+ Żeby nie wrzucać wszystkiego w jeden plik, w jeden kontroler, tylko dzielić to tak, jak rozmawiacie z biznesem w taki sposób, jak naprawdę oni mówią, że jeżeli coś nazywamy, że to jest lead, to nie nazywajmy tego projekt, tylko nazywajmy to po prostu w taki sposób, jak się komunikujemy.
+ To są zaprawa zasady w dużej mierze DDD, natomiast DDD w swojej takiej prostocie to jest nic innego, jak takie dobre programowanie. Nie trzeba korzystać ze wszystkich jego zasad obowiązkowo.
+ Natomiast duża część tych elementów, którymi to się stosuje, takie w szczególności te wzory te taktyczne, one sprawiają, że nieważne czy macie prawdziwe DDD czy nie, to i tak wasz kod będzie wyglądać coraz lepiej i zawsze się da je wdrożyć.
+ To jest totalne kłamstwo, jeżeli ktoś wam powie, że się nie da, zawsze się da, tylko trzeba chcieć i trzeba po prostu zmienić sposób pisania swojego kodu.
+ Natomiast to, co często odstrasza nas przed właśnie zbudowaniem czystej architektury, architektury właśnie takiej wymienialnej, architektury, która jest trochę uniezależniona od frameworka, to często jest koszt.
+ O właśnie. I to jest dobre pytanie.
+ Bo większość z nas raczej zakłada, że taka aplikacja jest bardziej kosztowna do zbudowania.
+ No, tak by się wydawało, że musimy, wiesz, pilnować tej architektury, mocno się nad nią skupić, planować. To od razu nasuwa się, o kurczę, będzie dużo pracy.
+ Teraz powiedz mi, jak robiliśmy testy, jak wprowadzaliśmy testy jednostkowe, to również była taka opowieść, że pisanie testów zajmuje czas, to będzie trwać dłużej, nie?
+ Czy efektywnie to zajmowało dłużej?
+ Myślę, że na początku w głowach to zajmowało dłużej, jednak teraz nie wyobrażasz sobie aplikacji bez testów.
+ Dokładnie. Okazuje się, że... Ja pamiętam, ile czasu traciliśmy na naprawianie błędów podczas, gdy teraz tak naprawdę wyłapujemy pewne błędy już na etapie pisania testów i od razu je naprawiamy,
+ zanim jeszcze gdzieś tam trafią i coś popsują. I dokładnie tak samo jest z architekturą. Trzeba trochę zainwestować na początku, bo dobra architektura wymaga przemyśleń, natomiast pisanie tego kodu już w taki sposób na początku będzie trudne.
+ Pierwszy raz, kiedy to zrobisz, będzie ciężkie i będzie ciężkie dlatego, że nie jesteś przestawiony na to, żeby takie coś robić, żeby w taki sposób klepać kod.
+ Pamiętaj, że wiedza, wprowadzenie czegoś nowego to jest niestety, ale oduczenie się swoich wcześniejszych zachowań i zastąpieniu je nowymi.
+ I to jest cały proces zawsze, nie? Znaczy uważam, że jak najbardziej powinniśmy bać o tę architekturę i faktycznie ten początek może być gdzieś tam ciężki,
+ ale tak jak zawsze to pokazuje, im ciężej jest na początku, tym później jest lepiej. Są świetne elementy wspierające tworzenie dobrej architektury.
+ I mam na myśli właśnie coś, co wydaje mi się, że jest mało popularne, a co ostatnio my np. przekonaliśmy się u nas w TSH, że jest ogromną wartością.
+ Zrobić sobie po prostu warsztaty, takie z jednej strony są to warsztaty dotyczące samego projektu, ale z drugiej strony też warsztatu trochę dotyczące rozwiązania, nie?
+ Czyli mamy na nim biznes, mamy na nich developerów.
+ Musimy wiedzieć, co tam się dzieje po prostu w tej aplikacji.
+ Tak, co się ma dokładnie stać i potem na tej podstawie decydować, jak to zaimplementować, nie?
+ Tak, ale to jest, wiesz, to jest temat Greenfieldu i jak go dobrze zaplanować.
+ A ja uważam, że też nie tylko Greenfieldu, bo takie same warsztaty trzeba zrobić w przypadku aplikacji już istniejących właśnie po to, żeby móc je wyprowadzić z jakiegoś zastoju.
+ Ok, dobra.
+ Bądź problemów, które mają. Pierwszy raz rozumieć, co jest potrzebą i dlatego np. w wielu takich projektach albo robimy event storming, albo jakąś inną formę warsztatów, które mają na celu wyciągnięcia tej informacji, a potem to przekształcamy właśnie w te wszystkie rzeczy, które wcześniej powiedzieliśmy.
+ No tak. ADRy, decyzje, diagramy C4 i dopiero wtedy wchodzimy i tworzymy architekturę aplikacji, to, co większość z nas rozumie jako formę kodu, nie?
+ Wcześniej nie ma sensu, bo po co, nie?
+ No tak, jeżeli nie wiemy, co robimy, nie wiemy, jaki mamy, to wtedy wychodzimy na YOLO development, tak naprawdę.
+ Dokładnie, wtedy chyba się tak naprawdę, ok, dobra, wszystko wyjdzie w trakcie, nie? No to bierzemy to, bierzemy to, bierzemy to, bierzemy to.
+ No i to jest ten prawdziwy koszt, nie? Tutaj. Tak. Czyli odpowiednie przygotowanie się do prac, które będą trwały przez najbliższe miesiące, czasami nawet i lata.
+ Czyli przewidzenie wszystkich zagrożeń i wymyślenie wszystkich rozmiarów. Powiedziałbym, że nie przewidzimy wszystkich zagrożeń, nie? To jest niewykonalne, nie?
+ Natomiast trzeba wiedzieć, co jest takim naszym podstawą, co chcemy mieć dobrze zamodelowane. Te rzeczy dookoła prawdopodobnie będą nam się zmieniać.
+ Natomiast musi być taki pewien core, co my właściwie chcemy osiągnąć i do tego tak naprawdę dobierać właśnie rozwiązania.
+ Bo może się okazać, że, wiesz, wszystkie te paterny, które tu powiedzieliśmy, że, nie wiem, eksagonalna architektura i tak dalej, że one ukażą się niewartościowe,
+ tylko lepszym rozwiązaniem jest typowy krud. Ale takiego kruda, nawet jeżeli będziemy setupować, może się okazać, że on też może być czysty, nie?
+ On też może być fajny, że dalej będziemy używać wszystkie takie wzorce taktyczne. I to nie jest tak, że trzeba, że jeżeli krud, to to jest złe, nie?
+ 80-90% naszej aplikacji to jest krud. No tak. A jednak potrafimy go robić dobrze.
+ Tak, tutaj jeszcze, wiesz, nasuwa mi się taka myśl, że w przypadku właśnie wyboru tej architektury,
+ mogą palić nawet takie decyzje, że hej, to jednak trzeba zaorać i napisać na nowo, bo to będzie tańsze, szybsze i bardziej efektywne.
+ Albo hej, tu trzeba dorobić jakieś mikroserwisy, mikrofronty i tak dalej, żebyśmy już nie brynęli w tym kodzie,
+ tylko połączyli to już z nową, z nową, z nową wersją aplikacji. Albo idziemy dalej, bo da się to uratować.
+ Może też tak być i tutaj znowu wchodzimy właśnie w takie, taką wiedzę trochę wzorcową, bo software development istnieje od wielu lat.
+ To nie jest 20 lat temu, co najmniej podejrzewam z 40, 50 nawet może się okazać, nie? Tak szczerze. I wierzcie mi, większość tych rzeczy,
+ które my robimy teraz, one już były. One już były i prawdopodobnie są, prawdopodobnie na 100% są opisane w różnych bardzo mądrych książkach.
+ Są wzorce architektoniczne na konkretne problemy. Na przykład na ten problem, który teraz opisałeś,
+ że mamy aplikację Aligacy, którą chcemy transformować w nową wersję, więc setupujemy jakiś nowy kod i stopniowo będziemy przenosić do niego jakieś tam elementy.
+ Okazuje się, że jest wzorzec. Nazywa się Strangler. I to jest wzorzec, który mówi właśnie, jak połączyć takie dwie aplikacje i potem móc stopniowo przechodzić do czegoś innego.
+ I to, ta wiedza, prawdopodobnie jest jedną z bardziej istotnych. Wydaje mi się, że dużo z tych wzorców jest w takiej książce Martina Folera "Patterns of Application Architecture".
+ I dużo takich rzeczy, tak naprawdę dużo tych wzorców, które są istotne, które są ważne, już zostały odkryte, już tak naprawdę są właśnie fajnie opisane.
+ Tak, to co właśnie chciałem tu powiedzieć, że ta praca u podstaw, tak to nazwijmy, czyli przed rozpoczęciem projektu, pozwoli nam właśnie znaleźć te wzorce,
+ pozwoli nam dobrać odpowiedni wzorzec i nim podążać gdzieś tam w dalszej pracy, w przeciwieństwie do naszego YOLO developmentu, gdzie może wpadniemy na jakiś fajny pomysł,
+ ale może niekoniecznie. I tak jest, bo dobór technologii, to, co tak naprawdę jeszcze się wiąże właśnie z takim YOLO developmentem bardzo często, to jest taki hype driven development.
+ Czyli dobór technologii do takich, które w danym momencie są najbardziej popularne, a nie takich, które powiedziałbym naprawdę rozwiążą nasz problem.
+ Użyjmy najnowszego frameworka, bo jest sexy. Użyjmy takiego sposobu komunikacji. Nie wiemy, jak to działa, ale chcemy spróbować, użyjmy.
+ I nagle w którymś momencie zostajemy aplikację, którą te kilka osób, które ją stworzyły, jest w stanie ją utrzymać, po czym ten team może powiedzieć, że oni już się znudzili tym projektem.
+ Dokładnie, teraz kolejny team przejmuje aplikację, której nikt nie mają obsługiwać, bla, bla, bla.
+ Tak, i wtedy mówią, że to jest League AC, pomimo, że ta aplikacja powstała pół roku wcześniej. Takie są realia. Tak to bardzo często niestety wygląda.
+ Więc gdybym miał określić, czym tak naprawdę jest ta czysta architektura, to to jest właśnie takie spojrzenie całościowe nie tylko na to, gdzie obecnie jesteśmy z aplikacją, ale również gdzie za jakiś czas będziemy.
+ Albo dokąd chcemy dojść. Albo dokąd chcemy dojść i czy to nie będzie powodować potem problemów.
+ I są pewne rzeczy, które właśnie te decyzje, o których mówiliśmy na początku, to są na przykład decyzje, że nie myślimy o tym, żeby kod był sto procentowo odseparowany od frameworka,
+ bo jeżeli będzie taka potrzeba, to wszyscy się zgadzamy, że przepiszemy całą aplikację na przykład.
+ Natomiast są decyzje, które będą wymagać tylko teamu deweloperskiego, a są decyzje, które jednak będą musiały być też wciągnięte w taki,
+ albo które będą musiały zostać wciągnięte osoby biznesowe, bo nie zawsze tak naprawdę decyzją zespołu jest to, czy aplikacja może być przepisana.
+ No tak, te pieniądze skądś się muszą znaleźć. No, dokładnie. No dobra, to takie statyczne pytanie, Andrzej.
+ Jak tak naprawdę twoim zdaniem powinien wyglądać taki dobry development i czy się go trzymasz?
+ Dobra, czyli dla mnie najważniejsze. Ta praca powinna być, już nie praca, ale spojrzenie na całość aplikacji powinna być zaplanowana.
+ To na pewno i to zarówno jeśli chodzi o kod i zarówno o wszystkie rozwiązania, które będą działy się dookoła tej aplikacji.
+ Jeżeli to zrobimy, nieważne czy to będzie, wiesz, na dzień dzisiejszy super rozwiązanie, czy może trochę gorsze,
+ ale przynajmniej będziemy mieć wytyczoną jakąś ścieżkę i będziemy wiedzieć dokąd idziemy.
+ Wiadomo, że każdy może popełnić błędy nawet na planowaniu architektury, ale nic nie stoi na przeszkodzie, żeby sobie te planowanie powtórzyć,
+ żeby modyfikować tę architekturę w trakcie życia całej aplikacji.
+ Właśnie ja też jestem wielkim fanem tego, żeby w pierwszej kolejności rozplanować sobie, co tak naprawdę chcemy zrobić,
+ jak to zrobimy, mieć pewien zestaw diagramów, pewien zestaw decyzji, bibliotek, frameworków, które wykorzystamy,
+ tak żeby to było świadome, a potem tak naprawdę pozwalać tej architekturze też ewoluować.
+ Oczywiście ta ewolucja to również jest swego rodzaju spotkanie, rozmowa, decyzje i tak dalej i tak dalej.
+ I ona musi być odwzorowana potem znowu na wszystkich tych dokumentach wynikowych, które tworzymy.
+ Właśnie po to, żeby potem jak wchodzi kolejny zespół, nowe osoby, to żeby one też rozumiały, skąd my tak naprawdę zaczęliśmy,
+ co było tak naprawdę tym początkiem.
+ Teraz nawet jeżeli ktoś mi powie, że robienie w takiej architekturze zajmie nam o wiele więcej,
+ no tak, może się okazać, że decyzja jaką architekturę wybierzemy również powinna być,
+ mam na myśli czy to będzie architektura heksagonalna, czy to będzie architektura warstwowa, czy zwyczajny krót,
+ że ta decyzja również powinna być częścią decyzji architekturalnych.
+ Natomiast i na przykład jeżeli naszym głównym celem jest dowieźć szybko, to możliwe, że nie powinniśmy się bawić w takie i takie rzeczy,
+ natomiast założyć sobie, że potem obowiązkowo musimy przejść na wyższy poziom,
+ bo na przykład nas to będzie odpowiednio mocno organiczne.
+ Możemy zaplanować od razu refaktor rozwiązań, który robimy teraz.
+ Na przykład, to też jest rozwiązanie. Często nielubiane, ale to też jest rozwiązanie i to też jest część architektury w tym momencie.
+ Tylko to każda część tak naprawdę tego zespołu, jak zarówno z biznesem, każdy musi być świadomy tych decyzji.
+ Tak. Natomiast dla mnie największym ryzykiem to jest właśnie taki development, kiedy zacznijmy coś,
+ bo musimy już zacząć coś robić, a jeszcze nawet nie wiemy co.
+ I zaczynamy po prostu, każdy z zespołu w pełni indywidualnie działa, wybiera rozwiązania pod siebie,
+ a okazuje się, że nikt nie ma takiej kontroli całościowej nad tym, co tak naprawdę się dzieje.
+ I to bardzo często powoduje, że dochodzimy właśnie do takich systemów, których potem nikt nie chce rozwijać.
+ Albo ich rozwój będzie bardzo, bardzo kosztowny.
+ I to dla odmiany w wielu przypadkach jest brane jako, że to jest architektura, że to wina architektury.
+ Tak. No dobra Adam, to co? Mamy werdykt?
+ No myślę, że mamy. Ja zawsze będę za czystą architekturą, natomiast przez czystą architekturę nie będę rozumiał,
+ że to musi być heksagonal, że to musi być onion. To musi być architektura, nad którą panujemy.
+ To ja się zgadzam, jestem za architekturą. Byle jaka może być, ale ważne, żeby była i żebyśmy nad nią...
+ Byle jaka, ale nasza.
+ Ale nasza i żebyśmy wszyscy wiedzieli, co tam się dzieje i o co w tym wszystkim chodzi.
+ Czyli hejtujemy dzisiaj YOLO development.
+ Dokładnie. Jeżeli następnym razem traficie do projektu, gdzie nikt wam nie potrafi odpowiedzieć,
+ dlaczego takie decyzje były podjęte, to niech wam się zapali czerwona lampka i poproście,
+ żeby jednak znaleźć kogoś, kto wie, dlaczego w tym projekcie były podjęte takie, a nie inne decyzje.
+ Super. To mamy to.
+ Dzięki wielkie za dzisiaj. Standardowo zapraszamy wszystkich na naszego Discorda.
+ TSH.io przez programowanko.
+ Tak, dokładnie. Podobnie jak Adrian, zachęcamy was do wysyłania pomysłów na kolejne odcinki.
+ Podcast, małpa, TSH.io. No i oczywiście zostawiajcie komentarze, tam łapki w góre, gwiazdki.
+ Przeskrypcje i tak dalej. Co tam się wszystko da, to klikajcie.
+ Jak najbardziej wszystko to jest dla nas również bardzo fajnym źródłem motywacji.
+ Jeżeli ktoś chciałby się z nami skomunikować, to również odpisujemy na LinkedInie.
+ No, czekamy na wasz feedback i do usłyszenia tak naprawdę w następnym odcinku.
+ Dokładnie. Do usłyszenia. Hej.
+ Cześć.
+ [MUZYKA]

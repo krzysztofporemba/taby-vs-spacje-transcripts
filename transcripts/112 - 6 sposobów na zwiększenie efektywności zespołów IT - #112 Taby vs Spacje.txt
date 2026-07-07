@@ -1,0 +1,703 @@
+ Witam wszystkich w kolejnym odcinku Tabi Werso w Spacie.
+ Adam Polak, Andrzej Wysoczański na co dzień w Software House, a po godzinach
+ w tym podcastie całą wiedzę, którą zdobywamy podczas pracy w różnych projektach
+ przelewamy właśnie na Was. Andrzej, efektywność.
+ To jest temat, który bardzo nam przyświeca, w tym roku to już szczególnie.
+ Myślę, że już aż za dużo, natomiast okazuje się, że to nie tylko my mamy takiego bzika
+ na punkcie efektywności i produktywności ostatnimi czasy, bo nawet ludzie robią z tego
+ raporty. No widzisz, bo to cały świat idzie w kierunku tej efektywności.
+ Ja mam ciągle swoją teorię, że w momencie
+ zakręcenia kurku finansowego w Stanach, to nagle wszyscy zaczęli
+ patrzeć, OK, mamy trochę mniej kasy, ale dalej trzeba dowozić.
+ Dalej trzeba dowozić, dokładnie tak samo.
+ Więc panowie, jak teraz to zrobimy?
+ Trzeba coś poszukać. Tak jest. I okazuje się, że są bardzo fajne
+ raporty, które co jakiś czas różne firmy
+ produkują. Podobnie jak my produkowaliśmy
+ State of Frontend, ktoś inny tak na prawdę specjalizuje się właśnie w raportach
+ związanych z produktywnością, efektywnością.
+ I niedawno w nasze ręce trafił raport takiej firmy Linear B.
+ Oni generalnie robią w soft do
+ mierzenia produktywności, takie Space, Dora, coś o czym mówiliśmy tutaj już
+ wielokrotnie, ale właśnie jakiś czas temu zebrali wszystkie takie
+ doświadczenia po to, żeby w jednym miejscu tak naprawdę
+ wrzucić wszystkie takie praktyki, które mogą usprawnić produktywność.
+ Odniesie to też do takich tzw.
+ efektywne skillers, czyli wszystkich rzeczy, które tą efektywność ubijają.
+ No właśnie.
+ No i co? Ten raport ma bardzo, bardzo dużo informacji, ale my sobie to podzieliliśmy
+ na kilka sekcji, o których byśmy tutaj dzisiaj chcieli poruszyć.
+ Myślę, że to nad czym my tak naprawdę się dzisiaj skupimy to są właśnie
+ takie sześć głównych praktyk albo głównych obszarów, które mogą,
+ nazwijmy to takie low hanging fruits tak naprawdę, które mogą pomóc,
+ poprawić produktywność zespołu bez jakichś tam ogromnych ingerencji.
+ Coś się dopiero okaże.
+ To się w sumie okaże.
+ Jak ostatnio czytałem ten raport, to stwierdziłem, że w sumie to nie byłaby
+ jakaś duża ingerencja dla nas, ale nie wszyscy pracują tak jak my.
+ Ale nie wszyscy pracują tak jak my, dokładnie.
+ No więc to w ogóle jest tutaj, tu są w ogóle ciekawe rzeczy.
+ Oczywiście cały ten raport też będzie podlinkowany, więc będziecie mogli sobie na
+ końcu po prostu czytać to, o czym mówimy, ale pierwszym miejscem, pierwszym takim
+ punktem nad którym się skupiali, to jest sposób pracy.
+ I chodzi tu o słynną wojnę między pracą
+ w remote, w biurze bądź hybrydą.
+ Tam są bardzo ciekawe wnioski z tego.
+ Nawet ja byłem trochę zaskoczony.
+ No ja też byłem trochę zaskoczony, bo powiem szczerze, że tak jak się wszędzie
+ słyszy, że ta efektywność na miejscu, że tak powiem jest
+ ekstra albo jest drugi obóz, który mówi, że ta praca zdalna jest ekstra.
+ To jednak prawda, leży gdzieś po środku.
+ No właśnie to było najciekawsze, bo generalnie sposób w jaki to mierzą
+ to jest między innymi
+ jak często zespoły pracujące w dany sposób, czy to in office, czy hybryda, czy
+ remote dostarczają na czas.
+ I teraz, co ciekawe, okazuje się, że najczęściej opóźnione
+ są zespoły, które pracują na miejscu.
+ Dokładnie, bo siedzą, chodzą na kawkę,
+ gadają w kuchni i nic nie robią.
+ Ale wiesz, to jest ciekawe, bo tak naprawdę
+ większość, takim największym obrońcom albo takim argumentem za tym, żeby
+ zadawać w biurze, jest właśnie to, że komunikacja jest bardziej płynna, bo nie
+ trzeba czekać na inne osoby, zanim ci odpowiedzą, tylko po prostu podchodzisz
+ do kogoś, mówisz, zdała, zrób mi to, to, to i się dzieje.
+ Ja mam to trochę teorię taką, że to by było ok, jeszcze parę lat temu,
+ gdzie faktycznie nie byliśmy nauczeni tej pracy w 100% zdalnej,
+ a jednak przez te ostatnie lata, gdzie
+ zostaliśmy czasami zmuszani nawet do tej pracy zdalnej,
+ nie chcę tutaj już przypominać wielkich
+ widzę, że Andrzej, noszenia maseczek i tak dalej.
+ Andrzej tutaj ma jakąś, jakąś jakieś fobię.
+ Nie, nie, nie, no bardziej chodzi mi o to, że po prostu nauczyliśmy się efektywniej
+ pracować zdalnie i właśnie komunikować ze sobą, nie?
+ Gdzie kiedyś to nie było, wiesz, spotkania
+ właśnie były na miejscu, wszyscy szliśmy do jednej salki, dzwonialiśmy klienta albo
+ coś takiego, no ale tam sobie rozmawialiśmy.
+ Teraz zrobienie jakiegoś hadla czy szybkiego zooma, meeta czy coś, to jest po prostu
+ naturalne, siadamy klik, klik, klik i siedzimy wszyscy na spotkaniu, nie?
+ O ile wszyscy w tym momencie mają czas i powiem ci, że jest jedna rzecz, która dalej
+ do mnie bardziej przemawia w spotkaniach in office.
+ To jest fakt, że i to też wychodzi z tego
+ z tego raportu, że szybkość podejmowania decyzji, jeżeli już wszyscy są w jednym
+ miejscu, in office jest szybsza, niż robienie tego remote, bo w remote
+ zanim ktoś ci odpisze, że jest gotowy, zanim zbierzesz tą drużynę, to czasami
+ oczywiście w biurze też to zajmuje trochę, ale już potem tak naprawdę cała ta
+ konwersacja, szybkość patrzenia sobie, czytania takich, nazwijmy to mikrosygnałów,
+ jest o wiele szybsza, więc podejmowanie decyzji takich kluczowych in the office
+ jest szybsze, natomiast podejmowanie decyzji nie oznacza, że potem dostarczycie...
+ Że szybciej dochodzimy, dokładnie, dokładnie.
+ No więc może tutaj faktycznie
+ te wszystkie przeszkadzajki, które masz
+ w biurze, wpływają na twoją efektywność.
+ Wiesz, to wydaje mi się, że już jest udowodnione akurat, że
+ pomimo tego, że byliśmy w biurze, to najczęściej tracimy dużo czasu
+ właśnie na to, że, nie wiem, kolega wrzuci jakiegoś mema.
+ Tak, przecież przyjdzie kawał, ci zacznie opowiadać, albo wiesz, siedmi osobom dookoła,
+ które siedzą, wiesz, siedem osób już traci na tej efektywności.
+ Więc wiesz, ten aspekt socjalny, powiedziałbym, że in the office jest
+ prawdopodobnie lepszy niż remote, prawdopodobnie na sto procent lepszy.
+ Z drugiej strony
+ wpływ jednej osoby, jednej rozmowy na wszystkich dookoła, w szczególności jeżeli to.
+ Im bardziej to jest open office, tym więcej osób tak naprawdę jest,
+ ma to wpływ na większą ilość osób, to widać to po prostu bardzo szybko.
+ Natomiast to, co było najciekawsze w tym punkcie, albo jest najciekawsze w tym
+ punkcie, w tym raporcie, to jest fakt, że różnica między hybrydą a
+ remote'em jest minimalna.
+ Generalnie najbardziej wydajnym, jeżeli
+ chodzi o dowożenie jest oczywiście remote.
+ Hybryda.
+ Nie, nie, nie, właśnie w raporcie wynika, że najbardziej takim efektywnym jest remote,
+ ale ta różnica jest tak mała, że w wielu innych przypadkach hybryda jest
+ o wiele bardziej efektywna. OK, OK.
+ I to jest akurat ciekawy punkt, że
+ fakt, że nie wiem, jesteś dwa dni w biurze,
+ wcale nie wpływa negatywnie, aż tak znacząco negatywnie, jak wszyscy by zakładali,
+ że będzie wpadać, tylko, że tak naprawdę ten rachunek plusów i
+ minusów powoduje, że hybryda akurat może być dość ciekawym rozwiązaniem.
+ No i też ten raport pokazuje, że większość firm jednak na tą hybrydę się decyduje.
+ Nie?
+ Pomimo, że my dalej jesteśmy remote i dalej będziemy twardo remote.
+ Tak, tak, jednak ta hybryda gdzieś tam działa.
+ No i mniej firm jest właśnie takich, które każą jednak ludziom przychodzić do biura.
+ Tak, i to jest w ogóle ciekawy, wiesz, myjk, bo patrząc na Big Tech,
+ całe,
+ wszystkie Netflixy i tak dalej coraz bardziej jednak idą w kierunku "hej, wracamy do biura",
+ co tak naprawdę wcale może nie oznaczać, że ta efektywność będzie wyższa.
+ Na mnie osobiście akurat ten setup, że nie wiem, raz na jakiś czas
+ zespół spotyka się w biurze, dogaduje rzeczy, a potem idzie, spada i chodzi.
+ To akurat jest prawdopodobnie najlepszy możliwy setup.
+ Ale wiesz, no Big Techy też mają trochę
+ inne możliwości, jeśli chodzi o kontrolowanie ludzi w pracy.
+ Już widziałem te filmiki wykorzystujące AI, które zliczają, jak często ktoś wstaje
+ w biurkę, idzie po kawę czy coś takiego, podejrzewam, że też potem mają raporty, że "hej,
+ ty to za dużo tam wstajesz".
+ Wiesz, tu można sobie podpiąć w całym biurze kamerki i będziemy śledzić każdego.
+ Tu nawet nie trzeba robić do tego AI-a.
+ Jak Amazon pokazał w swoich sklepach, wystarczy mieć odpowiednio dużo
+ pracowników, którzy będą obserwować wszystkich.
+ Wszystko da się zrobić.
+ Czasami to może być nawet tańsze niż utrzymywanie tego AI-a.
+ Dokładnie, a nazywasz to potem AI-em i sława jest i tak dalej.
+ Wszystko spokojnie da się zrobić, ale właśnie kolejny punkt
+ w tym raporcie jest dokładnie o tym, czyli jak tak naprawdę zarządzasz swoim czasem.
+ I to jest bardzo interesujące, bo okazuje się, że w większości przypadków
+ to my tak naprawdę
+ w zależności od tego, jak wygląda nasz kalendarz,
+ co wydaje się dość oczywistą sprawą, że im więcej masz takiego produktywnego
+ czasu, jakiegoś focus time'u,
+ im mniej masz takiego wybijania cię z rytmu na chociażby mikrospotkania,
+ tym lepiej.
+ Nie masz tego kontekst switchingu też takiego.
+ To jest duża wartość.
+ I tak naprawdę też zaczęliśmy mierzyć u nas w firmie, w projektach, ile czasu
+ spędzamy na projektach, a nie na kodzeniu.
+ I faktycznie czasem, czasem klient, czy to
+ jakiś product owner, czy project manager są w stanie się gdzieś tam zagalopować i tych
+ spotkań jest dużo więcej niż powinno być.
+ Jest taka
+ dość słynna teoria, że
+ najlepszym rozwiązaniem każdego problemu jest zorganizowanie spotkania.
+ Bardzo efektywne.
+ Nie, natomiast żarty na bok.
+ Kiedyś czytałem ciekawy artykuł o tym, jak wyglądają spotkania z szefem Amazona.
+ I generalnie spotkanie nie może mieć
+ miejsca, jeżeli przed tym spotkaniem nie zostało dostarczony taki one pager brief,
+ co na tym spotkaniu będzie omawiane po to, żeby wszyscy wcześniej już go
+ przeczytali albo w trakcie tego spotkania jest tak nie wiem 5 minut na przeczytanie i
+ potem jest cała dyskusja i jedziemy.
+ Też jest limit osób na spotkaniu, że chyba
+ maksymalnie 8 osób i to jest maks jaki może być powyżej.
+ Tak naprawdę to spotkanie jest nie efektywne. Ja bym powiedział, że nawet 8 osób to jest dużo.
+ Najbardziej efektywne spotkania to są cztery coś w tym stylu.
+ Szybka dyskusja i decyzja.
+ Też limity, ile te spotkania mogą
+ trwać i ciekawy myk, który widziałem w ogóle Google to też wprowadziło
+ w kalendarzu Google'a, że widzisz jaki jest koszt tego spotkania.
+ To jest ciekawy myk, że patrzysz po prostu na spotkanie,
+ przeliczać to wszystko na nie wiem jakieś stawki i nagle wiesz, że spotkanie tam nie
+ wiem 15 osób, które trwa godzinę to jest 100 tysięcy.
+ Mamy na przykład projekty gdzie mamy po 50 osób i musimy przegadać jakiś temat,
+ który tyczy się wszystkich ludzi w projekcie.
+ Do tego przyjdzie jeszcze paru inżynierii menadżerów, przyjdzie ktoś jakiś szef, tu ktoś.
+ Jak policzysz te stawki, bo trzeba przez godzinę coś przegadać, bo jeszcze są
+ pytania stary to jest po prostu masakra.
+ Jeszcze trzeba doliczyć tutaj wolnych słuchaczy, którzy wpadną tylko po to żeby
+ posłuchać.
+ Nie ale tak wiesz haha hi hi ale naprawdę takie rzeczy potrafią mieć miejsce i
+ okazuje się, że właśnie najbardziej produktywne zespoły potrafią sobie
+ świetnie ten kalendarz poukładać łącznie z tym, że rezygnują z niektórych spotkań,
+ które widzą, że nie będą im potrzebne.
+ To znaczy na przykład notatka później do przeczytania.
+ Tak dokładnie, że to nie jest wcale tak, bo oczywiście jest coś takiego jak
+ Fear of missing out, słynne już FOMO, że jednak musisz być wszędzie i musisz
+ wiedzieć wszystko, nie sprawdza się, to się nie sprawdza.
+ Generalnie w którymś momencie okazuje się, że przez to, że musisz być wszędzie to
+ nie masz czasu na nic, a przeskakiwanie pomiędzy spotkaniami, jeżeli musisz być
+ nie wiem na każdym spotkaniu, gdzie jest jakiś temat dyskutowany, na każdym
+ spotkaniu, gdzie jest jakakolwiek decyzja, to wychodzi na to, że twój kalendarz będzie
+ tak poszatkowany, że momentu, żeby się przepiąć na tą główną pracę
+ praktycznie nie masz.
+ No kiedyś wpadłem w taki wir właśnie spotkań i to jest spotkaniowa wtedy.
+ Po prostu ze spotkania na spotkania, ze spotkania.
+ Nawet nie masz czasu później przeanalizować tych rzeczy, które na tym spotkaniu się
+ wydarzyły i to jest takie, to jest bardzo, bardzo zgubne.
+ Dlatego widzę, że właśnie doświadczenie inżynierów i menadżerów korzystają z kilku
+ innych praktyk, które dają zespołom
+ po to, żeby efektywnie pracowały.
+ Pierwsze, to jest dzień bez spotkań.
+ Tak, to jest must have.
+ Jest jeden dzień, gdzie nikt nie może dać spotkania, co więcej inżynier i menadżerowie
+ mają taką,
+ nazwijmy to, może nie kontrolę nad zespołem, ale
+ taki wpływ, że nikomu z zewnątrz nawet nie pozwalają dać komukolwiek z zespołu
+ wrzucić jakiegoś tam spotkania, nawet na pięć, dziesięć minut.
+ To powinni ci deweloperzy wtedy w kalendarzu
+ focus na cały dzień i koniec i wszystkie inne spotkania odrzucone.
+ I to się bardzo dobrze sprawdza.
+ Druga rzecz, którą zauważyłem w kilku naszych projektach, generalnie u kilku
+ klientów, to, że wbrew temu, co się mówi, nie mają daily codziennie.
+ Tak, to jest dość kontrowersyjne oczywiście, ale mamy klienta, gdzie
+ też znam kilka firm, gdzie daily np.
+ odbywa się co drugi dzień, czyli poniedziałek, siroda, piątek np.
+ pozostałe dni, wtorek i siroda to są te dni, gdzie ustawia się właśnie dzień bez
+ spotkań albo coś w tym stylu i to co jeszcze robią, to tak ustawiają spotkania, że np.
+ poniedziałki są do połowy wypełnione spotkaniami, że tam np.
+ jest upakowane wszystkie refinementy, planingi, retra,
+ sprint review, tego typu rzeczy, żeby się rozkręcić po weekendzie.
+ Tak, dokładnie, żeby się rozkręcić po weekendzie, ale też żeby po prostu wiesz,
+ mieć potem luz i nie musieć po prostu chodzić na tonę spotkań, które będą w
+ środku dnia, bo niestety zazwyczaj te spotkania refinementy, to wrzucamy sobie na 12, 13.
+ I to jest ważna rzecz, o której mówisz, że trzeba zapamiętać, że jak mamy spotkanie o 12,
+ to w większości przypadków pół godziny przed tym spotkaniem już nic nie robimy, bo
+ aaa, to już nie będę się za to zabierał, bo zaraz jest spotkanie i tak nie zdążę.
+ I potem, po tym spotkaniu, zanim wrócimy z fokusem na te nasze kodzenie,
+ to może być też taka sytuacja, że faktycznie mamy spotkanie o 12, kończy się 13, 14,
+ ktoś pracuje do 16, to zanim się rozkręci, to już będzie 15 i potem ta godzinka, to już
+ "dobra, to zrobię jakieś tam pierdółki, bo nie będę się rozgrzobywał", nie?
+ Więc to jest mega zgubne, się wydaje jedno spotkanie, ale on rozwala wszystko, co
+ jest też dookoła tego spotkania.
+ Jest tak, dlatego ja ostatnio jestem wielkim fanem, żeby spotkania takie projektowe albo
+ ustawiać w jeden dzień, w takim, w jednym ciągu, albo rozbić, nie wiem, na dwa dni, na
+ ten sam dzień, ale co drugi tydzień, albo po prostu robić te spotkania, nie wiem,
+ kończy się daily, chwila przerwy, robimy spotkanie, kończymy te spotkanie.
+ No żeby się skupić na robocie.
+ I skupiamy się na pracy, nie?
+ I wiesz, okazuje się, że właśnie te firmy, które sobie to mierzą,
+ efektywnie, jak działa ich kalendarz, że obserwują tak naprawdę,
+ jak wyglądają kalendarze zespołów, bo to zazwyczaj jest praca albo PM-a, albo
+ inżyniering-managera tak naprawdę, żeby na coś takiego patrzeć, albo PO w niektórych
+ firmach też zauważyłem, to mają o wiele wyższą produktywność.
+ Wiesz, mówimy o zwyżce rzędu 20-25%.
+ To jest bardzo dużo.
+ I to jest bardzo, to jest ogromna ilość.
+ To jest tak jakbyś tak naprawdę zyskał w tygodniu jeden dodatkowy dzień.
+ Tak, tak.
+ I my też to zauważyliśmy u nas, że są projekty, gdzie gdyby tak realnie spojrzeć,
+ to w ciągu dwóch tygodni
+ na jakieś takie spotkania i tak dalej, tracimy maksymalnie jeden dzień.
+ A są, jak sobie to kiedyś, w ogóle to jest ciekawe zadanie.
+ Zróbcie, otwórzcie sobie kiedyś swój kalendarz, sumujcie wszystkie spotkania,
+ które macie, na których musicie być i odnieście to do dwutygodniowego sprintu,
+ czyli do 80 godzin i policzcie sobie, ile wam zostanie.
+ Mieliśmy, mieliśmy projekty, gdzie zostało 52 godziny, a mieliśmy projekty, gdzie
+ zostawało 70 parę.
+ No i potem, miejcie to z tyłu głowy, jak
+ będziecie robić estimacje, nie? Tak, tak.
+ I potem okazuje się właśnie, że
+ wpływ ilości tych spotkań, tak naprawdę, że ta ilość spotkań bezpośrednio wpływa
+ na to, jak robicie estimacje. Rozumiem, że używamy wszyscy story pointów,
+ ale suma summarum tam, ilość dostępnego czasu, wasze velocity też ulegnie
+ znacząco zmianie momentalnie.
+ No z takich protipów ja bym tu jeszcze dodał właśnie
+ ustawianie spotkań nie na godzinę, w sensie, bo mamy taki, tak przyjęliśmy takie
+ założenie zawsze, że jak jest spotkanie to godzina i to jest ten taki wyznacznik
+ czasowy, nie? Czasami jest pół godziny, ale nawet zmienienie tego z godziny na 45 minut
+ to jest raz, że mamy narzucony właśnie ogranicznik ten czasowy, więc się nie
+ powinniśmy rozwlekać tak mocno na tym spotkaniu.
+ Dwa, że faktycznie jak tych spotkań mamy, nie wiem, nawet 10 tak w ciągu gdzieś tam
+ miesiąca czy sprintu, no to już mamy te dwie godziny zaoszczędzone tak naprawdę.
+ To się wydaje 15 minut, ale mówię, ale to potem owocuje.
+ Wiesz, generalnie ten feature nawet jest fajnie dostępny, jeżeli używacie kalendarza
+ Google'a, jest taki magiczny ptaszek, którego klikacie i momentalnie ścina wam
+ końcówki ze spotkań, chyba 30 minutowe stają się 25, godzinne chyba 50 minutowe.
+ Jakoś tak to działa.
+ Ważne, żeby to właśnie ścinać i
+ a to dużo daje jak mamy ten ogranicznik czasowy, bo mamy większy fokus wtedy, nie?
+ Wiemy, że mamy mniej czasu i musimy to wszystko ogarnąć.
+ No i tam jest jeszcze taka zasada, że faktycznie
+ ludzki mózg jest w stanie być skupiony tam nie wiem, właśnie 45 minut do 50 to jest
+ faks, a potem już ta wydajność już spada spada dość znacząco.
+ Chyba, że jest ponad osiem osób na spotkaniu, to tak myślę, po 10 minutach jesteś out.
+ Dlatego pamiętajcie, mniej osób na spotkaniach, krótszy czas będzie efektywnie.
+ A jak chcecie sobie pogadać, to sobie
+ zróbcie jeszcze dodatkowe spotkanie kawka i tam sobie pogadajcie o pierdoła.
+ Tak, tylko najlepiej na koniec dnia albo na początku, a nie w środku.
+ Ale nawet jeżeli to sobie poukładacie, to kolejna rzecz, która jest bardzo istotna,
+ którą również wskazują, to jest jakość wymagań, jakość opisu wymagań.
+ Im bardziej tak naprawdę
+ te rzeczy są jasne, czyli im częściej poświęcimy na przykład trochę czasu na to, żeby
+ wszystkie rzeczy dobrze rozpisać, co jest oczekiwane, co jest wymagane, tak żeby nie
+ było po prostu tutaj jakiegoś halsu, tym efektywniej pójdzie
+ sam development.
+ Ja mam taką teorię i ona jest bardzo znowu kontrowersyjna.
+ Dzisiaj będę miał dużo kontrowersyjnych stwierdzeń tutaj, że pomimo, że
+ w większości przypadków pracujemy agile obecnie, nie wiem czy to Scrum, czy Kanban,
+ czy jakieś inne metodyki, to jednak była pewna wartość waterfalla.
+ No zaskoczny Adam, zaskoczny.
+ Bo waterfall miał taką ładną księgę,
+ która o ile się nic nie zmieniło, rozumiem, że się mogą rzeczy zmieniać w trakcie, ale
+ generalnie sprint w pewnym stopniu to też jest taki waterfall na mniejszym stopniu,
+ że generalnie rzeczy nie powinny się zmieniać, czasami coś się zmieni.
+ Ale zakładając, że mamy właśnie opisane bardzo dobre te rzeczy,
+ bardzo dobrze te rzeczy, czyli na przykład zrobiliśmy refinement albo nie wiem, mamy
+ jakiś osobny zespół, który odpowiada za to, żeby te wymagania
+ naprawdę dopracować, wiesz taki product team.
+ W wielu firmach to jest takie praktycznie, to można nazwać tym product trio,
+ czyli to jest ten product manager, jakiś engineering tech lead,
+ jakiś product designer, może ktoś do pomocy z analityki biznesowej.
+ I suma suma, oni tak naprawdę przygotowują wymagania, dobrze opisują co ma być
+ zrobione, a potem na refinement tak naprawdę idziemy już z taką, nazwijmy to
+ trochę księgą, że hej, robimy coś takiego, zamierzamy to zrobić tak, tak, tak, tak, tak i tak,
+ czy to wyjdzie.
+ I potem tak naprawdę wchodzimy w
+ implementację pyk, pyk, pyk zrobione. Oczywiście to jest utopia, teoria, natomiast im
+ bliżej tej utopii okazuje się, tym bardziej, tym efektywniej tak naprawdę działamy, bo
+ zamiast robić to, co wydaje mi się jest największym takim zabójcą efektywności w
+ kontekście wymagań, to jest właśnie, że
+ one powodują, ich brak powoduje, że robimy tonę mniejszych spotkań, bo nagle
+ okazuje się, że biznes musi z nami pogadać o to, żeby nam coś wytłumaczyć, architekt
+ musi z nami pogadać, ja muszę pogadać z innym kolegom, żeby coś przegadać i
+ nagle wasz dzień, który mógł wyglądać tak super fajnie, że skupiam się właśnie na
+ kodzeniu, skupiam się trochę bardziej na pracy, nie?
+ To okazuje się, że tu musisz z kimś pogadać, tu musisz z kimś pogadać, tu
+ musisz z kimś pogadać, tu też musisz z kimś pogadać. To nie jest kontrowersyjne, Adam.
+ To jest rzeczywistość.
+ To jest doświadczenie.
+ To tak wygląda, ale to się zgadzam z tobą w stu procentach.
+ Im jaśniej mamy i dokładniej sprecyzowane
+ to, co mamy zrobić, to tym mniej mamy rzeczy do koła, które musimy
+ właśnie doprecyzować. Wydaje mi się, że są takie fajne
+ praktyki, o które warto się po prostu zastanowić, czy je macie.
+ Jeżeli za każdym razem jak bierzesz
+ zadanie do wykonania, to ostatecznie musisz jeszcze tonę pytań zadać,
+ złapać tonę osób, to znaczy, że ten proces nie działa.
+ I teraz, jeżeli macie taką sytuację w
+ projekcie, to prawdopodobnie to jest moment, żeby porozmawiać o tym, jak zadania są
+ opisywane, jak wygląda refinement, jak wygląda w ogóle proces zbierania
+ pomagań i spróbować nad tym coś popracować, bo jeżeli to usprawnicie,
+ to to jest znowu nawet tam
+ 15, 20, może nawet 30 procent
+ wpływu na to, jak będzie wyglądać wasze velocity.
+ Ja się zgadzam jak najbardziej właśnie
+ to widzę, że często kulało u nas kiedyś.
+ Ten proces w miarę mamy gdzieś tam też
+ komandaryzowany, ale to mega pomaga, bo czasami
+ deweloperzy mają tak, ok, no tak jest w tym projekcie, że tak wygląda ten
+ refinement, tak jest to, tam sobie dopytam, tu sobie dopytam itd.
+ I przyjmują po prostu to tak jak to dostali,
+ a jednak i skupiamy się na tym kodzie i na kodzeniu i żeby to było zrobione, ale
+ faktycznie ten krok wstecz, czasami uporządkowanie tego wszystkiego
+ to daje nam bardzo, bardzo duży boost i zwiększa nam też to
+ zadowolenie po prostu deweloperów z samej pracy.
+ Ty wiesz, zadowolenie zadowoleniem to
+ oczywiście przez to, że nie muszę się dobijać
+ o wszystko, to momentalnie tak naprawdę podbija.
+ Efektywność, bo po prostu nie musisz
+ latać, stracić czasu na, nie wiem, jakieś oczekiwanie, żeby ktoś coś ci dostarczył.
+ A jeszcze jak masz dewelopera introwertyka,
+ który nie lubi rozmawiać z ludźmi, to dla niego to jest bajka, już w ogóle nie musisz
+ nikogo pytać, tylko ma napisane co ma zrobić.
+ Dokładnie, natomiast żeby tutaj nie wpaść
+ weź się w taki czar, że wszędzie tak trzeba robić, no ja bym tutaj zaznaczył pewien taki
+ troszkę edge case, są projekty, gdzie po prostu tak nie będzie.
+ Przykładowo, jeżeli jesteśmy early stage
+ startupem, który będzie miał dużo piwotów, sorry, ale musicie być gotowi na to, że
+ robicie coś i nagle w trakcie się zmienia, bo jednak to będzie trochę inaczej
+ wyglądać, w takich przypadkach czasami warto sobie usiąść, zaproponować ok, to
+ zróbmy może warsztat o tym, jak to teraz powinno wyglądać,
+ że zanim pójdziemy dalej, zamiast znowu zacznę klepać kod i usuwać i znowu
+ zmieniać i usuwać, czasami taka faza, to trochę stormingu jest
+ fajna i jest przydatna, natomiast w większości przypadków my w takiej
+ sytuacji proponujemy ok, to zróbmy warsztat, taki bardziej product, discovery, sprint,
+ żeby wyczaić po prostu, co my tak naprawdę teraz chcemy zbudować, co będzie taką
+ największą wartością, określmy, co robimy i lecimy.
+ Tak, zgadzam się jak najbardziej.
+ A to, jak już to będziemy mieli dobrze
+ rozplanowane, czyli będziemy mieli czas na kodzenie, będziemy mieli
+ dobrze opisane wymagania, to jeżeli nasz proces dostarczania nie jest dobrze
+ zrobiony, to i tak nam niewiele da.
+ Oj, oj, oj.
+ No wiesz,
+ jakiś ten kod musi trafić na produkcję.
+ No tak, to nie tylko spotkaniami kod trafia na produkcję, powiedzmy sobie szczerze,
+ jest w tej efektywności to nie tylko zarządzanie czasem, nie tylko
+ odpowiednie liczba spotkań i konstruktywne spotkania,
+ ale jednak właśnie ta część technologiczna czy techniczna idzie w parze razem z tym.
+ Zazwyczaj
+ większość zespołów zatrzymuje się na czymś takim, że mamy CI/CD, to znaczy, że już
+ osiągnęliśmy perfekcyjność i wszystko jest idealnie, bo w teorii możemy robić to, co
+ jest najbardziej istotne, czyli być w stanie deployować kod wielokrotnie w ciągu dnia.
+ W teorii to jak najbardziej działa.
+ Bo co, mamy CI/CD, to jest zautomatyzowane, click on, deploy leci, nie?
+ Natomiast pytanie, czy to działa w praktyce?
+ To zależy.
+ Jakiś czas temu,
+ myślę, że z rok, dwa lat temu, jak sobie liczyłem, i w ilu projektach realnie u nas
+ tak naprawdę mogliśmy coś takiego robić, żeby tutaj dobrze zrozumieć, to, że możemy
+ kliknąć na Bitbackecie czy GitHubie deploy, to nie znaczy, że procesowo jesteśmy
+ wierowi na to, żeby to zrobić, bo tak naprawdę procesowo to oznacza coś więcej
+ niż móc kliknąć, to oznacza też, że te wszystkie zmiany są przetestowane.
+ To znaczy, że dostarczamy cały czas taką
+ jakość, a nie tylko wrzucamy kolejne brancze na produkcję, że mamy bardzo dużą pewność,
+ że rzecz, którą wrzucimy, będzie działać efektywnie, będzie działać wydajnie,
+ a idąc dalej, mamy też dużą pewność, że jeżeli coś nie będzie działać, to np.
+ stofujemy pewne zmiany i pod tym prostym punktem, jakim jest, że tak naprawdę
+ możliwość częstego wrzucania kodu na produkcję wpływa na stabilność całego
+ rozwiązania, kryją się nie tylko tak naprawdę rozwiązania procesowe, ale też
+ rozwiązania bardzo techniczne, że np.
+ posiadamy feature flagi,
+ albo jakieś inne mechanizmy, które pozwalają nam wrzucić coś bez obaw, że
+ nagle się, nie wiem, wywali, albo że nie będziemy mieli kontroli nad tym, żeby to
+ jakoś tam testować w inny sposób też. No tak, to jest bardzo ważne.
+ Musimy łatwo móc umieścić to na produkcji, ale łatwo też wycofać.
+ To jest bardzo ważne.
+ Ja to zauważam u nas w jednym projekcie, gdzie pamiętam, że kiedyś to mieliśmy chyba,
+ wiesz, potrafię sobie wyobrazić, że w
+ nowym Scrumie z jakiegoś powodu wszyscy mają taki mindset, że release na produkcję
+ odbywa się dopiero po Sprint Review.
+ Co nie do końca jest prawdą, bo tak naprawdę w takim prawdziwym Agile
+ to release na produkcję to może się odbywać codziennie.
+ Tak, nawet parę razy dziennie.
+ A na końcu review jest tylko po to, żeby pokazać, co trafiło.
+ To wcale nie jest powiedziane, że obowiązkowo rzeczy, które robimy w danym
+ Sprincie, pierw muszą trafić na staging, a dopiero potem lecieć dalej.
+ Oczywiście to jest związane z flow danej firmy.
+ Natomiast w większości przypadków, na
+ przykład ja widzę wiele ciekawych projektów u nas,
+ które są naprawdę efektywne pod tym względem.
+ Oni po prostu testują na stagingu, ale
+ tak naprawdę ja dostaję ten feature albo na ułacie, albo na produkcji.
+ Jeżeli jest coś istotnego, co widzą, że
+ musi mieć moją akceptację, to dają na ułat, a jeżeli widzą, że to są feature, które
+ wcale nie muszą mieć mojej akceptacji, tylko po prostu
+ jeżeli są przetestowane na stagingu, to
+ będą fajnie działać.
+ Były wcześniej przegadane, bo był ten jasność wymagań i tak dalej.
+ Ja wiedziałem, jak to ma działać.
+ Inni stakeholderzy wiedzieli, jak to ma działać.
+ Trafia to momentalnie na produkcję i wiesz, to jest aż miło dla serca
+ patrzeć na kanale tam, gdzie są ogłaszane deploye, że dzisiaj poszedł deploy 10,
+ za chwilę poleci deploy ten, za chwilę poleci deploy ten.
+ I tak widzisz po prostu, jak change lock feature'ów co chwilę rośnie.
+ I da się?
+ No da się.
+ Wymagało to dość dużych zmian organizacyjnych i podejścia, ale ostatecznie
+ jest na tyle duży komfort, że nawet jeżeli się coś wywali, to szybki rollback.
+ No tak, to jest mega istotne, właśnie jeszcze przy takich aplikacjach, z których korzystają
+ ludzie na co dzień, że tak powiem, nie wiem, nawet aplikacjach wewnętrznych,
+ gdzie te feature'y mają bardzo duże znaczenie dla organizacji i tak dalej.
+ To kiedyś to faktycznie wyglądało tak, że o to sprint, zanim to się skończy, po sprint
+ jeszcze jakiś review, później ok, to akceptacja, bla, bla, bla.
+ A ta szybkość teraz dowożenia, wiesz, tutaj, no zrobiłem już ten feature, dobra puszczamy,
+ przetestowane, lecimy na proda i za trzy dni mamy już coś gotowe, a nie musimy czekać.
+ Mimo tego, że to jest zrobione, nie musimy czekać, powiedzmy, dwóch czy trzech tygodni,
+ zanim to pójdzie na na proda.
+ Wiesz, jak kiedyś nie wierzyłem w to, że Big Tech'y naprawdę potrafią tak działać,
+ że, że nie wiem, w takim Facebook'u robisz pusza do jakiegoś brancza i po chwili ten
+ branż jest zmerdżowany do master'a i już jest na produkcji, nie?
+ Kiedyś to nie wierzyłem.
+ Ostatnio zacząłem wiedzieć, że rzeczywiście tak się da, tylko kwestia procesu, żeby było
+ zupełnie zautomatyzowane, zarówno od strony takiej testowej, jak i od strony takiej
+ deploymentowej, to nagle kompletnie zmienia po prostu podejście i sprawia,
+ że rzeczywiście to może działać szybciej, a przez to, że nie musimy czekać na te
+ feature'y, to to też nie oznacza, bo tak, że byśmy to dobrze określili, to nie jest tak,
+ że nagle magicznie produktywność tego zespołu wzrosła, że, nie wiem, dostarczają
+ więcej feature'ów, oni tak naprawdę dostarczają tyle samo feature'ów,
+ ale ja mam takie wrażenie, że dostarczają więcej, bo szybciej je dostaje.
+ Tak, bo to jest, zasadnicze pytanie jest takie, kiedy uważamy, że feature jest
+ dostarczony, czy jak został, wiesz, już zaprogramowany, zakodzony i przetestowany,
+ czy w momencie, jak się znalazł na produkcji, nie, i jest dostępny dla
+ użytkowników, bo to, to jest pytanie, nie?
+ Jeżeli prawidłową odpowiedzią jest ta druga rzecz, no to proces deploymentu jest jak
+ czyli składową całą, dlatego... - Ja zawsze byłem pewien, że dla dużej
+ części developmentu, to jeżeli został zakodzona, moja część, to jest skończona.
+ Tak, no dokładnie, zakodzone PRK zrobiona, nara, nie?
+ No niestety tak, nie jest, niestety życie pokazuje, że
+ to, że coś jest na masterze, to mnie totalnie nie interesuje.
+ Ja chcę to mieć w tym, na środowisku, żebym mógł to klikać.
+ Tak, tak, tak, więc pamiętajcie,
+ deweloperzy, wasza praca nie kończy się na spuszowaniu, tylko
+ udostępnienie tego tak naprawdę zainteresowanym.
+ Natomiast w tym, właśnie w raporcie LinearB jest też duży punkt o tym, jak istotne jest
+ właśnie
+ szybkie działanie, szybki, efektywny proces przechodzenia tego kodu przez różne
+ stage, czyli tak zwane
+ code review, krótko żyjące PRK i tego typu rzeczy.
+ Jesteśmy krok wcześniej, nie, zanim to pójdzie na produkcję, to to jeszcze,
+ jeszcze z tym kodem coś się, coś się zawsze zadzieje.
+ Tam generalnie jest takie ciekawe stwierdzenie, że PRK, jeżeli macie taki,
+ jeżeli potraficie zidentyfikować taki problem, że codziennie rano albo po południu
+ musicie się prosić o CRK kogoś i to trwa tam jeden, dwa dni albo kilka godzin,
+ to macie duży problem.
+ Tak, tak.
+ I to też uważam, że też powinno być jakoś ustandaryzowane w każdym projekcie.
+ Kiedy robimy te CRK, każdy powinien mieć na to czas przewidziany w projekcie, bo to
+ bardzo spowalnia. Codziennie rano, nie wiem, między 8 a 10 siadasz i masz zrobić CRK.
+ Wiesz, ja bym nawet poszedł dalej, nie, bo
+ najczęstszym argumentem, dlaczego PRK
+ zajęła długo, CRK zajęła długo, to jest, że zostało wrzucone dużo kodu i ja to
+ totalnie rozumiem, bardzo nie lubię CRK, które mają tam
+ dziesiątki, jak nie setki plików.
+ Czasami niestety takie CRK, PRK się zdarzają.
+ Natomiast tu bardziej chodzi o to, nie kiedy
+ tą CRK skończymy, bo jeżeli jesteśmy w stanie naprawdę zrobić w kilka minut, to
+ jest super, tylko kiedy ją zaczniemy robić.
+ I są rzeczy, które, pamiętam, w najbardziej
+ efektywnym projekcie, w którym pracowałem, komunikacja wyglądała tak, że w momencie,
+ kiedy ja wystawiłem PRK, wystawiłem PRK,
+ to tak naprawdę informowałem tylko, hej, tutaj wrzuciłem PR, czy te i te osoby mogą
+ sprawdzić, pomimo, że dostawały na maila powiadomienia.
+ Nawet mogłyby na Slacka dostawać tego
+ powiadomienia, szczerze, ja w którymś momencie miałem taki filtr zrobiony na sobie,
+ że jak dostawałem jakieś tam powiadomienie ze Slackbota, to nawet tego nie czytałem.
+ Tak, no bo to dostajesz tego masę dziennie, więc w pewnym momencie zaczynasz to ignorować.
+ Tak, ale jeżeli ktoś do mnie napisał albo
+ mnie otagował, to momentalnie wchodziłem, okej patrzę, albo nie wiem, za tam 15 minut
+ będę miał, skończę moją rzecz, to wejdę i sprawdzę ci to.
+ I analogicznie, jak wrzucałem potem komentarze albo dostawałem komentarze,
+ to pomimo, że one były wrzucone, to te osoby, które mi robił Code Review bardzo
+ często też do mnie pisały, hej, no tutaj jest taka i taka sprawa.
+ To może, to byś mógł zrobić, to byś mógł zrobić, to, to tam, nie wiem, oznaczmy coś.
+ Taki, nie wiem, short summary.
+ I to znacząco przyspieszało, bo ja po prostu od razu, okej, dobra, wchodzę.
+ Nie? Pyk, pyk, pyk, zmiana, okej, weź
+ sprawdź, bo już zmieniłem wszystko, nie? Szybki, szybki feedback, ten loop był jak
+ mniejszy i tak naprawdę od razu, wiesz, szybko mogliśmy przejść przez tą PR, nie?
+ A teraz są jeszcze ciekawsze narzędzia, nie?
+ Bo niedawno Copilot odpalił taki ciekawy feature.
+ Jeszcze go dopiero testuję, więc nie jestem w stanie powiedzieć, wiec, jak bardzo
+ rewolucyjne to jest, wątpię, żeby to było bardzo rewolucyjne, ale widzę, że pewne
+ rzeczy wyłapuję. Generalnie, jeżeli macie repo na GitHubie,
+ to można sobie po prostu dodać Copilota jako reviewera z automatu, nie?
+ I on wtedy rzeczywiście robi CR-ki w
+ wręcz bym powiedział w sekundy, a nie minuty.
+ Jeżeli jest coś bardzo dużego, to wtedy w minuty, ale na pewno krócej niż w godzinę.
+ Nie powiedziałbym, że wyłapuję jakieś tam, wiesz, magiczne rzeczy, chyba że, bo jest
+ taki magiczny feature, że da się Copilota douczyć swoje coding guidelines
+ i wtedy wyłapię te rzeczy, które napiszecie, że są istotne.
+ To jest taki magiczny feature.
+ On nie jest dostępny na wszystkich poziomach organizacyjnych, tam chyba trzeba być albo
+ na biznes, albo na enterprise, w którymś z tych, ale generalnie, jak to dodajecie,
+ to nagle okazuje się, że to już zaczyna przypominać taki normalny code review,
+ które my zazwyczaj robimy, że właśnie patrzymy na standardy, na podejścia, na
+ design paterny, a przy okazji wyłapię wam wszystkie literówki.
+ W tym jest niezły.
+ O, idealnie.
+ I z tego, co widziałem, to wiemy, właśnie te
+ narzędzia AI też zaczynają tutaj mocno wkraczać.
+ Nawet chyba Bitbucket też zaczął
+ eksperymentować z podobnymi AI code reviewerami, więc myślę, że możemy się tu
+ spodziewać pewnych usprawień w tym procesie.
+ No tak, bo to jest rzecz.
+ Akurat tutaj ten AI,
+ no wydaje się, że to jest na tyle, wiesz, powtarzalna rzecz i sprawdzanie tego, że
+ powinno być łatwe do zautomatyzowania, jeszcze jak możemy mu dać właśnie nasze
+ wytyczne, co ma sprawdzać, jak to powinno wyglądać, no to to jest super.
+ Jedyną rzecz, którą wydaje mi się, że nie
+ zastąpi, to jest wiedza domenowa biznesowa, to dalej będzie trzeba sprawdzać samemu,
+ ale takie tak naprawdę powinno to sprawić, że mniej skupiamy się na tych rzeczach, na
+ technikaliach, a bardziej skupiamy się na tym, czy to generalnie ma sens od strony
+ takiej biznesowej, domenowej.
+ Natomiast okazuje się, że ten punkt to
+ jest jeden z najpopularniejszych efektywne skillerów.
+ Mam na myśli długo czekanie na code review.
+ Totalnie zgadzam się z tym.
+ No tak, wyobraź sobie stary, tak, kurczę, ogarnęliśmy te spotkania w projekcie,
+ ogarnęliśmy ten deployment na proda, mamy wszystko ładnie poukładane, stary masz
+ focus time. Tak, a wszystko wisi w kolumnie code review.
+ Nie ma czasu, żeby tego sprawdzić.
+ Z mojego doświadczenia, zazwyczaj są dwie kolumny, które bardzo mocno wpływają na
+ szybkość dostarczenia, to jest kolumna code review i kolumna in testing.
+ Dokładnie, no.
+ Więc albo ten proces zawiedzie, albo ten proces zawiedzie.
+ Możesz mieć najlepszy proces dostarczania, jeżeli te dwie kolumny działają słabo, to.
+ Po prostu in testing nie może robić bugów, to by nie szybciej szło.
+ To jest rozwiązanie, tak.
+ A i do PR-ek wrzucajcie tylko małe zmiany, job done.
+ Dokładnie tak jest, dokładnie tak jest, nie.
+ Natomiast to, co jest ostatnim takim
+ efektywne z killerem, to w ogóle jest nieświadomość, bo okazuje się, że wiesz,
+ możesz mieć te procesy, możesz myśleć, że masz te procesy dobrze poukładane,
+ ale tak naprawdę nie jesteś w stanie ich zmierzyć.
+ Nie wiem, próba mierzenia velocity, próba
+ mierzenia właśnie trackowania, ile czasu spędzamy na spotkaniach, proste.
+ Ile czasu coś leży w code review. Tak, ile czasu coś leży w danej kolumnie,
+ albo w ogóle ile czasu zajmuje nam od momentu wzięcia zadania do jego, tak na
+ prawdę, relisu na produkcji, nie. Mierzenie takich prostych rzeczy
+ na bieżąco, nie tylko tak, że nie wiem, raz na jakiś czas spojrzymy, tylko zrobienie
+ z tego pewnego rytuału, czy to podczas retro, czy podczas, nie wiem, jakiegoś
+ planingu, coś w tym stylu, żeby na bieżąco wiedzieć "hej, patrzcie, tu nie działa to,
+ tu nie działa to, średnio zadanie zajmuje nam, nie wiem, trzy dni, żeby przeszło od
+ punktu A do punktu dostarczenia". W przypadku
+ osób, które pracują w sprintach, gdzie na produkcję coś trafia raz na dwa tygodnie,
+ to z góry mogę wam powiedzieć, że wasz
+ cycle time i lead time będzie bardzo interesujący, bo okaże się, że
+ najdłuższy, jaki powinniście mieć w teorii, to będzie dwa tygodnie albo długość sprintu,
+ może będzie krócej.
+ Nie, no możesz zrobić na przykład feature na
+ ostatni dzień przed końcem sprintu, wiesz, jakieś takie jedno ostatnie zadanie,
+ zrobić je w ten ostatni dzień i zreleasować.
+ Okej, wtedy rzeczywiście będzie jeden dzień.
+ Wow.
+ Natomiast generalnie
+ właśnie o tyle to jest fajne, o ile te metryki związane z cycle time'em, lead time'em
+ są interesujące, bo one właśnie pokazują bardzo szeroko, czy wasz proces
+ oczywiście działa, bo jeżeli jesteście w stanie mieć cycle time
+ o wiele niższy niż długość waszego sprintu, albo to tak naprawdę pokazuje, że
+ hej, prawdopodobnie macie bardzo dobrze zoptymalizowany proces.
+ Tylko chodzi o to, żeby to było powtarzalne.
+ Nie chodzi o to, żeby mieć to zrobione raz, tylko że za każdym razem jak trafia
+ jakieś zadanie, to to zadanie na produkcję trafia o wiele wcześniej niż tak naprawdę
+ sprintu. Taka jeszcze dodatkowa wartość, która gdzieś tam dla głowy robi dobrze,
+ to jest to, że zrobiliście task'a na początku sprintu i potem on idzie na
+ produkcję dopiero na koniec sprintu i tak dalej i wasza głowa, wy musicie znowu
+ wrócić do tego, okej, to teraz idzie dopiero ten feature i tak dalej, co on tam robił,
+ blablabla. W momencie jak to idzie, ten deployment jest szybki, te wydawanie na
+ produkcję jest ciągłe, że możemy to robić w dowolnym momencie.
+ Zrobiłem task'a, został przetestowany,
+ idzie na produkcję, done. W ogóle już o tym nie trzeba myśleć, nie?
+ To zostało po prostu zakończone, to do was nie wraca wtedy.
+ No i to jest mega, mega istotne i ten komfort pracy moim zdaniem o wiele bardziej się
+ zmienia, nie? Pracujemy ciągle, nie? A nie tak, właśnie, że pracujemy
+ od wydania na produkcję do wydania na produkcję, nie? Bo zawsze, ja pamiętam,
+ tak się kiedyś pracowało, to było normalne, że były po prostu cykle produkcyjne
+ i dalej są takie projekty, gdzie to tak wygląda.
+ I to jest właśnie ten taki fokus, że dobra, do tego release'u musimy zrobić to, to, to, to, to, to, to, nie?
+ Kurczę, i to jest zawsze ten stres, to takie, wiesz, napięcie, czy to wszystko się uda,
+ czy to wszystko dobrze poszło i tak dalej, nie? W momencie tych małych feature'ów
+ jest o wiele, o wiele łatwiej. Dlatego właśnie wielu tych projektach, gdzie jest taki cykl
+ listowy, o wiele fajniejszym rozwiązaniem jest wdrożenie, czy to feature of lag, czy
+ innego mechanizmu, który mimo wszystko pozwala wam zgate'ować pewne rzeczy, że one
+ nie pojawią się szybciej, ale jednocześnie będzie, będziemy mogli cały czas mieć już
+ to na produkcji, to będzie wygrzane, odpalimy sobie, nie wiem.
+ Testy AB można zrobić, wiesz, dla jakichś części użytkowników tylko to odpalić.
+ Albo ustawisz po prostu jakieś magiczne kukii, że jeżeli ustawisz sobie w przeglądarce,
+ to już, nie wiem, prezes będzie mógł wejść, poklikać, albo wasz product manager będzie
+ mógł wejść, naprawdę, nie wiem, tam zapłacić ileś złotych, żeby kupić jakąś
+ rzecz, ale ma pewność, że to flow już działa, a nie, że ono jest, technicznie
+ przekonamy się, czy ono naprawdę działa, jak je zreleasujemy tuż przed tym i potem
+ będzie cała faza, jak to się mówi, jest faza rilisu i potem faza stabilizacji.
+ I to jest tak popularne po prostu w naszej
+ zdaniem, że obecnie, że musi być ta stabilizacja, że nawet wszyscy zaczęli
+ do estimacji dokładać, że potem musi być stabilizacja.
+ Tak, no tak, tak, tak, to jest takie właśnie te wyjście na produkcję, to jest zawsze takie
+ mityczne wyjście na produkcję, mamy tą paczkę i dobra, teraz sprawdzimy, czy nam się
+ udało, nie, także szybko, małe paczki i będzie.
+ Tak, dlatego właśnie, wiecie,
+ spojrzeć na te sześć takich krytycznych
+ rzeczy, o których dzisiaj powiedzieliśmy i
+ stopniowo próbować je sobie wdrażać, bo to od razu tak
+ myślę, że tu trzeba rzucić ten temat, nie próbujcie tego wszystkiego robić na raz,
+ bo to nie wyjdzie, to jest summa summarum, te małe zmiany, tak naprawdę one się tak
+ nałożą, że to będzie jedna wielka, ogromna zmiana, która spowoduje, że
+ będziecie mieli mega swój problem, najłatwiej po prostu
+ wziąć sobie jedną z tych, jeden z tych obszarów, stwierdzić, który z nich jest
+ najbardziej, nie wiem, doskwierający wam i spróbować po prostu tą zmianę wdrożyć
+ w tym obszarze, popatrzeć jak ona działa, pomierzyć, to i idziemy dalej.
+ Albo iść właśnie tymi, tymi rzeczami, że tak
+ powiem najprostszymi, najmniej ingerującymi w Waszą codzienną pracę.
+ Wydaje się, że ten kalendarz to jest
+ najłatwiejsza rzecz po prostu do ogarnięcia.
+ Z krew temu, co się wydaje najłatwiejszy do ogarnięcia, w szczególności jeżeli
+ pracujecie w zespołach produktowych, gdzie jesteście zamknięci w, powiedziałbym,
+ w pewnej grupie i sami możecie zdecydować, jak tak naprawdę układacie sobie tą pracę,
+ to uważam, że to jest najłatwiejsze.
+ Tam jest jedno spotkanie, które jest dość triki dla wielu.
+ To jest spotkanie Sprint Review, zależności od tego jak ono wygląda, jak ono jest
+ zorganizowane, w pewnych firmach to może być jedno spotkanie na całą firmę.
+ To spotkanie nie przesunięcie, ale można tak się dostosować swoim
+ kalendarzem, żeby to spotkanie na przykład było w tym ciągu wszystkich innych
+ spotkań, które chcemy. I my tak kiedyś zrobiliśmy w jednym
+ projekcie, że poprzesuwaliśmy wszystkie nasze refinementy retro tak, że po prostu
+ tego dnia, kiedy jest retro, kiedy jest Sprint Review, to mieliśmy te nasze
+ spotkania, potem to Sprint Review, ok, pyk i lecimy dalej.
+ Także to jest to jest najłatwiejsze.
+ Potem sprawdźcie, co wam po prostu tak naprawdę nie działa. Pomyślcie, tak jak Adam
+ powiedział, pomyślcie sobie te wszystkie rzeczy i zobaczcie, gdzie macie największy problem.
+ No i też zachęcamy w ogóle do przeczytania
+ całego tego raportu z linii RB, on to jest, wydaje mi się, że koło 20-25 stron,
+ więc nie jest to jakoś bardzo rozbudowane.
+ Natomiast da się poczytać bardzo fajne rzeczy, bardzo fajne tematy o tym, na czym
+ najbardziej się tutaj skupi. Tak, jak się ktoś nie interesował efektywnością,
+ w sensie, myślał, że efektywność to jest tylko jak szybko tworzy linijki kodu,
+ to warto to przeczytać, bo to trochę otwiera głowę.
+ Dokładnie.
+ Myślę, że tym możemy skończyć na dzisiaj.
+ Dużo wiedzy, dużo ciekawych tipów i
+ jedyne, co możemy zrobić, to zachęcić was właśnie do wprowadzania ich w życie.
+ I walczenia o jak najlepszą efektywność.
+ Wszyscy będą zadowoleni wy, bo wam się będzie lepiej pracować, klienci będą mieli
+ szybciej dostarczone rzeczy, no i kasa też wtedy powinna zgadzać.
+ Dokładnie. W takim razie
+ to wszystko w dzisiejszym odcinku.
+ Dzięki wielkie i do usłyszenia. Cześć.

@@ -1,0 +1,461 @@
+ [Muzyka]
+ Witam wszystkich w kolejnym odcinku Taby versus Spacie. Adam Polak.
+ Andrzej Wysoczański. Na co dzień projektujemy fajne appki w The Software House,
+ a po godzinach dzielimy się wiedzą, którą zdobywamy w projektach właśnie tutaj,
+ w tym podcastie. Od paru odcinków bawimy się w analizowanie danych z SOF-e.
+ State of front-end. State of front-end, jest tak. Trochę tego jest. W końcu dobry content.
+ Tak. Natomiast jest taki jeden temat, który wydaje mi się, że dość ciekawie wychodzi
+ na tle innych. Taka cała powiedziałbym działka. W sumie też powiązana z czymś,
+ co będzie miało miejsce w przyszłym roku. To nie będą żadne igrzyska.
+ O, właśnie. To cztery lata jeszcze. Nie, nie, nie. Musimy jeszcze poczekać.
+ Ale to w Polsce mają być, nie? Ale to spokojnie, na to mamy dużo czasu. Na razie tam po drodze będzie
+ Los Angeles, więc spokojnie, spokojnie. Natomiast dostępność, to jest jeden z tych tematów,
+ które bardzo mocno w SOF-e weryfikowaliśmy. No i tutaj wracając do tego 2025,
+ w Unii Europejskiej pojawiają się nowe regulacje prawne, które będą wymagały dostosowywanie tam
+ stron, aplikacji. No, dokładnie tak jest. I to jest dość interesujące,
+ bo właśnie jedno z pytań, które zadaliśmy naszym ankietowanym, a w tym kontekście
+ ankietowaliśmy zarówno developerów, jak i CTO-sów, CTO-sów, tak żeby mieć taką dość
+ szeroką gamę odpowiedzi, czy rzeczywiście osoby coś o tym wiedzą, wiedzą o tym,
+ że będą takie nieinne regulacje. No i wyniki są dość interesujące.
+ Zaskakujące, nawet bym powiedział.
+ Ja też bym powiedział, że są zaskakujące, bo wiecie, tak naprawdę większość CTO-sów
+ odpowiedziała, że albo coś tam czytało, albo gdzieś tam mrógnęło im w tytule,
+ albo w ogóle nie czytali o tym. Oczywiście mamy tu pewien błąd pomiarowy, bo w naszej
+ ankiety są zarówno CTO-s z Europy, jak i z całego świata. Natomiast mimo wszystko,
+ nawet jak odejmiemy te liczby, to mniej więcej rozkład jest zbliżony.
+ No, tutaj też jest ważne pytanie, że to, o co pytaliśmy, to o świadomość tych
+ regulacji, które będą się pojawiać na terenie Unii Europejskiej i w innych regionach.
+ Więc to też było takie pytanie stricte właśnie o te przepisy.
+ Tak, dokładnie. Więc jest to ciekawe, bo wiesz, zostało nam parę miesięcy do 2025.
+ Od tego momentu wiele może się zmienić, łącznie z tym, że mogą pojawić się
+ jakieś konieczności audytów albo w ogóle nawet kary za to, że twój system nie jest
+ przygotowany, nie spełnia odpowiednich wymagań, które będą po prostu narzucone
+ tutaj w Unii Europejskiej. I bardzo mnie to zaciekawiło, w szczególności w kontekście
+ tego, że jednak większość z naszych ankietowanych nigdy nawet nie była audytowana.
+ Tak, ale wiesz co, to będzie trochę tak, jak były wprowadzane Kuki.
+ O, moje ulubione, polityka Kukiz. Wszyscy wiedzieli o tym dużo wcześniej,
+ ale zaczęli to wprowadzać dopiero, jak już trzeba było to wprowadzać, nie?
+ Czyli będzie co, gorący 2025? Ja myślę, że tak, że myślę, że tak.
+ To gdzieś tam do tych wniosków sobie zaraz pewnie dojdziemy pod koniec odcinka,
+ ale to będzie i gorący temat, i gorący rok, jeśli chodzi o implementację tego wszystkiego,
+ audytowanie tych wszystkich aplikacji, to na pewno się będzie działo, nie?
+ Powiem szczerze, nie dziwię się. Generalnie ze wszystkimi tymi regulacjami jest bardzo podobnie.
+ Teraz ciekawa historia przecież jest z AI-em, tak samo już są nowe regulacje,
+ które wchodzą w życie chyba 2026, 2027. Wątpię, żeby na razie się coś działo,
+ ale na ostatnią chwilę na pewno będzie tutaj wielka pogoń, nie?
+ Ale wiesz, mimo wszystko pod tym kontekstem tutaj, jak sobie zbierzemy jeszcze inne informacje,
+ bo wiesz, ja na początku myślałem, że po prostu wiesz, firmy nie są zainteresowane,
+ bo na przykład są, wiesz, już mają dość wysoki poziom standardów accessibility, wiesz,
+ WCAG, przechodzą jakieś audyty, natomiast jak to przetniesz, te informacje ze sobą,
+ no to wychodzi, że no w sumie to tak nie jest, nie? Większość jednak mówi,
+ że tam częściowo coś tam spełniamy, czegoś nie spełniamy.
+ Plus w ogóle robienie audytu w swoich aplikacji to też był całkiem niezły strzał z tym pytaniem.
+ No 46,2% w ogóle nigdy nie było audytowane.
+ No więc nawet nie wiadomo czego się spodziewać, nie?
+ Tak.
+ Bo jak spojrzysz na wyniki, ile firm uważa, że spełnia standardy, to to jest na pewno dużo
+ powyżej tych 46, czyli prawdopodobnie te firmy, które nigdy nie miały audytu i nawet nie wiedzą,
+ czego się spodziewać, to są w którejś z tych grup, że tam częściowo to spełniam, nie?
+ Tak, tak, tak.
+ Ja myślę, że tak w sumie statystycznie to każdy może powiedzieć, że częściowo spełnia.
+ Ale pewnie akurat trafisz na jakiś jeden punkt.
+ No wiesz, jak designer nie poleciał za bardzo z Flow.
+ Developerzy za bardzo nie zmieniali jakiegoś tam materiala czy coś, bo te narzędzia są
+ przygotowane pod accessibility.
+ I robili...
+ To jest duża szansa, że to accessibility będzie spełnione, nie?
+ Tak, i robili poprawny HTML.
+ I robili poprawny HTML wygenerowany przez jakiegoś jaja.
+ Tak, któremu było powiedziane, że ma być zgodne z accessibility, problem rozwiązany.
+ Tak.
+ Gdyby to było takie proste.
+ [śmiech]
+ Chciałbym, żeby to było takie proste, natomiast wydaje mi się, że nie do końca tak niestety jest.
+ W szczególności, że jak pytaliśmy CIOsów o to, jakie inicjatywy na front-endzie planują w przyszłym roku,
+ to to jest najbardziej dla mnie, najbardziej interesujący punkt, bo wiesz, wysoko mamy performance optimization,
+ mamy continuous integration, mamy jakieś tam zmiany w UI frameworkach, w bibliotekach
+ i 40% wprost mówi o tym accessibility.
+ Tak, tak.
+ To pokazuje, że żeby nie było, to jest czwarte miejsce, nie? Czyli tuż za podium, tuż za podium mamy accessibility,
+ które w przyszłym roku będzie takim mocno kluczowym elementem biznesowym,
+ podejrzewam, w większości zespołów front-endowych, w większości firm.
+ W Europie oczywiście.
+ Może na świecie też, bo musimy pamiętać o jednej rzeczy, bo też patrzymy na to przecinając to z tymi regulacjami,
+ ale ja gdzieś tam głęboko wierzę, że jednak te firmy, te aplikacje chcą dostosowywać dla ludzi gdzieś tam z niepełnosprawnościami,
+ nie tylko dlatego, że ktoś im każe, tylko jednak chcą o tych klientów swoich potencjalnych też zadbać, nie?
+ Bo już odsuwam tutaj na bok jakieś tam aspekty moralne i tak dalej, bo to nie chcę nikomu tam wchodzić w biznes,
+ ale wydaje mi się, że to jest też duża grupa odbiorców różnego e-commerce'u, nie e-commerce'u, różnych aplikacji,
+ gdzie oni tak naprawdę mogą też tym zyskać. Jest to jakiś tam kolejny punkt po prostu pozyskiwania klienta.
+ Znaczy na pewno jest to kolejna grupa odbiorców, która o ile będzie w stanie efektywnie wykorzystywać twój system,
+ to potencjalnie może być przekonwertowana na fajny revenue.
+ Może to być też w pewnym stopniu przewaga biznesowa nad konkurencją. Jeżeli konkurencja nie będzie miała
+ accessibility wdrożonego, a ty będziesz mieć, no to stary, no to zyskujesz ileś tam procent rynku do zaopiekowania, nie?
+ Znaczy, no ja się zgadzam, nie? Dlatego jestem ciekaw, a bez obiektu w którym kierunku to pójdzie.
+ Inna sprawa, że wiesz, wiele firm obecnych w Europie to są firmy o zasięgu ogólnoświatowym, nie?
+ Więc jeżeli będą musieli coś wprowadzić w Europie, to nie wierzę, że zrobimy także osobno stronkę Europa,
+ osobno stronka Stany, osobno stronka Azja i tak dalej, i tak dalej. No raczej te strony są robione tak,
+ żeby pomimo, że są hostowane w odpowiednich regionach, żeby było szybciej, no to jednak code base jest dokładnie taki sam,
+ więc jeżeli coś wprowadzisz w jednym, to powinno być też w drugim, nie?
+ Tak, no i powiedzmy sobie szczerze, że accessibility na dzień dzisiejszy dostosowywanie tych stron czy aplikacji,
+ to nie jest tak, że to będzie jakaś tam czarno-żółta strona, bo tak musi być.
+ Już sobie raczej poradzili designerzy z tym, jak to ogarnąć, żeby to mimo wszystko wyglądało ładnie,
+ było czytelne i spełniało wszystkie wymagania, nie?
+ No i właśnie, wiesz, mamy też taki ciekawy punkt wśród developerów, o którym podpytywaliśmy się,
+ w jaki sposób dbają o to, żeby ich aplikacje były wysoko dostępne, nie?
+ I tutaj ciekawe są odpowiedzi, nie? Bo oczywiście standardowa odpowiedź po prostu dbamy o to, żeby HTML był dobry.
+ Wiadomo, HTML jest zawsze dobry.
+ [śmiech]
+ HTML musi być dobry. Aż 72% odpowiedzi to są ponad 4 tysiące osób, więc wydaje mi się, że to jest dość spoko liczba.
+ To się też wiąże z jakimiś takimi rzeczami typu dodawanie, w sumie wiesz, dodawanie alternative text,
+ titles, labels, to wszystko też jest w sumie HTML tak naprawdę. Zazwyczaj jak sobie odpalicie Lighthouse'a,
+ najsłynniejsza narzędzie do sprawdzania, to bardzo szybko można zobaczyć, jakie są warningi.
+ Ale właśnie do tego chciałem dojść tutaj po tych wylinkach, co tu zaczęłeś czytać,
+ bo kolejne to są style dla tam elementów aktywnych, sfokusowanych, później jest kontrast na kolorach
+ i to są te 4 rzeczy, to są rzeczy, które masz po prostu just like that, jak sobie odpalisz Lighthouse'a,
+ sprawdzisz sobie accessibility, to masz od razu to wylistowane i to jest mega szacą dla Lighthouse'a,
+ że oni to w ogóle sprawdzają i dzięki temu, moim zdaniem, ta świadomość też rośnie.
+ Wiesz, to jest w ogóle fajne, bo jak sobie zobaczysz w jaki sposób tak naprawdę optymalizujemy,
+ to było pytanie o wydajność, natomiast mam wrażenie, że to pytanie też jest powiązane właśnie z accessibility.
+ Jakie jest najpopularniejsze narzędzia albo jakie narzędzia wykorzystujesz, żeby zoptymalizować swoją stronę?
+ To Lighthouse jest na pierwszym miejscu, cały czas. To już jest taki, powiedziałbym, narzędzie standard,
+ kombajn, który wykorzystujesz zarówno do optymalizacji wydajności, bo masz tę supermetrykę performance,
+ ale też do mierzenia tak naprawdę poziomu dostępności przynajmniej takiego podstawowego na swojej stronie.
+ Jeżeli tam masz spoko wynik, to prawdopodobnie nie jest tak źle z twoim systemem, jak może się wydawać.
+ Natomiast jeżeli tam już teraz masz wynik, który woła, że twój HTML jest źle ustrukturyzowany,
+ nie masz tych podstawowych rzeczy, nie masz nawet dostosowanych opcji kolorystycznych odpowiednio,
+ no to pewnie będziesz miał trochę roboty. I to jest robota, która nie będzie właśnie...
+ To nie jest kwestia idziesz do front-endowców i mówisz zmieńcie kolorki, tylko...
+ To jedno nie mam zmieniał, to żaden problem. Powiedz, kto jaki.
+ Dokładnie. To ile jest, zapytasz, czata GPT, jakie kolory będą najbardziej pasujące tu?
+ Ale wiesz co, dla mnie, dla mnie już to mówiłem, ale tu się otwiera tak naprawdę ten 2025,
+ też pole manewru i pole do popisu tak naprawdę dla twórców różnych narzędzi AI
+ i taki AI companion do accessibility, to jest po prostu strzał w dziesiątkę w moim zdaniem.
+ Bo się teraz, jak zaczęliśmy o tym gadać, to ja tak sobie myślełem,
+ "mordę, przecież to w sumie to miałoby sens, że bierzesz po prostu podpinaż jakiegoś takiego asystenta,
+ który przechodzi przez twoją stronę". Nic dziwi się, jeżeli coś takiego jest i o tym nie wiemy.
+ Tak, no bo nie robiliśmy researchu.
+ Jeżeli ktoś wie, to niech nam podeśle linka, z chęcią zobaczymy po prostu.
+ Ale jak ktoś robi, to też niech podeśle.
+ Tak, dokładnie, bo to może być ciekawy, to może być ciekawy narzędzie,
+ że bierzesz po prostu podpinaż taki lepszy lighthouse trochę, nie?
+ Albo nawet jakby to było w lighthouse'ie, to by było super.
+ Ale wiesz, nie, nawet niech on ci to na poziomie tworzenia już aplikacji,
+ żebyś nawet nie musiał tego sprawdzić w lighthouse'ie, nie? Nawet coś takiego, nie?
+ Racja, racja.
+ Ej, gościu, tutaj, zapomniałeś o tym, nie?
+ Czyli ten.
+ Ej, te kolory nie działają, nie?
+ Czyli w copilotcie.
+ Na przykład. Na przykład w copilotcie można by to zrobić.
+ Albo, nie wiem, w momencie budowania lighthouse'a może sobie tam pipeline'y podłączyć,
+ ale wiesz, nawet już po swojej stronie gdzieś pobudujesz i od razu taki check,
+ accessibility check, pyk, pyk, pyk, pyk, pyk.
+ I od razu, wiesz, punkciki tu, popraw tu, tu, tu, tu, tu, tu. Czyli zastosować zmiany.
+ Yes.
+ Czyli tak, potrzebują mieć to w copilotcie i w figmie.
+ Tak, o, tak. I jeszcze, żeby ci automatycznie, wiesz, właśnie mówię,
+ jak już zrobiłeś ten kod, żeby ci automatycznie poprawiało ten kod,
+ żeby był zgodny z accessibility i ty musisz tylko zatwierdzić, że tak, jest okej, nie?
+ No myślę, że, raczej jestem pewien, że w tym momencie copilotaś takich możliwości nie ma,
+ natomiast to może być coś, no, ciekawego właśnie, żeby coś takiego dodać.
+ Właśnie głównie ze względu na tę sytuację w 2.25, ale też ogólnie, nie?
+ Żeby po prostu podbić tak całościowo, nieważne po prostu co robisz,
+ to zawsze będziesz miał to pod uwagę, zawsze będziesz po prostu tutaj miał to jakoś uproszczone.
+ To jest, wiesz, ta sama sytuacja, co kiedyś było z RWD.
+ Ja pamiętam, jak to było mega skomplikowane, teraz to raczej wszyscy z automatu
+ już biorą pod uwagę, okej, dobra, RWD będzie potrzebne.
+ I to accessibility będzie dokładnie tak samo działać, nie?
+ I wiesz, tutaj na pewno możliwości jest masa, nie?
+ Ale wiesz, nawet analizowanie jednego wycinka tylko aplikacji czy coś,
+ żeby sprawdziło tutaj tą rzecz, tą rzecz, tą rzecz, nie?
+ Bo wiadomo, w Lighthouse jest spoko, ale musisz puścić całą audytę,
+ która ci to sprawdza, nie?
+ A gdybyś miał takie pyk, pyk, pyk, kliknij tu, sprawdź, jest okej, jest okej.
+ Natomiast skoro już mowa o tym, kto to będzie robił, to jest ciekawa rzecz.
+ Bo z jednej strony mamy odpowiedzi CEO, CTO, head of engineering, tego typu rule,
+ team managerów, a z drugiej strony mamy odpowiedzi developerów.
+ I tutaj jest ciekawy rozjazd, bo jak zapytaliśmy managerów,
+ kto tak naprawdę, jakie są odpowiedzialności front-end developerów w ich zespołach,
+ no to 45% mówi jasno, no oczywiście, zapewnianie accessibility w aplikacji.
+ I to jest trzecie miejsce, stare, to jest trzecie miejsce.
+ Pierwsze to jest po prostu kodowanie front-endu, drugie to jest performance,
+ a trzecie to jest accessibility.
+ Tak, nawet niżej jest projektowanie architektury, tak żebyście rozumieli, nie?
+ Możecie nie testować, ale powinniście zadbać o to, żeby...
+ - Ale testy są niżej. - Accessibility było najważniejsze.
+ Tak, to jest po prostu niesamowite.
+ Wszystko jest niżej accessibility na trzecim miejscu.
+ I teraz, żeby nie było, to jest dobra rzecz, ja nie mówię, że zła,
+ tylko po prostu to pokazuje tutaj za chwilę pewien rozjazd,
+ bo to jest to, co jest ważne dla CEOsów, CTOsów.
+ No a teraz jak przejdziemy do tego, jakie odpowiedzialności w jakich obszarach
+ pracowałeś w zeszłym roku, no to mamy wysoko user experience
+ i mamy podejrzenie, że tam się chowa duża część tego accessibility.
+ No ale potem mamy developer experience, performance, responsiveness i testing.
+ I mamy taką teorię, że może być tutaj pewny rozjazd tego,
+ kto tak naprawdę ostatecznie odpowiada albo ten taki poziom rozkminy,
+ kto tak naprawdę odpowiada za accessibility.
+ Bo mam wrażenie, że tu po prostu jest pewne nieporozumienie albo niezrozumienie tego,
+ kto ostatecznie musi o to zadbać.
+ Tak, znaczy moją opinię znasz, dla mnie tutaj nie ma jednej odpowiedzialnej osoby,
+ to tak naprawdę jest odpowiedzialność i po stronie front-endu, i po stronie designu.
+ Bo o ile, tak jak było we wcześniejszym pytaniu,
+ jak zapewniają to accessibility developerzy, czyli ten dobry HTML,
+ te title itd., te wszystkie rzeczy, to to jest jedna strona medalu.
+ Ale ten design też musi być do tego dostosowany, bo developerzy sami tego nie zrobią.
+ Tak, chociażby ten punkt związany z kolorystyką.
+ Tak.
+ Moim zdaniem też tam nie było takiego, nie powiedzieliśmy o tej odpowiedzi,
+ ale jest dużo takich punktów związanych z pewnym podejściem do projektowania aplikacji,
+ np. redukowaniem animacji, jakichś elementów, które mogą rozpraszać,
+ projektowanie systemu całościowo w taki sposób, żeby można było po nim nawigować się,
+ np. klawiaturą.
+ Technicznie implementacja tego, wiem, że jest po stronie front-endu,
+ ale żeby to miało sens, to trzeba to zaprojektować, bo ja też mogę powiedzieć,
+ że zrobię system, że się steruję klawiaturą i jak klikniesz 1, to odwbiera ci to menu,
+ jak 2, to to, jak 3, to. Czy to będzie użyteczne?
+ Śmiem wątpić, ale dla mnie będzie.
+ I nawet będzie spełniało wszystkie wymagania accessibility.
+ Tak, można sterować klawiaturą.
+ Także tak, to jest trochę jak przy RWD. Możemy zrobić wersję, która się sama poskłada
+ przy użyciu jakiegoś tam frameworka typu Material, Bootstrap, cokolwiek sobie wybierzemy
+ i to się samo jakoś poskłada. Nawet sobie tam deweloper jakoś to dostosuje,
+ ale czy to będzie użyteczne od razu? No niekoniecznie. I po to też właśnie,
+ jak designer robi design dla mobilki, powinien robić gdzieś tam tej pośredniej
+ dla tabletu, powiedzmy, czy czegokolwiek innego i normalnie wersji desktopowej,
+ to tak samo powinno być z tą wersją accessibility.
+ Wiesz, ja pamiętam kiedyś, jak wchodziło właśnie RWD, to była ta sama rozkmina, nie?
+ Zazwyczaj było mówione, że RWD to front-endowcy tak w sumie sami zrobią, nie?
+ I w sumie tak, rzeczy się łamią same, dajesz tam miliaku i działa, nie?
+ Tylko nagle dochodzi w takiej sytuacji, że masz tabelkę i masz ją nagle wyświetlić
+ na telefonie, no to co robi deweloper? No zwęża ją.
+ Jest scroll i koniec.
+ No i jest, działa, nie? Czy to ma sens? Nie, ale działa, jest RWD.
+ Jest, jest, no. Także tak i no tu możemy chyba już wysunąć taki wniosek trochę,
+ że to accessibility będzie nowym RWD tak naprawdę, jeśli chodzi o design i development
+ i ta odpowiedzialność będzie dokładnie taka sama, jak była przy RWD.
+ Czyli jeżeli designer to ładnie zaprojektuje, zgodnie z wszystkimi zasadami
+ accessibility, deweloper to wdroży w poprawny sposób, no to wiemy kto jest
+ za co odpowiedzialny tutaj, nie? Bo na to pytanie staraliśmy się odpowiedzieć
+ z tej odpowiedzialności.
+ Wiesz, ja tak naprawdę dla mnie najważniejsze to, żeby nie uthaczać tylko wymagań
+ w czekliście, która będzie w wymaganiach, nie? Bo to odhaczyć to jest bardzo prosto,
+ nie? To okej, sterowanie krawiaturą jest, jest. Tutaj teksty są, są. Co z tego,
+ że są bezsensowne, te alternative, okej, są, nie?
+ Ty, no ale może właśnie takie jest podejście. Jeżeli w Lighthouse się przechodzi
+ i Lighthouse przepuszcza, no to job done.
+ Dlatego trochę się tego obawiam. Obawiam się tego w szczególności
+ w kontekście, że w pytaniach o to jak podchodzę do accessibility wśród
+ deweloperów, to tysiąc odpowiedzi, to jest 17,5% mówi to nie jest mój obowiązek
+ lub to po prostu tego nie robię, nie? To w kontekście 6 tysięcy to jest dużo,
+ nie? To jest praktycznie tam 17-18%, nie? Które pokazuje, że może być z tym problem
+ na jakimś etapie. W szczególności jak to przetniemy z inną metryką, którą,
+ o którą zapytaliśmy deweloperów, co będzie, jakie trendy będą się wzmacniać
+ i accessibility jest jednym z tych, który w sumie był w top 5.
+ Jest w topce, no nie chcę teraz sprawdzać dokładnie tych procentów, no ale to jest
+ prawie 77%, że to zdobędzie popularność, a tylko 5%, że to straci na popularności.
+ Tak, czyli to znaczy, że wiecie, że ten trend, ta wiedza będzie jeszcze bardziej
+ konieczna, to w ogóle może mieć, wiesz, konkretne konsekwencje chociażby
+ podczas, nie wiem, rozmów rekrutacyjnych, nie? Jak kiedyś było dużo pytań o RWD,
+ jak coś zrobisz, tak teraz w ogóle mogą być pytania dotyczące, w jaki sposób
+ zapewnić, żeby ta strona była dostępna. Masz taki i taki przypadek, musisz zrobić
+ stronę, która jest jednocześnie dla osób niesłyszących i niewidzących, co robisz,
+ nie? I teraz jak to rozwiążesz, nie? I tu nie chodzi o to, żebyś teraz zaprojektował
+ taką stronę, ale przynajmniej mniej więcej rozumiał, jakie są możliwości, co jest
+ ważne dla której grupy, nie? Że dla jednej musisz tak naprawdę mieć system,
+ który pozwala, musisz mieć dobre alternatyw teksty, żeby w momencie, kiedy odpala się
+ system czytający był w stanie powiedzieć, co się dzieje, no, a dla drugiej, nie? Znowu
+ musisz mieć dobrze rozłożone elementy opisane, tak żeby to było jasne, bo nagle coś
+ magicznego ci tam nie poleci, plus powinieneś mieć transkrypcję, nie? Za każdą treść,
+ która, nie wiem, pojawia się audio na stronie, powinny być napisy, nie?
+ I tu mega, mega fajną rzecz powiedziałeś o tych dobrze dobranych podpisach na stronie
+ tych alternatyw tekstach, tych tajtlach. Nasz CTO, którego serdecznie pozdrawiamy,
+ rozmawiał kiedyś z osobą niedowidzącą, która właśnie korzysta z tych screen readerów
+ i mówi, że szlak ich trafia i jak tam jest każdy element na tej stronie czytany.
+ Wiesz, co chodzi, ja wiem, że wymagania są, jakie są, ale jeżeli masz, wiesz,
+ źle skonstruowane gdzieś tam menu i przed każdą pozycją masz na przykład jakieś
+ cztery ikonki albo inne rzeczy i na każdej ikonce z racji tego, żeby mieć alta,
+ tajtla i tak dalej, on czeka na przykład na pozycję w menu, strzałka w prawo,
+ zielona strzałka w prawo, niebieska strzałka w prawo, czerwona strzałka w prawo
+ i wiesz, i dopiero kliknij tutaj, nie? To jest wiesz, to dla nich to jest masakr,
+ dlatego to accessibility naprawdę musi być robione z głową. Ja wiem, że są wymaganiami,
+ ale to też musi być użyteczne dla tych ludzi, nie?
+ No dlatego mówię, że to wiesz, to nie jest tylko ślepe podążanie za wymaganiami,
+ to jest jednak też rozumienie trochę problemów, z którymi będziemy się tutaj borykać
+ i jak musimy je rozwiązać, nie? Że potrafię sobie wyobrazić frustrację moją,
+ gdybym nagle miał po prostu mieć szereg bezużytecznych tekstów albo po prostu...
+ Stali to są jak reklamy na YouTubie, nie? Których się nie da pominąć.
+ To racja, teraz tak. To jest dokładnie to samo, nie?
+ Na YouTubie przynajmniej można sobie wykupić premium, nie?
+ Tak, a tu wie, masz takie opcje, nie?
+ No i nagle teraz wiesz, wyobraź sobie, że po prostu siedzisz przez 5 minut i...
+ Czekasz.
+ O Boże, kiedy będzie ta opcja?
+ Tak.
+ No.
+ To będzie, teraz dopiero tak do mnie doszło, jak wiesz, jak bardzo problematyczne to może być.
+ Ale wiesz, no bo to, ja mówię, te wymagania da się spełnić,
+ tylko tutaj znowu musimy zrobić krok wstecz, że to musi być odpowiednio zaprojektowane,
+ żebyśmy unikali na przykład, nie wiem, jakichś takich mega głębokich wcięć,
+ gdzie faktycznie każdy obrazek będzie musiał być przeczytany.
+ Może tam nie jest potrzebny obrazek. Może da się to zaprezentować w jakikolwiek inny sposób.
+ Dla osób widzących normalnie będzie to czytelne i tak samo dla osób nie do widzących
+ będzie to też czytelne, słyszalne tak naprawdę w tym momencie, nie?
+ Nie, właściwie myślę, że wiele wielu z nas jeszcze może nie być gotowym na to, żeby zrozumieć,
+ że te pytania od 2015 prawdopodobnie staną się po prostu...
+ 2025?
+ 2025, tak.
+ Po raz pierwszy.
+ Po raz pierwszy, tak. Będziesz mógł liczyć.
+ Ja już wcześniej powiedziałem, że będę się mylić z datami przed nagraniem tego odcinka.
+ Dokładnie tak jest.
+ 2025 to prawdopodobnie nie jest moment, kiedy te odpowiedzi, te pytania,
+ zaczną się pojawiać po prostu coraz częściej na rozmowach.
+ Już teraz można sobie tą wiedzę... Jeżeli nie mieliście z tym do czynienia,
+ albo nie mieliście z konkretnymi przypadkami, to warto sobie odświeżyć,
+ zobaczyć, jakie są możliwości.
+ Obecnie technologia już jest na takim poziomie, że mamy odpowiedzi na te konkretne pytania.
+ Wiemy zarówno od strony takiej wizualnej, kolorystycznej, jak to powinno wyglądać,
+ wiemy od strony takiej funkcjonalnej, technicznej,
+ jakie dodatkowe mechanizmy powinniśmy mieć na stronie,
+ czy to właśnie napisy, czy jakieś dźwięki.
+ Jak to tak naprawdę wykorzystywać efektywnie, żeby dobrze przechodzić rozmowy.
+ Ja pamiętam, że kiedyś standardowym pytaniem, takim szczytem accessibility to była obsługa tapindeksu.
+ Tak, tak.
+ I też pamiętam, ile osób nie znało tych odpowiedzi.
+ No, do dzisiaj nie znam. Mamy to jako jedno z pytań na rozwoju rekrutacyjnej.
+ To teraz mnie zniszczyłeś, bo powiem, że jesteśmy na tym etapie, że tapindeks jest znany.
+ Nie, naprawdę ludzie... Znaczy to pokazuje po prostu... Nie mam pretensji do tych ludzi,
+ broń Boże, ale nieświadomość w ogóle tych zagadnień.
+ To, co się fajnego też dzieje, że te wszystkie frameworki po prostu mają to out of the box.
+ Zaimplementowane, one są zgodne z wszystkimi standardami WCAG itd.
+ No, ale życie pokazuje potem co innego, że jednak część z funkcjonalności typu, nie wiem,
+ na przykład jak używasz materiała out of the box, to każdy element gdzieś tam jest
+ na przykład podświetlany dookoła na fokusie i ludziom się to nie podoba, więc to wyłączają, nie?
+ Więc wyłączają to, więc odbierają sobie jeden punkcik w Accessibility, nie?
+ Jest tak, to była pierwsza rzecz, którą zmieniałem w materialu,
+ jak robiłem coś dla siebie, to brzydko wygląda.
+ Dokładnie, a właśnie do Accessibility jest nam to potrzebne.
+ No, więc to będzie bardzo ciekawy rok, bym powiedział, w tym momencie.
+ Mamy dużo takich wyzwań, które myślę, że jak widzimy, wielu CTOsów bierze to pod uwagę,
+ że będzie musiało poświęcić swój czas właśnie w tym obszarze.
+ No, ale jednocześnie myślę, że wielu z nas jeszcze nawet nie wie,
+ ile pracy ostatecznie to będzie wymagać, bo już tak naprawdę, wiesz, im większa strona,
+ im szerszy zakres użytkowników, tym bardziej problematyczne to będzie.
+ Tak, ostatnio nawet Marketing mnie to zapytał u nas.
+ Czy da się to jakoś policzyć, że, nie wiem, wdrożenie Accessibility w jakiejś tam aplikacji to jest oddo?
+ No, nie da się, bo nie wiemy po prostu, raz, rozmiar aplikacji to jest jedna rzecz,
+ druga rzecz, nie wiemy, jak ta aplikacja jest zbudowana i czy jakiekolwiek w ogóle
+ standardy Accessibility były tam wdrażane i czy wystarczy poprawić tylko kolory na stronie
+ jakieś tam, wiesz, marginesy i parę rzeczy? Czy jednak trzeba przebudować połowę
+ aplikacji, bo ona będzie nieużywalna po prostu przez ludzi z niepełnosprawnościami?
+ Ale co ty chcesz? No, da się policzyć. Od jednego dolara w nieskończoność.
+ Ale tutaj możemy przejść jeszcze do fajnego punktu, bo to też było ciekawe w tym,
+ jeśli chodzi o audyty dostępności, nie? Bo to też tam chyba wychodziło, że mało firm jednak to robi.
+ U nas klienci pytają o to, o takie audyty, więc to gdzieś się już zaczyna pojawiać.
+ Też się o to pytają w momencie, jakich uświadamiamy tak naprawdę o tym,
+ o tych nowych przepisach, które się będą pojawiać w przyszłym roku.
+ W przyszłym roku, czyli 2020, bo nie wiem, kiedy będziecie tego słuchać.
+ O ile dobrze widzę, tak, 46% nie było w ogóle nigdy, nie było nigdy audytowne, nie?
+ Zatem średnio po 10% aż do momentu, kiedy mieliśmy pełny audyt lub i mniej więcej 20-30% grupa osób,
+ które mieliśmy tam jakiś audycik, ale to było dawno temu i w sumie nikt nie pamięta.
+ No i to też jest całkiem niezłe pole do popisu tak naprawdę, bo zrobienie takiego audytu porządnie od A do Z,
+ wyciągnięcie wszystkich tych rzeczy, no to jest trochę wyjście poza ten lighthouse tak naprawdę
+ i tam można bardzo, bardzo dużą liczbę rzeczy mierzyć.
+ No i tutaj znowu moglibyśmy sobie potem tego jaja podpiąć, który nam to robi.
+ Od razu za wskazówki Stalin. Mamy tyle pomysłów na biznes w tym podcastie.
+ I pamiętajcie, wiecie gdzie ten udziały wysłać.
+ No tak że to też jest całkiem ciekawe i wydaje mi się, że to będzie duże, duże zapotrzebowanie
+ na taki talent do robienia takich audytów i wdrażania zmian.
+ Albo może nie samego wdrażania, bo część filmu będzie to wdrażać sama.
+ Tak, moim zdaniem tu bardziej będą istotne wytyczne, co zrobić, jak to się ma do wymagań
+ i też albo czego nie zrobić, bo pomimo że pewne rzeczy mogą być, nie wiem,
+ bo wymagania, o których mówimy, to nie jest tak, że coś ma być albo ma tego nie być.
+ Tam będą konkretne poziomy, które powinno się spełniać.
+ Te poziomy będą uzależniały do tego, jak bardzo głęboko wchodzimy.
+ Wiecie macie "A, A, A, A, A".
+ Tak, to źle zabrzmiało, ale jest jedno "A", dwa "A", trzy "A" i tak dalej.
+ No i na tej podstawie tak naprawdę są oznaczone w tym jednym obszarze,
+ na przykład, co należy zrobić, żeby wejść na ten poziom wyżej.
+ I może się okazać, że akurat w waszej aplikacji, jeżeli wejdziecie na ten najwyższy poziom,
+ to wcale to może nie być aż tak wartościowe.
+ Może tak naprawdę powinniście być na pierwszym, na drugim.
+ Trzeba po prostu tutaj dobrze do tego z głową podejść.
+ I taka osoba, taki ktoś, ja nawet nie wiem, czy to jest jedna osoba, to może być grupa osób,
+ która ma takie kompetencje, żeby taki audyt przeprowadzać i dać te rekomendacje.
+ Prawdopodobnie w przyszłym roku to będzie dość szeroki temat.
+ Domyślam się, że z czasem to będzie malało, bo to stanie się po prostu takim popularnym...
+ wiedzą ogólną, moim zdaniem.
+ Wiedzą ogólną to jest raz, zapewnianiem tego we wszystkich nowych aplikacjach od początku,
+ to jest dużo łatwiejsze, jak budujesz accessibility na start, a zupełnie co innego,
+ jak masz dużą aplikację, którą trzeba pod accessibility dostosować.
+ Także to rynek się po prostu nasyci i moim zdaniem to accessibility, to faktycznie będzie kolejne RWD.
+ No dokładnie, będzie jak z RWD, nie?
+ Że teraz to już, no raczej wszyscy wiedzą, żeby zadać to pytanie na samym początku,
+ zaprojektować aplikację pod RWD, wdrożyć ją razem z RWD i tak dalej, i tak dalej.
+ Ewentualnie, jeżeli ktoś naprawdę mówi, że nie chce RWD, no to to jest tam...
+ A zdarzają się takie przypadki?
+ Tak, zdarzają się, bo czasami to nie ma sensu, no rzeczywiście, wiesz, jeżeli twoim głównym
+ odbiorcą jest ktoś, kto używa tylko i wyłącznie kompa desktopu, to nie ma sensu, nie?
+ Po co dodatkowy hajs wdrażać w RWD, skoro ostatecznie i tak wiesz, że ta aplikacja nie będzie miała sensu na mobile.
+ Tak, i często się pojawia też sytuacja, są dwie inne sytuacje.
+ Jak się poskłada, tak się poskłada, byleby się tam dało coś kliknąć,
+ bo faktycznie mamy promil użytkowników, którzy wchodzą z komórki.
+ No, dokładnie.
+ Albo, nie, nie, nie, wyświetlcie tam tylko, żeby sobie pobrali naszą aplikację mobilną ze sklepu.
+ Natomiast w tym kontekście accessibility, no prawdopodobnie niestety takie nie będzie.
+ Nie będzie, nie będzie.
+ Więc tu po prostu będzie trzeba zawsze wziąć to pod uwagę.
+ To będzie "must have" tak naprawdę.
+ Tak, tak, tak. Więc to jest inny case, natomiast na pewno jest tym samym od strony takiej,
+ że z czasem to się po prostu stanie na tyle dużym standardem,
+ że i narzędzia i ogólna świadomość po prostu będzie już na innym poziomie
+ i wtedy te audyty na pewno tracą na sile.
+ Gdzie na pewno przyszły rok to jest coś, gdzie to będzie miało miejsce.
+ I to zarówno miejsce od strony audytów, jak i prawdopodobnie wszelkiego
+ dla już szkolenia, podnoszenie kompetencji w tym obszarze, żeby właśnie nadrobić pewne branży.
+ A ja tylko podkreślę, że warto się do tego przygotować szybciej niż później.
+ No i tak.
+ I tutaj jak ktoś ma ochotę, to może nas zapytać i tak dalej.
+ My tam z Adamem chętnie przekierujemy do odpowiednich osób,
+ albo pomożemy z takim audytem co tam zrobić, co tam sprawdzać.
+ Także możecie też gdzieś tam już się za to zabierać tak naprawdę,
+ a nie czekać na ten ostatni gdzieś tam moment, bo wtedy będzie gorzej.
+ W sensie będzie trudniej znaleźć wykonawcę, trudniej będzie to wdrażać
+ i trzeba będzie to wszystko robić na kolanie, po godzinach i tak dalej.
+ Na pewno tak będzie, dlatego zachęcamy wszystkich.
+ Natomiast wiesz, tak jak sobie patrzę, bo myślę, że możemy już domykać ten odcinek,
+ to bardzo ciekawe rzeczy na razie nam wychodzą z State of Frontend.
+ Trochę się nie spodziewałem, że wyjdą aż takie z informacji zarówno wcześniej
+ te elementy deweloperskie, teraz te elementy związane z Accessibility.
+ Przed nami na pewno jeszcze kilka odcinków, gdzie będziemy te dane wykorzystywać.
+ O, to na pewno. Pewnie będziemy się do nich odnosić przez następne miesiące dla nas.
+ Tego też jestem pewien. Teraz to już mamy po prostu wyryte w pamięci.
+ Ale wiesz, to jest fajne, bo to są liczby, a wiadomo, w świecie deweloperskim
+ liczby są najważniejsze i twarde fakty, a nie tylko nasze gdzieś tam przewidywanie.
+ Dokładnie, dlatego teraz pierwszy raz od dawien dawna możemy się tak naprawdę posiłkować
+ waszymi odpowiedziami, a nie tylko naszym doświadczeniem.
+ Więc daje to nam kompletnie nowy zasób informacji, którymi możemy tutaj się posługiwać.
+ Natomiast, wracając tak do tego tutaj głównego tematu, ciekaw jestem, w którym kierunku
+ cały ten temat ruszy i kiedy naprawdę będzie to największe boom, bo teraz jeszcze jak widzimy,
+ to to jest tak trochę powoli, ospale, pojawia się, natomiast 2.25 już prawie przed nami.
+ Chciałbym powiedzieć po pierwsze w dużej karze dla jakiegoś wielkiego korpo.
+ Nie chciałbym, żeby to się wydarzyło.
+ Dla jakiegoś wielkiego korpo, ale na szczęście te wielkie korpo dbają raczej
+ o to accessibility już od dłuższego czasu, więc to się raczej nie wydarzy.
+ Myślę, że akurat to jest chyba jedna z tych niewielu rzeczy, które korporacje
+ prawdopodobnie są lepiej przygotowane niż ktokolwiek inny, bo musieli już to przeżywać
+ wcześniej, różne pozwy, niepozwy, więc to jednak uderza w takie typowe, standardowe firmy.
+ Jestem ciekawy, czy będzie jakaś strona Unii Europejskiej uprzejmie donosze
+ o braku accessibility na danych stronie internetowej.
+ Myślę, że to wszystko przed nami i tym niemiłym akcentem możemy zakończyć dzisiejszy odcinek.
+ Tak jak Andrzej tam wcześniej przypominał, w razie gdyby były jakiekolwiek pytania,
+ to śmiało piszcie do nas, zostawiajcie komentarze, wysyłajcie maila na podcast@tsh.io
+ i na pewno będziemy w stanie tutaj odpowiedzieć, podrzucić jakieś pomysły.
+ I będziemy dla Was, uwaga, dostępni.
+ Andrzej cały odcinek czeka na to, żeby to wrzucić.
+ Przebłysk czegoś tam.
+ Przebłysk geniuszu.
+ Nie chciałem sobie sam spróbować, ale dziękuję, że to powiedziałaś.
+ Nie ma za co. Tym miłym akcentem możemy kończyć odcinek. Dzięki wielkie i do usłyszenia.
+ Cześć.

@@ -1,0 +1,947 @@
+ brakuje tego pociągnięcia, tego procesu.
+ Na przykład wchodzimy tylko w ten etap, o, rozmroziliśmy mięso, ale już nie tykamy go.
+ Nic więcej nie robimy.
+ Nie ma ani bigosiku, ani potem ponownego zamrożenia.
+ Nie ma, nie wiem, spisania jakiejś
+ recepty, jak ten bigos w ogóle zrobiliśmy, żeby potem móc go w razie czego,
+ jak gdyby trzeba było gdzieś indziej go odtworzyć, to żeby można było zrobić taki sam bigosik.
+ Widzę, że to jest najlepsze rozwiązanie, no to powiem innym.
+ I już, załatwiona sprawa i tak, i wdrażamy tę zmianę.
+ Wszyscy zobaczą, że to jest najlepsze rozwiązanie.
+ Chyba, że nie jest.
+ Też może być, to dodatkowa jest komplikacja.
+ Tak, wtedy wchodzimy w dyskusję.
+ Niech maruzi w tym zespole, w którym jest.
+ To jest temat na inny odcinek, jak takich ludzi zwaniać.
+ Takiego odcinka nie nagramy.
+ Nie, to jest bardzo dobry temat.
+ Witam wszystkich w kolejnym odcinku Taby vs. Spacie.
+ Adam Polak, Andrzej Wysoczański.
+ Caließlich pracujemy w The Software House, gdzie pomagamy klientom budować fajne appki.
+ No a po godzinach staramy się dzielić całą tą zdobytą wiedzą właśnie z wami.
+ Andrzej, dzisiaj będzie dość ciekawy temat.
+ Jak zawsze.
+ Znaczy każdy temat jest ciekawy.
+ No tak, no to jest prawda, wycofuję się.
+ Natomiast dzisiaj będzie nie typowy temat, o nie typowy, tak.
+ Temat, o którym na pewno jeszcze nie mieliśmy okazji mówić, a temat, w którym można
+ powiedzieć, że my mamy do czynienia na co dzień, a powiedziałbym nawet, że każdy
+ developer, wcześniej czy później, każda osoba pracująca w IT, będzie miała
+ również z nim do czynienia.
+ No to bardzo ciekawe.
+ Chodzi o zmianę.
+ Na pewno nie frameworka.
+ Nie, nie, nie, aczkolwiek to też jest pewna zmiana.
+ Wyobraź sobie, że musisz wprowadzić zmianę w postaci
+ kompletnie nowego frameworka do swojego projektu, czy do całej organizacji.
+ Jak tak naprawdę przez to przejść.
+ I to, co zrobimy dzisiaj, to postaramy się właśnie odpowiedzieć na to pytanie, po
+ trochę opowiadać nasze doświadczenia, pokazać, że tak naprawdę, wiesz, jakie
+ kroki trzeba przejść, no i również jakimi problemami można się spotkać.
+ Natomiast, no, my mamy pewien zestaw wiedzy.
+ No, TSH ma już trochę osób, natomiast nie jest na pewno firmą bardzo, bardzo dużą.
+ Z tego powodu posiłkujemy się znowu gośćmi.
+ I dzisiaj odcinek specjalny, bo mamy aż dwóch gości specjalnych.
+ Na początku chcieliśmy mieć tylko jednego, ale jednak wyszło, że lepszy będzie tak
+ naprawdę z zespół. Oni po prostu nie chcą bez siebie występować i tyle.
+ Tak naprawdę o to chodziło. Ale coś w tym jest, bo praktycznie zawsze,
+ wiesz, jak szukasz jednego, to znajdziesz też drugiego.
+ To jest dobre spostrzeżenie.
+ Jest z nami Krzysztof Rakowski, platform and technology director w EMAC,
+ oraz Paweł Rakowski, team leader również w EMAC.
+ Chłopaki, miło was ściągnąć do odcinka.
+ Trochę nam zajęło, żebyście tak naprawdę z nami coś nagrali,
+ więc tym bardziej po prostu Ija i Andrzej się cieszymy.
+ Tak na start, trochę o sobie.
+ Czym się zajmujecie, co robicie zarówno w pracy, zarówno w EMACu, jak i poza nim.
+ Cześć, dziękujemy za zaproszenie.
+ EMAC to jest jedna z największych firm e-commerce w Europie
+ południowo-wschodniej. Jesteśmy obecni w Rumunii, w Bułgarii, na Węgrzech.
+ Mamy około siedmiu tysięcy pracowników w całej grupie.
+ A tutaj w Warszawie mamy Hub IT.
+ Trzydziestu kilku pracowników, którzy
+ wykonują oprogramowanie na rzecz całej naszej grupy.
+ W związku z tym mamy taką ciekawą perspektywę, bo z jednej strony duża
+ korporacja obecna na wielu rynkach rozbudowane struktury, ale z drugiej
+ strony ten nasz dział tutaj jest taki trochę startupowy.
+ Mamy dużą autonomię.
+ Mamy dużo takich spraw, którymi możemy sobie sami zarządzać.
+ Więc również w kontekście tych zmian mamy widok na to, jak te zmiany wprowadzać
+ w dużej organizacji, jak i w takim mniejszym zespole.
+ I macie tutaj jeszcze taki arcade machine w kuchni, gdzie można sobie grać w gierki.
+ To jest bardzo fajna rzecz, zapraszamy.
+ To o tej zmianie też możemy pogadać, bo to biuro sami projektowaliśmy.
+ Co jeszcze jest ciekawe, to poza tym, że pracujemy w EMAG, też już od ponad trzech
+ lat wspólnie nagrywamy Nerd Management, czyli podcast dla przyszłych i świeżo upieczonych
+ liderów IT, no bo wiecie jak to jest.
+ Zresztą nagrywaliście taki odcinek.
+ Jest ciężko, dokładnie.
+ Często jest tak, że jest sobie dobry specjalista, który zostaje beznadziejnym
+ liderem i my próbujemy od tych trzech lat dostarczyć tą wiedzę.
+ Przecież to jest naturalna ścieżka kariery, że jesteś dowoloperem, kodisz i musisz
+ zostać liderem albo menedżerem. Właśnie nie, można inaczej i o tej zmianie
+ też możemy pogadać.
+ O tak, można zostać architektem i projektować biura.
+ No właśnie, jakim jesteś liderem.
+ No ale właśnie chłopaki, zmiana, główny dzisiejszy temat.
+ To jest super to, co powiedział Krzysiek, że z jednej strony jesteście
+ małą firmą, z drugiej strony jesteście o wiele większą niż my.
+ Jak sobie tak szybko policzyłem w głowie cyferki, to z jednej strony jesteście takim
+ TSH 10 lat temu, a z drugiej strony jesteście takim TSH pewnie za 10 lat.
+ My gdzieś jesteśmy idealnie po środku, w tym momencie jakieś 350 osób, więc
+ dokładnie 20 razy mniej, a jednak mam wrażenie, że ten temat takiej zmiany
+ całościowej, pomimo wszystko ma dość, ten rozmiar jednak będzie miało dość duże
+ doświadczenie, bo przykładowo, jak jednym z takich większych wyzwań, z którym
+ pamiętam, kiedy się spotykaliśmy, to nie wiem, było właśnie chociażby to, co Andrzej
+ powiedział, wprowadzenie nowej technologii framework'a, jak byliśmy taką firmą 40-30
+ osobową, to to kurcze było po prostu takie jak motorówka, wprowadzamy z winni.
+ Natomiast w tym momencie już przy tych 350
+ osóbach widzimy pewne takie spowolnienie i nie potrafię sobie nawet sam wyobrazić,
+ jak to wygląda przy 7 tysiącach osób.
+ Co ciekawe, główne takie aspekty są takie same, ale to, co jest ważne i moim zdaniem
+ na co warto zwrócić uwagę i co też odnosi się do tego, jak powiedziałeś, że takie
+ zmiany technologiczne można łatwo wprowadzać w małej grupie, że my wywodzimy się
+ i jesteśmy takimi organizencjami technologicznymi.
+ Ważna jest merytokracja, osoby, które wiedzą dużo na ten temat
+ mają taki pewien autorytet, ich się słucha
+ i taką intuicyjnym podejściem dla nas jest to, że jeżeli ja wiem, jakie jest
+ najlepsze rozwiązanie, to jeżeli powiem innym, że słuchajcie, to jest najlepsze
+ rozwiązanie, to oni to przyjmą, bo też ocenią to, że faktycznie tak, to jest gość,
+ który się zna na tym, to jest najlepsze rozwiązanie i obiektywnie możemy to ocenić,
+ więc idziemy w tym kierunku. I to jest coś, co często działa
+ w małej grupie ludzi, specjalistów.
+ Właśnie ze względu na tę merytokrację, ze względu na ten szacunek do wiedzy,
+ ale w większych grupach nie działa i też często w przypadku zmian, które nie są aż
+ tak bardzo techniczne, tak bardzo konkretne, że możemy łatwo ocenić, co jest
+ lepszym rozwiązaniem, co nie, to też to intuicyjne podejście nie działa,
+ a niestety często my jako, czy to
+ deweloperzy, czy menedżerowie, zwodzący się z tej ścieżki deweloperskiej,
+ tak intuicyjnie do tego podchodzimy, że widzę, że to jest najlepsze rozwiązanie,
+ to powiem innym i już, załatwiona sprawa. I tak, i wdrażamy tę zmianę.
+ Wszyscy zobaczą, że to jest najlepsze rozwiązanie.
+ Chyba, że nie jest.
+ Też może być, to dodatkowa jest komplikacja.
+ Tak, wtedy wchodzimy w dyskusję.
+ Natomiast, wiesz, ja się sto procentowo zgadzam w tym, co powiedziałeś, nie, bo to
+ jest taki świetny przykład, że bardzo często zakładamy, że to wprowadzenie zmiany to jest
+ tylko tak naprawdę przekonanie innych, że tak należy robić, nie.
+ Dobry przykład.
+ Jest wiele firm, które bardzo chciało albo chce wprowadzić coś takiego jak Kultura Devops.
+ Wiele firm mówi, że ma Kulturę Devops, bo ktoś tam jakaś osoba kiedyś przyszła i
+ powiedziała macie robić tak i teraz wszyscy zakładamy, że wszyscy to robią, po czym po
+ jakimś czasie weryfikujemy, czy to się naprawdę dzieje i okazuje się, że w sumie
+ to dalej to robi tam jedna, dwie osoby, bo wszyscy idą do niej, cała reszta nie ma
+ pojęcia. Ale idą z kulturą.
+ Tak, jest pełna kultura, tak, tutaj, wiesz, mościpanie i tak dalej, jak przechodzimy.
+ Proszę mi zrobić ten deep play.
+ Proszę bardzo o te CI/CD.
+ Jest kultura, nie, ale widać po prostu, że ten takie przekonanie, że ta zmiana to jest
+ tylko tak naprawdę wybranie opcji,
+ takie głośne powiedzenie, ok, to jest ta opcja, w którą idziemy i że to jest wszystko,
+ że to niestety tak nie działa.
+ Może to zadziała w tej mniejszej, takiej, nie wiem, w małym projekcie, czy na przykład
+ w firmie, to jest chyba, jak było takie 20-30 osobowe, to to bardzo fajnie gadało.
+ Przechodzimy, mówimy, nie, ok, robimy, dzieje się, nie, nagle cała firma, kurcze,
+ przeszła na Reacta, nie.
+ Teraz sobie trochę nie wyobrażam, nie, że gdybym powiedział tak na firmę 350-osobową,
+ nie, hej, od jutra przestajemy używać Reacta, przechodzimy na Sveld.
+ No, ale to też, wiesz, to się łączy z jakąś tam
+ z kompetencjami, wiesz, z wdrożeniem tych osób, nie, przy takiej dużej zmianie, nie,
+ bo to już jest wtedy rewolucja tak naprawdę, a nie wprowadzenie jakiejś małej zmiany,
+ którą sobie możemy od tak zrobić, nie wiem, 20 osób, 30 osób, ok, przeszkolić ich,
+ zrobić sobie jakiś timeline, tyle i tyle, a przeszkolić setki osób, no, to już jest
+ duże, duże wyzwanie, nie.
+ Wiesz, to jest jeszcze przede wszystkim kwestia i czasu i skali, bo jeżeli mówimy o
+ ekosystemie, który ma, nie wiem, kilka aplikacji, masz kilka projektów, spoko,
+ da się zrobić, ale kiedy na przykład u nas w ekosystemie to jest ponad 250 aplikacji,
+ kilkaset tysięcy serwerów, maszyn złomu fizycznego, sporo chmury,
+ to nie jest takie proste, żeby, żeby tym zarządzić, w ogóle już sama,
+ samo podejście do zarządzania tego i też, wiecie, kiedy rośniemy na przykład szybko,
+ to pojawia się pewien problem, no, bo pojawia się dużo więcej ludzi i zaczyna,
+ przyzdarza się, że wiele osób robi to samo i wtedy okazuje się, że masz kilka rzeczy,
+ które robi podobne rzeczy w systemie,
+ a nie powinno i teraz co z tym zrobić, jak tym zarządzić, to musisz to siłą rzeczy
+ ogarnąć.
+ Wiesz, takie komunikacja, synchronizacja tak naprawdę, świadomość, taka trochę
+ transparentność tego, co się w ogóle dzieje, tak naprawdę, śledzenie,
+ że nagle nie masz, kurczę, dwóch zespołów pracujących na tą samą zmianą, każdy robi
+ po swojemu, każdy robi w inny sposób i nagle w którymś momencie dochodzą do tego
+ punktu, kiedy próbują to ogłosić, ok, to teraz robimy w taki sposób i nagle się jest
+ ten konflikt, nie, że robimy w taki, nie no, nie, nie, nie, nie, robimy w taki, nie.
+ Nie, my nie jesteśmy na to gotowi, musielibyśmy tam pół rzeczy przeoleć, żeby to, żeby to
+ zmienić, nie. Natomiast dla mnie, wiesz, to jest właśnie bardzo ciekawy, ciekawy myśl,
+ którą tutaj powiedzieliście, że to jest trochę taki, dla mnie ta zmiana,
+ to jest naprawdę taka często dość rozbudowana roadmapa, proces, który naprawdę
+ trzeba, zanim w ogóle do tego podejdziemy, to przemyśleć, co jest takie, jakie są
+ niezbędne kroki, żeby w ogóle dojść do tego punktu, kiedy możemy naprawdę
+ powiedzieć, że ok, zmiana została przeprowadzona, wszystko działa, jest ok, nie,
+ że to nie jest takie hop-siób, w szczególności w organizacji, gdzie,
+ więc ja sobie potrafię wyobrazić, że nie wiem, któregoś dnia EMAG decyduje się, że, nie wiem,
+ załóżmy, że jesteście w chmurze i decydujecie się, że przechodzicie na ompremisy
+ w drugą stronę, nie, i, no tak, no prosto powiedzieć, przejdźmy na chmurę albo
+ przejdźmy na ompremisy, no co to za, co to, to jest skomplikowane?
+ Wszyscy, jak się zna, no to jak powiedział, że trzeba przejść, no to przechodzimy.
+ Tylko wtedy liczby się nie zgadzają.
+ A tam liczby, o czym ty mówisz, od kiedy liczby są ważne?
+ Ale to jest właśnie istotne, że czasem liczby są ważne, a czasem zupełnie inne
+ rzeczy i to jest kolejny z tych punktów, że do różnych, niektórych osób przemówimy
+ liczbami i to będzie dla nich wystarczające, a inne osoby w ogóle nie będą
+ zainteresowane liczbami, tylko coś innego będzie dla nich ważne.
+ Emocje, ich interesy, ich przyszłość.
+ Ktoś, nie wiem, bardzo dużo inwestuje w swój rozwój właśnie w technologie chmurowe,
+ a my teraz mówimy, że przechodzimy na on-premises i ta osoba nagle widzi, że jej
+ przyszłość jest niepewna w tej organizacji, więc to też jest kolejna rzecz, że trzeba
+ dużo rozpoznać takich interesów, niepokojów, dlaczego ta zmiana może być
+ ważna, może być korzystna dla określonych grup ludzi, a dlaczego dla innych może być
+ zagrożeniem, niepokojem i też trzeba się do tego odnieść.
+ No właśnie, bo wiesz, bo to jest
+ tak naprawdę każda zmiana, którą wprowadzamy, ona będzie miała, ona będzie wpływać na
+ szereg różnych czynników, nie, ona może wpływać na, zarówno na innych pracowników,
+ ona może wpływać na nasz, nie wiem, sposób, jaki operuje nasz biznes, ona może nawet
+ wpływać na kierunek rozwoju całej firmy, nie, i tak w zależności od tej skali, nie, to,
+ to będzie miało tutaj ogromne znaczenie, nie, i teraz, wiesz, dużo mówimy o takich,
+ powiedziałbym, zmianach mocno też
+ organizacyjnych, menedżerskich, nie, przenosząc to na taki, powiedziałbym,
+ prostszy, prostszy pole, nie, taki typowy projekt, nie, nawet te zmiany mogą, zmiany
+ w projekcie mogą znacząco wpływać na, na to, jak pracujemy.
+ Taki prosty, prosty przykład,
+ jest taki trend, który swego czasu, wydaje mi się, że Google to mocno
+ zapoczątkowało, żeby odejść od, może nie do końca, że w projektach nie ma QA-ów,
+ testerów, tylko ten, to inaczej, inaczej tak naprawdę to działa, nie, że wiesz,
+ że bardziej jest to przesunięte na stronę
+ deweloperów, bardziej, żeby oni dbali o to, to co wytwarzamy ma działać, a na samym
+ miejscu dopiero jest taki, powiedziałbym, to
+ bezpiecznik w postaci osoby, która daje tą pieczątkę na przykład, nie,
+ i dla wielu firm taka zmiana to jest ogromny proces, nie, pomimo że, wiesz,
+ technicznie to może tykać jednego projektu, ale teraz wejść do tego projektu i
+ wytłumaczyć wszystkim, ej, od tego momentu byliście, do tego momentu byliście
+ przyzwyczajeni, że, nie wiem, macie zawsze dostępnego, nie wiem, DevOpsa, QA-a,
+ no a od za tydzień już nie.
+ Musicie przejąć jego, jego gdzieś tam obowiązki też.
+ Wiesz, tutaj nie wchodźmy teraz, czy to jest dobre czy złe, tylko bardziej chodzi o tą
+ zmianę, zmianę taką właśnie dla przykładu, nie.
+ No to jest, to jest moim zdaniem ciekawe,
+ jak to jest wprowadzane właśnie w tak dużych firmach, jak Google, na przykład, nie.
+ Wiesz, no przede wszystkim musimy sobie
+ uświadomić, że zmianą, zmianą jest wszystko, nie, jedyną pewną rzeczą w życiu jest
+ zmiana i teraz często się przyklejamy do projektów na zasadzie,
+ no ja to robię, ten projekt i on będzie trwał sobie dwa, trzy lata, bo często w
+ dużej skali te projekty się przeciągają, no to jak się rozsiądę, będzie mi wygodnie,
+ to będę po prostu tam robił.
+ To już zawsze tak będzie przecież, tak samo, nic się nie zmieni przecież.
+ No i właśnie, teraz trzeba uświadamiać, że po pierwsze, przypominać po co to robimy,
+ gdzie chcemy dojść, gdzie idziemy, co nam to daje i te rzeczy, jeżeli mają ręce i nogi,
+ większość ludzi, którą znam w naszej branży, no to są ludzie, którzy chcą zrobić coś
+ sensownego, to nie są, jest mało takich, którzy, no ja sobie przyjdę, posiedzę, podłubię i
+ wyjdę. I popykam coś tam, no.
+ Dokładnie, i teraz jeżeli ludzie chcą robić rzeczy, które mają wartość, które są
+ sensowne, które coś, coś wnoszą i dają realne efekty,
+ no to oni chcą wiedzieć po co i teraz taka zmiana, jeżeli jest sensowna,
+ przychodzi z ich punktu widzenia, to jest to, co Krzysiek mówił, nie, że, że do każdego
+ trzeba dotrzeć trochę inaczej, bo każdy ma inne motywacje, inne podejście, inne
+ założenia w ogóle, po co on pracuje w tej firmie.
+ Jeżeli chce się do niego, jeżeli się do niego dotrze i teraz ta zmiana ma sens,
+ no to przyjmie to dużo lepiej niż na zasadzie, jak przecież słuchaj, od dzisiaj
+ robisz tak, to jest, opór zawsze by się pojawił.
+ Nie psuj mi, wiesz, super fajnego, prostego
+ podejścia, że po prostu wchodzisz do projektu i mówisz, robicie tak, nie?
+ Bo teraz okazuje się, że mam jeszcze więcej rzeczy wyjaśniać, to jest skomplikowane.
+ Tak fajnie było na początku.
+ Ale fajną rzecz ty powiedziałaś, że faktycznie podejść do każdej osoby,
+ z jej perspektywy trzeba na to popatrzeć, nie, bo każda zmiana
+ na start to jest, nie, nie, nie, ja tego nie
+ potrzebuje, ja tego nie chcę, nie, zawsze jest ten moment obrony
+ dewelopera czy kogokolwiek innego. Każdego, każdy będzie się bronił, nie?
+ Tak, że nie chcę zmiany, nie, jestem przyzwyczajony do tego, to mi działa, nie?
+ I faktycznie przynieść ten worek
+ pozytywnych argumentów, po co, po co to wprowadzamy, gdzie nas to zaprowadzi,
+ ale z perspektywy każdej osoby, nie?
+ No i to jest istotne, żeby zainwestować też w menadżerów ludzi, którzy będą tą
+ zmianę ciągnąć, tych ambasadorów zmiany, to jest bardzo ważna rzecz.
+ To mnie mega, o to właśnie chciałem zapytać tak naprawdę, nie, czy, bo to co słyszę i to
+ co dla mnie tak naprawdę na mnie mocno rezonuje to, że tak naprawdę jest potrzebny
+ jakiś, wiesz, taki trochę owner, ktoś kto tą zmianę tak naprawdę pokaże, że ona
+ naprawdę może być fajna, nie, że tak przynajmniej słyszę z tego co tutaj mówimy, nie?
+ I to jest coś, co na przykład my na jakimś etapie, naprawdę u nas w TSH zaczęliśmy
+ po prostu wprowadzać, nie, że jeżeli jest powiedziane "okej, coś zmieniamy, okej, to kto
+ to będzie promował", nie? I czy ta osoba wie, że ma to promować i czy
+ czuje, że jest w stanie to promować, a nie, że kurde, wiesz, wchodzimy do jakiegoś
+ pokoju i skaner… Ty próbujesz.
+ Ty.
+ No właśnie. I to jest ten aspekt, który tutaj na początku sobie żartowaliśmy, że te
+ naturalne ścieżka, że ktoś jest deweloperem, a potem zostaje menedżerem.
+ I no właśnie. Takie osoby naturalnie mają
+ tendencję, żeby powiedzieć "słuchajcie, to jest najlepsze rozwiązanie i tak róbcie".
+ I to jest to, na co kładziemy duży nacisk właśnie w Nerd Management.
+ Chyba nawet nasz pierwszy odcinek to był, jak z
+ świetnego specjalisty nie stać się beznadziejnym menedżerem.
+ I właśnie co zrobić, żeby nabrać tych umiejętności chociażby właśnie we wprowadzaniu
+ zmiany. I to, co wspomniałeś, że zmiana to jest
+ proces, jest taki fajny, powiedzmy, wizualizacja tego wymyślona przez gościa,
+ który się nazywał Kurt Lewin w latach 40., to był taki najbardziej prostszy,
+ najbardziej prosty taki model zmiany, że to jest tak, jak
+ mięso wyjmujemy z lodówki, musimy je najpierw rozmrozić, potem musimy coś
+ zmienić w treści tego mięsa, na przykład jakiś bigos ugotować z tego.
+ No i potem wstadzamy do lodówki i zamrażamy to, żeby zachować na później.
+ I właśnie zmiana to też jest coś takiego, musimy skuć ten beton, rozmrozić to, co jest
+ teraz, potem coś tam robimy, robimy, robimy, a potem na sam koniec to jest ten punkt, o
+ którym mówiłeś, że czasem wracamy do tych starych nawyków, że musimy to właśnie
+ zamrozić, zachować tę zmianę, żeby to, co zmieniliśmy, żeby to było to nowe,
+ nowe teraz, nowe, nowy sposób działania. Żeby to tak naprawdę weszło na "new normal",
+ "new normal" takie, żeby to się stało DNA tak naprawdę w firmie w pewnym stopniu.
+ Tak, tak. I moim zdaniem uświadomienie sobie, że dużo rzeczy, które robimy, to jest zmiana
+ od właśnie gigantycznej rzeczy, jak wspomniany pomysł z przenoszeniem do
+ chmury czy w drugą stronę, do najmniejszych rzeczy, czyli na przykład, że spotykamy się
+ na tej linię o 8.45, tylko o 9.30, to też jest zmiana.
+ I naszym zdaniem, patrząc z naszego doświadczenia, jeżeli sobie uświadomimy,
+ że te rzeczy, które chcemy zrobić, to jest zmiana po pierwsze, a po drugie zastosujemy
+ jakieś narzędzia, które są wymyślone przez mądrych ludzi do tego, żeby tę zmianę
+ wdrożyć, to mamy szansę sukcesu o wiele większą, bo po prostu będziemy
+ mieli jakieś narzędzia, będziemy wiedzieli jak ludzi przekonać o tej zmiany, jak ich
+ przeprowadzić przez tę zmianę.
+ Wiesz, tutaj znowu 100% się zgadzam, bo tak naprawdę bardzo dużo fajnych pomysłów,
+ fajnych zmian, potencjalnie fajnych zmian, niestety, ale pada albo nie jest
+ wdrażana tylko dlatego, że właśnie brakuje tego pociągnięcia tego procesu.
+ Na przykład wchodzimy tylko w ten etap, o, rozmroziliśmy mięso, ale już nie tykamy go,
+ nic więcej nie robimy, nie ma ani bigosiku, ani potem ponownego zamrożenia, nie ma
+ spisania jakiejś recepty, jak ten bigos w ogóle zrobiliśmy, żeby potem mózg w razie
+ czego, jak gdyby trzeba było gdzieś indziej go odtworzyć, to żeby można było zrobić taki sam bigosik.
+ Otóż to, nie tylko, że nie wdrażamy pomysłów, ale że zaczynamy je wdrażać, coś
+ rozgrzebujemy i potem ta zmiana się nie udaje. Według badań doktora Kotera
+ z lat dziewięćdziesiątych 70% transformacji
+ kończy się porażką, 70%, to jest strasznie dużo. A z badań z 2023 roku, czyli świeżutkie
+ Harvard Business Review, 67% liderów doświadczyło w przeciągu ostatnich 5 lat
+ co najmniej jednej takiej zmiany, która nie dowiozła tych rezultatów, które były
+ oczekiwane, czyli właściwie większość zmian się nie udaje.
+ To po co wprowadzać zmiany?
+ Wiesz, tak zaczynamy zmianę i tutaj, wiesz, gatka motywacyjna, no panowie, dzisiaj
+ będziemy coś zmieniać, wprowadzimy taką super dużą zmianę, ona na 67% się nie
+ powiedzie. Nie, no musisz powiedzieć w drugą stronę, że na 33% się powiedzie.
+ Nie, nie, nie, na 67% się nie powiedzie, ale nie martwcie się, będzie super.
+ Bo teraz nie chodzi o to, po co, tylko jak, bo podchodzimy do tych zmian, jak do
+ projektów, jak do takich, do procesów. I kiedy, kiedy się projekt kończy?
+ No projekt się kończy kiedyś zrobiony, więc tak samo ze zmianą.
+ Ja bym dał inną teorię, projekt się kończy wtedy, kiedy przechodzi faktura.
+ Opłaca, jest opłacona, tak, to jest sukces projektu.
+ No ale zobacz, kiedy podchodzimy do jakiegoś
+ projektu i go robimy, kończymy go, czyli oddajemy, jest opłacony, dzięki, na razie.
+ Następny, następny, następny i tak samo jest ze zmianami.
+ Przez to, że podchodzimy do zmian w ten sposób, no to nawet możemy coś zrobić, może
+ jakaś ekipa, która coś zmieni, może wykorzysta nowe narzędzia, framework,
+ cokolwiek zmieni, ale nie pójdzie z tym dalej, nie, nie będzie tej przestrzeni na to, żeby
+ tą zmianę pociągnąć, to jak to się ładnie mówi, zinstytucjonalizować, utrwalić.
+ To jest z frameworku Cotera polecamy, właśnie 8 kroków do zmiany i właśnie
+ okazuje się, że to się nie kończy na tym, że będzie zmiana, będzie zrobione,
+ wiemy flagę i super, jest, od dzisiaj idziemy w tą stronę, tylko muszą być osoby i musi
+ być to pociągnięte, pilnowane, sprawdzane, czy ta zmiana się utrwaliła, bo to jest trochę
+ tak jak z aplikacjami czy z jakimiś pakietami narzędzi, typu nie Microsoft, Office, cokolwiek.
+ Jest tak, że firmy płacą za tego Office'a tam 365 i tam jest wszystko, a w praktyce
+ ludzie korzystają z Outlook'a, trochę z Excel'a, z jakichś podstawowych rzeczy
+ i płacą za 90 procent funkcjonalności, których nie używają w ogóle, bo
+ nikt nie przyszedł i nikt nie pociągnął tego, na zasadzie, dobra, od dzisiaj używamy tego,
+ ale jak możemy to używać, jak z to możemy wykorzystać, co jeszcze możemy z tym zrobić,
+ tego już z reguły nie ma.
+ To jest niesamowite, że jak mówisz o Microsoftie, ja sobie tak teraz w myślach,
+ myślę, no w sumie tak, mamy ten pakiet Microsoftu, a ja tam to w sumie tylko
+ czekam na tego Worda. Cała reszta to znam ikonki, że są.
+ A za Slack'a bulicie jak za zboża, a tutaj darmowe teamsy, na przykład cała pakieta.
+ A na Slack'a to ty został.
+ Dokładnie, na Slack'a to ty lepiej został.
+ My już przeżyliśmy zmianę, przeszliśmy ze Skype'a kiedyś na Slack'a, to był najlepsza decyzja.
+ Zgadzam się, tu akurat nie będę protestował.
+ Natomiast, wiecie, to, co
+ dalej tak mega ze mną tutaj po prostu rezonuje, to jest to, co powiedziałaś
+ Paweł w którymś momencie, że to trzeba też obserwować, czy to wchodzi, czy to działa,
+ czy to funkcjonuje, czy rzeczywiście tak jest i wiesz, dla mnie to jest takie świetne
+ porównanie, macie aplikację, macie app'kę, zrobiliście, zakodziliście ją,
+ zdeplayowaliście ją, ona działa, a jednak stawiacie ten monitoring, stawiacie jakiś
+ cały system, który cały non stop pozwala ci mówić, czy ona naprawdę dalej działa
+ i działa tak, jak ma działać, a nie, że z lewej, z prawej wchodzą jakieś błędy, tu
+ się wywala, okazuje się, że produkcja w ogóle nie śmiga.
+ To, a do tego, czy, wiesz, czy spełnia swoje zadanie, czy nie wiem, czy na przykład
+ ludzie z tego korzystają, czy no, ale wiesz, no tak samo...
+ Faktura już była opłacona spokojnie.
+ Ale to jest to samo jak wprowadzenie tej zmiany, tak?
+ Czy faktycznie ta zmiana wprowadziła się i wiesz, bo mogliśmy zrobić zmianę,
+ ale czy ludzie z tego korzystają, czy podążają tymi nowymi standardami?
+ No to też warto by zawsze monitorować i sprawdzać.
+ Taki maintenance zmiany, nie?
+ Ja bym powiedział nawet, że to jest ważniejsze, sprawdzać, czy ludzie używają
+ tego w taki sposób, jak byście chcieli.
+ Mało tego, dobrze było wiedzieć, jak w ogóle klienci używają naszych aplikacji.
+ To może do tego trzeba było zacząć.
+ Ale często mierzymy właśnie te rzeczy techniczne, to co ty powiedziałeś.
+ Robimy dashboardy, techniczne KPI, czy aplikacja żyje, czy nie żyje,
+ tam SLA, SLO, SLI i tak dalej.
+ Ale mało kiedy, jako deweloperzy, ludzie techniczni, liderzy, menadżerowie, na tym
+ jakby w pionie technicznym, no to co nam za bardzo obchodzi klient?
+ Co nas obchodzi, kto z tego korzysta, kto tego używa?
+ A to jest kluczowe, żeby zrozumieć, czy to w ogóle ma sens.
+ Poznać tego klienta, dla kogo my to robimy.
+ I wtedy patrzeć, czy ta zmiana faktycznie została zaadoptowana.
+ I teraz wiesz, mamy zmianę w organizacji, gdzie naszym klientem to mogą być, nie wiem,
+ deweloperzy, którzy będą to odbierać, będą wykorzystywać te narzędzia, to może być,
+ nie wiem, zarząd, który, nie wiem, robimy jakąś zmianę, która ma usprawnić tam jakieś
+ sukcesy dla nich. I okazuje się, że teraz w sumie wdrożyliśmy coś, nikt nie wie, czy to
+ działa, nikt na to nie patrzy, nikt nie śledzi, czy to rzeczywiście jest spoko,
+ czy to dobrze funkcjonuje, ale sukces jest, nie? Wdrożone, dziękuję, nara.
+ My wdrożyliśmy, my wdrożyliśmy, teraz to jest wasz problem.
+ Kurczę, jak ja tego nienawidzę.
+ W dewelopmencie, kiedyś miałem w zespole człowieka, który mówił, robota skończona.
+ Wiecie, kiedy była robota skończona, wiecie, cały pipeline, cały proces tam
+ kilkoetapowy, jego robota była skończona w momencie, kiedy on napisał swój kod.
+ Nie odpalił, nie przetestował, ale robota skończona.
+ To tutaj jest podobnie, my skończyliśmy, zrobiliśmy.
+ My wprowadziliśmy zmianę, a wy się martwcie.
+ No ale właśnie, wiecie, chłopaki, dużo mówimy tutaj, padało bardzo często to
+ narzędzia, nie, że są narzędzia, narzędzia, narzędzia, to ja powoduję, nazwijmy to trochę, nie?
+ Bo jestem pewien, że jest dużo fajnych właśnie
+ elementów, które możemy wykorzystać, żeby ten sukces to jednak nie było 60,
+ żeby to jednak nie było 67 procent porażki, tylko powiedzmy, udało nam się zejść do,
+ albo urosnąć do trochę wyższej wartości sukcesu niż 33 procent, nie?
+ Tylko właśnie, tak jak tu Krzysiek powiedział, no odpowiednie narzędzie trzeba wykorzystywać, nie?
+ No i właśnie, co mamy do zespozycji, tak naprawdę?
+ To ja bym powiedział, że to, co jest ważne, takie narzędzie najwyższego poziomu, to jest
+ właśnie ten framework do zrozumienia i wprowadzenia tej zmiany, zaprojektowania jej.
+ I tu jest oczywiście masa, są takie, z których można się certyfikować, robić jakieś
+ szkolenia i tak dalej. Ten, który uważamy, że jest całkiem fajny, bo w prosty sposób to
+ tłumaczy, to jest właśnie taki ośmiokrokowy
+ framework doktora Johna Cotera. On powstał gdzieś tam w latach 90.
+ Jest taki dosyć klasyczny.
+ Natomiast został zupdejtowany w niedawnych
+ latach ostatnio, gdzie bardziej podkreśla
+ to partycypacyjne podejście do zmiany, czyli to nie jest coś, co zarząd, czy ktoś
+ ważny przychodzi i innym narzuca, tylko
+ bierze na ten pokład zmiany te osoby, które potem pomogą, są do końca imia
+ pasadorami, czy są tymi takimi early adoptersami.
+ I tutaj jest,
+ to jest osiem kroków, które możemy sobie teraz omówić, bo to jest ważne, żeby
+ rozpatrywać to, co podejrzewamy, że to jest zmiana, żeby właśnie rozpatrzeć pod kątem
+ każdego z tych elementów i zobaczyć, w jaki sposób sobie będziemy
+ z tymi elementami pracować. To ważne, to nie jest taki waterfall, że punkt pierwszy
+ odkaczony, potem punkt drugi, potem punkt trzeci.
+ Raczej większość z nich to jest coś takiego, co musi się cały czas dziać.
+ Niektóre oczywiście mniej w tym procesie życia tej zmiany, niektóre bardziej, niektóre
+ będą bliżej początku, inne bliżej końca, ale niektóre są takie, które będą się działy
+ przez dłuższy czas. I też co jest ważne, to to, że ten framework to nie jest coś, co
+ zastąpi merytorykę tej zmiany, czyli co konkretnie chcemy zmienić merytorycznie,
+ tylko to jest bardziej taki pojazd, którym przewieziemy tę zmianę.
+ No i co to jest, jaka jest tajemnica tego
+ frameworka. Pierwsza rzecz, o której jeszcze nie mówiliśmy, a według doktora Johna Cotera
+ to jest właśnie jedna z główniejszych rzeczy, to jest, żeby stworzyć takie
+ poczucie, że to jest coś pilnego, że musimy to zrobić niebawem, że to jest ważne.
+ Deadline, trzeba dać deadline.
+ Nie, deadline nie. Deadline to jest coś, czego nie lubimy, bo jeżeli mamy
+ deadline bez wyjaśnienia, czemu ten deadline, to niestety to się nie uda.
+ Ale to poczucie,
+ ile razy jest taka sytuacja, że sobie usiądziemy i ponarzekamy na coś, pogadamy,
+ ale beznadziejnie, kurczę, fajnie by było mieć te wszystkie aplikacje w chmurze, a nie tam
+ na jakimś żelastwie i nic się z tym nie dzieje. Absolutnie nic.
+ I tak sobie narzekamy przez kilka lat na spotkaniu co miesiąc czy co jakiś czas.
+ Więc tutaj to poczucie pilności to jest to, żeby to musi być przeważnie ktoś, kto to
+ zainicjuje, czyli może to być ta osoba, o której wspomniałeś.
+ Taka odpowiedzialna za to.
+ Ktoś, kto pokaże, że
+ słuchajcie, co musimy zrobić?
+ Czemu ta sytuacja bieżąca jest zła?
+ Co się stanie, jeżeli nic nie będziemy robić jeszcze przez najbliższe dwa lata?
+ Albo na przykład jaką możemy możliwość złapać, żeby, jeżeli to zrobimy,
+ mniejsze koszty, będziemy bardziej elastyczni, jakie będą z tego benefity.
+ Coś, co nam pokaże, że powinniśmy to zrobić zaraz.
+ Nie powinniśmy z tym czekać.
+ No i właśnie, wiesz, budujemy tak naprawdę tę potrzebę, pokazanie, że to jest coś
+ niezwykle ważne. W zespole rozumie, że to po prostu ktoś wchodzi i zaczyna tłumaczyć
+ wszystkim, hej, jeżeli za to się nie weźmiemy, to nie uda nam się dowieźć tego i tego,
+ nie będziemy mogli zrobić tego i tego, zablokujemy się tu i tu.
+ To jest coś, co musimy tak naprawdę podjąć się tu i teraz.
+ No i co dalej?
+ Właśnie i co dalej? To jest to, że zakładamy, że to powinno być coś, co
+ przemówi do umysłów tych ludzi.
+ To jest to, o czym już rozmawialiśmy, że czasem to trzeba pokazać liczby,
+ żeby ci, którzy są bardziej zorientowani na liczby, to zrozumieli.
+ Czekaj, wiesz, to czemu ja o tym mówię? Ty o tym powiedz, to jest twój konik.
+ Prawdziwe liderstwo, przekazanie pałeczki.
+ Delegacja w dół.
+ Wiemy, kto lubi liczby.
+ Właśnie nie liczby, Paweł lubi ludzi.
+ Lubisz ludzi.
+ Rozgryzać ludzi.
+ Szanujemy.
+ No i dalej trzeba ludzi przekonać do tego, że to ma sens, ale trzeba do nich dotrzeć.
+ Żeby do nich dotrzeć, to trzeba ich znać, bo teraz mamy coś takiego, co się nazywa
+ profile osobowości, są różnego typu narzędzia, diski, frisy itd.
+ Używacze siebie? To są świetne narzędzia do tego, żeby zrozumieć, jak z kimś gadać,
+ do komunikacji. I teraz jeden będzie chciał dane, trzeba mu pokazać dane, pokazać mu
+ cyfry konkretne, konkrety, dlaczego tak, nie inaczej.
+ Inny będzie chciał cel, wizję, potrzebę i jakąś historię, która za tym stoi.
+ Ktoś inny będzie chciał konkret, na zasadzie informacji, co mi to da.
+ To i to. Dobra, dzięki, na razie.
+ A ktoś inny będzie potrzebował takiej świadomości, że on w tej zmianie nie zginie,
+ to też wiele ludzi podchodzi do zmiany całkiem przerażeniem i ich trzeba
+ uspokoić. Będzie dobrze, będzie dobrze, da cię radę.
+ No i potem z tych ludzi,
+ których sobie rozpoznamy,
+ to ważne, że to nie dotyczy tylko członków zespołu, który będzie brał w tym udział,
+ tylko jakikolwiek interesariuszy, czyli tych stakeholderów, mówiąc po angielsku,
+ osób, które w jakiś sposób gdzieś tam się pojawią na horyzoncie tej zmiany.
+ I chodzi o to, żeby zebrać taką koalicję osób,
+ taki komitet sterujący, taką grupę osób, której będzie zależać na tym, żeby tę
+ zmianę przeprowadzić. Mają w tym jakiś interes.
+ Przez interes mam na myśli, że wiedzą, że to będzie dobre dla nich osobiście,
+ dla organizacji, że warto to zrobić.
+ I oni będą tym takim zalążkiem tej zmiany.
+ I co ważne, że budując grupę tych osób,
+ żeby ta grupa była różnorodna, czyli diversity,
+ ale w takim naprawdę praktycznym ujęciu.
+ Mamy przykład ze zmiany, której jesteśmy w trakcie u nas w firmie teraz.
+ I w takim właśnie komitecie sterującym mamy osoby, które są na różnych poziomach.
+ Mamy menedżerów, mamy developerów, mamy osoby, które zajmują się produktem, mamy
+ osoby, które zajmują się technologią.
+ Konsultujemy to z osobami, które są gdzieś tam w ogóle w innym miejscu w
+ organizacji, czy osoby z zewnątrz i
+ taka grupa pozwala zobaczyć sprawy z różnej perspektywy.
+ Nie jest taka homogeniczna, jak czasami się zdarza w organizacji, jak w naszej też,
+ że jest jakieś grono dyrektorów, które podjęło decyzję i przedstawia zmianę.
+ Albo jakieś tam grono menedżerów.
+ Czasem się tak zdarza, takie tradycyjne podejście.
+ I właśnie nie o to chodzi.
+ Chodzi o to, żeby na samym początku już
+ mieć taką grupę osób, ona nie musi być duża, ale dobrze, żeby właśnie była taka
+ różnorodna, które będą w stanie nadać tempa tej zmianie.
+ To muszą być konkretni ludzie, z którymi musicie
+ wypracować w ogóle sens, wizję, wizję i misję.
+ Jak też patrzymy w świecie korpo, duża firma, wizja, misja.
+ Się kleimy, narysujemy na ścianie, wystarczy.
+ To jest istotne, żeby
+ mieć to zbudowane, tę całą strategię, całą wizję, gdzie my w ogóle chcemy dojść.
+ Takie mięcho tej całej zmiany.
+ I zobaczcie, że to musimy mieć ludzi, musimy mieć ten sens pilności.
+ Musimy wiedzieć, jak do tych ludzi dotrzeć i dopiero się zastanawiać.
+ Dobra, jakie tutaj razem chcemy zrobić, co my razem możemy zrobić,
+ żeby tą zmianę przeprowadzić, żeby to było skuteczne.
+ Nie robimy tego sami.
+ Teraz ja powiem, że wymyślę sobie zmianę i ta moja racja będzie najmłodsza.
+ Tylko właśnie z tą całą ekipą ludzi, którzy chcą tej zmiany, którzy chcą się
+ zaangażować, nie tych, którzy marudzą, którzy narzekają, tylko z tymi, którzy są.
+ Trzeba wypracować, dobra, to jak my to zrobimy, gdzie my chcemy dojść w ogóle na
+ koniec. Czyli wychodzi na to, że najważniejsze albo na początku całej wyprawy
+ należy zebrać drużynę.
+ Jak mamy drużynę, to teraz decydujemy, gdzie idziemy.
+ Albo znaczy jak tam dojdziemy.
+ I to jest właśnie taki punkt, taki problem jajka i kury.
+ Bo tak, żeby zebrać drużynę, to musimy mieć jakąś wizję, jakąś, ale ona nie
+ będzie idealna. Zbierzemy tę drużynę i ta drużyna pomaga
+ nam szlifować tę wizję, pomaga nam odpowiedzieć na to pytanie, gdzie chcemy
+ dojść. I to bardzo fajnie działa. Mieliśmy takie doświadczenia.
+ Chociażby w ostatnio te warsztaty robiliśmy, co musieliśmy przełożyć na granie, gdzie
+ z tą grupą osób zmienialiśmy właściwie na bieżąco plan tych warsztatów,
+ cele, które chcieliśmy osiągać i
+ wizję, gdzie chcemy dojść, szlifowaliśmy ją, doprecyzowaliśmy.
+ I to jest jeden z tych punktów, czyli
+ formowanie tej wizji i kroków, które będziemy podejmować, to jest ten punkt, który
+ dzieje się cały czas i na samym początku wiemy tylko troszeczkę.
+ Jeżeli idziemy w przyszłość, no to ten lejek robi się coraz szerszy i musimy
+ posuwając się cały czas, precyzować, cały czas to odświeżać, to jest coś, co się
+ dzieje cały czas. I to
+ wiedza, gdzie chcemy dojść, przenosi nas do następnego punktu
+ właśnie z frameworku doktora Kotera, czyli
+ stworzenie, on to nazywa volunteer army, czyli takich
+ osób, które są zaangażowane i im zależy, ale to już nie jest tylko ta wąska grupa, ten
+ komitet sterujący, tylko to są osoby z całej organizacji, która oczywiście
+ podlega tej zmianie, czy która jest zaangażowana w tej zmianie,
+ z którymi będziemy rozmawiać, z którymi będziemy angażować w różnego rodzaju
+ właśnie ćwiczenia, warsztaty, będziemy im pokazywać, będziemy ich szkolić,
+ będziemy razem z nimi wdrażać tę zmianę.
+ Czy to jest taka, powiedziałabym, trochę taka grupa próbna, coś w tym stylu?
+ To może być różnie, bo to może być grupa próbna, typu na przykład zróbmy w jednym
+ zespole coś takiego, to może być rola próbna, czyli na przykład
+ najpierw QA's niech się zajmą tym tematem, bo to jest taki bardzo QA, a potem to będzie
+ rozlewać na zespoły.
+ Albo to może być
+ no po prostu jakaś grupa osób, które to kręci, jak na przykład mamy u nas
+ grupę deweloperów, którzy się bardzo interesują DDD i oni się spotykają
+ wspólnie i coś tam sobie gminią, no i to jest bardziej taka grupa, która nie ma
+ jakichś granic, tylko ci co chcą, więc to różnie, często to zależy od kontekstu.
+ Tylko to jest tak, że my nie możemy powiedzieć, że ty, ty, ty i ty idziecie,
+ robicie, a od dzisiaj wy będziecie naszymi early adopterami, tylko bierzemy tych,
+ których chcemy i teraz pojawia się często problem czy takie pytanie, no dobra, to co
+ z tymi, co nie chcą? I teraz okazuje się, że przy wielu przypadkach
+ zmian jest tak, że tych ludzi się piętnuje, że ty jesteś taki owaki, bo ty nie chcesz
+ tutaj tej zmiany z nami robić, ich można porównać do MP-ców w grach.
+ Non-player charakter.
+ Ci ludzie po prostu muszą być, bo się okazuje, że to są ci ludzie, którzy po
+ prostu oni chcą zrobić swoją robotę, wy nie macie im tutaj głowy zawracać zmian,
+ to są ci, którzy po prostu ciągną ten wózek i z jednej strony patrzy się na nich
+ tak negatywnie, że kurde, ty nie chcesz nami tutaj robić, ale z drugiej strony to oni
+ w czasie, kiedy wy będziecie tą zmianę przeprowadzać, tutaj zmieniać, testować,
+ eksperymentować, gdzie będzie nie wychodzić wam, bo to nie jest tak, że będzie pasmo
+ sukcesów i każda zmiana przejdzie cudownie, u gładko, to ci ludzie, te NPC wasze
+ będą robić w tym czasie tą robotę, która musi być zrobiona i oni są
+ bezcenni, więc nie można wyciągać ludzi na zasadzie, ty, ty, ty, ty, idziemy, mimo, że oni tam nie chcą.
+ W sumie sobie tak, to właśnie teraz myślę nie, no kurczę, gdybyśmy całą firmę
+ zaangażowali w całą zmianę, to kto by robił, właśnie.
+ Kto by w końcu płacił, wiesz, zarabiał na te faktury, nie, na koniec.
+ Ale to, co jeszcze wcześniej mówiłeś przy tym zbieraniu drużyny, mówiłeś o tych
+ marudach, żeby tutaj uważać, a nie warto czasami wziąć taką marudę
+ właśnie do drużyny, żeby nas challenge'owała cały czas i wiesz,
+ i weryfikowała te nasze pomysły w zmianie.
+ To zależy.
+ To zależy ci, czy to jest maruda z urodzenia, czy to jest smurf maruda,
+ która marudzi zawsze i nic z tego nie wynika, czy to jest ktoś, kto patrzy na coś
+ krytycznie, bardzo krytycznie, wyciąga wnioski, challenge'uje wszystko
+ i zależy mu na tym, żeby wyciągnąć jakiś konkret, żeby popchnąć to dalej, żeby
+ zabezpieczyć te tyły, żeby zrobić tak, żeby po prostu nam nie wybuchło coś w twarz
+ za zakrętem, takie osoby jak najbardziej, ale jeżeli masz smurfa marudę, to ty go nie chcesz.
+ To on niech będzie tym NPC'em.
+ Tak, niech zostanie. Dokładnie, niech robi swoje...
+ Niech marudzi w tym zespole, w którym jest.
+ To jest temat na inny odcinek, jak takich ludzi zwalniać.
+ Takiego odcinka nie nagramy.
+ Nie, to jest dobry temat.
+ To zapraszamy, zapraszamy do Nerd Management w takim razie, mamy o tym odcinek.
+ Jeżeli ktoś chce się nauczyć, to do chłopaków.
+ My takich rzeczy nie uczymy.
+ Ale chłopaki naprawdę. Też to zdarza, też to zdarza.
+ No ale wiecie, mamy drużynę, mamy
+ określonych NPC'ów, jesteśmy już na tym etapie.
+ I z tego co rozumiem, to dalej nawet nie
+ rozpoczęliśmy budować jakiegoś takiego bardziej planu wdrożenia, jakichś akcji,
+ które mają być wykonane, dopiero jesteśmy na etapie, OK, mamy zespół i wiemy, że
+ będziemy wprowadzać zmiany, jaką zmianę będziemy wprowadzać.
+ Ludzie, którzy są zainteresowani, żeby nam pomóc tak naprawdę przez to przejść.
+ No właśnie, więc to jest ta, co konkretnie
+ będziemy robić, to jest trochę ta merytoryka, która się rodzi z tej wizji.
+ I tutaj oczywiście trzeba,
+ trzeba użyć różnych narzędzi, takich już bardzo
+ będących głęboko w tej domenie, którą chcemy zmienić, żeby zorientować się, co
+ jest, jakie jest najlepsze rozwiązanie.
+ Jeżeli mamy jakąś transformację,
+ właśnie będę wracał do tego związanym z przejściem do chmury, to jakieś narzędzia,
+ które pozwolą nam koszty oszacować, jakieś tam, czy to rozwiązanie chmurowe, czy inne
+ jest dla nas korzystne ze względu na nasze potrzeby biznesowe czy technologiczne itd.
+ Jeżeli to jest coś związane chociażby tak jak teraz my
+ jesteśmy w trakcie takiej transformacji związanej z zdefiniowaniem produktów i tego
+ co w ogóle robimy, to używamy tutaj różnych narzędzi
+ właśnie, które służą do tego, żeby dobrze zrozumieć naszych użytkowników,
+ żeby dobrze zakreślić
+ te granice pomiędzy tymi produktami czy tymi flowami itd.
+ Natomiast to jest ważne to to, że i tu
+ przechodzimy do kolejnego punktu, że często są jakieś bariery, które w ogóle
+ nam nie pozwalają tego zrobić i to jest ważne, żeby umożliwić właśnie to działanie,
+ realizację tych punktów naszym zadaniem jako menedżerów, czy jako tych osób, które
+ są w tej grupie takiej inicjującej, jest to, żeby
+ usuwać te bariery, które powodują, że ta zmiana się nie dzieje.
+ Jedną z takich bardzo popularnych
+ błędów, które popełniamy jako menedżerowie, jako
+ zarząd, to, że zakładamy, że zmiana się wydarzy jakoś przy okazji, że powiemy
+ dobra, od dzisiaj robimy inaczej i ta zmiana się wydarzy.
+ A to jest tak, to co wspomniałeś, że
+ potrzebujemy na to ludzi, potrzebujemy czasu, potrzebujemy pieniędzy na to, żeby
+ się wydarzyło i to jest właśnie jedna z takich barier, które są dosyć spore.
+ Nie możemy powiedzieć zespołowi dobra,
+ zróbcie zmianę po godzinach, czy tam nie wiem w przerwie obiadowej.
+ Często to są jakieś stare nawyki, które mamy, czy jakieś narzędzia, których nam
+ brakuje, które powinniśmy sobie kupić. Brak komunikacji to też jest taka duża
+ bariera w zmianie, bo na przykład ludzie nie wiedzą, uważają dobra fajna zmiana, ale
+ nie wiemy, jak to zrobić, albo nie wiemy jaki jest w ogóle cel, gdzie dojdziemy, w jaki
+ sposób, czy chociażby właśnie ci ludzie, którzy nie zawsze chcą się zaangażować.
+ To jest ważne, że w tych zmianach będą ofiary często.
+ Ale to ofiara to nie znaczy, że ktoś, kogo musimy zwolnić, mimo że czasami trzeba to
+ zrobić. Wracamy do tego teraz, ale czasem są to osoby, które
+ może nam lepiej by się czuły w innym projekcie, albo inny był ich rodzaj zadania.
+ Więc ważne jest to, żeby to się w ogóle zadziało, to musimy sobie zdać sprawę, jakie
+ są te bariery, no i zacząć je usuwać, jedna po drugiej.
+ I to są też punkty, które,
+ to jest punkt, który dzieje się cały czas, bo cały czas będą te bariery, od początku do końca.
+ Dla mnie właśnie to pokazuje tą istotność, żeby ta grupa była tak mocno zróżnicowana.
+ Bo jednak wiele z tych takich barier, o których mówisz, to jednak menadżerowi jest
+ łatwiej wyeliminować, niż typowemu pracownikowi, typowemu, nie wiem, deweloperowi,
+ albo komuś, kto w tej całej hierarchii drabinca na pewno jest niżej.
+ Ja jeszcze pamiętam, za czasów Flesha, czyli to tam...
+ Dawno temu.
+ Dawno, dawno temu, tak? Ci, co nie pamiętają, był takie coś, co się nazywało Flesh,
+ co najczęściej było wykorzystywane do klepania gier.
+ I była taka super gra, że był taki gościu, wiesz, tutaj krawacik ten.
+ I on tylko biegł i cały jakiś czas były takie ściany i tak musiał z dyniki przebić tą ścianę.
+ Dokładnie, jak powiedziałem, że są bariery i że jest potrzebny menadżer, to mówię,
+ teraz już wiem, o czym była ta gra.
+ No, trochę to tak jest.
+ Ale z drugiej strony też jest tak, że my gdzieś tam, będąc na szczycie tej organizacji,
+ dla menadżerów często jest tak, że dzieje się coś cały czas.
+ Bo ktoś tam nam zraportuje jakieś spotkania i tak dalej.
+ I wydaje nam się, że dzieje się ta zmiana, codziennie coś jest związane z tą zmianą.
+ Ale dla osób, które są gdzieś tam w innym miejscu organizacji, czy właśnie tych
+ deweloperów, to może być tak, że oni przez trzy miesiące nic nie słyszą o tej zmianie.
+ Więc nie wiedzą, czy ona się nadal dzieje, czy nie.
+ I to też jest istotny punkt.
+ Czekaj, ja tutaj wszystko ogariam, możesz powiedzieć o tym "generate short-term wins", tak?
+ No to ja wszystko ci ciągnę, zawsze tak dogadujemy, co kto weźmie.
+ Dobra, okej.
+ Czyli wracając do
+ fejmorku naszego kochanego doktora Kotera, kolejny punkt to jest właśnie to, że musimy
+ mieć te takie short-term wins, że coś się będzie działo, coś osiągnęliśmy
+ i musimy to cały czas komunikować, żeby te osoby, które nie są tak
+ bezpośrednio w tym kotle tych zmian, nie są w tym komitecie sterującym, nie
+ uczestniczą w tych dziesiątkach spotkań, no żeby widziały, co robimy i żeby te
+ zobaczyły, że są jakieś sukcesy na tej drodze, że się cały czas poruszamy, żeby
+ było to, no może wrażenie to złe słowo, bo sugeruje, że to nie jest nierealne.
+ Ta świadomość, żeby była ta świadomość, ta informacja.
+ Ja już sobie to wyobrażam, jak to wygląda.
+ Chłopaki, już sobie to naprawdę, wiesz, oczami wyobraźni.
+ Tutaj, wiesz, są takie małe milestoney.
+ Osiągacie jeden i nagle, wiesz, spotkanie i tutaj
+ fajerwerki, osiągnęliśmy pierwszy punkt, krok numer jeden.
+ To dokładnie o to chodzi, bo ludzie muszą
+ czuć, że to jest, że teraz, że coś się dzieje, a dwa, no muszą mieć fun z tej pracy,
+ muszą mieć satysfakcję, a co daje większą satysfakcję niż zrobienie.
+ Mieliśmy problem, już go nie mamy, jest rozwiązany, jest lepiej niż było.
+ Zmiana została, jakaś tutaj mała część przeprowadzona i już czujemy, że to jest fajne.
+ I przez to chcę tym ludziom oczywiście dalej robić kolejne kroki.
+ A jeżeli my teraz czekamy i po trzech miesiącach nic się nie dzieje.
+ Patrz Andrzej, mamy jakąś barierę, nie?
+ Tutaj przychodzi menadżer, rozwiązuje, świętujemy, że już pozbyliśmy się tej bariery.
+ I do następnej. I do następnej.
+ Ale to też jest ta różnica
+ pomiędzy dużą organizacją, a małym zespołem, bo jeżeli pracujemy w zespole, to jesteśmy
+ w porządku, mamy jakieś daily, rozmawiamy o tym, wszyscy wiedzą, co się dzieje.
+ A w przypadku dużej organizacji to często jest tak, że właśnie w różnych miejscach
+ dzieją się różne rzeczy i
+ czasami ten, na przykład ten ktoś na górze tego nie komunikuje.
+ To jest też zadanie menadżerów, wszystkich, przez wszystkie szczeble idących, że jestem
+ w stanie zrozumieć, że z różnych przyczyn, nie wiem, nasz WP nie zawsze wszystko
+ komunikuje bardzo często.
+ Więc moim zadaniem jest to, żeby od niego się dowiedzieć, żeby zakomunikować
+ do moich team liderów, czy do moich ludzi, ich zadaniem jest to, żeby to jeszcze raz
+ wytłumaczyć swoim deweloperom i jeszcze raz to naświetlić i żeby robić to często.
+ To moim zdaniem jest akurat mega ciekawe to, co teraz mówisz, bo bardzo często jest
+ takie przekonanie, że obowiązkowo to właśnie ta osoba na samej górze, to musi to
+ tak aby przelać na wszystkich, całą organizację.
+ Jest takie przekonanie.
+ To jest takie takie złudzenie.
+ Właśnie jednocześnie powiedziałaś i to moim zadaniem też jest prawda, że często
+ właśnie ta osoba na samej górze okaże się, że może nie mieć aż tyle czasu, żeby za
+ każdym razem w pełni transparentnie o wszystkim informować.
+ I nagle się może okazać, że mamy jedno spotkanie na pół roku, gdzie powiemy o tym,
+ że takie zmiany wprowadziliśmy, a to w międzyczasie tak naprawdę
+ w tych zmianach mega dużo działo, tutaj jakieś były mniejsze, większe sukcesy,
+ które się udało osiągnąć, tutaj jakiś nie wiem, mieliśmy nie wiem szereg metryk do
+ spełnienia, udało nam się na 10 spełnić 7, ale dopiero za pół roku powiemy o tym, że
+ udało nam się to zrobić.
+ Moim zdaniem obowiązkiem każdego menedżera jest to, żeby zbierać te informacje, żeby
+ dowiadywać się od swojego szefa, co się dzieje, co robimy, szukać tego kontekstu dla
+ mojego zespołu, czemu to jest ważne, czemu to jest ciekawe i komunikować to w dół, a
+ nie oczekiwać, że nie wiem, tam VIP zleci jakiegoś newslettera, żeby się wszyscy
+ dowiedzieli, zwłaszcza, że przeważnie to jest za późno, to jest już jakieś takie
+ przerobione i ludzie nie są usatysfakcjonowani, że się dowiadują o
+ czymś późno i z jakiegoś właśnie takiego korku maila, więc to trzeba cały czas
+ trzeba z tą informacją spływać w dół.
+ Tylko tam jest jeszcze jedna rzecz, bo często
+ brakuje zrozumienia i perspektywy z dołu, czyli my chcemy informacje, gdzie ta zmiana,
+ mówcie nam, ale z drugiej strony często zespoła, zespoły nie mają świadomości, że
+ kiedy to jest zmiana organizacyjna, zwłaszcza w dużej organizacji, to mamy
+ różne działy, te działy mogą pracować jak różne firmy, funkcjonować zupełnie
+ inaczej i teraz u nas, na naszym potwórku coś działa, ale gdzie indziej to jest
+ rozgrzebane tak, że tam wymagana jest wrzucenie bomby, zaoranie połowy rzeczy
+ i tam jest potrzebna rewolucja i teraz, kiedy mamy zmianę organizacyjną w dużej
+ organizacji, to zrozumienie jest kluczowe, że dobra, my pracujemy tak, my mamy tutaj
+ większość rzeczy ogarniętych, ale jest jeszcze pięć innych działów, to jest
+ kilkaset albo kilka tysięcy osób i teraz, żeby oni się dopasowali, żebyśmy my razem
+ mogli jechać w tą samą stronę, też jest kluczowe, bo to daje taką rzecz, że
+ zmniejsza oczekiwania pod kątem czasu, bo kiedy jest zmiana zakomunikowana w
+ organizacji, idziemy w tą stronę, wyznaczony kierunek, strategia, mamy ten plan,
+ już tutaj ludzie koło tego biegają, no to budujemy oczekiwania i teraz, kiedy
+ ludzie na poziomie developerów, zespołów, no mają oczekiwania i chcą tej zmiany, bo
+ wiadomo, będą ci, którzy się będą opierali, ale będą ludzie, którzy chcą tej
+ zmiany, to inaczej będą na to patrzeć, kiedy będą rozumieć
+ perspektywę organizacji i to, co musi się wydarzyć, że my to jesteśmy jednym tutaj
+ kawałkiem, a reszta to nie jest inny dział, którego my nie lubimy i się z nimi kłócimy,
+ tylko to pójdziemy, płyniemy w jednym statku, w jednej łódce i teraz oni muszą
+ też dostosować, to zajmuje czas i wtedy okazuje się, że to, że coś trwa trzy
+ miesiące, pół roku, to i tak może być super w skali świata organizacji i w
+ porównywaniu zmian, my na przykład, jak porównawialiśmy tą transformację, którą
+ teraz robimy, to element, gdzie my myślimy, nie no kurczę, ile to może trwać, to trwa
+ strasznie długo, coś nam zajęło rok, czy tam ponad rok i się okazało, że w innych
+ dużych organizacjach trwał to na przykład dwa lata, trzy lata i teraz, kiedy ma się ten
+ kontekst, tę perspektywę, to jest zupełnie inaczej się na to patrzy.
+ No właśnie i przez ten cały czas, kiedy to się dzieje, kiedy się dzieją te sukcesy i
+ porażki, bo to jest ważne, że w zmianach też będą porażki, skoro 70% zmian się
+ nie udaje, to nawet jeżeli nasza zmiana się uda, to te subprojekty, sub zmiany będą,
+ będą jakieś porażki, nie będą się pewne rzeczy udawały, więc to jest ważne to
+ i przechodzimy do kolejnego punktu, żeby
+ podtrzymać cały czas tę, tę taką prędkość tej zmiany, ale przez prędkość nie chodzi
+ o to, że biegnięcie na złamanie karku, tylko, że trzeba cały czas cyklicznie
+ działać, czyli odświeżać tę pilność, weryfikować wizję, usuwać te kolejne
+ brokady, komunikować, komunikować, cały czas komunikować,
+ znajdować cały czas te wins, mniejsze lub większe, świętować się.
+ Cały czas hype po prostu.
+ Ale to też nie chodzi o takie nakręcanie
+ po, że się cieszymy, że zrobiliśmy jakąś pierdołę,
+ tylko, żeby cieszyć się z tych rzeczy, które faktycznie są warte cieszenia się,
+ bo faktycznie jak przyjdzie menedżer i
+ mówi "świętujmy, kupuję wam wszystkim pizze, bo usunąłem błąd, który wcześniej,
+ usunąłem przeszkodę, którą wcześniej sam stworzyłem",
+ to nie.
+ Ale tego nikt nie musi wiedzieć.
+ Ludzie nie są głupi, ludzie nie są głupi.
+ Tak, zresztą, tak, to jest zresztą też taka nasza, nasza zasada, żeby zaotwierać
+ ludzi, którzy są mądrzejsi od nas. W związku z tym ludzie nie są głupi i się
+ domyślą. I więc cały czas musimy przechodzić przez te punkty rekrutacji zwolenników i tak
+ dalej, żeby cały czas to przyspieszenie miało miejsce, żeby to się cały czas działo.
+ Nawet jeżeli to jest tak, że mamy świadomość, że to długo potrwa,
+ no to jednak, żeby nie było takiej stagnacji przez trzy miesiące, nic się nie dzieje.
+ No i dobra, wiesz, mamy tą, wiesz, taką pełną transparentność, informowanie,
+ ludzie wiedzą, co się dzieje, nasza zmiana nie umiera, bo cały czas ją troszkę
+ podgrzewamy, dzieje się, mamy, nie wiem, ustawione jakieś milestoney, widzimy po prostu,
+ że idziemy do przodu, nie? Czy to już jest wszystko?
+ Nie, bo teraz wracamy właśnie ostatnim punktem w tym całym frameworku, jest to,
+ od czego de facto zaczęliśmy, czyli ta instytucjonalizacja,
+ czyli to utrwalenie, pilnowanie tej zmiany, bieganie koło tego, bo
+ rzeczy się dzieją i kiedy już się wydarzą,
+ to ktoś mógłby odhaczyć, w zasadzie udało się, dziękujemy.
+ Teraz zmiana numer 2348 i zmieniamy kierunek.
+ No właśnie o to chodzi, żeby przypilnować tego, biegać koło tego, pilnować, czy to ludzie
+ korzystają, czy faktycznie zmienili nawyki i żeby to zrobić, najskuteczniejszy,
+ najskuteczniejszy sposób to jest po prostu odcięcie tych starych drog, starych możliwości.
+ Jeśli miałeś aplikację A, która robiła coś, której korzystałeś i teraz
+ przesiadamy się na aplikację B, to przesiadamy się na aplikację B.
+ Do aplikacji A nie ma już dostępu, nie jesteś w stanie tam wejść, nie jesteś
+ w stanie się tam zalogować, jest to odcięte, no bo jeżeli to będzie,
+ no to zawsze będziemy robić to samo.
+ Będzie taka pokusa, żeby tam wejść z powrotem, zrobić to po staremu, bo nie wiem,
+ tutaj w tej nowej wersji jest mi trochę trudniej, nie wiem, nie miałem pełnego
+ przeszkolenia, nie chce mi się, więc wrócę tam, zrobię to po staremu, a okaże się,
+ to potem, nie wiem, spowoduje jakieś inne problemy, bo nie wiem, pomiędzy dwoma
+ aplikacjami nie ma już synchronizacji, bo ją wyłączyliśmy, nie?
+ I nagle tu jest, tam nie ma, nie?
+ Totalnie to rozumie w tym momencie.
+ Tak, no bo to brak tego przeszkolenia, często przeszkolenie z nowych systemów
+ nie wchodzi w skład z projektu, zamówiliście aplikację, a nie szkolenie z tej aplikacji.
+ Ale wiesz, wydaje mi się, że to jest taki, no dość popularny błąd mimo wszystko, nie?
+ Że wdrażasz zmianę i w tej zmianie w ogóle nie ma takiego punktu, hej,
+ że teraz musimy wdrożyć osoby wszystkich, że teraz robimy tak, a nie inaczej, nie?
+ Tylko okej, wdrożyliśmy to, przeszliśmy przez wszystkie punkty, nie?
+ Nie ma tego ostatniego właśnie, bo w tym
+ ostatnim rozumiem, że właśnie jest po ukryte to, że okej, to teraz to trzeba tak
+ naprawdę wyryć w kamieniu, wygląda to tak i tak, nie wiem.
+ Wszystkie osoby są stopniowo przeszkalane.
+ Nowe osoby też wiedzą, jak wykorzystywać
+ tego typu narzędzie, nie? I tak dalej, i tak dalej.
+ Ale mam wrażenie, że bardzo często jednak zatrzymujemy się na tym etapie, no dan
+ skończone, zrobione, nie? I nowi to se poradzą, a starzy to tam
+ przejdą na to, przejdą, kiedyś będą musieli korzystać, dadzą radę.
+ No i z reguły nie przechodzą i robią po staremu, jeżeli to były jakieś procesy,
+ procedury na zasadzie zamawiania sprzętu, no to mimo, że wdrożyli się cały system,
+ który to wszystko trakuje, ma central budżetowy i tak dalej,
+ to stary ziomek, który pracuje w firmie 15 lat, no to napisze maila do kogoś,
+ no przecież załatwi, nie? No właśnie o to chodzi, żeby nie, żeby to odciąć, nie?
+ No tam po staremu, no ja tu 15 lat jestem, no bez jaj, no.
+ Właśnie o to chodzi, żeby te możliwości takich ruchów odciąć, bo tak jest łatwiej.
+ To się skaluje, jeżeli do czegoś nie ma dostępu, nie ma dostępu do tej starej ścieżki,
+ starej drogi, ucina się tą możliwość, to czy się chce, czy się nie chce,
+ no to trzeba podążać, trzeba podążać po tą zmianą, za tą zmianą,
+ wykorzystywać ją w życiu, w pracy i do tego się zastosować.
+ Czy to będzie się wszystkim podobało? Nie musi.
+ Nie będzie.
+ Chłopaki, powiem tak, powiem tylko tyle, nie, że to jest mega fajna wiedza, nie?
+ I domyślam się, że o takich tematach i o wielu innych właśnie mówicie na Nerd Management,
+ więc jak najbardziej wszystkim, po prostu naszym słuchaczom też polecam tutaj, żeby
+ po prostu na wasz podcast posłuchać, w szczególności tym osobom, które są
+ właśnie zainteresowane jakimś takim managementem.
+ I podejrzewam, że nawet jeżeli ktoś jest po prostu
+ deweloperem, chociażby o to, żeby zrozumieć, jak wyglądają takie procesy
+ związane z zarządzaniem, z managowaniem,
+ to pewnie warto po prostu, żeby tą drugą stronę medalu też po prostu
+ znać, rozumieć, jak ona funkcjonuje, nie? I właśnie to u was na podcastie na 100%.
+ To jeżeli się zastanawiałeś, co robi twój szef kiedykolwiek.
+ Dokładnie, to zapraszamy do chłopaków.
+ Nie, że oni wam robią na złość, bo słuchajcie tam, to wam wytłumaczą, że ta
+ praca też ma jakieś swoje plusy i minusy, a na Pawła uważajcie, bo jak wiecie on usuwa
+ przed szkodem w bardzo łatwy sposób.
+ Pawł jest niebezpieczny, jak widać, ale
+ generalnie widać, że fajne chłopaki, widać, że mega fajna wiedza.
+ To jest też wiedza, którą my tak naprawdę chcemy tu promować, więc jeżeli takie
+ odcinki wam się podobają, to śmiało dawać suby, dawać okejki, komentarze,
+ bo jak najbardziej po prostu kawał takiej, nawet ja jestem pod wrażeniem
+ po prostu tego, co tutaj dzisiaj tak naprawdę, przez co dzisiaj przeszliśmy.
+ Tak, to jest ważne, że
+ to zarządzanie ludźmi w IT, ale nie tylko, to są cienie i blaski, więc są trudne tematy,
+ są łatwe tematy, tylko niewielka część z tych tematów to są takie mocno techniczne,
+ dużo to jest właśnie takich miękkich i my w Nerd Management, zapraszamy naszą
+ stronę nerd.management, więc adres dosyć prosty.
+ Skupiamy się na tym, żeby po pierwsze pomóc takim osobom, które są świeżo
+ upieczonymi liderami w IT, żeby w ogóle zorientować się, o co chodzi, jak to
+ wygląda, z czym to się, jak działać, albo takimi osobami, które rozważają, żeby
+ wejść na tę ścieżkę menedżerską, czyli specjalistom, którzy są dobrymi
+ specjalistami, którzy wiedzą, jak robić tą swoją techniczną robotę, ale myślą o
+ pójściu ścieżką menedżerską, no to też mogą się zorientować, o co chodzi.
+ To też tym, którzy nie myślą, ale dostają po prostu...
+ Jeżeli nie myślą.
+ Jeżeli nie myślą, ale dostają propozycje.
+ Słuchaj, jesteś najlepszym seniorem w naszej firmie.
+ Potrzebujemy lidera, ty się dodajesz jak ulą.
+ No i w tym momencie tracimy super specjalistę, dostajemy beznadziejnego
+ lidera i żałujemy po roku, że wszystko nam się rozsypało.
+ Bardzo popularna droga,
+ więc jak najbardziej naprawdę, widzę po prostu, że
+ pierwsze, co zrobię po tym odcinku, to wchodzę na stronkę i odpalam wasze odcinki.
+ Zapraszamy.
+ Natomiast taby versus spacje nie są tylko i wyłącznie o zarządzaniu.
+ My tutaj poruszamy też tematy o wiele bardziej istotne, jak na przykład te
+ związane z tym, co tak naprawdę wykorzystujemy podczas pracy.
+ Wiecie, ten podcast nie bez powodu nazywa się taby versus spacje.
+ On tak naprawdę jest ukrytą opcją
+ ankietową, żeby zrobić ogólnopolski test, czy tak naprawdę wygrywają taby czy spacje.
+ Jak to u was wygląda?
+ Ja bym powiedział, że wiesz co, taby robiące spacje.
+ Ale to też jest to, co Krzysiek powiedział.
+ Kiedy przychodzi się na tę stronę mocy zarządczą menedżerską,
+ to więcej się programuje w Excelu, czy w G-rze, czy w innych narzędziach.
+ No taby służą do zupełnie czegoś innego, więc jednak spacje.
+ Ciekawe.
+ Ja się tego spodziewałem, że tak zakładałem, że właśnie menedżerowie,
+ ale to jest dobre, wrzucimy sobie to do danych, zbudujemy w naszej hurtowni takie ładne
+ wykresiki, że menedżerowie są spacjom,
+ deweloperzy tabami, niektórzy spacjami.
+ Ja bym powiedział, że to jest taki szczegół
+ implementacyjny i faktycznie ważne, żeby była robota zrobiona.
+ A czy taby, czy spacje?
+ Można się umówić dowolnie, więc ja się wstrzymam od głosu.
+ Niektórzy za tą opinię,
+ Krzysiek uważaj, niektórzy za tą opinię naprawdę by cię pogonili.
+ To nie jest szczegół implementacyjny.
+ To jest bardzo istotna kwestia, to jest jedna,
+ podejrzewam, że jeżeli byś miał wprowadzać najtrudniejszą zmianę w swojej organizacji,
+ to by było właśnie wymuszenie albo tabów, albo spacji.
+ Ale jest ważne, żeby się umówić na coś tak, to jest istotne.
+ Chociaż nie zawsze to jest konieczne, można to ograć różnymi sposobami, ale tak.
+ Ważne, żeby się umówić na jakieś standardy, zresztą ostatnio mieliśmy o tym odcinek,
+ że ważne jest, żeby rozumieć, co to znaczy na przykład good enough albo co to znaczy
+ excellent i żeby wiedzieć, skalibrować sobie ten nasz celownik, gdzie celujemy na
+ tym spektrum pomiędzy excellent a good enough i w jaki sposób do tego dążymy,
+ jakie mamy standardy, jakie mamy zasady, które pozwolą nam tam dojść.
+ Do tego jesteśmy w IT, więc zamiast się kłócić, to co za problem,
+ zapięć sobie hukki na gicie, które przekonwertują tak, jak trzeba.
+ Już myślałem, że, ja już myślałem, że Paweł powie, że jesteśmy w IT i tutaj nie ma
+ problemów, bo tutaj wszystko wyjaśnia się poprzez powiedzenie "to zależy".
+ To był consulting.
+ IT to u mnie działa.
+ I myślę, że tym akcentem możemy domknąć tak naprawdę ten odcinek tutaj.
+ Chłopaki, mega dzięki za
+ to, że do nas wpadliście.
+ Super się rozmawiało.
+ Jednocześnie jestem pewien, że nasi słuchacze na pewno docenią merytorykę tego odcinka i
+ wszystko, co tak naprawdę o tym tutaj powiedzieliśmy, więc jeszcze raz dzięki wielkie.
+ Dziękujemy za zaproszenie.
+ Natomiast do naszych słuchaczy standardowo,
+ jeżeli macie jakieś pytania, piszcie w komentarzach.
+ My będziemy automatycznie robić redirecta do chłopaków.
+ Możecie też ich znaleźć na Linkedinie.
+ Tak, zapraszamy.
+ Jesteśmy na Linkedinie, na naszej stronie internetowej Nerd Management.
+ Jak wspomniałem, ale też jesteśmy na social media, zarówno pod naszymi
+ nazwiskami, jak i pod Nerd Management.
+ Jeżeli byście się kiedyś zastanawiali na jakiejś konferencji, na jakie preski warto
+ iść, to polecam na preski chłopaków.
+ I myślę, że to jest właśnie ten moment, kiedy możemy domknąć ten odcinek.
+ Dzięki wielkie jeszcze raz i do usłyszenia.
+ Cześć.

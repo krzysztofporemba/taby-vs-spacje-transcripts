@@ -1,0 +1,241 @@
+ Witam wszystkich w kolejnym odcinku Tab vs Spacie. Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w firmie The Software House, gdzie pomagamy naszym klientom budować aplikacje Cloud Native.
+ Całe doświadczenie, które zbieramy, tak naprawdę przekazujemy w tym podcastie i właśnie dzisiaj też to robimy.
+ Dzisiaj będzie odcinek ciekawy, bo będziemy rozmawiać o przetwarzaniu dokumentów nie tylko papierowych, ale też takich elektronicznych.
+ Andrzej, wiesz, jaki kraj dalej posługuje się papierowymi dokumentami?
+ Wiem, bo zdradziłeś mi tą ciekawostkę przed odcinkiem. To będzie Japonia.
+ Dokładnie, to jest Japonia. Za każdym razem, jak byłem, byłem mega zaskoczony.
+ Ale ostatnio dowiedziałem się, że jest jeszcze jedna branża na pewnym rynku, gdzie może się okazać, że jest to dość popularne medium przekazywania danych.
+ Chodzi o branżę medyczną.
+ O, to jest ciekawe.
+ Jakiś czas temu dowiedziałem się, że dość popularnym, może niepopularnym, ale możliwą opcją utrzymania swojej dokumentacji medycznej w Stanach wcale nie jest forma cyfrowa.
+ Tu wchodzisz sobie na jakiś PatientGov.pl czy coś w tym stylu.
+ PatientGov bez PL jak w Stanach.
+ Porównuje do Polski. Tylko tak naprawdę dostaniesz np. taki plik dokumentów 100, 200, 300 stron o wszystkim, co tam, wszystkie badania, które robiłeś.
+ Co więcej, musisz sobie to zebrać z kilku źródeł.
+ No ale summa summarum, jakoś to potem musi trafić do systemów cyfrowych.
+ Jasne, skończona ilość studentów załatwi wszystko.
+ Wszystko da się zaskanować.
+ Dokładnie, tak. Tutaj bierzesz, idziesz na uczelnię, chcesz zarobić, dajesz tutaj dokumenty, to są twoje, skan.
+ Dobra, tylko wtedy skanujemy to do pliku, do jakiegoś PDF, JPEG albo czegokolwiek innego.
+ Dokładnie.
+ Ale jak chcemy to już mieć w systemie, pobrać dane z tego, no to już potrzebujemy do tego jakiegoś OCR-a.
+ Dokładnie. My nie wiemy jak OCR-y działają, nie mamy tutaj doświadczenia, dlatego dzisiaj mamy gościa specjalnego.
+ Jest z nami Adam Gonczarek z firmy Alpha Moon, współzałożyciel i CTO właśnie w tej firmie.
+ Adam, miło nam cię gościć.
+ Również mi miło, dzięki za zaproszenie.
+ Mam nadzieję, że po tym odcinku dalej będziesz tak radosny jak jesteś teraz.
+ Albo jeszcze bardziej.
+ Albo jeszcze bardziej. Dobre, podoba mi się to nastawienie.
+ Zapraszamy od razu na drugi odcinek.
+ To już od razu będzie powtórka, zrobimy sobie rocznicę albo miesięcznicę w zależności od tego co chcemy tak naprawdę tutaj.
+ W zależności jak szczęśliwy stąd wyjdziesz.
+ Dobra, ale tak Adam, na sam początek, trochę o sobie, trochę o Alpha Moon.
+ Czym się zajmujecie, czym ty zajmujesz się tak naprawdę w firmie?
+ Wiesz co, to zacznę może rzeczywiście od siebie, więc tematem sztucznej inteligencji, AI-a i uczenia maszynowego zajmuję się już ponad 14 lat.
+ Więc można powiedzieć jeszcze na długo przed tym, kiedy to się stało tak mainstreamowe jak jest teraz.
+ I w zasadzie większość kariery zawodowej to spędziłem na uczelni.
+ W 2013 na Politechnice Wrocławskiej broniłem doktorat właśnie z uczenia maszynowego,
+ gdzie zajmowałem się szeroko rozumianym śledzeniem ruchu człowieka na takiej zasadzie, że się właśnie go obserwuję z kilku kamer rejestrując tylko dwuwymiarowy obraz.
+ Natomiast celem całego projektu było odtworzenie trójwymiarowego położenia i to nie tylko jego położenia gdzieś w przestrzeni,
+ ale również całej konfiguracji ciała, czyli wszystkich kończyn w jakiś sposób są pozginane.
+ Tak i powiedzmy, że trochę motion capture, ale bez użycia specjalnych znaczników, bez użycia sprzętu, tylko właśnie z użyciem samych kamer.
+ Ja już mam setki wydać.
+ Nie, nie, czekaj, czekaj. Czyli chcesz mi powiedzieć, że jeżeli przestaniemy teraz nagrywać to wideo i po prostu puścimy wszystkie trzy kamery na Andrzeja,
+ to będziemy mogli sobie tutaj zrobić jakiś motion capture?
+ Tak, oczywiście. Rekonstrukcja 3D i od tego czasu to technika poszła mocno do przodu. To, co dzisiejszy na przykład deep learning pozwala, jak te systemy działają,
+ to taka jakby rekonstrukcja nawet z tych obrazów, które tu mamy, całego tego otoczenia do 3D, to jest już żaden problem.
+ Andrzej, szykuj się.
+ Super, super.
+ Szykuj się, już wiemy, co dzisiaj będziemy robić.
+ No idąc dalej, więc po doktoracie pracowałem dalej jeszcze na Politechnice Wrocławskiej, zajmując się naukowo właśnie AI-em, uczeniem maszynowym.
+ Z takich ciekawszych projektów realizowaliśmy taki projekt dotyczący drug discovery, czyli projektowania nowych leków z użyciem właśnie metod AI,
+ w szczególności właśnie głębokich sieci neuronowych, to realizowaliśmy jeszcze przy współpracy z ETH w Curychu, czyli Politechniką Curywską.
+ No i w międzyczasie też gdzieś tam miałem okazję już współpracować ze start-upami, współpracowałem między innymi z takim start-upem Explain Everything we Wrocławiu,
+ gdzie trochę poznałem i zaczerpnąłem tego środowiska start-upowego, które oczywiście mi się też bardzo podobało w tamtym czasie.
+ No i gdzieś idąc trochę z biegiem czasu i kiedy AI zaczął się już stawać jednak bardziej popularny, w 2017 wystartowaliśmy z Alfamoonem.
+ Początkowo pomysł był taki, że zrobimy to jako firma taka konsultingowo-usługowa, czyli oferuję taki software house,
+ ale wyspecjalizowany właśnie w AI-u, w machine learningu, w data science i tak zaczęliśmy.
+ Robiliśmy projekty bardzo różne i to bym powiedział bardzo przekrojowe, od computer vision poprzez przetwarzanie języka naturalnego,
+ poprzez taką klasyczną, klasyczny data science na jakichś danych ustrukturyzowanych, bazodanowych typowo,
+ aż po projekty takie, które gdzieś tam odchodziły trochę od w ogóle metod ML-owych, tylko bardziej były skupione gdzieś na jakiejś optymalizacji czy tego typu rzeczach.
+ Natomiast gdzieś można powiedzieć, że znacząca większość tych projektów była skupiona wokół tematów NLP
+ i wokół tematów takich stricte związanych właśnie z przetwarzaniem dokumentów, czyli z rozumieniem tego, o co klient pyta,
+ wyciągnięciem jakichś szczególnych informacji, wyłuskaniem danych z tabeli, tego typu rzeczy.
+ I gdzieś na kanwie trochę tej potrzeby biznesowej urodził się pomysł produktu, produktu, który jest takim narzędziem tak zwanego IDP,
+ czyli narzędziem do inteligentnego przetwarzania dokumentów i zrobiliśmy mniej więcej tak na przełomie 2019,
+ ale bardziej 2020 rok już tak w pełni, zaczęliśmy robić taką transformację w stronę spółki produktowej, w stronę startupu produktowego.
+ W zasadzie teraz już jesteśmy w pełni skupieni na rozwoju produktu, jakby usług już e-consultingu nie świadczymy,
+ jesteśmy już w pełni produktową spółką w tym momencie.
+ Jeśli chodzi o sam produkt, to jest generalnie narzędzie, które jest uniwersalnym narzędziem do przetwarzania dokumentów,
+ czyli w zasadzie co przez to rozumiemy, więc można tak wysoko poziomowo patrząc, to jak spojrzymy na wejście, to co wchodzi,
+ no to tam możecie podać dokumenty w dowolnym formacie, tak naprawdę o dowolnej treści, dowolnego typu
+ i to co chcecie uzyskać na wyjściu, czyli po przeprocesowaniu tego dokumentu, to już jest jakaś ustrukturyzowana forma,
+ można myśli co jakiś JSON, który możecie gdzieś dalej użyć, czy to celem dalszej automatyzacji, czy po prostu do archiwizacji
+ i to jest tak w dużym skrócie, na tym polega cała technologia.
+ Skrót skrótem, to teraz wchodzimy głębiej, bo ja pamiętam anegdotę od nas z TSH, jak w jednym projekcie
+ potrzebowaliśmy taką prostą rzecz zrobić, jaką jest, tutaj masz dokument, który ma napisane, wiesz, adresik,
+ tak typowo jak my to w Polsce piszemy, wiesz, imię, nazwisko, ulica, adres, kod pocztowy
+ i nagle trzeba to rozbić na osobne pola, rozbić na osobne informacje przechowywane w inny sposób w bazie danych.
+ Pamiętam, że to zadanie było tak powiedziane, no przecież to jest prosta rzecz, no. - To jest tylko adres.
+ - To jest tylko adres, jedna linia. - Dwa dni. - Dwa dni. - Student by to zrobił w pięć minut.
+ - Student tak, bo by wziął dokument i by go przepisał, natomiast pamiętam, że no długo nam to zajęło
+ i teraz to był tylko jeden przypadek, a jestem pewien, że w przypadku AlphaMoon jednak ta skala problemu, skala trudności problemu
+ to jest jednak coś kompletnie innego. - Tak, znaczy ja myślę, że to jest ciekawy problem, który tutaj powiedziałaś,
+ właśnie z rozbijaniem nawet czegoś tak oczywistego jak adres na poszczególne komponenty, no bo oczywiście tutaj ogrom,
+ tak naprawdę edge case'ów, które się mogą pojawić, jest po prostu olbrzymi, już pomijając jakieś odmiany ulic,
+ pomijając, że ktoś napisze w takiej kolejności, ktoś napisze w innej, tutaj czegoś w adresie będzie brakować,
+ tutaj coś będzie, nie wiem, zamiast ulica może być na dziesięć różnych sposobów napisane. - A może być aleja, może być plac.
+ - A może być ten i wiesz, jak zaczynacie wchodzić w to głębiej, okazuje się, że jakby przestrzeń wszystkich możliwych przypadków,
+ która się tutaj pojawia, nagle jest olbrzymia. I teraz jeżeli jesteś powiedzmy klasycznym programistą i podchodzisz do takiego tematu,
+ no to bierzesz tak, najpierw obsługujesz takie, bym powiedział, najczęstsze przypadki, no i później analizujesz i patrzysz,
+ no jest edge case, no to trzeba tutaj jednego ifa, drugiego ifa, trzeciego.
+ - Spokojnie, jeżeli to jest senior, to będzie switch case. - Ok.
+ - Ale konsekwencja jest taka, że ok, odpalasz to, już niby wszystko działa, super i nagle pojawia się dziesięć nowych edge case'ów,
+ których nie masz przemyślanych. No to znowu wchodzisz z powrotem do kodu i znowu zaczynasz to poprawiać, przerabiać oczywiście,
+ jeszcze w międzyczasie ci się wysypie to, co zrobiło się na początku. I to jest wiesz, jeszcze powiedzmy taka rzecz jak rozbicie adresu,
+ to jest jeszcze coś, co jest osiągalne. Natomiast jeżeli się zastanowicie nad takimi problemami bardziej skomplikowanymi,
+ jeżeli by na przykład w taki sposób chciało się analizować całe dokumenty, które się mogą pojawiać w milionie albo i w miliardach
+ różnych przypadków, templatek, oczywiście różnych języków, różnych układów, różnych stylów, to jest, już pomijając różną ich jakość,
+ mogą być zeskanowane zdjęcia i tak dalej, no to tu nagle przestrzeń tych możliwości jest tak olbrzymian, że jakby takie klasyczne podejście
+ do programowania, no się nie sprawdzi. Tutaj po prostu to świata i ludzi by nie starczyło, żeby coś takiego obsłużyć w jakiś sensowny sposób.
+ No to jest dokładnie ten case, o którym Adam mówił. Wychodzisz wiesz, z całą teczką kilkuset stron dokumentów, dokumentacji medycznej.
+ No i fami tego nie ograsz.
+ No i fami tego nie ograsz. Prawdopodobnie to w ogóle te dokumenty mogą być kompletnie inaczej poformatowane. Nawet, wiecie prosty przykład, faktury.
+ Dwie faktury nie wyglądają tak samo i każda ma trochę inne ustawienie jasne. Dane mniej więcej są podobne, ale suma sumarą szablon, templatka.
+ Pamiętam jak wygląda moja faktura z UPC i pamiętam jak wygląda moja faktura z T-Mobile.
+ O, idealny przykład.
+ Wiecie i to jest właśnie moment, gdzie wchodzi machine learning, wchodzi AI, dlatego że można powiedzieć, że to jest trochę inny paradygmat programowania. Tak na to można spojrzeć.
+ I tutaj nie ma takiego właśnie klasycznego podejścia, gdzie tam trzeba te wszystkie warunki obsłużyć, tylko to, co się robi, to się definiuje pewien model.
+ Model to jest po prostu pewna funkcja zdefiniowana z dokładnością do pewnych parametrów, która pobiera dane wejściowe. W tym wypadku może pobrać na przykład adres i ten adres później porozbija na konkretne składowe.
+ I wy zadajecie to tylko z dokładnością do tego modelu, natomiast jak on się ostatecznie ustalą jego parametry, to będzie zależało od danych, które takiemu modelowi podacie i algorytmu uczącego, który będzie powodował, że ten model będzie modyfikował te parametry, które ma w środku, właśnie obserwując wejście i wyjście do takiego systemu i dopasowując jakby zależności wewnętrzne tak, żeby dla wszystkich przypadków, które się pojawią,
+ był w stanie porozbijać to poprawnie. I to, co jakby jest największym można powiedzieć atutem machine learningu, to jest to, że on już po osiągnięciu, po zobaczeniu pewnej puli danych właśnie takich wejściowo-wyjściowych jest w stanie osiągać pewien stopień generalizacji.
+ To znaczy, jeżeli pojawią się przypadki, których do tej pory nie widział, on jest w stanie je mimo wszystko rozpatrzyć i rozpoznać prawidłowo. - To jest trochę takie, rozumiem, uczenie się na doświadczeniach, że skoro, tak jak my w sumie do tego podchodzimy, że ja w sumie nigdy nie miałem z tym do czynienia, ale na bazie moich poprzednich doświadczeń wiem, że prawdopodobnie, nie wiem, z 70% skutecznością to i to zadziała albo mogę do tego podejść tak i tak.
+ - Tak, to jest, jakbyś spojrzał na to tak czysto matematycznie, to pod spodem jest dokładnie statystyka i tylko i wyłącznie właśnie na zasadzie skorelowania, powiązania pewnych danych wejściowych, zrozumienia trochę ich wewnętrznej struktury też i później skorelowania ich z tym, co oczekujemy na wyjściu, no jesteśmy w stanie właśnie osiągać algorytm, który będzie później już realizował konkretne zadanie.
+ - Okej, dobra, to tak teraz jakbyśmy mieli to sobie jeszcze uporządkować, mam dokument i chciałbym, żeby ten dokument znalazł się u mnie w systemie, nie wiem, powiedzmy, że to jest PDF, to już nie musimy skanować i co tam się dzieje pod spodem w tym waszym systemie OCL?
+ - No trafia to do osoby, ona wpisuje i jest. - A tam ile zatrudniasz ludzi? Oficjalnie?
+ - Wiesz co, to jest tak, że to rzeczywiście jest taki kilkukrokowy proces i zaczyna się to oczywiście, my jakby wchodzimy do gry wtedy, kiedy dokumenty mają już postać pliku, czyli są skanami czy też edytowalnymi dokumentami, zdjęciami, to nie ma znaczenia właśnie, to jakby idea jest taka, że obsłużymy wszystko.
+ I teraz pierwszy krok, co tam się musi zadziać, no to te dokumenty, które nie są edytowalne, no muszą być przeczytane. To jest oczywiście etap OCR-owania, czyli tak naprawdę zamiany obrazu na tekst, natomiast tam w tym naszym OCR-ze wchodzi coś więcej niż tylko takie czyste czytanie tekstu, to co my mamy, to mamy też zrozumienie layoutu całego dokumentu, to znaczy wiemy, że tu jest np. tekst, tabela, obrazek, jakiś fragment pisma ręcznego itd.
+ Do tego dochodzi jeszcze OCR-owanie tabel, razem ze zrozumieniem struktury tabeli, czyli rozpoznajemy, gdzie jest tabela, rozpoznajemy układ, wierszy, kolumn i oczywiście OCR-ujemy treść pod spodem.
+ I to jest w pewnym sensie agnostyczne od przypadku użycia, dlatego, że niezależnie od tego, co tam z tym dokumentem ma się zadziać dalej, to każdy dokument musi być w ten sposób przygotowany.
+ I dalej, tutaj jeszcze bazujemy tylko i wyłącznie na własnej rozwiniętej technologii właśnie do OCR-owania, w dużej mierze wykorzystuje techniki Computer Vision, ale też nie tylko.
+ I to, co dzieje się dalej, to dalej już musi być system skonfigurowany pod konkretny przypadek użycia, to znaczy z jakimi typami dokumentów mamy do czynienia i co z tych dokumentów tak naprawdę chcemy przeczytać, wyłuskać.
+ No i tu już wchodzą głębokie, wielkie modele języka, czyli coś, co jest ostatnio popularne za sprawą czatu GTP.
+ Bingo.
+ Pojawiło się.
+ Więc i my to wykorzystujemy właśnie tego typu modele języka do kilku zadań, między innymi do tego, żeby taki dokument sklasyfikować, czyli rozpoznać, czy mamy do czynienia z fakturą, czy z paragonem,
+ czy z jakąś umową o pracę, dowodem osobistym, cokolwiek, to jakby jest pełna dowolność.
+ No i następnie w zależności od typu dokumentu, my z tego dokumentu chcemy przeczytać pewne informacje, czyli w przypadku, nie wiem, faktury to może być dane odbiorcy, dane nadawcy, NIP-odbiorcy, nadawcy, kwota netto, brutto, tabelka ze wszystkimi pozycjami na tej fakturze, no i tak dalej.
+ I gdy to już mamy, te dane mamy przeczytane, to następnie dochodzimy do momentu, gdzie wchodzi człowiek do gry, dlatego że wiadomo, AI AI-em, ale jeżeli jest to powiedzmy krytyczny proces i wymagamy tego, żeby jednak ta jakość była stuprocentowa albo bliska stuprocent,
+ to jednak ta ingerencja człowieka często jest wymagana do tego, żeby po prostu spojrzał, ewentualnie poprawił, zobaczył, czy czegoś nie brakuje.
+ I tutaj mamy cały system walidacji i takiej rewizji właśnie przez człowieka, który jest w stanie wejść, poprawić te elementy, które są albo niepewne, albo potencjalnie błędne.
+ I cały ten wkład, który jest właśnie włożony przez człowieka jest później dalej wykorzystany w pętli sprzężenia zwrotnego, żeby cały taki system dotrenować.
+ Dokładnie tak myślałem, że tak to działa, bo właśnie słyszałem kiedyś, że często te systemy oparte o AI-a bądź ML właśnie buduje się w taki sposób, że nawet jeżeli mamy coś w pełni zautomatyzowane,
+ to i tak to jakiś czas wchodzi ktoś i patrzy, czy to, co zostało zaproponowane jest poprawne, ewentualnie czy coś powinno być zaproponowane, ale nie zostało zaproponowane i jak powinno to wyglądać.
+ Tak, dlatego że to jest, jak buduje się taki system, to jego buduje się zawsze w pewnym sensie trochę izolowanym środowisku.
+ To znaczy dysponujecie jakimś tam skończonym zbiorem lub skończonymi zbiorami danych, na które taki system można nauczyć.
+ Czy oczywiście na jakimś oddzielnym zbiorze ocenić jego skuteczność, czy mniej więcej wiedzieć jak on się powinien zachować po wdrożeniu.
+ No i na tym się kończy ten, można powiedzieć, development. Natomiast tutaj założenie jest takie, że po pierwsze ten zbiór, który macie, on świetnie reprezentuje wszystkie dane, które będą się pojawiały,
+ co oczywiście praktycznie nigdy nie jest prawdą. A druga rzecz, którą zakładacie tutaj, to że rozkład tych wszystkich danych, on będzie tak zwaną rozkładem stacjonarnym, czyli nie będzie się zmieniał w czasie, co oczywiście praktycznie zawsze też nie jest prawdą.
+ I teraz jak wdraża się taki system, to oczywiście bardzo istotnym elementem jest to, żeby on cały czas żył i żeby dane, które się pojawiają w trakcie działania, żeby one były w sposób ciągły wykorzystywane do dołczania go,
+ bo inaczej to, co się może stać, to system skutecznie, jego jakość będzie spadać, spadać w dół po prostu przez to, że nie będzie nauczony, przystosowany do tego, co obecnie pojawia się w danych.
+ No i właśnie to było moje pytanie, na które ładnie już uzyskałem odpowiedź, czyli wprowadzając te faktury, ok, ja to poprawię jeden raz, drugi raz, trzeci raz, albo powiedzmy o tą fakturę z jakiejś tam firmy, która jest co miesiąc taka sama i on po pewnym czasie po prostu nauczy się rozpoznawać tę fakturę prawidłową.
+ No tutaj to jest taka rzecz, że jeżeli, wiesz, sytuację mamy taką, że jesteśmy firmą, która tam prowadzi handel z kilkoma, kilkunastoma kontrahentami, gdzie te plejtki są stałe, no to tu wystarczy tak naprawdę po kilka przykładów i to już leci, tak, i to już później działa.
+ To teraz pojawia się, dla mnie pojawia się takie dość istotne pytanie, nie, bo fajnie zrobiliśmy sobie ten system, on tutaj się uczy, wyłapuje nam dokumenty, wszystko ładnie, pięknie. Jak to wszystko potem testujemy?
+ No, to jest temat rzeka. Spokojnie, mamy dużo czasu, najwyżej, znaczy mamy tyle, może nie mamy dużo, mamy tyle czasu, na ile starczy nam pamięci na kamerach, ewentualnie u mnie na dysku.
+ A może opowiem trochę w ogóle, jak się takie systemy tworzy, bo to jest, myślę, że właściwa kolejność do tego, żeby przejść później do testowania. Więc ogólnie nasza aplikacja to jest aplikacja, która tak bardzo wysokopoziomowo jest złożona z trzech dużych modułów.
+ Oczywiście klasycznie front-end, back-end i dodatkową część, taki silnik AI-owy. I teraz, jeżeli w ten silnik AI-owy wchodzą wszystkie, powiedzmy, inteligentne algorytmy od właśnie części OCR-owej, poprzez tę część do klasyfikacji dokumentów i ekstrakcji danych, poprzez tę część do uczania.
+ I teraz, normalnie jak się tworzy metody ML-owe, to taką dobrą praktyką jest takie podejście dwuetapowe. To znaczy, najpierw taką metodę tworzymy w zupełnie izolowanym środowisku od całego produktu.
+ I to się dzieje tak, że my definiujemy jakiś problem. Do tego problemu musimy pozyskać lub mamy pewne dane, które trzeba przygotować już w taki sposób, że one będą mogły być użyte do pracy nad algorytmem.
+ No i rozpoczynamy pracę nad metodą. Oczywiście najczęściej zaczynamy sobie od jakichś istniejących metod, testujemy jedną, drugą, patrzymy na ile ona skutecznie działa właśnie w oparciu o wydzielony specjalny zbiór danych, na którym to testujemy, na innym uczymy.
+ I oczywiście to, co robimy później, to jest dosyć szczegółowa analiza błędów. Po pierwsze, takie błędy ilościowe, czyli po prostu konkretne metryki, jaką mamy tutaj, nie wiem, jakość rozpoznawania dokumentów, albo jakość właśnie ekstrakcji poszczególnych informacji.
+ Ale to nie tylko to. Drugie to jest taka analiza jakościowa, gdzie bierzemy przykłady, gdzie model nie działa, no i się zastanawiamy dlaczego nie działa. Tu nie działa, bo są fonty za małe. Tu nie działa, bo jest na przykład za niska jakość i sobie OCR nie radzi. A tu z kolei nie działa, bo jest dokument jakoś tak dziwnie poukładane, te informacje, że jeszcze nigdy w ten sposób się nie pojawił w ogóle dokument.
+ No ale czekaj, właśnie, bo fajnie możesz powiedzieć. Są te fonty za małe, no i co wtedy?
+ I wtedy, wiesz, i wtedy jakby zataczamy kółką, to znaczy mamy już pewien wniosek i wracamy do danych, wracamy do metody, więc może metoda, na przykład rozdzielczość naszego modelu, czyli na przykład kolejne warstwy sieci neuronowej, powodują to, że taka informacja jest stracona. Wtedy musimy zrobić poprawkę w naszym modelu, czyli dodać na przykład takie warstwy, że będziemy mieli pewność, że podczas tej kompresji, gdy ta informacja idzie do góry, to tego po prostu nie stracimy.
+ No i wtedy oczywiście robimy znowu uczenie, znowu testowanie, jeżeli działa to super, metryki skoczyły do góry i taki cykl trzeba wykonać zazwyczaj kilka, kilkanaście, może nawet kilkadziesiąt razy, aż żeby uzyskać zadowalającą jakość.
+ I wtedy przechodzimy do wdrożenia. No i wdrożenie to już jest inna para kaloszy, dlatego że tutaj to już jest takie bardziej podejście czysto programistyczne, prawda, czyli mamy klasycznie testy jednostkowe, testy integracyjne, gdzie się tylko da, żeby po prostu patrzeć, jak to włożymy, czy to się dalej będzie działało, tak jak to oczekujemy.
+ Z takich może ciekawych i trochę niestandardowych rzeczy, które mamy, to są takie testy end-to-end, gdzie my wkładamy już ten konkretny model w cały produkt i patrzymy znowu na pewnych zbiorach testowych, ale już tak zupełnie end-to-end, czyli wrzucimy dokumenty i patrzymy, czy na wyjściu, czy na przykład jakość tego, co mamy po tych zmianach, czy po włączeniu tego komponentu nie spadła, a jest na tym samym poziomie albo wzrosła, prawda.
+ Więc tutaj to jest takie może coś nietypowego do takiego klasycznego, bym powiedział, tworzenia oprogramowania. No jeszcze oczywiście mamy, ja powiem tak, machine learning on jest w ogóle niewdzięczny w testowaniu, dlatego że tam jest często tak, że wszystko się zgadza, typy danych się zgadzają, wszystko się wylicza, a i tak nie działa to tak, jak powinno, bo akurat ktoś tam dał dodać zamiast odjąć.
+ Ktoś tam?
+ [śmiech]
+ I wiecie, generują się liczby, generuje się potencjalnie to, co powinno być, natomiast z jakichś powodów to nie działa. No i tu oczywiście, no wiadomo, robimy review kodu, takie dobre praktyki po prostu mamy, bardzo mocno dbamy też o
+ code quality, żeby to było wszystko naprawdę napisane w takim wysokim standardzie, że nawet jeżeli ktoś później przejmuje ten fragment, żeby on sobie w to płynnie wchodził, no to myślę, że takie, bym powiedział, standardy.
+ Super, okej, dobra, a jak ze skalowaniem tego i co tam, jak to wygląda od strony bardziej takiej już serwerowej, bo dla mnie to jest, wiesz, masa, masa mocy obliczeniowej, żeby to wszystko uczyć.
+ Istotnie, jest to jedno z wyzwań.
+ Mamy małą elektrownię atomową.
+ Fotovoltaikę.
+ Jest, jest to jedno z wyzwań, dlatego, że tutaj, tutaj zawsze praktycznie się jakby poruszasz w takim reżimie, że z jednej strony masz jakość, a z drugiej strony masz czas działania.
+ I moc obliczeniowa, która jest do tego potrzebna, żeby to, znaczy w zasadzie koszt obliczeniowy może tak, bo czas działania to jest pewna pochodna później tego, jak dużo tej mocy obliczeniowej masz.
+ I rzeczywiście, jeżeli się pracuje z wielkimi modelami języka, to to jest, to jest wyzwanie.
+ Jeżeli chodzi o samą aplikację, to my, jakby obecnie jej architektura jest zrobiona w taki sposób, że my, cały back-end jest zorganizowany, że mamy taki system jakby niezależnych workerów, które mogą być skalowalne.
+ Całość jest wdrożona na Kubernetesie, więc, więc tu można jakby to płynnie skalować.
+ I w zależności od tego, jaki wolumen chcemy obsługiwać tych dokumentów, no to te workery mogą, można zwiększać lub zmniejszać, na gdzie one po prostu się na kolejnych zasobach odpalają.
+ I one to, do czego służą, to po prostu wysyłają ten dokument przez ten pipeline i po prostu po kolei się te kroki, kroki wykonują.
+ I jeżeli chodzi o deployment sam, to my dajemy radę z deploymentem, żeby to robić na procesorach.
+ Bo robimy zarówno wdrożenia cloudowe, robimy też wdrożenia on-premowe, więc to jest też trochę wychodząc naprzeciw temu, ile później negocjowanie projektu i kupowanie sprzętu do takiego projektu trwa po stronie klienta,
+ to dużo łatwiej jest to robić jednak na wirtualnych core'ach niż na przykład na jakichś kartach graficznych, czy, bo tego po prostu często klienci nie mają.
+ Natomiast jeśli chodzi o, i to jest ten element predykcyjny, prawda, kiedy wszystko tak naprawdę przechodzi, jedna strona w zasadzie przechodzi przez pipeline, się kilka tych modeli po kolei odpala, no i mamy na końcu wynik.
+ Natomiast zupełnie innym wyzwaniem jest uczenie. Uczenie to jest w dużym skrócie polega na tym, że w takiej pętli uczącej ten model musi być odpalony wiele, wiele razy.
+ To jest miliony razy tak naprawdę. I tutaj moca obliczeniowa do tego jest już, żeby wykonać taki proces, jest konieczna dużo, dużo większa. My mamy, no z jednej strony mamy swoje zasoby serwerowe właśnie z kartami graficznymi, gdzie takie systemy u siebie uczymy.
+ Mamy też ażurowe zasoby, taki bardziej, można powiedzieć, konkretną maszynę tam już jeżeli jest potrzebne już coś zrobienia takiego naprawdę w skali, to wtedy tam.
+ Ten macie nazwę na tą maszynę, bo wreszcie tak się powinno być. Wrzuć to na Bertę i to wszystko, i to się zrobi w ciągu pięć minut.
+ No, Berta ci to ogarnie.
+ Nie ma, nie ma jeszcze, ale...
+ Dobra, no ale kopiecie bitcoiny?
+ Powiem ci, nie starcza zasobów na to co robimy tutaj jeszcze, żeby bitcoiny.
+ No dobra.
+ To trzeba mieć większą maszynę.
+ No ale właśnie, technologia, skalowanie, sposób developmentu tego całego systemu, no to jest to coś, co już teraz mówisz, że trochę wam daje wyzwań.
+ A jak widzicie przyszłość właśnie takiej tego typu systemów, ale też waszego?
+ Znaczy wiesz, ja myślę, że to jest tak, że w ogóle AI i nie tylko w tym obszarze, no to jest coś, co będzie naprawdę się rozwijało od tego momentu, gdzie jesteśmy teraz, w jeszcze bardziej błyskawicznym tempie niż do tej pory.
+ No i takie, bym powiedział, podstawowe biznesowe cele, które gdzieś tam przed AI się stawia, no to jest wszelkiego rodzaju automatyzacja pracy. W szczególności tutaj jest to automatyzacja związana właśnie z przetwarzaniem dokumentów i my gdzieś, tak jak myślimy o Alfamu za kilka lat, to my byśmy chcieli być takim trochę samojeżdżącym samochodem, ale właśnie do obsługi dokumentów, że niezależnie od tego, jaki to jest proces,
+ proces od wiesz, takich podstawowych jak czytanie faktur, co już teraz jest w zasadzie dobrze rozwiązanym problemem, choć i też nie zawsze, ale wiesz, po takie dużo bardziej skomplikowane problemy, czyli nie wiem, mamy na przykład akta sądowe, ktoś wrzuca cały tom akt sądowych i taki system jest w stanie tak naprawdę te akta przeanalizować, wyciągnąć pewne wnioski, odnieść to do na przykład istniejącej wykładni prawnej i tak dalej.
+ To jest jeszcze coś, co na tą chwilę jeszcze nie jest osiągalne, choć myślę, że już w niedługiej przyszłości będzie.
+ Teraz pojawiają się tego typu systemy, właśnie takie trochę asystenci dla systemów prawnych. W jednym z poprzednich odcinków mieliśmy okazję rozmawiać z profesorem Michałem Jaskowskim, który właśnie bardzo jest w tym temacie i właśnie ich celem, jednym z celów jest właśnie zbudowanie takiego systemu, który można powiedzieć wspomaga na co dzień prawników albo ogólnie osoby zajmujące się prawem, właśnie nazwijmy to taką bazę wiedzy i asystencji.
+ I asystenta, doradcę, który za nich pewne rzeczy właśnie porobi, to co teraz powiedziałem, że połączy pewne fakty z czymś, coś z czymś, natomiast na pewno nie mają procesowania dokumentów.
+ Tak, rzeczywiście to jest, ja myślę, że to jeszcze warto jakby rozróżnić dwie rzeczy, asystent, który jest w stanie pewne rzeczy przyspieszać, pomagać, ale jednak w wielu miejscach on jeszcze nie jest doskonały, lub taki system w pełni automatyzujący, kiedy można powiedzieć to jest system taki, że ty możesz mu już ufać.
+ I niezależnie od tego co on wypluje, to jest nie gorsze od tego co człowiek, a jeszcze często dużo lepsze.
+ Wiesz, asystent może nie jest idealny, ale jak się pomyli to przeprosi.
+ Ale właśnie, ale to jest fajna rzecz powiedzieć, bo ten asystent to jest jedna rzecz, ale przetwarzanie tych powtarzanych rzeczy, ja już tu widzę, wiesz, jakieś wydziały komunikacji, rejestrowanie samochodów i tak dalej, no cokolwiek, to są rzeczy powtarzalne na bardzo zbliżonych dokumentach, albo nawet na takich samych.
+ No to tam faktycznie, ciężko to powiedzieć, ale zastąpienie człowieka jest dużo łatwiejsze. Jeżeli ta praca jest bardzo, bardzo powtarzalna w pracy na dokumentach, no to wiesz, może wykonać tej pracy więcej jedna osoba.
+ Tak, oczywiście i tak jak my patrzymy też nawet na potrzeby klientów, to często właśnie nie zastępowanie ludzi, ale raczej zwiększenie często skali i wykorzystanie efektywniejszych zasobów, które mamy, to jest główny cel.
+ Więc jak firmy patrzą na to, dlaczego wdrażamy automatyzację, to często nie redukcja kosztów, ale właśnie zwiększenie przepustowości, zwiększenie efektywności, żeby mogli więcej spraw przetwarzać, żeby się mieścić w jakichś terminach ustawowych i tak dalej.
+ Wydaje mi się, że to jest dosłownie to samo co firma IT. Myśląc właśnie o wykorzystaniu AI w dewelopmencie, to też nie chodzi o to, żeby zastąpić ludzi, to bardziej chodzi o to, żeby zwiększyć wydajność procesu działania.
+ I często jakość też. To jest praktycznie w każdej branży jest tak, że jest walka jakość kontra czas i te systemy one rzeczywiście mogą spowodować, że to co będziemy robili będzie z dużo lepszą jakością, będzie lepiej przetestowane, lepiej przemyślane.
+ Prosty przykład. Jest taki serwis, on na razie nie działa jakoś mega super dobrze, ale jest fajnie testowany chyba, wydaje mi się AWS Code Guru. To jest w praktyce system, który chyba działa tylko z Java i możliwe, że z Pythonem.
+ Wiem, że ilość języków, z którymi to działa jest ograniczona. W praktyce to ma dostęp do praktycznie wszystkich code review, które były przeprowadzone na open source'owych projektach.
+ I jest nauczony, że jeżeli w kodzie znajdzie taką i taką rzecz, to prawdopodobnie to spowoduje taki błąd, podaje odnośnik, który na pewno robi za ciebie code review.
+ I teraz ja mam trochę doświadczenia, Andrzej też. Razem mamy pewnie 25 lat, ale jestem pewien, że nie mamy takiego wglądu we wszystkie przypadki, które miały miejsce, wszystkie problemy wydajnościowe, które ktoś miał w jakimś open source'ie czy gdziekolwiek indziej, gdzie to AI prawdopodobnie po prostu o tym wszystkim wie.
+ I to jest miejsce, gdzie na przykład widzę ogromny skok jakości, bo nagle nie dość, że ci powie, że to za w czasu powie ci, że to prawdopodobnie zrobi problem, to jeszcze ci powie ok, tu masz przykład, tu masz jak to rozwiązali, weź sobie przeanalizuj, jeżeli to jest to, co chcesz, to klepnij.
+ Tak, takie narzędzia jak Copilot, ja myślę, że to będzie absolutnie przyszłość tego, co się będzie w IT działo, właśnie z powodów, o których mówisz, że twoje doświadczenie, nasze doświadczenie to jest tak naprawdę tylko to w projektach, w których byliśmy do tej pory, plus ewentualnie na kursach, szkoleniach, natomiast to jest oczywiście znowu jakiś malutki wycinek wszystkich problemów, które mogą się pojawić.
+ Jeżeli teraz masz tak naprawdę dostęp do wiedzy i to nie w taki sposób, że jeszcze musisz ją szukać i, no mówmy się, szukanie przez Google często jest bardzo mało efektywne, ale właśnie w taki sposób, że masz bardzo ci w sposób celowany poda odpowiedź na problem, który ty masz i jeszcze do tego dorobi pewne artefakty, które w danej chwili potrzebujesz, no to to jest super ułatwienie i coś, co będzie naprawdę przyspieszało i pomagało w ogromny sposób.
+ Kiedyś tak fajnie, właśnie jak wtedy tam rozmawialiśmy o czacie GPT, o copilotcie i tak dalej, to to jest, wiesz, to jest tak, jakby ci robił code review milion osób ze świata, bo to jest, wiesz, wiedza tych setek tysięcy projektów tak naprawdę zebrana w jedno miejsce i to jest właśnie ten moment, gdzie ty jesteś w stanie to wykorzystać i mówię, to nie kolega ci zrobił code review, to masz od razu powiedziane, hej, to jest źle, albo to jest dobrze.
+ To jest, to, to jest, ja się zgadzam totalnie, że to jest, to jest tak naprawdę przyszłość tego, w którym kierunku zmierzamy.
+ Świetny, myślę, że jak na razie świetny temat tak naprawdę tutaj poruszyliśmy. Spokojnie moglibyśmy o tym rozmawiać jeszcze dużo, dużo więcej, natomiast jest jedno pytanie, które musimy tutaj zadać, najtrudniejsze pytanie, które zadajemy każdemu.
+ Nie wiem, czy Adam jesteś gotowy na to? Tu, to, przygotowaliśmy cię przed tym odcinkiem na to pytanie, że ono się pojawi. Nie wiem jeszcze w jakim języku chodzicie, ale to jest zazwyczaj powiązane z tym.
+ Nasz podcast nazywa się Tabby versus Spacie. Nie mogę powiedzieć, że nazywa się jak się nazywa, bo ostatnio mnie za to skarcono.
+ Tak, nazywa się jak się nazywa, albo nazywa się tak, a nie inaczej.
+ Tak, więc nazywa się Tabby versus Spacie. Jesteście bardziej za Tabami czy za Spacjami?
+ Zdecydowanie Team Spacie.
+ O, ale tak naprawdę tak Spacie, Spacie?
+ Spacie jest w sposób, Spacie jest przewidywalna po prostu. A Tab to jest, ile mu tam ustawisz, tyle będzie.
+ A, czyli na prawdziwe Spacie, Pureści.
+ Ja cały kod, on się i tak jak sam formatuje.
+ Czyli pretiera.
+ Wiesz, to jest ważne, bo ostatnio jak gadaliśmy z jawowcami, to nie mają pretiera.
+ Smutne życie, nie to co u nas na świecie JSowym, automatyczne formatowanie i te sprawy.
+ Chłopaki, co? Myślę, że możemy powoli domykać ten temat.
+ Myślę, że tak.
+ Bardzo dziękuję wam za ten kolejny odcinek.
+ Jednocześnie wszystkim naszym słuchaczom przypominamy o komentarzach. Jeżeli jest cokolwiek niejasnego, chcielibyście o coś dopytać, to śmiało.
+ Będziemy wszystko forwardować do Adama jako naszego ekspectant.
+ Zapraszam.
+ Komentarze zarówno pod odcinkami, jak i również można na LinkedIna, można na naszym Discordzie, tsh.io/programowanko.
+ Można też na maila podcast@tsh.io.
+ No i oczywiście właśnie wszystkie, jeżeli te treści wam się podobają, zostawcie lajki, zostawcie subskrypcje, dzwoneczki, komentarze.
+ Wszystko, co się da. Nie wiem, gdzie jeszcze jesteśmy. Wydaje mi się, że to jest wszystkie możliwe kombinacje.
+ I co? Jeszcze raz dzięki wielkie za dzisiejszy odcinek. Super się rozmawiało.
+ Bardzo dziękuję za zaproszenie. Polecam się na przyszłość.
+ Na pewno będziemy kontynuować.
+ Jak najbardziej to są tematy, które tutaj będziemy. Na pewno chcieli poruszać częściej. I co? W takim razie do usłyszenia.
+ Cześć.

@@ -1,0 +1,222 @@
+ Witam Cię w podcastie TAB-y vs. Spacie,
+ miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszysz dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki!
+ Witam wszystkich w kolejnym odcinku TAB-y vs. Spacie.
+ Adam Polak VP of Technology w The Software House.
+ Andrzej Wysoczański szef dział Frontend w The Software House.
+ Andrzej, projektowałeś kiedyś API?
+ Adam, kiedyś projektowałem API.
+ Nie, tak na serio.
+ To jest ciekawy temat, generalnie komunikacja pomiędzy frontendem a backendem,
+ ale również komunikacja ogólnie pomiędzy jakimikolwiek serwisami.
+ Mamy kilka możliwości i którą najczęściej wykorzystujesz?
+ Chyba będę tutaj trochę starosiecki jeszcze, ale raczej bym pojechał restem.
+ No właśnie, większość z nas, ja też w większej aplikacji budowałem przynajmniej do niedawna,
+ typowo restowo, a mamy dostępny szereg innych możliwości.
+ Mamy WebSockety, mamy również GraphQL-a.
+ I to o czym chciałbym dzisiaj pogadać, to co tak naprawdę chcielibyśmy wykorzystać,
+ gdybyśmy mieli teraz, gdybyś teraz miał za zadanie wybrać technologię,
+ w której postawisz następną swoją aplikację.
+ Znaczy, jak odpowiem na to pytanie, to już będzie koniec podcastu.
+ Nie, nie, nie, więc zostawmy to na sam koniec.
+ No dobra, bo jest kilka takich aspektów, które wyróżniają resta
+ i które wyróżniają GraphQL na przykład, nie?
+ No ja zawsze, jak parę, naście lat temu tak naprawdę zaczynałem,
+ to rest był dla mnie takim, powiedziałbym, standardem, nie?
+ No tak, i utrzymał się długo, długo.
+ No dokładnie, nie? Każda aplikacja ma jakąś formę API, prawdopodobnie jest to,
+ nie zawsze jest to rest, bo tak nie wiem, czy zdajesz sobie sprawę, ale często...
+ Nie, to prawie nigdy nie jest rest, powiedzmy sobie szczerze, nie?
+ Często używamy tego pojęcia rest do API, które w ogóle nie są restowe,
+ tylko po prostu typowe takie API, HTTP, oparte o JSONy i tyle, nie?
+ Natomiast nawet mówiąc o takim typowym, typowym reście,
+ no to okazuje się, że on ma kilka fajnych zalat, nie?
+ Jest ustandaryzowany.
+ Bardzo.
+ Dokładnie, jest bardzo ustandaryzowany.
+ No to czy się pilnujemy tych standardów, to już jest inny temat.
+ To jest jak ze Scramem potem, nie?
+ No dokładnie, każdy ma jakąś swoją własną wersję, jakieś tam modyfikacje.
+ Natomiast, no co by nie mówić, rest jest po prostu prosty.
+ Wejście w niego, tak, w takim stworzenie jakiegoś systemu obecnie jest trywialne.
+ Tak.
+ Praktycznie każdy framework obsługuje resta, nie?
+ I tu po jednej i po drugiej stronie możemy sobie z tym poradzić, nie?
+ Mamy out of the box możliwości keszowania, nie?
+ Bo bez problemu daje nam to sam protokół, nie?
+ Już praktycznie na dzień dobry będzie nam działać keszowanie na gettach,
+ będzie nam działać keszowanie na większości endpointów, które posiadamy, nie?
+ A co w przypadku GraphQLa?
+ No wiesz, wszechświat nienawidzi poróżni czy coś.
+ Ludzie chcą się rozwijać, szukają zmian i lepsze jest wrogiem dobrego.
+ Możemy tutaj zaryzykować w ten sposób.
+ No GraphQL przyniósł nam trochę usprawnień.
+ Pierwszą główną, taką ideą z tego co ja rozumiem, było to,
+ że hmm, może wybierzmy sobie jakie dane potrzebujemy w tym momencie
+ i pobierzmy tylko to co potrzebujemy, po co nam te wszystkie endpointy i tak dalej.
+ GraphQL tak naprawdę, można powiedzieć ten cały hype na GraphQL wybuchł w momencie
+ pojawienia się aplikacji mobilnych.
+ O tak.
+ Aplikacji, które, no jasne, obecnie wiem wszyscy mamy prawdopodobnie nielimitowane pakiety danych.
+ Ale no nie możemy patrzeć tylko na Polskę, nie?
+ Dokładnie.
+ Popatrzmy na globalne użycie komórek i jednak ten internet nie wszędzie jest tak fajny jak u nas.
+ No i dokładnie, w taki sposób, tak to wygląda, a największym tak naprawdę problemem API restowych,
+ które w szczególności jeżeli mieliśmy system i my naprawdę mieliśmy taką sytuację,
+ gdzie mamy system, który jest wykorzystywany jako aplikacja webowa,
+ ale również do tego samego API mamy podpiętą aplikację mobilną.
+ Do tego mieliśmy też podpięte jakieś inne wersje tego systemu na jakieś starsze urządzenia, coś w tym stylu.
+ Ale tak, tutaj wiesz, dochodzi masa tych urządzeń teraz, całe IoT, smartwatche.
+ Kurczę, to są konsumenci API tak naprawdę na dzień dzisiejszy.
+ Dokładnie tak jest i nagle okazuje się, że serwujemy dokładnie ten sam zestaw danych na wszystkie te urządzenia.
+ I to nie ma znaczenia, że nie potrzebujemy w przypadku, nie wiem, telefonów,
+ że nie potrzebujemy tych, nie wiem, 50% danych, które wysyłamy.
+ Tak, bo wersja mobilna na przykład jest okrojona z jakiejś tam prezentacji pewnych danych, nie?
+ Ale mimo wszystko będziemy je wysyłać. To jest ten słynny over-fetching, nie?
+ To jest to pojęcie, które powoduje, że te pakiety mobilne, które macie,
+ szybciej tak naprawdę się rozładowywują, tylko przez to, że wysyłamy za dużo danych,
+ dane, które nam są kompletnie niepotrzebne. A wysyłamy je dlatego, bo API jest jedno.
+ Tak, API jest przystosowane do wysyłania wszystkiego.
+ Ja pamiętam, swego czasu na back-endach robiło się różne tak zwane szpagaty,
+ tylko po to, żeby ostatecznie zmniejszyć te dane. Można było sprawdzać jakieś nagłówki.
+ I pamiętam, że był świetny ruch budowania BFF-ów.
+ Tylko pod mobilki.
+ Tak, i dokładnie. Budowaliśmy tak, aby osobny back-end, który z tego głównego back-endu...
+ Tak, pobierał tylko to, co potrzebujemy.
+ Tak, tak, tak. I wycinał częściowo, nie?
+ Budował takie API tylko i wyłącznie pod mobilkę, albo tylko pod konkretnego konsumera, nie?
+ Natomiast to architektonicznie i infrastrukturowo to było skomplikowane, nie?
+ Trzeba było budować szereg dodatkowych systemów, które trzeba było potem utrzymywać,
+ tylko po to, żeby użytkownicy, czy to mobilni, czy, nie wiem,
+ użytkownicy jakichś aplikacji starszych mogli dostać dane.
+ Tylko te, które są im potrzebne.
+ Tak, tak.
+ Tak.
+ I wtedy pojawił się GraphQL.
+ Wooo! Hello!
+ Dokładnie, tak. Wszyscy na początku się cieszyli, bo GraphQL tak naprawdę pozwala nam wyeliminować ten overfetching, nie?
+ Tak, to jest super, nie? Jeden endpoint to rule them all.
+ Tak, dokładnie tak jest, nie? Bo w praktyce co? To było przekazanie kontroli nad tym, co chcę dostać do front-endu, do konsumera, tak naprawdę.
+ Do konsumera, dokładnie. No to on nie musi to.
+ Tak, do tej pory to back-end mówił, okej, dobra.
+ Dam ci to i to.
+ Dam ci to i ty sobie radzisz, nie?
+ Tak, tak.
+ A jak będziesz coś potrzebować, to mi powiedz i ja to dodam w następnym sprintie.
+ Dokładnie, dokładnie, nie? Tak, ale no GraphQL zmienił bardzo, bardzo dużo pod tym względem, nie?
+ Bierzemy naprawdę to, co potrzebujemy, na jakim urządzeniu chcemy i to jest dla mnie no po prostu wow, nie?
+ Natomiast ja jako back-endowiec przyznałem, że mieliśmy dużo problemów z GraphQL.
+ I tak mi się właśnie wydawało, że przejdziemy do tego.
+ Dobra właśnie Adam, bo wspomniałeś wcześniej o keszowaniu out of the box wreszcie.
+ A jak jest z tym keszowaniem w GraphQL?
+ No i właśnie, GraphQL to jest jedna z tych technologii, którą jest bardzo trudno keszować, nie?
+ Są obecnie, obecnie te problemy już są rozwiązane.
+ Da się to robić po stronie serwera, wymaga biblioteki, które są już stworzone, na przykład Apollo Server już pozwalają to ogarnąć, nie?
+ Natomiast jeżeli spojrzycie na sam GraphQL, jak on działa, no to jednak jest to utrudnione.
+ Przede wszystkim przez to, że główny request, który leci na GraphQL-u jest postem.
+ No tak.
+ Można przejść na geta, żeby nie było, jest możliwość, można wysyłać wszystkie dane w query stringu, całe query, naprawdę to działa, ale query string też ma limit.
+ Tak.
+ I tego limitu w którymś momencie nie przeskoczycie, po prostu.
+ I to będzie powodować, że wcześniej czy później osiągniemy limit, który nas znowu zablokuje.
+ Dlatego najczęściej to keszowanie jednak odbywa się właśnie gdzieś po stronie serwera, a nie tak jak w przypadku innych rozwiązań.
+ Może po prostu być już bezpośrednio na warstwie infrastruktury, że może być tak naprawdę automatycznie zrobione tak, że nawet nie musimy o nim w większości przypadków pamiętać.
+ Okej, dobra. No to keszowanie, okej, to jest problem, który był, ale już go raczej nie doświadczymy, jeżeli...
+ Natomiast są problemy, które...
+ A ja bym się chciał zapytać skoro już jesteśmy przy tych problemach, nie?
+ Co to jest na przykład taka odpowiedź 200 dla ciebie, nie?
+ No tak, 200 znaczy, że wszystko jest okej. Natomiast w GraphQL-u 200 znaczy, że jest okej i tu masz błędy.
+ Znaczy okej, połączyłeś się, ale nie mamy tego, co chcesz.
+ Dokładnie tak jest.
+ I jak to teraz wygląda?
+ GraphQL ma, dalej uważam, że ma świetną walidację, jeżeli chodzi o schema, nie?
+ Przez to, że jest schema, to naprawdę nie da się poprosić o rzeczy, których nie ma.
+ I to jest ekstra. To się waliduje out of the box, dostajemy chyba 400, o ile dobrze pamiętam, super, nie?
+ Natomiast jeżeli chodzi o takie walidacje biznesowe bardziej, kiedy to my już po stronie servera potrzebujemy coś sprawdzić,
+ zwrócić jakiś kod, to znowu wreszcie jest to trywialne, nie? Mamy kody, mamy statusy, HTTP.
+ Jasne, możemy się spierać, jaki kod powinien wyjść przy walidacjach, nie?
+ Tak, ale możemy odpowiednią grupę przynajmniej zastosować gdzieś tam, nie?
+ Dokładnie, nie? To jest wszystko tak naprawdę tutaj do dogadania.
+ Natomiast w przypadku GraphQLa, jedyny sposób zwracania błędów to jest jednak wysyłanie 200 z jakimś obiektem błędów, nie?
+ Nie ma czegoś takiego, żebyśmy mogli obsługiwać jakieś kody błędów konkretne dla charakterystycznych sytuacji.
+ Tak naprawdę jedyne, co obsługujemy, to 500, 400, o ile dobrze pamiętam, dla walidacji skimy i 200. Tyle.
+ No dobra, ale jesteśmy w stanie sobie z tym jakoś poradzić, nie?
+ Tak, jesteśmy w stanie poradzić, nie? To zazwyczaj się robi przez jakąś konwencję, nie?
+ Że dogaduje się z frontem, że zwrócili taką strukturę danych i muszą po prostu... Tak, za każdym razem jak leci response, to musicie sprawdzać czy nie ma tam takiego ani innego obiektu.
+ Jak jest, to obsługujemy, nie?
+ Dobra, a tutaj jeszcze wspomniałeś o tej skimie, nie?
+ Co ona nam tak daje na co dzień? I czy to nie jest czasami problematyczne?
+ Znaczy, ja tutaj widzę dwa tematy, nie? Bo od strony back-endu dla nas tak naprawdę ta skima to jest coś, co my sobie po prostu generujemy, nie?
+ No tak.
+ Bierzemy, generujemy, z tego dajemy frontowi front.
+ I my wiemy, co nam będziecie wysyłać, więc możemy sobie się dostosować po to.
+ Tak, dokładnie. Front ma walidację, front może sobie tym na spokojnie tam zarządzać, nie? Wie, co jest w danym momencie dostępne, nie?
+ Natomiast taka skima też z czasem pewnie może być problemem, nie?
+ Trzeba tym zarządzać, trzeba też w jakiś sposób to mieć pewność, że jest spójne, że nie robimy przypadkiem w sytuacji, gdzie front-end ma inną skimę niż back-end.
+ Coś, co w przypadku API restowego technicznie też występuje, nie? Bo wiesz, wiesz jak to jest, nie?
+ Back-end mówi, że wystawia takie, a nie inne API, a front-end ma problemy, błędy, bo popełnia sobie, nie wiem, jakieś literówki robi na przykład, nie?
+ No, dokładnie. Albo wiesz, zamiast, a dobra, nie wiem, zaraz jedziemy na złą drogę.
+ Nie, znaczy ja generalnie jestem wielkim fanem skimy, bo to naprawdę pomaga, to naprawdę ogranicza taki problem, że nie wiem, nie działa mi endpoint, ale ten endpoint nigdy nie istniał.
+ Dobra, a jak byś miał właśnie teraz dać jedną, dwie, trzy takie mastkę w rzeczy, o których warto pamiętać przy tej skimie?
+ Właśnie to, żeby była zawsze dobrze utrzymywana i tak dalej, żeby to się nie rozjeżdżało? Coś jeszcze?
+ Szczerze, to prawdopodobnie najbardziej bym się skupił na tym, żeby jednak ta skima była, żeby się nie rozjeżdżała,
+ ale prawdopodobnie też bym się skupił na jej wielkości, nie? Że zastanowić się czy na 100% i większa skima będzie tym, tak naprawdę pamiętajcie, że ona potem musi być pobrana na front-endzie.
+ To będzie znaczyło, że ten startowy etap aplikacji, ten etap taki uruchomienia jej będzie zajmować więcej.
+ Jeżeli chcecie budować front-endy, które są naprawdę mega szybkie, no to prawdopodobnie na jakimś etapie będziecie musieli to rozbijać na mniejsze części, nie?
+ I co jest fajne, jest już ten tak słynny schema stitching, nie? Więc jest to możliwe, da się po prostu łączyć ze sobą kilka schematów w jeden większy.
+ Za głównie na back-endzie wydaje mi się, że też na front-endzie też to już funkcjonuje.
+ Ok, dobra. Powiedzieliśmy, że na razie mamy same fajne rzeczy o tym GraphQL-u. Ok, trochę tego cache'u, trochę tych błędów.
+ To są te rzeczy, z którymi jesteśmy w stanie sobie poradzić. Powiedzieliśmy też, że GraphQL będzie tutaj bardziej wydajny, bo pobieramy tylko to, co chcemy.
+ A co w przypadku, jeżeli pobieramy tych danych za dużo? Czy jesteśmy się w stanie przed tym jakoś zabezpieczyć?
+ Ja wiem, strzelam, mam 10 milionów rekordów i ktoś niechcący sobie je pobiera gdzieś w tle, bo przeoczuc.
+ No i to jest właśnie ten taki… Wydaje mi się, że to jest ten sam problem mamy w API też restowym, pamiętaj, nie? Że jeżeli back-end nie stworzy API w taki sposób, żeby tam ograniczał ilość odpowiedzi, no to będzie problem.
+ Dokładnie to samo można zrobić na GraphQL-u. Jest tak zwany maksymalny poziom zagnieżdżenia i mieliśmy taki problem swoją drogą.
+ Mieliśmy problem, gdzie przez to, że tego nie ograniczyliśmy, to front-end mógł tak głęboko zbudować taki chain po prostu zapytań, że ostatecznie po pierwsze to w ogóle tworzyło…
+ Wysuszało nam całą pamięć na serwerze, a po drugie sprawiało, że cała aplikacja była bardzo niestabilna, nie? Bo jednak to zajmowało odpowiednio dużo czasu na przetworzenie, front-end musiał czekać.
+ No w sumie był to problem. Natomiast jest jeszcze jeden problem, ten dzięki Bogu już jest rozwiązany. Do niedawna GraphQL miał taki problem z takim czymś, co nazywamy n+1.
+ W dużym uproszeniu chodzi o to, że jeżeli pobieramy tablicę obiektów i każdy z tych obiektów ma jeszcze pobierać coś swojego, to dla każdego zapytania, nawet jeżeli ono było dokładnie takie samo, nie?
+ Że pobieracie np. tablicę albumów i musicie pobierać dodatkowo dane wszystkich artystów na przykład, nie? I pomimo, że te płyty są od tego samego artysty, to będziecie wykonywać tyle zapytań, ile jest tych albumów.
+ I to potrafi być zabójcze dla bazy. I jeżeli ktokolwiek wchodzi w GraphQL, to pierwszym tematem, który obecnie się mówi, że trzeba przeczytać, to jest dataloader.
+ - O, super wskazówka. - Bo bez tego naprawdę te API kompletnie nie będzie wydajne. Wcześniej czy później zobaczycie, że...
+ - Będziemy się po prostu dławić tymi danymi, tymi zapytaniami.
+ - Tak, albo będziecie niepotrzebnie skalować bazę danych, co też jest dość popularne. A skalowanie bazy danych, tak, mogę tylko powiedzieć, że jest kosztowne.
+ - Okej, a jeśli chodzi o... Właśnie tutaj skorzystajmy już przy tych zapytaniach, o złożoność tych zapytań. Na początku, nie wiem, czy odpowiedziałem w końcu na to pytanie,
+ czy jakbym robił tą aplikację, że użyłbym tego GraphQL-a. Chyba nie odpowiedziałem, ale okej, użyłbym tego GraphQL-a. I teraz tak sobie myślę, czy zawsze warto tego GraphQL-a używać,
+ jeżeli mamy małą apkę, wiesz, dwa endpointy i tak dalej. - Teraz wam rzucę taki, myślę, trochę mindfuck, bo okazuje się, że po pierwsze nie ma małych aplikacji,
+ a po drugie dużo z tych rzeczy, które teraz mówimy, że nie da się zrobić, które rozwiązuje GraphQL, da się też zrobić na API, nie?
+ Są frameworki, które wręcz pozwalają wam definiować w requestach, jakie rzeczy chcecie zwrócić. Oczywiście to będzie problem, bo te frameworki zazwyczaj,
+ to przykładowo loopback, one zazwyczaj tak naprawdę pozwalają wam robić wręcz zapytania na bazę danych, nie? To jest bardzo problematyczne,
+ bo będzie wam wyciekać praktycznie duża część struktury bazy danych, nie? To ma swoje ogromne wady. Natomiast jeżeli bym potrzebował coś postawić bardzo szybko,
+ zrobić jakiś MVP, prototyp, to prawdopodobnie bym się nad tym zastanowił, nie? Żeby wykorzystać właśnie taki framework. Są też specjalne frameworki, które...
+ Wydaje mi się, że to się nazywa postgres, coś w tym stylu. Dosłownie jest framework, który... - OK, który nazywa się tak, jak balo danych.
+ Tak, tylko nie postgres, tylko postgres na końcu jest, wiesz, res ten taki, a, trikik, nie? - Aha, o, o.
+ Chodzi o to, że dosłownie jest zrobiona taka warstwa abstrakcji na bazę danych, nie? I właśnie te frameworki bardzo często pozwalają wam przez API takie typowe
+ wyciągać konkretne dane, które chcecie z bazy danych. - OK, fajna opcja. - Fajna opcja. I to dokładnie jest sytuacja, kiedy wręcz możecie zawęzić wszystkie pola,
+ które będą zwracane, czyli możecie sprawić, że taki API, że znowu frontend ma kontrolę, nie? Bo wy wystawiacie tak naprawdę API, które mówi,
+ cokolwiek mnie poprosisz, to ja to zwrócę. - Dokładnie. - Natomiast musisz wiedzieć, o co zapytać, nie? Nie będziesz wiedzieć, o co zapytać, bo nie będziesz miał skimy.
+ I to jest tak naprawdę w tym momencie ta wyższość GraphQL-a, bo w GraphQL-u dokładnie wiesz, o co możesz zapytać, nie? - Tak, tak.
+ - I to jest ogromny plus. To jest coś, co jest prawdopodobnie nie do zastąpienia w tym momencie. Podpowiadanie składni, podpowiadanie dostępnych opcji. Nie trzeba tego w ogóle samemu klepać.
+ Po prostu out of the box, jeżeli używamy TypeScriptu, generujemy sobie typy i co? I voila, mamy tak naprawdę wszystko, nie?
+ Więc gdybym miał naprawdę powiedzieć, czy kiedy jest sytuacja, czy jest taka sytuacja, kiedy bym teraz nie użył GraphQL-a, nie wiem. Tak szczerze, nie wiem.
+ Bo ja raczej bym się skłaniał i widzę tak, patrzę po naszych klientach, patrzę po projektach, które do nas trafiają coraz częściej.
+ Jednak idziemy w kierunku, gdzie ten GraphQL na komunikacji front-end, back-end jest standardem.
+ - Tak. A, ty się to zgadzałeś, ja też bym użył GraphQL-a. I to, co wcześniej powiedziałeś, też ten back-end for front-end.
+ Wydaje mi się, że to też są w nadchodzących czasach, gdzie te wszystkie aplikacje, które były robione 10 lat temu, 7 lat temu i tak dalej, zaczynają być już stare.
+ Ale utrzymują się na rynku, zarabiają pieniądze i ta modernizacja tej części frontowej będzie mogła być robiona właśnie z GraphQL-em, ale poprzez na przykład back-end for front-end, nie?
+ I to jest dla mnie fajne rozwiązanie w tym momencie, nie? - Fajnym takim przykładem, jak można połączyć te dwa światy, jest właśnie wystawienie BFF-a, który serwuje GraphQL.
+ Natomiast wszystkie API pod spodem są robione zwyczajnym restem. - Dokładnie.
+ - Bardzo prosto da się teraz budować systemy, o ile mamy te API w naszych mikroserwisach ustandaryzowane, bo to jest klucz. Jeżeli macie je ustandaryzowane, to w bardzo prosty sposób jesteście w stanie na ich podstawie zbudować sobie, dosłownie nawet generować automatycznie schema, która jest wykorzystywana w BFF.
+ Dzięki temu ten BFF w ogóle praktycznie nie ma logiki. Jeżeli jesteście na AWS, to do czegoś takiego można wykorzystywać Upsynka i wręcz po prostu GraphQL-ować wasze restowe API bez konieczności klepania tam dziesiątek, setek linii kodu.
+ Po prostu podpiąć, kliknąć, skonfigurować i tak naprawdę frontend ma dostępne pełne API GraphQL-owe ze skimą ze wszystkim. - Super, super.
+ - I tak jak mówię, wracając do naszego tego początkowego pytania, gdybyś miał wykorzystać coś do stworzenia apki, jakiś sposób komunikacji. - Tak byłby to GraphQL. - I ja dokładnie też tak myślę, też bym poszedł w GraphQL-a, pomimo, że rest może na początku wydawać się szybszy, może wydawać się łatwiejszy do wejścia, przerost narzędzi, które mamy w GraphQL-u obecnie i problemów, które już udało nam się rozwiązać.
+ Tak naprawdę i community, które wokół tego jest zbudowane wskazuje, że GraphQL jest bardzo dobrym wyborem. - Czyli jest już na tyle dojrzałą rozwiązaniem, że można go spokojnie używać. - Dokładnie.
+ - Moim zdaniem jesteśmy w tym momencie w takim pięknym okresie, kiedy GraphQL naprawdę możemy uznać za technologię dojrzałą, ze wszystkimi problemami głównymi rozwiązanymi, wiemy jak ogarniać rzeczy, których normalnie w GraphQL-u się nie da robić, albo jest to skomplikowane, wiemy jak przesyłać pliki, co kiedyś nie było proste. Teraz już dosłownie są opisane standardy w dokumentacjach, bez problemu wchodzimy, czytamy.
+ I to tak naprawdę sprawia, że ta technologia po prostu ma sens. - Czyli resta zabijamy w GraphQL nowym królem. - Spokojnie, nie mówiłbym, że resta zabijamy, rest też jest fajny, dalej go lubimy, dalej się lubimy, pozostańmy przyjaciółmi.
+ - Nie. - Bardziej w tym kierunku. - Super. - Dobra, Andrzej, to co? To kończymy. - Oczywiście, Adam, kończymy, ale mam dla Ciebie dzisiaj pytanie. Skąd programista nalewa sobie wodę?
+ - To Cię zaskoczę, bo wiem. Z e-kranu. - Ja muszę to popić. - I tym suchym akcentem kończymy dzisiejszy odcinek. Standardowo zapraszamy Was do subskrybowania. - Lajków, komentarzy.
+ - Wysyłania do nas maili na podcast@tsh.io. Bardzo dziękujemy za wszystkie pytania, staramy się odpowiadać jak najszybciej, ale też bardzo dziękujemy za wszystkie propozycje tematów, które warto poruszyć.
+ Na pewno będziemy w następnych odcinkach brali je pod uwagę. - Super. - Dzięki wielkie. - Dzięki, cześć. - I do usłyszenia, hej.
+ Napisy stworzone przez społeczność Amara.org

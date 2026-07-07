@@ -1,0 +1,612 @@
+ Jeżeli idziecie do branży z taką wizją, że to, co kochacie robić, to jest pisanie kodu,
+ to na przestrzeni najbliższych lat będziecie mocno niezadowoleni.
+ Tylko przeżyłem jedną technologię mainstreamową, która umarła i ludzie z tej technologii stracili pracę.
+ Czego się tak na prawdę obawiamy? Bo utrata pracy to jest jedna rzecz, ale jest dużo więcej aspektów,
+ czy to związanych jakościowo, czy związanych z jakąś tam utratą kontroli.
+ Na wszystko to są rozwiązania. O tym dzisiaj będziemy mówić.
+ Hej, Adam i Andrzej, poza podcastem, prowadzą newsletter Effective Delivery,
+ w którym pokazują, jak dzięki sprawdzonym praktykom engineering menadżerowie
+ mogą zwiększyć efektywność zespołów od 20 do 40 procent.
+ Sprawdź wydanie Don't let engineers waste time on pointless work
+ i zasubskrybuj newsletter, żeby nie przegapić kolejnych edycji.
+ Link do newslettera w opisie odcinka.
+ Słuchasz podcastu Tabby vs Pacje od The Software House,
+ miejsca, gdzie rozmawiamy o tym, co dzieje się w świecie developmentu i IT.
+ Usiądź wygodnie, zapnij pasy i bądź na bieżąco z tym, co napędza dzisiejszą technologię.
+ Witam wszystkich w kolejnym odcinku Tabby vs Pacje. Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie budujemy fajne aplikacje,
+ a po godzinach całą tę wiedzę przenosimy na was właśnie w tym podcastie.
+ Dzisiaj będzie temat fajny.
+ Tak, a to bym dodał właśnie, że dzisiaj jest dokładnie ten temat,
+ że tą całą wiedzę przenosimy na naszych słuchaczy.
+ To jest bardzo dobrze powiedziane, bo to co planujemy tutaj zrobić,
+ to tak naprawdę nasze tajemne know-how przekazać.
+ Dokładnie, Adam, bo od jakiegoś czasu też byłeś takim liderem naszego zespołu do zadań specjalnych,
+ który pracował nad rozwiązaniami AI w naszej firmie
+ i dzięki temu powstało coś takiego jak Copilot Collections.
+ No dokładnie, co więcej nie byłem, ale jest.
+ O, przepraszam, no tak, tak, tak.
+ Bo ten projekt dalej jest rozwijany, w ogóle zapraszamy na GitHuba.
+ Jak sobie wpiszecie Copilot Collections albo wejdziecie po prostu na nasze repo w The Software House,
+ to pewnie gdzieś tam będzie link wrzucony, to łatwiej będzie wam wejść.
+ Ale to możecie zobaczyć bardzo ciekawe narzędzie.
+ Jak sama nazwa wskazuje Copilot, czyli coś związanego z AI-em,
+ no w dużym uproszczeniu budowaliśmy i dalej budujemy system, taki trochę framework,
+ który pozwala nam efektywniej wykorzystywać AI.
+ I w sumie właśnie o tym będzie dzisiejszy odcinek,
+ czyli taki odcinek o tym, jak właściwie działa tzw. AI-driven development
+ i co trzeba zrobić, no, żeby to dobrze wykorzystywać i żeby to naprawdę działało.
+ Tak, zrobić ten kolejny krok i poukładać sobie tą pracę, żeby była efektywna.
+ Tak, bo wiecie, okazuje się, że specjalnie dzisiaj przygotowaliśmy się
+ trochę z różnych ciekawych statystyk z Andrzejem.
+ Na świecie jest 8 miliardów około ludzi.
+ Jeżeli ktoś nie wie, to taby versus spacje dzielą się wiedzą i uczą.
+ Szkoda, że nie słucham nas 8 miliardów ludzi, no ale...
+ Tyle usłuchaczy nie mamy, ale to zaraz dojdziemy do tej liczby,
+ która za to wlewamy spokojnie.
+ Jest 8 miliardów ludzi na świecie.
+ Niedawno pojawia się taka ciekawa grafika, w której można wyczytać,
+ że 16% z tych osób, to jest tam plus, minus 1,3 miliarda,
+ tyle osób używa AI i tu mówimy AI w dowolnej formie, płatnej i darmowej, po prostu.
+ Najczęściej te 16% to jest, wiecie, darmowa wersja czatu GPT.
+ No, dokładnie, bo kiedyś Gemini'a i innych takich...
+ Dokładnie. Cokolwiek, co jest związane z AI'em.
+ Tak, natomiast jestem pewien, że nie wlicza się w to wpisanie w Google'u
+ jakiejś tam frazy "powiedz mi coś" i czytanie tego na samej górze.
+ Mówimy o takim naprawdę, że musieliście coś zrobić, żeby to AI używać.
+ Dokładnie.
+ I teraz schodzimy głębiej.
+ Osoby, które już tak naprawdę płacą za to AI, to już jest tylko 0,3%.
+ To jest 15, 25 milionów. To jest taka połowa Polski, trochę ponad Polskę.
+ Znaczy, w sumie mniej niż cała Polska, tak połowa, trochę ponad połowa, 3/4 coś koło tego.
+ I z tej grupy mamy tą grupę, która zajmuje się kodzeniem.
+ I ile osób myśli, że tak naprawdę wykorzystuje AI do kodzenia?
+ No ja wiem, więc nie będę strzelał.
+ To ile powiedziałeś na początku, że myślisz, że będzie?
+ Myślałem, że dużo.
+ Bo okazuje się, że jest to 0,04%. To są 2 do 5 milionów.
+ Tak, i trochę nie mogłem... Znaczy, w dalszym ciągu nie wiedziałem,
+ czy ta liczba jest mała, czy duża, ale też sobie sprawdziłem statystyki,
+ ile jest na świecie osób, które faktycznie tworzą programowanie.
+ No i jakiś tam statystyk wynika, że jest to prawie 50 milionów programistów na całym świecie.
+ No dokładnie. Więc tak się okazuje, że mówimy o takiej liczbie poniżej 10%.
+ Może trochę powyżej. To jest coś tak 5-10% coś koło tego. To jest mało.
+ Tutaj mówimy, wiecie, o całej grupie osób, które wykorzystują AI-a nawet w takiej formie,
+ że mają go kompletnie nieskonfigurowanego. Po prostu ściągacie sobie kursora,
+ ściągacie sobie jakieś narzędzie, instalujecie i trochę tak no-brainer zakładacie,
+ że to po prostu już wszystko działa. Jest bardzo duża różnica między używaniem AI-a
+ po to, żeby po prostu go mieć i używaniem AI-a po to, żeby przynosił ci realne zyski.
+ I to, co obecnie się dzieje na rynku, to, co zauważyliśmy od dłuższego czasu,
+ praktycznie wszystkie firmy szukają trochę odpowiedzi, w jaki sposób to,
+ co możecie pewnie czytać na LinkedInie, że wszyscy mówią, że apkę budujemy
+ w ciągu dwóch dni teraz. Coś, co budowaliśmy 5 miesięcy,
+ teraz w 2 dni jestem w stanie zrobić. Całe MVP od A do Z. Oczywiście.
+ To są różne ciekawe opowieści, ale jednak wszystkie firmy trochę...
+ W każdej takiej opowieści jest małe ziarenko prawdy. Jednak firmy teraz szukają,
+ jak realnie to ziarenko odkopać, żeby sprawić, żeby jednak ten wzrost
+ efektywności, wydajności był wyższy.
+ Znaczy, bo to, że AI nam przyspiesza tą pracę i zwiększa tą efektywność,
+ to już potwierdziliśmy. To już mamy sprawdzone też u nas, w naszych projektach.
+ Wiemy, że to działa, że faktycznie przyspiesza tą pracę.
+ Tylko musi być używane w odpowiedni sposób.
+ No, dokładnie. I to jest taki no-brainer. My w tym momencie...
+ Ile mamy, tak? 250 programistów, osób technicznych...
+ Około 260 już teraz.
+ No, coś w tym stylu. No i teraz nawet u nas, jakbyśmy nałożyli te metryki,
+ wiecie, to byśmy mogli jeszcze powiedzieć, że ile jest osób, które efektywnie
+ naprawdę wykorzystują te AI. I teraz jest ogromna różnica między kimś,
+ kto po prostu dostaje licencję jako pilota, a kimś, kto używa go w taki sposób,
+ jak my sobie tu wymarzymy, nie? I poziom tego jest na tyle duży,
+ że tak naprawdę dochodzimy do takiego momentu, że celem każdej firmy jest
+ rozkminienie, w jaki sposób podnieść ten baseline, nie? Że ci, którzy są tu,
+ nazwijmy to super... Teraz to pewnie już nie jest ten ex-developer,
+ 100 ex-developer, żeby jakoś to, co mają tu przelać na tych, którzy używają to
+ mniej efektywnie, żeby wyrównać tak naprawdę tą barierę.
+ Bo mimo wszystko, mimo wszystko ciągle jest opór ze strony takiej, że tak powiem,
+ bo to nie tylko deweloperzy, ale ogólnie z tej strony takiej produkcyjnej,
+ że ludzie, czy to deweloperzy, czy QA, czy DevOps itd., nie wszyscy chętnie chcą
+ z tego korzystać. I też zrobiłem sobie research, gdzieś temu znajomych właśnie
+ QA-ów. Dlaczego nie chcą z tego korzystać? Bo boją się, że odbierze im to pracę.
+ - To jest jeden z głównych powodów... - Ale wiesz, to jest w dalszym ciągu
+ taka walka trochę, nie będziemy tego używać, nie będziemy tego promować,
+ bo to nam zabierze pracę. - Teraz uwaga, rzucę moją ulubioną anegdotę
+ z ostatnich dni, którą często wykorzystuję.
+ Niewięcej 23-24 lata kodzę. W ciągu tych 24, 24 lat.
+ Tylko przeżyłem jedną technologię mainstreamową, która umarła i ludzie
+ z tej technologii stracili pracę. - Flash.
+ - Flash. Moja ulubiona. - Tak jest. No ile lat już umiera PHP?
+ - 11. 11 umiera PHP. Co więcej, jest taka technologia, tutaj młodsze pokolenie
+ może nie znać, Delphi. Wiesz, że ich edytor jest dalej rozwijany
+ i software jest dalej tworzony. - O, teraz jestem zaskoczony.
+ - Byłem bardziej zaskoczony, jak wszedłem na ich stronę i zobaczyłem,
+ że teraz w Delphi można robić aplikacje mobilne.
+ - O. - O.
+ - No widzisz, ja też uważam, że to nie jest zabieranie pracy, to jest kolejny
+ jakiś tam etap ewolucji tej naszej pracy. Ona się trochę zmienia.
+ - Dokładnie. - Ale zaraz jeszcze do tego przejdziemy,
+ ten mindset musi być po prostu trochę inny. - Dokładnie, to jest po prostu zmiana
+ i to, co teraz musimy zrobić, to tak naprawdę kilka rzeczy trzeba zrozumieć.
+ Czego się tak naprawdę obawiamy, bo utrata pracy to jest jedna rzecz,
+ ale jest dużo więcej aspektów, czy to związanych jakościowo,
+ czy związanych z jakąś tam utratą kontroli. Na wszystko to są rozwiązania,
+ to o tym dzisiaj będziemy mówić. Natomiast, żeby nie było,
+ na rynku jest to na narzędzi w tym momencie. Jakbyście otworzyli sobie internet,
+ LinkedIn, cokolwiek, to prawdopodobnie zostaniecie zalani cloud codem, kursorem,
+ co jakiś czas antygravity, pojawia się kodeks. Jakiś czas temu widziałem,
+ że Amazon Kiro zaczął tam świecić promocją, marketingiem. Od dawna mamy
+ również GitHub Copilota. Praktycznie każdy z systemów próbuje,
+ każdy z takich większych graczy próbuje robić swoje narzędzie.
+ Jedne są lepsze, jedne są gorsze. Jedne działają lepiej domyślnie,
+ w takich ustawieniach powiedzmy domyślnych, że wycie otwieracie z pudełka,
+ wyciągacie i to działa. Inne wymagają więcej konfiguracji. My wyciągnęliśmy
+ ostatnio, powiedziałbym dwa, może trzy takie istotne wnioski.
+ Pierwszy wniosek, że nieważne, które narzędzie wykorzystacie,
+ to na każdym z nich da się osiągnąć praktycznie dokładnie to samo kwestia,
+ jak mocno jesteście w stanie je konfigurować. Są pewne rzeczy,
+ które widzimy, że jeżeli jesteśmy w stanie robić custom agentów, custom prompty
+ i dodawać customowe skille, te trzy rzeczy, co to jest, będziemy tutaj tłumaczyć
+ bardziej głęboko. Ale jeżeli możecie te trzy rzeczy konfigurować,
+ to jesteście w domu i wszędzie osiągniecie to samo. Nieważne, czy to jest Copilot,
+ czy to jest Cloud Code, to będzie działać jeden do jeden to samo.
+ W którymś momencie wejdziecie na taki poziom, że to, co was będzie bardziej
+ interesować, to jest ile za to zapłacę. I to może być ciekawe info dla wszystkich.
+ Jeżeli kogoś interesuje, ile u nas najbardziej doświadczone, efektywne osoby
+ wykorzystują, ile tak naprawdę płacimy my jako TSH za taką miesięcznie za jedną osobę,
+ to średnia jest tam na poziomie 70-80 dolarów. Maksymalnie chyba mieliśmy
+ jedną, dwie osoby tam, około 150-160. To są zazwyczaj osoby, które rozwijają
+ ten framework, którym mówimy, nasze podejście. I teraz to, co jest istotne,
+ my korzystamy z Opusa, czyli z tego najdroższego modelu. Natomiast jednocześnie
+ nie bierzcie tych kwot zapewniaki, bo Copilot po prostu jest tani. To mamy
+ sprawdzone w porównaniu do innych sposobów rozliczeń. Nie będziemy tu
+ wchodzić w bardziej szczegóły, ale Copilot jest po prostu tańszy. Natomiast jednocześnie
+ jest gorszy, jeżeli chodzi o defaultowe settingi. Gdy wy po prostu wyciągniecie sobie
+ Copilota z pudełka i odpalicie i porównacie z kursorem albo Cloud Codem...
+ No to jesteście trochę w plecy. To jesteście bardzo w plecy. Ale można to wszystko
+ sobie skonfigurować. Dokładnie. Ale można to skonfigurować. I tutaj tak naprawdę
+ wchodzi cała ta wiedza, żeby rozumieć, jak te narzędzia tak efektywnie działają.
+ Bo to, co my tak naprawdę wykorzystujemy, to są dwa takie istotne
+ patterny, które możecie zobaczyć. Pierwszy to jest coś takiego, co się nazywa
+ Spaced Dreaming Development. Są dwa podejścia na rynku. Zresztą prawdopodobnie
+ wy też tak pracujecie. Jakbyście wirtualizowali swoją pracę, to zapewne
+ okaże się, że dokładnie w taki sposób lubicie pracować. Czyli wolicie mieć
+ podejście, gdzie macie ustalone wymagania. Wszystko jest powiedziane, jak ma być
+ zrobione. Macie przygotowany plan, jak to zrealizujecie. Taką wizję architektoniczną,
+ że muszę zmienić ten plik, ten plik, ten plik, ten plik. Że tak naprawdę można
+ powiedzieć taką trochę check listę, listę kroków, które muszę wykonać, żeby
+ wykonać dane zadanie i tam ostatecznie je zaimplementować. To jest Spaced Dreaming
+ Development dosłownie w dużym uproszczeniu.
+ Co kochają deweloperzy?
+ Tak.
+ A jak tego nie mają, to często rozkładają ręce.
+ Bo drugie podejście wykorzystywania EIA, to że nie masz tej specki, tylko siedzisz
+ po prostu z tym czatem i klepiesz i mówisz, to teraz chcę to. O, nie, nie, nie. To nie
+ to, co miałem zrobić. Chciałem jednak to.
+ Tak.
+ O, to jest nie, sorry, pomyliłem się. Jednak to ma być tak. Albo możecie z nim
+ sobie tak gadać non stop, albo pierw powiedzieć mu, żeby coś przygotował,
+ zweryfikować i dopiero mu dać do implementacji.
+ Dokładnie. Pierwszy krok, plan działania, specyfikacja i lecimy na podstawie tego.
+ Właśnie plan działania to jest drugi krok.
+ Okej, no, specyfikacja w tą stronę.
+ Dokładnie, bo pierwszy krok to jest tak naprawdę zbudowanie kontekstu. I to jest
+ te drugie pojęcie, które warto żeby wszyscy po prostu żeby sobie poczytać,
+ poanalizować co to jest. Kontekst inżyniering. To co my tak naprawdę zaczęliśmy
+ robić naszymi eksperymentami, to była pewna taka hipoteza. Czy jeżeli zbierzemy
+ dostatecznie dużo informacji na temat zadania, czyli wiecie na przykład
+ przeanalizujemy obecny code base, przeanalizujemy JIRA, ale nie tylko ten task,
+ który mamy robić, tylko te wszystkie taski, które są z tym zadaniem połączone,
+ epika pełnego, taski, które są połączone z epikiem, tak żeby naprawdę mieć
+ pełen kontekst tego co powinniśmy dostarczyć.
+ Przeanalizujemy figmę, jeżeli to jest front-end, przeanalizujemy wszystkie
+ diagramy, jakieś space na konfluensie. Czy jeżeli weźmiemy to wszystko do
+ kontekstu i powiemy AI'owi poczytaj to i na bazie tego przygotuj taki skondensowany
+ research, taką wiedzę, która potem będzie wykorzystywana przez, nie wiem czy to
+ architekta, czy kogoś do przygotowania tego planu krok po kroku, to mieliśmy
+ hipotezę, że prawdopodobnie to wtedy zadziała i właśnie na tym polega między
+ innymi Specific and Development, że zbierasz wiedzę, następnie na tej bazie tej wiedzy
+ przygotowujesz plan, a dopiero na końcu robisz tą implementację i po każdym z tych
+ kroków masz pewne artefakty, na przykład my w naszym wypadku po pierwszym kroku
+ zebrania wiedzy to mamy ten skondensowany taki dokument, który mogę z nim jeszcze
+ dalej pracować, pouzupełniać go o pewne braki, też mamy tak skonstruowanego
+ agenta, tak obecnie też w ogóle domyślnie w wielu systemach agencji działają,
+ że są nastawieni na to, żeby challenge'ować i uzupełniać pewne braki,
+ czyli celem jest tak naprawdę, że wiecie zbieracie wiedzę, patrzycie czego brakuje,
+ agent też patrzy czego brakuje i was podpytuje "Hej, ale tego tu nie ma".
+ - O tym zapomniałeś. - O tym zapomniałeś, jak to ma być zrobione,
+ tak i tak, ok, to uzupełnia, nie? Zbieracie to wszystko do jednego miejsca,
+ dajecie do następnego osobnika, następnego agenta, który ma przygotować plan,
+ krok po kroku, wiecie, listę, definition of done, jak to będzie weryfikowane,
+ acceptance criteria, wszystko to chcecie tak naprawdę tam mieć i to będzie tak naprawdę
+ plan, według którego cały ten system wasz implementujący, jakiś tam agent
+ implementujący będzie podążać, nie? I to jest też ta rzecz, która zawiera
+ detale takie implementacyjne najczęściej, nie? Nie wiem, będziemy wykorzystywać
+ SQS-a, będziemy wykorzystywać tutaj kolejki, message'e mają mieć taki format,
+ takie endpoint'y mają powstać, takie modele bazodanowe, tutaj mają być migracje,
+ tu mają być testy, a tutaj testów nie ma być, nie? Weryfikujecie to, analizujecie,
+ dajecie komuś do realizacji i krok po kroku to realizuje, nie?
+ No i teraz pytanie, czy to brzmi jak zabranie wam pracy? No nie wydaje mi się.
+ Znaczy, gdyby to było tak proste, że to naprawdę działa, to wierzcie mi,
+ to wszyscy już byśmy tak robili, a jednak nawet my tego nie mamy w pełni
+ zautomatyzowane od A do Z, bo okazuje się, że dużo rzeczy trzeba uzupełnić.
+ Okazuje się, że czasami po tej implementacji jakieś tam rzeczy, jakieś niedoróbki są.
+ Nawet jeżeli idziecie w kierunku ulepszenia tego procesu, to dalej okazuje się,
+ że taka wiedza, powiedziałbym, doświadczenie, nie? To jest coś, czego się nie da ominąć.
+ I jednak AI będzie robić rzeczy w pewnym stopniu genericznie, da się to usprawnić
+ i nad tym też pracujemy, ale dalej jest taki element weryfikacji,
+ którą chce, żeby jednak człowiek tutaj zrobił, nie?
+ I ta wiedza, tak naprawdę, ten taki, powiedziałbym, skille testersko-weryfikacyjne, architektoniczne,
+ to jest coś, co jest bardzo tutaj krytyczne.
+ Dokładnie. No ja bym tutaj właśnie podniósł to, że trochę się zmieni zapotrzebowanie
+ na ten skillset u developerów, nie? Bo powiedzmy sobie szczerze,
+ teraz pisanie jakościowego kodu razem z AI-em będzie dużo prostsze.
+ Ten kod nawet generowany, ale żeby to miało ręce i nogi, musisz mieć wiedzę,
+ która pozwoli ci to wszystko a) skonfigurować, b) zweryfikować,
+ c) zaplanować, jak to ma działać, nie?
+ I to dam wam taki ciekawy przykład, nie? Bo jedno z głównych obaw,
+ w sumie to z dwóch takich głównych obaw, które najczęściej się pojawiają w naszym przypadku
+ w momencie, kiedy to wdrażaliśmy, to jest, że AI będzie generować kijowy kod.
+ Drugie, że AI nie będzie wykorzystywać tych rzeczy, które chcemy, nie?
+ I tu wchodzi tak naprawdę cała ta, powiedziałbym, magia, którą musieliśmy połączyć
+ w różny sposób i udostępnić naszym developerom, żeby to działało w taki sposób,
+ żeby jednak się tego nie obawiali, nie? Bo jeżeli myślicie, że sam fakt,
+ że dorzucicie sobie Opusa 4.6, najmocniejszy model, nie wiem, Kodeksa 5.3
+ albo Gemini 3.5 Pro, które wyszło niedawno, to ten model i tak będzie ściemniał,
+ będzie wykorzystywać rzeczy, które są najpopularniejsze w Internetach,
+ a nie rzeczy, które chcecie wyrobić, będzie używać patterny,
+ których może nawet nie być u was w projekcie.
+ Konfiguracja projektu, czyli właśnie słynne agents MD, copilot instructions,
+ cursor rules, steering files w Kiro, każde z tych rozwiązań ma coś takiego,
+ taki nazwijmy to mechanizm, który pozwala w łatwy sposób definiować takie,
+ nazwijmy to, ogólne praktyki, guidelines, jak robimy rzeczy w tym projekcie, nie?
+ Jeżeli tego nie macie, to AI będzie głupie i to bardzo głupie, nie?
+ Ja się tu zastanowię właśnie, czy to nie idzie trochę w tym kierunku,
+ że my musimy mieć tą całą wiedzę, czyli to, co młodzi deweloperzy
+ tak naprawdę najmniej lubią robić, czyli dokształcać się z tych teorii,
+ z tego wszystkiego, właśnie poznawać te patterny,
+ bo dalej jest ten trend, jak patrzę na tych młodszych kolegów,
+ że oni się cieszą jeszcze tym samym kodzeniem, nie?
+ I niekoniecznie ich kręcą jakiejś zasady i tak dalej, a uważam,
+ że to jest właśnie ten moment, gdzie powinni trochę przestawić sobie to
+ i jednak te definicje, patterny i tak dalej powinny być szeroko rozumiane
+ i powinni właśnie skupić się bardziej też na tym, nie?
+ Znaczy, no będzie taki paradygmat trochę programowania, tworzenia oprogramowania,
+ jednak widzę, że się zmienia, nie? I to bardzo widzę, że się zmienia.
+ Do tego stopnia, że jeżeli idziecie do branży z taką wizją,
+ że to, co kochacie robić, to jest pisanie kodu,
+ to na przestrzeni najbliższych lat będziecie mocno niezadowoleni, nie?
+ To nastawcie się na to, nie? Tu wiem, że dużo tak początkujących programistów nas słucha.
+ Nastawcie się na to, że na przestrzeni lat tego pisania kodu będzie mniej,
+ po prostu będzie mniej. To, czego będzie więcej, to jest właśnie weryfikacji
+ tego, co ktoś inny proponuje, będzie rozumienie,
+ jak skonfigurować sobie dobrze środowisko, nie? Czyli właśnie tutaj już wspomniane
+ chociażby te instrukcje, agents MD, rozumienie tych patternów,
+ bo bez tego nie będziecie w stanie za niedługo efektywnie pracować, nie?
+ I teraz to, co firmy będą dawać, moim zdaniem, to jest właśnie taki
+ TS-owy Copilot Collections, ale bardziej skustomizowany pod konkretną firmę produktową, nie?
+ Bo Instructions to jest tylko jedna rzecz, nie? Na cały ten system składają się
+ jeszcze agenci, którzy są personami, nie? To jest właśnie mindset, nie?
+ Architekt, BA, programista, software engineer, QA, nie wiem, DevOps, nie?
+ Macie po prostu konkretne persony, które charakteryzują się konkretnym
+ sposobem myślenia. Architekt jest bardziej techniczny, patrzy na wszystko
+ bardziej metodycznie, w jaki sposób rozwiązać problem biznesowy technologią.
+ BA szuka look w całym, nie? Uzupełnia, zbiera tak naprawdę wiedzę biznesową,
+ powinien bardziej dokopywać się albo być taki zainteresowany,
+ poszukiwać jakichś rozwiązań, w jaki sposób ten, sam proponować rozwiązania,
+ w jaki sposób biznes tutaj powinien rozrastać, jakie feature'y warto dodawać,
+ tego typu rzeczy, a QA powinien być bardzo szczegółowy, nie? Czyli wręcz szczeglista
+ i sprawdzać to, to, to, to, to, nie? Prąpty, nie? To dla odmiany są pewne,
+ nazwijmy to takie gotowe orkiestracje, workflow'y, które możecie przelać, nie wiem.
+ Jeżeli macie coś zaimplementować, to zapewne macie jakąś swoją metodykę pracy, nie?
+ I wyobraźcie sobie, że przelewacie te kroki, które robicie normalnie,
+ implementując coś, że nie wiem, pierw idę i czytam zadanie,
+ potem jak przeczytam to zadanie, to przygotowuję, nie wiem, coś tam,
+ odpalam testy na obecnym branczu, albo odpalam lintera na obecnym branczu,
+ żeby zobaczyć, że nie startuję od jakiegoś seszu, nie?
+ Potem analizuję, co jest w obecnym kodzie, nie? I na tej podstawie zaczynam
+ implementację krok po kroku tego, co sobie wcześniej zaplanowałem, nie?
+ I to są tego typu rzeczy, albo, nie wiem, prompty do, że jak patrzę w kontekście
+ optymalizacji zasobów chmurowych, nie? Kosztów chmurowych,
+ to mam jakąś tam checklistę rzeczy, które weryfikuję. To są tak naprawdę prompty, nie?
+ No a ostatnia rzecz, którą możemy dostawać, to są recepty, nie?
+ Ja bardzo lubię to opisywać takie, wszystkie te trzy rzeczy w takiej formie,
+ że gdybyście byli kucharzem w restauracji, to agentem jest kucharz,
+ persona kucharza i teraz, nie wiem, przychodzi ktoś do was i mówi,
+ chciałbym, żebyście zorganizowali mi kolację, nie?
+ No i kolacja to jest bardzo generyczna rzecz, nie?
+ Ugotowanie, przygotowanie kolacji, to jest prompt, nie? Przygotuj kolację.
+ No ale na tą kolację składają się dania, nie? Jakieś tam pierwsze danie, drugie danie
+ przystawka, jakiś deser, jakieś napoje i tak dalej. Każdy z tych napoi ma
+ konkretną recepturę, według której jest przygotowywane, nie?
+ Nie wiem, receptura przygotowania schabowego, nie?
+ I nagle wiesz, jak przygotowywać schabowego, nie? I teraz, żeby
+ potrafić to zrobić, to możesz to zamknąć, jak mamy książkę kucharską, nie?
+ No to tam tak naprawdę mamy skile, tak to byśmy nazwali w naszej nomenklaturze.
+ I to są konkretne rzeczy, nie? I wyobraźcie sobie, że, nie wiem, macie skila
+ do robienia dashboardów, które opisuje dosłownie, że jeżeli w tej aplikacji,
+ w tym produkcie mamy zbudować dashboard, to wykorzystujemy taką technologię,
+ wykorzystujemy taką bibliotekę, zaczynamy od tego i tego. Takie mają być zrobione
+ z tyle. W pierwszej kolejności zbierasz z takich i takich endpointów dane,
+ albo musisz się zapytać z jakich endpointów masz dane, analizujesz to,
+ budujesz taki bloczek, taki bloczek, taki bloczek. Jeżeli masz zbudować grid'a,
+ masz osobnego skila na budowanie grid'a, że każdy grid ma mieć filtrowanie,
+ każdy grid ma mieć action, batony, każdy grid ma mieć jakieś tam
+ konkretne header'y, tego typu rzeczy, nie? Wszystko to zamykasz w pudełka,
+ które są powtarzalne, nie? I teraz, jak przychodzi taki nowy developer,
+ to pierwsze co, powinien być staniec weryfikować, co mam dostępnego
+ w tym projekcie. Odpalić sobie, nie wiem, do konkretnego zadania na przykład,
+ nie wiem, zrób mi to zadanie. I co agent teraz powinien robić?
+ On powinien patrzeć właśnie, mam takie skile dostępne, okej,
+ to to robię tymi skilami według tych skili. Tego nie mam w skillach,
+ więc to muszę sam rozkminić, jak to zrobić, więc patrzę w ten plan
+ i plan mi mówi, okej, tu zrobię to, tu zrobię to, tu zrobię to, tu zrobię to.
+ Developer dla odmiany, jego mindset powinien być taki,
+ he, trzeci raz robię to samo i nie mamy do tego skilla.
+ To może ja sobie to przetransferuję na skilla.
+ Dokładnie.
+ Więc duża część naszej pracy to będzie tak naprawdę
+ optymalizacja w najbliższym czasie procesu, transferowaniu takiej
+ naszych praktyk podejść per produkt, bo to jest istotne,
+ to jest transfer produkt na agentów i budowanie właśnie takiego
+ frameworku skonstruowanego z różnych agentów, z różnych promptów,
+ z różnych skilli opakowanych instrukcjami mówiącymi, że w tym
+ projekcie mamy taki tekst, w tym projekcie mamy takie KPI-e
+ dotyczące jakości i tak dalej.
+ No ja bym chciał zauważyć, że takie rzeczy działy się od dawien dawna
+ w IT, w programowaniu i zawsze staramy się te powtarzalne elementy
+ pakować w jakieś pudełka.
+ Nie wiem, weźmy sobie ze strony frontu wszystkie UI-kity i tak dalej.
+ Dokładnie, tylko różnica jest taka...
+ Tak, tak, jest kolejna warstwa tych rzeczy.
+ Tak, bo w tym momencie te UI-kity wszystkie, które mamy,
+ to dalej musisz sam podjąć decyzję, że w tym projekcie
+ używasz takiego UI-kity.
+ Tak, tak, ale nie robisz 5 raz tego samego przycisku.
+ Technicznie tak, technicznie tak, ale w praktyce, wiesz,
+ za każdym razem jak musisz dodać jakiś przycisk, to musisz się zastanowić,
+ OK, czy bierzesz go z UI-kita, czy jednak ktoś przypadkiem weźmie ci to tam,
+ nie wiem, spróbuje ten przycisk od zera zakodzić.
+ I to jest obecny problem też AI-a.
+ Dokładnie.
+ Jest taki ciekawy po prostu use case, przypadek w jednym z projektów,
+ kiedy chciałem się zintegrować z Kiklołkiem.
+ I wiesz, co mi na samym początku zrobiło AI?
+ Napisało mi piękny kod, 100% nieręcznie oczywiście,
+ samo wygenerowało, piękny kod bez wykorzystania żadnej biblioteki,
+ pełne flow integracji z Kiklołkiem.
+ No.
+ Tylko ja nie chciałem, żeby on mi znowu wymiesiał tonę kodu,
+ który ja będę utrzymywać.
+ Ale to i tak fajnie, bo mi za pierwszym razem jak robiłem jakąś integrację,
+ już teraz nie pamiętam, to zrobiłem cały gdzieś ten moduł do jakiejś,
+ nie pamiętam, do płatności czy do czegoś innego,
+ ale miejsce, gdzie była właśnie autoryzacja i tak dalej, to on sobie wstawił to do.
+ A to też jest niezłe, to też potrafi tak być.
+ Widzę, że obecne modele, właśnie to jest taka duża różnica,
+ w zależności od tego, jaki model wykorzystujecie.
+ Taki przykład Cloda jest Haiku,
+ który jest bardzo prostym, szybkim modelem,
+ ale on raczej nie jest modelem do kodzenia, tak bym to powiedział.
+ W sensie formatowanie sobie nim możecie robić,
+ ale jak chcecie coś takiego bardziej rozbudowanego,
+ no to uważajcie już.
+ Jest Sonnet, który swego czasu był hitem.
+ Pamiętam, że jak wyszły cztery i pół Sonnet,
+ to po prostu była miazga to, co się działo.
+ Obecnie my raczej Sonneta już nie wykorzystujemy.
+ Porównaliśmy sobie trochę, wiecie, koszt do jakości.
+ Sonnet kontra Opus i cena z Opusa wyszła nam po prostu.
+ Stosunek cena do jakości jest na tyle dobry, że po prostu się opłaca wykorzystywać tamten model.
+ Więc obecnie siedzimy na Opusie.
+ Natomiast rozumienie tego, który model jest do czego
+ i rozumienie też, gdzie są te ograniczenia, jest dość istotne.
+ Bo na przykład w Opusie widzimy, że jest o wiele mniejszy poziom
+ takiej halucynacji i dodawania niepotrzebnych rzeczy,
+ gdzie przykładowo w Sonnecie mieliśmy takie use cases,
+ że jeżeli nie zdefiniowaliśmy bardzo dobrze w promptach,
+ że nie ma tam, nie wiem, dokładać funkcjonalności,
+ które nie mają zastosowania w tym projekcie,
+ że nie ma halucynować po prostu, albo tutaj być takim trochę deweloperem,
+ który myśli, że jeszcze, że ten feature kiedyś się przyda.
+ No to Sonnet potrafił nam czasami zrobić klasę.
+ Potrzebujemy tam trzy metody, a było ich dziesięć.
+ I potem czyszczenie tego to jest ciekawa zabawa.
+ Więc tu trzeba generalnie bardzo dobrze rozumieć,
+ jak te narzędzia działają i też nauczyć się wdrażać swego rodzaju guardrailsy.
+ Bo ten problem z kikłołkiem rozwiązaliśmy w bardzo prosty sposób.
+ Byliśmy do instruction z odpowiednie zapisy, że chcemy,
+ żeby w pierwszej kolejności próbował wykorzystywać znane,
+ open source'owe biblioteki, tak żeby nie tworzyć kodu,
+ który będziemy musieli utrzymywać.
+ I automatycznie to zaczęło nam działać,
+ że przestał tworzyć po prostu powtarzalny kod,
+ którego nie chcemy mieć, poza taką logiką biznesową.
+ Problem jakości kodu, tworzenia metod,
+ które na przykład nie są wykorzystywane albo nadmiarowych metod,
+ to też musieliśmy się z tym w którymś momencie spotkać.
+ I skończyło się tym, że wgraliśmy bardzo mocno skonfigurowanego sonara.
+ Ale takiego poziomu wymuszenia jakości dawno nie miałem w projekcie.
+ Normalnie, gdybym to robił ręcznie,
+ nie wiem, w wielu projektach macie tam code coverage na 90%.
+ Ja wcale nie aż tylu.
+ Bo normalnie jest to trochę uporczywe, żeby to osiągnąć.
+ Różnica jest taka, że jeżeli robicie to AI-em i po prostu powiecie mu,
+ że po implementacji ma się odpalić sonara lokalnie, zobaczyć jaki ma wynik.
+ Tu masz KPI-y i mają się zgadzać.
+ No to przeprowadzi sobie code reviews, weryfikuje, powie, że jest źle.
+ Następna pętla, implementuje brakujące rzeczy, czyści wszystkie issues,
+ jeżeli tam dorzucicie jakąś metrykę związaną z cognitive complexity,
+ czyli ile tak naprawdę zagnieżdżeń dana funkcja ma, albo jak bardzo skomplikowany jest dany kod,
+ dajcie to AI-owi. Zacznie wam to czyścić, rzeczywiście.
+ I nagle okazuje się, że takie jakościowe utrzymywanie,
+ ile dobrze połączysz narzędzia, czy to jakimiś MCP, czy właśnie jakimiś tam toolami, komendami lokalnie,
+ jest bardzo proste do zrobienia.
+ Tylko trzeba trochę czasu poświęcić właśnie na konfigurację tego całego procesu,
+ jak to ma wszystko funkcjonować, jak to ma działać
+ i skonfigurować agentów, żeby rzeczywiście to wykorzystywali.
+ Dobra Adam, bo tu fajny temat też trochę poruszyłeś,
+ bo wiadomo, z każdą tam wielką mocą idzie odpowiedzialność, bla, bla, bla,
+ ale tutaj z każdymi fajnymi rozwiązaniami w IT często idą właśnie jakieś ryzyka, bezpieczeństwa itd.
+ Jak tutaj to wygląda, jeśli chodzi o to, jakie zagrożenia stoją po prostu za tymi rozwiązaniami?
+ Nie chodzi mi o to, żeby to jakoś teraz demonizować,
+ tylko na co powinniśmy zwrócić uwagę stosując ten model pracy?
+ Wiecie, zanim tak naprawdę, jeden problem, który my sobie rozwiązywaliśmy,
+ dlatego mówię, że większość firm raczej będzie jeszcze w kierunku budowania swojego
+ takiego zestawu narzędzi w frameworku SDLC wspartego AI-em,
+ bo domyślne konfiguracje tych narzędzi bardzo potrafią ściemniać i różnić się
+ per projekt albo per sposób, w jaki ktoś z nimi wchodzi w interakcję.
+ Prosty przykład, w jednym projekcie mieliśmy 5-6 osób korzystających z Copilot'a.
+ Jedni korzystali z zbudowanych agentów Plan, Edit i Agent Mode.
+ Inni korzystali z jakichś tam własnych promptów.
+ Jeszcze inni tak naprawdę korzystali z Ask Mode'a i kopiowali sobie kod stamtąd.
+ Wierzcie mi, ten sam kod, technicznie AI ma to samo dostępne,
+ kompletnie inne rozwiązania były proponowane, inna jakość kodu.
+ To nam tak naprawdę dało do zrozumienia, że żeby zachowywać aspekty związane z security,
+ to my musimy mieć bardzo dobrze pokonfigurowane rzeczy.
+ I to na co bym w szczególności uważał, to takie, przynajmniej w tym momencie,
+ takie 100% oddanie odpowiedzialności za implementację.
+ Chyba, że macie już bardzo dobrze to flow rozpracowane.
+ Właśnie konfiguracja agentów, instructions, jakieś guardrails, które zabezpieczają.
+ Nie wiem, że macie systemy, które po wykonaniu PR-ki robicie pull request,
+ tam na CI-u odpalają wam się sonary, żeby utrzymywać jakość.
+ Odpalają wam się jakieś rozwiązania sprawdzające, czy nie ma jakichś podatności,
+ look security, tego typu rzeczy.
+ Jeżeli macie to wszystko, to wtedy tak naprawdę możecie być pewni,
+ albo mieć o wiele większą pewność, że to się niczym nie będzie różniło
+ od tego, co robi typowy developer.
+ Natomiast są to dość istotne rzeczy.
+ To, z czym największy problem będziecie mieli,
+ albo to, z czym my w którymś momencie się borykaliśmy,
+ to jest taki, trochę bym to nazwał FOMO, Fear of Missing Out.
+ Co, jeżeli cały feature został zaimplementowany przez AI-a?
+ Nie wiem, co w tym kodzie jest, bo go nie przejrzałem,
+ albo tego kodu było tak dużo, że go nie przejrzałem,
+ bo widzę taki trend, że wiele osób po prostu olewa wtedy ten aspekt code review.
+ To bo już zaufali, bo przecież 17 innych tasków zrobił dobrze.
+ Tak, ale wiesz, odpaliłem tą mapkę, działa, działa, OK, to będzie wszystko OK.
+ Po czym się okazuje, że w którymś momencie tam występuje jakiś bug
+ i nie masz w tej wiedzy.
+ I są ciekawe badania Antropica niedawno, które pokazują,
+ że nasza wiedza, wykorzystywania, pisania kodu, doświadczenie w pisaniu,
+ może nie doświadczenia, ale umiejętność pisania kodu,
+ pogorszyła się o 17% od czasu, kiedy zaczęliśmy wykorzystywać AI,
+ że tak to wygląda mniej więcej średnio na grupie takiej testowej.
+ Jakaś grupa osób miała to samo zadanie do wykonania, jedni mieli powiedziane,
+ że mają to robić 100% AI-em, inni, że mają to robić bez AI-a,
+ jeszcze inni, że mają się tam jakiś konkretny sposób posiłkować.
+ I to średnio wyszło i potem mieli odpowiadać na pytania do tysiące kodu.
+ Więc jak ktoś wygenerował cały kod, a nie robił code review,
+ to wyszło, że właśnie w sumie to na tym kodzie prawie nic nie wie.
+ I było mega ciężko na przykład takiej osobie naprawić buga.
+ I to jest prawda, tak będzie.
+ Z tego powodu my też zaczęliśmy bardzo mocno kłaść ten nacisk na ten aspekt code review,
+ czytanie kodu, ale też zaczęliśmy na przykład te efekty, te pliki researcha,
+ kontekstu plan, który AI realizuje, komitować do repo.
+ Czyli tak, żeby każdy wiedział, jaki był zamysł agenta,
+ dlaczego to zostało tak, a nie inaczej zaimplementowane,
+ żeby można było łatwo ten proces taki myślowy prześledzić.
+ I dodatkowo, żeby potem kolejny agent, jak na przykład powiemy,
+ że w tym zadaniu jest błąd, to on też ma dostęp do tego planu.
+ Więc on ma kolejny kontekst po to, żeby zrozumieć, aha, OK, to dlatego to nie działa.
+ Bo bądźmy szczerzy, jeżeli myślicie, że błędy będziecie naprawiać tylko i wyłącznie manualnie,
+ to raczej się nie wydarzy tak za niedługo.
+ To im bardziej idziemy w tym kierunku agentowym,
+ tym bardziej idziemy w kierunku, że to agenci będą w stanie...
+ No poszła agenta do bug research and fix it.
+ Wiesz, mówimy o czymś, co dalej, 0,04%, pamiętajcie.
+ To w samej Polsce jest coś koło 600 tysięcy osób pracujących w IT.
+ To znaczy, że technicznie według tych metryk, to 1/4 osób używających AI żyje w Polsce,
+ gdyby zakłożyć, że wszyscy nas używają.
+ No, miejmy trochę tutaj, trzeba sobie tak zarzucić trochę taki filtr,
+ że generalnie mało kto jeszcze używa to na takim efektywnym poziomie.
+ Natomiast ci, co używają, to widzimy różnicę i to tak od razu po prostu.
+ Na pierwszy rzut oka wiesz, kto używa AI Intense Harku.
+ No, dokładnie, dokładnie. Tak, tak, tak.
+ I naprawdę te czasy dowożenia tych tasków, czasami tych całych feature'ów itd.
+ Często, gęsto przyśpieszone o połowę.
+ Z ciekawych rzeczy takich, jakbyście szukali inspiracji, jak inne firmy wykorzystują.
+ Niedawno był fajny artykuł o Spotify.
+ Firma, którą można lubić, można nienawidzić.
+ Kojarzycie się od muzyki.
+ No tak, ale mają też ciekawy sposób automatyzacji pracy.
+ Oni tak naprawdę zbudowali sobie właśnie taki swój własny trochę framework,
+ zestaw agentów itd.
+ Ale to, co zrobili, to podpięli sobie go ostatecznie pod Slack'a.
+ Można powiedzieć, że to jest trochę taki custom-made Devin,
+ bo chyba tak się oryginalnie było takie rozwiązanie AI'owe.
+ Ono teraz jest trochę mniej popularne już.
+ Ale było właśnie coś takiego, że mogli sobie pod Slack'a podpiąć takiego agenta
+ i mu po prostu zlecać zadania.
+ I to, jak to działa w Spotify'u, to że na Slack'u tagują tego bota,
+ mówią tam "Andrzej, zrób mi tego i tego taska".
+ No i Andrzej zaczyna pracować w tle.
+ Zaczyna robić task'a.
+ I jak skończy tego task'a, to na Slack'u wysyła ci wiadomość "Hej".
+ Zrobiłem.
+ Zrobiłem. Tutaj masz linka do pobrania nowej wersji aplikacji mobilnej,
+ żebyś mógł sobie to przetestować.
+ I ty to bierzesz, testujesz.
+ I mówisz "Ty Andrzej, ale to nie działa".
+ No to Andrzej poprawia, nie?
+ To masz teraz tego linka.
+ To masz teraz tego linka.
+ No i generalnie to, co...
+ A pamiętasz, jak mnie nazwałeś dwa dni temu?
+ Ja bym już pobierał do sranej śmierci.
+ Mam nadzieję, że nie dojdziemy do Tumaszyn.
+ Ale generalnie w którymś momencie w Spotify'u zaczęli robić po prostu...
+ Ta praca zaczęła wyglądać w trochę inny sposób, taki bardziej delegowaniu,
+ orkestrowaniu pracy, zarządzaniu pracą kilku różnych agentów.
+ No i według ich statystyk, najbardziej doświadczeni deweloperzy
+ ponoć od grudnia albo w ogóle, albo napisali bardzo mało linii kodów.
+ Bo większość tego, co wykorzystują, to są te systemy agentowe.
+ Gdybyście mi to powiedzieli cztery miesiące temu, to bym powiedział,
+ że chyba se jaja robią.
+ Jak to przeczytałem teraz, to stwierdziłem, że...
+ Ma sens.
+ To ma sens. To może zadziałać, nie?
+ Po tym, co widziałem po prostu, to stwierdzam, to może zadziałać.
+ No, jeżeli to jest dobrze poustawiane wszystko, no to...
+ No tak, jak właśnie mówię, nie?
+ Najważniejsze to zrozumieć, jak to działa.
+ Ja bardzo zachęcam was, żebyście sobie też spojrzeli na nasze repo.
+ Też są inne fajne, ciekawe miejsca do inspiracji.
+ Jest też kiedyś coś nazywa Awesome Copilot.
+ To jest chyba taka curated lista githubowa.
+ Oni tam wrzucają różne... dawniej wrzucali agentów i prompty.
+ Obecnie wrzucają też różne skille, różne takie zestawy pod konkretne workflowy.
+ Bardzo fajna rzecz.
+ My też trochę się czasami inspirujemy, jeżeli chodzi o to,
+ jakich agentów warto wykorzystywać.
+ Natomiast to, co jest najbardziej istotne,
+ to żebyście sobie sami też zaczęli budować takie swoje środowisko,
+ czy to per firma, czy to per indywidualnie.
+ Jeżeli nikt wam tego nie dostarcza, to możecie sami to zrobić
+ i spróbować właśnie zrobić taką innowację w firmie.
+ Wierzcie mi, większość firm naprawdę widzi z tego bardzo szybko idące korzyści, nie?
+ To po prostu naprawdę mocno działa.
+ Natomiast tak jak mówię, trzeba tutaj trochę czasu w to zainwestować.
+ To nie jest taka rzecz, którą po prostu powiecie agentowi, żeby za was zrobił.
+ Pomimo, że Copilot czy Cloud mają już agenta do robienia agentów, promptów i skilli,
+ to jednak, żeby to zadziałało wszystko i ładnie było pospinane,
+ to wy musicie to przetestować, bo wy to będziecie wykorzystywać.
+ Natomiast to działa.
+ No, ja też zapraszam jeszcze raz na te nasze Copilot Collections na GitHubie.
+ Jak już tam będziecie, to dajcie gwiazdkę, a w ramach jakiegoś takiego, nie wiem,
+ odwdzięczenia się możecie tam zobaczyć śmieszne zdjęcia Adama w krótkich włosach.
+ Jak sobie zobaczycie na kontrybutorów, to Adam nie będzie zmieniał tego zdjęcia,
+ ale zobaczycie jak Adam wygląda w krótkich włosach.
+ W sumie tak, w sumie, aczkolwiek marketing mnie prosił ostatnio, żeby...
+ Nie zmienić, to teraz nie możesz, teraz nie możesz.
+ Spoko.
+ Zapraszamy gwiazdki i zdjęcia Adama.
+ A Copilota to sobie przy okazji skorzystajcie.
+ Może być i tak, może być i tak.
+ W razie tego też zachęcam, żebyście zostawiali tam feedback.
+ Gdyby wam coś nie działało, to śmiało otwierajcie issues.
+ My codziennie też patrzymy po prostu jak to funkcjonuje i jak coś tu próbujemy tam poprawiać,
+ więc dość często nowi agenci i nowe skille się tam pojawiają.
+ Także macie od nas w gratisie.
+ A ci co wytrzymali do tego momentu, w tym odcinku to już w ogóle.
+ Więc żeby was już dłużej nie trzymać, myślę, że na tym możemy tutaj odcinek zakończyć.
+ Miłego korzystania z naszego narzędzia i do usłyszenia.
+ Cześć.

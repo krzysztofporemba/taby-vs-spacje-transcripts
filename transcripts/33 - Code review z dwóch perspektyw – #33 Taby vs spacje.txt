@@ -1,0 +1,259 @@
+ Witam Cię w podcaście "Tabby vs. Spacie"
+ miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki!
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Soczański, szef dział Frontend w The Software House.
+ Andrzej, kiedy ostatni raz robiłeś Code Review?
+ Kiedy ostatni raz...
+ Tak, rozdzielmy to na słowa.
+ Kiedy ostatni raz robiłeś Code Review.
+ Wiesz co?
+ Pytajnik.
+ Nie, nie chciałbym tak szczerze, ale nie, ja bym gdzieś pod koniec roku zeszłego.
+ No widzisz, czyli dość niedawno.
+ A jakiś czas temu dostaliśmy pytanie, temat, o to żeby pociągnąć,
+ jak w ogóle przeżyć Code Review jako recenzowany i jako osoba recenzująca.
+ Świetne pytanie.
+ Byłeś tym, po której stronie barykadizowałeś?
+ No nie, ja byłem tym, co recenzowałem.
+ Czyli się znęcałeś.
+ Nie, ja się nie znęcam w Code Review.
+ No właśnie, to jak w Twoim zdaniem w ogóle powinno wyglądać Code Review?
+ Miło, sympatycznie i bardzo rzeczowo.
+ Czyli mówisz tak, że trzeba tak podejść do kogoś, pogłaskać.
+ No tutaj ta zmienna, to tak kijowo nazwana, ale spokojnie, jest dobrze, razem sobie damy radę, zmienimy.
+ Nie, no wszystko zależy od tego, komu recenzujesz kod i co to jest za kod.
+ Ja jestem fanem też dyskusji i czasami ta dyskusja, jeżeli jest możliwa do zrobienia na żywo, to fajnie.
+ Kiedyś tak było, jeszcze przed 2000, którymś tam rokiem.
+ Tak tak, odległej czasy, dawno temu.
+ Dawno, dawno temu.
+ Dzieciom będziemy opowiadać.
+ Za wierzbę i galaktyce.
+ Ale tak, ja zawsze lubię porozmawiać na temat danego rozwiązania.
+ Jeżeli ono jest jakieś tam, wiesz, skomplikowane czy coś, albo budzi moje wątpliwości,
+ to oprócz tego komentarza zawsze wolę gdzieś tam jeszcze dopytać.
+ Ja zawsze właśnie bardzo sobie ceniłem możliwość pogadania z kimś bezpośrednio,
+ a nie, że po prostu takie zrobienie zdalnego code review.
+ Natomiast też rozumie, że to zabiera czas często ludziom, więc to też trzeba tak z umiarem robić.
+ I te miejsca, które widzę właśnie, że są skomplikowane, to jednak, nie wiem, widzę jakiś taki kod,
+ widzę, że totalnie go nie rozumie, to napiszę, że go nie rozumie, ale też jednocześnie zadzwonię albo napiszę do tej osoby,
+ że "Hej, może pogadajmy, szernij screen, przejdźmy przez to i pogadajmy o to, co to właściwie robi".
+ A teraz ciekawi mnie, na jakie rzeczy patrzysz podczas code review?
+ Znaczy, wiesz co, tak, no to oczywiście, jeśli chodzi o jakieś tam dobre praktyki itd.
+ Patrzę, czy nie ma jakichś, wiesz, na froncie wiadomo, konsol logów nawet pozostawianych.
+ Dla mnie najważniejsze jest też to, czy to się uruchamia i jak to wygląda.
+ Bo jednak ok, CSS, CSS-em, ten kod kodem, ale na froncie ważne jest, żeby zobaczyć, jak to wygląda.
+ Kiedyś pamiętam, że jak właśnie robiłem właśnie jako taki full stack, to bardzo popularne było,
+ że do code review dorzucało się screeny tego, jak to wygląda rzeczywiście.
+ Dokładnie, dokładnie, to jest fajna praktyka, ja ją bardzo lubię, jak ktoś dorzuci, wtedy możemy zaoszczędzić trochę czasu.
+ Jeżeli to jest jakaś mała rzecz, to spoko, rzucę okiem na screen, a wygląda ok, kod wygląda spoko, a proof, lecimy dalej.
+ Gorzej, jak jest właśnie, nie ma tych screenów, to i tak zawsze warto, nie wiem, jak jest na back-endzie,
+ ale na froncie warto zawsze pobrać ten kod i uruchomić, bo często jest tak, że on się po prostu czasami nie uruchomi albo coś.
+ Albo inaczej się coś zbuduje i mogą być problemy. Kod będzie działać, ale coś będzie gdzieś tu przesunięte, tu po kliku coś się rozsypie.
+ To u nas to trochę inaczej wygląda na back-endzie, bo my, żeby odpalić zazwyczaj pewną zestaw testów,
+ oczywiście, jeżeli nie mamy testów, to gorzej, bo wtedy rzeczywiście trzeba uruchamiać.
+ Natomiast jeżeli mamy testy, to zazwyczaj te testy jednak wymagają postawienia tej aplikacji.
+ I przez to, że wymagają postawienia tej aplikacji, czy to w jakimś odizolowanym, zdokaryzowanym środowisku, czy w inny sposób,
+ no to jednak mamy pewność, że ona działa, więc pod tym względem to jest troszkę prostsze.
+ Więc my o wiele rzadziej musimy naprawdę postawić całą aplikację.
+ Natomiast są sytuacje, kiedy rzeczywiście weźmiemy ten kod, postawimy go, bo na przykład mamy podejrzenie, że coś jednak nie działa.
+ No, tylko właśnie to jest ten aspekt, że u nas to postawienie tego często i uruchomienie tej aplikacji jest dużo, dużo prostsze niż zrobienie tego na back-endzie.
+ No, na 100% tak jest.
+ Więc, wiesz, dla mnie pobranie kodu npm start to jest po prostu moment.
+ To jest właśnie ciekawe to, co mówisz, bo front-end zawsze mi się kojarzy, że duża część code review to jest właśnie ten aspekt wizualny,
+ potem jest tak naprawdę ten aspekt kodowy. Natomiast back-end to prawie zawsze będzie aspekt bardzo mocno kodowy,
+ bardzo mocno jakieś takie rzeczy typu nazewnictwo, spójność domenowa i tak dalej.
+ Zależności od tego, jakie praktyki wybierzesz, to troszkę na inny zestaw rzeczy będzie się patrzeć.
+ Zgadzam się.
+ Nie ukrywając, domyślam się, że w którymś momencie, załóżmy, jestem tym juniorem, zostaję, wrzucam tego screena, wchodzi taki Andrzej i co?
+ Andrzej nagle mi punktuje, że tutaj jest źle, tu jest źle, tu jest źle, tu jest źle.
+ I teraz, jakbym był takim juniorem, to rzeczywiście w którymś momencie myślę, że te code review dla mnie byłoby ciężkie do przeżycia.
+ Przynajmniej, jeżeli nie miałbym jakiegoś konkretnego mindsetu, nastawienia i też nie wiem właśnie, wiesz, jak tak naprawdę, wiesz,
+ sformułowane są te rzeczy, które trzeba poprawić.
+ Tak, wiesz co, ja jestem też fanem czegoś takiego, jeżeli są błędy często powtarzane.
+ Czyli mamy jakiś tam zestaw błędów, który ktoś powtarza, tu zapomnij o czymś, tam tu o czymś.
+ Fajnie jest mieć taką checklistę, nie? Ja zawsze sobie robię taką checklistę, że przy code review gdzieś tam sobie to sprawdzam,
+ ale fajnie, jak ktoś zanim wrzuci kod do code review, sam taką checklistę gdzieś przejechał
+ i szczególnie juniorem bardzo często to pomaga, kurczę, wiesz, nawet tak jak się śmieje, zawsze te głupie konsolologii poustywać, nie?
+ Więc to jest pomocne na pewno i to wychodzi przy drugim, przy trzecim code review dla tego dewelopera, widzimy jakie błędy najczęściej poprawia.
+ Dużo z takich rzeczy też można sobie automatyzować linterem, na przykład można wyłapać, że linter nie przejdzie, jeżeli jest console log przykładowo.
+ Tak, tak, mamy ten linter też.
+ I to tak naprawdę dla mnie jest taki pierwszy myk checklisty, na przykład u mnie, bo na back-endzie też to mamy, że pierwsza checklista to jest ok,
+ sprawdź czy przechodzi ci linter, sprawdź czy przechodzą ci testy, bo jeżeli ci nie przechodzą, to nawet nie będziemy tego sprawdzać, no sorry.
+ Sprawdź czy aplikacja się buduje, czy działa jak się zbudowała.
+ No tak, dokładnie, i teraz jeżeli to jest ok, dobra, to ok, poprosisz o cel, ok, lecimy, potem są jakieś inne rzeczy, czy nazewnictwo jest zgodne ze standardami,
+ jeżeli, nie wszystkie standardy są możliwe do schowania w linter, natomiast jeżeli są możliwe, to jasne, to linter tak naprawdę to już rozwiąże,
+ natomiast chodzi też o takie nazewnictwo domainowe, czy ta zmienna rzeczywiście nazywa się tak jak powinna, czy poprawność, no co, kod piszemy po angielsku,
+ nie jesteśmy jak PHP, więc kod piszemy po angielsku, więc naturalnym jest, że chodzi też o to, żeby ten angielski był poprawny gramatycznie.
+ No tak, dokładnie, to jest ważne, mam też taką rzecz, że czekaj, bo teraz wracało mi z głowy i chyba sobie nie przypomnę.
+ Starość.
+ Tak, to się nazywa starość, na pewno zaraz mi to wróci, o, ale właśnie to ważne jest dla mnie to, żeby ktoś też sprawdził dokładnie ten kod
+ pod względem tego zadania, merytoryki zadania, bo to jest też aspekt code review, my te code review mamy, patrzymy na zadanie, co było do zrobienia,
+ bo to, że kod działa, to, że coś się tam wykonuje, to jest wiesz, to jest jedna rzecz, ale czy to działa zgodnie z zadaniem, to jest zupełnie inny temat.
+ Tak, ja się zgadzam, że to jest też powód, dlatego fajnie, żeby właśnie gdzieś tam w tej PRC było podpięte zadanie, które tak naprawdę, to problem, który to rozwiązuje, żeby można było porównać, OK, czy acceptance criteria, czy się zgadzają,
+ czy to rzeczywiście rozwiązuje ten problem, natomiast co jak co, wcześniej czy później dochodzimy do tego, co nazwałeś dyskusją i teraz moim zdaniem tu ogromne znaczenie ma
+ podejście zarówno osoby, która jest recenzowana i osoby, która recenzuje, bo jeżeli, ja na przykład bardzo nie lubię, jeżeli ktoś w code review pisze mi rzeczy, zmień to, zrób to, to trzeba poprawić,
+ dokładnie tak to brzmi, to trzeba poprawić, to jest złe, tak nigdy nie robimy, to jest bez sensu to, co zrobiłeś, ja nie lubię takiego tonu, że code review to jest dosłownie taka ocena, a nie wspólne tak naprawdę poprawianie, usprawnianie.
+ No tak z tego code review każda ze stron powinna wynieść jakąś wartość, a oprócz tego, że będziemy mieć super działającą aplikację z czystym kodem, trzymającym się wszystkich standardów, to fajnie jakby to też był element edukacyjny.
+ Dokładnie, ja na przykład bardzo lubię, jeżeli w code review ktoś powie ok, to jest słabe, dlatego że to, to, to, to, to, to, to poprawmy to tak i tak, bo zrobienie code review i stwierdzenie, że to jest złe, ale nie podanie w jaki sposób to poprawić, to jest bezsensowne code review.
+ To jest, są tacy recenzenci, którzy masz to poprawić, ale nie powiem ci jak. No właśnie. No ok, no wiesz, tracimy czas jednej i drugiej osoby, skoro już to sprawdziłeś, wiesz jak powinno być dobrze, no to pomóż temu koledze zastosować to w dobry sposób, wytłumacz dlaczego w taki, a nie w inny sposób, to będzie wartość dodana dla niego, on się czegoś nowego nauczy i następnym razem już zrobi tak, jak powinno być.
+ A nie, że teraz będzie siedział głowił się, kurczę, co on miał na myśli, co on miał na myśli, dlaczego to jest złe, nie?
+ I to też zachęca do fajnej dyskusji, bo wiesz, jeżeli dostajesz stwierdzenie, to jest złe, to naturalną odpowiedzią jest, no dobra, co jest złe, jak mam to poprawić.
+ Dokładnie.
+ Czyli zaczynasz się tak naprawdę gotować, nie, denerwować, mówisz, no kurde, zaraz tam pójdę do niego i go walnę, nie? A dla mnie, jeżeli dostaniesz, zostawisz informację, że to jest złe, bo to, to, to, to, to i moglibyśmy to zmienić tak i tak, to wchodzimy w dyskusję, ok, dobra, czy na pewno musimy to tak zmieniać, czy na pewno to jest dobre, dlaczego to jest dobre, ok, będzie trochę dyskusji,
+ ale suma sumarą możemy dojść do wniosku albo, że ok, jednak tego nie trzeba zmieniać, albo b, jednak to trzeba zmieniać, ale wiemy jak to zmienić.
+ Tak, bo pamiętajmy, że ten recenzent też nie jest wszechwiedzący.
+ Dokładnie.
+ I może nie przewidzieć jakiegoś edge case'a, który będzie wpływał na wydajność danego komponentu i jednak osoba, która to napisała miała rację, nie?
+ Dokładnie. Ja wielokrotnie miałem sytuację, kiedy napisałem, że coś trzeba zmienić, po czym zespół mi wrzucił konkretne punkty, dlaczego to jest poprawne i się musiałem momentalnie wycofać.
+ Ok, no macie rację, nie?
+ No macie rację, no tak jest, no.
+ Tak, tak, że tutaj trzeba sobie wyjąć pewne kije z pewnej części ciała.
+ Natomiast, jak jesteśmy już przy kiju, to co sądzisz, bo wiesz, są takie osoby, nie, które jak robią code review, to wiesz, jestem w GitHubie i w Bitbackecie i chyba też w GitLabie, tak na zielono zaznaczony fragment kodu, który był zmieniony, nie?
+ A czom takie osoby, nie będę mówić kto, że tak klikają ten przycisk "pokaż kod wyżej" i przypadkiem tam coś znajdują i dają komentarz, że "hej, to tutaj to tak trochę to nie pasuje, trzeba by było to zmienić".
+ A to nie jest mój kod.
+ No nie.
+ Wiem, wiem do czego dążysz. Uważam, że to jest dobre rozwiązanie, dlatego ja też jestem fanem pobierania kodu do siebie i uruchamiania i wtedy patrzymy na coś całościowo, a nie tylko na tą jedną zmianę.
+ Ta zmiana też zawsze może wysypać inne rzeczy.
+ Nie wiem, czy kojarzysz takie coś, taką, to się nazywa zasada reguła harcerza albo coś w tym stylu.
+ No, brzmi ciekawie, dawaj.
+ To znaczy, że powinieneś zostawić kod w lepszym, w lepszej postaci niż jak go zastałeś po przyjściu.
+ Ok, to jest ok, tylko skąd ten harcerz?
+ Bo harcerze, jak wchodzili do lasu, to zazwyczaj sprzątali go.
+ A, myślałem, że zostawiali las w lepszym stanie niż go zostali. Ok, no to tak.
+ No, więc to się wiąże, że to jest ten harcerz, harcerza.
+ Ok, już czegoś się dowiedziałem. Reguła harcerza. Ja bym mu dzieciom mówił, że jak wchodzą do swojego pokoju, to mają zastosować reguły harcerza.
+ Tak, ma być lepszy, ma być czystszy niż jak do niego weszliście.
+ Ale serio, to jest coś, co na przykład ja bardzo często staram się wśród naszych developerów wstrzyknąć,
+ że patrzycie na kod i jeżeli czujecie, że macie czas, to go poprawcie. Jeżeli widzicie, że to jest coś skomplikowanego i nie da się tego poprawić, to zostawcie taska.
+ Tak, też jestem za tym.
+ Ale summa summarum, to jest wasz kod. Nie ma czegoś takiego, że to jest mój kod.
+ No, to jest najgorsze stwierdzenie.
+ Gdyby tak było, to ja jako twórca kodu w aplikacji, którą tam 5 lat temu robiliśmy, musiałbym wrócić do tej aplikacji, żeby poprawić pewien wycinek.
+ Tak, tak że tutaj raz na zawsze wszystkim możemy powiedzieć, nie ma czegoś takiego jak mój kod, twój kod, to jest wasz kod, kod zespołu, a po prostu tworzycie razem aplikacje.
+ I to, że poprawicie po koledze albo kolega poprawi po was, to jest rzecz naturalna.
+ To jest w ogóle bardzo naturalne, żeby nawet w zespołach się dogadywać, ty to poprawisz czy ja mam to poprawić.
+ Że ty tam jesteś teraz w tym miejscu, to może fajnie, gdybyś to zmienił, a ja dla odmiany podmienię coś innego, jak będę w innym miejscu.
+ Tak, dokładnie. Jeżeli w ogóle wiemy w zespole o jakichś takich rzeczach, z których nie bardzo jesteśmy dumni, no to wrzucajmy te zadania do backlogu.
+ Ej, okej, jesteśmy w stanie zrozumieć, są deadline'y, czasami trzeba iść na jakieś uproszczenia i też nie lubię czegoś takiego, że nie przypuszczę ci tego code review, bo tam jest coś źle nazwane.
+ To jest też to, że trzeba tak trochę pragmatycznie do tego podejść.
+ To jest trochę żonglowanie długiem technicznym, nie ukrywaj. Trzeba się nauczyć, że code review to nie może być taka bardzo surowa blokada, bo w którymś momencie okaże się, że nie dowozicie.
+ Bo nie dowozicie, bo wszystko wisi na code review. Z drugiej strony, jak będziecie zbyt pobłażliwi, to okaże się, że ta appka nie działa.
+ Dowozimy wszystko, ale nic nie działa.
+ Ale jest kiepskie.
+ No, więc trzeba znaleźć sobie taki balans. I tutaj jednak jest taka trochę pragmatyczność, że jeżeli coś nie jest krytyczne, naprawdę krytyczne, że nie wiem właśnie, dlatego mówimy o tych acceptance criteria.
+ Dokładnie.
+ Jeżeli pewne rzeczy nie są krytyczne, a potrzebujemy coś szybko zreleasować, no to jesteśmy w stanie to przepuścić pod warunkiem, że powstaną zadania na improvementy.
+ I teraz magią coś, co wiem, że raczej środowisko deweloperskie uważa, że się nie zdarza, to że tych rzeczy potem, które są improvementami się nigdy nie robi, bo się zawsze goni za deadline'ami i robi dodatkowe feature'y.
+ To nie jest prawda, bo jeżeli macie dobrze rozplanowany sprint i jeżeli w danym momencie jesteś w tym miejscu kodu, to to nie jest problem, żeby coś poprawić dodatkowo.
+ Tak, ja się zgadzam tutaj w stu procentach, a często jest tak, że jak przedstawimy klientowi nasz punkt widzenia, że słuchaj, możemy to zrobić szybko, żeby ci to zreleasować, ale to nie do końca będzie optymalne, bo coś tam i potrzebujemy później jeszcze jeden dzień urwać w kolejnym specie, żeby to zrefaktorować, to uwierzcie mi, że klienci często to rozumieją.
+ Tak, czyli klienci rozumieją, że z czasem ten dług techniczny będzie narastać, co spowoduje, że ta aplikacja będzie trudniejsza do rozwoju, co spowoduje, że będziemy tracić hajs na to, żeby dodać kolorek batona.
+ Tak, bo przy zmianie koloru performance wystrzeliwuje w kosmos. Natomiast to wszystko zaczyna się od tego, że trzeba się wyzbyć tego takiego, że naprawiam tylko ten kod, który ja sam stworzyłem.
+ I tu zahaczamy o kulturę DevOps i o to, że jesteśmy zespołem i pracujemy, żeby stworzyć super aplikacje, więc tworzymy to wszyscy razem i jak widzimy gdzieś problem, to po prostu go poprawiamy.
+ Natomiast ja też potrafię zrozumieć, że sposób, w jaki często to może być powiedziane, to jest bardzo agresywny. I wydaje mi się, że tu znowu rozbijamy się o ten aspekt skili miękkich developerów i właśnie umiejętności przekazywania pewnych informacji.
+ To co robicie w Code Review to jest feedback. To jest nic innego jak feedback. I wystarczy się nauczyć prostych reguł dawania feedbacku, które właśnie opierają się na tym, że musicie powiedzieć, dlaczego coś jest do zmiany, jak należy to zmienić.
+ Jeżeli nie wiecie, jak to zmienić, to wystarczy powiedzieć, że tak, że to jest do zmiany, nie macie w tym momencie pomysłu, jak to zmienić, pogadajmy na przykład wspólnie. Albo nie wiem, zróbmy task na research, na POC, jak to zmienić, żeby nie blokować.
+ To nie jest tak, bo ja wielokrotnie miałem taką sytuację, że ktoś mi powiedział, zmień to. Dobra, ale to mogę iść w lewo, w prawo, w górę, w dół, po skosie, powiedz mi w którym kierunku mam iść.
+ - A jak nie, to zostawiam tak, jak jest, bo działa. - Tak, tak. Natomiast to sposób, jaki wiesz, jakbym tak powiedział, to to jest naturalne, że to będzie odebrane jako atak.
+ I chwilę później okaże się, że do mojego menadżera przyjdzie osoba, która recenzowała kod, że ten i ten jest wkurzający, bo nie chce się podporządkować do Code Review, co ja zrobiłem.
+ A ja potem powiem, no kurde, ja w tym Code Review nie miałem żadnych tych, wytycznych, bez jaj, nie?
+ Także pamiętajcie, to jest bardzo ważna uwaga, że jak już dajecie ten kod, w sensie ten komentarz, to tak jak wy chcecie, żeby ten kod był jak najbardziej czytelny, jak najbardziej przejrzysty,
+ to ten komentarz powinien być po prostu jak najbardziej zrozumiały dla osoby, która go będzie czytać.
+ Ktoś nie wie, jak to zrobić. U nas na blogu bodajże wiem, że Marcin Gaida swego czasu pisał fajny artykuł o tym, jak robić fajne Code Review na TSHIO.
+ Jak wpiszecie chyba wyszukiwa, jakie Code Review TSHIO, to powinno wam znaleźć w Google. Takie mam dziwne uczucie, że to powinno załapać.
+ Jest, na pewno Marcin to pisze.
+ Drugi temat, to generalnie, jeżeli ktoś chce się podszkolić z dawania feedbacku, to są techniki. Jest coś takiego, co się nazywa FUKO. F-U-K-O.
+ I jest coś takiego, co się nazywa SPINKA. Normalnie SPINKA.
+ Czemu tego nie przeliterujesz?
+ S-I-P-N-K.
+ Nie, S-P-I-N-K.
+ No właśnie, umysły ścisłe.
+ Tak. Ale generalnie to są techniki dawania feedbacku w taki sposób, który z założenia nie powinien być atakujący.
+ I to naprawdę pomaga. To widać po developerach, którzy rzeczywiście się tym, którzy stosują te metody.
+ Natomiast nawet te metody wam nie pomogą, jeżeli okaże się, że czepiacie się szczegółów, które nie mają wartości biznesowej w Code Review.
+ Zgadzam się w stu procentach.
+ To jest coś, na co trzeba uważać, że nieważne jak dobrze będziecie dawać feedback, to jeżeli będziemy się czepiać rzeczy, które w ogóle nie mają wartości, to wierzcie, które na przykład są tylko waszymi subiektywnymi preferencjami, bo to jest dość istotne.
+ Co innego, jeżeli są reguły ogólnofirmowe, standardy, które wspieramy, a co innego, jeżeli coś jest moim subiektywnym opiniom.
+ Przykładowo, gdybym to, co zauważyłem w Code Review często, to, że właśnie ktoś pozwala swoim takim opiniom narzucać je na cały projekt.
+ Po czym przychodzi druga osoba, która się nie zgadza z tą opinią i mówi, że trzeba zmienić.
+ I okazuje się, że w jednej perce zmieniamy w jednym kierunku, drugim w drugą.
+ - A potem kończy się na tym, że ktoś przyjdzie do mnie i mówi, bo z nim przyjdzie dopracować. - Tak, dokładnie tak jest.
+ Dużo jest takich rzeczy, nie wiem, formatowanie testów jednostkowych, że jedni lubią mieć pomiędzy, jest to podejście aaa, act, arrange, assert, tak mi się wydaje, że taka jest kolejność.
+ To albo na odwrót, teraz nie pamiętam, które były, ale że mają to podzielone, to jest odpowiednik given when then.
+ Że są osobne bloki oddzielone z enterami, spacjami i tak dalej. Jeżeli to nie jest standard i jeżeli w zespole tego nie ustaliliście, że to jest standard, to narzucanie tego w danej perce jest ryzykowne.
+ Bo po chwili wejdzie ktoś inny, jakiś, nie wiem, tech lead ktokolwiek i powie, ale czemu ty tak robisz? Zmień to z powrotem. - No, dokładnie. Bo tamtym mi kazał.
+ - Dokładnie tak będzie i to zacznie wojnę, więc tip, który mogę dać każdemu zespołowi na dzień dobry i to jest ciekawe rzecz, siadacie ze sobą wspólnie i ustalacie reguły gry.
+ Idealnie, na początku. - Na początku i potem w trakcie, jak wchodzi nowa osoba, to z nią też przegadujecie te reguły gry. Jakie mamy standardy? Jak piszemy kod? Co robimy?
+ Żeby nic nie było pozostawione takiej niejasności, bo potem to będą rzeczy, które będą wykorzystywane podczas code review na 100%.
+ - Często w firmach, no u nas tak też jest, że jednak mamy ten jakiś standard ustalony ogólno-firmowy, ale wiadomo od niego są gdzieś potem jakieś tam odskocznie i to warto wtedy ustalić.
+ Bo jeżeli nie mamy takich ustaleń, no to w moim odczuciu jedziemy zgodnie ze standardem firmowym.
+ - No tak, albo zespół może pomyśleć, że jeżeli to nie jest założenie default, to że jest wolna Amerykanka. I wtedy każdy będzie proponować swoje reguły. I ten, który jest najbardziej głośny, prawdopodobnie wygra i narzuci wszystkim.
+ Co może być problemem. - I potem on pójdzie z projektu, przyjdzie do tego projektu ktoś inny i powie "co wy tu robicie?".
+ - Dokładnie, dokładnie tak będzie. Dlatego właśnie mówię, jedną z fajniejszych rzeczy, zanim w ogóle, to jest krok przed code review, ustalić reguły w zespole.
+ Jeżeli to macie ustalone, wiecie, że na przykład kod formatujemy tak, mamy pretiera, wiemy, że na przykład mamy, nie wiem, testy piszemy w taki sposób, nazewnictwo jest takie i takie, no to wiemy, że możemy od siebie tego wszystkiego wymagać.
+ Jeżeli ja wiem, że będziecie ode mnie wymagać takich rzeczy, no to będę się ich trzymać. - Tak, dokładnie. I tak samo ty będziesz wymagać wtedy.
+ - Tak, dokładnie, dokładnie. I to też buduje właśnie taką ogólno, ogólno, ogólne zrozumienie, nie, że ja będę wymagać od ciebie tego samego, czego ty ode mnie wymagasz.
+ No i właśnie, więc code review to jest tak naprawdę, to co warto pamiętać, że code review to jest taka rozmowa dwóch osób i teraz nawet jak, wiecie, jak ze sobą gadamy tu z Andrzejem, no to my mamy też pewne zasady ustalone, wiemy, wiesz…
+ - Na przykład jak chce kasznąć, to Adam robi pauzę. - Na przykład, nie, mamy jakieś magiczne sygnały, wiemy na co sobie możemy pozwalać i tak dalej, i tak dalej.
+ Natomiast w zespole to często, przez to, że zespoły potrafią się szybko zmieniać, to jeżeli to nie jest spisane, bo to jest ważne, te reguły my bardzo często mamy spisan, nie, że to jest po prostu coś, co można wejść sobie, nie wiem, na jakąś bazę wiedzy w danym projekcie i przestudiować, okej, dobra.
+ I działamy według tych reguł, nie. No i tak jak mówię, jednak staramy się, wiesz, mając te wszystkie nasze startery i tak dalej, tam już dużo tych rzeczy zawrzeć i raczej się ich trzymamy, tak że nieważne w jakim projekcie będziesz, to powinno być w miarę, w miarę podobnie.
+ Dokładnie, nie. Tak na sam koniec, w sumie chciałbym jeszcze mówić do jednego tematu, bo wspomniałeś o ciekawym myku, że często pobierasz kod, żeby sobie go tak naprawdę sprawdzić bezpośrednio w edytorze, nie.
+ I wydaje mi się, że to jest też dobry temat, bo domyślam się, mam podejrzenie, że większość osób, jak robi code review, to właśnie siedzi tylko w bitbakecie, w githubie i tak dalej.
+ Czyli ewentualnie niektórzy mają source tree czy coś w tym stylu, nie. Natomiast ja się zgadzam z tym, że to jest akurat dobra rzecz, żeby jednak sobie cały jakiś czas ten kod cały pobrać do edytora i przejrzeć go właśnie w edytorze, bo to daje trochę inny pogląd, właśnie można więcej zobaczyć.
+ To jest jedna rzecz, bardzo trudno jest znaleźć na tym bitbakecie czy coś, jak nie znamy bardzo dobrze projektu. Np. czy nie wiem, czy nie duplicujemy kodu, nie. W edytorze znajdziemy to raz, dwa.
+ Hej, słuchaj, tu już mamy podobny komponent, czemu go nie użyłeś, po prostu przekaż tam dodatkowego propsa i mamy po temacie, nie. Takie rzeczy jest ciężko wyłapać, moim zdaniem.
+ Potrzebujemy, potrzebujemy AI do tego. Tak. No, to będzie piękny rok. Wydaje mi się, że ten, wydaje mi się, że jeżeli ktoś ma dobrze skonfigurowanego Sonar Cube'a, to chyba będzie mu to wyłapywać.
+ Chyba wtedy Sonar Cube chyba wyłapuje duplicate. No, to by było też spoko całkiem. Natomiast, no, natomiast to wymaga właściwie dodatkowych narzędzi i tak dalej i tak dalej.
+ Natomiast ja się zgadzam, nie, że edytor pomaga, tym bardziej, że w edytory mamy wbudowane ogromną ilość wspomagaczy, pluginów i tak dalej, które wyłapują rzeczy, o których sami nawet byśmy się nie pokusili wyłapać.
+ No i najważniejsza rzecz, uruchamiamy tą aplikację i sprawdzamy czy działa, nie. W sensie ja mówię, no, tutaj na froncie, bo to jest dużo prostsze niż na back-endzie, nie muszę żadnej bazy podpinać i tak dalej.
+ Więc jeżeli mamy takie coś, to warto zawsze to pobrać, uruchomić, wyświetlać, nie, okej. Ja raczej, mówię, częściej pobieram kod tylko po to, żeby sprawdzić jak on całościowo wygląda, właśnie, żeby sobie poklikać trochę, bo wtedy też mam to przeskakiwanie.
+ Wiem, że na GitHubie też to już jest, że można sobie tam kliknąć w jakąś kod i to leci dalej, nie. Ale to też nie jest idealne dla odmiany w edytorze, który został stworzony do tego, żeby to robić.
+ No to to jest chwila, pyk, pyk, pyk, przeskakuję i tak patrzę też jak to mniej więcej łączy. Fajną rzecz kiedyś widziałem w ogóle, którą można sobie właśnie w jakimś takim do Code Review podpiąć.
+ To w ogóle jest mapa, która generuje się na podstawie kodu, że widzisz po prostu zależności od czego w tym kodzie, jak na przykład dodajesz nową rzecz, to od czego to jest zależne, w wielu innych komponentach to jest wykorzystane.
+ No to bardzo ładnie. Coraz więcej takich serwisów powstaje właśnie po to, żeby mieć pewną takie zwizualizowanie tego, czy właśnie nie robimy jakiś tam, nie wiem, Circle Dependency z session stylu, nie. Więc to też są ciekawe rzeczy.
+ Natomiast, żeby nie było, edytor to ma wbudowany, nie. Tak, tak, tak. Jest pewna zaleta tego.
+ No nie, ja uważam, że ten edytor to jest... Kurczę, nawet wiesz, nawet coś takiego, jeżeli już pracujemy na komponencie, który jest jakiś generycznym komponentem używany w wielu miejscach, no to ciężko jest to potem sprawdzić na tym Bitbackecie czy GitHubie.
+ Tutaj wiesz, w tym edytorze raz, dwa, wszystkie miejsca użycia tego komponentu i wszystko widzę, okej, dobra, tu widzę, że hej, to się rozjedzie w tym innym komponencie, którego ty nawet nie ruszałeś, nie.
+ No, jest tak. No. Dobra, to co? Myślę, że możemy zamknąć ten temat.
+ Tak, bądźcie dla siebie midi w Code Review, dyskutujcie.
+ Wydaje mi się, że właśnie takimi głównymi punktami na dzisiaj do wyciągnięcia dla każdego, no to to jest właśnie feedback, fuko, spinka, też korzystanie z edytora, zrobienie właśnie jakichś checklist rzeczy, które są sprawdzane, ustalenie reguł w zespole, co jest sprawdzane.
+ No, ale co, też właśnie takie odpowiednie podejście do Code Review, żeby to naprawdę była taka rozmowa o rozwiązaniu problemu, a nie po prostu narzucaniu komuś, że zmień to, zmień tamto, bo ja tak mówię, bo mi się tak podoba.
+ Code Review to jest takie miejsce waszej współpracy, nie, to jest taki per-programming asynchroniczny. Coś w tym stylu, dokładnie tak jest, dokładnie trochę tak jest, nie.
+ No i co, i kurczę, no najważniejsze, że nie ma czegoś takiego, że ten kod jest mój, a tam jest twój.
+ Tak, to jest najgorsze podejście, jakie może być, nie, że chcemy być, nie wiem, o, ja napiszę lepszy kawałek kodów w tej samej aplikacji, hej, robimy aplikację.
+ Też teraz w sumie na sam koniec jeszcze jedna rzecz mnie olśniło. Pamiętajcie, żeby mieć trochę dystansu do tego, co robicie w Code Review.
+ Pamiętajcie, że kod, który kiedyś przeszedł Code Review może się okazać, że teraz już nie przechodzi z jakichś innych powodów, nie.
+ I nie wkurzajcie się na to, że ktoś wam powie, że ok, że to trzeba zmienić, ale i wykorzystanie argumentu wtedy, że no, ale tu gdzieś indziej było zrobione tak samo, no tak, no to trzeba tam też zmienić.
+ Tam też zmienić, no skoro wiesz, że tam jest, to hej.
+ To dzięki za podpierdzenie, to znaczy, że tam też trzeba będzie to zmienić. No i też pamiętajcie, że kod, który kiedyś napisaliście i uważaliście za super może już nie być super.
+ O tak, ja polecam wam każdemu sprawdzić swój kod sprzed paru lat.
+ Tak, no ja już tyle razy się nasłuchałem, pamiętam jak siedziałem w kuchni, jak ktoś w projekcie, którym kiedyś byłem, narzekał na jakiś fragment, tak sobie siedziałem i słuchałem.
+ To moje.
+ To moje.
+ Pamiętam jak dziś.
+ To jest moje.
+ Wtedy wydawało się idealnym rozwiązaniem, dzisiaj już może nie koniecznie.
+ Ja wtedy sobie tak właśnie myślałem, no wtedy to zarobiło tyle i tyle kasy dla klienta.
+ Gdybyście o tym wiedzieli, gdybyście o tym wiedzieli, to byście teraz gadali inaczej.
+ Wasze wypłaty są dzięki temu, temu kawałkowi tego gównianego kodu.
+ Dokładnie.
+ Ale taka jest prawda, trzeba mieć po prostu trochę dystansu tutaj i zawsze podchodzić do nie być takim no stróżem, że mój kod jest idealny.
+ Szeryfem.
+ Szeryfem, tak. Tu trzeba tak naprawdę po prostu odejść od tego podejścia.
+ Dokładnie.
+ To co? Dzięki wielkie za wysłanie nas w kolejnym odcinku.
+ Standardowo, jeżeli wam się podobała ta rozmowa, to suby, lajki, komentarze, nowe pomysły, tak jak mówimy. Ten pomysł tak naprawdę przyszedł do nas z Discorda.
+ Więc zachęcamy wszystkich do wejścia na tsch.io/programowanko i tam jest kanał podcast, gdzie śmiało możecie pisać pomysły.
+ My sobie potem to zbieramy. Wcześniej czy później staramy się wykorzystywać właściwie każdy z tych pomysłów.
+ Ewentualnie trochę go formować w inny sposób, tak żeby ostatecznie móc wykorzystać go do konkretnej dyskusji.
+ No ale jeżeli nie chcecie na Discordie, to można też przez maila podcast@tsh.io lub jeżeli macie nas na LinkedInach, to też można bezpośrednio pisać.
+ Możecie pisać bezpośrednio do nas.
+ No to co, chyba mamy to.
+ Mamy to. Dzięki wielkie i co? I do usłyszenia.
+ Cześć.
+ Cześć.
+ [MUZYKA]

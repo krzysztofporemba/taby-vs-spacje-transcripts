@@ -1,0 +1,941 @@
+ W dzisiejszym odcinku będzie o wersjonowaniu.
+ Na początku powiemy o tym w jaki sposób projektować aplikacje,
+ żeby wersjonowanie zaimplementować,
+ a następnie przejdziemy przez kilka ciekawych technik,
+ które można wykorzystać w swoich aplikacjach,
+ żeby takowe wdrożyć.
+ Na samym końcu powiemy o tym, czym jest SunVersion,
+ czyli system, który pozwala nam w prosty sposób
+ zaprojektować aplikacje bazujące na wersjonowaniu
+ i sprawić, żeby były one proste w utrzymaniu oraz w integracji.
+ Witam wszystkich w kolejnym odcinku Taby vs. Spacie.
+ Adam Polak, Andrzej Wsoczański.
+ Na co dzień pracujemy w The Software House,
+ gdzie pomagamy naszym klientom budować aplikacje Cloud Native.
+ Całe doświadczenie, które przy tym zdobywamy,
+ staramy się przekazać Wam właśnie w tym podcastie.
+ Andrzej, o czym dzisiaj będzie?
+ A dzisiaj sobie porozmawiamy o wersjonowaniu aplikacji.
+ Wersjonowanie to dla mnie super temat.
+ Myślę, że na front-endzie na pewno macie w tym doświadczenie.
+ Na pewno mamy w tym doświadczenie, na pewno lepsze niż Wy.
+ Prawdopodobnie tak. U nas tak szybko się nic nie zmienia,
+ więc nie potrzebujemy aż tak mocno tutaj do tego podchodzić.
+ Ostatnio ustaliliśmy, że u Was też się już dużo zmienia.
+ W końcu złapaliście bakcyla wypuszczania co chwilę czegoś nowego.
+ Jest tak w pewnym sensie chmura, wszyscy providerzy.
+ Musi być jakaś adrenalina.
+ Ale dzisiaj mamy gościa specjalnego właśnie po to,
+ żeby nas wspomógł w tym temacie.
+ Jest z nami Maciej Malasz, Software Engineering Manager z Answer.com.
+ Maćku, miło nam Cię powitać.
+ Cześć Panowie, dzięki za zaproszenie.
+ Maciek, jestem pewien, że temat bardzo interesujący.
+ Już czekasz na to, żeby tutaj od razu tak technicznie nas wspomóc.
+ A już mi nawet trochę rączki latają i świeżbią.
+ Tak widzę, właśnie widzę, że tutaj już czekasz.
+ Ale zanim to się wydarzy, musimy sobie tutaj odpowiedzieć na parę pytań.
+ Pierw, potrzebujemy, żebyś powiedział troszkę o sobie,
+ przedstawił się naszym słuchaczom, czym się zajmujesz,
+ co robisz w Answer, ale również powiedział o samej firmie.
+ Czym tak naprawdę się zajmujecie?
+ Myślę, że ludzie Was kojarzą, ale jednak dla pewności.
+ Dla pewności. Jesteśmy e-commerce modowym.
+ Sprzedajemy głównie ciuchy, kurtki, buty,
+ wszystko, w co tylko się ludzie mogą ubrać.
+ Weszliśmy również niedawno w branżę home
+ i sprzedajemy piękne ozdoby.
+ Myślę, że porównywalne z tymi, co mamy tutaj w studio,
+ może trochę gorsze, może trochę lepsze.
+ Zależy od gustu, o gustach się nie dyskutuje.
+ Te ozdoby już były problemem na jednym z odcinków.
+ Trzeba uważać, kwiatuszki potrafią spadać i zaburzać widok kamery.
+ Ważne, żeby gościom i hostom nic nie zrobili.
+ Tak, nie zrobili, to jest najważniejsze.
+ Tak, to nie są jakieś tam żywe pnącza, żeby nie było.
+ Znaczy, są żywe, ale jeszcze nie kradną gości.
+ Trzymamy je wiązać, tak. Związaliśmy je tak mocno, że nie mają szans.
+ Takie tytki robią cuda.
+ W każdym razie e-commerce działamy na 11 rynkach.
+ Głównie jest to Europa środkowa, teraz południowa.
+ Myślimy również bardziej o Europie Zachodniej,
+ ale to dopiero będzie w jakiejś tam przyszłości.
+ Oprócz Answera mamy również sklep Medicin,
+ który pewnie znacie z jakichś galerii handlowych, niehandlowych.
+ Bardzo fajne ciuszki mają, polecam osobiście.
+ Również pracujemy teraz nad nowym brandem, takim bardziej streetwearowym.
+ Niebawem, gdzieś w okolicach czerwca tego roku, będziemy go otwierać.
+ To już naszym słuchaczom dość dużo da, żeby wiedzieć tak naprawdę, czym się zajmujecie.
+ Ale czym ty się zajmujesz?
+ Ja w Answera jestem odpowiedzialny za zespół back-endowy i za front-endowy.
+ Czyli za to, żeby oba te zespoły działały, współpracowały ze sobą, współpracowały z resztą firmy.
+ Pracowały efektywnie, żebyśmy wdrażali nowe wersje,
+ żeby wszystko działało płynnie i w miarę bez przestojów dla klientów.
+ Podoba mi się to, że już padło twierdzenie w wersję.
+ Andrzej, naprawdę musimy następnym razem otworzyć ten,
+ zbudować sobie taki bingo przed każdym odcinkiem.
+ Ile razy padło już?
+ Będziemy potem odhaczać tu bingo, tu to, tu tamto.
+ A jak się dogadują te zespoły front-endowo-back-endowe?
+ Początki bywały trudne, bo bardziej to działało jako takie trochę niezależne organizmy od siebie.
+ Ale z czasem było coraz lepiej, teraz współpraca przebiega świetnie,
+ bo wypracowaliśmy sobie już nie tylko zespołem front-endowym,
+ ale również zespołem od aplikacji mobilnych, pewne, nie wiem, standardy działania,
+ przed wprowadzeniem jakiejś funkcjonalności do API.
+ Jednak rozmawiamy wszyscy, a nie robimy to, jak się komuś wydaje
+ i ustalamy, czy na pewno dla każdego języka, który konsumuje nasze API
+ te zmiany będą a) do wprowadzenia, b) czy będą wygodne.
+ No, z takim managerem to się musiało udać, no.
+ Andrzej, wiesz, początki były trudne, ale jak rozdzieliliśmy ich do osobnych pokoi, to już był spokój, nie?
+ No tutaj akurat lepiej, jak ludzie siedzą razem jednak.
+ Teraz mamy tak przemieszane ludzi technicznych z naszym zespołem projektowym
+ i mi się wydaje, że dużo lepiej się ludzie integrują.
+ Nawet jak trzeba pokrzyczeć przez siebie, przez głowę komuś innemu,
+ to zawsze jednak jak ktoś się pośmieje razem, to jest przyjemniej i lepiej się pracuje na co dzień.
+ Pokrzyczeć? Pośmiać się?
+ Ciekawe skrajności.
+ Pokrzyczeć, żeby drugi koniec pokoju cię usłyszał.
+ Włodek!
+ Dzień dobry, Olbek.
+ Co się dzieje na tej produkcji?
+ Lecimy na proda.
+ No ale właśnie, wersjonowanie i taka skala jak wy, nie?
+ Jak to tak naprawdę wygląda?
+ Bo dla mnie to samo wersjonowanie już nawet na tych mniejszych aplikacjach wydaje się czasami być wyzwaniem.
+ Powiem ci szczerze, że ja w tym bardziej widzę benefity niż wyzwanie.
+ Może jest to to, że przez lata sobie wypracowaliśmy niektóre schematy, o których na pewno porozmawiamy,
+ ale bez wersjonowania nie wyobrażam sobie wypuszczania aplikacji niezależnie od siebie.
+ Jedną z najgorszych rzeczy, którą można sobie zrobić, to jest uzależnienie wdrożeń dwóch lub więcej aplikacji od siebie.
+ Czyli z wersjonowaniem możemy spokojnie wdrożyć back-end, dwa dni później front-end nadgoni,
+ jeżeli nic się nie stało miesiąc później, czy dwa tygodnie później aplikacja mobilna się wdroży i będzie tego używała.
+ I nie musimy koordynować, że o 12 wdrażamy back-end i 12.01 musi być front-end albo coś wybuchnie.
+ To absolutnie odradzam to każdemu, nie polecam.
+ Wersjonowanie ma swoje wyzwania, jest z tym więcej pracy po stronie back-endu, głównie co by nie było,
+ bo wszystkie aplikacje używają wersji, którą potrzebują, tudzież wersji najnowszej
+ i to po stronie back-endu jest najwięcej z tym pracy.
+ Ale jest to praca, która się zwraca w pełni.
+ Właśnie tak mi się wydaje, że w szczególności jeżeli budujecie aplikację opartą o API,
+ to bardzo często się spotkają z tą sytuacją, że zespoły zapominają na samym początku,
+ że każda zmiana, którą będą wprowadzać, tak naprawdę może spowodować, że wywali nam się cały front-end.
+ No bo co to tam jedną literkę zmieniamy w nazwie parametru, w response, co to takiego zrobi?
+ A nagle potem się okazuje, że "ty, koszyk nie działa".
+ Ta literówka to ważna była.
+ No i właśnie, to jest jeszcze bardziej, wydaje mi się, że to jest jeszcze bardziej skomplikowane
+ w przypadku, kiedy mamy więcej niż jedną aplikację, bo większość systemów,
+ które powstają na takim początkowym etapie, to to jest tylko aplikacja mobilna,
+ albo tylko aplikacja webowa. Tak naprawdę masz jednego odbiorcę,
+ gdzie u was tak naprawdę tych odbiorców jest więcej.
+ Tak, w tym momencie oprócz aplikacji webowej mamy aplikacje mobilne,
+ które są natywne i na Android, i na iOS, więc to już są de facto trzy aplikacje,
+ które z nami chcą rozmawiać, rozwijają się każda w swoim tempie,
+ a w zeszłym roku, w 2022 doszedł nam POS.
+ Mamy rozwiązanie w salonach Medicina, które również rozmawia z nami jako API webowym.
+ POS może sobie sprawdzić, jeżeli danego ciuchania ma na sklepie, to czy jest w sklepie internetowym.
+ Jeżeli jest w sklepie internetowym, to złożyć zamówienie, ono przyjdzie tam za dzień, za dwa do salonu.
+ Klient może wrócić i odebrać sobie wtedy.
+ Więc jest to czwarta aplikacja, jeżeli dobrze liczę.
+ Piąta na pewno będzie też w planach jakaś, nie wierzę, żeby się nie pojawiła.
+ No i właśnie, macie jakieś procesy, które sprawiają, że macie pewność,
+ że nie wiem, jak wdrażacie jakieś zmiany w API, to nie popsują one któregoś z tych punktów dostępu?
+ Mamy bardzo duże pokrycie testami funkcjonalnymi całego API, jakie tylko rozwijamy.
+ Założenie jest takie, że wszystkie testy działają w aktualnie wypuszczonej wersji API,
+ czyli jeżeli ktoś właśnie podbija wersję z 2.22 na 2.23 i coś zmienia,
+ to na pewno jest test, który mu się wywali, mu powie, że coś jest nie halo,
+ że tutaj ta fixerka nie miała pola, której właśnie dodałeś, albo usunęło się jakieś inne pole.
+ To jest pierwsze zabezpieczenie, które mamy.
+ Drugie są to lata doświadczeń, już jak to robimy, a trzecie jest to review.
+ Jeżeli ktoś zapomni, to review jest zawsze tą finalną parą oczu drugich trzecich,
+ która spojrzy i powie halo, tu jest coś nie tak, tu się w API coś zmieniło,
+ mamy cały namespace dedykowany do DTOsów, do odpowiedzi z API
+ i na to też każdy zwraca uwagę przy sprawdzaniu kodu.
+ No, czyli można powiedzieć, takie trochę wyrobienie sobie już standardów.
+ Trochę tak, ale tylko wpadnę ci w słowę, jest śmieszna rzecz, standardy standardami,
+ ale jest bardzo ciekawa różnica między językami luźnotypowanymi,
+ takimi jak my w PHP na back-endzie mamy tudzież javascript na froncie.
+ Okazuje się, że i Android, i iOS bardzo kochają typy, bardzo kochają rozróżniać
+ nawet pustą tablicę od pustego obiektu, gdzie dla nas wszystkich tutaj zebranych
+ to jest raczej jedno i to samo, nikomu język nie splunie w twarz za bardzo za to.
+ A tam się to kończy crushem aplikacji.
+ Jest to ciężkie czasem do wyłapania, szczególnie jeżeli ktoś na co dzień nie ma do czynienia
+ z tak mocno typowanymi językami.
+ To teraz już wiem, dlaczego niektóre aplikacje, które klikam na mobilce mogą się wywalać.
+ [śmiech]
+ To nabiera sensu.
+ No ale właśnie wiesz, dla mnie to co teraz powiedziałeś,
+ że budujemy pewne konwencje, pewne podejścia,
+ to jest coś, co przypomina mi jeden z naszych projektów,
+ gdzie my tak naprawdę w którymś momencie ustaliliśmy, że w ogóle jest całe flow
+ wdrażania albo wdrażania modyfikacji istniejących parametrów API.
+ Że w pierwszej kolejności traktujemy to trochę tak, jak wiesz, jak, nie wiem, dodajesz,
+ próbujesz usunąć jakąś metodę z klasy.
+ Że w pierwszej kolejności oznaczasz, że ją jako deprikated,
+ a dopiero potem za jakiś czas tak naprawdę ją fizycznie usuwasz.
+ I ustawiasz po prostu, w naszym wypadku to było tak, że
+ pierw musi wejść wersja, gdzie na przykład oba nowe parametry są.
+ Jest stara wersja i nowa wersja tego parametru.
+ Uwukacja totalna, ale jednak dość istotna.
+ A dopiero po pewnym czasie jest ustalone, OK, teraz usuwamy ten stary.
+ To znaczy, że front-end musi już stuprocentowo i wszystkie punkty dostępu
+ pierw muszą nam dać sygnał, że, ej, my już się przepięliśmy.
+ - Używamy nowej wersji, tak. - Używamy nowej wersji.
+ Jesteście, jest spoko, możecie to zrobić, nie?
+ Natomiast z appką mobilną tutaj dla mnie zawsze jest wyzwanie, nie?
+ Bo z appką mobilną to pierw użytkownik musi chcieć zaktualizować.
+ A tu cię zaskoczę, wprowadziliśmy sobie z 3 lata temu bodajże mechanizm,
+ który pozwala nam wymusić aktualizację.
+ Są dwa sposoby, jedno jest to albo po minimalnej wersji aplikacji,
+ czyli mówimy, że aplikacja w wersji niższej niż 1.30 nie może działać,
+ musi być zaktualizowana, bo na przykład biznesowo wszedł jakiś nowy proces,
+ który musi być obsłużony po stronie aplikacji, nie dało się inaczej.
+ Albo mamy drugi mechanizm, jeżeli aplikacja mobilna stuka z za niską wersją API
+ i dostaje w odpowiedzi, że wersja API już jest niespierana,
+ to wtedy również pokazuje ekran, prosimy, zaktualizuj aplikację,
+ bo już jest za stara. - Z tym się spotkałem.
+ Z tym się, co najmniej raz widziałem właśnie takie coś,
+ że jak próbowałem odpalić appkę, której nie używałem przez tam 2 lata
+ i nagle odpala, a ma tutaj taki piękny ekranik.
+ No dobra, musisz zaktualizować. - Muszę, to muszę. Usuwam.
+ - Ale właśnie tak, bo chciałem tutaj zapytać,
+ jak wersjonujecie tą aplikację mobilną od tej strony?
+ Czy oprócz tego wymuszania tej aktualizacji,
+ tutaj macie jakieś procedury jeszcze po swojej stronie?
+ - Wydaje mi się, że nie, bo nawet jeżeli chcemy zakończyć wsparcie
+ jakiejś wersji API, to czekamy, aż dostatecznie dużo ludzi się zaktualizuje.
+ Generalnie wymuszenie aktualizacji nie używamy pochopnie.
+ To nie jest tak, że raz na miesiąc każdemu każemy komuś coś zaktualizować.
+ Wiemy, że ludzie tego nie lubią. Jeżeli ktoś rok nie otwierał aplikacji,
+ to jak mówiłeś, no to sorry, winę tu, ale nie ma.
+ - Ja jestem w sobie sam winien, nie, ale Andrzej tutaj ewidentnie pyta,
+ czy mogą robić tak jak na froncie?
+ - W 10F5 nie działa na telefonie, czucie zmartwie niestety.
+ - Ale nie, tam się wiesz, przesuwa w dół, ona się odświeża i tak dalej.
+ - To nie jest takie proste.
+ - Ale nie ma tak, że muszę tą aplikację aktualizować właśnie raz na tydzień.
+ - Nie, nie, nie, tego unikamy. Wiemy, że klienci tego nie lubią.
+ To mogłoby ich zniechęcić, odinstallowali by aplikacje, nie lubimy jak tego robią,
+ bo jednak wolimy, jak klienci są z nami związani i wracają do nas,
+ robić te zakupy ponownie.
+ - Ale apka mobilna wydaje mi się, że właśnie pod kątem takiego wersjonowania,
+ to zawsze jest troszkę takie utrudnienie, nie?
+ Bo wiesz, na appce webowej to możemy sobie schować wszystko za feature flagami,
+ możemy zdeplayować backend w pierwszej kolejności,
+ ale w ogóle te funkcjonalności, które są nowe, ukryć, że one jeszcze nie są aktywne.
+ To samo możemy zrobić na froncie i nagle mamy aplikację mobilną,
+ która może mieć te feature,
+ chociaż w sumie pewnie udałoby się zrobić feature flagi na mobilne.
+ - Jak najbardziej się da. Mamy nawet tak zrobiony jest konfig dla aplikacji mobilnej.
+ Aplikacja mobilna sobie na start pobiera konfigurację i patrzy,
+ czy niektóre rzeczy mają być włączone, czy mają być wyłączone.
+ Na przykład jak się przygotowywaliśmy do wdrożenia logowania przez Google'a,
+ to najpierw oczywiście wdrożyliśmy backend.
+ Aplikacja mobilna wdrożyła i przetestowała sobie na środowisku testowym całe logowanie,
+ potem się wdrożyła już na produkcję, wydaliśmy tą wersję
+ i tylko czekała na sygnał z konfiguracji, że klucz publiczny jest dostępny,
+ może sobie wyrenderować widget logowania z tym kluczem publicznym
+ i już działać dalej określonym trybem.
+ Też jest bardzo ciekawe, jeszcze mi się przypomniało,
+ jak w styczniu tego roku Chorwacja zmieniała walutę z KUN na euro.
+ Również, żeby nie wymuszać jakiejś aktualizacji,
+ to przygotowaliśmy wcześniej, że waluta sklepu jest konfigurowana,
+ właśnie przychodzi z API, z takiej konfiguracji.
+ I mieliśmy przetestowane, że o północy zmieniamy walutę już tylko po stronie backendu,
+ aplikacja mobilna sobie popiera walutę z konfiguracji
+ i sama z siebie przeskakuje już na ceny w euro, a nie w KUN-ach.
+ Używa drugiego przelicznika w drugą stronę, żeby pokazać,
+ bo jest wymóg prawny cały czas, pokazywania cen w KUN-ach, ile to kosztowało.
+ I dzięki temu nie musieliśmy żadnych aktualizacji wymuszać.
+ No ale właśnie wydaje mi się, że takie podejście, taka świadomość, OK,
+ że pewne rzeczy mogą się zmieniać i że właśnie ta konfiguracja,
+ nazwijmy to wprowadzenie takiej trochę dynamiki,
+ że możemy tak naprawdę z zewnątrz dostać to, w jaki sposób aplikacja ma działać
+ i ona sama się dostosowuje w pewien sposób do tych danych, które dostaje,
+ to jest jedno z ciekawszych rozwiązań tak naprawdę radzenia sobie z wersjonowaniem.
+ Nie? Bo to jest taki powiedziałbym bardziej rozbudowany,
+ jeszcze bardziej rozbudowany feature toggle, nie?
+ Że nie tylko masz te wersje, tak jakby, że musisz je sam w pewien sposób nie aktywować,
+ tylko że jeszcze OK, tutaj API mi powie, to teraz odpalamy w wersję w takiej postaci,
+ teraz w takiej, podejrzewam, że możecie też nawet wymusić,
+ że dla pewnej grupy odbiorców albo konkretnych odbiorców ta wersja jest inna
+ niż tak naprawdę na produkcji.
+ Takie testowanie mamy dopiero w planach, teraz, jak skończymy z nową marką,
+ to będziemy się dużo mocniej brali za A/B testing i za właśnie włączanie,
+ za taki rollout do jakiejś grupy docelowej.
+ Natomiast to, co mówisz, że API steruje pewnej funkcjonalnościami i tak jest potrzebne,
+ bo przy skali 11 rynków jednego sklepu zawsze są jakieś różnice w działaniu,
+ w działaniu między tymi rynkami.
+ Na jednym rynku na przykład może nie być jednego procesu do zwrotów,
+ a na dziesięciu innych będzie, na przykład na rynku polskim mamy funkcjonalność,
+ która nazywa się Investor Club, jeżeli ktoś ma kupione akcję Unswera,
+ to może dostać zniżkę jakąś dodatkową, ale jest to tylko na rynku polskim,
+ na dziesięciu pozostałych tego nie ma.
+ Więc i tak musimy być przygotowani na to, że niektóre funkcjonalności są,
+ a niektórych nie ma, a aplikacja musi je umieć obsłużyć.
+ Ale nawet takie proste rzeczy jak sposoby dostawy, sposoby płatności,
+ one się bardzo często różnią.
+ Pekorynek, ja pamiętam, że jak budowaliśmy jedną platformę
+ do kupowania biletów lotniczych, to wiecie, rynek brazylijski
+ miał to, co my teraz nazywamy w pewnym stopniu albo PayPo,
+ albo po prostu taki podział na raty, już tak z 4 lata temu.
+ No i po prostu tam było takie założenie, że każda karta kredytowa,
+ każda karta, którą każda płatność może być rozbita na ileś rat,
+ tak po prostu na zawołanie, że ja nie chcę tego płacić jednorazowo,
+ tylko na przykład na 10, gdzie tak naprawdę do nas, to można powiedzieć,
+ wchodzi dopiero teraz, od jakiegoś czasu stało się to bardziej popularne,
+ żeby właśnie tak próbować to rozbijać.
+ No ale to wymagało właśnie do osobnej konfiguracji takiej,
+ że na tym rynku używamy takiego i takiego podejścia
+ i że w ogóle u nas to zmieniało cały formularz prisingu, bookingu, pamiętam,
+ że nagle inne pola trzeba pouzupełniać i to tylko na tym jednym rynku,
+ pomimo, że cały codebase aplikacji tak naprawdę jest wspólny, nie?
+ - Tak, to tutaj w wzorce strategii wchodzą bardzo mocno
+ i bez nich to jest de facto ani róż.
+ - No właśnie i to nam pokazuje, że wiesz, też wersjonowanie,
+ to nie jest tylko takie w ogóle podejście do wersjonowania,
+ bo wersjonowanie, jeżeli sobie tak pomyślimy,
+ że to są tylko te cyferki przy bibliotekach,
+ to to jest, to nie pokrywa całego tematu,
+ bo tak naprawdę wychodzi na to, że wersjonowanie
+ to też jest pewne podejście architektoniczne, nie?
+ Że pewna świadomość tego, jak zaprojektować system,
+ żeby on w ogóle wspierał to wersjonowanie i był możliwy do wersjonowania,
+ właśnie chociażby wzorcem strategii, nie?
+ Taki temat bardzo wykraczający poza takie, powiedziałbym,
+ prostą konfigurację w wielu aspektach.
+ - Co nie było tak, zabawa w BBH jest zawsze najweselsza.
+ - No właśnie, tak jak jesteśmy przy BBH, nie? No to…
+ - Zaczyna się. Hit me.
+ - Tak, teraz powinna być ta melodyjka, muzyczka z milionerów, nie?
+ Oni to wytną, jestem pewien, że coś, już będziemy słabni.
+ No ale właśnie, jak jesteśmy przy tych aspektach technicznych,
+ jest pewna wojna, która ma miejsce na back-endzie,
+ ja to pamiętam od zarań czasów, że w jaki sposób w ogóle wersjonować API?
+ I to mam na myśli tak technicznie.
+ Który sposób jest tym, który powinniśmy wykorzystować?
+ Bo jedni wersjonują przez dodawanie headerów,
+ inni wersjonują przez dodawanie parametrów w URL-u,
+ jeszcze inni po prostu wysyłają w requestach wersję API,
+ którą chcą utrzymać. Jak wy to robicie?
+ - U nas jest to nagłówek.
+ Nagłówek jest z powodów pragmatycznych.
+ W momencie, w którym zaczęliśmy wersjonować API,
+ już mieliśmy jeden rynek uruchomiony,
+ bo najpierw mieliśmy cel uruchomić rynek,
+ potem wiedzieliśmy, że to będzie przed nami
+ i musimy to zrobić, ale ważniejsze było uruchomienie rynku.
+ Więc wybraliśmy coś, co jest najmniej inwazyjne z tamtego punktu widzenia,
+ bo gdybyśmy wprowadzili wersjonowanie w URL-u,
+ co w sumie jest fajne, bo widać od razu na pierwszy rzut oka,
+ jakiej wersji API ktoś używa. Widać to i w logach,
+ i jest prościej komuś, kto ma to później zdebugować.
+ Wbraliśmy nagłówek, bo nie musieliśmy zmieniać ani rootów,
+ ani nie musieliśmy w żaden sposób frontowo wtedy,
+ ani API wtedy jeszcze nie mieliśmy na naszym nowym API.
+ Front nie musiał umieć gadać na dwa sposoby,
+ tudzież myśmy nie musieli umieć po stronie API
+ wspierać dwóch sposobów, no bo wdrażając wersjonowane API
+ w nowy sposób, czyli na przykład pod innym URL-em,
+ musielibyśmy też na raz umieć obsłużyć stary sposób,
+ kiedyby tej wersji w URL-u nie było.
+ Więc pragmatycznie stwierdziliśmy, że nagłówek jest fajny
+ i tak w nagłówkach mieliśmy inne rzeczy jeszcze trzymane,
+ typu, nie, język doszedł później akurat.
+ Już coś w nagłówkach mieliśmy, więc to nie było tak,
+ że wprowadziliśmy nagłówki stricte po to, żeby wersjonować API,
+ coś tam mieliśmy, więc decyzja była w miarę prosta.
+ Natomiast jakbym miał komuś polecić jedno, czy drugie, czy trzecie,
+ przemyślcie, pogadajcie zespołami, konsumentami API,
+ przede wszystkim co im będzie wygodne.
+ Czekałem na to najlepsze stwierdzenie, to zależy, ale...
+ Nie pojawiło się, nie możemy odhaczyć.
+ Ale wejdźmy blisko.
+ Ale dotrzemy do tego na pewno. Jeszcze bingo sobie odhaczycie.
+ Musimy bardziej, wiesz, tak podnaprowadzać i tutaj pyk, pyk, pyk.
+ Naprawdę.
+ Damy radę.
+ Tym razem ja to bingo wydrukuję.
+ To będzie trochę rozpraszać gości, nie?
+ Ale jakoś to schowamy, że powiemy, że tam mamy notatki.
+ [śmiech]
+ Albo zrobić dużą tablicę z bingo i jeszcze rzutkami celować w to,
+ co się akurat powinno stajkować.
+ Tu sobie w tym środku, w tym kole, co mamy w stole,
+ sobie coś postawimy w jakąś tą i będziemy tak rzucać, tak wiesz.
+ To Andrzej chyba mylisz birponga z bingo.
+ Ja wiem, znaczy ja nie mylę.
+ [śmiech]
+ Kreatywnie łączy, tak.
+ [śmiech]
+ Birbongo.
+ [śmiech]
+ No to by mogło być całkiem ciekawe birbongo.
+ [śmiech]
+ To idzie w złym kierunku.
+ Wróćmy do głównego, wróćmy do tematu.
+ Właśnie w kontekście właśnie tego wersjonowania URL-em,
+ to w ogóle jest coś ciekawe,
+ bo jedną z technik, z którą kiedyś się spotkałem,
+ to jest, że URL zostawia się tak jak,
+ taki sam, jaki był przez cały czas
+ i to jest tak naprawdę ta wersja, tak zwana Laytest,
+ zawsze i przez cały czas.
+ Natomiast poprzednie wersje cofa się właśnie,
+ że na przykład wersja, która do niedawna była Laytest,
+ to teraz jest tam wersja 10, wersja 15, wersja 20 i tak dalej, nie?
+ Jest to dość niebezpieczne tak na pierwszy rzut oka,
+ bo jeżeli aplikacja, na przykład mobilna,
+ płuka do wersji Laytest, a potem przez miesiąc,
+ na przykład nie robi aktualizacji, bo nie była w stanie,
+ to może skończyć z inną wersją API.
+ I jakieś pole dojdzie, dochodzące pole nowe,
+ zazwyczaj nie jest problemem, ale coś się gdzieś zmieni,
+ co jest normalnie schowane za wersją API
+ i już się robi bum, nie lubimy bum.
+ - Właśnie dlatego to jest bardzo często stosowane
+ w połączeniu z tym podejściem,
+ gdzie po prostu breaking change'e
+ muszą być rolowane przez dłuższy czas, nie?
+ Że to nie jest tak, że to co powiedziałaś,
+ z miesiąc czasu, nie?
+ To raczej jest, że przez dłuższy czas trzeba wspierać, nie?
+ I w którymś momencie po prostu następuje taka bardzo już gruba zmiana,
+ nie wiem, że tam z trzecią, czwartą kolejną wersją, nie?
+ Ale w taki sposób na przykład wersjonuje domyślnie AWS lambdy, nie?
+ Że domyślnie URL, każdy URL na lambdach, który masz,
+ jak załączysz wersjonowanie, to ten główny,
+ to będzie właśnie wersja najnowsza.
+ A wersje poprzednie będą trzymane właśnie tam w V1, V2, V3, V4 i tak dalej.
+ I zazwyczaj to będzie dodawane,
+ oni akurat dodają bardzo często do URL'a,
+ bo po prostu to jest najłatwiej im załatwić,
+ bo to jest na poziomie API Gateway.
+ Natomiast wersje z headerami też się właśnie spotkałem.
+ Natomiast ona już wymagała właśnie trochę tam przemyślenia,
+ żeby pewne rzeczy tutaj pododawać, nie?
+ Natomiast nieważne, którą wersję wybierzemy,
+ to prawdziwa magia tak naprawdę zaczyna się w kodzie.
+ W szczególności jeżeli ma być bardzo duża różnica pomiędzy działaniem, nie?
+ My zazwyczaj pracujemy w jakichś modelach MVC
+ czy czegokolwiek co tak naprawdę jest kontroler,
+ potem są serwisy i tak dalej, nie?
+ I to mnie zawsze interesuje,
+ bo domyślałem się z tego, co powiedziałeś wcześniej,
+ że raczej po prostu operujecie na strategiach w takich sytuacjach, tak?
+ Nie, akurat w wersjonowaniu API rzadko kiedy mamy strategię.
+ Wymyśliliśmy, że obiekty, które trafiają do serializacji
+ są w maksymalnie rozbudowany sposób, który jest potrzebny do API.
+ To nie jest tak, że pchamy 100% danych, kiedy potrzebujemy 10% danych.
+ To jest raczej tak, że pchamy wszystkie dane, które potrzebujemy,
+ żeby zbudować obiekt odpowiedzi w wersjach, które wspieramy.
+ I jeżeli mamy sytuację, że w tym momencie wspieramy np. 6 wersji API,
+ poczekamy aż ktoś się zaktualizuje, to wszystko trafia do obiektu.
+ Budujemy sobie obiekt odpowiedzi kompletny,
+ a następnie na bazie wersji, która jest potrzebna,
+ albo coś wycinamy, albo coś dodajemy,
+ albo coś zmieniamy innego, jeżeli jest potrzebne.
+ Czyli DTO-sik jest pełny, on odpowiada na potrzeby
+ każdej wersji API wspieranej, a serializer zajmuje się tym,
+ żeby dane, które są niezbędne i potrzebne w danej wersji trafiły do klienta.
+ - Czyli w pewnym stopniu można powiedzieć, że to miejsce, gdzie przygotowujecie
+ tak naprawdę właśnie DTO, taką logikę biznesową,
+ to ona tak naprawdę przez jakiś okres czasu wspiera wszystkie możliwe API,
+ wszystkie możliwe wersje, zwraca wynik i dopiero potem macie taką kolejną warstwę,
+ która można powiedzieć przygotowuje już dla konkretnej wersji response,
+ tutaj jakieś maski, tutaj coś, nie wiem, transforma jakieś, coś w tym stylu.
+ - Kreskę mamy położoną nawet dalej, bo staramy się utrzymywać,
+ żeby logika biznesowa nie zależała od wersji API.
+ Czyli doprowadzamy do tego, że jeżeli wchodzi nowe zachowanie,
+ to ono może być, albo może go nie być.
+ Jeżeli jest starsza wersja API, to już obiekt, który nam definiuje
+ żądanie do API, nawet sami dodajemy po stronie back-endu,
+ żeby coś się wydarzyło, albo też nie.
+ I logika biznesowa już nie rozgałęzia się tam dalej,
+ bo to by oznaczało dwa razy więcej testów logiki biznesowej,
+ być może jakieś dziwne zachowania, których nawet nikt nie przewidzi.
+ W momencie, kiedy logika jest bardzo rozbudowana,
+ lepiej jednak te rozgałęzienia ograniczać jak najbardziej.
+ - Ma to sens, też wtedy na pewno nie potrzebujecie aż tyle testów,
+ trzeba pamiętać, że każde rozgałęzienie to tak naprawdę są dodatkowe testy,
+ które są potrzebne, dodatkowe testy to znowu dodatkowy czas
+ trwania buildu, bo to znowu zwiększa.
+ - O, z tym już walczyliśmy z 3 albo 4 razy, żeby ścinać.
+ - No, więc też wiem jak to wygląda, więc mimo wszystko warto,
+ żeby ta logika biznesowa była właśnie jak najprostsza, nie?
+ No ale jednak co jakiś czas, na pewno zdarzają się sytuacje,
+ kiedy wydajemy nową wersję i nagle musimy wrócić.
+ - No właśnie, kiedy ostatnio robiliście jakiś rollback,
+ to nie do końca poszło po waszej myśli.
+ - Taki większy robiliśmy w listopadzie,
+ bo on nas wzięło na aktualizację framework'a na początku listopada,
+ jeszcze było przed back friday'em, uznaliśmy, że jesteśmy w miarę bezpieczni,
+ bo już inna aplikacja była przetestowana w ten sposób.
+ Okazało się, że nie do końca, więc zrobiliśmy rollback'a.
+ Mniejszego robiliśmy 2 tygodnie temu, jak teraz to już pominam,
+ bo zmienialiśmy sposób synchronizacji danych między serwisami
+ i się okazało, że w miarę przepisywania komunikacji
+ jedna ścieżka gdzieś tam nam umknęła, więc musieliśmy zrobić rollback'a.
+ Generalnie rollback'ów staramy się unikać.
+ Mamy takie zasady swoje, że jeżeli błąd jest krytyczny
+ i nie możemy szybko znaleźć fixa, to wtedy musimy tego rollback'a wykonać,
+ ale jeżeli ścieżka krytyczna, czyli klienci się rejestrują,
+ klienci składają zakupy, zwrot można sobie wyklikać, jeżeli ktoś chce, działają,
+ to mamy więcej czasu na to i staramy się raczej naprawić problem,
+ niż wycofywać do poprzedniej wersji.
+ Z ciekawości macie właśnie jakieś takie end-to-end testy dla tej ścieżki krytycznej,
+ że na przykład po każdym deploymencie lecą jakieś testy nawet na produkcji,
+ że sprawdzają, że ta ścieżka rzeczywiście działa, czy to bardziej jest takie na czuja?
+ To nie jest na czuja. Na czuja aż tak bardzo to nic nie robimy.
+ Mamy co najmniej dwie warstwy takich testów.
+ Jedne to są testy automatyczne API, one są na zasadzie nawet end-to-end.
+ Mamy testy, które po kolei robią request do pierwszego kroku checkoutu,
+ drugiego, trzeciego, czwartego, finalizują zamówienie, sprawdzają, czy zamówienie
+ znalazło się w bazie danych, czy zostało wysłane do integracji magazynowej,
+ oczywiście na zasadzie mocków.
+ Drugim krokiem jest to, że przed wdrożeniem na produkcję nasz dział QA ma basic acceptance testy,
+ gdzie też sprawdzacz na pewno da się przejść całą tą ścieżkę krytyczną,
+ jak również kilka innych. Na produkcji nie sprawdzamy tego,
+ ufamy na tyle naszym środowiskom testowym, testom i QA-om, że wszystko działa.
+ Mamy taką możliwość. Zdarza nam się, jak wprowadzamy jakieś większe zmiany,
+ kiedy nawet przygotowujemy się wprost do tego, że rolbek może być potrzebny,
+ że prosimy QA-ów, że ok, to jest sytuacja taka wyjątkowa,
+ bardzo prosimy, złóżcie zamówienie, opłaccie je nawet.
+ Mamy też cały proces na to, żeby opłacić zamówienie na produkcji.
+ Magazyn wtedy wie, że to nie jest zamówienie, które ma gdzieś pójść,
+ tylko może gdzieś tam przetrzymać.
+ Kurczę, myślałem, że wszyscy dostają koszulki.
+ Ja też właśnie, no dostaję te koszulki na koniec.
+ Dogadamy się panowie.
+ Wiesz, ja już sobie wyobrażałem, że tam ustawiasz jakieś magiczne kłuki, nie?
+ Tutaj Answer1023, nie? I w uwagę wpisujesz, bezpośrednio na biurko, wiesz.
+ Tak i potem, nie no, ten podajesz, wiesz.
+ Ale uwagi to jest bardzo ciekawe rzecz akurat, to rada dla wszystkich słuchaczy.
+ Jeżeli wam zależy na szybkim zamówieniu, żeby doszło do was paczka szybko,
+ to dopisz w uwagę "szybko". Absolutnie nie wpisujcie w uwagiach "szybko".
+ Każda uwaga powoduje, że zamówienie jest wstrzymane i czeka na interakcję z człowiekiem
+ z biurem obsługi klienta, który sprawdzi, o co klientowi chodziło w uwadze
+ i dopiero później przekazuje to do magazynu.
+ Jeżeli nie będzie komentarza, to zamówienie praktycznie automatycznie już wpada do magazynu
+ do kompletacji i wtedy paczkę macie faktycznie szybko.
+ To tłumaczy, dlaczego moje paczki dochodzą szybko,
+ bo jeszcze nie używałem komentarzy ani uwag, więc...
+ Ale to jest bardzo dobre spostrzeżenie, powiem ci, w sensie bardzo brał uwaga.
+ Powiem wam, że UX'owo z tym nadpróbujemy walczyć, że jak wcześniej
+ mieliśmy pole komentarz odsłonięte od razu i gdzieś tam druczkiem było,
+ że wpisanie komentarza może opóźnić realizację zamówienia,
+ z badań nam wyszło, że dużo ludzi dalej wpisywało, prosimy o szybką wysyłkę.
+ Teraz zmieniliśmy to, jest ukryte pole komentarza,
+ trzeba dopiero kliknąć eksplisite "wpisz komentarz",
+ czytając wcześniej właśnie uwagę, że to może wszystko spowolnić, jest lepiej.
+ To musicie zrobić sobie taki radiobutton, taki switch i będziesz miał do wyboru.
+ Albo szybka wysyłka, albo komentarz.
+ I w ogóle wcześniej w kroku wybierz.
+ Chcesz komentarz, czy chcesz dostać szybko.
+ Andrzej, ja myślałem, że to jest tak ukryte, że tu trzeba F12 wejść w DevTools'y,
+ odkryć, że nie ma lekko.
+ Jednak po prostu wystarczy kliknąć.
+ Jednak ten UX skomplikowany.
+ No ale, wiesz, właśnie dla mnie te tematy,
+ ten cały problem związany, czy to z rollbackami,
+ czy problem związany z nawet kompatybilnością wsteczną,
+ to jest takie największe wyzwanie przy wersjonowaniu.
+ I tak jak powiedziałem na samym początku,
+ mam wrażenie, że wiele osób o tym zapomina,
+ że coś takiego może mieć miejsce.
+ I to nawet, wiecie, mamy niby standard.
+ To jest najciekawsze.
+ Mamy standard, jest to słynne sem version,
+ który niby wszyscy znamy.
+ A okazuje się, że wcale nie jest tak lekko.
+ Sem version.
+ Andrzej, kojarzysz sem version?
+ To co robi?
+ I co znaczy sem w tym wszystkim?
+ Search engine marketing.
+ O, dokładnie, dokładnie.
+ Dobra, semantyczne wersjonowanie,
+ czyli mamy patche, mamy minory i mamy majory, tak?
+ I oczywiście nigdy potem nie pamiętasz,
+ co zrobiłeś i którą wersję powinieneś,
+ którą cyferkę w wersji powinieneś podnieść.
+ Więc albo dajesz patcha, albo minora i lecisz dalej.
+ A ty sprostuj, bo API rzadko kiedy ma patche.
+ O, widzisz, no.
+ Jest cyferka mniej do wymyślenia.
+ No, w sumie się zgadzam, tak.
+ API mało kiedy ma patche.
+ Ciężko wspytać wstecznie buga, który był w wersji 1.22.
+ W większości przypadków powiedziałbym,
+ że patche spotykane są w bibliotekach.
+ My raczej siedzimy albo na majorach, albo na minorach.
+ Gdzie majory to są breaking change wszelakie,
+ a minory to są nowe funkcjonalności,
+ które technicznie nie powinny nic popsuć.
+ Nie powinny.
+ Teoretycznie, bardzo dobre słowo.
+ Dlatego potem właśnie ten major powinien być,
+ ten minor powinien być majorem,
+ a w końcu wyląduje jako patch i...
+ Już tyle bibliotek widziałem,
+ które mówią, że mają super fajny same versioning
+ i już tyle razy mi się wywaliło,
+ jak pobrałem aktualizację z wersji 1.21 na 1.22.
+ Zapraszam na front.
+ A, czyli mówisz, że specjalnie to sprawdzacie,
+ czy tak się dzieje.
+ My już nawet tego nie sprawdzamy.
+ Wiemy, że po prostu nie będzie działać.
+ Nie, ale to potem robi problemy, nie?
+ Bo wersjonowanie API to jedno.
+ Wersjonowanie bibliotek to jest jeszcze inny temat, nie?
+ Bo tak naprawdę to w sumie, summa summarum,
+ to nam przysparza mega dużo problemów, nie?
+ Bo wiesz, jak ja na przykład mam jakieś technicznie proste,
+ w miarę proste zadanie, nie?
+ Że hej, podbijamy wersję bibliotek, aktualizujemy
+ i patrzę, że są same, patrzę, no to mówię,
+ kurde, jeden dzień, panie, na spokojnie, nie?
+ Jeden dzień to ja potrzebuję na to, żeby wyczaić,
+ dlaczego te patche nie działają.
+ Ale to jest prawda.
+ Semantic Wershening jest świetny dla konsumentów,
+ ale dużo bardziej przykry dla maintainerów, czy to API, czy to biblioteki.
+ Aczkolwiek, jeżeli jest wprowadzony dobrze,
+ to aktualizacje są naprawdę przyjemnością takich bibliotek.
+ Tak, przewidywanie, estymowanie czasu,
+ to wszystko tak naprawdę jest mega proste.
+ Jeżeli masz pewność, że ta biblioteka rzeczywiście to utrzymuje.
+ I rzeczywiście to jest poprawne i się tego trzyma, nie?
+ Problemem jest tak naprawdę moment,
+ kiedy pierwszy raz stracisz to zaufanie, nie?
+ Że przez cały czas było OK
+ i nagle jeden, jedyny raz ktoś się machnął.
+ I nagle wtedy już zaczynasz sprawdzać wszystko bardzo szczegółowo,
+ co się zmieniło, dla czego się zmieniło, czy to działa.
+ Jest tutaj pewne rozwiązanie, które pomaga,
+ które ty właśnie powiedziałaś, że macie, nie?
+ Że odpowiedni poziom pokrycia testami tak naprawdę eliminuje te problemy.
+ Są narzędzia typu Renovate.
+ Coś, co działa a la jak Dependabot z GitHuba,
+ czy właśnie inne narzędzia, które automatycznie wyłapują,
+ że hej, zmieniły się wersje, to ja wam tutaj robię PR-kę, nie?
+ Teraz wszystkie te narzędzia mają mega sens.
+ Tak długo, jeżeli mamy systemy,
+ które pozwalają nam automatycznie przetestować,
+ czy nic się nie popsuło i że mamy do nich zaufanie, nie?
+ Czyli właśnie wychodzi na to, że przynajmniej takie mam wrażenie,
+ że przy wersjonowaniu aplikacji bardzo istotne jest posiadanie
+ odpowiedniego pokrycia testami, tak żeby to było pewne.
+ Ja bym poszedł nawet trochę dalej.
+ Dobre pokrycie testami jest potrzebne zawsze, nawet jak nie wersjonujemy.
+ Tak, to też jest naturalne, tak?
+ Natomiast tutaj wychodzi dla mnie po prostu, że to jest taki must have,
+ że jeżeli tego nie masz, to w sumie za każdym razem,
+ jak będziesz dodawać nową wersję, to można powiedzieć...
+ Wtedy wchodzimy w testowanie na produkcji i to po stronie klientów,
+ co jest prostsze, jest tańsze, żeby to zrobić, ale...
+ Ja bym nie powiedział, że tańsze.
+ O, opowiem tak, jest tańsze krótkoterminowo.
+ Ponieważ nie płacisz za rozwój tego kawałku programowania,
+ ale płacisz być może stratami innymi w sprzedaży.
+ Tak, właśnie tak, żebyśmy to tutaj doprecyzowali.
+ To jest tańsze, w sensie mniej czasu nam zajmie wdrożenie,
+ ale na pewno nie jest tańsze w kontekście takim, nazwijmy to, długotrofałym,
+ bo prawdopodobnie jak ten błąd się pojawi, jakiś błąd się pojawi,
+ to pędzimy więcej czasu na naprawianiu go.
+ Koszty w postaci, nie wiem, niedziałające flow zakupu, nie?
+ Myślę, że wszyscy będą szczęśliwi.
+ Tak, ale już wtedy przynajmniej będziesz wiedział,
+ którą cyferkę sobie podnieś w swojej wersji, jak już te klienci zgłoszą.
+ Tak, i będziesz wiedział, wpiszesz wtedy taki,
+ jak sobie radzić z takim problemem, kiedy wprowadziliśmy coś nowego
+ i nagle inne zaraz przestało działać, nie?
+ I wtedy mówisz, o, wersjonowanie, nie?
+ Albo otwalasz po prostu odcinek tabu versus spacje
+ i nagle dostajesz tutaj milion pomysłów, nie?
+ Na to też jest opcja.
+ Ale jak przy wersjonowaniu byliśmy, to muszę podać świetny przykład,
+ jak sobie Symfony radzi z wersjonowaniem jako biblioteka.
+ Zresztą było to dla nas duża inspiracja, jak nasze API będziemy wersjonowali.
+ Robią tak, że ułamiąca zmiana, te nasze breaking change muszą być,
+ oczywiście zgodnie z ten wersji, mają być w majorze,
+ ale mają też jasną ścieżkę aktualizacji wytyczoną.
+ Oni nawet dochodzą do tego, że naraz, jak wypuszczana jest nowa wersja
+ major frameworka, to jest wypuszczana naraz, będzie 6.4 i 7.0.
+ Wersja 6.4 jest dokładnie funkcjonalnie taka sama, jak ta nowa major,
+ ale wersja 6.4 ma jeszcze wszystkie rzeczy,
+ które były do tej pory jako deprecated oznaczone
+ i ma wskazaną ścieżkę aktualizacji.
+ Jeżeli pozbędziemy się wszystkich deprecatów z 6.4,
+ możemy bezkarnie przejść na 7.0.
+ I jak robiliśmy przejście z wersji API 1x na 2.0,
+ to dokładnie to samo nam przeświecało.
+ Czyli zebraliśmy wszystkie breaking changes, które zrobiliśmy,
+ bo mieliśmy sobie spisywane po drodze,
+ co będziemy musieli zrobić złego dla konsumentów.
+ Zebraliśmy to w jedno miejsce, każdą zmianę opisaliśmy,
+ wskazaliśmy, co należy zmienić, jeżeli tego jeszcze ktoś nie zmienił,
+ bo ominął API Change Loga, który produkujemy na przykład.
+ I jeżeli appki sobie potwierdziły front, że wszystko jest zrobione,
+ to bezkarnie mogły się przesiąść na 2.0
+ i sobie z niego skorzystać i dalej się aktualizować normalnie,
+ nie przejmując się tym, że coś przestanie im działać.
+ Jest to więcej roboty, ale działa.
+ Ale działa, ale A, działa, B, działa pewnie i.
+ Ja bym powiedział, że dużo rzeczy, takich, które dają nam dużą pewność,
+ na początku wydaje się, że to jest więcej roboty,
+ ale summa summarum zaczynamy je doceniać dopiero w momencie,
+ tak naprawdę zaczynamy je doceniać, dopiero w momencie, kiedy, nie wiem,
+ rezygnujemy z nich i widzimy, że od razu się coś wywalało
+ i nagle, jak gdybyśmy to mieli dalej, to by było OK, nie?
+ Więc to jest pewna inwestycja, która jednocześnie eliminuje nam,
+ nazwijmy, albo daje nam większą pewność
+ i eliminuje nam pewne problemy na przyszłość, nie?
+ I to, co właśnie powiedziałeś, ten flow takie,
+ to jest dokładnie to, o czym ja mówiłem na samym początku, nie?
+ Że szykuje sobie pewien proces wdrażania zmiany, nie?
+ I to jest potem pewna część kultury, organizacji, którą, no niestety,
+ ale trzeba, znaczy niestety, no stety, trzeba po prostu każdego w to wdrożyć,
+ bo jestem pewien, że w przypadku symfony to nie była taka zmiana,
+ że hej, zaczniemy to robić i od razu wszyscy to zaczęli robić.
+ Bardziej podejrzewam, że to było właśnie takie kulturowe podejście,
+ też nowe osoby, które przychodziły do firmy, do sensio,
+ też zaczynały, też rozumiały tak naprawdę,
+ jak to będzie funkcjonować i tak dalej, i tak dalej, nie?
+ - Czy tam też są maintainerzy, którzy o to dbają zawsze?
+ I tak samo w pracy też będą ludzie, którzy o to będą dbali,
+ czy to będzie lider zespołu, czy jakiś senior,
+ czy nie wiem, czy ktoś na bardziej rozbudowaną organizację,
+ to nie jakiś staw plus, albo inna taka silniejsza technicznie osoba?
+ Tudzież, jak już cały zespół jest nauczony, że to trwa,
+ no to każdy może w review przypilnować tego, że to jednak powinno być wersjonowane,
+ bo coś z tym może pójść nie tak.
+ Więc jak to już kulturowo wejdzie w krew wszystkim, to jest świetne,
+ bo jeżeli przychodzi nowa osoba do zespołu,
+ to ona już to chłoni od samego początku, że tak ma być.
+ I to nie jest tak, że a, pamiętam, jeszcze rok temu nie musieliśmy tego robić,
+ wymyślacie mi tu jakieś dziwne rzeczy.
+ Nie, każdy, kto już przychodzi, wie, że tak jest, wie, że tak działa,
+ ma przedstawione jasno benefity, jeżeli ma jakieś wątpliwości,
+ dlaczego tak powinno być.
+ Gdzieś tam mamy jakieś stare przykłady,
+ najprawdopodobniej właśnie co mogło się dziać,
+ kiedy tego nie robiliśmy.
+ No i tak już musi być, nie zmienimy tego.
+ Tutaj wiesz, jest taka księga, nie?
+ Że tutaj patrz, jakie zakurzone, tak było dawniej,
+ schowana za trzema w łańcuchach, żebyś przypadkiem jej nie dotknął.
+ Ale to temat akurat na inne spotkanie,
+ ale mamy też kulturę, trochę ją dopiero zaczynamy,
+ pisania postmortem po jakichś różnorakich naszych awariach.
+ To jest ekstra.
+ Nie jako na zasadzie, że no zepsuliśmy,
+ jest źle i nic z tym nie zrobimy,
+ ale zepsuło się to, zawiodło to,
+ wniosek jest taki, wdrażamy wnioski w życie.
+ To jest coś, co my u nas też kiedyś prowadziliśmy.
+ Można też mieć inną kulturę, kulturę czynnego żalu.
+ My, niżej podpisani, wyrażamy żal,
+ że wprowadziliśmy taką i taką zmianę,
+ już nigdy tego nie zrobimy.
+ Ale te postmortemy tak, my polecamy również.
+ Bardzo, bardzo fajne rzeczy.
+ No to jest coś, co mocno zmienia właśnie,
+ bo to powiedziałbym, to jest właśnie odpowiedź na to,
+ ok, coś poszło nie tak i wtedy wyciągnijmy wnioski z tego, nie?
+ Nauczymy się, że ok, poszło nie tak,
+ że wprowadziliśmy zmianę parametru,
+ która wywaliła produkcję, to co teraz następnym razem zrobimy
+ i właśnie wtedy u nas wyszedł cały ten pomysł,
+ że ok, to zrobimy sobie pewną procedurę,
+ że teraz jak wprowadzamy zmianę nazwy parametru czy coś,
+ to w pierwszej kolejności musi być dodany kolejny parametr,
+ ten w nowej wersji, stary parametr dalej ma być wspierany.
+ Rozpoczynamy cały proces aktualizacji.
+ Jak front-end i wszystkie końcówki są już przepięte,
+ to wtedy usuwamy, dajemy tutaj jasny sygnał,
+ że to się wydarzy wtedy i wtedy
+ i od tego momentu wszyscy już powinni być w ewakuacji.
+ Okres po 3 miesiącach jest świetnym uczuciem z punktu widzenia managerskiego,
+ jak w końcu wszystkie zespoły już się zaktualizowały
+ i wreszcie można otwajkować u siebie to zadanie,
+ że zostało zrobione.
+ Tak, dokładnie, to jest, wiesz, zespoły to mają spoko,
+ no my już my kod zrobili, kod jest, nie?
+ A już wdrożyliśmy 2 tygodnie temu, a co ci chodzi w ogóle?
+ Tak, dokładnie.
+ Pobierzcie sobie na mnie.
+ A ty tak siedzisz i "kiedy to zmienicie, usłuchaj, zmiencie".
+ Już apka jest w review, tylko iOS tam wstrzymał znowu oczywiście przez coś.
+ Jak zwykle apka mobilna.
+ Tak, jak zawsze iOS.
+ Ale jak oni czasem cofną w review albo przed publikacją,
+ no to nie jest nic przyjemnego.
+ Andrzej, na webie to jedyny problem to cash.
+ Tak.
+ Tylko to nas może powstrzymać.
+ No, jest tam jeszcze parę takich innych rzeczy,
+ ale ten cash to jest najgorszy.
+ Explorer.
+ Jak tam, wspieracie je?
+ Nie, już tylko Edge'a.
+ Wzięliśmy do rączki dane, okazało się, że IE już jest praktycznie martwe.
+ Zrobiliśmy testy, okazuje się, że IE 11 otwiera Edge'a
+ w momencie próby wejść na jakąkolwiek stronę.
+ Upewniliśmy się, że nikt w firmie nie używa IE 11, w szczególności prezes.
+ I jako, że wyszło, że nie, to zakazaliśmy.
+ Tutaj dla wszystkich bardzo ważna informacja.
+ Specjalnie teraz patrzę w kamerę.
+ Pamiętajcie, najważniejsza rzecz.
+ Jeżeli tworzycie aplikację, to musicie się dowiedzieć,
+ z jakiego urządzenia korzysta prezes
+ i pod to urządzenie sprawić, żeby na 100% działało.
+ Dokładnie.
+ I jeszcze ważna rzecz jest taka, że jeżeli robicie aplikację,
+ z którego może korzystać prezes ta żona,
+ to uwierzcie mi, też musicie dowiedzieć.
+ Bo może być jeszcze gorzej, jak prezes przyjdzie i powie,
+ że żona mu powiedziała, że nie działa.
+ Najważniejszą.
+ Mieliśmy świetną sytuację, już nie w tej robocie, dwie roboty temu.
+ Okazało się, że prezes jeszcze w etapie,
+ w erze tych takich pasków do wyszukiwarek dodatkowych,
+ miał jakiś dziwny, niestandardowy,
+ który doklejał JavaScriptem pasek o position fixed,
+ który zasłaniał menu strony.
+ Prezes bardzo nie chciał zrezygnować z tego paska,
+ więc musieliśmy zrobić haka, który wykrywa,
+ czy może ten pasek się pojawił.
+ Jeżeli tak, to przesuwaliśmy stronę bezcielnie o 30 pikseli w dół.
+ Też taki przykład. Też miałem taki przykład.
+ To możemy nazwać trochę takie "know your customer".
+ A, myślę, że wykujesz jakiś prezes driven development.
+ Nie, aż tak kreatywny nie jestem.
+ Natomiast rozumiem ten problem.
+ Tak jak mówię, trzeba znać wszystkich stakeholderów
+ i wszystkie osoby, które ostatnio się wyklikują,
+ apkę z góry, właśnie po to, żeby to działało.
+ Ja wiem, że nie muszę iść daleko.
+ Wiem, że wszystkie projekty wewnętrzne w TSH
+ muszą przejść przez moje klikanie.
+ Więc wiem, że niektóre chyba są dostosowane specjalnie,
+ żeby u mnie na telefonie wyglądało ładnie.
+ I w Adam.
+ To prawdopodobnie jest taka flaga, taki feature toggle.
+ Tak, już mamy taką bibliotekę "AdamJS" po prostu.
+ I to dodajemy i to nam robi całą robotę.
+ Ale śmiejcie się, zrobiliśmy kiedyś nfkę do easter eggów
+ na Prima Aprilis.
+ I niektórym wybranym użytkownikom pokazywaliśmy chyba
+ jakieś te tęczowe misie, jako tło do aplikacji.
+ Skoro wmowa o wersję dowaniu, tak,
+ mamy taką aplikację TSA Challenge, która śledzi tam
+ wszystkie dane ze sprawy, zbiera, wiesz, kto ile przeszedł,
+ kto ile przejechał, nie?
+ I tak naprawdę to jest apka, która powodowała,
+ że, no, że, wiesz, że ludzie tutaj bardziej, tak nie wiem,
+ sportowo aktywnie podchodzą.
+ Ale co jest ciekawe, to, że na Prima Aprilis
+ musi dać trochę inne dane, trochę inne statystyki.
+ I chociaż raz w roku wiem, że będę prowadził.
+ Na tym to polega.
+ Raz w roku wiem, że będę pierwszy.
+ Nieważne, co się dzieje, będę pierwszy.
+ Dobra, chłopaki, wersjonowanie wersjonowaniem.
+ No, ale jest jeszcze jedno pytanie, które musimy ci zadać, nie?
+ Bo co, jak piszecie ten kod, to na pewno musicie go
+ w jakiś bardzo konkretny sposób formatować.
+ I pewnie są jego różne wersje.
+ Taby czy spacje?
+ I w końcu pada nasza magiczna odpowiedź, to zależy.
+ Możecie on sobie panowi odpowiedzieć w swoim bingo.
+ Bingo, bingo, dokładnie.
+ Dobrze, ale żeby nie zostawiać to zależy z kropką,
+ bo tak się nie robi w kulturalnym świecie.
+ Dla mnie osobiście zależy to od języka.
+ Na przykład, jak bym miał wrócić do C, C++,
+ jak jeszcze sto lat temu pisałem,
+ to tam taby mi się wydają taką bardzo naturalną rzeczą.
+ Natomiast były też wojny.
+ Przecież w PHP-owym świecie ładnych parę lat temu,
+ jak PSR-y wchodziły, w końcu stanęło na spacjach.
+ Dla mnie spacje też są w miarę naturalne.
+ De facto dopóki jest gdzieś tam sobie spójność,
+ nikt nie używa tej dwóch, tutaj czterech, to jest okej.
+ I oczywiście dopóki spacje nie wpływają na język.
+ Albo nie wiem, czy to Python, czy to YAML.
+ Ale to inna bajka na wojnę.
+ Jedna ciekawa rzecz, która zwróciła moją uwagę,
+ jest to, że taby mogą być lepsze
+ do oprogramowania dla ludzi niedowidzących lub niewidzących.
+ Oprogramowanie dla nich edytory.
+ Jeżeli widzą cztery spacje, no to dla nich to są cztery spacje.
+ Gdzieś tam to na pewno jest konfigurowalne.
+ Niestety nie wnikają bardzo w temat.
+ Bardziej to było jako ciekawostka, zajawka,
+ która zwróciła moją uwagę.
+ Ale myślę, że w takich wypadkach taby jednak byłyby lepsze.
+ A niech edytor decyduje, jak to komu wyświetlić.
+ To może mieć sens, bo wiesz,
+ podejrzewam, że w pewnych sytuacjach
+ te spacje mogą być konwertowane na jakieś specjalne znaki.
+ Nie wiem, czy to mówione, czy coś.
+ Tabulator.
+ No, albo tak.
+ Ale mimo wszystko to może być problem.
+ To jest w ogóle ciekawe.
+ Niby takie proste pytanie, Andrzej.
+ Za każdym razem dowiadujemy się czegoś nowego.
+ Na samym końcu naprawdę zrobimy z tego książkę.
+ - Tak jest. - Ładną, taką twarda oprawa, nie nazwijmy ją taby czy spacje.
+ - To zależy. - To zależy.
+ - No i każdy mógłby wybrać dla siebie odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowied
+ No i każdy mógłby wybrać dla siebie odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowiednią odpowied
+ dbieraniu danych. Tak, na pewno je dobrze zwerscjonujemy.
+ Na pewno je dobrze zwerscjonujemy.
+ Maciek, wielkie dzięki za ten odcinek.
+ Fajnie, że do nas dołączyłeś.
+ Mam nadzieję, że było to dla ciebie ciekawe doświadczenie.
+ Świetne, chociaż żałuję, że tak krótko, bo mi trochę tematu zostało do poruszenia,
+ ale to liczmy, że kiedyś się jeszcze spotkamy.
+ Maciek, na pewno będziemy mieli kolejny odcinek z tobą, bo rozmowa była po prostu super.
+ My w ogóle jesteśmy jak restauracja z grezkami, Michelin, tak?
+ Nie możesz się najeść.
+ Zrobisz trochę taki nie do końca, żebyś chciał wrócić.
+ Tak, a nasi słuchacze teraz będą tylko wypatrywać.
+ Dobra, drugi odcinek z Maćkiem, drugi odcinek z Maćkiem.
+ Będziemy bardzo miło. Dokładnie i to wiesz, to wtedy działa tak, że oni będą wchodzić
+ i będą musieli oglądać wszystkie i słuchać odcinki.
+ Jeszcze powinniśmy robić tak, że nie napisujemy, nie piszemy w odcinkach, kto występuje.
+ Tak, o to by było dobre.
+ Taki niespodzianka. W ogóle wiesz, gość przyciemniony, ten zmieniony głos dopiero w 15 minucie.
+ Możesz trzymać stary minutę, bo ludzie będą przewidzieć.
+ Andrzej, myślę, że to może nie wyglądać dobrze, jak gość będzie przyciemniony.
+ Jeszcze kominiarkę będzie miał założoną i zmodulowany głos.
+ Nie gadać o versionowaniu, będzie cieple.
+ Ale wtedy można doskarnie mówić o fuck upach na produkcji, bez rozpoznania.
+ Jako taka pełna anonimowość.
+ Wybacz mi taki, wiesz.
+ Taby versus spacje, edycja zanonimizowana.
+ Chłopaki, myślę, że na tym możemy zakończyć.
+ Standardowo naszym słuchaczom, co przypominamy, że jeżeli ten odcinek wam się
+ podobał, to możecie śmiało do nas pisać, czy to na LinkedInie, czy to na Discordzie.
+ Na maila tsh.io/programowanko na maila podcast@tsh.io.
+ Też pamiętajcie, żeby śmiało zostawiać komentarze, czy to na YouTube, czy
+ gdziekolwiek indziej czytamy je, potem staramy się tutaj odpowiadać na nie.
+ Jeżeli takie treści wam się podobają, to
+ zostawiajcie lajki, zostawiajcie suby, klikajcie na dzwoneczek na tym na YouTube.
+ To jest bardzo istotne.
+ Ponoć to bardzo podkręca rozpoznawalność pod tym naszego podcastu.
+ Ponoć tak jest.
+ Ja nie wiem, nie znam się, od tego mamy ludzi.
+ Ładnie w słupkach wygląda zawsze.
+ Słupki są najważniejsze, to znowu są dane, potem można zrobić ładny wykresik.
+ Zróbcie to dla nas i kliknijcie wszystko, co się tam da.
+ Myślę, że to byłby dobry pomysł.
+ Dislike już zniknął.
+ No właśnie powiem ci, że tam na wideo już nie ma, ale mamy też shorty i wydaje mi się,
+ że na shortach dalej jest w górę i w dół.
+ Tam nie klikajcie, tam nie klikajcie, tylko w górę, nigdy w dół.
+ Myślę, że tym akcentem możemy zakończyć.
+ I co, w takim razie dzięki wielkie i do usłyszenia.
+ Cześć.
+ Dzięki, cześć.

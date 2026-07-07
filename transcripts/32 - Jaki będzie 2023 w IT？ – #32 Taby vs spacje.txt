@@ -1,0 +1,427 @@
+ Witam Cię w podcaście "Tabby vs. Spacie".
+ Miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wseczański, szef dział frontend The Software House.
+ Andrzej, rozpoczął się nowy rok, a nowy rok to...
+ Trzech nie zapomniałem tego wyrazu, ale postanowienia noworoczne.
+ Tak, to jest dokładnie ten moment kiedy wszyscy mówimy, że od tego roku będę nowym i ja.
+ Tak, karnet na siłownie.
+ Nie, nie, nie, ja w tym roku powiedziałem, że wracam do biegania i wróciłem.
+ OK, to pamiętaj, że potem jest tam chyba miesiąc po tym, po rozpoczęciu nowego roku
+ jest ten moment kiedy wszyscy zwracają karnet do siłowni i buty też...
+ Wydaje mi się, że nie będziesz mógł oddać butów po miesiącu.
+ Czekaj, czekaj, czekaj, ja byłem do tego przygotowany, wziąłem swoje stare buty do biegania,
+ stare ciuchy do biegania, więc...
+ Recycling, zero waste, to się tak nazywa.
+ Chociaż kupiłem sobie nową kurtkę przeciwwiatrową, ale tylko za 59 złotych, więc...
+ Rozumiem, rozumiem, natomiast postanowienia postanowieniami jest druga rzecz,
+ którą się robi zawsze na początku roku, to są przewidywania jaki ten rok będzie.
+ O tak.
+ I to co dzisiaj możemy zrobić, to zrobić, otworzyć naszą kryształową kulę
+ i powróżyć co wydarzy się w 2023 roku w IT.
+ Bum, teraz powinny jakieś takie, wiesz, fanfary...
+ Tak, dokładnie. Nie mamy takich atrakcji tutaj.
+ Możemy coś zaśpiewać.
+ O, lepiej nie. Lepiej nie.
+ Zostawmy to tam w sferze marzeń naszych słuchaczy.
+ Poza tym myślę, że to by było trochę słabe, żeby ich torturować.
+ Czekaj, bo to ileś subów i możemy zaśpiewać.
+ Tylko trzeba wymyślić tę liczbę, żeby była bardzo nierealna.
+ Milion subów i zaśpiewamy.
+ Bęk, mamy to. I 500 tysięcy łapek w górę.
+ Dokładnie. Nie wiem, jak to zmierzymy, ale...
+ Znaczy sprawdzimy, ile było łapek w górę.
+ Tomek się tym zajmie. To jest zadanie Tomeka.
+ Dobra, ale w IT myślę, żeby otworzyć te przebitywania,
+ co w naszym zdaniem się wydarzy, to chyba musimy wrócić do zeszłego roku
+ i powiedzieć o tej chyba największej rzeczy, która się wydarzyła.
+ Mianowicie, chat GPT.
+ O, tak.
+ Bo wydaje mi się, że ten temat tak zwanego generative AI
+ to będzie prawdziwy hit w tym roku.
+ Tak. Parę razy już rozmawialiśmy o jakiejś automatyzacji, o wspomaganiu,
+ pisania kodu przez copilot i tak dalej.
+ No i teraz dochodzimy do momentu, gdzie mamy już tak naprawdę
+ sztuczną inteligencję, która jest w stanie za nas pisać nawet kod.
+ No i też uważam, że przyszły rok będzie stał pod znakiem po prostu sztucznej inteligencji.
+ Ale nie tylko chat GPT, ale również inne zastosowania.
+ Fajnie było widać na zeszłorocznym re-invencie AWS-owym,
+ gdzie bardzo dużo rzeczy nagle było powiązane właśnie z generowaniem
+ pewnych gotowców na podstawie tego, co będziesz potrzebował, nie?
+ Że właśnie jakieś boilerplateów, jakieś starterów, które już na przykład
+ mają setupowane całą infrastrukturę, a tylko masz miejsce, tu wpisz swój kod.
+ Tak.
+ Więc widzę w tym, że to naprawdę może być duża rzecz.
+ Szczególnie, że wcześniej, na samym początku roku,
+ AWS pokazał, jak na podstawie figmy z pomocą Amplify'a
+ generować tak naprawdę appki front-endowe, nie?
+ Tak.
+ No, będzie się działo na pewno. Nie wiem, czy widziałeś w ogóle przed chat GPT,
+ teraz jest tam wersja 1.0, 2.0, nie pamiętam, która jest,
+ ale ta kolejna wersja, wydaje mi się, że to będzie wersja trzecia,
+ ta obecna korzysta ze 100 milionów gdzieś tamtych,
+ a kolejna ma korzystać z 10 czy 100 miliardów.
+ Tak, teraz to ma model chyba oparty o trójkę, ma być model oparty o czwórkę,
+ który będzie o wiele bardziej złożony, będzie miał więcej parametrów,
+ co znaczy, że będzie lepiej podpowiadać.
+ Dokładnie.
+ A teraz ciekawi mnie, jak branża do tego podejdzie, nie?
+ Znaczy, nie wiem, czy słyszałeś, ale już niektóre firmy zastrzegają sobie w umowach
+ pracy, że nie możesz korzystać z takich rozwiązań.
+ Właśnie o to mi chodzi, nie, jak to będzie wyglądać, bo
+ z całym szacunkiem do tej obecnej wersji chatu GPT
+ fajne rzeczy potrafi proponować, ale bardzo często to brakuje,
+ to nie są, to są po prostu wyciągnięte rzeczy gdzieś tam z internetów,
+ które okazuje się, że mogą w ogóle nie mieć wartości, nie?
+ Jeżeli tego sam nie zweryfikujesz, czy to naprawdę rozwiązuje ten problem,
+ to takie ślepe wierzenie powoduje, że właśnie jest niskie zaufanie do tego.
+ Z tego samego powodu Stack Overflow przecież zakazał publikowania odpowiedzi
+ opartych o chat GPT, bo te odpowiedzi nie były pewne, że naprawdę są poprawny.
+ No i druga rzecz, potem nie wiem, jak tam przychodzi do, wiesz, własności kodu i tak dalej,
+ tu może być bardzo dużo niespodzianek.
+ Ale to jest to samo, o co odbił się Copilot. Copilot również miał ten problem,
+ że przez to, że duża część kodu, który proponuje, opiera się o repozytoria githubowe,
+ to pytanie, czy możesz w ogóle wykorzystywać ten kod, skoro to nie jest twój kod, nie?
+ Nie masz praw autorskich jako takich. Tak naprawdę nawet nie podpisujesz gdzieś,
+ że ten kod... Dokładnie, weźmiesz jakiegoś open source nawet z githuba,
+ z repozytorium i weźmiesz tam kawałek tego kodu i licencja na to zezwala,
+ ale przeważnie jest tak, że musisz gdzieś zamieścić tą informację, że korzystasz z tego, nie?
+ Używając Copilota nawet nie wiesz, z czego korzystasz.
+ A to teraz wyobraź sobie, że Copilot, zamiast po prostu wrzucać kod,
+ to dodaje jeszcze komentarz "autor bla bla bla" i że to nie jesteś ty.
+ Tak, najlepsze by było jakby było "autor chat GPT".
+ No to już by była wyższa akcja.
+ A co jeżeli Copilot w ogóle nie brał tego z githuba, tylko oni mieli już wcześniejsią wersję
+ chatu GPT i korzystali z chatu GPT, żeby generować ten kod?
+ To już wchodzimy w incepcję, nie? Natomiast dużo tych...
+ Widać, że te generowanie generalnie wychodzi powoli poza taką typową sferę IT,
+ że to po prostu tutaj ogromna popularyzacja właśnie za sprawą chatu GPT,
+ tak naprawdę to się wydarzyło, nie? Bo to nie jest tak, że tych rzeczy nie było.
+ Ja kojarzę właśnie takie AI Jasper, które służyło do generowania contentu.
+ Swoją drogą fajnym AI jest Grammarly przecież.
+ O.
+ Które wiele z nas korzysta właśnie, tylko nie patrzymy na to jak na AI, nie?
+ Tylko patrzymy...
+ No coś tam ci podpowiada, żebyś byli składnie poprawić gramatykę, nie?
+ Ale nie oceniamy tego, że kurczę, w sumie to bardzo dobrze podpowiada, nie?
+ Że o wiele lepiej niż w Google'u, doksach też jest to podpowiadanie,
+ ale to co robi Grammarly w porównaniu do Google'a to jest przepaść, nie?
+ Tak, i oni faktycznie korzystają z AI.
+ No właśnie, nie? I okazuje się, że tych takich rzeczy było więcej, tylko tego nie widzieliśmy.
+ Niedawno zobaczyłem artykuł, który miał na samej górze podpisane,
+ że ten artykuł został wygenerowany przez AI, że to jest taki pilot testowy,
+ żeby zobaczyć, czy AI może coś takiego wygenerować.
+ Widziałem też u nas na czacie, że ten artykuł był wrzucony,
+ to było coś tam o kryptowalutach czy coś w tym stylu.
+ Chyba właśnie wygenerowane przez chat GPT.
+ Specjalnie nie były poprawiane błędy, tam były jakieś błędy merytoryczne,
+ ale summa summarum, jak się to czytało, to wcale nie było złe.
+ No dokładnie, także wiesz, to jest jedna rzecz, a druga rzecz jest taka,
+ że pokazanie tego chat GPT w szerszej publiczności, że tak powiem,
+ otwiera oczy tak naprawdę też biznesowi, nie?
+ Że ok, kod, kodem, generowanie artykułów, generowanie artykułów,
+ ale ile rzeczy innych możemy starać się zautomatyzować,
+ używając sztucznej inteligencji, nie?
+ Tu widzę szanse i zagrożenia, nie? Bo przez to, że biznes widzi,
+ bo to tak naprawdę otwiera dwie ścieżki.
+ Pierwsza, że w przyszłym roku, czyli w tym roku tak naprawdę,
+ dane będą jeszcze bardziej wartościowe,
+ bo właśnie wszystkie te narzędzia generujące robią to na podstawie,
+ każda AI robi to na podstawie zebranych informacji,
+ czyli jeżeli masz informacje o swojej działalności, swojej firmy,
+ to jesteś w stanie je zebrać do kupy i wykorzystać jakiś model,
+ który będzie cię wspomagać, taki asystent prowadzenia biznesu,
+ ale stworzony pod ciebie, to okazuje się, że to może być bardzo wartościowe.
+ Cały temat jest związany z analityką, z danymi i tak dalej.
+ Natomiast z drugiej strony to będzie ryzyko, ryzyko dla, nazwijmy to branży,
+ bo skoro można pewne rzeczy wygenerować,
+ to po co mieć tonę całe stado deweloperów,
+ skoro można ich zastąpić systemem.
+ - Dokładnie. I tutaj bym podszedł już teraz do kolejnego tematu,
+ który mi się wydaje na przyszły rok dość istotny.
+ Może nie jest to sama technologia,
+ ale to, że to też będzie rok rozliczania programistów z ich pracy
+ trochę bardziej niż do tej pory. Wiele rzeczy się na to złoży.
+ Czy ta słynna recesja w Stanach kryzys, który nadciąga,
+ albo już jesteśmy w jego trakcie, nikt nigdy nie wie, jak to jest z tym kryzysem,
+ ale widać już teraz redukcję zatrudnień i tak naprawdę
+ będą patrzeć ludziom na ręce bardziej niż do tej pory.
+ - Początek roku pierwsza połowa zaczął się tym,
+ że Amazon zredukował zatrudnienie o ileś tam tysięcy,
+ Meta ma zredukować zatrudnienie do lutego bodajże
+ i chyba jeszcze był Salesforce w międzyczasie.
+ Więc ładnie się to zaczyna.
+ - Ciekawy rok. A ci, co zostaną będą musieli być w raczności.
+ - Znaczy wydaje mi się, że będzie takie podejście,
+ że będziemy robić więcej mniejszą ilością.
+ Ale to nie znaczy, że będziemy robić więcej w sensie,
+ że ktoś kto pracował 8 godzin będzie musiał robić 16.
+ To znaczy, że będziemy chcieli efektywniej wykorzystywać narzędzia,
+ żeby to naprawdę przynosiło konkretną wartość.
+ I to jest właśnie to nastawienie, że do tej pory IT działało
+ jako po prostu potrzebne byli ludzie, byli nam ludzie po to, żeby robić.
+ Teraz będzie, wydaje mi się, że wrócimy do momentu,
+ gdzie szukamy talentów, które będą wnosić konkretną wartość do naszego biznesu.
+ I jeżeli nie wnosisz tej wartości, jeżeli nie rozumiesz jak działa ten biznes,
+ ten konkretny biznes nie wychodzi z pewnymi propozycjami rozwiązań,
+ pewnymi zrozumieniem, OK, co nam teraz jest potrzebne,
+ to prawdopodobnie możesz mieć ciężko.
+ I to będzie taka, ja to tak rozumiem, tą weryfikację tego, co się będzie działało.
+ - Tak, zgadzam się. - I jeżeli robisz coś bardzo powtarzalnego,
+ no to chat GPT, a jeżeli jednak robisz coś, co przynosi taką wartość
+ w postaci, nie wiem, optymalizacji wydajności...
+ - Znaczy przynosisz zysk firmie. - Przynosisz zysk firmie, to będziesz bezpieczny.
+ - Dokładnie. Także musimy się brać do roboty w tym roku?
+ - Na pewno, na pewno trzeba się brać do roboty.
+ I tutaj właśnie wchodzi taki szereg, powiedziałbym, specjalizacji,
+ nad którymi można się zastanowić. - Dokładnie.
+ - Bo wspomnieliśmy wydajność, nie?
+ Wydajność, już w zeszłym roku było dużo mówione, że appki muszą być wydajne,
+ że appki muszą być fajne. - Wiesz co, tu bym nawet poszedł,
+ tak patrząc ze strony frontu, to jest takie...
+ Nakręcanie tego już gdzieś od około dwóch lat, że bardzo idziemy w performę,
+ jest wydajne z wszystkich aplikacji i tak dalej, SEO-friendly, bla, bla, bla, bla, bla.
+ Pojawia nam się Next, pojawia nam się Nuxt.
+ I wydaje mi się, że ten rok będzie rokiem rozliczenia nas z tego performance'u,
+ żebyśmy tak naprawdę faktycznie pokazali tą wartość, a nie tylko, wiesz,
+ żeby wszędzie było o tym mówione, tylko żeby to było codziennością i żeby to działało
+ i żeby to się przekładało na biznes i wyniki finansowe firm.
+ - Ja mam takie wrażenie, że coraz mocniej, już w zeszłym roku było to widać,
+ że było takie ciśnienie, że coraz częściej aplikacje zaczynamy budować
+ w ogóle nie jakimś tam Create React App, albo zresztą nawet...
+ Najciekawą rzeczą, którą wiele osób mogło pominąć w zeszłym roku,
+ pod koniec zeszłego roku, to jest informacja, która pojawiła się
+ na oficjalnej dokumentacji Reacta, że produkcyjnie zaleca się wykorzystanie Nexta.
+ Nie Create React App, tylko Nexta. Czyli od razu wchodzimy w SSR.
+ Czyli można powiedzieć, wróciliśmy właśnie do korzeni.
+ - Tak, dokładnie. Tak, ale ja to będę, wiesz, mówiąc młodzieżowo,
+ propsował jak najbardziej, bo jest to bardzo dobre rozwiązanie.
+ Ono już jest na tyle dojrzałe, że faktycznie, tak jak mówią też twórcy Reacta,
+ spokojnie możemy z tego korzystać na produkcji i generuje nam to jeszcze jedną rzecz,
+ że ludzie bardziej myślą w większym przekroju. Nie tylko ten frontend,
+ ale już zaczynają zahaczać o backend, już zaczynają zahaczać o tematy devopsowej i tak dalej.
+ - Właśnie o tym chciałem powiedzieć, bo największym progiem wejścia do Nexta,
+ tak mi się wydaje dla frontendowców, to jednak jest kwestia OK.
+ Create React App to jest w sumie statyczna stronka, wrzuca sobie to na jakiś backend,
+ albo gdziekolwiek i działa, nie? Puszczę to przez jakiegoś tam CloudFronta czy CloudFlare'a
+ i będzie super, nie? Natomiast wchodzimy w Nexta, który jest tak naprawdę app'kom,
+ fizyczną app'kom. Jasne, możemy wykorzystywać Versala, który to zrobi za nas,
+ no ale jednak to też nie jest tak, że Versal będzie zawsze możliwy do wykorzystania.
+ I nagle się okazuje, że jednak te pewne aspekty takiej, nazwijmy to kontyneryzacji,
+ chmurowe tematy, devopsowe generalnie, infrastrukturalne, zaczną wchodzić mocno we frontend.
+ - Tak. - I wydaje mi się, że to będzie kierunek,
+ który będzie powodować, że mocno umrośnie grupa takich, nazwijmy to,
+ trochę fullstacków, coś w tym stylu. - Dokładnie, dokładnie. Zgadzam się z tym w 100%.
+ I zobacz, jak to się wszystko nakręca, ten przyszły rok, czyli idziemy od performance'u ludzi,
+ przez performance aplikacji i dochodzimy do tak naprawdę devopsów i do cloud'a
+ i do całej architektury. - Ja w ogóle jeszcze zanim wejdziemy do tego,
+ to jest jeszcze jeden, będzie performance development'u.
+ - No, to powiedział development'a. - To są właśnie, to są właśnie, ok, ok.
+ - Tak, tak, tak. No, właśnie o tym nie chodziło, że będzie performance development'u
+ i będzie performance aplikacji, nie? - Ale tak, no teraz dochodzimy do cloud'a.
+ I to jest, to też jest ciekawy myk, nie? Bo niedawno miałem okazję rozmawiać
+ z inżynierami, m.in. właśnie mety. I powiedzieli mi ciekawą rzecz,
+ że dużo firm ostatnimi czasy właśnie mimo wszystko odchodzi od cloud'a
+ i idzie w swoje własne on-premise, w szczególności jeżeli chodzi o dane, nie?
+ Jest taki ruch budowania własnych data centers, na przykład w krajach azjatyckich,
+ bo tam po prostu są jakieś specjalne możliwości kosztowe i tak dalej, i tak dalej, nie?
+ - Nie wiadomo o co chodzi, to chodzi o pieniądze. - Tak, chodzi o pieniądze.
+ Ale że właśnie coraz częściej po prostu to idzie w tym kierunku.
+ Z drugiej strony analizowałem sobie analizy, analizowałem analizy.
+ - Uuu, szaleństwo. - Ale analizowałem tak naprawdę pewne
+ takie artykuł i przewidywania od McKinsey'a i od Gartner'a.
+ I tam migracja do cloud'a albo takie digital transformation
+ dalej jest na tej wznoszącej się linii, więc to nawet nie jesteśmy na samej górze.
+ I przyznam, że to widać, że jeszcze nie jesteśmy na etapie, gdzie ta digitalizacja,
+ uchmurzenie takiego developmentu jest na tyle popularne.
+ To widać po wielu firmach, że jeszcze nie ma takiej pełnej świadomości.
+ Natomiast uważam, że w tym roku, patrząc właśnie na to, co robi,
+ na wszystkie działania związane z Azure'em, z GCP, z AWS'em
+ i tym, jak bardzo starają się jeszcze bardziej uprościć chmurę,
+ żeby była taka wręcz klikalna wręcz. - Przyjazna dla developerów.
+ - To będzie bardzo znaczący rok. Szczególności, że można tą chmurę
+ robić coraz taniej. I są różne programy, które Cię mogą wspierać,
+ które mogą te koszty jeszcze bardziej zredukować, a też widać na przykład
+ po naszym przykładzie ja to widzę, że jeżeli już wejdzie to w taką krew zespołowi,
+ to praktycznie sami są w stanie postawić całą aplikację produkcyjnie bardzo szybko.
+ Naprawdę szybko. - Tak, i to jest bardzo fajna rzecz.
+ No oczywiście zazębia nam się to wszystko, czyli idziemy w tym kierunku,
+ że tak naprawdę ten cloud to będzie taki za chwilę must have,
+ bo ani nie zrobisz bez tego back-endu, ani nie zrobisz bez tego frontu
+ i każdy będzie to znał. - Pewnie tak będzie.
+ - Teraz pytanie, czy w księżbęcie to nie wybuchnie i nie wrócimy?
+ - Może tak być. - Historia zatacza koło.
+ Ja ciągle czekam na powrót do FTP. - No to by było ciekawe ci powiem.
+ I każdy będzie miał serwer pod biurkiem. - Dokładnie.
+ Jak będziesz wchodzić do nowej firmy, to będzie tak, tu jest twój laptop,
+ a tutaj masz swoją maszynkę. To stawiasz w domu pod biurkiem.
+ - To jest ciekawe. - A to gdzie w tym wszystkim jest NFT blockchain?
+ - O właśnie, a to jest kolejny ciekawy temat, który na bank się będzie rozwijał w tym roku.
+ Wiesz, odejdziemy od tych obrazków i tak dalej, ale zaczniemy to wykorzystywać
+ tak naprawdę na co dzień w biznesie jeszcze bardziej niż do tej pory.
+ Niedawno jak byłem w Seulu, to właśnie tam jest prawdziwy boom na wszystko,
+ co jest związane z NFT. Natomiast oni wykorzystują NFT w trochę inny sposób niż my.
+ Tam na przykład inwestują w takie firmy jak LG, ale bardziej w kontekście,
+ nie tak jak u nas, żeby sobie kupić obrazek małpki czy coś w tym stylu,
+ wygenerowane przez AI, unikalne w skali świata.
+ Tylko żeby z pomocą NFT móc właśnie przeprowadzać transakcje,
+ albo kupować prawdziwe obrazy, albo prawa do tych obrazów.
+ O co chodzi? Bardzo popularne w Azji jest takie, że w Azji jest bardzo dużo schodów.
+ Na przykład te wszystkie takie, nie wiem, dwieście schodów do góry,
+ które trzeba pokonać, żeby wejść tam do, wyjść ze stacji metra to jest mega popularne.
+ I często, czy to w muzeach, czy właśnie nawet na stacjach metra są różne wizualizacje,
+ że na przykład na tych schodach będzie, jest rzucany konkretny obraz,
+ nie wiem, jakiś tam słoneczniki Van Gogh, nie?
+ I wszystko spoko, tylko trzeba do tego mieć prawa, nie?
+ I normalna wersja jest taka, że dzwonisz do muzeum, które ma prawa do tego obrazu,
+ gadujesz się z nimi, lecisz tam, podpisujesz coś, bo zazwyczaj do Qsina nie mają, nie?
+ Więc musisz to załatwić pisem, nie? Notariusze i tak sprawy, i te sprawy.
+ A to, co oni robią, to, że właśnie będziesz mógł po prostu podpisać to w wersji takiej,
+ dać na przykład licencję do wykorzystania tego obrazu przez, nie wiem, dwa tygodnie,
+ w takim i takim celu, tu i tu, nie?
+ - O, to jest fajne. - I to jest jedna z rzeczy, którą robią.
+ Druga, że wykorzystują właśnie NFT i to jest w ogóle ciekawe, w pewnym stopniu metawers,
+ ale nie ten, nie chodzi o metawers Facebookowy, nie? Czyli mety, tylko taki ogólnie po prostu
+ bardziej VR i AR. AR, tak, AR. VR i AR wykorzystują do promocji sztuki.
+ Na przykład robią wirtualne muzea, które ludzie po prostu mogą sobie...
+ Wchodzisz do muzeum, normalnego muzeum i prócz tego, że masz ogromne wystawy,
+ to jeszcze masz specjalną, tak jakby wirtualną wersję tego też,
+ która w pewnym stopniu rozszerza ci to, co możesz zobaczyć.
+ I to właśnie opiera się w dużej mierze właśnie na NFT, na tym, że te rzeczy mogą się tam znaleźć.
+ I możesz na przykład, nie wiem, wchodzisz do galerii sztuki, która ma, jest bardzo mała,
+ ale pozwala ci na przykład usiąść w jakimś fotelu, dostajesz ten magiczny ekranik, nie?
+ Ten, ten helmik, nie? I idziesz sobie po tej galerii i patrzysz, o, jest fajny obraz.
+ O, ja bym chciał go kupić. Kupujesz go. I teraz tu wchodzi LG.
+ LG udostępnia coś takiego, tworzy takie coś jak elektroniczne ramki zdjęciowe.
+ Te ramki są podpięte do Internetu.
+ - Czekaj, czekaj, to już było, nie? - Było, było, było.
+ Ale teraz patrz, te ramki są podpięte do Internetu.
+ LG łączy się z twoim systemem, że właśnie kupiłeś sobie ten obraz
+ i momentalnie ci wyświetla, że od tego momentu ten obraz jest u ciebie.
+ Ty oczywiście masz też, możesz nim rozporządzać, możesz nim go sprzedawać
+ i masz całą ekonomię, cały marketplace, nie?
+ Ale to jest kierunek, w którym obecnie wykorzystują właśnie takie kraje
+ jak Korea, Japonia, NFT, nie do sprzedawania małpki czy czegoś w tym stylu.
+ To ci powiem jeszcze, ja ostatnio patrzyłem w Polsce, też sobie złożyłem okiem.
+ No to bardzo mi się spodobało właśnie wykorzystanie blockchainu i też NFT
+ do zakupu udziału w firmie.
+ Jest ten Kopernicus, który robi tam stacje ładowania teraz,
+ chcą tam wiesz, setki tysięcy tych stacji zrobić, nie pamiętam ile.
+ Więc te setki tysięcy może być przesadzone, ale na pewno było tysięcy,
+ 10 tysięcy, 100 tysięcy stacji do ładowania samochodów elektrycznych
+ i możesz poprzez NFT kupić sobie udziały w tej firmie i tak dalej
+ i jest to też jakiegoś swojego rodzaju rozwiązanie, nie?
+ Ja jestem fanem NFT, ale takiego właśnie, że to jest w pewnym stopniu forma umowy, nie?
+ Że dla mnie to ma sens na przykład, nie?
+ Ja nie jestem fanem właśnie, że NFT jest jakimś wygenerowanym bytem,
+ który jest sztucznie napędzany, nie? Tylko że to musi być coś,
+ co się łączy w pewnym stopniu w jakimś tam aspekcie namacalnym, nie?
+ Ewentualnie coś, co naprawdę potem możesz, nie wiem, zobaczyć, wykorzystać, nie?
+ - Udziały, okej, spoko, nie? - Możesz to sprzedać później.
+ Tak, dokładnie, nie?
+ Więc pod tym względem uważam, że powoli wchodzimy w moment,
+ kiedy rzeczywiście mogą pojawić się sensowne wykorzystania blockchainu i NFT, nie?
+ Tak.
+ Coś, o czym gadaliśmy wcześniej, że tego nam brakuje.
+ To teraz się zaczyna dziać, nie?
+ To teraz uważam, że powoli to zaczynają się pojawiać takie sensowne rzeczy,
+ które z mojej perspektywy są dla mnie wartościowe. Może nie jest...
+ Ja czekam jeszcze na Diablo 4 i kupowanie przedmiotów w postaci NFT do Diablo 4.
+ Tak, to też przewidywaliśmy, mówiliśmy, że to będzie. Ciągle na to czekamy.
+ Jeżeli tak, to naprawdę powiem, że nasza kryształowa kula działa.
+ Tak, wtedy to już... Wtedy też możemy zaśpiewać piosenkę.
+ (śmiech)
+ Tak, wtedy Andrzej będzie na TikToku.
+ (śmiech)
+ Zrobimy jakiś K-Pop czy coś tam.
+ Tak, dokładnie, K-Pop, K-Deaf.
+ (śmiech)
+ Ale generalnie, przyszły rok dla mnie to naprawdę będzie taki...
+ No rok pod, tak naprawdę pod parasolem chmury i danych, nie?
+ Ja to tak widzę, że to są takie rzeczy,
+ które naprawdę teraz będą bardzo znaczące, żeby efektywnie wykorzystywać.
+ Do tej pory te dane, można powiedzieć, większość film tylko zbierała. Teraz...
+ Ale zobacz też, jest jeszcze jeden aspekt.
+ Ostatnie dwa lata od pandemii i tak dalej, wiesz, był mega boom na przenoszenie wszystkiego do Internetu.
+ Tak.
+ I każdy to przenosił, jak najszybciej, żeby tylko zarabiać kasę.
+ Wydaje mi się, że teraz jest ten rok stabilizacji, uspokojenia tego,
+ dopracowania tych wszystkich rozwiązań, które powstały.
+ Właśnie, analizę danych, praca nad performansem.
+ Więc nie wiem, czy będzie znowu taki boom, że wiesz, "wo, będzie powstawać setki różnych aplikacji",
+ tylko czy nie uspokoimy trochę tego rynku?
+ Będzie pojęcie, dlaczego nie będzie, a przynajmniej tak mi się wydaje.
+ Też niedawno czytałem taką opinię jednego ze znanych VC, venture capital.
+ W tym roku, na zakończenie zeszłego roku, czyli 2022, około 70-80% albo nawet więcej startupów,
+ które miały finansowanie, padło.
+ Tak.
+ I to oznacza, że ci, co zostali, to będą tak naprawdę najbardziej, nie wiem,
+ wszystkie oczy będą na nich, żeby tak naprawdę zobaczyć, czy będą przynosić wartość.
+ I ja nie jestem przekonany, czy w tym roku będzie powstawać właśnie dużo nowych rzeczy,
+ bo moim zdaniem będzie bardzo niskie zaufanie do tego, czy to rzeczywiście to będzie coś wartościowego.
+ Co innego, jeżeli to będą firmy, które już istnieją na rynku,
+ są w stanie udowodnić, że zarabiają i potrzebują dodatkowego kapitału po to, żeby się rozwinąć,
+ a co innego nowe, świeże pomysły, które mają wejść z niczego.
+ Moim zdaniem ten rok będzie bardzo trudny dla startupów, mimo wszystko.
+ Tak. Znaczy, mówię, to będzie ogólny taki rok pod tytułem "Sprawdzam".
+ Tak.
+ To ja to tak czuję. Tu jeszcze jeden aspekt, już bym nie chciał w niego bardzo mocno wchodzić,
+ ale co myślisz na temat security?
+ Security. W zeszłym roku pamiętam Zero Trust, to było prawdziwy hit.
+ Myślę, że to dalej będzie bardzo na topie.
+ Patrząc na to, że przenosimy coraz bardziej wrażliwe dane właśnie do chmury czy gdziekolwiek indziej,
+ w ogóle cyfryzacja tych danych wchodzi coraz mocniej.
+ No to wydaje mi się, że security to jedna rzecz.
+ Natomiast to, co teraz się pojawia, i to też było właśnie na reinventie, security AI,
+ czyli AI, które tak naprawdę ma wspomagać cię w podejmowaniu decyzji dotyczących security,
+ wyłapywać pewne problemy już za wczasu, mówić, analizować pewne ruchy
+ i na tej podstawie podejmować decyzje.
+ Ja niedawno byłem tym ofiarą dobrego security.
+ Pamiętajcie, że jak wyjeżdżacie na dłużej, to żeby zadzwonić do banku,
+ że jesteście w innym kraju, bo inaczej wasze płatności kartą mogą być szybko poblokowane.
+ Przyjaźń, powiem, ja też byłem w innym kraju. Nie byłem tak długo jak ty.
+ Wyminęliśmy się w kierunkach, ale ja korzystałem z innego banku i wszystko działało.
+ No, to widzisz. Najwyraźniej mój jest bardziej bezpieczny, bo ma security AI, a u was jeszcze nie.
+ Dokładnie, też tak mi się wydaje.
+ Dlatego możecie zapytać swoich konsultantów, czy wykorzystują jakieś AI do analizy transakcji.
+ Wszyscy oni będą do tego wiedzieć.
+ Ale czekaj, a ci konsultanci to nie jest AI?
+ Ostatnio się przekonałem, że na początku jak dzwonię na obsługę klienta, to właśnie mi mówi, że jestem botem.
+ O, to chociaż się przyznaję.
+ Tak, przyznaję się, bo potem ludzie są zdenerwowani, jak bot się pyta, dlaczego dzwonisz?
+ Ja mówię dlaczego dzwonisz i nie rozumiem.
+ Chcesz kupić voltaikę?
+ Dokładnie, jak byłem w Korei, to też dzwonili do mnie na numer koreański, czy chce otworzyć konto w banku.
+ Wydaje mi się, że to jest wszędzie.
+ No dobra, to co? Tak podsumowując, Adam.
+ To podsumowując, przyszły rok to będzie, w sensie ten rok, to będzie rok dla nas.
+ AI, wykorzystania właśnie wszystkich takich możliwości generowania, opartych o dane.
+ To znaczy, że również cały temat związany z analityką będzie jak najbardziej istotny.
+ Od strony takiej developerki, no nie ukrywajmy, musimy się przygotować na to, że będziemy naprawdę rozliczani z tego, czy przynosimy wartość firmie.
+ Tak, czy jesteśmy kosztem, czy zyskiem.
+ Czy naprawdę jesteśmy w stanie optymalizować procesy, czy tylko po prostu jesteśmy po to, żeby chlepać, bo jesteśmy po to, żeby chlepać kod, to prawdopodobnie wcześniej czy później chat GPT, albo jakieś inne rozwiązanie nas zastąpi.
+ Dalej widzę ten aspekt migracji w chmurę.
+ Coraz mocniej tak naprawdę te rozwiązania będą wchodzić właśnie przez to, że wydajność developmentu będzie znacznie i już teraz widać, że jest znacznie wyższa w przypadku wykorzystania rozwiązań typowo, czy to chmurowych, czy serverlessowych.
+ I analogicznie to będzie wpływać na wszystkie takie decyzje związane, czy to z security, wszelkiego rodzaju DevOps, AI i tak zwane, czy chociażby o decyzje dotyczące developmentu na przykład front-endowego, tak jak powiedziałeś, nie?
+ Będziemy rozliczani z tego wszystkiego, z całego performance'u, nie performance'u. Natomiast ja będę się mocno przyglądać NFT i blockchain'owi.
+ Ciekaw jestem, czy w tym roku rzeczywiście stanie się to, co przewidujemy, że pojawią się właśnie takie naprawdę konkretne, fajne nisze wykorzystania.
+ No i oczywiście, czy w Diablo będzie sprzedaż przedmiotów NFT. Tak, to byłby krok w przyszłość, bo moim zdaniem ogólnie cały świat, nie tylko IT, ale i technologii i tego wszystkiego ostatnimi czasy troszkę wyhamował.
+ Nawet rynek motoryzacyjny, jakieś rozwiązanie itd. Czuć to, czuć to takie spowolnienie, czuć tą stabilizację na rynku i tak naprawdę weryfikację tego, tych szalonych ostatnich lat, które były naprawdę, naprawdę dynamiczne.
+ I wydaje mi się, że teraz przyszedł czas na powiedzenie sobie sprawdzam, czy to wszystko ma sens i uspokojenie trochę rynku i może uruchomienie na sceny karuzeli za rok.
+ Możliwe, że tak będzie. Tym możemy kończyć. I co, na zakończenie standardowo pamiętajcie, że jeżeli będzie milion subów, to śpiewamy piosenkę. Tak, jaką chcecie.
+ Dlatego zachęcamy do zostawiania subów, do lajkowania, łapki w górę, komentarze również.
+ Standardowo bardzo dziękujemy wszystkim, którzy w zeszłym roku nam przysłali propozycje tematów, czy to na naszym Discordzie, tsch.io/programowanko, czy to na mailu podcast@tsch.io.
+ Też parę osób pisało do nas bezpośrednio na Linkedinie.
+ Dokładnie, też parę osób na Linkedinie też bardzo za to dziękujemy. No i zachęcamy was, żebyście robili dokładnie to samo w tym roku również.
+ Tak jest.
+ My dalej zbieramy tematy, dalej zbieramy tak naprawdę pomysły na to, o czym chcielibyście usłyszeć. No i co, prawie zawsze jesteśmy w stanie się przygotować do tego.
+ Prawie.
+ Prawie.
+ Super, dzięki wielkie, cześć.
+ Dzięki wielkie, cześć.
+ [MUZYKA]

@@ -1,0 +1,957 @@
+ Jeden z punktów to jest, czy przeprowadzać cyklicznie testy swojego disaster recovery.
+ I teraz tak? Nie?
+ Nie wiem. Czasami.
+ Oczywiście.
+ Nawet teraz.
+ Trzeba trochę czasu, ale jak już się przejdzie te, powiedziałbym takie, problemy wieku dziecięcego, to już jest przyjemne.
+ To jest taki delikatny film.
+ Ale założę się, że jakby byłby wspólny interfejs dla wszystkich, to ludzie by to poszli. Nawet jak byłoby to prostsze i miałbyś mniej dostępu.
+ Jak by było droższe?
+ Tańsze na pewno. Lepsze, tańsze i szybsze.
+ [muzyka]
+ Witam wszystkich w kolejnym odcinku Taby vs. Spacie. Adam Polak.
+ Andrzej Wysoczański.
+ Pracujemy w The Software House, gdzie pomagamy naszym klientom budować fajne aplikacje webowe, a po godzinach standardowo dzielimy się całą zdobytą wiedzą.
+ Andrzej, wiesz o czym dzisiaj będzie?
+ Nie mam żadnego pojęcia, bo nie spojrzałem w notatki.
+ To dobrze, bo ja też nie, czyli możemy improwizować.
+ Natomiast wiesz, jest taki fajny temat. Wydaje mi się, że kiedyś w ogóle o nim gadaliśmy.
+ Temat infrastruktury.
+ Tak, rozmawialiśmy już o infrastrukturze.
+ Infrastruktura, super temat, bardzo nieznany, w szczególności dla większości deweloperów.
+ Tak, ocean, wiesz, nieodkrytych możliwości.
+ Oj, bardzo nieodkrytych. W szczególności, jeżeli wejdziemy w aspekty sieciowe.
+ O, to już w ogóle.
+ No, to wtedy to już jest magia, nie? Patrzysz te cyferki, to pamiętasz taką scenę chyba...
+ Sieciowe cyferki? O, że tu mówisz?
+ No te, no, matki pod sieci i tak dalej, wiesz, wszystko jest.
+ To nie jest prosta rzecz. Wchodzisz, patrzysz, widzisz tą tablicę jak w pięknym umyśle, nie?
+ Normalnie tutaj latają jakieś liczby i musisz to wszystko poustawiać.
+ No, jak Neo w Matrixie.
+ O, dokładnie, nie? Tylko niestety, wiesz, nie mamy tutaj USB, żeby sobie, wiesz, wrzucić kartę.
+ Przepraszam, to już wszystko tu... Wiesz, wiem, dlaczego tak szybko się uczysz nowych rzeczy.
+ No, widzisz.
+ No, ale właśnie, wiesz, my mimo wszystko w tej infrze aż takimi specjalistami nie jesteśmy.
+ A infra to jest bardzo fajny, rozległy temat, bo z jednej strony jasne aspekty sieciowe,
+ a z drugiej, wszystko co związane z automatyzacją.
+ Na pewno kojarzycie, wiecie, rozwiązania typu Terraform, rozwiązania typu
+ szeroko pojęte Infrastructure as Code, nie?
+ I jednak fajnie jest o tym pogadać tak troszkę głębiej.
+ No, ja jestem z front-endu, więc dla mnie, wiesz...
+ Ty to w ogóle się nie liczasz.
+ Dla mnie to jest Wersel.
+ Dokładnie.
+ Andrzej, zatrzymałeś się na tym...
+ To i tak jest lepiej niż kiedyś, bo byłem pewien, że powiesz, że dla mnie to jest FTAP.
+ FTAP to był kiedyś i ja to bardzo lubiałem.
+ Kopiuj pliki, przenieś, działa, dziękuję, nie ruszaj.
+ Tak, nowy folder.
+ Nowy folder, nowa wersja, tak powstało wersjonowanie.
+ Dokładnie.
+ No, ale nie.
+ Mamy gościa, który naprawdę mocno kojarzy ten temat.
+ O wiele mocniej niż my kiedykolwiek prawdopodobnie będziemy.
+ Też mi się tak wydaje.
+ Chwilę z nim porozmawiałem i łeb jak sklep.
+ Tak, i teraz robiłeś notatki, tak?
+ Nie, no wiesz, zrobiłem.
+ Bardzo dobrze pamiętam.
+ Neo Matryk, zapomniałem.
+ No dobra, jest z nami Wojtek Barczyński, VP of Engineering w Spacelift.
+ Wojtek, trochę nam zajęło, żeby cię tutaj ściągnąć.
+ W końcu się udało, bardzo się cieszę z tego powodu.
+ Widzę, że ty też.
+ No, oczywiście, oczywiście, oczywiście.
+ Nareszcie tutaj dotarłem.
+ To tak, nazywam się Wojciech Barczyński, pracuję w Spaceliftie.
+ Spacelift to jest platforma, która służy do automatyzacji infrastruktury as a code,
+ OTERA forma, Open TOF, UCDK i tak dalej.
+ I tak naprawdę naszym celem jest to, żeby zespoły mogły się skalować w pracę z infrastrukturą,
+ czyli zaproszenie deweloperów do kontrybucji,
+ pozwolenie małym zespołom DevOpsowym obsługiwanie dużej ilości deweloperów.
+ No i też prowadzanie self-service'u czy czegokolwiek w kierunku platform as a code.
+ I też jesteśmy jednym z głównych kontrybutorów Open TOF-u,
+ Open Source'owym, alternatywie to Terraforma.
+ No właśnie, jestem pewien, że dzisiaj temat Open TOF-u też się pojawi,
+ bo super inicjatywa, świetny pomysł,
+ w szczególności po całej akcji z licencją Terraforma, która wypłynęła w 2023.
+ A skąd pomysł o nazwę TOF-u? Ktoś wie?
+ Powiem szczerze, że szukanie nazwy dla projektu Open Source'owego to był długi, długi proces.
+ Open TOF-u pojawiło się w jednym z kontrybucji od członków community,
+ które się zaczęło budować i ta nazwa wygrała.
+ Było wiele kandydatów, spędziliśmy w tym trzy dni,
+ a jednak ten pomysł od osoby, która wspierała Open TOF-u na samym początku,
+ jak zobaczyliśmy tylko tą nazwę, tak, pasuje super.
+ Wiesz, ja zawsze patrzę na nazwę z perspektywy tzw. logowatości.
+ Open TOF-u, teraz wiadomo, co będzie logo.
+ Tak, tak, tak, wiadomo, że to jest kawałek TOF-u z jakimiś tam oczami, nieśmiechniętą twarzą.
+ I też jest to śmieszne, że my jako IT, jako developerzy i devoprzy,
+ to mamy jednak taką słabość do takich ładnie wyglądających logotypów i maskotek.
+ Ale to jest racja, teraz tak myślę, że przecież bardzo popularny w DevOpsach, wśród DevOpsów jest GoLang.
+ I teraz rozumiem, czemu ta maskotka wygląda tak, a nie inaczej.
+ Ale tak samo książki O'Reilly mają zawsze te zwierzątka.
+ Nie wiem, czy to był ten główna rzecz, dlaczego te książki odniosły taki wielki sukces,
+ ale może to była część tego sukcesu.
+ Czyli pamiętajcie, jak chcecie odnieść sukces, albo chcecie, żeby wasza biblioteka odniosła sukces,
+ to musi być fajna maskotka, fajne logo, tutaj jakieś ładne oczka.
+ To musi być takie fajne po prostu.
+ Przyjemne do oka.
+ No ale właśnie, to nie jest nasz główny temat.
+ Naszym głównym tematem jest dzisiaj infrastruktura, jej automatyzacja i wszystko, co z tym związane.
+ Obecnie jesteśmy już, powiedziałbym, troszkę dalej w tym temacie.
+ Bo jak Wojtek zacząłeś nawet mówić, to trochę wychodzi nam taka kultura DevOps.
+ No ale tak nie było od samego początku.
+ Ja pamiętam te mroczne czasy wchodzenia na VPS, instalowania wszystkiego z palca.
+ Ja myślę, że są nawet ludzie, którzy do dzisiaj tak robią.
+ Dark Ages.
+ Myślę, że tak może być.
+ To jest trochę przerażające, ale jednocześnie jest taka tajemnicza.
+ Oldschoolowe takie trochę.
+ Z założenia działa, to nie zmieniam.
+ No ale człowiekowi czasami brakuje tej konsoli linuxowej, żeby popatrzeć na procesy,
+ popatrzeć na zużycie CPU, czy na zużycie dysku.
+ Teraz to jest kontener.
+ Jakie gra fani człowiek na to patrzy.
+ Dlatego nie używa się gra fany.
+ Tylko instaluje sobie na Macu Lazy Docker.
+ I wygląda to dosłownie jak taka stara konsola DOS-owa.
+ Tutaj wszystko zrobione tak po staremu.
+ To są rozwiązania przyszłości.
+ Muszę sprawdzić Lazy Docker.
+ Polecam, polecam.
+ Pamiętajcie, najważniejsza w środowisku IT jest nazwa.
+ Musi być taka...
+ Lazy Docker w dobrym kierunku idzie.
+ Software House.
+ Żeby nie było, wygraliśmy nazwę na najbardziej oczywistą nazwę ever.
+ Tak, był taki wdrobisty, kto to robił, już nie powiem.
+ Nie wiem kto to robił, ale ten kto to robił był genialny.
+ I wiem, że faworet mógł być tylko, zwycięzca mógł być tylko jeden.
+ W tej branży nie ma innej opcji.
+ The Software House.
+ Nie jakiś Software House, tylko The Software House.
+ No ale właśnie, wiesz, te czasy były mroczne.
+ Ale to też był ciekawy okres, bo na przykład...
+ Ja wtedy jeszcze byłem PHP-deweloperem.
+ I mimo wszystko tą wiedzę serwerową jakąś musiałem z tego powodu mieć.
+ Bo ktoś musiał postawić tę stronkę.
+ Oczywiście to było strasznie wyczerpujące,
+ jak za każdym razem trzeba było pisać to samo, ten sam zestaw komend.
+ Ale już wtedy tak z tyłu głowy trochę się miało takie,
+ hej, może da się to jakoś zautomatyzować.
+ Można było wysyłać komendy przez SSH.
+ Można było odpalać.
+ A później to rzeczywiście Saltstack się pojawił.
+ Ansible, który tak naprawdę jest nakładką na SSH.
+ Z tą warstwą Pythonową i tych wszystkich bibliotek.
+ Właśnie ja pamiętam, jak pierwszy raz przeszedłem właśnie do Software House'u, do TSH.
+ I pamiętam wtedy chłopaki mi pierw pokazały Ansible'a.
+ To jeszcze były czasy Vagranta swoją drogą.
+ Więc Docker to wtedy jeszcze nawet nie wchodziło.
+ Bardzo dobry software, powiem szczerze.
+ No tak, ja byłem...
+ Pamiętam, teraz doker już jest dla nas takim powiedziałbym standardem.
+ Już to jest bardzo przyjemna praca.
+ Ale pamiętam czasy, kiedy migrowaliśmy z Vagranta na Dockera.
+ I pamiętam, jak bardzo wszyscy narzekaliśmy na to, że tutaj coś nie działa.
+ Tylko środowiska developersowe.
+ Tak, tak, tak.
+ I ten Docker Machine jest wiecznie siedzący.
+ Dokładnie, jeszcze to były czasy, kiedy na Mac'u obowiązkowo trzeba było wykorzystywać Docker Machine.
+ Teraz to jest o wiele łatwiejsze z Docker Desktop.
+ No teraz to jest klik klik i masz.
+ Ale pamiętam, to były mroczne czasy.
+ Ten Vagrant nie był taki zły wtedy.
+ Wiele rzeczy Vagrant jeszcze ma zastosowanie.
+ Wydaje mi się, że jeszcze jak ktoś buduje aplikacje na wirtualne maszyny,
+ to tego Vagranta to koniecznie musi używać.
+ No ale właśnie, dla mnie te wszystkie takie skryptowe automatyzacje, jakieś nakładki,
+ to tak naprawdę było nic innego jak taki wstęp do prawdziwej gry.
+ I ta prawdziwa gra, prawdziwa automatyzacja,
+ to moim zdaniem zaczęła się w momencie, kiedy, wiesz, trochę na wzór.
+ Kiedyś, żeby robić CI/CD, to wszyscy setupowali Jenkinsa.
+ Potem nagle zaczęły pojawiać się rozwiązania, które sprawiły, że,
+ powiedziałbym, o wiele bardziej przystępne dla deweloperów.
+ Moment, kiedy pojawiły się Bitbucket Pipelines, GitHub Actions, jakieś CircleCI, tego typu rozwiązania.
+ Travis jeszcze wczesna.
+ Dokładnie. To moment, kiedy pojawiły się te rozwiązania i tak naprawdę cała konfiguracja w prostym,
+ Jamlu, jakaś tam prosta składnia, którą trzeba po prostu wiedzieć, jakieś odpowiednie klucze,
+ to nagle to zrewolucjonizował trochę rynek dewelopmentu u nas.
+ Ja pamiętam pierwszy projekt w TSH, kiedy się zbuntowaliśmy, dosłownie zbuntowaliśmy się
+ i powiedzieliśmy, że ok, my to CI/CD postawimy, nie będziemy czekać,
+ aż ktoś tam nam postawi instancję Jenkinsową, setupuje jakieś pipeline'y,
+ tylko my to zrobimy, będzie szybciej.
+ I pamiętam, ile, jak to wyglądało, pamiętam, jaki to był, wiesz, taki trochę eye-opener
+ dla większości firmy, że oczywiście...
+ Zasłonił nam wiele pieniędzy.
+ Też było ciekawe, właśnie po tym czasie z HAT-a, to też były czasy Papeta i szefa,
+ kiedy była taka wiara, że musimy mieć pełny język programowania,
+ żeby tworzyć infrastrukturę, tylko że wtedy lubiliśmy tylko infrastrukturę,
+ ale przede wszystkim skupialiśmy się, żeby tę maszynę wirtualną skonfigurować z naszą aplikacją.
+ To też były ciekawe czasy.
+ Dokładnie, wtedy bardziej myśleliśmy o tym, że mamy jakiś serwer gdzieś tam kupiony,
+ jakąś wirtualkę i teraz trzeba tam poustawiać, nie?
+ A teraz w którymś momencie tak naprawdę prześliliśmy, bardzo mocno wydaje mi się,
+ że w czasie, kiedy chmura zaczęła się, publiczna chmura zaczęła się mocno propagować,
+ prześliliśmy naprawdę w taki prawdziwy infrastructure Ezekołdii Automatyzacji.
+ Bo później tak naprawdę co się stało, to tak mieliśmy oczywiście te SSH,
+ tam jeszcze mieliśmy jeszcze inną technologię, już nie pamiętam, jak się nazywa,
+ potem był Papet, potem był szef,
+ potem zaczęliśmy się bawić z takim pomysłem, jak immutable infrastructure,
+ kiedy dużo firm zaczęło budować, wypiekać maszyny wirtualne za pomocą pakera,
+ po prostu je deployować, żeby być pewnym, że to, co testowali w developmentzie,
+ w stagingu i w produkcji, to jest dokładnie to samo.
+ A potem przyszły do kontenery, doker kontenery LXC na początku
+ i wtedy mamy ten pomysł całego immutable infrastructure,
+ ale jest to lekkie, łatwe do użycia, naturalnie te wszystkie nasze języki,
+ infrastructure Ezekołd, rzeczywiście stało się infrastructure Ezekołd.
+ Szef umarł, nie umarł, jest popularny jeszcze w enterprise'ach,
+ Papet jeszcze można znaleźć w firmach, ale żadna z nowych firm nie idzie.
+ Zazwyczaj to jest kombinacja doker, czy doker w lambdzie teraz,
+ na przykład na WS, czy doker w EKS, czy w Kubernetes,
+ no i pod spodem, czy to będzie teraform CDK, czy...
+ Dokładnie, przechodzimy tak naprawdę przez szereg opcji, które w tym momencie mamy.
+ Najpopularniejsza myślę, że jednak jest dalej teraform.
+ Ostatnio dość tak widziałem, że taki w kilku projektach,
+ u nas kilku klientów widziałem właśnie, że zaczął pojawiać się Pulumi.
+ W którymś momencie AWS mocniej tak naprawdę zaczął, powiedziałbym,
+ troszkę wchodzić w ten temat i pomimo, że zawsze miał CloudFormation,
+ które było mniej lub bardziej przyjemne.
+ Na pewno było używane w niej innej firmie jako narzędzie tortury.
+ Dobre, ale powiem ci, coś w tym jest, że za każdym razem,
+ jak deweloperzy u nas mieli coś robić w teraformie, to było spoko,
+ ale jak mieli to samo zrobić w CloudFormation, to było takie...
+ A może zawołamy DevOpsa?
+ My używamy u siebie wewnętrznie zarówno właśnie Open TOF-u i teraforma,
+ jak i CloudFormation dla jakichś tam małych przypadków,
+ bo też CloudFormation, co jest dobre, że on ma rollback zaimplementowany.
+ Który jak działa, to działa.
+ Jak działa, to działa, jak nie działa, to nie działa.
+ Ja już się nauczyłem, że jak deployuję Lambdy i z jakiegoś powodu
+ dostanę taki bardzo konkretny komunikat, to wiem, że muszę wejść na stack
+ i tam kliknąć magiczny baton i może się odblokuje.
+ - Gorzej jak nie. - Tak, tak, tak.
+ I tak jak powiedziałeś, bez dwóch zdań, właśnie community,
+ teraform czy Open TOF-u teraz, to jest na pewno najbardziej popularna platforma obecnie,
+ definiowania, infrastruktury, czasy code.
+ I CDK, który tak jak powiedziałeś, AWS stworzył jako nakładkę na CloudFormations,
+ na pewno zyskuje teraz większość zwolenników.
+ Wiesz, ja tutaj widzę taki fajny trend, bo akurat CDK, to powiedziałbym,
+ że to jest taki, żeby nie było.
+ Wszystkie, cała ta automatyzacja, zarówno teraform, zarówno po Lumi,
+ to wszystko jest tak naprawdę trochę taki gest w stronę deweloperów,
+ żeby łatwiej trochę zabstraksjonować to tworzenie infi,
+ żeby można było tak naprawdę ją dać.
+ Po pierwsze na pewno wersjonować, żeby mieć tak naprawdę pełne wersjonowanie kodu,
+ bo to można wrzucić do repozytorium normalnie, będzie fajnie tutaj w Gicie,
+ w GitHubie, w Bitpakiecie, gdziekolwiek.
+ Natomiast z drugiej strony, przez to, że to jest taki sposób zbliżony
+ do typowego języka programistycznego, to jest o wiele łatwiej ludziom zrozumieć,
+ jak to tworzyć.
+ I teraz CDK tak naprawdę z perspektywy mojej, dewelopera, jeszcze bardziej nam to ułatwiło,
+ bo automatycznie, jeżeli wykorzystujemy do tego języki mocniej typowane,
+ chociażby możemy pisać infrę obecnie w Java, w TypeScriptie na 100%.
+ - Ale zazwyczaj idziesz w TypeScripta. - Tak, zazwyczaj idziesz w TSA.
+ - Zazwyczaj później nie update. - Tak, dokładnie.
+ A propos właśnie takich języków programowania versus Terraform,
+ to na pewno plus Terraforma czy OpenTOF-u jest taki, że on jest deklaratywny
+ i rzadko kiedy problem jest w samym języku.
+ Zazwyczaj wiedza, która jest wymagana, to jest wiedza dotycząca infrastruktury.
+ Więc dla obydwu na pewno jest miejsce.
+ Też często jak firmy implementują wspólne komponenty,
+ to nawet jak eksponują deweloperów do Terraforma, to eksponują to jako jakiegoś Jamla,
+ jako Jsona, czy kawałek Terraforma, gdzie tak naprawdę składasz moduły razem.
+ Więc to jedno i drugie podejście mają miejsce.
+ - Właśnie, ja bym powiedział, żeby mi tutaj nikt źle nie zrozumiał,
+ to nie jest tak, że mówię, że Terraform jest niepotrzebny.
+ Akurat bym powiedział, że Terraform przez swoją popularność to już jest pewien standard.
+ - Też można miksować, bo można powiedzieć, że jeżeli mamy jakieś małe potrzeby,
+ że mam lambdę, która potrzebuje jakiś topik na SQS itd.
+ Może co warto to być AWS CDK, ale na przykład wszystkie te takie heavyweight elementy,
+ bazy danych, back-upy itd.
+ To chcesz mieć jak czarne na białym deklaratywnie, chcesz mieć planę,
+ którą możesz polegać, masz ten plan, który pozwoli ci też przesunąć niektóre problemy w lewo.
+ Tych korzyści nie chcesz się pozbywać.
+ A propos zaproszenia dewelopera, czy ta ostatnia mila, może to być AWS CDK,
+ bo to co widzimy czasami są CRDK, kiedy jest jakiś operator,
+ czy to jest operator spaceliftowy, czy to jest operator Terraformowy,
+ który bierze tego CRDK i tworzy infrastruktury dla tej osoby.
+ - Wiesz, to jest mega fajny przykład, bo my akurat robimy dość dużo aplikacji serverlessowych
+ i już nauczyliśmy się trochę separować pewne rzeczy,
+ że nie setupujemy baz danych w staku serverlessowym,
+ bo po prostu wiemy jak to działa, jak bardzo łatwo jesteśmy w stanie nagle to zaorać,
+ jeżeli jest źle skonfigurowane.
+ Więc tak naprawdę wszystkie te rzeczy takie, które po pierwsze są współdzielone
+ na przykład przez większą ilość systemów, które są jakimś storagem i tak dalej.
+ Jedyny wyjątek, który setupujemy w inny sposób to są tabele DynamoDB,
+ które u nas raczej są cache'em zazwyczaj, więc po prostu te takie, powiedziałbym,
+ rzeczy, które mogę w dowolnym momencie w razie czego zaorać i postawić na nowo,
+ to one są okej, żeby były setupowane bezpośrednio w serverless framework'u,
+ CloudFormation i te sprawy.
+ Natomiast cała reszta to jest wprost powiedziane Terraform, out.
+ - I też łatwiej znaleźć ten punkt balansu, jeśli ma się jakiś system Continuous Deployment.
+ W przypadku spacelifta to, co my robimy, to jest to, że dajemy Ci Continuous Deployment,
+ ale możesz ustalić polityki i na przykład nie pozwolisz deweloperom wyciąć
+ swojego własnego DynamoDB, bo prawdopodobnie nie chcą tego służyć.
+ Albo zapytasz, could you confirm?
+ Musisz jeszcze kliknąć tam jakiś przycisk, żeby np. wyczyścić cały staging,
+ bo czasami staging, dane w stagingu też mają wartość, bo one służą do testowania.
+ - To jest fajna rzecz, bo taki typowo natywny Infrastructure as a Code,
+ to jak wytniesz jakiś fragment kodu, to on znika.
+ - To dokładnie to, od czego chcesz.
+ - Tak.
+ - Masz pełną kontrolę, to twoja odpowiedzialność.
+ - Ja bym zawsze radził, jak ma człowiek Infrastructure as a Code i wiadomo,
+ że mamy plan, mamy Continuous Deployment, który powinien nas
+ teoretycznymi politykami zatrzymać, czy to u nas, czy jak człowiek sobie sam
+ to zbuduje, ale i tak bym zaznaczył w bazie danych, że Delete Protection.
+ - Tak, dokładnie. To jest najważniejsze, prawdopodobnie nie najważniejsze,
+ ale jeden z najważniejszych tipów, które warto pamiętać, zaznaczyć Delete Protection.
+ I druga rada to rzeczywiście zrobić ten, przynajmniej raz w roku zrobić Disaster Recovery,
+ bo też często się...
+ - Dokładnie, to nie jest kopnia.
+ - Dokładnie.
+ - A, to też jest niezłe, bo pamiętam historię, jak właśnie to wszyscy mówią,
+ mamy Infrastructure as a Code, które właśnie jednym z powodów, dla których to robimy,
+ to po to, żeby w razie czego łatwo odbudować, albo zbudować kolejne środowiska,
+ ale w podtekście, w razie czego odbudować środowiska, a tu nagle okazuje się,
+ że tam, nie wiem, od lat to w sumie nikt tej procedury tak pełnego odbudowania
+ czegoś, to nikt nie testował, nagle pada nam serwer, albo nie wiem,
+ cały region w AWS-ie po prostu leży, chcesz się przenieść gdzieś indziej
+ i okazuje się, że na trzecim kroku wszystko leży, nie?
+ - Tak, tak. I też, i też właśnie to jest niebezpieczna sytuacja,
+ że ktoś ma ten Infrastructure jako, czy to jest CDK, czy to jest Terraform
+ i on sobie tam siedzi, dwa lata, trzy lata, nie, nie, mamy go, mamy go,
+ a później człowiek go odpala, bo musi coś odtworzyć,
+ się okazuje, że bibliotek nie ma.
+ [śmiech]
+ Więc na przykład, co można sobie zrobić, jak zbudujemy sobie to sami,
+ to zawsze ja razy ludziom sobie zrobić taki okrona, który sprawdza,
+ czy ten stary Terraform, można go w ogóle zaplanować,
+ na przykład w SpaceLiftie my mamy to jako Drift Detection,
+ więc możemy też to zrobić za was, ale warto mieć jakąś procedurę,
+ która sprawdza, czy to, co leży, jesteśmy w stanie to w ogóle zrobić,
+ bo teraz coś ciekawe, że wiele starego kodu jest na jakichś starych wersjach
+ Terraforma 0.11, 0.12 i czasami te Providery z tego GitHuba znikają
+ i człowiek się może nagle obudzić o czwartym nad ranem,
+ musi odtworzyć jakieś dane środowisko i nie ma Providerów,
+ musi robić migrację plus recovery.
+ - To jest świetna rzecz, bo niedawno rozmawialiśmy właśnie na temat tego,
+ jak starzeje się kod i to, że ten dług technologiczny, on sam po prostu
+ zacznie się pojawiać, sam z siebie, no bo właśnie, nie wiem,
+ zniknie jakiś operator. I teraz jeżeli nie badamy, nie pilnujemy jakiejś,
+ wiesz, trochę takiej pieczy nad tym i nie badamy sobie co jakiś czas,
+ żeby jednak to tam odbudować, sprawić, nie wiem.
+ Z jednym przykładem to jest właśnie, wiesz, operatory, nie?
+ Z drugiej strony to nawet, nie wiem, głupie zbudowanie frontendu
+ co jakiś czas, jakiś MPM install, nagle się okaże,
+ że już nie ma tej paczki, która była. No były takie historie.
+ - No oczywiście, tak, tak. - Ale jest u mnie na kompie, wiesz,
+ w node module z ciągle... - U mnie działa.
+ - U mnie działa, nie jest okej, nie?
+ - Tak i też właśnie to ten drift, bo to się drift nazywa,
+ w infrastructure z ECO, to może wystąpić właśnie, że paczki nam się starzeją,
+ bardzo często, albo ktoś wjedzie na konsole, poklika,
+ i później człowiek też próbuje coś odtwarzać i nie jest w stanie
+ tego odtworzyć, tak, bo może człowiek trafić w taki stan,
+ albo odpali plan w przypadku open TOF-u czy CloudFormation
+ i widzi, że są zmiany. Wtedy człowiek się zastanawia,
+ czy to są ważne zmiany, czy nie są ważne zmiany, tak?
+ Więc taki drift detection, jeśli człowiek stosuje w swojej firmie
+ infrastructure z ECO, czy to będzie CDK, czy Terraform,
+ to to jest must-have. I też można zrobić tak,
+ że można ustawić drift detection, czy sami zbudujecie,
+ czy byście to używali specyficznie, można wymusić app-laya.
+ I na przykład to jest dobry pomysł na przykład na coś takiego,
+ jak role w AWS-ie, kiedy my wiemy, że chcemy wrócić do stanu pierwotnego.
+ Nie robimy tego pewnie w bazie danych, pewnie jeszcze bym miał
+ jakieś confirmations, jak ktoś mówi, czy chcesz przywrócić do stanu
+ tego, co jest w kodzie, ale w przypadku takich ról i takich innych rzeczy,
+ które wiemy, że jak ktoś coś naruszył, to my chcemy jak najszybciej wrócić
+ do stanu pierwotnego.
+ - Powiem, że to jest niesamowite, a to jest jeszcze bardziej interesujące,
+ bo o tym naprawdę wiele osób, wiele firm mówi.
+ Jak jakiś czas temu przechodziliśmy różne takie review, audyty,
+ szykowaliśmy się trochę do zostania partnerem AWS World Architected Competency
+ i okazuje się, że tam większość tych rzeczy jest takie review,
+ które sobie można samemu, taki lens na AWS-ie, który można sobie odpalić.
+ Jeden z punktów to jest, czy przeprowadzać cyklicznie testy swojego disaster recovery.
+ I teraz tak, nie?
+ - Nie wiem. - Czasami.
+ - Oczywiście. Nawet teraz.
+ - Przecież każdy z nas na pewno wszystko odpalił na nowo.
+ - Tak. Raz w tygodniu przynajmniej.
+ - Ale z takim driftem to, a propos budowania front-endu,
+ to tak, szczególnie rok czy dwa lata temu, kiedy wszystko tak szybko się poruszało,
+ to można nie odbudować.
+ - Andrzej, to musiała być ciekawa przygoda.
+ - Oczywiście, że to my wyłączaliśmy podbijanie wersji w package JSON,
+ żeby nie szukał nowszych, bo jeżeli jest taka, to zostawmy ją.
+ - Właśnie do tego piłem, że tak wiesz, kończysz pracę poniedziałek godzina 15,
+ budzisz się we wtorek godzina 8, robisz MPMI, a tu nowa wersja reakta.
+ - Tak, no to dlatego zawsze trzeba sobie w package JSON wyłączyć,
+ żeby się automatycznie nie podbijało, bo to było szaleństwo.
+ - My używamy GraphQL-owych bibliotek na front-endzie
+ i GraphQL-owy projekt ma...
+ Niech chcą się poruszać szybko. Delikatnie.
+ To jest migracja między wersjami, to zawsze jest przygoda.
+ - Zawsze. Ale jak ją robisz regularnie, to jest mniej bolesna,
+ niż jak ominiesz na przykład kilka wersji po drodze,
+ bo i takie będziesz musiał zrobić.
+ Mówisz, że lepszy taki stopniowy ból, ale w małych ilościach.
+ - Tak, mikrodawkowanie.
+ - Tutaj mówisz Jokawusi, trochę takie igiełki sobie wezmę,
+ podbiję sobie w reakcję.
+ - My to robimy, nie?
+ Dobra, a tutaj powiedzieliście, no super, wszystko idealnie,
+ można sobie w tym kodzie wszystko zrobić.
+ A są tu jakieś takie ryzyka, że na przykład ktoś
+ niedoświadczony sobie by tak narobił, że potem by się nie pozbierał
+ jakby przed rachunek z jakiegoś AWS-a, albo z czegoś innego?
+ - Oczywiście może się zdarzyć, bo tak naprawdę,
+ co my chcemy zrobić z infrastrukturą, to chcemy ją otworzyć
+ za nasze organizacje, bo jak wiemy, to jest jedyny sposób,
+ żeby poruszać je szybko, że każdy dostaje te zabawki,
+ które potrzebuje, żeby dowieźć projekt.
+ Więc z jednej strony chcemy pomóc ludziom, żeby być bardziej odważnymi,
+ a z drugiej strony oczywiście chcemy uniknąć wyższych rachunków.
+ I generalnie to, co się robi, to można użyć takich projektów
+ jak InfraCost, które na przykład estimują koszty.
+ Można też napisać polityki, można napisać politykę,
+ która mówi "pewnego rodzaju resorsów nie pozwalamy
+ developerom udawać".
+ Można to zamknąć na poziomie konta, a dodatkowo sobie jeszcze politykami,
+ bo też możemy na przykład napisać, że nie pozwalamy utworzenia
+ 40 wirtualnych maszyn za każdą zmianą, tylko każda zmiana powinna
+ na przykład pobić tylko 2-3 resorsy, żeby pomóc developerom
+ czy zespołom autonomicznym, żeby sami mogli sobie to budować,
+ a jednocześnie sobie nie podzielić pieniędzy.
+ - Koparek do krypto sobie tam nie uruchomił.
+ - Ale to jest bez sensu właśnie, bo czemu nie mogę sobie tak po prostu odpalić
+ takiej instancji, wiesz, na GPU ekstralaryczne.
+ - Możesz podłączyć swoją kartę kryptową.
+ Sky's the limit.
+ - W regulaminie pracy masz partycypacja w fakturach CWS-a.
+ - Rzeczywiście wszyscy wiedzą, że najlepiej stawia się infreza firmowe.
+ - No wiadomo.
+ - Tak, tak jak najlepszy samochód, firmowy.
+ I też drugie ryzyko, a propos właśnie tej autonomicznych zespołów,
+ jest to, że czasami może się okazać, że przy zmienianiu
+ teraforma CTDK za dużo chcemy wykasować, to też możemy ustalić politykę,
+ która mówi, jeśli jest pull request, który kasuje więcej niż 30% zasobów,
+ który ten kawałek infrastruktury zarządza, no to nie pozwól.
+ Bo też nie chcemy, żeby człowiek sobie w drugą stronę
+ sobie coś obciął, bo może.
+ - Kiedyś pamiętam, z jednym z moich kolegów,
+ ścigałem się na najlepszą PRK, która usunie najwięcej kodu,
+ a jednocześnie zachowa wszystkie funkcjonalności.
+ Bo, wiecie, najlepsi programiści to usuwają linie kodu, a nie dodają.
+ - Tak, a nie dodają. - To mi się podoba.
+ - A jednocześnie dodają nowe feature'y. Tak to się robi.
+ - Muszę cię zaprosić. - Usuwasz kod, jest większa feature'ów.
+ - I jeszcze działa, nie? - A tam jest call to chat CPT.
+ - Tak, tak pod spodem jest taki prompt, nie?
+ Tutaj weź, zasymuluj, że jak to...
+ - Zasymuluj, że jesteś web serwerem, który zarządza użytkownikami
+ i dostarcza o auta. - O, o, o, dobre.
+ - To jest request, daj mi response.
+ - Jedna wynika, stary, mamy do.
+ - Jeszcze wiesz, jeszcze będzie działać. Za każdym razem inaczej.
+ - Ale będzie.
+ - Ale właśnie, wiesz, to jedno wyzwanie to właśnie utrzymać w ryzach to,
+ żeby ktoś nie wdrożył jakiejś takiej większej zmiany.
+ Natomiast żyjemy w takim świecie, że coraz częściej mówi się o nie tym,
+ żeby być w jednej chmurze, ale tak naprawdę żeby być na wielu,
+ czyli ten słynny multi-cloud.
+ I dla mnie zawsze to było ciekawe wyzwanie, nawet na takim przykładowym terraformie,
+ gdzie jednak duża część infrastruktury jest setupowana pod konkretnego providera,
+ więc tam konkretny sposób, w jaki tak naprawdę to robisz.
+ I teraz nagle ktoś ci mówi, no, to rozwójcie ponownie,
+ bo to mamy jako infrastructure as a code, to znaczy, że na jutro będzie na GCP, nie?
+ - No powiecie.
+ - Ale wczoraj.
+ [śmiech]
+ - Nie inaczej, za dwa tygodnie. Trust me.
+ [śmiech]
+ - No i właśnie, wiesz, infrastructure as a code, a multi-cloud.
+ - Na pewno Open TOF-u czy terraform pomagają tutaj,
+ bo dostarczają nam wspólnego języka i wspólnych konwencji.
+ Jak człowiek, powiedzmy, na przykład przy moim przypadku,
+ ja zaczynałem swoją przygodę z chmurą od AWS-a, potem przeszedłem na GCP,
+ potem z GCP przeszedłem na Azura, a potem z Azura na AWS-a
+ i za każdym razem miałem terraforma, który mi pomaga w tym transycji,
+ bo wchodziłem na dokumentację, która miała podobne konwencje, podobny język,
+ więc wiadomo, że tego się nie da przetłumaczyć jeden na jeden,
+ ale przynajmniej używamy tych samych koncepcji.
+ Dla mnie to jest korzyść w infrastructure as a code w kontekście migracji,
+ że mamy ten wspólny język.
+ Zaslator jeden do jednego jeszcze się nie wydarzył, może kiedyś się wydarzy,
+ bo te chmury są zupełnie inne.
+ Co mogłoby się zdarzyć, chociaż to żaden z cloud providerów nie chce zrobić,
+ nie sądzę, że by chciał zrobić, to jest jakiś wspólny interfejs,
+ bo tak naprawdę mówimy o tym samym.
+ Wirtualna maszyna networking, tak naprawdę to jest to samo.
+ Wiadomo, że niektóre mają więcej, a mniej,
+ ale założę się, że jakby byłby wspólny interfejs dla wszystkich chmur,
+ to ludzie by to poszli, nawet jak byłoby to prostsze
+ i miałbyś mniej dostępu do tego.
+ Aby było droższe?
+ Tańsze na pewno.
+ Lepsze, tańsze i szybsze.
+ Myślę, że dla nas taką ważną informacją to jest to,
+ żeby nie myśleć, że infrastructure as a code
+ tak po prostu pozwoli Ci zmigrować z AWS na GCP,
+ z GCP na Anżura, bo nawet serwisy są inne.
+ Jeżeli używamy takie niskopoziomowe, typowo infrastrukturalne rzeczy,
+ typu VM-ki, to ok, to jest w miarę prosto do przeniesienia,
+ ale przykładowo jeżeli duża część Waszej infrastruktury
+ jest zdefiniowanej na przykład w Terraformie,
+ to nie wiem, to jest jakiś step functions AWS-owe,
+ no to powiem tylko powodzenia.
+ Tak, tak, bo nawet nie wiem, czy Azur ma coś.
+ Na Azurze chyba nie ma, na GCP wyczaiłem ostatnio,
+ że w ogóle jest cały ten tutorial, jak przemapować pliki,
+ konfigurację workflow step functions na ich serwis.
+ To jest ciekawe.
+ I tak naprawdę jedyną przynoszalną technologią to jest Kubernetes.
+ Tak.
+ Tak, że jeśli rzeczywiście masz prosto ogarniętą infrastrukturę
+ za pomocą Open TOF-u czy Terraforma,
+ używasz baz danych, kolejki i tak dalej,
+ ale całą logikę pchasz w Twojej aplikacji w Kubernetes-a,
+ to jest relatywnie prosto do przetłumaczenia.
+ I dlatego większość obecnych produktów, które są multi-cloud,
+ czyli jak produjemy jakiś produkt,
+ chcemy, żeby był odpalany zarówno na on-premie, Azurze i tak dalej,
+ no to są...
+ Tak.
+ Na Kubernetes i tak dalej.
+ No wtedy tak naprawdę wchodzimy w taki mocny bycie agnostycznym,
+ żeby nie jak najbardziej odciąć się od tych serwisów,
+ które są typowo od danego providera.
+ No bo pomimo, że wiesz, na papierze ECS to są kontrenery, doker i tak dalej,
+ natomiast nie ma takiego 1 do 1 przeniesienia na dowolnego innego providera.
+ Niby, jak kiedyś widziałem, jest taka ładna tabelka,
+ która mówi, no odpowiednik tego rozwiązania tu,
+ ale to nie działa tak samo po prostu.
+ Jak spróbujesz to 1 do 1 przenieść, nie wiem, otworzyć sobie Terraforma,
+ kopiujesz sobie, nie wiem, zrobisz osobny katalog GieCep
+ i zaczniesz po prostu podmieniać odpowiednie...
+ Podmienić sobie providera i zaczniesz tak, wiesz, linia po linii zmieniać,
+ to bardzo szybko odkryjesz, że czegoś się nie da zrobić, nie?
+ Też zawsze jest pytanie, czy jest potrzebny multi-cloud, tak?
+ Więc ja bym zaczął to ćwiczenie od popatrzenia sobie na kartce papieru,
+ ile kosztuje mi je bycie offline przez godzinę czy pół godziny
+ i wtedy bym podjął decyzję, czy nawet multi-region to też jest pytanie,
+ na które trzeba odpowiedzieć sobie z kartką papieru,
+ bo to jest duża inwestycja i wiadomo, że trzeba spółdzielić dane,
+ jak trzeba spółdzielić dane, to to jest bardzo trudny problem do rozwiązania.
+ Czy też jak robić ten multi-cloud? Można zrobić ten anty, tak?
+ Na przykład jak ktoś używa datadoga, czy nawet chyba w dziżę,
+ że wybieramy sobie region i to są tak naprawdę ozorne edukacje.
+ Ale są niektórzy, którzy dają wam taki ten common,
+ ten single plane of glass, tak?
+ Czyli człowiek jest w jednym interfejsie i nie wie, która instancja go serwuje.
+ To jest jeszcze droższe.
+ No właśnie. Tu szybko przechodzimy tak naprawdę do takich tematów kosztów.
+ Generalnie infrastruktura i myślę, że to jest, już nawet o tym rzuciliśmy,
+ że to jest taka największa obawa przed jednocześnie i setupowaniem
+ infrastruktury przez deweloperów, ale też powiedziałbym przez biznes ownerów,
+ że ktoś tą infre setupuje i nagle jednym kliknięciem podbija ci znacząco koszty,
+ bo nie wiem, przełączyliśmy, że nie byliśmy na HA, teraz jesteśmy HA,
+ czyli mamy tam, wiesz, kilka instancji, wszystko się nagle duplikuje.
+ Cała infra, którą mieliśmy razy dwa w tym momencie.
+ Do tego ktoś jeszcze powiedział, no to fajnie, żeby to było tak naprawdę wysoko dostępne,
+ więc jak wytnie nam region, to będziemy też na innym.
+ Hot standby, tak.
+ O, dokładnie. I tak, jak wiesz, w którymś momencie ktoś się dziwi tam,
+ patrząc na fakturki, czemu płaciliśmy 200 dolusów, a teraz płacimy 2000?
+ Co się wydarzyło?
+ Dlatego też istotne, jak człowiek wprowadza infrastrukturę,
+ trzeba mieć też continuous deployment, które tak naprawdę jest wykonywaczem tego kontu,
+ więc można sobie jakieś polityki ustalić, czy jakoś zatrzymać w półbiegu,
+ żeby krzywdę sobie nie zrobiła, bo firmy...
+ A z jednej strony oczywiście, z drugiej strony budżet alerty,
+ z trzeciej strony pewnie też polityki, żeby to wycinać z wielu stron.
+ Bo to jest ciekawe, bo tak z jednej strony boimy się tego ryzyka,
+ a z drugiej strony my chcemy inżynierów namówić, żeby z tej chmury...
+ Tak, dokładnie.
+ Ona powinna być tak naprawdę czymś, co przyspiesza projekty,
+ a to, co my widzimy wśród naszych klientów przed wprowadzaniem space lifta,
+ to zasoby chmurowe im się kojarzą z czymś, co zwalnia.
+ Na coś, co trzeba czekać, na coś, co jest bardzo trudne do modyfikacji, tak.
+ I nie musi koniecznie tak być.
+ Właśnie ja się mega z tym zgadzam, nie,
+ bo to jest to naprawdę kwestia tylko trochę takiej, powiedziałbym,
+ otworzenia, transparencji, nałożenia pewnych, zbudowania trochę takiego,
+ powiedziałbym, sandboxa dla developerów.
+ Właśnie wszystkie polityki, wszystkie reguły, które dajemy, że na przykład, nie wiem,
+ wiemy, że w naszym projekcie totalnie nie wykorzystujemy Sage Makera,
+ no to out, nie?
+ Dokładnie.
+ Blokujemy. Tego nie możemy.
+ Możecie wszystko inne setupować, ale nie możecie na przykład tego, nie?
+ Tak, i to jest dobre przypadko, jeśli mówimy o Open TOF-u i Terraformie,
+ to jest to, że my możemy te wszystkie reguły zenforsować,
+ czy wymusić na samym początku pipeline, przesunąć je w lewo,
+ więc możemy z dwóch stron zatakować ten problem.
+ Zaprokować oczywiście Sage Makera na agregatach,
+ ale też mu powiedzieć na samym początku, tak.
+ Niestety jeszcze przynajmniej taki język polityki,
+ który ja bardzo lubię, to jest Open Policy Agent Rego się nazywa,
+ ma nadzieję, kiedy że cloud providerzy będą też to wspierać,
+ bo jakby cloud providerzy zaczęli to wspierać,
+ to wtedy używasz tych samych reguł na koncie i tych samych reguł na...
+ albo przynajmniej generujesz jedno z drugich na CI/CD.
+ Natomiast, wiecie, wszystkie te techniki właśnie mają na celu sprawić,
+ żeby sprawić, zachęcić, pokazać deweloperom,
+ że tak naprawdę ta infra wydaje się skomplikowana,
+ ale może być o wiele prostsza, może być przyjemniejsza,
+ no a jednocześnie właśnie to, co powiedziałaś, nie?
+ Że, wiesz, sama idea szybkiego dostarczania,
+ no to bazuje na tym, że im więcej rzeczy mamy dostępnych,
+ im bardziej mamy, nie musimy na kogoś czekać,
+ żeby nam coś zrobił, coś setupował, tym szybciej pracujemy, nie?
+ I teraz przekazanie tak naprawdę infrastruktury w ręce deweloperów,
+ trochę tej odpowiedzialności, że hej, jak potrzebujecie, nie wiem,
+ sobie tutaj dołożyć jakiegoś tam cache'a redisowego,
+ no to wiecie jak to zrobić, możecie to zrobić,
+ zróbcie to po prostu, nie? A jeżeli nie wiecie jak to zrobić,
+ no to zawołajcie, tutaj macie, nie wiem,
+ konsultanta, który specjalizuje się w imprze,
+ on wam powie jak do tego podejść,
+ ale prawdopodobnie wy to zrobicie szybciej niż krokolwiek inny, nie?
+ - I to też jest kapitalne, kiedy się rozmawia z Devo w Inżynierczy System Inżynierczy,
+ jakkolwiek się on nazywa w ten filmie,
+ już na jakimś konkretnym przykładzie Kodor, tak?
+ I ten Devo przychodzi, żeby skontribuować swoją wiedzę i doświadczenie,
+ nie tylko żeby tam... - I rozwiązać dany problem, nie?
+ - Nie tylko jakieś tam, nie wiem, zmiana nazwy, czy dodanie taka, no.
+ - No i wiesz, to jest właśnie to poszerzanie kompetencji później deweloperów, nie?
+ Ci dewelopci ich nauczą i oni mogą działać sami, nie?
+ - Ja bym powiedział, że zawsze trzeba znaleźć balans, tak?
+ Bo wiadomo, że na samym początku warto otworzyć,
+ bo otworzyć infrastrukturę, wszystko,
+ bo inżynierowie nie lubią black box'ów.
+ Oni lubią zajrzeć pod spodem. To nie znaczy, że oni będą to robić,
+ ale jak zobaczył, że pod spodem coś się dzieje,
+ to przynajmniej okej, nie to, że ktoś chce coś ukryć przed aną, tak?
+ A z drugiej strony przychodzi właśnie ten taki...
+ to takie wezwanie do znalezienia balansu między deweloperzy robią wszystko
+ i deweloperzy nic nie robią, no to jest platform engineering, tak?
+ Możemy o tym myśleć po prostu jako...
+ kontrybucja do tego, co DevOps z całego ruchu DevOps przyniósł.
+ Tylko możliwe, że tylko poszliśmy za bardzo w prawo
+ i platform engineering to jest to, gdzie znaleźć ten złoty balans, tak?
+ W przypadku open tofu możliwe, że bardziej doświadczani inżynierowie
+ powinni budować moduły open tofu, tak?
+ A deweloperzy z nich korzystać, tak?
+ Może to znaczy w niektórych firmach, że pod spodem mamy open tofu czy AWS CDK,
+ a deweloper ma jamla, gdzie wypełnia, co potrzebuje, tak?
+ Ale jeśli zrobimy to właściwie, to chcemy deweloperowi dać możliwość,
+ żeby on zajrzał, co się z tym jamlem dzieje.
+ Bo ja też widziałem takie firmy, gdzie DevOps czy system inżynierowie,
+ czy platform inżynierowie chcieli uszczęśliwić deweloperów
+ i zaczęli wrzucać warstwy abstrakcji.
+ A my dostajemy po prostu wysypki, jak mamy takie wersje abstrakcji.
+ Też czujemy, że ktoś nie chce nam czegoś pokazać.
+ Wiesz, to też jest tak, że jak potem się coś wywala,
+ no to jeżeli deweloper wie, jak to tak naprawdę było zrobione,
+ jak to od spodu działa, no to jest w stanie trochę lepsze,
+ albo samemu znaleźć rozwiązanie, albo po prostu dać trochę lepsze informacje
+ dla osoby, która będzie w stanie to zrobić, nie?
+ Jeżeli mamy black boxa, to w którymś momencie mój sposób myślenia jest taki...
+ W sumie to pójdę i dowiem, że to nie działa.
+ Takie coś się dzieje.
+ - Daliście nam trochę ze wrzutem. - Twoje pudełko...
+ - Znowu ze wrzutem.
+ - Twoje pudełko weź naprawdę, to nie moje, nie?
+ I wiesz, tu jak najbardziej się zgadzam, ten fajny podział,
+ gdzie zachęcanie deweloperów, te prostsze rzeczy właśnie tutaj robimy.
+ My bardziej skomplikowane, albo konsultacja, albo platform inżynier,
+ albo zwał, jak zwał tak naprawdę, ktoś, kto buduje pewne klocki,
+ które potem można tak naprawdę wykorzystywać.
+ I to jest ciekawa rzecz, bo ja bym powiedział nawet, że wiesz,
+ to wychodzi trochę poza taki typowy development infry też,
+ bo podobne podejście jakiś czas temu w jednym projekcie
+ spotkaliśmy z testami automatycznymi, gdzie tester automatyczny
+ wcale nie jest odklepania testów automatycznych,
+ tylko budowania takiej platformy do testowania.
+ - I jeszcze wracając właśnie do tego, co mówiliśmy
+ z otworzeniem infrastruktury, demokratyzacjami,
+ autonomicznymi zespołami, to też jest bardzo ważne,
+ że to narzędzie, które wybieramy do tej demokratyzacji ma ładne UI,
+ bo zawsze chcemy... bo to pomaga, tak?
+ - Lady Docker.
+ - Przykładem jest na przykład ArgoCD, tak? Nie wiem, czy znacie ArgoCD?
+ Jest ArgoCD, jest Flux. ArgoCD jest bardziej popularny,
+ ponieważ ma ładne UI. Czy deweloper będzie na to UI opatrzył codziennie?
+ W życiu nie. - Pewnie nie.
+ - Ale na samym początku można zobaczyć, z czego to się składa,
+ jak to się deployuje i bardzo ważny aspekt.
+ Dlatego na przykład specyficznie to też to zrobimy,
+ że zwracamy uwagę, że to UI jest ładne, przejrzyste,
+ żeby pomóc tej tranzycji, że oni mogą zawsze tam zajrzeć.
+ Bardzo podobnie jak to się dzieje z innymi projektami.
+ - Dla mnie to jest strzał w dziesiątkę.
+ Generalnie, że trochę kupujemy oczami i używamy rzeczy oczami.
+ To jest prawda. Co więcej, wiesz, są fajne narzędzia
+ do monitorowania infrastruktury, takiej observability.
+ Nie bez powodu, wiesz, jest Datadog, jest Lumigo,
+ jakieś Sentry, tego typu narzędzia.
+ Pomimo, że większość tych informacji mamy po prostu dostępnych w AWS-ie,
+ bo do jakiegoś powodu jednak jest taka duża niechęć.
+ - AWS i UI.
+ [śmiech]
+ - Każdy z nas był kiedyś na UI AWS-a, jestem pewien.
+ [śmiech]
+ Też oczywiście zależy na której wersji UI.
+ - Nie, zmieniałem, to jest zdecydowanie lepiej,
+ ale powiedzmy te kilka lat temu, to na pewno jest lepiej,
+ ale kilka lat temu było...
+ - Kiedyś sukcesowo zalogowali się i byli w odpowiednim miejscu.
+ - Tak, w Warszawie na przykład Grafana na przykład.
+ Bardzo ładne UI, przeżyste i tak dalej.
+ I podbija serce deweloperów i na przykład bardzo szybko idzie za liderem,
+ którym bez dwóch zdań jest Datadog.
+ - Tak, tak.
+ Ale wiesz, to mega widać, że ten UI UX, tak naprawdę prostota wyklikania
+ pewnych rzeczy albo zobaczenia ich, tak żeby nie musieć po prostu tego szukać,
+ po milionie różnych okienek tutaj jakoś robić skomplikowane zapytania,
+ to jest mega istotne.
+ I teraz jeżeli mamy narzędzia, które po prostu, pomimo że to UI to zobaczę
+ może tam trzy razy w trakcie całego projektu, to po prostu mnie nie spowolnią,
+ że jak wejdę tam i będę musiał to UI zobaczyć, coś tam wyklikać,
+ to po prostu będę w stanie to zrobić w kilka sekund, kontra,
+ coś, co jest na tyle skomplikowane, że jak wiem, że za każdym razem,
+ jak będę musiał tam wejść, pomimo że to robiłem już milion razy,
+ to będę dostawać palpitacji, to ten development, the developer experience
+ jest na kompletnie innym poziomie po prostu.
+ Tak i to też, że jak takie projekty człowiek robi, to tak naprawdę człowiek
+ się zajmuje takimi płytami tektonicznymi swojego projektu, tak,
+ czy to będzie Space Shift, czy to będzie coś innego, czy to będzie Arco Sydney,
+ więc trzeba najpierw znaleźć tych ali adapteru, kupować ludzi ich umysł i serce,
+ tak, i później żeby, jak, że to powiem, ta domyślna ścieżka musi być
+ najłatwiejsza i najprzyjemniejsza, tak, więc dlatego ten aspekt UI pomaga, tak.
+ No dobra, ale ten odcinek leci na początku roku 2024.
+ Dużo tutaj mówimy o rzeczach mniej lub bardziej zaawansowanych, nie,
+ ale duża część naszych słuchaczy to dalej są osoby, które
+ albo jeszcze nie miały do czynienia właśnie z takim poziomem infrastruktury,
+ albo dopiero wchodzą we front-end, czy to w back-end, czy nie wiem,
+ w jakieś tematy związane z ML-em, nie, i tak naprawdę nie wiedzą od czego zacząć.
+ Gdybyśmy mieli wskazać taki, wiesz, pierwszy krok, który ktoś by miał wykonać,
+ żeby swoją wiedzę właśnie na temat infrastruktury wzmocnić, to co by to było?
+ Z mojej strony to na pewno nauka open TOF-u, tak, czyli open source'owej alternatywy do Terraforma.
+ I nawet powiedział, jakby ktoś się uczył chmury stawiania zasobów i tak dalej,
+ to często przez open TOF-u będzie wam łatwiej to zrobić, tak.
+ Postawcie sobie tu ono maszynę, zalogujcie się do niej, zobaczcie jak jest, a później do konsoli, tak.
+ To na, a proof of infrastructure is a code i na pewno to byłby pierwszy krok,
+ a drugi zacząć się gdzieś tam później zastanawiać na tym, jak to zautomatyzować Continuous Deployment.
+ Ale samo, że tak powiem, uczenie się chmury, czyli postawienie EC2-ki na samym początku,
+ load balancera i mieć taki klasyczny scenariusz, mam load balancer i dwie EC2-ki,
+ potem postawić tego Kubernetesa i tego Kubernetesa trochę się pobawić, to byłby kierunek, który bym...
+ I wiesz, ja się totalnie zgadzam, nie, że właśnie to jest, to co ja mówię,
+ na samym początku jak, nie wiem, zachęcamy kogoś do wykorzystania chmury,
+ pobaw się właśnie konkretnymi serwisami, postaw sobie EC2-kę, spróbuj ją wyskalować,
+ nie, zrób to sam, nie żeby ci ktoś to tam wyklikał albo że jakiś automat,
+ tylko zrób to sam, dopiero potem iść w te serwisy, które są taką bardziej abstrakcją,
+ typu jakieś ECS, Apranery i tak dalej, no bo one zrobią dużo za ciebie, to jest fajne, OK, nie,
+ ale stracisz pewne fundamenty, a te fundamenty potem mogą okazać się dość krytyczne, nie.
+ I teraz zamiast to wyklikiwać, tak po prostu z UI-a, które w jednych chmurach jest bardziej przystępne,
+ w innych mniej przystępne, to weź sobie zunifikuj ten UI, po prostu lubisz kodzić,
+ no to załatw sobie po prostu narzędzia, którymi będziesz mógł po prostu to opisać tą infrared.
+ Może ci to zajmie troszkę więcej czasu, czasami, jeżeli, bo musisz tam jakąś tam wiedzę
+ rozkminić jak to działa, ale to będzie procentować momentalnie, nie.
+ I też jak, bo też czasami mam okazję uczyć tam młodych adeptów programowania
+ i różnych innych technologii, to ja zawsze mówię to, żeby zawsze znaleźć sobie jakiś tutorial
+ i go przyjechać od początku do końca. Nie trzeba koniecznie rozumieć wszystkiego.
+ Zazwyczaj co się dzieje, że człowiek zaczyna rozumieć to, co robił w pierwszym, w drugim kroku,
+ szczególnie w przypadku infrastruktury, który zaczyna rzeczywiście od zera,
+ kiedy człowiek dojdzie do samego końca.
+ Tak, i robi drugi raz ten sam tutorial.
+ Ja może nawet zrobić go drugi raz, bo jest, na przykład, ja też widzę, bo u nas w filmie
+ też staramy się, żeby u nas i Selci, i dyzajnerzy, i wszyscy tak naprawdę rozumieli naszą domenę,
+ bo budujemy narzędzie przez developerów, daty developerów, to jest ważne,
+ żebyśmy wszyscy mówili tym samym językiem.
+ I bardzo widać, że ja już mam gdzieś te koncepty już znane, tak.
+ I oni czasami rozumieją to, co widzą, nawet jak czasami w platformie pokazujemy, czy tam open topu,
+ ale brakuje im takiego kontekstu, i ten kontekst tylko możesz złapać, kiedy robi człowiek
+ od początku do końca. Tak samo z nauką programowania.
+ Też jedziesz tutorial, zaciszka z zęby i jedziesz do...
+ Nie wiesz, co się dzieje na początku.
+ Nie, nieważne, nieważne, to tak będzie zawsze, tak, zawsze tak będzie.
+ No, natomiast wiecie, to jest fajny moment, bo materiałów też jest dużo,
+ już jesteśmy na takim etapie...
+ Nigdy problem z materiałem nie było, prawda?
+ I jeszcze druga rzecz, bo mnie pytałeś, co warto się nauczyć,
+ no, Kubernetesa, no, to jest lingła Franka i nie wyobrażam sobie,
+ żeby ktoś nie wiedział, co to jest deployment, nie wiedział, co to jest service,
+ nie wiedział, co to jest readiness probe czy liveness probe.
+ I wiedział przynajmniej, jak jest cykl aplikacji w Kubernetesie,
+ co to znaczy, że Kubernetes na zamykach, kiedy sieć jest odcinana i tak dalej, i tak dalej.
+ Takie rzeczy, żeby przynajmniej wiedzieć, jak ten Kubernetes do naszej aplikacji wygląda.
+ W przeciwnym razie, człowiek zaczyna tracić requesty od klienta i klient dostaje jakąś tam 400 w twarz.
+ Chociaż dobry front-end to potrafi ukryć.
+ No, wiadomo.
+ No, to wtedy to można jolo, ale w większości przypadków człowiek próbuje tego uniknąć.
+ No, jak już powiedziałeś o front-endzie, to ja bym właśnie też polecił nie korzystać od razu z Wercela,
+ którego ja bardzo lubię, bo jest bardzo wygodny,
+ ale spróbować sobie zrobić tego Reacta swojego, czy nie wiem, czy Angular, czy cokolwiek tam używacie,
+ i wrzucić właśnie na S3 i pokonfigurować to od tej strony, żeby zobaczyć, jak to tam działa, nie?
+ Bo tak jak Adam powiedział, ten Wercel czy inne rzeczy, to potem pod spodem i tak robi dokładnie to samo,
+ co my byśmy zrobili ręcznie, nie?
+ Tak, tak, tak.
+ I też trzeba zbalansować na czasach, czy może webcela zacząć, zobacz.
+ Byle być motywowanym do następnej iteracji, do następnej iteracji, do następnej iteracji.
+ Dokładnie, byle żeby się, wiesz, tak trochę...
+ Żeby robić to, no.
+ Tak, i żeby się nie zatrzymać na tym takim wysokim poziomie abstrakcji, nie?
+ Bo możesz zacząć od Wercela i iść głębiej, a możesz zacząć tak na prawdę od tych rzeczy,
+ które są już od razu, wiesz, tak na niskim poziomie i iść w górę, nie?
+ I to dalej jest okej, nie?
+ Tylko fajnie po prostu poznać obie strony medalu, a nie tylko taką...
+ Wiesz, co tam się dzieje.
+ A nie tylko jedną, bo wcześniej czy później, czy to, nie wiem,
+ będziesz potrzebował coś postawić, jakiś taki POC bardzo szybko
+ i będziesz właśnie chciał skorzystać z tej strony pasów szybkich,
+ czegoś do postawienia bardzo szybko,
+ ale potem dojdziesz do etapu, kiedy ten pas już nie będzie dawał rady
+ i musisz przejść na coś innego, nie?
+ I wtedy okazuje się, że nie znasz tej strony bardziej konfigurowalnej, bardziej elastycznej.
+ I co się okazuje?
+ Znowu tracisz czas na to, żeby ją poznać.
+ Okazuje się, że pewnie popełnisz jakieś błędy przy tym.
+ Lepiej już wcześniej tak naprawdę wejść i trochę tutaj poeksperymentować, nie?
+ Tak, tym łapanie takiego balansu, byle być zmotowany, byle iść do przodu.
+ Czy idzie do przodu, to...
+ Zresztą jak gdzieś tam dojdzie, to byłem miejscem, tak?
+ Myślę, że to może być fajne takie podsumowanie tego odcinka.
+ Natomiast jest jeszcze jedno pytanie, które musimy Ci zadać.
+ Najtrudniejsze pytanie, bo nie związane z tematem.
+ Ok.
+ O kurczę, nie byłem przygotowany.
+ Tak mówiliśmy, zawsze musi być niespodzianka.
+ Ten podcast nazywa się Tabby vs. Spacie.
+ Nie nazywa się, jak nazywa, tylko Tabby vs. Spacie.
+ Adam zawsze mówił, ten podcast nazywa się tak, a nie inaczej.
+ To są Tabby vs. Spacie.
+ Więc każdy z nas na pewno wykorzystuje któryś z tych mechanizmów podczas tworzenia kodu lub normalnej pracy.
+ Bo tworzenie kodu to nienormalna praca.
+ Tak, tak, tak.
+ I...
+ Ciekawe, co mam za pół etatu, tylko tak.
+ Mowa o to przyjemność.
+ Dlatego teraz pytanie. Tabby czy Spacie?
+ Co, ja teraz piszę w Golangu, więc tam są domyślnie zrobione Tabby.
+ Nawet czego tam nie myśli.
+ A w Pythonie to skończyłem na używaniu Black.
+ To jest taki linter, który wymusza konwencję.
+ Więc nawet o tym nie myślę, bo jak zaczynałem swoją karierę,
+ to byłem w takich filmach, gdzie dyskutowaliśmy.
+ Jak w Java pisałem, to jeszcze ludzie dyskutowali, gdzie mają być nawiasy ekranowe.
+ O i tak.
+ Na początku funkcji.
+ Potem poszedłem pracować w Pythonie, bo budowałem centra obliczeniowy,
+ który ogrzewał budynki i używaliśmy OpenStacka do tego.
+ Python 100%.
+ I tam była dyskusja czy linia ma być 120z czy 100.
+ Życie jest za krótkie na takie dyskusje.
+ Więc dlatego mi się podobał w Pythonie.
+ Black i Out, a w Golangu FTM i Out.
+ Nie muszę o tym w ogóle myśleć.
+ Czy mi się podoba, czy mi się nie podoba?
+ Nie muszę o tym myśleć.
+ Andrzej, ja się cieszę, że my mamy pretiera.
+ Tak jest, dokładnie.
+ Bez tego życie by było bardzo brutalne.
+ Już wyobrażam sobie te wojny w PR-kach.
+ Albo co chwilę zmiany, wiesz, per projekt, zmiana standardu, bo tak.
+ To super właśnie.
+ Myślam się, że pewnie Black był takim pierwszym, bardzo popularnym ten pomysł.
+ Po prostu propagował.
+ No i Golang od samego początku był.
+ Czyli jak Golang tak wygląda i tak się podoba, czy nie podoba, to jest Golang.
+ Powiem ci, to jest ciekawy przejaw takiej ewolucji.
+ Że ktoś coś zapoczątkował, potem prawdopodobnie jakiś JSowiec zobaczył,
+ że to może być fajne, zrobił pretiera.
+ A Golang stwierdził już, że oni i tak będą to chcieli.
+ Dobra, ktoś to zrobi, to dodajmy to.
+ Będzie spokojnie.
+ A jak domyślam, że jakby człowiek pociągnął te linii, te nici długo, długo,
+ to pewnie byłoby to jakiś projekt w Ruby.
+ Bo to, że tak naprawdę to, co my robimy, tak człowiek się zastanowi,
+ dużo tych pomysłów wynika z tej eksplozji popularności języku programowego.
+ Programowania Ruby, tak, szef.
+ Wszystkie drogi prowadzą do Ruby.
+ No sporo, no tak samo przecież Heroku, tak, tak samo, to jest z tych czasów.
+ To, że możesz mieć generator aplikacji, ona działa od pierwszego momentu Ruby on Rails.
+ No dokładnie.
+ Bo jak pamiętam, pierwszy raz Ruby on Rails użyłem, to patrzyłem, wszystko działa.
+ Od razu?
+ Od razu, nic nie muszę robić.
+ Wiesz, to zaskoczenie, kiedy tu już jesteś gotowy, że będzie roboty na dwa sprinty,
+ nagle klikasz, działa i tak, okej, fajnie.
+ To do zobaczenia chłopaki za półtorej tygodnie.
+ Sprint skończony.
+ Z nowych językiem, na pewno ciekawym językiem jest Zig,
+ teraz widzę, że zyskuje popularność.
+ No i oczywiście Rust.
+ To jest ten, do czego ludzie wzdychają wieczorami.
+ Ale się nie miałem okazji dużo w tym programować.
+ My całkowicie jesteśmy na Golangu, cały nasz backend z wyjątkiem data engineeringu,
+ a z przodu mamy Reacta oczywiście.
+ I GraphQL, do którego musiałem się przekonać trochę.
+ A przekonałeś się.
+ Przekonałem się, przekonałem się.
+ I okej.
+ Trzeba trochę czasu, ale jak już się przejdzie te,
+ powiedziałbym takie, problemy wieku dziecięcego, to już jest przyjemne.
+ [śmiech]
+ Ale nie ma to.
+ Mamy taki delikatny feedback.
+ [śmiech]
+ Ale przynajmniej szczery.
+ Ale przynajmniej szczery.
+ Ale czemu nie z tego coś pozytywnego?
+ Nie wiem na myśli technologię, ale spokojnie.
+ [śmiech]
+ Można to odnieść do wszystkiego.
+ Tak, tak, tak, tak.
+ Dobra, chłopaki, myślę, że kawał fajnego odcinka nam tutaj wyszedł.
+ Wojtek, mega dzięki za wszystkie insajty związane z InFrom.
+ Jestem pewien, że nasi słuchacze tak naprawdę wszystko,
+ co tu zostało powiedziane, będą w stanie wykorzystać.
+ Nie jest to jakaś wiedza, wiecie, tajemna.
+ Myślę, że teraz nawet jeżeli tajemna była,
+ no to już będzie ogólnodostępna.
+ Tak, teraz sprawdzę wszyscy Open TOF-u, SpaceLift-a i Wojtek gdzieś tam czyha.
+ I oczywiście Software House.
+ [śmiech]
+ Jest tylko jeden.
+ [śmiech]
+ Jeden słusznik.
+ Chętnie kiedybym się dowiedział, jaka jest historia.
+ Zaraz się opowiemy.
+ Zaraz się opowiemy, spokojnie.
+ Z innowacyjną, zaskakującą nazwę.
+ I domyślam się, jak klienci reagują, jak ktoś dzwoni.
+ Jestem z Software House'u.
+ Wiem, a jak się nazywacie?
+ Software House.
+ [śmiech]
+ Serce ci naprawdę nam dziękowali.
+ Serce ci nam dziękowali i wiesz...
+ O marketing, och.
+ Marketing i całe SEO to jest hit, po prostu.
+ Da się, da się.
+ Tak jak mówiliśmy na początku, nazwy muszą być proste.
+ Tak.
+ [śmiech]
+ Chłopaki, jeszcze raz wielkie dzięki.
+ Fajny odcinek, fajnie się nagrywało.
+ Wojtek, mega dzięki za to, że w końcu tak naprawdę z nami udało się nagrać ten odcinek.
+ I co chłopaki?
+ W takim razie myślę, że możemy zakończyć.
+ I do usłyszenia.
+ Do usłyszenia.
+ Jeszcze raz, dzięki.

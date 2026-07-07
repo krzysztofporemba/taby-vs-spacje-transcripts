@@ -1,0 +1,320 @@
+ W tym odcinku wracamy do świata chmury, a dokładniej do kosztów związanych z jej wykorzystaniem.
+ Na początku opowiemy o tym, co tak naprawdę wpływa na ostateczną cenę, którą płacimy za wykorzystanie chmury publicznej,
+ by następnie przejść przez temat optymalizacji i pewnych trików, które możemy wykorzystać, żeby było taniej.
+ Na samym końcu przejdziemy przez cały temat związany z monitorowaniem kosztów
+ i tego, żeby nie być zaskoczonym, jak przejdzie rachunek i ostateczny moment płatności za wszystkie usługi.
+ Zapraszam.
+ Witam wszystkich w kolejnym odcinku Taby versus Spacie. Adam Polak, Andrzej Wysoczański.
+ Na co dzień pomagamy naszym klientom tworzyć wysokoskalowalne aplikacje cloudowe,
+ a po godzinach całą tę wiedzę, którą przy tym zdobywamy, staramy się przekazywać właśnie w tym podcastie.
+ Andrzej, dzisiaj będzie dość ciekawy temat, bo wracamy do czegoś, co można powiedzieć, że jest takim fundamentem tego podcastu.
+ A skoro fundamentem, to pewnie wiąże się to z tym, co mówisz zawsze na początku.
+ Prawdopodobnie tak i w sumie na 100%, bo będziemy dzisiaj rozmawiać o kosztach chmury.
+ Czyli chmura musi kosztować.
+ Tak.
+ Ok, to chyba możemy kończyć.
+ Na tym możemy zakończyć.
+ Nie, ale dokładnie dzisiaj przez to przejdziemy. To jest taki temat, który widzę, że często się pojawia.
+ Czy naprawdę chmura musi być kosztowna i co można zrobić, żeby taka nie była?
+ Pamiętam, że kiedyś już z Wojtkiem Dąbrowskim rozmawialiśmy trochę właśnie o aplikacjach CloudNate i o tym, jak do tego podejść.
+ Natomiast nie skupialiśmy się stricte na kosztach.
+ A to jest temat dość interesujący.
+ Z trójka nie jest droga. Coś tam więcej trzeba używać.
+ No właśnie, patrząc po historiach, które pojawiają się w internetach, chociażby jedna z miliona o tym, jak sam AWS modyfikował architekturę swojej aplikacji w Amazon Prime, żeby zniwelować koszty.
+ Amazon, AWS.
+ Ale to nie tylko w AWS. Podobne opowieści widziałem z Firebase, podobne opowieści widziałem z Azurem.
+ Generalnie widać, że jest taka obawa wykorzystywania właśnie Clouda, rzeczy cloudowych, bo jest ta łatka taka budzisz się rano i okazuje się, że nie masz kasy na koncie.
+ No tak, bo tak naprawdę w tym Cloudie płacisz praktycznie za wszystko.
+ To jest właśnie, powiedziałbym, taki pierwszy punkt, bo jak wiesz, za naszych czasów to co, brało się dydyka albo jakiegoś tam WPS-a nawet czy coś, stawiało się i tyle.
+ Płaciłeś miesięczną opłatę i w sumie tyle. Wszystko tam setupowałeś, było fajnie.
+ Natomiast obecnie, jak patrzysz na takie wysokoskalowalne systemy, jak patrzysz na tą tak zwaną chmurę publiczną.
+ No to masz multum serwisów i to, żeby było śmiesznie, każdy ma inny cennik i każdy, w każdym z tych serwisów ta cena jest inaczej liczona.
+ AWS i wszystkie inne chmury też mają takie super fajne kalkulatory.
+ Jeżeli ktoś potrafi je obsługiwać tak, że jest naprawdę pewien...
+ Można wspomagać jakimś, wiesz, czatem GPT albo czymś takim.
+ Myślę, że to jest łatwiejsze niż te kalkulatory i mówię serio, bo akurat w kalkulatorach, żeby wiedzieć jak to działa, to naprawdę trzeba się czasami postarać, nie, że wiesz, tu naprawdę trzeba mieć wiedzę, bo spójrzmy na kilka takich opcji, co w ogóle bierze się pod uwagę, co w ogóle, od czego może zależeć cena, którą ostatecznie zapłacimy, nie, przede wszystkim od rodzaju serwisu, nie wiem, czy używamy jakieś EC2, CloudFronta, E3, cokolwiek.
+ Następnie, jaki rodzaj instancji sobie wybraliśmy przykładowo, jeżeli, wiesz, bierzemy bazę danych, RDS i to mamy dostęp tańsze instancje, mniejsze, większe, z mniejszą ilością ramu, z większą ilością ramu.
+ A wiemy to na początku, co potrzebujemy?
+ Czasem tak czasem nie. To jest zaleta niestety akurat zaleta stety w sumie to jest zaleta chmury że na początku możesz zacząć czymś
+ zimniejszym i stopniowo sobie dodawać i to jest kwestia jednego przycisku.
+ Natomiast wiesz jak polega na tym że jednak musisz coś założyć co coś bierzesz.
+ I najczęściej jak próbujesz estimować koszta to nie myślisz o tym co ci będzie potrzebne tu i teraz tylko raczej jak to będzie wyglądać za jakiś czas.
+ No i te koszty wtedy zaczynają wyglądać dziwnie i o ile wiesz rodzaj instancji rodzaj serwisów każdy bierze pod uwagę.
+ No to są takie rzeczy które już mogą nie być aż tak oczywiste.
+ Bo ilość wykonanych nie wiem rekwestów to raczej to możemy rozumieć bo wiele API które wykorzystujemy ma właśnie płatność za nie wiem za każdy
+ rekwest płacisz tam tyle i tyle. No ale na przykład wiesz rzeczy typu ilość przetworzonych gigabajtów.
+ To jeszcze jest jakieś takie zrozumiałe.
+ Wiesz że im więcej rzeczy wysyłasz nie że ilość nie że pojedynczy rekwest tylko że jak na przykład wysyłam jedno megabajtowy plik to on kosztuje tyle i tyle.
+ Ale jakby wyśle 100 2 gigabajtowych plików.
+ No to to będzie jeszcze droższe i tak dalej.
+ Nie płacimy za przetwarzanie ale fakt że teraz wiesz najbardziej najbardziej ciekawa sytuacja.
+ Każde przesyłanie danych ze środowiska AWS albo z dowolnej chmury z powrotem do internetu czyli tak naprawdę do ciebie czyli taki przykład.
+ Jak ja chcę wyciągnąć jakieś dane z jakiegoś serwisu to przy wielu serwisach to będzie operacja płatna.
+ Ja strzelam jakimś rekwestem dostaję jakieś dane.
+ Tak i to już będzie płatne.
+ OK to jak ktoś mnie zdadosuje no to masz przerąbany. Natomiast to są takie rzeczy które są dość trudne do opisania kiedy to ma miejsce a kiedy nie ma miejsca bo to nie jest tak że zawsze będziesz płacić za ten data transfer.
+ Natomiast w większości przypadków jeżeli spojrzymy na rachunek i to co powoduje że tak naprawdę płacimy tyle a tyle to będzie prawdopodobnie data transfer.
+ Większość takich bardzo wysokich rachunków o których słyszymy jest spowodowane albo data transferem albo niepoprawnym wykorzystaniem usług.
+ OK no ale nie jesteśmy w stanie chyba uniknąć tego data transferu.
+ Musimy przesłać te dane no to nie jesteśmy natomiast są sposoby żeby to minimalizować i tu niestety to jest właśnie ten aspekt o którym często pomijamy.
+ Umiejętność optymalizowania kosztów chmury wymaga bardzo dobrej znajomości cenników i tego jak te rzeczy działają wewnętrznie.
+ To nie jest tak jak wiesz postawimy sobie serwer pod biurkiem albo wykorzystamy jakiegoś dedyka płacimy tam 50 100 200 300 dolców miesięcznie i po prostu to mamy i nie płacimy za nic więcej.
+ Tu niestety trzeba rozumieć co jest płatne i w jakich sytuacjach jest płatne.
+ Taki ciekawy case.
+ Moja historia życia.
+ Jestem pewien Andrzej że też grałeś no wiem o czym powiesz dokładnie każdy z nas kiedyś grał w Pokemony.
+ Tema mamy się te na telefonie Pokemon go musiły pół świata do ruszenia czterech liter dokładnie te które przyczyniły się do tego że zmniejszyły się współczynniki otyłości i tak dalej.
+ Bo wszyscy chodzili chodzili że kula ziemska zaczęła się szybciej kręcić pamiętam pamiętam jak wyglądało miasto Gliwice małe miasto w sumie ale jak wyglądało w czasach kiedy Pokemony były popularne kontra jak wygląda teraz.
+ I tyle ludzi we wszystkich parkach chodzących z telefonami i nie tylko to dawno nie widziałem teraz wiesz może teraz zrobię to na wiarze tym od Apple'a i wszyscy będą chodzić w tych okularach i łapać bo będzieś miał taki cały pas baterii albo plecak taki reaktor odpalany z silniczkiem no ale wtedy wtedy to przynajmniej miało sens mógłbyś jeszcze mieć takie wiesz pokeballa i sobie nimi rzucać.
+ O to by było super widzisz nowoczesny kontroler no ale właśnie Pokemony tutaj jest wiesz różnica między jak gra i kontra jak grają normalni ludzie normalni ludzie po prostu szli na spacer po prostu idą na spacer i zakładają że trafi im się jakiś fajny Pokemon no i optymalizuje swój czas to znaczy że idę tylko po tego Pokemona którego potrzebuje po żadnego innego.
+ I teraz żeby to zrobić to trzeba sobie to zwizualizować tutaj wchodzimy w taki piękny temat możemy to nazwać obserwability nie budujesz system który na Google Mapsach na podstawie współziennych twojego telefonu wy oznacza ci tak naprawdę wypisuje ci gdzie jest jaki Pokemon i jeszcze ile będzie dostępny i tak naprawdę możesz sobie odpali wiesz nawigacja do charmandera idziesz nie.
+ Charmander wybieram Cię dokładnie tak mogłem krzyczeć za każdym razem jak ten jak otwierałem Google Maps to Charmander idę po ciebie więc zbudowałem sobie system ładna appka napisana w Pajtonie tam wydaje mi się że miała jakieś 200 linii kodu coś w tym stylu front end na szybko postawiony tam na pałę jakiś reakt i jeden komponent mapa nic więcej zero jakiejś autoryzacji logowania bo kto normalny będzie znać mój adres nie.
+ Tym bardziej że to jeszcze było wiesz na moim tam IP coś tam coś tam porobione nie wszystko hostowane nawet nie pod biurkiem tylko na biurku bo w moim macu ale stwierdziłem że no dobra lokalnie nie chce mi się tego set upować tak w pełni i mógłbym sobie postawić kontener do Kera żeby się zapisywał byłoby tanio ale potrzebowałem żeby stwierdziłem że podepnę sobie większą bazę żeby to tam na pewno wszystko działało.
+ Więc podpiłem bazę z tego z RDS i teraz żeby nie było mój geniusz jest coś takiego jak free tier więc mówię kurczę nie będę za to płacił bo to była jedyna baza jaką miałem RDS 720 godzin na pewno dostępne mówię no kurde nie będę w ogóle płacić za bazę.
+ Idealny pomysł więc co zrobiłem zrobiłem to czegoś się nie robi pierwszy punkt pamiętajcie. Rzeczy muszą być bezpieczne jeżeli pozwalacie na dostęp z zewnątrz tak w pełni publiczny jedyne co to wierzycie że hasło będzie OK to to to już jest złe.
+ Ale sam to nie jest tak że ktoś się mi włamał tam nikt się nie włamał to po prostu działało i działało poprawnie ale wystawiłem sobie RDS a także mogłem się z niego komunikować z dowolnego miejsca na na świecie.
+ Techniczne wybrałem mojego lapka podpinałem pyk pyk pyk odpalałem jakąkolwiek apkę set upowałem bazę działa. No tylko nie wziąłem pod uwagę jednej rzeczy. Za każdym razem jak moja apka robiła jakąś SQL jakieś zapytanie to wysyłała tam jakieś dane i potem te dane musiała dostać z powrotem i po pewnym czasie odkryłem że jest coś takiego jak data transfer.
+ I teraz jak to odkryłem któregoś dnia budzę się i chciałem wykonać jakąś jakąś płatność kartą odrzuca mi kartę i mówię co jest wchodzę na moje konto i patrzę że już miesiąc wcześniej płaciłem tam 8 9 stów.
+ Za Pokemon przypominam Pokemon z paroletni gość Pokemon i w tym miesiącu już też miałem 8 9 stów na rachunku na AWS i teraz tu wchodzimy tak naprawdę w ten piękny temat że wtedy byłem młody i głupi i nie wiedziałem jak teraz już jestem tylko głupi.
+ To był piękny short. Wtedy byłem młody i głupi i nie wiedziałem jak działają właśnie reguły AWS jak tak na pewno na co zwracać uwagę.
+ Teraz już bym dokładnie wiedział że jakby mi ktoś powiedział że wstawi sobie bazę na zewnątrz to od razu mówię dwa tysiące.
+ Dwa tysiące. Tyle to cię będzie kosztować. Ile kosztuje na przykład taki kurs cennika w USA więcej niż 800 stów więc na pewno więcej. Myślę że powinien coś takiego nagrać że ten kurs jak działa cennika w USA nie wszystko od A do Z.
+ Ale właśnie ten data transfer powiedziałbym że to jest najbardziej zgubna rzecz bo teraz idziemy dalej.
+ Wystawienie tego na publicznie takiej bazy danych zazwyczaj w normalnej aplikacji tego nie zrobisz.
+ Ale jest coś innego co zrobisz.
+ Jest takie pojęcie które nazywa się High Availability wiesz żeby twoja apka była dostępna wszędzie dokładnie jak padnie serwer ma być dostępna to ma być dostępna więc jest drugi serwer a potem czasami jest trzeci.
+ Jak sobie wejdziemy przez najlepsze praktyki.
+ To powiedzmy. To jest nawet napisane we wszystkich guidelines awsowych.
+ Don't do it.
+ Nie nie nie że właśnie rób to.
+ Że masz mieć High Availability że rzecz że serwisy powinny być hostowane w wielu tak zwanych Availability zonach że to nie jest tak że jak zrobić sobie trzy serwery i trzy instancje tylko chodzi o to żeby jeszcze każda z tych instancji była w innym AZ tak zwane bo jak wiesz jakiś AZ tam awsowy padnie to żeby
+ aplikacja dalej działała to nie chodzi tylko o to żeby twoje serwery jak padnie jakiś jeden to dalej działało tylko żeby wiesz jak tak gruba rzecz się stanie nie wiem.
+ Wybuchnie spali się jakiś przewód ale czasami się to dzieje że padają całe te naprawdę to jest to jest bardzo dobra rzecz i żeby było śmiesznie to jest to jest zalecane ja się nie dziwię że to jest zalecane.
+ Natomiast okazuje się że osoby które nie wiedzą jak to do końca działa i jaki to będzie miało wpływ na cennik to mogą się bardzo zdziwić.
+ Bo wiesz musisz postawić dodatkowe serwery i dodatkowe bazy no to ja myślę tak no dobra to dodatkowe instancje nie.
+ No co więcej.
+ No nic no stawiam dodatkowe instancje i działa.
+ No tak no działa ten transfer się nie zmienia bo tylko się dzieli na więcej tych nie no to co co takiego może się stać.
+ A może bo jest taka rzecz która jest napisana dopiero właśnie w cenniku i to jest tak ładnie wytłumaczone jak działa data transfer.
+ Kiedy jest małą czcionką zrobione.
+ Nie nie nie po prostu trzeba tam wejść i to dobrze się wczytać po prostu przejść przez te kilka stron na cztery.
+ To nie czyta i kilkanaście tabelek które zobaczycie bo to nie jest jedna tabelka.
+ I na AWS i w wielu wielu innych public murach jest coś takiego że data transfer jest płatny nie tylko na zewnątrz czyli do internetu ale jest też płatny wewnętrznie w pewnych sytuacjach.
+ Między tymi azami.
+ Tak jeżeli twój transfer twoja komunikacja musi przebiegać pomiędzy różnymi regionami bądź różnymi azami bądź różnymi VPC to jest płatne dodatkowo.
+ Dlatego wszędzie każą to robić jest to tańsze.
+ Wiesz jest to tańsze niż niż taki transfer do internetu żeby nie było nie ale jednocześnie jest płatne.
+ I wiele osób prawdopodobnie sobie z tego nie zdaje sprawę tylko wszyscy myśli my robimy sobie postawmy to w Stanach w Chinach w Japonii gdzieś tam jeszcze cztery w Europie ma zawsze działać dokładnie.
+ Stawiamy w Stanach wersję która jest postawiona w trzech azach stawiamy w regiony azjatyckim też w trzech azach i tak dalej i tak dalej.
+ I teraz zazwyczaj nie będziemy robili tego cross region communication zazwyczaj ale w którymś momencie okazuje się że trzeba to jakoś synchronizować to znaczy że musi być jakaś komunikacja.
+ To znaczy że zaczyna ten transfer się tutaj pojawiać nagle się okazuje że mamy różne VPC to znaczy że transfer pomiędzy nimi też będzie dodatkowo płatny to że sobie postawicie jesteś takiego co się nazywa VPC peering że łączysz dwa różne VPC to to nie są wszystkie koszta.
+ Cały data transfer tak naprawdę zaczyna wtedy być płatny i teraz im częściej dane przesyłacie tym bardziej okazuje się że będzie to problematyczne taki prosty przypadek.
+ Bardzo popularnym jest że setupuje sobie bazę danych do jakiegoś tam data warehouse i używać zewnętrznych narzędzi które się z tą bazą będą komunikować.
+ Robisz to przez tunel SSH bardzo często.
+ Data transfer.
+ Bo właśnie mówisz o tylu rzeczach za które tam trzeba płacić.
+ Ja się teraz zastanawiam czy korzystanie z usług typu Wersel typu Heroku i tak dalej czy to nas trochę przed tym nie zabezpiecza.
+ Trochę tak i trochę nie bo Wersel też ma progi zrobione w taki sposób że im bardziej go używasz tym oni muszą płacić za ten transfer.
+ Im częściej go używasz tym tym bardziej to będzie droższe analogicznie Heroku też w którymś momencie tak naprawdę zaczyna być mało opłacalne te usługi bardzo często są o tyle fajne że taki próg wejścia jest niski.
+ Nie trzeba na początku o tym myśleć natomiast long term to cię nie uratuje.
+ Będziesz musiał w którymś momencie nauczyć się pełni zrozumieć cennik na jakiej zasadzie funkcjonuje ale jesteś w stanie się zabezpieczyć na początku żeby nie popełnić tych błędów kosztownych.
+ Tak ale jesteś w stanie się zabezpieczyć w inny sposób.
+ Jest wiele rozumiejąc z czego wynikają właśnie wysokie wyceny usług AWS i rozumiejąc po co one są da się tak naprawdę już na początku przewidzieć OK jak mniej więcej będą wyglądać moje koszty.
+ Wiedząc to że tak naprawdę sprowadźmy sobie to do fundamentu takiego nie wycena pricing AWSa bazuje zazwyczaj na data transferze.
+ Wykorzystanych resource czyli tak naprawdę wielkość instancji i tak dalej i w pewnych sytuacjach na czasie działania albo ilości przetworzonych tam danych tyle.
+ To są takie trzy główne aspekty jeżeli sprowadzisz wszystkie serwisy do tego to jesteś w stanie mniej więcej oszacować co będzie ci potrzebne.
+ Natomiast wiesz dużo jest takich rzeczy o których zapominamy bo to jest po prostu dla nas nie naturalne.
+ Zapominamy o tym data transferze ale jest jeszcze jedna rzecz o której zapominamy.
+ Pierwsza rzecz którą wszyscy ci mówią że musisz mieć w aplikacji żeby była utrzymywalna produkty produkcyjnie.
+ Stajdżing. No dobra stajdżing musisz mieć jakieś różne środowiska ale żeby debugować co się wydarzyło złego na produkcję musisz mieć logi.
+ Musisz mieć logi musisz mieć metryki w wielu firmach te logi będą musiały być przechowywane przez ileś lat.
+ Mogą być takie wymogi bezpieczeństwa co nie i za to też.
+ No jasne że tak.
+ Jesteś za co nie nie za wszystko się nie ma rzeczy które są darmowe nie ale serio za logi za przechowywanie logów też się płaci i bardzo często
+ jak widziałem wyceny właśnie takich serwisów chmurowych to ludzie pomijali ten punkt kompletnie nie że no ale przecież logi generujemy to że je trafiają do jakiegoś
+ zagregowanego źródła to że je tam przechowywujemy to u mnie na serwerze na dydyku też te logi się gdzieś tam przechowywują w jakimś pliku i potem ten plik tylko usuwałem.
+ Tylko właśnie to jest ten problem że w przypadku chmury każda taka operacja każdy taki resort storage on jest płatny.
+ To się zbiera bo wiesz logi każda operacja którą wykonujemy każdy użytkownik generuje logi nie. One trafiają gdzieś. My je musimy przechowywać przez n lat.
+ Możemy wykorzystywać jakieś różne mechanizmy żeby to optymalizować czy są może jakieś takie zewnętrzne serwisy które będą przechwytywać te nasze logi.
+ Nawet jak będziemy przechwytywać te logi możemy wykorzystywać jakieś API zewnętrzne i tak dalej.
+ Pamiętajmy data transfer.
+ Zawsze to nas trochę zaboli i teraz wiesz okazuje się i to jest właśnie ten myk że w pewnych sytuacjach bardziej upłacalne może być wykorzystanie na AWS cloudwatcha bo nie będziemy płacili za data transfer w żaden sposób
+ niż wykorzystanie jakiejś zewnętrznej usługi.
+ To nie zawsze jest prawdą bo tutaj znowu wchodzą pewne aspekty jak mamy jak mamy stworzyć jak mamy zaprojektowany system jak mamy zaprojektowaną architekturę czy mamy wszystko w prywatnych subnetach czy nie.
+ Czy musimy mieć nad gateway czy nie musimy od tego będzie to będzie dużo bardzo mocno wpływać na koszty.
+ Komplikuje się to z każdą po prostu minutą dzisiejszej rozmowy koszty chmury są super skomplikowane.
+ Taka jest prawda i to wiesz sam fakt tego jaki proces myślowy musiał przeprowadzić Amazon w związku z Prime nie wiesz zaczęli aplikacją która była robiona z myślą o serwer lesie.
+ Jak myślisz serwer les jak słyszysz serwer les to prawie każdy powie że tanio.
+ No tak cały czas to powtarzamy.
+ Tak bo to jest tanie do pewnego momentu dopóki wiesz nie wykorzystujesz serwer lesa do aplikacji która działa 24 godziny na 7 i musi się skalować kosmicznie.
+ Właśnie przez to że wiesz cennik serwer lesa bazuje na tym że płacisz realnie za wykorzystane chyba gigabito godziny to się chyba tak nazywa czyli tak naprawdę realnie wykorzystane czas.
+ -Czas przetwarzania danych. -Czas przetwarzania danych więc dopóki to jest mała wartość nie wiem że na przykład w ciągu dnia wykorzystujemy nie wiem 10 12 godzin.
+ Dopóki to nie jest 24 godziny to pomimo że ten cennik jest wyższy niż standardowa instancja tam EC2 to będzie wychodzić taniej dokładnie.
+ A ilość danych jeżeli tutaj też się to będzie przekładać że nie wiem.
+ Nie nie nie tu będzie głównie będzie chodziło o to jakie zasoby potrzebujemy sprowiżować ilość danych nie będzie miała znaczenia jeżeli strzelamy jakimiś tam nie wiem dziesięcioma megabajtami to jedyny sposób w jaki możemy to wiesz przenieść na realnie na cenę to jest że przetworzenie dziesięciu megabajtów zajmie nam dłużej.
+ Przez co będzie dłużej działać. Natomiast wiesz okazuje się że jeżeli to jest odpowiednio rozbudowana aplikacja i nagle okazuje się że to się tak wiesz mamy już tylu klientów że to praktycznie non stop powoduje że ta app będzie funkcjonować to jest totalnie nie opłacalne bo będzie droższe niż Fargate będzie droższe niż jakieś postawienie EC2 czy czegokolwiek.
+ Ok. No dobra ale teraz wiesz ja robię biznes i w moim mniemaniu ten biznes będzie sukcesem światowym to od razu nie powinienem iść w coś innego.
+ No nie bo wiesz początkowo jakbyś od razu poszedł w EC2 to będziesz płacić za bezczynność tak nie.
+ I teraz wiesz to znowu chodzi o takie to będzie mnie motywować żeby mieć więcej klientów żeby to działało 24/7 to ja jednak wolę podejść że zaczynam czymś mniejszym i to będzie działać nie będę płacić.
+ Ale zobacz to nie będzie wiesz niosło wtedy odwrotnego skutku takiego psychicznego wiesz nie nie nie nie możemy mieć więcej klientów bo będziemy musieli płacić więcej za infrastrukturę.
+ Powiem tak znam jedną firmę która na pewno z tego będzie zadowolona może nawet nie jedną tylko co najmniej trzy firmy które na pewno z tego ruchu były zadowolone.
+ Natomiast nie wydaje mi się żeby to był dobry pomysł. A teraz wiesz z drugiej strony decyzja że idziesz w serverless to też nie jest prosta decyzja bo jasne znowu ten przykład przetwarzanie dziesięciu megabajtów danych.
+ Gdyby ten cennik był taki prosty że płacisz że sprowadzasz wszystko do czasu w sumie to on jest prosty sprowadzamy wszystko do czasu i zasobów i zasobów.
+ Im wyższe zasoby im więcej tak naprawdę daje się wyższa stawka za czas tak tym wyższa stawka za czas.
+ Dokładnie tak jest teraz w którymś momencie wchodzisz w taką piękną matematykę dosłownie mógłbyś sobie otwalić Excela zrobić sobie spreadsheet po jednej stronie dać że ile czasu będzie mnie kosztować działanie tej aplikacji przy takich zasobach.
+ A ile przy takich ile straci klientów wyłączając aplikację raz dziennie na godzinę.
+ Pomijając to nie to nie jest tak że ją wyłączyć tylko ona za pierwszym razem jak zostanie odpalona to wiesz to nie chodzi mi o to żeby zaoszczędzić to wiesz czynne od 8 do 16 no na przykład internet zna już takie przypadki w polskim internecie widziałem.
+ Fajne są sklepy które w pełni w sklepie internetowe które w pełni są zgodne z polskim prawem i zazwyczaj są otwarte od tam 8 do 17 da się da się da się.
+ No ale wiesz w końcu wracając do lamp nie masz taki bardzo nieoczywisty sposób optymalizacji kosztów.
+ Żeby było taniej to bierzemy droższe instancje po to żeby to zajmowało krócej.
+ Bo przez to że to zajmie mniej czasu to w wielu sytuacjach może się okazać że to będzie tańsze.
+ Weź więcej zapłac mniej dokładnie weź coś mocniejszego zapłac mniej zapłac technicznie na papierze gdybyś tak spojrzał na cenę jednostkową to ci wyjdzie że nie wiem zamiast tam to nie są prawdziwe ceny nie zamiast jednego dolara będę płacić dwa dolary ale będziesz to krócej ale przez to że będę używać krócej to się okaże i to tak znacznie krócej to się okaże że będę płacić mniej wtedy ma to sens tylko do tego potrzebuje sprężita a nie mamy tu sprężita więc wam nie policzymy.
+ Więc wiesz jest dużo takich skomplikowanych case'ów związanych z wyceną które nie do końca są oczywiste nie transfer danych.
+ Multi az podejście do serwer lesa kiedy to ma sens kiedy nie ma sensu kiedy wykorzystać mocniejsze instancje kiedy nie.
+ Natomiast są rzeczy które naprawdę warto mieć zawsze takie powiedziałbym dobre rady które warto wziąć pod uwagę sobie do serca za każdym razem jak startujemy projekt czeklista must have dokładnie co to powinno być.
+ Pierwsze co robimy to ustawiamy alerty alerty żeby nam nie ściągało wszystkich pieniędzy skąd to nie jest tak że to wam nie ściągniemy całej kasy bo alert strigeruje się po jakimś tam czasie więc
+ jeżeli wam rośnie rachunek w tempie wykładniczym to on wam ściągnie tą kasy.
+ Natomiast będziecie wiedzieli że wam ściągnęło kasę i będziecie mogli w porę wyłączyć żeby nie ściągało wam więcej.
+ To jest ten przypadek którego ja nie miałem nie miałem w ogóle alertów więc nawet nie wiedziałem za dwa koła więc nawet nie wiedziałem dokładnie nawet nie wiedziałem że właśnie mi dwa koła zeszło zdarza się.
+ Wydawał się dwa koła jakiegoś dzieciakowi na osiedlu wiesz żebyś pokonano załapał przez rok pewnie by latał w kółko i wszystkie te jajka by mi tam wykluwał.
+ Życie życie uczyć się na błędach.
+ Przede wszystkim właśnie to jest to są te kwestie związane z alertami ale jeszcze druga rzecz nauczyć się zrobić sobie taki nawyk żeby co jakiś czas jednak wchodzi na sprawdzać ten bilik sprawdzać ten bilik.
+ Monitorować te koszty po prostu tak.
+ Ja ci powiem jak ja poczuwałem jakaś jakaś siedzę dwójkę i tak dalej ja byłem przerażony po tych wszystkich historiach ile ludzie płacą za to że ja ten bilik sprawdzałem codziennie czy ja tam czasami czegoś nie zostawiłem.
+ Ale ja się nie dziwię bo wiesz bo to jest to tak działa jeżeli nie masz tej jeżeli choć raz straciłeś to zaufanie to ja po tym jak odwaliłem tą akcję z Pokemonami to naprawdę non stop siedziałem i sprawdzałem teraz.
+ Pomimo że mam wszystko poustawiane w naszych aplikacjach to i tak tak raz dziennie raz na tydzień wejdę i sprawdzę gdzie aktualnie jesteśmy nie patrzę na wykresy na trendy czy one się zgadzają czy teraz AWS dodaje większość tak naprawdę providerów ma coś takiego że ma taki forecasted że wiesz mniej więcej ile zapłacisz na koniec miesiąca po tym o ile nie będzie jakiegoś magicznego spajka że nagle coś tam zrobiliśmy dziwnego.
+ To na pewno wiemy że zapłacimy mniej więcej i tyle.
+ Natomiast jak mówię mogą być sytuacje kiedy nagle jest jakiś taki ogromny ruch i teraz po to ustawiać sobie alerty i to co taka taka rada nie ustawiajcie sobie jednego alerta ustawcie sobie że na przykład alert na 60 procent zużycia na 75 procent zużycia na 90 procent zużycia coś w tym stylu dokładnie jak budzik nie tylko drzemka drzemka drzemka.
+ Fakt że sobie to ustawisz powoduje że że widzisz jak szybko te koszty rosną nie że taka ciekawa historia.
+ Któregoś dnia początek miesiąca chyba piąty dzień miesiąca dostaje alert że na jednym ze środowisk produkcyjnych naszych aplikacji osiągnęliśmy 90 procent limitu szybko.
+ Teraz wyobraź sobie mój fakt mail 90 procent limitu 5 dni nie jak to możliwe.
+ Potem się okazało że limit był źle ustawiony że był tak mały ale wyobraź sobie moją panikę 5 dni 90 procent budżetu.
+ Ja wiem jakie zazwyczaj są budżety poustawiane i mówię kurde.
+ No dobra Adam ale powiedzmy no nie byłem tak mądry na początku nie poustawiają sobie nic i jednak wiesz dostałem dość gruby rachunek z USA jestem w stanie coś z tym zrobić.
+ No to pierw go płacisz.
+ Sorry ale tego się nie da ominąć natomiast jest coś takiego. Ci co mają działalność gospodarczą mogą to kojarzyć tak zwany czynny żal nazwijmy go w taki sposób tylko odbiorcą nie będzie urząd skarbowy dokładnie odbiorcą nie
+ będzie urząd skarbowy odbiorcą będzie AWS bądź dowolny dostawca chmury wcale nie zależy na tym żeby was zrazić do chmury i tak naprawdę zależy na tym żeby was przekonać do tej chmury.
+ Jeżeli popełnicie naprawdę jakiś głupi błąd i jesteście tego świadom na przykład nie wiem ktoś was schakował zostawiliście tak jak ja ten tego RDS w taki sposób zrobiony że nie byliście świadomi tego jak działają te cenniki to jest taka niepisana reguła że jeżeli za pierwszym razem skontaktujecie się z AWS to prawdopodobnie wam zwrócą te koszta powiedzą że nie musicie tego opłacać.
+ Tak samo z GCP tak samo z azurem nie to się zdarzy prawdopodobnie raz może dwa nie na pewno nie więcej to jest bardziej po to żeby przy tej okazji też wam dadzą szereg materiałów żeby wytłumaczyć dlaczego to się dlaczego taki rachunek miał miejsce co zrobić żeby tego uniknąć na przyszłość i tak dalej i tak dalej.
+ Natomiast to jest takie coś że da się tego uniknąć ale tylko jeden może dwa razy więcej nie ma i faktycznie to musi być coś że zrobiliście to nie chcący no i naprawdę to widać jak ktoś zrobił to celowo a jak ktoś serio zrobił to nie chcący to musi być naprawdę taka sytuacja że przykładowo jak ja bym wyskoczył z moim tematem RDS to prawdopodobnie bym nie dostał tej kasy nie bo przez miesiąc moja appa normalnie działała i to nie jest tak że wiecie nagle miałem taki spajk ruch kosmiczny.
+ Tylko tak naprawdę to jak potem wchodziłem w sobie wiesz w kosty koz eksplorera no to widziałem że to jest taki stały wzrost to wiesz to jest równie dobrze mogłeś to sprawdzić sobie nie tak to nie jest coś co ci zostało w nocy wiesz leciało i ci nabiło 2000 dolców dokładnie nie tym bardziej że wiesz to jeszcze było na tyle w moim przypadku ja to musiałem załączyć bo to było na moim lokalnym kompie więc ja dokładnie wiedziałem kiedy to to kiedy to.
+ To się działo więc w życiu bym nie dostał tego zwrotu natomiast w większości przypadków osób które nagle miały taki wzrost bez problemu.
+ Da się da się dogadać da się dogadać teraz druga rzecz którą warto sobie i to już nie jest takie wiesz ratowanie się nie bo zakładamy że masz z wizualizowane koszty zakładamy że wchodzisz w ten panel to coś o czym wielu z nas zapomina.
+ To jest coś takiego jak ciągła optymalizacja cały czas świadomość tego co używamy każdy provider ma bardzo dokładny cennik za co dokładnie płaciłeś data transfer jakie instancje jak one są podzielone rodzajami ile minut tych instancji wykorzystywały ile wiadomości wysyłałeś ile requestów zrobiłeś wszystkie te dane masz ile gigabajtów przetwarzałeś i teraz w którymś momencie pojawia się taka ciekawa decyzja bo koszty można optymalizować na dwa sposoby.
+ Jedno to jest architektura zmienić system żeby wiesz był bardziej optymalny a drugie to zastanowić się czy skoro i tak będę utrzymywać bazę danych raczej nie wywalę ta aplikacja raczej będzie działać przez co najmniej rok dwa nie wywalę nagle tej bazy danych.
+ To może lepiej zapłacić za nią z góry.
+ Że za ten czas jej działania nie nie za data transfer za czas jej działania i wtedy można zawrzeć taki kontrakt. On będzie trwać tam rok dwa trzy na przykład nie że przez trzy lata ja.
+ Zgadzam się na to żeby ten serwer był mój żeby on zawsze był do mnie podpięty.
+ Mogę płacić z góry kwotę. Mogę powiedzieć że nie zapłacę nic ale podpisujemy serograf że przez trzy lata ta instancja będzie zawsze dla mnie dostępna i będę płacić tą kwotę co miesiąc i wtedy się dostaje zniżki i to jest bardzo popularne.
+ Jeżeli wiesz że będzie jak licencja jak kupujesz za rok z góry i to wiesz miesiąc albo dwa gratis tak tak tylko tutaj nie mówimy o miesiącu dwa to mówimy nawet tam czasami 30 50 procent.
+ I tylko to wymaga takiej świadomości że ok.
+ Będziemy to mieli to jest fajne dla firm które jak macie aplikację która już jest rozbudowana wiecie macie dużo mikro serwisów i wiecie że będziecie dużo mikro serwisów dokładać to z góry możecie sobie założyć że pewna pula będzie zawsze.
+ Faro gaitów będzie wam potrzebna i będzie potrzebna zawsze więc zapłacimy za nią z góry albo zapłacimy obligujmy się że będziemy po prostu płacić za to 40 procent dodatkowe zaoszczędzone.
+ To się nazywa Reserved Instances na AWS analogicznie wszystkie inni providerzy mają coś takiego i to jest myk który pozwala naprawdę zaoszczędzić kosmiczny hajs o ile się o tym wie że można to robić totalnie nie
+ użyteczny dla nas takich wiecie klientów indywidualnych jako deweloperzy dla nas to jest bez sensu dzisiaj włączony trochę wyłączony.
+ No dokładnie nawet załączę sobie na trzy godziny i wyłączę często tak to działa dla nas totalnie bezwartościowe.
+ Natomiast dla firm dla większych projektów jak najbardziej w szczególności jak mówiłeś staging environment coś w tym stylu czy osobne konta czy osobne serwery wjeżdża projekt
+ będzie trwać rok z góry bierz po prostu no tak nie ma nawet się co zastanawiać jeszcze produkcja multi az czy te czy instancje data transfer.
+ Sposobem dzisiejszego odcinka jest data transfer jeżeli jest taka firma to dobra nazwa macie dobrą nazwę lokujemy was.
+ Tak jest data transfer doliczamy i leci i to jest druga rzecz taka którą fajnie na pewno warto robić nie wie właśnie taka optymalizacja ciągła kosztów obserwowanie i właśnie
+ wykorzystywanie tych rezerw instancji. OK dobra mam te wszystkie swoje instancje wszystkie swoje serwisy po uruchamiany. Czy jest coś co można zrobić żeby to jakiś audyt przeprowadzić
+ tego wszystkiego. To jest właśnie kolejna fajna rzecz nie musisz przeprowadzać audytu ale są pewne reguły są pewne filary zasady które AWS na przykład sam daje i to są filary żeby było
+ śmiesznej. One nie są do wykorzystania na AWS wykorzystać wszędzie on-premise nie on-premise Elżur GCP kurczę jakieś VPS co tam tylko chcesz.
+ Wszędzie to odpalić nawet na moim lokalchocie mogę to mogę to wykorzystać nie i pokały będą taniej tak gdybym to przeczytał to prawdopodobnie były bytajsze.
+ Nie bo jest taki coś. Jest taki to się nazywa Well-Architected Review. Albo bardziej szeroko Well-Architected Framework. Potem mamy potem z tego jest tak zwane Well-Architected Review czyli
+ w jaki sposób tworzyć aplikację żeby ona była wysoce skalowalna utrzymywalna żeby miała dobre procesy. To tak naprawdę jest o wszystkim to nie jest tylko o tym wiesz jak klepać kod jak
+ budować infre. Tam są pytania czy wasz proces dostarczania zakłada że będziecie mieć taki ciągły iteracyjny przyrost. Czyli czy na przykład czy bazujecie
+ na Agile. Dosłownie tego typu rzeczy. Czy macie jakieś procedury opisane. Ale jest cała sekcja ogromna sekcja chyba z 10 albo 12 pytań.
+ Tak zwana Filar Cost Optimization. I tam jest wszystko opisane. Czy macie procedury które pozwalają określić kiedy jaką wielkość instancji wykorzystać czy
+ potraficie estimować te koszty. I do każdego z tych pytań jest dodany taki dobry taki lista dobrych praktyk. Jak sobie weźmiemy tak naprawdę wszystkie te 12 pytań i potem do
+ każdego tam jeszcze jest kilka różnych punktów odpowiedzi. Przestudujemy całe te dokumenty które są tam zawarte. To to jest naprawdę kosmiczna wiedza. I tam między
+ innymi właśnie jest o tym że należy monitorować koszty. Tam jest o tym że trzeba mieć alerty. Tam jest o tym że trzeba mieć proces i zrozumienie kiedy jaki
+ sposób optymalizacji wykorzystujemy. Czy rozumiemy Reserved Instances czy rozumiemy Data Transfer i tak dalej. Osoby które zaczynają z chmurą na 100 procent nigdy do tego punktu
+ nie dotarły. Na pewno nigdy nawet nie wiedziały że coś takiego tam jest. To jest na certyfikacji. Większość osób na tej certyfikacji prawdopodobnie to olewa.
+ Czytasz tylko filary bo zazwyczaj pytania są z filarów. Jakie są filary Well-Architected a nie z tego nie pytania typu jakie jest czwarte pytanie tego i tego filaru o czym on
+ mówi. Olewasz to. Lecisz równo po prostu filar filar ale jest to fajnie spisane i można sobie to jakoś poukładać.
+ To jest fajne bo to jest użyteczne do dowolnej aplikacji i potem można sobie tą wiedzę przenieść bo prawda jest taka że koszty chmury praktycznie wszędzie są liczone w taki sam
+ sposób. To nie jest tak że różni providerzy inaczej do tego podchodzą podchodzą do tego w taki sam sposób. Jeżeli rozumiesz cennik jednego to będziesz wiedzieć już zawsze na co zwracać
+ uwagę. OK ale to nie jest tak że każdy wystarczy że to przeczyta i mamy załatwione. Raczej musisz mieć tą wiedzę na temat tych wszystkich usług i tak dalej żeby to
+ wszystko zastosować co jest w tym frameworku albo przynajmniej zrozumieć to na odpowiednim poziomie. Nie tyle musisz mieć wiedzę o serwisach bo tam nie będzie.
+ Dobra tam są pewne przykłady co można wykorzystywać żeby to poprawić na AWS. Natomiast jeżeli tego wykorzystujesz ten sam framework nie na AWS to już musisz mieć tą wiedzę
+ serwisową taką konkretną. Natomiast tak trochę wiedzy jest potrzebne dlatego mówię najprostszym sposobem optymalizacji i rozumienia tego jest śledzenie tych kosztów.
+ Alerty i takie monitorowanie raz na tydzień chociażby żeby wiedzieć jak nam te koszty rosną to jest podstawa jak to masz to cała reszta wiedzy przechodzi z czasem.
+ To jest. Bo wiesz to co powiedziała że można wykorzystywać Wersela nie. Wersel to też AWS.
+ No tak. I to też pomaga zrozumieć w którymś momencie dlaczego na jakimś etapie te koszty przestają być sensowne.
+ Dlaczego jest taki próg kiedy praktycznie wszyscy deweloperzy mówią że jeżeli już jesteś na tym etapie to znaczy że masz tak super ruch i tyle zarabia że prawdopodobnie
+ masz swój team devopsowy że prawdopodobnie stacicie na to żeby przejść na kombinację CloudFront z jakimiś EKS mi czy z czymś i że to będzie tańsze i to będzie tańsze.
+ Taka jest prawda to będzie tańsze nie ma co ukrywać ale musisz mieć tą wiedzę żeby to zrobić musisz mieć wiedzę i musisz mieć pewne środki.
+ I teraz wchodzimy do tego punktu czy chmura musi być droga.
+ Zazwyczaj chmura jest droga jeżeli robimy coś źle.
+ I to tak serio jeżeli nie rozumiemy po prostu co będzie się składać na koszty bo.
+ Da się nad tym zapanować da się nad tym zapanować i lepiej to robimy im lepszą aplikację budujemy.
+ Tu też musimy mieć świadomość że dobra architektura zgodna ze wszystkimi zasadami będzie kosztować.
+ Natomiast pytanie czy musimy na samym początku mieć taką naprawdę super wiesz ekstra architekturę przygotowaną.
+ Są pewne reguły które bym się trzymał takie reguły bezpieczeństwa żeby tam nie robić akcji Pokemony 2.0.
+ Baza wystawiona publicznie ale jest dużo takich rzeczy które można naprawdę rozważyć czy potrzebujemy nie przykładowo.
+ Czy twój staging potrzebuje multiazeta. Czy twoja aplikacja produkcyjna na dzień dobry potrzebuje multiazeta.
+ Są sytuacje kiedy może się okazać że wcale nie potrzebujesz multiazeta.
+ A to ci oszczędzi kosztów i to nie tylko tych kosztów o których wiesz tylko też tych ukrytych w postaci data transferu.
+ Bingo i wiesz czy na pewno potrzebujemy przechowywać logi tak długo.
+ Domyślna konfiguracja logów mówi że są przechowywane w nieskończoność.
+ No to idealnie. No i nagle w którymś momencie się budzi że tam jest taka pozycja Cloudwatch która już nie kosztuje tam 5 centów tylko 50 dolców i się zastanawia się czemu.
+ Pewnie była podwyżka. No dobra to niech leci i tak zarabiam i tak zarabiam te 50 dolców co mi tam ale jest dużo takich punktów właśnie które z czasem
+ okazuje się że jak ich nie rozumiemy to jesteśmy zaskoczeni tą pozycją na tym na cenniku.
+ Ciekawa rzecz nie masz lambdy lambdy połączone do bazy danych do RDS one wtedy wymagają pewnej rzeczy żeby móc się komunikować z internetem żeby móc tak naprawdę
+ zrobić jakiś strzał Axios na jakieś API.
+ Musisz wykorzystać tak zwany nad gateway tak więc lambda łączy się z nad gateway ten nad gateway płacisz to jest tak naprawdę normalna EC2 za którą płacisz ona tam ma konkretną konkretny
+ koszt i tak dalej. Super nie oczywiście to na papierze to nie wygląda jakby to była EC2 ale jak wejdziemy zobaczyć że to to technicznie tam jest takie zadziałanie EC2 coś w tym stylu.
+ Ekstra. I pozycja niżej data transfer.
+ I na tym i o ile ta wartość tej EC2 będzie stała bo co miesiąc będzie się zmieniać bo raz masz 31 dni raz masz 28 raz 29.
+ Będzie stała za dzień ale będzie stała za dzień to to już data transfer.
+ I teraz wiesz nagle idziesz do cennika do tego kalkulatora który który jest tak oficjalnie nazwany ale oni to zawsze pytają ile będzie danych transferować.
+ Jasne nie tylko że ten kalkulator jest ten kalkulator jest tak zrobiony że musisz powybierać sam serwis i wiesz tam masz różne pozycje i mówisz wybierasz wybierę sobie nad gateway i wybierę sobie coś wybierę sobie coś.
+ Nie wszędzie musisz wpisywać ten data transfer z moich doświadczeń większość osób do tego cennika nie dodaje pozycji Cloudwatch.
+ Potrzebuje to nie bardzo często zapominamy o tym że data transfer pomiędzy rzeczami takimi wiesz multi az pomiędzy instancjami że jeżeli mam trzy serwery i trzy instancje jakieś tam az abc i mam bazy albo coś innego też abc i będę próbował połączyć a z c bez a i c z b.
+ To w tej kombinacji będę płacić dodatkowo tego w tym cenniku nie będzie.
+ Chyba że sam to wyklikasz.
+ Idealnie to jest sposób w jaki powstają właśnie najczęściej te dziesięciotysięczne koszty utrzymania chmury że nagle budzi się któregoś dnia kończy ci się jakiś tam free tier bo wiesz najczęściej to te błędy popełniamy jak mamy free tier bo zakładamy że wszystko jest za darmo.
+ A nagle okazuje się że w tym free tier też są limity wykorzystaliśmy je i nagle się budzimy że ale czemu mi tutaj osiem stów wzięło.
+ No tak to te free tiery to już warto sprawdzać co tam jest dokładnie więc bardzo polecam mocno zainteresować się cennikami chmurowymi ale tak naprawdę dokładnie zanim używacie zanim jakiś serwis weźmiecie i użyjecie przeczytajcie pierw cały cennik.
+ Tego serwisu od A do Z.
+ Tam są różne dziwaczne ecz kejsy na przykład jest taki w apranerze taki serwis jest bardzo ciekawy punkt że jeżeli przez konkretny okres czasu jest nieużywany to apraner skaluje zasoby do tam chyba 5 procent swoich możliwości przez to płacisz mniej.
+ Natomiast każdy request i wtedy obudzi go i znowu będziesz płacić na.
+ Więc to powoduje że wyliczenie miesięcznego kosztu apranera jest trochę trudniejsze bo nie wiesz jak często będzie częściej będzie strzelać tym więcej tak ale jesteś w stanie opłacić wyliczyć tego maksa bo zakładając że mamy pełny ruch czyli 24 godziny to zapłacimy maksymalnie tyle i tyle.
+ Dobra Adam ja miał tu jeszcze jedno pytanie. A jak jest ze świadomością klientów na te wszystkie koszty utrzymania aplikacji bo wiesz kiedyś bo jezu panie tyle pieniędzy przecież to tam hosting to 200 300 zł kosztuje.
+ I tu powiem ci wydaje mi się że niestety ale to jest bardzo niskie w sensie mało kto rozumie koszt tych mówię naprawdę mało kto rozumie koszt tych mówię.
+ Zazwyczaj są to osoby które już wcześniej albo pracowały w danej chmurze albo musiały same przygotowywać jakieś wyceny to te osoby będą rozumiały skąd z czego się bierze taki a nie taki koszt.
+ Natomiast szeroko tak spoglądając na to to raczej klientów trzeba edukować i teraz znowu jest odpowiedzialność po stronie deweloperów po stronie architektów. Cloud inżynierów żeby potrafić wytłumaczyć dlaczego to będzie tyle i tyle kosztować albo jakie mamy opcje żeby to było tańsze kosztem czego nie bo to zawsze będzie kosztem czegoś.
+ Jeżeli wybieramy a to będzie taniej ale nie wiem na przykład nie będziemy mieli multi az pytanie czy potrzebujecie na MVP na prototyp multi az czy jeżeli aplikacja nie będzie działać przez 30 minut to czy to jest koniec świata czy to po prostu może tyle nie działać.
+ Czy jeżeli powiesz jest coś takiego jak SLA. AWS też udostępnia i AWS udostępnia SLA swoich usług więc mniej więcej jesteś w stanie powiedzieć klientowi że na przykład taka i taka usługa w ciągu roku może nie działać przez nie wiem jeden dzień a taka i taka nie będzie działać w ciągu roku przez 5 dni teraz czy to jest problem czy to nie jest problem i teraz co jeżeli te dni kiedy to nie będzie działać to jest na przykład Black Friday.
+ To wtedy pewnie jest problem dla większości klientów pewnie tak ale chodzi o taką wyedukowanie wszystkich nie przejście tak naprawdę bo to co bardzo często o co jesteśmy proszeni to powiedzcie nam ile to będzie kosztować nie no spoko między pięć a pięć tysiące dolarów między pięć a nie skończono się trochę bardziej to jest pięć a nie skończono się niestety.
+ Natomiast wiesz temu dajesz pewne zakresy mówisz że jeżeli to będzie taki ruch i dlatego bardzo często prosimy o to i ilu planujemy mieć użytkowników i tak dalej bo na podstawie tego próbujemy wziąć taką naszą trochę kryształą kulę i sprowadzić tutaj czary mary.
+ Ok to będzie tyle i tyle to się tak da z taką kryształą kulą da się i z kalkulatorem tylko z ekselem i z ekselem. Tak wymaga to trochę poświęcenia i elastyczności ale ostatecznie się da natomiast nie będzie to wartość która będzie taka w pełni mierodajna ale można dać jakieś przybliżone wartości tak to jest bardziej wartość że mniej więcej zakłada i że może być tyle plus minus 600 procent.
+ Przy takich samych liczbach które daliśmy o ile nie zmienią się liczby że na przykład nie wiem nagle nie przyjdzie wam dziesięć razy więcej klientów to będziecie płacić jak będzie dziesięć razy więcej klientów to możesz pomnożyć to razy dziesięć i to będzie maks.
+ No ale wiesz to wtedy też w biznesie czasami jest to fajnie przeliczyć że nie dobra obsługa jednego klienta to jest tyle i tyle dolarów.
+ Tak to bardzo często konwertują sobie że to jest marsza po prostu i na takiej zasadzie to liczą ile jaki procent naszych kosztów chmury jaki procent naszego zysku będzie zjadany przez koszty chmury dla tego jednego jednostkowego klienta.
+ To akurat jest dobry pomysł żeby tak robić żeby rozumieć właśnie w taki sposób koszty chmury a nie w taki sposób że to jest samochód za który zapłaciliśmy raz i on się nigdy nie popsuje i nigdy go nie trzeba tam zatankować i on już w ogóle nic nie trzeba w nim robić.
+ Dokładnie bo czasami mam wrażenie że tak wiesz tak jest postrzegana chmura że tam nic nie będzie trzeba już robić.
+ No płacę co miesiąc dlaczego to się zmienia. No dokładnie przecież miesiąc wcześniej też co miesiąc płacę tyle samo raz korzystam więcej raz korzystam mniej.
+ No właśnie więc bez sensu koszty chmury to jest ciężki temat tak ten odcinek to dobitnie pokazał.
+ No niestety tak jest ale nie hejtujemy chmury nie hejtujemy bo to nie jest tak że ona musi być droga naprawdę musi kosztować nie musi być droga kosztować zawsze będzie.
+ Ale nie musi być droga nie w zależności od pewnych sytuacji po prostu wiesz to co powiedziałem nie serwerless będzie tani o ile wiemy jak go z jakimi usługami łączyć nie.
+ Jeżeli połączymy sobie serwerlessa z DynamoDB a nie z RDS to tak naprawdę do ogromnego poziomu wykorzystania aplikacji mamy wszystko za darmo.
+ Naprawdę nie tam nie są takie limity na free t że zawsze że naprawdę musimy mieć niezły ruch na aplikacji żeby zacząć generować jakieś koszta.
+ Jak zdecydujemy się na RDS to już musimy płacić za serwer nie bo to jest instancja już nie ale jeżeli się nie zdecydujemy pójdziemy w DynamoDB i połączymy to ze strójką z Cloud frontem.
+ No to wiesz okaże się że ta stronka na froncie i ten back end zrobiony kosztem wyższego latensji z kosztem jakiejś konieczności nauczenia się innych narzędzi naprawdę będzie super tanie.
+ Natomiast w którymś momencie jak nabierzemy odpowiednio dużo ruchu to się okaże że to już nie będzie takie tanie i trzeba to się wtedy przeniknąć i wtedy trzeba po prostu zrobić migrację na coś innego i wtedy trzeba rozumieć.
+ OK jesteśmy na poziomie że robimy Rezervative Instances czy nie monitorujemy koszty czy nie monitorujemy.
+ Największe ryzyko wśród klientów które widać zazwyczaj to jest że wielu klientów ma jest przyzwyczajone do tego że ma darmowe kredyty i wiesz i nagle któregoś dnia się budzi bo te kredyty się skończyły.
+ Te wsparcie AWS a które możesz dostać się skończyło a ty przez ten okres kiedy nic nie płaciłeś to wykorzystywałeś to na maksimum największe możliwe instancje największe bazy tutaj nie patrzyliśmy w ogóle na data transfer i nagle 10 tysięcy i tak patrzeć po prostu.
+ Faktura. Dobra wracamy na VPSa stawiajcie pod biurkiem trzeba serwer budować. Tak jest to mamy to tak jest dlatego polecamy wam pamiętajcie logowanie pamiętajcie alerty i monitorowanie podstawa jak to będziecie robić to nagle nie będziecie mieli kosmicznego rachunku i kilka alertów nie jeden.
+ No wasze pieniądze będą bardziej bezpieczne dokładnie niebezpieczne tylko bardziej bardziej bezpieczne nie będą super bezpieczne ale będą bardziej bezpieczne co i tak może być dalej że są niebezpieczne ale może tak być.
+ Myślę że na tym możemy kończyć dzisiejszy odcinek z takich rzeczy. Jeżeli chcecie więcej poznać chmury więcej zrozumieć to śmiało możecie pisać do mnie do Andrzeja z chęcią wytłumaczymy wam jak tak naprawdę te koszty działają pomożemy wam nawet jeżeli będzie potrzeba przeliczyć ile coś może kosztować wytłumaczyć dlaczego tak jak mówiliśmy edukacja edukacja edukacja.
+ Śmiało możecie o takich rzeczach pisać na naszym Dyskordie TSH I/O / programowanko śmiało możecie pisać do nas na maila podcast małpa TSH I/O no i oczywiście linkiny.
+ Tak jak najbardziej do dyspozycji.
+ Wysoka dostępność.
+ Nasze linkiny są to co jeżeli tak naprawdę podoba wam się te treści to zostawiajcie komentarze dawajcie lajki dzwoneczki suby.
+ Wszystko to jest dla nas fajne wartościowe.
+ No i co Andrzej myślę że możemy na tym zakończyć.
+ Tak jest to dzięki wielkie i do usłyszenia.
+ Cześć.

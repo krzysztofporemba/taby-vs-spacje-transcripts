@@ -1,0 +1,194 @@
+ Witam Cię w podcastie "Tabby vs. Spacie".
+ Miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą i rozmawiamy o tym bez czego nie ruszysz dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie". Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szefdział frontend w The Software House.
+ Andrzej, pamiętasz jak byłeś juniorem?
+ Stary, ja się urodziłem seniorem.
+ Tak myślałem, nie? Jak to było? Przypadek Benjamin'a Bottona, tak?
+ Ale nie, no pamiętam, pamiętam. Wszystko musiałem uczyć. A co?
+ No, bo się zastanawiam czy wiesz po czym rozpoznać albo po czym rozpoznajeś, że w sumie już nie jesteś juniorem, tylko jesteś midem albo w ogóle seniorem.
+ O, świetne pytanie. To zależy jak bardzo duży imposter syndrome ktoś ma, ale myślę, że tutaj głównym wyznacznikiem może być doświadczenie.
+ No okej, i właśnie myślę, że to jest taki temat, którym wiem, że wiele osób na to pytało, nie? Jak w ogóle wygląda taki rozwój programisty, ale też po czym rozpoznać, że ktoś jest juniorem, ktoś jest midem, ktoś jest seniorem i co w ogóle na tych poziomach się w pewnym stopniu oczekuje, nie?
+ I jak taka ścieżka rozwoju typowego programisty może wyglądać i co? No generalnie po prostu jak tutaj się przygotować, nie?
+ No myślałem się, że to będzie bardzo użyteczne dla wielu osób na rozmowach o podwyżki.
+ Tak, na dyfersjacyjnych i tak dalej, ewaluacji.
+ Więc nie musicie dziękować.
+ Dobra, ale nie zdradzimy wszystkich sekretów, więc nie zdradzimy klucza do egzaminu na awans.
+ Ale to by było ciekawe, potem byśmy mogli zaistnieć na jakimś super ekspresie czy gdzieś, nie? Zdradzili tajemnicę awansu na seniora, nie?
+ Konkurencja ich nienawidzi. Zarząd ich nienawidzi, o, to by było.
+ Zarząd ich nienawidzi, tak by było.
+ No dobra, ale teraz tak, no mamy tego juniora, mamy mida, mamy seniora i później zawsze mamy jeszcze coś tam wyższych ekspertów, menadżerów, architektów i tak dalej.
+ To sobie jeszcze za chwilę o tym rozmawiamy.
+ Czy wydaje mi się, że ten fundament, junior, medium, regular, jak tam zwał, tak zwał, senior jest bardzo stabilny, nie? I możliwe, ja bym się jednak skupił pewnie na tym.
+ Co dokładnie, na tych trzech.
+ Jak to wygląda, co tak naprawdę oczekujemy od takich osób, co uważamy, że takie osoby powinny umieć, zarówno od tego aspektu, nie wiem, takich technicznych, nie?
+ Ale pewnie też wchodzi też w inne kompetencje, które zakładamy, że takie osoby mogą mieć.
+ No tak, na pewno się pojawią też kompetencje miękkie i tak dalej.
+ Jeśli chodzi o kompetencje techniczne, no to wiadomo, tutaj w zależności od technologii, na każdym poziomie powinniśmy mieć, być nauczeni pewnego zestawu kompetencji technicznych.
+ I wiadomo, junior, który się cały czas rozwija, powinien czerpać jak najwięcej wiedzy od swoich starszych kolegów, czy to poprzez code review i tak dalej.
+ I zbierać to doświadczenie, aż w pewnym momencie stanie się na tyle już samodzielny, że etap pomoc będzie coraz mniej potrzebna.
+ No i wydaje mi się, że to jest ten pierwszy taki etap tego przejścia, z wyjścia spod skrzydeł starszych kolegów i tak dalej, nie?
+ Tak, czyli rozumiem, że tak naprawdę taki poziom juniora to jest taka osoba, która raczej nie zrobi tego zadania, które zostaje mu przydzielone tak od A do Z, bez pomocy sama.
+ Tylko, że na pewno będzie musiała się z kimś skonsultować, ktoś będzie musiał to nadzorować, podrzucić pewne jak to rozwiązać, potem sprawdzić, czy to zostało dobrze rozwiązane.
+ Znajmniej to pewnie trochę czasu, no ale jednak głównym celem tej osoby na tym stanowisku, no to mimo wszystko jest takie czerpanie uczenia się wiedzy od innych.
+ Jak najbardziej. No i nie myjmy tutaj, wiesz, zadania z jakąś tam małą rzeczą do zrobienia, tylko zadanie, nie wiem, powiedz tą część projektu, żeby nie było, że ktoś potrafi zrobić sam przycisk i "hej, jestem idem".
+ Natomiast moment, kiedy ktoś, nie wiem, dostaje właśnie znowu zadanie, ale już w pewnym stopniu sam proponuje jak to rozwiązać, sam to ciągnie od takiego od A do Z.
+ Jasne, pewnie musi skonsultować pewne rzeczy dalej, nie? Ale widać już po prostu taką odpowiedzialność za tę część, którą otrzymał do zrobienia, to traktujemy jako moment przejścia na mida, dobrze rozumie?
+ Tak, ja bym w tym kierunku szedł. I co ważne tutaj jeszcze, skupiłbym się na takich rzeczach, jak te doświadczenie i przewidywanie pewnych rzeczy, które mogą się spotkać już, nie?
+ Czyli ta wiedza, którą wyniosłeś na tym poziomie juniorskim przez jakiś okres czasu, też spotkałeś się z różnymi problemami, sytuacjami i tak dalej i już powinieneś być tego nauczony.
+ Wydaje mi się, że to stwierdzenie, doświadczenie, które wcześniej miałeś, tutaj się będzie bardzo mocno, bardzo często przejawiać i bardzo często będzie na awansach na każdy poziom będzie tak naprawdę się jednak tutaj pojawiać, nie?
+ Bo to jest bardzo fajnie, jeżeli ktoś na poziomie mida już miał doświadczenie, brał udział w jakichś deploymentach, brał udział w projektowaniu pewnych systemów, tak żeby np. rozumieć, gdzie postawić, co warto logować na przykład, co warto wyświetlać w logach.
+ Bo jak ważne jest, żeby w ogóle logi, które wrzucacie do aplikacji na przykład na back-end, nie? To ja będę patrzeć z punktu widzenia back-endu. Jak ważne jest, żeby one były użyteczne, czytelne, pozwalały nam dawać wartość do debugowania.
+ Ja na przykład bardzo lubię, jeżeli osoby na poziomie dewelopera miały już takie doświadczenie w rozwiązywaniu problemów produkcyjnych, nie?
+ Coś, co wiesz, tam nagle jakiś krytek się pojawił, żeby zrozumieć pełne flow, okej, jak zareagować, żeby potem nie było paniki, nie?
+ Bo dla mnie po prostu to jest osoba, której mogę zaufać, że jeżeli dam jakiś temat, to ona go pociągnie, ona taka pełna kultura DevOps, nie?
+ Że wiesz, pierwszy mi pomoże pokazać, jakie rozwiązanie to będzie, potem to zaimplementuję, potem też będzie monitorować, czy to działa, będzie się interesować tym zadaniem, czy to zadanie dalej działa.
+ I też jednocześnie, jeżeli będą jakieś problemy, to nie będzie się bała pomóc, nie? Juniorzy dla odmiany, dla mnie to są bardzo często osoby, które bardzo chciałyby pomóc,
+ ale w tym momencie nie wiedzą jak i nie mają takiej pewności siebie, żeby pomóc, nie?
+ Ale często też u juniorów widać właśnie taki fajny ten zapał do pracy taki, że "o, ja wszystko wiem, ja wszystko wiem", a potem jest takie zderzenie "jednak nie wiem", nie?
+ Rzeczywistość jest taka, że bardzo często właśnie juniorzy szybciej się biorą do roboty niż powinni, czasami pewne rzeczy trzeba przemyśleć, zaprojektować
+ i dopiero je zaimplementować, a nie rzucić się na ten kod, naklepać 5 tysięcy plików, a potem w Code Review dostajesz informację, że 4999 z tych plików wywalamy, zostawiamy ten jeden, bo tylko ten będzie istotny.
+ Ale ja ci powiem, ja na przykład sobie to bardzo, bardzo cenię, bo juniorzy przez to, że nie mają jeszcze tych utartych gdzieś tam, wiesz, tego doświadczenia, że to się nie uda, to się nie uda, oni często mają takie nieszablonowe myślenie, które czasami tych starszych kolegów może doprowadzić do rozwiązania sytuacji, nie?
+ Ale to jest super, nie?
+ Tak, to jest super, raczej generalnie to jest taka pewna teoria, ale pamiętajcie, że jak wchodzicie do nowej firmy, to pierwsze trzy miesiące to jest najlepszy czas, który nowa firma powinna wykorzystać właśnie wyciągając od was pewne doświadczenia z innego miejsca, bo wtedy jeszcze nie rozumiecie tych praktyk, które są w nowym miejscu, jeszcze ich nie wchłonęliście, więc próbujecie robić rzeczy po staremu, nie?
+ I teraz, to, że robicie je po staremu, to nie znaczy, że robicie je źle, możliwe, że robicie je po prostu inaczej i możliwe, że to inaczej jest lepsze niż to, co jest tak naprawdę w obecnej firmie.
+ No, dokładnie.
+ I tak samo jest z juniorami, że oni pewne zaprzeczają pewnemu status quo, nie? Że dorzucają takie pytania, które potrafią wyprowadzić z równowagi, ale to jest ich zadanie, nie? Żeby właśnie zadawać pytania, takie głupie pytanie dlaczego, nie?
+ Jeżeli ktoś nie potrafi wam wytłumaczyć dlaczego, to nie znaczy, że on się, że on nie wie czy coś, nie? Tylko po prostu nigdy się nad tym nie zastanawiał, bo nie musiał, bo po prostu tak jest w firmie, nie?
+ Natomiast to, że ten fakt, że w ogóle zadawajcie często pytania dlaczego, to zobaczycie jak ludzie reagują i jak to bardzo wpływa na wymyślanie pewnych rozwiązań.
+ No, ale właśnie powiem ci, mam takiego jednego pracownika, który właśnie jak prowadzi bootcampy albo dostaje jakiegoś uniora do projektu, to on się bardzo cieszy i wie, że będą takie pytania dlaczego, więc jak chce komuś coś wytłumaczyć, to sam najpierw sięga po tą, wiesz, całą dokumentację.
+ On wie, że to działa, nie? Ale broni się przed tymi pytaniami dlaczego, żeby nie był zagięty, to właśnie zawsze sięga do dokumentacji, sprawdza sobie wszystko i żeby udzielić pełnej, kompetentnej odpowiedzi, nie?
+ Ale to jest właśnie pewne zadanie uniora, nie? Unior zadaje dużo pytań, jednocześnie to nie zależy na wszystkich odpowiedzi, więc stymuluje tak naprawdę...
+ - Rozwój jednej i drugiej strony, nie? - Tak, tych osób na takim poziomie regular, medium, senior, a nawet architektów i wyżej, nie? Stymuluje tak na pewno rozwój tamtych osób, bo one muszą cały czas być trochę zaznajomione z pewnymi rozwiązaniami, nie?
+ - Dokładnie, dokładnie. - No dobra, ale to jaka jest różnica między dev'em a senior'em?
+ Ok, i tu jest fajna rzecz, chyba troszeczkę o tym powiedzieliśmy. Dla mnie ten mit, on ma już to doświadczenie, on wie jak to robić, tu właśnie powiedziałaś nam jakieś doświadczenie z produkcją, z deploymentem i tak dalej.
+ Ale senior potem jest o krok dalej. Senior wie, dlaczego to robimy, jak to działa, co tam jest pod spodem i tego doświadczenia ma jeszcze dużo więcej, a oprócz tego jest w stanie zaopiekować się tymi ludźmi, pomóc im.
+ Potem tam dochodzą już tam te wszystkie aspekty miękkie, biznesowe i tak dalej i tak dalej, ale jeśli chodzi od tej strony technicznej, to właśnie midzi często wiedzą z czego korzystać, ale nie zawsze wiedzą na przykład dlaczego albo co się dzieje gdzieś tam na dole, a seniorzy już tą wiedzę powinni raczej posiadać.
+ Ja bardzo często widzę coś takiego, że taki mid to jest, tak ujmując, taki bardzo dobry koder. On będzie świetnie klepać kod, naprawdę będzie znać wzorce projektowe, będzie, na pewno teoretycznie będzie je znać, natomiast nie do końca jest tak, że będzie zauważać pewne rzeczy odpowiednio wcześniej dalej.
+ Senior ma doświadczenia, przeżył już kilka bądź kilkanaście projektów, to jest istotne, to jest coś, z czego się nie da zastąpić i tu musicie być tego świadomi, że senior musi mieć doświadczenie życiowe, naprawdę doświadczenie życiowe, wiele sytuacji przeżyć.
+ Krytyki na produkcji, wywalenie się jakichś buildów, niedziałające deploye, jakieś sytuacje, które mimo wszystko są stresowe i on sobie po prostu będzie potrafił z nimi dawać radę, sytuacje kryzysowe w zespole, to też jest coś, co dobrze, żeby senior potrafił zareagować.
+ Prowadzenie pewnych spotkań, refinementy, odzywanie się na nich. Dla mnie na przykład na beckendzie istotne jest, żeby senior też miał pewien zakres wiedzy architektonicznej i to takiej, że potrafi projektować systemy od strony, żeby były po prostu niezawodne, czyli rozumieć pewne wzorce architektoniczne, kiedy one mają sens, rozumieć pewne technologie i sens ich użycia,
+ żeby nie mówić, że róbmy DDD, bo DDD jest fajne, tylko rozumieć, czemu DDD robić. To jest właśnie ta różnica, że mit przyjdzie i powie mi, że czemu nie robimy DDD, bo ja chcę robić w projekcie DDD, albo zacznie robić to DDD w projekcie, a potem wszyscy się będą pytać dlaczego, bo tak przeczytałem na konfie, że gdzieś byłem, że jest fajnie. Tak posłuchałem na tabę versus pacje, mówili, że DDD jest super.
+ Mówiliśmy kiedyś? Kiedyś mówiliśmy. OK. I wiesz, z drugiej strony przyjdzie senior i powie, no dobra. Super, ale nie tu. Możemy robić DDD, ale tutaj to nie ma sensu, nie mamy tego, tego i tego i tego, nie będzie z tego wartości, zróbmy to tak i tak, nie? Dobra, a ja bym tu jeszcze poruszył jeden aspekt, właśnie już parę razy z tym spotkałem, czy ktoś jest seniorem w jednej firmie, a w drugiej?
+ Niekoniecznie. I na przykład, jak ktoś ma, nie wiem, x lat doświadczenia w jednej firmie, jakiejś tam produktowej, gdzie siedzi ciągle w tym samym projekcie, coś się tam rozwija, jest jakaś utrzymaniówka, OK, spotkał się z problemami jakiejś tam, wiesz, problemów na produkcji, czegoś tam, ale na przykład nie zmieniają w ogóle architektury aplikacji, nie rozwijają tego, nie idą z jakimiś tam, wiesz, nowymi trendami i tak dalej, a poza pracą?
+ Nie do końca mają ludzie czas, żeby siedzieć tam, dokształcić, porobić jakieś własne site projekty. I często takie osoby, jak przychodzą na przykład do nas na rekrutację, no mogą być na trochę niższym poziomie niż my sobie oczekujemy od seniora.
+ Ja nie, wiesz, nie ujmuję tym ludziom, bo oni naprawdę mają doświadczenie, tylko to jest doświadczenie takie sfokusowane na jedną architekturę, jedno rozwiązanie i tak dalej. I na przykład moim odczuciu, oni nie są na takim poziomie, nie mają tej wiedzy, dlaczego tam się dzieje coś tak na dole, nie, tak robimy od lat i tak po prostu jest, nie.
+ To niestety, ale jest problem i to będzie problem branży i myślę, że to będzie problem zawsze, bo to jest ocena, kto jest seniorem, gdzie, jakie są oczekiwania, wymagania jest bardzo subiektywne.
+ W jednych firmach lead deweloperem zostaje się po tym, że jest się osobą, która zna najlepiej projekt i po prostu liczy się staż, nie, że po prostu jako jedyny jesteś tam tak długo, że...
+ Tylko ty wytrzymałeś.
+ Wiesz, gdzie są te smoki, tak, dokładnie. Przeżyłeś wszystkich innych, nie, więc jesteś lidem od tego momentu. W innych firmach będzie to ciągnęło za sobą pewne wymagania wiedzy, nie, i tak samo jest seniorem, tak samo jest devem, nie, że jeżeli tym czynnikiem w pewnym stopniu jest czas bycia w danym projekcie i kiedyś to było w ogóle popularne, pamiętam, że senior to 5 lat, mid to 3 lata, nie, coś w tym stylu, nie.
+ To jest awans za staż, tak zwane.
+ Tak, i że to było bardzo popularne, nie, natomiast trochę się od tego odchodzi, widzę, że coraz częściej jednak patrzy się na realną wiedzę, nie na doświadczenie w takim aspekcie, natomiast to doświadczenie dalej ma znaczenie, bo to doświadczenie ma tak naprawdę symbolizować przebycie pewnych sytuacji, no w ciągu 5 lat jeżeli ktoś nigdy nie robił deploymentu od zera całej aplikacji, no to znaczy, że coś poszło nie tak.
+ Tak, no okej, dobra, no a właśnie co dla takich ludzi, jak zdobywać te kompetencje, bo dla mnie oprócz tego, że uczymy się właśnie poprzez code review, poprzez pracę w różnych projektach, poprzez swoje jakieś state projekty, dochodzą jeszcze warsztaty, w których warto być udział, firmy często organizują wewnętrzne, my mamy masę takich warsztatów wewnętrznych, robimy też warsztaty na zewnątrz, inne firmy też pewnie to gdzieś tam robią, co jeszcze może być, szkolenia, konferencje.
+ Tak, ogólnie rzecz mój mówiąc, warsztaty są różne, bo są warsztaty płatne, są warsztaty darmowe, przykładowo AWS ma bardzo duży dostęp do warsztatów za darmo, prowadzonych przez ich specjalistów, tak długo jeżeli jakaś firma jest partnerem AWS, ewentualnie nawet indywidualnie też da się to znaleźć, i po prostu warto sobie poszukać i na takie warsztaty chodzić, bo to bardzo mocno buduje pewne kompetencje.
+ Są, no dobra, są rzeczy płatne, które też są fajne, ostatnio mieliśmy wysyp wszelkiego rodzaju kursów, takich wiecie, długoterminowych, które trwały tam po 3, 4, 5 miesięcy, co tydzień jakiś tam nowy content, było coś takiego o architekturze, widziałem o AWS, o Kubernetes, o Dockerze, jest tego multum. My sobie na przykład falimy te rzeczy, bo to jest wartościowa wiedza, którą po prostu nasi ludzie potrafią.
+ Potem mogą wykorzystywać, to jest też wiedza, która się po prostu przydaje.
+ Dokładnie.
+ I no niestety tutaj tak wydaje mi się, że trzeba powiedzieć, jeżeli wasza firma nie jest w stanie wam zapewnić rozwoju, no to musicie sami o to zadbać i nikt wam tego nie da, nie, najgorsze to jest jednak się zasiedzieć w pewnym miejscu na dłużej, bez, i tu nie mówię o miejscu w formie takiej, że nie wiem, pracować w jakiejś firmie długo, bo to nie jest problem.
+ Problemem jest po prostu zasiedzieć się, tak nazwijmy to intelektualnie, wiedzowo w pewnym miejscu i po prostu zakładać, że tak pozostanie powsze czasy, a potem się budzimy, że Flash i Action Script już przestaje być wspierane i za pół roku tracę pracę.
+ Tak, no to jest tak, trzeba śledzić ten rynek cały czas, bo ten rynek się ciągle zmienia i nawet jak pracujesz właśnie w firmie produktowej, gdzie masz jeden projekt i tak dalej, to powinieneś walczyć o tą aktualizację, o ten refactor, o to ciągłe zmienianie tej technologii, no bo to rozwija też, daje jakieś tam dodatkowe aspekty dla firmy.
+ Także jak najbardziej, no i nie zrzucać zawsze tej odpowiedzi, bo ja jestem w jednym projekcie od 5 lat, ale jeszcze jest masa innych miejsc, gdzie można się nauczyć i doszkolić.
+ Ja bym zrozumiał, gdyby coś takiego mi powiedział regular developer, tak szczerze, to jest coś, co ja bym potrafił zrozumieć, że OK, dobra, jesteś w tym projekcie od tylu lat, przechodzisz dalej na regulara, to znaczy, że ktoś Cię jeszcze nie nauczył jak się uczyć,
+ albo jak bardzo istotne jest, że sam powinieneś dbać o swoją ścieżkę, nie, a więc jeżeli przechodzi do mnie jakiś taki senior, nie, to dla mnie to jest trochę zaskoczenie, bo jednak od seniora oczekuję właśnie, że to jest też osoba, która w pewnym stopniu ona wie, których rzeczy powinna się uczyć, a ja jako manager bardziej wskazuję jeszcze te dodatkowe,
+ albo pomaga mi znaleźć sposoby, w jaki sposób się tego nauczyć, nie.
+ Tak, znaczy wiesz co, to chyba właśnie tutaj dochodzimy do punktu naszych celów rozwojowych dla pracowników w firmie, no jak najbardziej, i to nieważne jaki masz projekt, nie, ale to zawsze da się coś...
+ A wiesz o tym, że ponoć cele rozwojowe są elementem jakiejś certyfikacji ISO?
+ O, widzisz, no nie wiedziałem.
+ No właśnie ostatnio się dowiedziałem, że ta certyfikacja 27001, coś w tym stylu, ona ponoć wymaga, że muszą być indywidualne plany rozwojowe pracowników, więc jeżeli chcecie mieć firmę, która ma te...
+ To szukajcie firmy z certyfikatem.
+ To szukajcie firmę z certyfikatem, nie.
+ O, to jest dobre, to jest dobre. No okej, dobra, bo tutaj idziemy też, już bym tak przeszedł troszeczkę z tych kompetencji twardych,
+ jeszcze do tych kompetencji miękkich, bo to jest też bardzo ważny aspekt w moim odczuciu, szczególnie na tych stanowiskach seniorzkich, czyli komunikacja w zespole, komunikacja z klientem.
+ Tak, generalnie prawda jest taka, że seniorzy są prawie zawsze wyeksponowani na klienta, nie, tam juniorzy to mogą być ukryci, developerzy to tak, mogą się pojawiać...
+ Mają szansę zabłysnąć.
+ Zabłysnąć, dokładnie, ale prawdziwy ciężar tej komunikacji prawie zawsze będzie na seniorach, nie.
+ Tak, tak, więc to jest must have na tym stanowisku.
+ Więc na tym poziomie to już naprawdę trzeba umieć rozmawiać z biznesem, nie.
+ I to jest... Ja nawet bym poszedł dalej, że czasami nawet warto się zainteresować technikami prowadzenia warsztatów, chociażby po to, żeby mieć chociażby jakiś punkt odniesienia,
+ jak coś takiego może wyglądać i pewne z tych rzeczy spróbować zastosować, nie.
+ Tak, no i nie patrzeć na projekt tylko z perspektywy kodu, nie, to jest rzecz, bo ten klient potrzebuje doradcy biznesowego również, nie, czy ty masz mu doradzić, że "Hej, słuchaj, to rozwiązanie lepiej zróbmy w ten sposób, to będzie dużo tańsze, będzie efektywniejsze i tak dalej".
+ Także to jest na pewno ważny aspekt. No, jeśli pracujecie w firmie, która robi projekty dla kontrahentów zagranicznych albo pracujecie w zagranicznych firmie, no to wiadomo, ten angielski to jest też must have, czy inny język obcy.
+ No i ta komunikacja, jeszcze tutaj bym szedł troszkę dalej w tą komunikację w zespole, czyli umiejętność dawania feedbacku, bo jednak ci wszyscy programiści level niżej albo dwa levely niżej, czyli ci juniorzy midzi, zawsze będą przychodzić do was.
+ Tak, i generalnie warto pamiętać, że tak jak dzieci patrzą na rodziców i uczą się od rodziców, tak juniorzy uczą się od seniorów i powtarzają ich zachowanie.
+ Tak, jesteś dla nich wzorcem.
+ Tak, jesteś dla nich wzorcem.
+ Wzorzec seniora.
+ Jeżeli senior naprawdę swoim zachowaniem, nie wiem, narzeka na projekt, to przejdzie w dół, momentalnie to przechodzi w dół, nie?
+ To trzeba troszkę rozumieć, kiedy i do kogo narzekać na przykład, albo co warto mówić na głos, a co warto jednak powiedzieć w, nie wiem, w jakiejś bardziej zamkniętej grupie z tech leadem czy z kimś, nie?
+ Tak.
+ Pamiętajcie, że po tym też rozpoznaje się seniora, że potrafi też pewne sytuacje, nie wiem, jeżeli, nie wiem, dwie osoby w zespole zaczą się kłócić, przekrzykiwać, to senior też będzie tą osobą, która to przyhamuje albo przynajmniej spróbuje przyhamować i tą atmosferę oczyści, nie?
+ To są bardzo trudne umiejętności. Mało kto w IT taką umiejętność posiada w tym momencie, natomiast to są bardzo wartościowe umiejętności.
+ Tak.
+ Ten kto to ma, ten kto jest takim prawdziwym liderem projektu, bo to o kogoś takiego chodzi, nie? Nie, że jesteś seniorem tylko po to, że tam sobie klepiesz kot, nie? I tyle z doświadczenia, tylko, że też ludzie na was patrzą jako właśnie takich, o, że to jest ten, z którym to będę konsultował, bo on się tu zna, on jest dobry, nie?
+ Tak. I przyjdą zawsze do ciebie.
+ Tak, ze wszystkim, nie tylko z problemami technicznymi, ale też po prostu, jak mają jakieś problemy, to warto pamiętać, że mając ten autorytet, bardzo łatwo jest go wykorzystać w sposób, który spowoduje, że atmosfera w projekcie się zmieni, nie?
+ Zarówno w pozytywnie, jak i negatywnie, nie?
+ Tak, tak.
+ To tak naprawdę zależy od was.
+ No tak. I tutaj faktycznie te jakieś swoje kręcenie nosem czy coś warto zachować dla siebie, ewentualnie właśnie przegadać w jakimś innym gronie, żeby nie nakręcać też innych...
+ Dlatego właśnie kompetencje miękkie i umiejętność właśnie takiego czytania trochę emocji i poruszania się w tym trudnym świecie emocji jest megawartościowe, nie?
+ No ale właśnie, nie? Bo jak w ogóle wygląda teraz taka ścieżka typowa rozwoju dla juniora, mida, seniora?
+ No zakłóżmy, że zostajesz seniorem i co potem?
+ No właśnie, to jest dobre pytanie, co potem? No, wydaje mi się, że mamy kilka opcji. Mamy właśnie opcje typu bardziej takie miękkie, czyli iść w jakiegoś menadżera, team lidera, jak zwa zależności od firmy, czy już bardziej w zarządzanie ludźmi, przeprowadzanie rozmów one on one,
+ zbieranie feedbacku, pomaganie, dbanie o cele rozwojowe, ale dalej jesteś gdzieś tam osobą, która... wsparcie sprzedaży, wsparcie zarządu, różne rzeczy związane z firmą, z tym jak ta firma funkcjonuje,
+ czyli ta ścieżka bardziej menadżerska, no albo można iść w stronę bardziej techniczną, czyli czy to na przykład w architekta, czy w jakiegoś lead developera.
+ Ja ostatnio spotkałem piękną nazwę Staff Software Engineer i dla mnie, jak to usłyszałem, to mówię, kurczę, to jest ktoś od rekrutacji, nie? Bo jest Staff.
+ A okazuje się, że to jest osoba techniczna, która z rekrutacją to w sumie praktycznie nic nie ma wspólnego i to było ogromne zaskoczenie.
+ No tak jest. To wiesz, to czy wszyscy engineering, menadżerowy i tak dalej, ale ta rola, o której mówisz, to rozumiem, że to jest ten taki, kurczę, jakby to nazwać mini-architekt?
+ Coś w tym stylu. Właśnie to jest ciekawe, że to jest opisywane jako osoba, która w obrębie jednego, dwóch zespołów, można powiedzieć, dzieli się tą, waliduje tą wiedzę technologiczną,
+ dzieli się pewnymi mechanizmami, pomaga w projektowaniu pewnych POC, ta osoba może trochę kodzić, ta różnica się może tam być, to może być różna,
+ ale ona na przykład w ogóle nie myśli o tym, żeby robić jakieś, wiecie, spotkania weekly, feedbackowe one on one, nie, ona myśli o technologii i rozwiązywaniu problemu biznesowego technologicznie,
+ tak jak, no, architekt, który jest na takim poziomie, wiecie, rozwkminiania całego rozwiązania wysoko, tak high-levelowo dla całego projektu, nie?
+ I więc to jest troszkę niżej, na poziomie zespołu, to nie jest architekt, ale widzę, że w wielu firmach to się pojawia i to znaczy, że prawdopodobnie to nieźle funkcjonuje.
+ No tak, ale powiem ci nawet, u nas widać, że często jest potrzeba jakiejś szybkiej konsultacji, pomocy i to faktycznie nie musi być cała architektura, o, nie wiadomo,
+ co tam, wiesz, będzie, będzie, będzie wyczyniało w tym projekcie, tylko przepracować jakiś tam, nie wiem, kawałek aplikacji, bo, nie wiem, w tym sprintie mamy taki problem,
+ słuchaj, pomożesz nam, super, nie? U nas to trochę robią architekci, powiedzmy sobie szczerze. Tak, u nas to robią architekci. I czasami też nawet team manager'owie, którzy też mają wiedzę technologiczną.
+ Tak, tak, tak, dokładnie, więc to trochę zależy od firmy, nie? Natomiast widać, że ten staff, software engineer, on zaczyna rosnąć w różnych...
+ Tak, znaczy widać, że ta rola jest mega potrzebna. Tak, tak, to widać, niezależnie od tego, czy ją masz, czy nie, to widać, że to jest...
+ To jest taka potrzeba. I dopiero po pewnym czasie zaczynasz, widzisz, że to było potrzebne, jak to zaczynasz wdrażać i już to masz, nie?
+ O, i właśnie, i teraz, czyli właśnie doszliśmy do momentu, że robisz coś, ale niekoniecznie masz to nazwane, nie? Czyli czy możemy powiedzieć, że możesz być seniorem, nie będąc seniorem?
+ Czy to jest łatka, która jest ci potrzebna? Ja powiem więcej, ja powiem więcej. Lepiej, żeby to wyglądało tak, że jesteś seniorem, ale jeszcze nie jesteś seniorem,
+ niż, że jesteś seniorem, ale nim nie jesteś. Bo... O, wiesz, teraz mam tego mema z wzorami matematycznymi... Tak, tak, dokładnie, generalnie, lepiej coś robić w pierwszej kolejności, dopiero potem dostać tą odznakę,
+ po jakimś czasie, choćby to się odzwlekło w czasie, ale lepiej dostać tą odznakę za coś, co rzeczywiście robimy, niż dostać tą odznakę zawczasu, a potem się okaże, że tego naprawdę nie potrafimy jeszcze robić, nie?
+ Bo... Nie odkręcimy tego później. To jest... Znam firmę, gdzie to było odkręcone, ale to jest bardzo słabe dla pracownika, nie? A jednocześnie to jest ogromny stres też dla tej osoby, że jest...
+ że oczekuje się od niej rzeczy, których ona jeszcze na tym etapie nie jest w stanie zrobić, więc ona musi nadganiać, więc musi poświęcić więcej czasu. W niektórych przypadkach to zadziała, jasne,
+ ale w wielu przypadkach niestety, ale to nie jest coś, co będzie funkcjonować. Dlatego lepszym rozwiązaniem jest, zamiast gonić za tytułami, po prostu róbcie rzeczy, nie?
+ Tytuły przyjdą same. Tak, bo tytuły się pojawią wtedy. Ludzie to zauważą, docenią was, nie? Gorzej, jeżeli będziecie gonić za tytułem, a nie będziecie przejawiać tych konkretnych zachowań.
+ Dostaniecie ten tytuł i potem będą oczekiwania, momentalnie będą oczekiwania, że skoro jesteś seniorem, to to rób, nie? Dokładnie. A ty nie będziesz w stanie tego robić, bo nawet nie wiesz jak to robić,
+ bo nikt cię tego wcześniej nie nauczył, po prostu wszyscy zakładają, że skoro nim jesteś, to musisz to robić, nie? I tak jak mówię, to są takie niby proste rzeczy, ale generalnie
+ sam tytuł, jeżeli potrzebujecie tytułu po to, żeby zaznaczyć swoją pozycję, to znaczy, że on wam nic nie da. Bo jeżeli ludzie teraz nie widzą waszej pozycji, to sam tytuł nic nie zmieni. Może w jakimś korpo to będzie miało znaczenie.
+ Tak. Ale w większości filmów zapewniam was, że to, że ktoś jest seniorem i że potrzebuje to po to, żeby wszyscy inni go słuchali w projekcie, bo ja jestem seniorem. Jeżeli użyjecie takiej karty, takiego Jokera,
+ dlaczego tak ma być, bo ja tak mówię, a jestem seniorem, to wierzcie mi, że ta karta momentalnie jest spalona, wy jesteście spaleni, możecie już szukać pracy, nie?
+ Dokładnie. Popieram w tych procentach, także bądźcie seniorem, a tytuł sam na pewno przyjdzie. To w tą stronę. I to samo tyczy się level niżej, nie?
+ Tak, to się każdego levelu się tyczy. Jedyny level, którego się to nie tyczy, to junior. Juniorem się po prostu jest od początku, więc nie trzeba nic wcześniej pokazywać, żeby być juniorem.
+ Czyli nie ma jakiegoś prejuniora? Nie masz jakiegoś takiego? Starzysta. O! No, to mamy to.
+ No, to dzisiaj ruszam rekrutację na starzystów. Zobaczymy, jak pójdzie. Dokładnie. Nie, żartowałem, nie wysyłać mi CV, żartowałem, żeby to się źle nie skończyło.
+ I dziewczyny HR byłyby bardzo zadowolone, Andrzej. Myślę, że od razu by do ciebie przyszły, co się dzieje.
+ Dobra. W takim razie co? Wróciłbym do samego początku, bo w sumie tematem było, czy warto gonić generalnie za tytułami, nie? Uważam, że nie, nie?
+ Możesz określić, jak tak naprawdę, jakie cechy powinien przejawiać senior. My możemy powiedzieć, bo to, co tutaj powiedzieliśmy, to jest pewna nasza subiektywna opinia. Tak, dokładnie.
+ To jest też pewna wiedza, doświadczenie, które widzimy na przestrzeni lat wielu klientów, z którymi współpracowaliśmy, jak oni to postrzegają i też jak my to postrzegamy jako firma.
+ I pewne doświadczenia z rekrutacji, które przeprowadzamy. Natomiast to nie jest jedyna wykłady, a może się ukazać, że w niektórych firmach zostanie seniorem będzie o wiele trudniejsze niż u nas, a w innych firmach będzie o wiele łatwiejsze.
+ I to w firmach firmami, ale też czasami u klientów. Czasami klient potrafi zakwestionować poziom danego pracownika.
+ Tak, dokładnie. I to też trzeba pamiętać, że to niestety jest różne. Natomiast, tak jak mówię, lepiej przejawiać pewne cechy i dopiero dostać tytuł, niż kombinować z tytułem zawczasu i potem się martwić o to, jak to spełnić.
+ Tak, ja jestem, zgadzam się tutaj w stu procentach. Nie mamy dzisiaj żadnej wojny, ale też uważam, że nie warto za tym gonić. Warto się rozwijać, robić swoje, dbać naprawdę o ten rozwój.
+ Jak macie problemy z rozwojem w aktualnym projekcie, porozmawiać z menadżerem, zrobić coś samemu. To jest tak naprawdę klucz do sukcesu, a te awanse, te tytuły i to wszystko przyjdzie w swoim czasie.
+ W swoim czasie zawsze na pewno.
+ Dokładnie. W takim razie, dzięki wielkie za ten odcinek i co? I do usłyszenia.
+ Do usłyszenia, tak. Zostawcie nam suby, łapki w górę i tak dalej, komentarze.
+ Tak, zapomniałem.
+ Tak, to my jesteśmy nowi w świecie social, czegokolwiek.
+ Ja już nie mówię, że tacy nowi, trochę już jesteś.
+ No wiem, ale ciągle się, o widzicie, ciągle się uczymy, nie? Ciągle się uczymy.
+ Jeżeli ktoś mógłby nam podesłać jakieś rady, to bardzo doceniłbym.
+ Tak, co trzeba mówić, żeby ludzie nas lajkowali.
+ Żeby nam wysyłali do Nejty, co trzeba zrobić, może ktoś się na tym zna.
+ Niestety, my nie możemy zrobić coś takiego, że tutaj jest wskaże palcem, że tu jest przycisk i trzeba go kliknąć.
+ Patronite'a musimy założyć. Ostatnio słyszałem, że Patronite'a musimy założyć.
+ Dokładnie, to może już następnym razem. Ale w takim razie jeszcze raz, gdybyście chcieli nam podjąć jakieś pomysły, to zachęcamy do wejścia na nasz Discord,
+ tsch.io/programowanko, cały serwer, który jest stworzony pod właśnie takie szeroko pojęte programowanie, ale również nasz mail podcast@tsh.io.
+ Oczywiście znajdziecie nas też na Linkedinie, także jeżeli chcecie nawet prywatnej wiadomości do nas wysłać, zapytać coś o podcast, podesłać jakieś tematy, zapraszamy.
+ Jak najbardziej. Dzięki wielkie jeszcze raz i do usłyszenia. Cześć.
+ [MUZYKA]

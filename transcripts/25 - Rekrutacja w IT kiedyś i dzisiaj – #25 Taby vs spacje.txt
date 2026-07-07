@@ -1,0 +1,371 @@
+ Witam Cię w podcaście "Tabby vs. Spacie".
+ Miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim.
+ Dzielimy się wiedzą i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, WP of Technology w The Software House.
+ Andrzej Wysoczański, szef dział frontend w The Software House.
+ Pamiętasz swoją pierwszą rozmowę rekrutacyjną?
+ W miarę pamiętam.
+ I jak ona wyglądała?
+ No standardowo. Siedziałem przy jednym stole naprzeciwko z moim przyszłym szefem.
+ Dostałem kartkę i długopis i kodziłem na kartce.
+ Też to przeżyłeś. Ja myślałem, że to ja miałem tak piękną pierwszą rozmowę.
+ Czyli widzę, że za naszych czasów to był jednak standard.
+ Bo dokładnie miałem to samo.
+ Pamiętam, że przychodzę na rozmowę na PHP-developera.
+ Dostaję jakieś pytanie i zadanie, żeby sobie zapisać na kartce.
+ Tam chyba przeszukiwanie XML-a czy coś w tym stylu.
+ I wiesz, nagle siedzę i tak.
+ Jak to się robiło bez dokumentacji?
+ Także moja rozmowa wyglądała dokładnie tak samo.
+ Ale to chyba były, wiesz co, takie były czasy po prostu.
+ Że jednak te komputery, to wszędzie były jakieś stacjonarne komputery i tak dalej.
+ Ta rekrutacja jeszcze była na zasadzie taka, no jak będzie umiał rozwiązać to zadanie, to wiadomo, że jest dobry.
+ Oczywiście do tej kartce też towarzyszyła rozmowa.
+ To nie było dość tak, że tylko kartka sprawdziam, czytam kolokwium i do widzenia.
+ Ale jednak ta rozmowa też była, sprawdzali co ma się w głowie.
+ No właśnie, ja na swojej rozmowie pamiętam tylko dwie rzeczy.
+ Kartka i rozmowa, która wtedy była bardzo, nazwałbym to taka uniwersytecka.
+ Naprawdę odpytywanie z regułek, jakichś skrótów i tak dalej.
+ I miałem ciekawe porównanie, bo w jednym tygodniu byłem na rozmowie w jednej firmie, a tydzień później byłem na rozmowie w drugiej firmie.
+ I to było trochę takie niebo i ziemia wręcz.
+ Bo w pierwszej tak naprawdę kodzenie na kartce, w drugiej bardziej omawianie projektu, który sam zrobiłem.
+ Pokazywanie pewnych doświadczeń, pewnych rozwiązań.
+ No i summa summarum, żeby było ciekawiej, no to wybrałem tą drugą firmę.
+ To na czym dzisiaj chciałbym, żebyśmy się skupili w sumie, to właśnie na tych różnych sposobach przeprowadzania rozmowy rekrutacyjnej, przeprowadzania interviu, ogólnie sprawdzania kandydatów.
+ Myślę, że to dla nas sklep powszedni.
+ No tak, nie ma tygodnia bez rozmowy rekrutacyjnej.
+ Więc chyba już spotkaliśmy się ze wszystkim, przetestowaliśmy co się dało, więc na pewno mamy takie pewne doświadczenia.
+ Co twoim zdaniem powinna sprawdzać taka dobra rozmowa rekrutacyjna?
+ Wiesz co, ja to zawsze dzielę na takie dwa aspekty.
+ Czyli część taką miękką, żeby poznać trochę tę osobę, z którą będziemy pracować później.
+ Nie same nawet doświadczenie, tylko to jak ona się zachowuje, jak się z nią rozmawia, jakie ma poglądy na rzeczy technologiczne oczywiście.
+ Ale też żebyśmy mieli ten taki culture fit.
+ No właśnie czekałem aż powiesz to słowo, tak domyślałem się, że to padnie.
+ Tak, to jest jedna rzecz, a druga rzecz to jest te umiejętności techniczne.
+ No właśnie, sobie fajnie, że zaczęłeś od tych umiejętności miękkich.
+ Bo ja też zauważyłem po prostu, że jednym z takich istotnych aspektów rozmowy to jest tak naprawdę sobie szczerze odpowiedzieć na to, czy my się będziemy dogadywać.
+ Bo jasno możemy pracować razem, nie musimy się lubić, ale jeżeli nie będziemy się dogadywać i będzie tarcie, to to się nie uda.
+ I czasami po prostu to czuć od pierwszych minut, że ta rozmowa się nie klei, że mamy inny sposób zrozumienia różnych kwestii.
+ Jednak każda firma ma jakąś swoją misję, ma jakieś swoje wartości, ma jakieś podejście, jakąś kulturę.
+ I istotne jest, żeby dobierać sobie firmę właśnie pod kulturę, która nam też pasuje.
+ I to jest właśnie prawdopodobnie powód, dla którego odrzuciłem, tą pierwszą wchodzeniem na kartce kontra poszedłem do firmy, która miała bardziej takie, nazwijmy to, dla mnie przynajmniej wtedy to było istotne, podejście partnerskie.
+ Może tak bym to nazwał, że ta rozmowa naprawdę fajnie się kleiła, nie było nic takiego, co, nie wiem, nie musiałem na przykład odpowiedzieć na pytanie, gdybym był zwierzęciem, to jakim, nie?
+ A jakim byś był?
+ Sową.
+ O, wiesz, że tego się nie spodziewałeś. Kaczka, Tomas to może z ciebie być.
+ O, okej, kurczę.
+ No ale właśnie, mamy też ten aspekt techniczny, nie? I co w tym się kryje tak naprawdę?
+ W tym aspekcie technicznym podchodzę bardziej do tego, żeby sprawdzić, jak osoba sobie radzi z rozwiązaniem problemu.
+ Tutaj już bardziej patrzę na, czy osoba myśli analitycznie, czy ma taki zmysł programistyczny. No i też sprawdzam wiedzę taką dookoła, też samego programowania.
+ Bo nie chodzi o to, żeby gdzieś tam właśnie, wiesz, odpytywać z tych regułek i to zawsze podkreślam ludziom, że ja nie chcę definicji, tylko ja chcę usłyszeć, jak ktoś to rozumie.
+ Ej, ale to jest fajnie odpytać kogoś, co oznacza L w solidzie.
+ No spoko, nie? To fajnie, tylko czy może nam się to pójdzie na fajną pracę, no nie wiem.
+ No pewnie nie, ale będzie znać L w solidzie.
+ No tak.
+ I jeszcze bardzo ważne, żeby odpytać o te wszystkie aspekty programowania obiektowego. Wiesz, enkapsulacje, polimorfy.
+ Robimy się niedobrze, na samym wyjściu, jak to słucham, nie? Znaczy, właśnie wiesz co? No to jest jedna część, ta rozmowa, którą gdzieś tam przeprowadzamy.
+ Mamy jeszcze dwie inne u nas w dziale rzeczy i to jest albo zadanie, albo live coding i to dobieramy.
+ I myślę, że do tego zaraz wrócimy do obu z tych tematów, bo to są takie właśnie, powiedziałbym, często punkty zapalne i to na pewno jest fajne podyskutować.
+ Ja może bym się trochę odniosł po prostu, jak to wygląda u nas. W sensie u mnie w dziale dla odmiany, nie?
+ My też odeszliśmy od takich typowego sprawdzenia regułek. To przestaje mieć znaczenie, bo o wiele większe znaczenie ma sposób myślenia, przekazywania pomysłów, jak tak naprawdę ktoś te problemy rozwiązuje.
+ Dlatego o wiele częściej już gadamy o albo o jakiś temat, jak byś poszedł do tematu związanego z raidlimitingiem, jakbyś to tak naprawdę, co byś wykorzystał, żeby taki system wprowadzić.
+ Albo po prostu rozmawiamy o tym, co dany kandydat robił do tej pory i podpytujemy się, nie wiem, jak tutaj zrobiłeś deployment, jakie rzeczy wykorzystaliście, dlaczego nie wykorzystaliście tego i tego.
+ Jak byś to zrobił teraz po, nie wiem, paru latach więcej doświadczenia, czy byś zrobił to w taki sam sposób, czy jednak byś coś tutaj zmodyfikował, nie? Jeżeli tak, to w jaki sposób?
+ Te regułki niektóre, one się u mnie pojawiają, ale pojawiają się bardzo nisko. Pierw jest to otwarcie takim realnym pytaniem i dopiero gdzieś na jakimś tam niskim poziomie jest OK, a jak zadbaliście na przykład o to, żeby spełniać jakieś standardy, nie wiem, solid, coś w tym stylu, nie?
+ I bardzo często widzę, że ludzie bez problemu potrafią odpowiadać na takie pytania, bardziej złożone.
+ Tak, bo jak ktoś rozumie to zagadnienie, to nie ma różnicy czy, tak jak, wiesz, my się dopytamy na przykład kogoś, czy wie w ogóle co to jest jakiś start component albo całe zagadnienie CSS in JS, nie?
+ Wiesz, niby brzmi jak regułka, ale nie, ja chcę po prostu wiedzieć, czy ta osoba w ogóle rozumie tą koncepcję, czy wie jak to działa, jakie to ma plusy, jakie to ma minusy, a to wszystko wynika z tego, że jeżeli ktoś tego używał, to będzie wiedział jakie to ma plusy i minusy, nie?
+ No, także bardziej w tę stronę, aniżeli pytać o jakieś właśnie, wiesz, typowe.
+ Ja pamiętam, kiedyś miałem bardzo nieprzyjemną rozmowę, która bardzo mi się nie podobała.
+ Generalnie miałem przed sobą rekrutera albo bardziej prowadzącego rekrutację techniczną, który ewidentnie przed sobą miał kartkę z pytaniami i tabelkę, w której wpisywał punktację.
+ Miałeś kiedyś taką rozmowę.
+ Straszne to jest.
+ Straszne, tak, ja sobie już po prostu w połowie nawet odpuściłem, nie?
+ Nie, to ja leciałem do końca, chciałem zobaczyć, ile punktów nabije na koniec.
+ To, ale też kiedyś miałem, a to też zaraz do tego pewnie przejdziemy, bo jeszcze są te wszystkie platformy do rekrutacji.
+ To jest dla mnie też nie do końca, nie do końca.
+ To może właśnie, to może wejdźmy właśnie w te platformy, bo teraz generalnie są, jest kilka takich podejść, bo często ta rozmowa techniczna to nie jest tak naprawdę pierwszy etap.
+ Często to jest drugi, trzeci etap dopiero w całym procesie, nie?
+ Bardzo często przed tym jest etap zadania, a innym razem jest jeszcze etap właśnie testów, nie?
+ Dokładnie.
+ I jak do tego podchodzić tak naprawdę?
+ Ok, dobra, to teraz tak, jeśli mamy kogoś na stanowisko juniorskie albo jakiś początkujący deweloper, to dajemy mu wtedy zadanie do zrobienia, ale na przykład w zamian za to rezygnujemy z live codingu, żeby już nie przemęczać tej osoby aż taką ilością codzenia.
+ Zadanie mamy złożone na tyle, że jesteśmy w stanie sprawdzić aspekty czy to stylowania, czy tam budowania komponentów reaktowych.
+ Badacie jakoś czas realizacji tego zadania, średni?
+ Tak, sprawdzamy to zawsze, znaczy wiesz, to co my możemy sprawdzić to po komitach na gicie danego kandydata, no i oczywiście zawsze pytamy.
+ Czasami ktoś powie prawdę, czasem nie.
+ Powiem ci szczerze, gdyby mnie ktoś zapytał ile ci to zajęło, to bym powiedział mega krótko.
+ No właśnie, ale to już wtedy wiemy, że jaka tam wychodzi średnia, nie chcę tutaj mówić, zdradzać itd, jaka tam wychodzi średnia, ale tak, mamy jakąś tam średnią wyciągniętą i uważam, że dla osoby na przykład takiej początkującej poświęcenie tego czasu na to zadanie, wykazanie się,
+ bo naprawdę ta osoba może pokazać nam tym zadaniem, że jest super i ma bardzo duże szanse wtedy, wiesz, dostać się do nas, do firmy, że jak poświęci ten czas, no to dużo sobie punktów tym nabija.
+ Ja tak będę trochę kopać, bo podejrzewam, że ludzi interesuje jaki to powinien być czas, bo na internetach jednak latają różne liczby.
+ Ja wiem, że nasze zadanie, moje, przynajmniej te back-endowe, da się zrobić bez problemu w ciągu 24 godzin max.
+ Czyli jeden dzień taki trzeba poświęcić, tak naprawdę parę godzin, tak na upartego, bo 24 godziny to ma na myśli, że to nie zajmuje 24 godzin, tylko…
+ To, powiem ci tak, to nasze zadanie najszybciej chyba było zrobione w okolicach właśnie 8 godzin, a najdłużej w okolicach 20 godzin, nie?
+ To my celowaliśmy z zadaniem, które tak naprawdę powinno być około pomiędzy 3 a 6 godzin zająć. To jest tak naprawdę parę jakichś, wiesz, tam prostych endpointów, coś w tym stylu, nie?
+ U nas też nie jest trudne zadanie, więc… Na pewno bym nie szedł w zadanie, które, tak żeby nie było.
+ Pamiętam pierwsze zadanie, które musiałem gdziekolwiek zrobić, w sumie to były w dwóch firmach, musiałem takie zadania robić.
+ To w jednym to zadanie realnie zajmowało około dwóch, trzech dni, naprawdę dwóch, trzech dni poświęconych, a w drugim około tygodnia.
+ No okej.
+ I jeszcze potem miałem live coding.
+ A to już my tak nie katujemy tych ludzi. To ci powiem tak, że u nas to zadanie ma dużo rzeczy nice to have. Nie? Nie musisz ich wcale robić i w ogóle ci nie odrzucimy tego zadania, jeżeli ich nie zrobisz.
+ Po prostu dopytamy o te rzeczy, które chcieliśmy mieć tam zrobione na rozmowie. No i właśnie zamiast tego live codingu my robimy wtedy omówienie tego zadania razem z kandydatem.
+ Dajemy mu pełen feedback do całości, do wdrożenia, do stylowania, do architektury itd.
+ I też, żeby pomóc kandydatom, my już im przygotowujemy taki starter do tego zadania, więc masz już cały projekt setupowany itd. Musisz zrobić tam po prostu parę rzeczy w tym projekcie.
+ No i gdyby siadł do tego jakiś senior, to po prostu zrobiłby to w miarę szybko.
+ Osoby z mniejszym doświadczeniem fakt faktem spędzają na tym trochę więcej czasu.
+ To jest taki ciekawy temat, nie? Czy w ogóle warto, jeżeli ktoś ma doświadczenie i to doświadczenie wynika na przykład z CV, albo że znamy chociaż trochę tą osobę, to czy warto w ogóle właśnie robić takie o sobie zadanie?
+ Nie, my nie robimy. Nie robimy. Dlatego mówię, zadanie dajemy tylko właśnie juniorom i takim początkującymi.
+ Też, ja się z tym totalnie zgadzam z tym trendem na rynku, że nie ma sensu testować z codzenia tak naprawdę seniorów, lepiej pogadać z nimi po prostu wprost.
+ Natomiast dalej pozostaje wiele firm, które prowadzą, właśnie wykorzystują te platformy testowe, nie? Przeróżne.
+ No i te platformy, powiem ci, testowaliśmy to też. Kiedyś miałem nawet rozmowę przez taką platformę, musiałem też jakieś testy zrobić.
+ Powiem ci tak, dla sprawniej osoby, która umie dobrze googlać, jest w stanie nawet wygoogleć.
+ Tak, dokładnie, też to sprawdzałem.
+ Wartość tych wyników... Ja mam problem... Widziałem dwa rodzaje takich platform testowych. Jedne, które miały konkretne zadanie do zaimplementowania i to było akurat ciekawe, że okej, dobre zadanie.
+ Ale drugie to naprawdę były testy ABCD, nie? I pytania z języka, pytania dotyczące, nie wiem, jakichś aspektów TypeScriptowych, architektonicznych.
+ Ale dokładnie pytania, wiesz, ABCD, ewentualnie wielokrotnego wyboru, nie? I nie rozumiem, co to ma sprawdzić tak realnie.
+ Na przykład, wiesz, moje ulubione pytanie ze świata JavaScript to jest, co zwróci funkcja? Albo jaka będzie kolejność wywołań? Kocham to pytanie.
+ To jest najciekawsze pytanie ever. Nie wiem, co ono do końca ma sprawdzać. Równie dobrze, okej, jak nie wiesz jaka będzie kolejność wywołań, odpalisz sobie to w jakimś replu i sprawdzisz, no.
+ No tak, nie wiem, wiesz co, wydaje mi się, że to też jest ten pierwszy taki etap i ja bym to traktował bardziej jak, nie wiem, odsianie ludzi, którzy totalnie nic nie wiedzą może.
+ Albo którzy nie potrafią googlać. Tylko nie wiem, czy firmy na tym też nie tracą, bo na przykład ktoś może być taki, o kurde, jakieś testy.
+ Znaczy myślę, że wiele osób ma takie obecnie podejście i to widać taki pewien trend na rynku, że dlatego coraz rzadziej robi się zadania, coraz rzadziej robi się testy.
+ A jeżeli już się coś robi, takiego co wymaga kodzenia, no to właśnie tak jak ty opisałeś, że można wykorzystać z googla, można wykorzystywać tak naprawdę wszystko podczas takiej sesji kodzenia.
+ W ogóle to jest też ciekawe, nie wiem czy wiesz, ja ci kurczę zapomniałem tą, który to jest kraj, ale w którymś z krajów maturę można zdawać z komputerem obok siebie i normalnie przeglądać około Google'em albo czymś tam otwartym.
+ No okej, ma to sens.
+ I, bo terapeuty chcą cię uczyć umiejętności znajdywania informacji, a nie wykuwania.
+ Tak, tak.
+ I w naszej pracy prawdopodobnie umiejętność odnajdywania informacji.
+ Powiedz sobie szczerze, że jest 80% tej pracy.
+ To jest kluczowe, nie?
+ Tak.
+ Wielokrotnie już widziałem, prawdziwe programowanie zaczyna się wtedy, kiedy nie ma czegoś na Stag Overflow, to wszyscy wiemy, nie?
+ Ale już wielokrotnie po prostu widziałem jak ktoś z deweloperów przychodzi do mnie z prośbą o pomoc, ja w sumie nie wiem jak to zrobić.
+ Ale wiesz jak to robić.
+ Ale wpisuje odpowiednią frazę w Google'u i znajduje odpowiedź, nie?
+ No to właśnie tutaj to nasz lifecoding już jest tak robiony.
+ Nie, chyba jeszcze nie mówię o tym lifecodingu.
+ No to on wygląda tak właśnie dla seniorów i tych mocnych mid'u, że mamy do zrobienia po prostu zadanie, tak jakby został task'a w projekcie.
+ No więc podzielony na dwie części, na część dostylowania i na część tą taką techniczną.
+ I jest to faktycznie realny przypadek, który możesz użyć sobie w aplikacji.
+ Robimy to online, kandydat robi to sobie na swoim compie, my tam jesteśmy, podpowiadamy, dyskutujemy na ten temat od razu przy tym.
+ I możesz korzystać z wszystkiego z czego chcesz, nie?
+ Z Google'a, ze staka, z dokumentacji i staramy się, żeby to było jak najmniej też stresujące dla danego osoby, nie?
+ To właśnie to mnie zastanawia, nie?
+ Bo dla mnie, pamiętam jak pierwszy raz miałem robić lifecoding, w sumie w ciągu, no dobra, pomijając to zadanie na kartce za pierwszym razem, nie?
+ To chyba miałem cztery razy i tylko raz powiedziałbym, że to nie było stresujące.
+ Tak, zgadzam się.
+ Za każdym razem, nawet jeżeli już byłem mega doświadczony, lifecoding to jest najbardziej stresująca rzecz.
+ Zgadzam się, 100%.
+ Bo nigdy nie wiesz, nawet jeżeli ktoś Ci powie, że możesz korzystać z Google'a, pracować tak jak normalnie pracujesz, to jednak jesteś oceniany, nie?
+ Tak, ale wiesz co, tylko my też na tym lifecoding'u mamy taką zasadę, że nawet jak ktoś sobie nie poradzi, nie?
+ To my nie oceniamy tego, czy on rozwiązał to zadanie, tylko jak on myślał, jak on kombinował i jak on podszedł do rozwiązania tego problemu, nie?
+ I wiesz, i tak naprawdę, jak mu już tej osobie trzeba pomóc, to nawet po prostu mówimy, co ma tam wpisać, nie?
+ Dla mnie jest ciekawym to, że kiedyś ten lifecoding też był, on wyglądał inaczej, było mniej narzędzi i jakoś na przykład w tamtych czasach ja się mniej stresowałem,
+ kiedy miałem na przykład zrobić zadanie, jakieś algorytm na tablicy, serio?
+ Bo i tak go nikt nie sprawdzi.
+ Znaczy nikt nie sprawdzi, czy się uruchomi, sprawdzano właśnie, czy to fizycznie będzie działać, znaczy bardziej, sorry, czy to ideowo powinno działać, nie?
+ I pamiętam, że miałem takie zadanie po prostu na tablicy, to był chyba ten FizzBuzz, jakoś tak to się chyba nazywało, nie?
+ Że trzeba było jakiś tam algorytm zrobić, bardzo często wtedy się też unić testy do tego, takie pseudo-testy pisało, żeby pokazać chociażby jakie edge-case się będzie testować.
+ I to tak naprawdę jest trochę takie, powiedziałbym, pierwowzór lifecodingu obecnego i trochę podejścia, które jest bardzo popularne właśnie wśród tych największych gigantów, nie?
+ Takie właśnie system design, jak do pewnych rzeczy podejdziesz, co przetestujesz i tak dalej, nie?
+ Ja pamiętam, że jak się zatrudniałem do TSH, to Marek Gajda kazał mi wycentrować kwadrat na tablicy.
+ A to nie wiedziałem nigdy co jest, nigdy nie wiedziałem co jest na front-endzie, a wiedziałem, że na back-endzie był właśnie FizzBuzz, no.
+ A ja tutaj musiałem centrować kwadrat na tablicy.
+ A to miałeś linijkę?
+ No niestety nie, ale to z rękami jakoś sobie było, nie?
+ Nie no, bo tak wiesz, bez linijki centrować, no to ciężko, nie?
+ No, jest tak, no ale stare dzieje.
+ No, ale wracając jeszcze właśnie do tego, do tej rozmowy technicznej tak naprawdę,
+ bo ten nasz LivePod to jest taki system do tej rozmowy technicznej.
+ Wiesz, dla mnie najfajniejszym punktem jest, jak opowiemy komuś co ma zrobić, do tego dostaję tą treść i wtedy zawsze jest takie,
+ no dobra, to jak podejdziesz do rozwiązania tego problemu, nie?
+ Nie interesuję, co tam będzie chodził zaraz, nie? Tylko właśnie już to jest ten pierwszy moment, gdzie widzisz,
+ czy ktoś wie, jak sobie podzielić to zadanie na, na wiesz, co ma zrobić w ogóle, nie?
+ Bo to zadanie nie jest skomplikowane, ale ma tam wiesz, trzy warstwy tak naprawdę, nie?
+ I wiesz, i czasami jest tak, że ktoś od razu pyk, pyk, pyk, pyk, a czasami jest tak, kurczę wiesz, a wiadomo, że najtrudniej zacząć, nie?
+ No tak.
+ No więc tutaj zawsze, jak już tam podpowiemy czy coś, no to aha, okej, dobra, no i siada i robi, nie?
+ No to wiesz, prawie jak kodzenie w Wordzie, też najtrudniej zacząć.
+ No.
+ A są firmy, które takie, tak, tak robiły.
+ Więc firmy starymi są małe.
+ Dokładnie.
+ Zadania na Wordzie, ale w sumie wiesz, tak teraz, jak tak na to patrzę, to znaczy, że to my, my tak naprawdę byliśmy takimi protoplastami tego,
+ bo my kodzenie w Wordzie to jest to samo, co kodzenie na kartce papieru.
+ Dokładnie.
+ Tylko, że masz elektryczną kartkę.
+ Czyli wszystkie uczelnie tak naprawdę są na czasie.
+ Nie wiem, co na to odpowiedzieć.
+ Nie kodziłeś na uczelni, na kartce papieru?
+ Kodziłem.
+ No właśnie.
+ Dokładnie wiesz, co odpowiedzieć.
+ No właśnie, ale to wróćmy, wróćmy, przeskoczmy do tych gigantów, nie?
+ Bo to, co obecnie jest takim naprawdę popularnym tematem, co wręcz spowodowało, że na wszystkich YouTubach nagle powstało milion platform szkolących,
+ System Design, a dokładniej System Design Interview, nie?
+ Czyli takie, taka rozmowa na temat właśnie, jak od zera rozwiążesz konkretny problem z konkretnymi wymaganiami, ograniczeniami
+ i oczywiście tego nie zakodzisz w trakcie, nie ma opcji, ale chodzi też o taki szerszy pogląd, nie?
+ Że na przykład system logowania, nie?
+ Idealne moje pytanie z rekrutacji.
+ Ale nie można tak mówić, bo jak przyjdą ludzie, potem też będą wiedzieć, o co pytamy.
+ Spoko, stary, zrobimy aktualizację.
+ Dobra.
+ Dodaż do tego, że to logowanie nie może być tam przez, wiesz, JWT, tylko coś innego.
+ No, ma to sens.
+ Nie będą wiedzieć.
+ Nie będą wiedzieć, dokładnie.
+ Dobra, nie będziemy już o to pytać.
+ No, ale tak, ale właśnie giganci, takie duże firmy, bardzo często tego typu aplikacje tak naprawdę chcą, żeby ktoś zaprojektował.
+ Albo, nie wiem, jakiś rate limiter, jakiś system do planowania zadań, jakiś system do, nie wiem, do przeprocesowywania dużej ilości dokumentów, nie?
+ Nie chodzi o to, żeby to zrobić.
+ Chodzi o to, żeby pokazać, zaprojektować na przykład high-level architekturę, nie?
+ Zaprojektować pewne modele danych, jeżeli jesteś w stanie pokazać, jak te warstwy komunikacji będą działać.
+ To ja to mówię bardziej z perspektywy back-endu, oczywiście.
+ Z perspektywy front-endu wyglądałoby to praktycznie podobnie, że tak samo w jakieś rozłożenie komponentów.
+ No, dokładnie.
+ W jaki sposób komunikacja z back-endem by wyglądała.
+ No i na końcu jak to będzie zdeployowane, nie?
+ Tak, no i to jest bardzo fajne podejście.
+ Ja też staram się zawsze gdzieś tam, wiesz, właśnie pytać o problem do rozwiązania, nie?
+ To jest właśnie ten przykład z logowaniem, to jest idealne, nie?
+ I jak już pytasz ludzi właśnie, a no dobra, a jak obsłużysz ten token?
+ A jak on wygaśnie?
+ A to co się stanie, nie?
+ Także wiesz, to uważam, że to jest bardzo wartościowe.
+ A to, czy ktoś będzie mógł to wychodzić, na pewno będzie umiał, nie?
+ Jak już wiesz, jak już jest na tej rozmowie, to już te skille skodzenia wiemy, że na pewno jakiś ma.
+ I teraz pytanie jest takie, czy on będzie potrafił wymyśleć, co on ma zakodzić, czy jednak nie, nie?
+ No, w sumie racja, wiesz.
+ Dla mnie najbardziej takim interesującym punktem właśnie tego typu interviu to jest postawienie kandydata przed takim, taką niewiedzą trochę.
+ Bo technicznie to ta osoba mogła nigdy czegoś takiego nie zakodzić.
+ Pytanie, czy na podstawie wymagań zacznie pewne rzeczy łączyć ze sobą, nie?
+ Żeby spróbować to zaprojektować w taki sposób, jak ona to w tym momencie potrafi, nie?
+ Bo tu nie ma jednego rozwiązania, nie?
+ Tak, ale tu wchodzi, wiesz, doświadczenie, nie?
+ Tak.
+ Kurczę, robię ja coś takiego, to może to by to zadziałało, może to, może to, nie?
+ No, na przykład, nie?
+ Chodzi o to, żeby się wymieniać poglądami.
+ Przy okazji można się czegoś nowego dowiedzieć, bo no, automatycznie dostaje się też feedback o tym, czy to zadziała, czy nie, nie?
+ Bo jednak z naszym doświadczeniem potrafimy dość szybko ocenić, nie?
+ W których sytuacjach to tak naprawdę funkcjonować będzie, nie?
+ Natomiast wydaje mi się, że jest jeszcze jedna ciekawa rzecz związana z interviu, o której nie powiedzieliśmy,
+ która jest bardzo tak na czasie właśnie teraz ze względu na to, że w praktycznie, no, co?
+ Chyba wszystkie interwiu, które przeprowadziliśmy w tym roku były zdalne.
+ O, tak. No, nie było żadnego.
+ Miałeś okazję odrzucić kogoś ze względu na słabe połączenie?
+ Nie, nie.
+ A patrzysz na to?
+ Ale no, nie zdarzyło się, nie? Ani razu, serio.
+ No dobra, a patrzyłbyś na to?
+ W sensie, wiesz co, no, na pewno bym przełożył rozmowy, jeżeli by się nie dało rozmawiać, nie?
+ No, bo to nie ma sensu tak naprawdę, wiesz.
+ To jest półtorej godziny, czasami nawet dwie godziny rozmowy.
+ Tak.
+ I mamy się męczyć przez słabe połączenie na ten...
+ Powiem ci, ja od jakiegoś czasu zacząłem się tym interesować
+ i jeżeli widzę, że za pierwszym, drugim razem ktoś ma słabe, bardzo słabe połączenie z internetem
+ i to przez bardzo słabe, no, mam na myśli, że chociaż przerywa podczas tej rozmowy
+ tak nie raz, tylko kilkanaście, kilka razy, to biorę pod uwagę,
+ że prawdopodobnie może to być najbardziej techniczny, super kandydat, ale...
+ Ale nie będzie w stanie pracować zdalnie.
+ Ale nie będzie w stanie pracować zdalnie, nie?
+ Bo ja się na tym, na własnej skórze przekonałem, jak zaczęła się pandemia
+ i musiałem pracować z domu, że ten internet,
+ to, co mi nie przeszkadzało wcześniej, że wiesz, tam cały jakiś czas, nie wiem,
+ filmik mi się wolniej streamował na Netflixie, wolniej buforował,
+ to ten pojedynczy pakiet, który ci znika w trakcie takiej rozmowy prowadzonej na Zoomie
+ z klientem czy z innym deweloperem...
+ To jest katastrofa.
+ To jest katastrofa.
+ I nagle okazuje się, że ta stabilność połączenia ma ogromne znaczenie
+ i ten komfort rozmowy nabiera kompletnie innego poziomu.
+ Więc okazuje się, że to też może być powód, dla którego taki...
+ No ale powodcie ciekawe, ja nie myślałem o tym, nie?
+ Że jak przychodzicie do nas na rozmowę, to macie dobry internet.
+ Tak, i najlepiej pod ręką mieć telefon w razie czego,
+ że jak coś nie działa, to przełączycie na hotspota.
+ No.
+ No fajny, fajny, fajny, fajny temat, fajny aspekt.
+ No właśnie, to tak, bo wydaje mi się, że trochę już wyczerpaliśmy ten temat, nie?
+ Z tych różnych tematów, natomiast pytanie czy różnych sposobów
+ wprowadzenia tak naprawdę rozmowy, pytanie czy jest coś,
+ co w danym momencie cię, w tym momencie cię na przykład interesuje,
+ co chciałbyś wprowadzić, a jeszcze nie, jeszcze nie mieliście okazji przetestować?
+ Wiesz co, na chwilę obecną powiem szczerze, że nie,
+ bo my bardzo mocno ewoluowaliśmy, trudne słowo,
+ nasz proces rekrutacji w ciągu tego roku.
+ Na przykład ten Live Coding, o którym tutaj rozmawiałem,
+ on się pojawił dopiero gdzieś z dwa, trzy miesiące temu.
+ Wcześniej mieliśmy też jakieś tam proste zadanko tylko na tym Live Codingu,
+ więc na chwilę obecną jesteśmy zadowoleni z tego, jak to działa,
+ ale tak jak mówimy, to co parę miesięcy zmieniamy,
+ więc obstawiam, że jak przyjdzie grudzień, to sobie siedzimy z chłopakami
+ i będziemy myśleć, co teraz nowego wprowadzimy od stycznia.
+ Także na dzień dzisiejszy jestem zadowolony z tego procesu,
+ jak on działa, jak on wygląda i co najważniejsze,
+ pozyskujemy dzięki temu super ludzi do pracy.
+ I co, no chyba tyle. Nie chcę nic zmieniać teraz. Spadaj.
+ W sumie myślę, że większość z nas przez ostatni rok mocno zmieniała proces,
+ to rynek trochę tego też wymaga. Nie tylko nasza firma,
+ myślę, że też inne firmy poszły w różnych kierunkach.
+ My obecnie jesteśmy właśnie na tym trybie, nazwałbym to trochę System Design
+ i rozmowa o doświadczeniach. Czy to zmienimy? Wątpię.
+ Wątpię, bo po prostu to działa. Widać, że da się fajnie dobrać ludzi,
+ fajnie dobrać kandydatów. No i też przez to, że to jednak wymaga bardzo takiej
+ konkretnej rozmowy, to bardzo łatwo jesteśmy w stanie sprawdzić ten culture fit.
+ Tak, a też bardzo ważne.
+ Co powoduje właśnie, że szybko jesteśmy w stanie określić,
+ czy z kimś się będzie fajnie pracować, czy jednak będą...
+ Tak, czy jednak będzie tarcie, czy jednak to nie będzie taka przyjemna współpraca,
+ przyjemna podróż.
+ Z jednej strony jesteśmy my, a z drugiej strony zawsze jest ten pracownik.
+ Dla niego też musi być przyjemnie.
+ No dokładnie, dokładnie. Warto pamiętać, że rozmowa rekrutacyjna
+ to nie jest tylko rozmowa z jednej strony, to jest też tak naprawdę sprawdzenie
+ pracodawcy przez pracownika. Po to się zadaje pytania,
+ po to można zobaczyć właśnie sposób myślenia trochę nasz.
+ Tak, my nawet mamy taką część w ogóle w rozmowie, gdzie ma ten kandydat swoje tam
+ praktycznie pół godziny, gdzie może nas przemaglować w którą stronę chce.
+ Dokładnie, dokładnie. A też powiem tak, ze wszystkich rozmów, na których byłem,
+ to w każdej firmie była taka przestrzeń, więc to jest fajne.
+ Wydaje mi się, że to już jest pewnego rodzaju standard. Jeżeli tego nie ma,
+ to prawdopodobnie można się zastanowić, czy to jest fajna firma.
+ Może mają coś do ukrycia.
+ Możliwe, no właśnie, możliwe, że tak jest. Natomiast firmy, które nie mają nic do ukrycia,
+ na pewno z chęcią o tym pogadają. Dobra. Wydaje mi się, że co?
+ Na tym możemy kończyć ten odcinek.
+ Możemy. Chcemy jakiś wertyk?
+ To jest dobre pytanie, nie?
+ Powiem tak, ja dalej pozostaję niechętny do wszelkiego rodzaju testów, nawet zadań.
+ Pomimo, że mam zadanie, to to zadanie, tak jak mówiliśmy w sumie, robią głównie juniorzy.
+ Ja dalej też nie jestem przekonany do live-codingu głównie przez swoje doświadczenia, nie?
+ Że nie chciałbym, żeby ludzie przechodzili dokładnie przez to samo.
+ I dalej jestem wielkim fanem po prostu rozmowy, zwyczajnej rozmowy o doświadczeniach
+ i myślę, że to się długo nie zmieni.
+ Ok, no to my na razie zostajemy przy zadaniach dla juniorów i przy live-codingu dla seniorów.
+ Ale na pewno nie chcemy testów.
+ No, dałeś mi trochę do myślenia z tym live-codingiem może?
+ Może to się zmieni od przyszłego roku, może nie, zobaczymy.
+ Co ja mówiłem, nigdy nie uważam, że ten live-coding jest totalnie zły.
+ To może działać.
+ Właśnie w takim aspekcie, że można pracować na swoich narzędziach i tak dalej, to może funkcjonować.
+ Natomiast dla mnie ten aspekt stresu zawsze tam będzie ogromny.
+ Ten stres mocno zaburza to, o czym jesteśmy w stanie, jak jesteśmy w stanie pracować.
+ Z drugiej strony to też jest ciekawy aspekt rozmowy rekrutacyjnej, żeby sprawdzić, jak kandydat potrafi działać pod wpływem stresu.
+ To też jest istotne, w szczególności na tych wyższych stanowiskach, żeby potrafić wtedy sobie z tym poradzić, odseparować, odizolować się i jednak skupić na działaniu.
+ No i ja zostawiam ten live-coding. Zapraszam do mnie na live-coding.
+ Tak, dokładnie. Jeżeli ktoś nie chce live-codingu, to zapraszamy tutaj, do Node'a. Jeżeli ktoś chce...
+ A potem wam Adam będzie w projekcie patrzył na ręce.
+ Aż tak źle nie będzie. Na tym aspekcie myślę, że możemy zakończyć.
+ Jeszcze raz dzięki wielkie za wysłuchanie nas. Mam nadzieję, że będzie to dla was szereg fajnych informacji o tym, jak w ogóle takie interwiu może wyglądać i na co warto zwrócić uwagę.
+ Z drugiej strony prosimy o feedback standardowo.
+ Albo napiszcie nam jeszcze, co was by interesowało właśnie w takim interwiu. Jakie są wasze doświadczenia?
+ Super pomysł, dokładnie. Napiszcie na albo na maila podcast@tsh.io, albo w komentarzach pod wszelkimi rodzajami serwisami streamingowymi, tak dokładnie.
+ Lub wejdźcie do nas na Discord'a, tsh.io/programowanko i tam podzielcie się swoimi doświadczeniami. Z chęcią pogadamy właśnie o tym, jak u was wyglądają rozmowy rekrutacyjne, albo jak wyglądały rozmowy, na których byliście i które były fajne, a które już mniej fajne i dlaczego.
+ Dla nas to też będzie fajna wskazówka. Może dzięki waszym komentarzom coś zmienimy.
+ Dokładnie, dokładnie. Super pomysł. Dzięki jeszcze raz i do usłyszenia.
+ Cześć.

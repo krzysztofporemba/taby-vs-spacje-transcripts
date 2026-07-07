@@ -1,0 +1,242 @@
+00:00:00 - 00:00:58
+cała ta historia, którą tutaj za chwilę opowiemy, no to ona tak naprawdę pokazuje jak bardzo ten projekt zmienił się od samego początku. wizja algorytmu, którą robimy, podejście była kompletnie inna niż to, z czym tak naprawdę skończyliśmy na samym końcu. >> To było na przykład dla mnie bardzo zaskakujące, bo spodziewałem się, że lepiej zrobić jakiś preprocessing, fajnie przygotować dane, wtedy będziemy mieli lepsze wyniki. A tymczasem ten preprocessing wcale nie wpływał na wyniki, a dorzucenie do nauki
+
+00:00:29 - 00:01:46
+przynosiło zdecydowanie lepsze efekty. >> Te 30 sekund to ma być na CPU. Nie mówimy o GPU. Dlaczego właściwie musieliśmy siedzieć na CPU? Hej, pamiętasz, że Adam i Andrzej mają newsletter? Na effectivedelivery.Oio omawiają praktyki, które stosują najlepsi engineering managerowie, żeby zwiększyć efektywność zespołów od 20 do 40%. Zobacz odcinek Our First 100% AI Driven Project i zasubskrybuj newsletter, jak ci się spodoba. Link do newslettera jest w opisie odcinka. Słuchasz podcastu Tabersus spacje od The
+
+00:01:08 - 00:02:08
+Software House, miejsca gdzie rozmawiamy o tym co dzieje się w świecie dewelopmentu i IT. Usiądź wygodnie, zapnij pasy i bądź na bieżąco z tym, co napędza dzisiejszą technologię. >> Witam wszystkich w kolejnym odcinku Tab versus spacje. Adam Polak, >> Andrzej Soczański. >> Na co dzień pracujemy w The Software House, gdzie budujemy fajne apki, a po godzinach całą wiedzę, którą zdobywamy w projektach przekazujemy wam właśnie w tym podcaście. Dzisiaj znowu wracamy do tematów projektowych. Tak jak ostatnio
+
+00:01:37 - 00:02:53
+rozmawialiśmy o projekcie robionym 100% AI, tym razem będzie o projekcie, który jest 100% AI, >> ale nie to AI, [śmiech] nie to AI akurat, >> ale nie robiony 100% AI. >> Tak, nie robiony 100% AIem, ale w sumie 100% no tak 90% AI, nie? Natomiast tam jest o wiele więcej oczywiście ciekawostek, bo będziemy mówili o projekcie, który pomimo, że jest robiony na AI albo pomimo, że będzie wymagał funkcjonalności AI, to nie będzie miał pewnych trzech literek, które najczęściej są kojarzone z AIem
+
+00:02:16 - 00:03:23
+obecnie. >> No >> bo nie wiem, czy pamiętasz, ale to jest ten projekt, gdzie musieliśmy mieć wsparcie tylko i wyłącznie CPU, a nie GPU. >> Ach, dokładnie. Dokładnie. No i duże wsparcie tak zwanej biointeligencji, a nie tylko artificial inteligencji. >> Nie, [odchrząknięcie] to się nazywa inaczej. Obecnie standard, który się przyjęło to, że to jest craftowy kod. O tak, bardzo dużo craftowego kodu. >> Bardzo, bardzo dużo craftowego [śmiech] kodu. Najlepszego. No natomiast no my
+
+00:02:50 - 00:04:05
+tutaj z Andrzejem w tym projekcie tylko supportowaliśmy. Yyy, żeby móc pełną historię opowiedzieć yyy to zaprosiliśmy gościa. Jest z nami Staszek Zarzycki, jeden z naszych engineering managżerów, który miał tą przyjemność. Nie śmiej się, to była przyjemność. [śmiech] ma miał tą przyjemność pracować w tym projekcie i tak naprawdę przeżyć całą tą historię. No bo to nie był projekt krótki, co nie? >> Nie, nie trwał chyba prawie 2 lata. yyy mieliśmy różne przygody, różne yyy historie tak naprawdę do opowiedzenia i
+
+00:03:27 - 00:04:33
+wiele piwotów przeszliśmy, więc nie był krótki, nie był łatwy, ale był na pewno ciekawy. >> No właśnie nie, bo wydaje mi się, że możemy zacząć w ogóle od tego, żeby trochę ustawić o czym był ten projekt, co my tak naprawdę tam musieliśmy zrobić. Robiliśmy aplikacje dla naszego takiego dużego klienta ze Stanów Zjednoczonych z branży telekomunikacyjnej i chodziło o to, że oni chcieli przyspieszyć proces wycen całej infrastruktury dla budynków, dla budynków typu wieżowców, szpitali i tak dalej i chcieli po prostu
+
+00:04:01 - 00:05:18
+przyspieszyć proces, który trwał tygodniami. A dzięki aplikacji, którą przygotowaliśmy, skróciliśmy czas do pół godziny, godziny i polegało to na tym, że trzeba było przede wszystkim przeanalizować floorplany, czyli rzuty pięter i na podstawie tej analizy rozmieścić infrastrukturę 5G, WiFi i różne inne urządzonka, które oni tam potrzebowali w odpowiednich miejscach, tak żeby było odpowiednie pokrycie i to skorelować z ich cennikiem i przygotować wycelę. No i to było główne zadanie. >> Jak to robili zanim przyszli do nas?
+
+00:04:39 - 00:05:53
+>> W Excelu mieli dużo ludzi, którzy chodzili, zbierali informacje, wpisywali je do Excela, potem brali od swoich klientów te rzuty pięter, przekazywali je do inżynierów, którzy to analizowali, rozplanowywali i ten proces trwał, tak jak mówię, czasami do dwóch tygodni. >> Mhm. Czyli to jest takie pierwsze jaj, które zabiera ludziom pracę. Wspomaga. Wspomaga >> wspomagało, bo ostateczną akceptację i tak musiał zrobić jakiś radio engineer. >> Więc ja żartuję, więc nie zabrał. Wiesz,
+
+00:05:15 - 00:06:23
+ja bardziej jestem po raz kolejny zaszczycony tym, że pada nazwa Excel. To jest mój ulubiony sposób automatyzacji i mój ulubiony sposób budowania aplikacji. Tak, Excel Driven Development zawsze działa. >> Jakby ludzie zobaczyli jakie firmy mają Excel Driven Development, jakiej wielkości, jakimi pieniędzmi obracają, to by >> kojarzę na przykład taki software house 350 plus osób, bardzo dużo Exceli. >> Nie kojarzę. [śmiech] >> Kiedyś tak słyszałem. Takie trzy literki, nie, związane z branżą
+
+00:05:50 - 00:06:58
+medyczną. [śmiech] Czasami się ludziom myli, jak wpisujesz te czy [śmiech] >> to jak O, dokładnie. Ci od tarczycy. Dokładnie, dokładnie. >> No, no właśnie nie, ale ten projekt jedno to jest takie ustawienie, wiesz, branżowe, takie potrzeby biznesowe, nie? Ale drugie tutaj myślę też, że warto właśnie powiedzieć albo bardziej uwypuklić to, co powiedziałeś, że ten projekt to był tak trwał d trzy lata. To co też warto wiedzieć to jest projekt robiony przed całym boom aiowym. Nie mówimy o czasach
+
+00:06:23 - 00:07:28
+kiedy tak naprawdę dopiero wchodziła chyba pierwsza [odchrząknięcie] wersja czatu GPT, coś w tym stylu, nie? Że to jest tak parę miesięcy po tym, jak na rynek pojawił na rynku pojawił się chyba GPT 3,5 jako model. Ja myślę, że nawet wcześniej ten projekt się zaczął jeszcze przed tym, jak to się pojawiło i on w trakcie chyba trwania tego projektu się pojawił. >> Bardzo możliwe, że tak było. Bardzo możliwe, że tak było. Więc tutaj trzeba tak też rozumieć, nie, że naprawdę mówimy o czymś, co jak teraz sobie o tym
+
+00:06:56 - 00:08:10
+pomyślimy, nie? Ile rzeczy można by było spróbować, ile rzeczy można by było automatyzować, czy to z pomocą agentów, czy z pomocą przeróżnych modeli, tak naprawdę tutaj sobie ten proces troszkę uprościć. Tak, w naszej sytuacji naprawdę mówimy o takim yyy tradycyjnym podejściu i deweloperskim i podejściu machine learningowym, gdzie dosłownie w którymś od któregoś momentu zaczynamy myśleć o tym, jak budować konkretny model, nie? Mało tego, to tam jeszcze nasz architekt musiał wymyślić algorytm rozmieszczenia tych urządzeń, bo te,
+
+00:07:33 - 00:08:43
+które dostarczali, dostarczył nam klient się nie sprawdzały, więc to nawet się nie bardzo miał czym posiłkować, żeby właśnie wesprzeć jakimś AIem, bo mógł dyskutować z Chatem GPT, ale wtedy jeszcze te odpowiedzi nie były jakoś mocne. No więc właśnie tak myślę, że taki setting tego odcinka to jest trochę właśnie o takich wyzwaniach w projektach, które mają pewne znamiona R&D, nie? Bo właśnie tutaj to co jest istotne to wiecie jak zaczynamy ten projekt to w sumie nikt mamy pewną wizję, wszyscy, łącznie my z klientem
+
+00:08:07 - 00:09:23
+mamy pewien pomysł, po czym by razem wraz z z rozwojem pojawia się coraz więcej przeszkód, problemów. piwotów, które tak naprawdę musimy stopniowo rozwiązywać. Cała ta historia, którą tutaj za chwilę opowiemy, no to ona tak naprawdę pokazuje jak wiele, jak bardzo ten projekt zmienił się od samego początku, nie? Bo z tego co pamiętam jak zaczynaliśmy nie to y wizja algorytmu, którą robimy, podejście była kompletnie inna niż to, z czym tak naprawdę skończyliśmy na samym końcu. >> No mieliśmy dużo podejść. Jeżeli jeżeli
+
+00:08:46 - 00:09:54
+chodzi o sam algoryt rozmieszczania urządzeń, no to tam było dużo iteracji i pracy z klientem właśnie z ich radio inżynierami, żeby skonsultować, ale też przede wszystkim no trzeba było dojść do tego, jak to rozmieszczać na tych fplanach, więc trzeba było określić, bo właśnie ta część machine learningowa opiera się na tym, że musieliśmy określić gdzie są pomieszczenia. No i według tego dopiero mogliśmy implementować całą resztę innych algorytmów, które na to nakładaliśmy, nie? Więc naszym najtrudniejszym
+
+00:09:19 - 00:10:25
+wyzwaniem było tak naprawdę analiza tych rzutów pięter i odpowiednie określenie, gdzie znajdują się pomieszczenia. >> No jak ktoś oglądał Silicon Valley, to możecie sobie podbić poziom trudności hot dog, not. [śmiech] Tylko tym razem nasze pytanie brzmi, czy to jest ściana, czy to nie jest ściana, czy to jest pokój, czy to nie jest pokój. >> Oj, to nie było wcale takie łatwe. >> Nie było, nie było, bo na tych planach, no w ogóle powiedzmy w Unii Europejskiej, w Polsce mamy pewne
+
+00:09:53 - 00:11:13
+standardy, jeśli chodzi o robienie rzutów piętrę. Natomiast w Stanach, no można powiedzieć taka wolna Amerykanka. oznaczali ściany, okna na wiele, wiele różnych sposobów. Drzwi to samo, jeżeli chodzi o kreski. Były różne kolory, przerywane, ciągłe anotacje tam było, ale najlepsze były jeszcze czasami rysowane ręcznie, więc mieliśmy naprawdę duży pole do analizy tych różnych floor planów i każde to był osobne wyzwanie. Ciężko było nawet to pokatageryzować. Zzy ja pamiętam jak na początku jak sobie wyobrażałem wiecie
+
+00:10:33 - 00:11:39
+floor plany nie to mówię okej jak ktoś kupuje mieszkanie to dostaje taki piękny rzut nie m no super no co tutaj jest trudnego trzeba kilka linii wywalić bo to są takie matematyczne wiecie typu jaki rozmiar ma dany pokój one w ogóle zazwyczaj są po bokach no to co tu jest trudnego w tym floorplanie przecież to jest pusta że tylko są ściany itp. Po czym nagle dostaje jeden z tych flow planów, taki przykładowy i kiedyś wiecie jest taka gra Simsy, nie? Jakbyście sobie zrobili rzut pionowy z Simsów, także naprawdę patrzycie z góry
+
+00:11:06 - 00:12:16
+w pełnym rozmieszczeniu ze wszystkimi tam krzesełkami, stoliczkami, kwiatkami. No. No to takie coś. >> Ale to był ten łatwy. Mieliśmy [śmiech] to był ten łatwy. Dokładnie. Mieliśmy na przykład takie mieliśmy na przykład niewyraźne skany całego piętra y szpitala, gdzie było 1600 pomieszczeń i do tego właśnie przez to, że był ten skan niewyraźny, też to było z jakiejś kartki, więc było gdzieniegdzie pogniecione, to ściany się zamazywały, zachodziły, były jakieś mikro anotacje, które nie było wiadomo, czy to jest
+
+00:11:40 - 00:12:46
+jakiś szlaczek, czy literka, więc to to było jedno. Poza tym patrząc na to jak człowiek to często jest łatwo przeanalizować, a musimy wiedzieć o tym, że to maszyna patrzy. Więc inaczej pierwszym wyzwaniem było określenie w ogóle RAM budynku, bo jeżeli mieliśmy na dole tabelkę z informacją o tym, że to jest jakiś tam architekt, to jeżeli przeanalizowaliśmy całą, to to tam też wykryło pomieszczenia, więc najpierw musieliśmy określić, gdzie tak naprawdę jest budynek. No ale ja no te plany to ja pamiętam było to wyglądało tak jakby
+
+00:12:12 - 00:13:17
+ktoś to wydrukował, zeskanował, a potem wydrukował na drukarce, w której brakowało tuszu, nie? To był to to była jakość tych planów, nie? No >> i każdy był inny. >> Tak. I każdy był inny, ale poradziliśmy sobie z tym [śmiech] trochę. Znaczy no zajęło to trochę czasu, bo ja też pamiętam początki, kiedy yyy zakładaliśmy, że zrobimy to tylko i wyłącznie przez takie typowe computer vision, procesowanie po prostu tych obrazów i y detekcję czy to ścian, czy właśnie jakiegoś takiego większego
+
+00:12:46 - 00:13:51
+nagromadzenia pikseli. Pamiętam, że to była jedna z pierwszych jedno z pierwszych podejść. Pamiętam też, że kombinowaliśmy z różnymi już wtedy nawet mieliśmy jakieś takie pomysły, że może potestować pewne rozwiązania typu segment anything od Facebooka. Natomiast pamiętam, że od mety. Natomiast pamiętam, że w którymś momencie właśnie też rozwiliśmy się o parę względów licencyjnych, że pewne fajne narzędzia, które chcieliśmy wykorzystywać, to nie mogliśmy, bo licencje nas przyblokowały. Nie >> no tutaj było taka [odchrząknięcie]
+
+00:13:19 - 00:14:25
+sytuacja, że zaczęliśmy od klasycznego Computer Vision, tak jak wspominałeś. Tutaj się rozbiliśmy o to, że czasami stół konferencyjny był w wielkości pomieszczenia i do tego nie można było określić jakiś konkretnych heorystyk i reguł jak coś, że to jest okno, że to jest schowek, bo na każdym to planplanie było inaczej. Więc to mimo wielkich starań i wielu prób po prostu odeszło i poszliśmy właśnie bardziej w machine learning. I tak jak wspominasz, pierwszym podejściem miał być segment anythinging,
+
+00:13:52 - 00:15:03
+tylko że tam trzeba było odpowiednio to promptować. Dlatego to jest ogromny model i on działał wolno i znalezienie miejsca, gdzie promptować, żeby po prostu wskazać mu, czy to jest pokój, czy nie, to po prostu było na tyle skomplikowane i na tyle długo trwało, że nie mieściliśmy się no w tym czasie, który klient oczekiwał, czyli musieliśmy to to mniejszyć do poniżej 30 sekund. [parsknięcie] Zaczęliśmy pracę z Jolo i tutaj się rozbiliśmy właśnie o licencję, bo to trzeba było mieć komercyjną licencję. No i rozmawialiśmy z Ultraliic
+
+00:14:27 - 00:15:37
+o tym. No i taka lifehack, jak się rozmawia o licencjach, to nie trzeba się chwalić jaki duży jest klient, bo oni wtedy zmieniają narrację i i dali nam cennik zdecydowanie większy niż standardowy, [śmiech] więc musieliśmy iść w coś bardziej otwartego i skończyliśmy na mascar CNN, który tak naprawdę na tamten moment był najlepszym rozwiązaniem, bo Jolo wtedy jeszcze nie było tak pod kątem segmentacji rozwinięte. teraz pewnie miałoby dużo lepsze wyniki, ale wtedy ten Maskar CNN zrobił nam robotę.
+
+00:15:02 - 00:16:17
+>> No i mimo wszystko tutaj cały czas pojawia się ta kwestia, że wiecie, te 30 sekund, o których tutaj Staszek mówi, to ma być na CPU. >> Nie, nie mówimy o GPU. To nie jest tak. Obecnie gdybyśmy nie wiem pewnie mogli to samo rozwiązanie zrobić na GPU to zejście do wartości poniżej 5 sekund to prawdopodobnie nie byłby problem przy odpowiedniej infrastrukturze, nie? Natomiast właśnie myślę, że te ta kwestia CPU to może być dość istotny temat do poruszenia. Dlaczego właściwie musieliśmy siedzieć na CPU? Nasz klient
+
+00:15:39 - 00:16:54
+y miał taki yyy takie standardy security, że wszystko musiało być u niego na infrastrukturze, czyli on prem i nie miał GPU. Zaproponowaliśmy mu, że >> nie mógł se kupić. >> No właśnie nie mógł. To były, to był ten fajny [śmiech] okres, kiedy na GPU się czekało pół roku, a musieliśmy MVP dowieźć zdecydowanie szybciej. >> Ups. [śmiech] >> Dokładnie. No tutaj też żeby było tak w pełni jasne, nie, to nasz klient miał naprawdę infrastrukturę onprem. Mówimy o data center, nie? Że y tutaj nie wiem
+
+00:16:17 - 00:17:34
+jakiegoś tam w konkretnym lokalizacji ażura albo jakieś AWS czy GCEP. To naprawdę była fizyczna infrastruktura, którą wiecie ktoś mógł pojechać tam poprzepinać kabelki, posetupować, więc ta karta też to nie jest tam kliknięcie przycisku na panelu AWSA dodaj mi jedno GPU albo 10 tylko to jest dorzuć do koszyka, >> jedź do eBaya, kup karty [śmiech] i zamontuj w sklepie w ten w data center. >> Dokładnie [śmiech] takie flow, nie? jeszcze. A w przypadku, no znaczy chciałbym, żebym w eBayu albo tam w
+
+00:16:56 - 00:18:08
+jakimś sklepie mógł sobie po prostu wjechać i kupić sobie takiego tam H100 NVD. [śmiech] Teraz widzę, że mam problem z RTXem, a co dopiero z z czymś mocniejszym, więc no potrafię sobie wyobrazić problemy, które były w tamtym momencie. >> No więc ciągle piach w oczy. No tak, nie, ale wiecie, te te CPU to ono jeszcze narzucało coś ciekawszego, nie? Bo to też ograniczało tak naprawdę wszystkie nasze możliwości, jeżeli chodzi o narzędzia, z których mogliśmy korzystać, nie? Bo to nie jest tak,
+
+00:17:31 - 00:18:45
+że w przypadku kiedy mamy GPU, to możemy sobie pozwolić właśnie, nie wiem, na segment anything, możemy sobie pozwolić na coraz to takie większe, fajniejsze biblioteczki. Tak naprawdę ta decyzja, którą też podjęliśmy, no to to jest decyzja, która jest wypadkową kilku problemów, nie? >> Tak. No większe [odchrząknięcie] modele były, mogły być lepsze, ale były wolniejsze, co po prostu nam tutaj nie pozwalało ich użyć, nie? Więc musieliśmy zostać przy tym maskar CNN i udało nam się zejść po tej poniżej tych
+
+00:18:08 - 00:19:19
+30 sekund. yyy była tam kwestia optymalizacji yyy i modelu i w ogóle podejścia i też pewnych yyy takich yyy mechanizmów, które musieliśmy ograniczać typu jeżeli dostawaliśmy yyy bo czasami było tak, że dostaliśmy floorplan, był totalnie niewyraźny, ale był w jakości 4K, y więc jak sobie to posegmentowaliśmy, to miał takie malutkie segmenciki i to po prostu trwało bardzo długo, do tego stopnia, że potrafiło nam maszynę ubić, więc musieliśmy później skalować tą rozdzielczość jeszcze w dół i dopiero
+
+00:18:44 - 00:19:58
+nad tym pracować. Także musieliśmy po prostu jako zespół wypracować kilka mechanizmów, które pozwalały nam osiągnąć ten czas. [śmiech] >> No dobra, a właśnie mówiłeś, że poszliście tutaj jakieś właśnie optymalizacje, może trochę uproszczeń i tak dalej. Aż rzutowało to na dokładność wyników? >> Y o dziwo nie. >> O tak. Te uproszczenia wcale to w ogóle było ciekawe, bo y mieliśmy najpierw podejście takie, że może trzeba oczyścić trochę te florplany, powyrzucać różne rzeczy, ale okazywało się, że lepsze efekty
+
+00:19:21 - 00:20:21
+przynosiło dostarczenie więcej danych, brudnych danych >> i po prostu puszczenie odpowiedniego treningu. >> I to było na przykład dla mnie bardzo zaskakujące, bo spodziewałem się, że lepiej zrobić jakiś preprocessing, fajnie przygotować dane, wtedy będziemy mieli lepsze wyniki. A tymczasem ten preprocessing wcale nie wpływał na wyniki, a dorzucenie do nauki y brudnych florplanów przynosiło zdecydowanie lepsze efekty. >> No to jak już jesteśmy przy uczeniu, [śmiech] bo ja pamiętam taki fajny moment.
+
+00:19:51 - 00:20:48
+>> Przejdźmy do tej naszej biointeligencji teraz. >> Dokładnie. Tu jest >> okresu świątecznego. Jak byłem% biointeligencji w święta, [śmiech] >> ale ja tylko chciałem, czyli to był pomysł, może w końcu się dowiem, >> żeby to robić w święta. To to to nie był pomysł czyjś, to była konieczność. >> Ja wiem, ale kto wpadł na ten pomysł? >> Ja i Marek. >> A okej, dobra. Już myślałem, że Stachu. No to ci się upiekło. >> Mi się upiekło podwójnie, bo ja wtedy
+
+00:20:20 - 00:21:21
+urlop miałem. >> Dokładnie. >> Ale i tak siedziałem na tym urlopie. [śmiech] >> Ci co mieli urlop wtedy to się cieszyli. Ci co byli akurat wtedy po prostu pracowali, no to mieli fajną robotę. No [śmiech] >> tak. Tak. pewnie nawiązujesz do yyy labelowania danych i tu w ogóle z czego wyniknęła cała historia. Mianowicie yyy mieliśmy przygotować y działający model na danych od klienta i ten klient nam tych danych nie dostarczał. Dostarczył je nam tydzień przed momentem, kiedy
+
+00:20:50 - 00:21:57
+oczekiwał wyników. Więc mieliśmy bardzo mało czasu. W ciągu tego tygodnia oczywiście nic się nie stało. Były negocjacje, dostaliśmy dodatkowe dwa tygodnie przez święta. No i wtedy właśnie Adam z Mark wpadli na pomysł, żeby zaangażować wszystkich, którzy są dostępni do oznaczania danych. A przez oznaczanie to znaczy przejść przez set floorplanów i narysowanie poligonów na >> na pomieszczeniach. >> Na pomieszczeniach, tam gdzie nam się wydawało, co jest istotne, bo nie zawsze to była prawda.
+
+00:21:23 - 00:22:31
+mieliśmy dostać od klienta ground truth, czyli po prostu oznaczenia prawidłowe, ale się okazał tak wybrakowany, że tak naprawdę był do niczego, więc z tego mogliśmy zrezygnować i musieliśmy to sami zrobić tak na oko. >> No pamiętam to do dziś. Stąd wiem jak dobrze wyglądały te floor plany. >> Stąd [śmiech] stąd wiem, że teraz to te plany mogę mogę dowolny plan analizować. Już wszystkie możliwe standardy znam na tym etapie. Jeżeli chodzi o Stany Zjednoczone, mam wrażenie, że widziałem wszystko. W
+
+00:21:57 - 00:23:07
+szczególności pamiętam dyskusję, wiecie, w normalnych projektach macie daily, żeby rozmawiać o tym, jakie są tam wyzwania, co robimy, żeby dowieźć tam kolejny sprint. W moim projekcie [śmiech] rozmowy brzmiały: "Czy to jest winda, czy to jest pokój?" [śmiech] A co myślicie? Ej, to są schody? >> No. O, jez. To były, to były najgorsze casjy, te schody i windy. To była po prostu masakra, nie? >> Jeszcze dochodziły słupy, nie? Czy tak duże pomieszczenia ze słupkami i każdy trzeba było zaznaczyć,
+
+00:22:32 - 00:23:38
+>> czy to jest kolumna? [śmiech] >> No pamiętam, że to to był piękny okres, nie? Natomiast no krótki czas wymagał y ciekawych decyzji, wymagał ciekawych podejść. Fakt, że potem musieliśmy to zrobić po raz kolejny tym razem już dobrze, to jest pewna nauczka, ale myślę, że gdybyś, powiem szczerze, gdybym był postawiony w tej samej sytuacji po raz kolejny, zrobiłbym dokładnie to samo. Ale później musieliśmy to zrobić jeszcze trzeci raz, [śmiech] tylko tym razem już, żeby dodać więcej pomieszczeń, więcej kategorii, bo
+
+00:23:09 - 00:24:16
+wcześniej określaliśmy, czy to jest pomieszczenie czy nie, a skończyliśmy na tym, że określaliśmy czy to jest pokój, korytarz, winda i klatka schodowa. >> No ale to wydaje mi się, że to też może być fajne właśnie dla naszych tutaj słuchaczy, bo teraz jak myślimy projekt AIowy, to pierwsza myśl to jest, no opuśćcie to na jakimś opusie GPT 54 albo 55. to pewnie tam zrobi magię, przeprocesuje, dodajcie agenta, suagenta, prompt, skille i i pewnie będzie okej. A taki realny computer vision, realne
+
+00:23:42 - 00:24:49
+trenowanie modelu, to jest tak naprawdę no to nie jest taka super, wiecie, techniczna robota, jak tak na to się patrzy. Duża część to właśnie wymaga zbudowania dobrego datasetu po to, żeby ten model wytrenować. W przypadku Computer Vision bardzo często to się wiąże z tym, że dosłownie wchodzisz do wrzucasz sobie obrazek, wchodzisz do odpowiedniego oprogramowania jakie mówiś tam Google Studio na przykład >> i lecisz i oznaczasz tutaj to, tutaj to, tutaj to, nie? I tak >> tak i się okazuje dokładność tam jest
+
+00:24:15 - 00:25:28
+dość istotna, żeby tam rogi dochodziły do ściany, a nie gdzieś zahaczały, bo potem to wpływa dość znacznie. Do tego właśnie oznaczenie czasami błędne jakiś pomieszczeń wpływało na wyniki. No i najgorsze, najtrudniejsze było potem porównywanie tych wyników, bo wyznacznikiem tego projektu była tak naprawdę jak dokładna jest wycena, a nie jak dokładnie pomieszczenia określił. Więc my mogliśmy określić yyy z jaką dokładnością na danym floorplanie są pomieszczenia zgodnie z naszą najlepszą wiedzą, bo inżynierowie troszkę inaczej
+
+00:24:53 - 00:25:59
+na to patrzą. Niektóre pomieszczenia pomijają, oni też biorą pod uwagę grubości ścian i tak dalej, nie? Y no więc tu mieliśmy cały czas przez całą długość projektu mieliśmy problem, jak z klientem porównywać progres tak naprawdę tego modelu, czy jest lepszy, czy gorszy. I oni to robili znowu tak na oko, czyli po prostu wchodzili, wrzucali jakieś swoje przykładowe i patrzyli, czy mu się to podoba i jak to wpływa na wycenę. Nie, zrobiliśmy też y całe takie dłuższe ćwiczenie, gdzie przeprocedowaliśmy
+
+00:25:26 - 00:26:45
+parędziesiąt florplanów i sprawdziliśmy jak to wpływało. No i w sumie wychodziło, że ta dokładność tak naprawdę wpływała między 5 a 15% na wycenę, czyli coś w skali błędu, bo tam przy tych naprawdę milionach, które były, to to było akceptowalne dla klienta. >> Są to ciekawe wyzwania tutaj, nie? jak [odchrząknięcie] tak naprawdę z czymś takim pracować. Pamiętam też, że no jest to jest to pewna jest tutaj też pewien taki dodatkowy aspekt związany z tym, że no jednak ten klient no jest ze Stanów. No i to
+
+00:26:06 - 00:27:16
+wiecie jak pracujemy z klientem europejskim, no to ta dyskusja, jeżeli mamy jakieś pytania, no to ona się dzieje ad bieżąco, w ciągu, nie wiem, 5 minut odpowiedź. Tutaj w momencie kiedy dobiliśmy do jakiegoś takiego punktu, kiedy potrzebujemy mieć jakieś, nie wiem, input z ich strony, no to >> to mogliśmy się jeszcze przespać z tym problemem. >> O godzinie 15:00 wysyłasz, następnego dnia albo wieczorem dostajesz. [śmiech] >> No to prawda. Było to pewne wyzwanie, ale w sumie w tą
+
+00:26:40 - 00:27:39
+stronę chyba lepiej się pracuje, jak oni zaczynają dzień, kiedy my kończymy, bo jeżeli mamy coś im dowieźć na ich następny dzień, to mamy na to cały dzień przygotować i później jeszcze możemy, mamy chwilę takiego overlapu, gdzie możemy z nimi to przegadać. E, wydaje mi się, że w drugą stronę trudniej, kiedy klient zaczyna, y, kończy, kiedy my zaczynamy, to ten overlap jest bardziej problematyczny, bo to my ich naciągamy, a tak to oni nas naciągali, więc u nas łatwiej było, >> powiedzmy, trochę nadgodzin zrobić czy
+
+00:27:09 - 00:28:17
+coś niż wymuszać to na kliencie, >> tak? Bo Strachu przeskoczył po prostu z projektu dla klienta w Stanach do klienta w Australii, więc [śmiech] >> pewnie, ale nie no to pewnie jeszcze tylko JetL. To jetl tak przez miesiąc trwa, potem już jest okej. Ale pamiętam jeszcze właśnie na temat współpracy z takim klientem. No to południu wychodziłem na przykład do szwagra na urodziny, po czym o 19:00 dostawałem wiadomość, że ej Stachu, mógłbyś bić na spotkanie. No i [śmiech] >> i się łączyłem. Dobrze, że szwagier też
+
+00:27:43 - 00:28:49
+w IT, więc miał fajny sec. Tam [śmiech] po prostu się podpiąłem i no prosto z urodzin się połączyłem z nimi. [śmiech] >> Stachu, a co ty masz w szklaneczce? Coś niewyraźnie mówisz. Woda. [śmiech] >> No także takie wyzwania były. To to fakt. Ale ogólnie właśnie w tą stronę dobrze się pracowało, bo myśmy wyniki naszej pracy przedstawiali im i oni mieli cały dzień, żeby to przeanalizować. No i dostawaliśmy na rano informacje, co oni chcą poprawić i tak dalej. Jedyny problem był faktycznie z pozyskaniem
+
+00:28:16 - 00:29:11
+informacji na już, ale no musieliśmy po prostu mieć ustalone stałe terminy na spotkania takie analityczne, gdzie nasza analityczka po prostu z nimi przegadywała różne tematy lub też wchodziłem ja, jeżeli były jakieś bardziej techniczne. >> No dobra, tak. No ale teraz tak, nieważne skąd ten klient będzie, będzie ze Stanów, z Europy, z Australii, no to akurat w takim projekcie, który robiliście, gdzie było bardzo dużo, no nie nazywałbym tego magią, ale bardziej bardzo dużo takiego R&D i tak naprawdę
+
+00:28:44 - 00:29:52
+nikt na początku nie wiedział, czy ten projekt będzie działać, czy nie będzie działać. Co chwilę jakieś problemy tu z modelem, tu z czymś innym, tu nie mamy floorplanów. To jak [parsknięcie] sobie radziliście z tym, żeby ten klient ufał wam, że to zadziała? To jest trudne pytanie. [śmiech] Jak sobie radziliśmy, przede wszystkim śledziliśmy postęp prac >> w Excelu. Oni bardzo lubili Excele, więc im to tak przedstawialiśmy. Więc tutaj ten poziom menagżementowy był dość istotny, żeby im przekazywać wiedzę,
+
+00:29:19 - 00:30:27
+żeby ich trzymać takiej krótkiej pętli, żeby oni wiedzieli co się dzieje. >> No i robiliśmy prezentację wyników prac. Natomiast tak, tu była spora doza niepewności. Natomiast na początku jak zaczynaliśmy naszą tutaj y drogę z tym machine learningiem, no to jako nie mieliśmy dużych kompetencji, posiłkowaliśmy się subkontraktorami. [odchrząknięcie] W trakcie nabieraliśmy, no i nabieraliśmy tych kompetencji, ale też ci subkontraktorzy nas zapewniali o tym, to się da, to się da, to się uda. Różnie z tym bywało. Ostatecznie tak się
+
+00:29:53 - 00:31:01
+udało. Natomiast w ciągu całego tego projektu doszliśmy do tego, że jednak musimy mieć te kompetencje wewnętrznie i po prostu sami je nabyliśmy, bo współpraca z kontraktorami raz była lepsza, raz gorsza. Póki wszystko było dobrze, to się wszystko ładnie układało. Jak się zaczynały jakieś trudne tematy, no to z subkontraktorem trudniej się wtedy dogadać niż jeżeli to jest jednak wewnętrzny. >> No dokładnie. Wiesz, ja bym to bardziej nazwał, że tak naprawdę w tego typu projektach, w tych takich R&D,
+
+00:30:27 - 00:31:36
+ale myślę, że ogólnie większości projektów kluczowe jest, żeby te kluczowe kompetencje, obszary mieć mieć nad nimi kontrolę, nie? I nawet my w którymś momencie zaczęliśmy czuć, że po prostu nie mamy kontroli nad najbardziej kluczowym, korowym elementem tego systemu. Budujemy wszystko dookoła, jesteśmy w stanie wziąć odpowiedzialność za ten system, jak wygląda całe workflow tego quotowania, tej wyceny. Jesteśmy w stanie wziąć odpowiedzialność, jak działa ten algorytm, jeżeli chodzi już o samo rozmieszczanie. To wszystko było u
+
+00:31:02 - 00:32:03
+nas, po czym okazuje się, że to co jest tak naprawdę takim fundamentem, na którym my potem pracujemy, co sprawia, że w ogóle możemy rozmieścić albo wiemy gdzie rozmieścić potencjalnie pewne rzeczy, no to nad tym kompletnie nie mamy kontroli. Dla nas to jest swego rodzaju black box, nie? I teraz przez to, że to jest black box, to nie jesteśmy, pomimo że to jest custom black box, to my sami nie jesteśmy w stanie pewnych rzeczy sobie tak łatwo dostosować, tak jakbyśmy chcieli i nie rozumiemy z czego te rzeczy, te
+
+00:31:32 - 00:32:42
+ograniczenia pewne wynikają. I przeszliśmy, pamiętam, pewną ścieżkę, że właśnie pierw mieliśmy osobę w naszym zespole od klienta, potem w ogóle nie od klienta, tylko właśnie od podwykonawcy, potem mieliśmy całą podwykonawcę, który miał nam dowieźć konkretną rzecz na konkretnym poziomie, aż w końcu i tak skończyliśmy na tym, że stwierdziliśmy, że zbudujemy swój własny zespół tylko po to, żeby właśnie tą kompetencję, tą tą kontrolę odzyskać. jak mieliśmy już tą kontrolę, to mogliśmy zacząć rzeczywiście dostosowywać to pod nasze
+
+00:32:07 - 00:33:10
+oczekiwania, nie? I myślę, że to jest taki lesson learn do wszystkich projektów, nie? Nieważne, wiecie czy robicie AIa, czy nie wiem, będziecie budować jakąś rzecz w Goangu, nie? To jeżeli to jest korowa rzecz, to raczej zakładajcie, że będziecie potrzebować, żeby to było u was. >> Tak. Na koniec dnia to ty jesteś rozliczany z klientem, a nie twój subkontraktor. Więc tobie bardziej zależy, dlatego naprawdę warto mieć tą kontrolę. Tak >> i co też widać po firmach produktowych, po takich firmach, które też do nas
+
+00:32:39 - 00:33:38
+przychodzą, żeby nie zbudować cały projekt, ale wesprzeć się w jakiś tam częściach, bo na przykład mają problem z zatrudnieniem ludzi i tak dalej, >> to w większości przypadków te firmy produktowe cały core zawsze trzymają u siebie. >> Mhm. [śmiech] A subkontraktorów mają właśnie tylko i wyłącznie do tych elementów, które są mniej istotne tak naprawdę dla ich projektu, nie? >> Tak. Do tego jeszcze, jeżeli tutaj rozmawiamy o subkontraktorach, no to jak chcemy zacząć współpracę, to oni się też
+
+00:33:09 - 00:34:17
+muszą, że tak powiem w cudzysłowie, sprzedać odpowiednio, tak, zareklamować. Także na pytanie czy da się to zrobić jest pewnie da się i faktycznie da się tylko jest kwestia jak bardzo i teraz jak zaczęliśmy współpracę z tymi subkontraktorami no to oni wiedzieli, że ogólnie to się da zrobić ale do jakiej precyzji dojdziemy czy to będzie 60 czy 80% no to zobaczymy co wyjdzie bo to jest R&D >> i tutaj jest zawsze problem ze zrozumieniem klienta oraz no bo jakby my jeszcze to jesteśmy w stanie zrozumieć
+
+00:33:41 - 00:34:51
+natomiast klient biznesowi. Dla nich to zrozumienie co to jest projekt R&D jest trudne, a szczególnie jak się dojdzie do ściany i każdy kolejny procent to jest duży nakład >> pracy i trzeba wtedy określić czy to warto czy nie. Ale to właśnie widać też po takim różnicy między R&D w firmie produktowej, które często to jest po prostu taki bardzo często w wielu firmach produktowych dział R&D to jest ten, który ma największe koszty i najmniej zysków. [śmiech] >> No tak. >> I to jest naturalne.
+
+00:34:17 - 00:35:23
+>> Tak. Yyy, yyy, natomiast w przypadku jak próbujesz sprzedać projekt R&D, no to nieważne, yyy, to ciężko jest sprzedać wizję czegoś, co mówisz out of the box na dzień dobry, że jest szansa, że będziesz musiał zapłacić za coś, co się nie uda. >> Mhm. No tak, że jest taka opcja, >> to jest zawsze projekt, który nie ma gwarancji do więzienia, >> że wydasz tam kilkadziesiąt tysięcy, a efektem tych prac tam miesiąca, dwóch będzie, że nie da się tego zrobić przy obecnych możliwościach technologicznych.
+
+00:34:52 - 00:35:49
+Nie, >> zgadza się. >> A miałeś taki moment, Stachu, że to się nigdy nie uda? Nie, nie, to akurat na szczęście nie mieliśmy. Od kiedy zaczęli przeszliśmy na machine learning, to widzieliśmy, że się uda, bo po prostu były te wyniki coraz lepsze. Tylko, że doszliśmy w pewnym momencie do pierwszej ściany, którą ciężko było przebić i po prostu była kwestia, czy to jest good enough dla klienta. >> Okej. >> Nie, dlatego musieliśmy robić badanie, jak to wpływa na wycenę i tak dalej. I
+
+00:35:19 - 00:36:19
+wtedy wiedzieliśmy, że okej, nie, to jest już good enough. Teraz y gramy o to, żeby tu było jeszcze lepsze. >> Mhm. Super. >> Wiecie, ja też pamiętam właśnie ten moment, kiedy przeskoczyliśmy na ten labeling, nie? To pamiętam właśnie, że to był moment, kiedy wewnętrznie sobie powiedzieliśmy, że z takim czystym computer vision dobiliśmy do ściany, nie, że dalej już tym nie pójdziemy, że to jest mak. I pamiętam, że wtedy też klient nam powiedział, że ten maks, który mamy teraz, to jest not enough do
+
+00:35:49 - 00:36:48
+nich. I wtedy pojawiła się cała ta wizja. Okej. No to przeskakujemy na ML, ale to będzie wymagać trenowania modelu, to będzie wymagać w ogóle zmiany podejścia i to zajmie czas. No to będziecie mieli czas dwa tygodnie, może trzy. >> Jeszcze w ogóle ciekawe było, jak jeszcze byliśmy przy Computer Vision, to tak naprawdę dostaliśmy od klienta jeden floorpl i to był bardziej taki ładny, jak wspominałeś na początku. >> Pamiętam, to był ten Simsowy, nawet miał ładne kolorki, wszystko pozaznaczane.
+
+00:36:17 - 00:37:32
+>> Tak, tak. I i on był taki bardzo fajny i mimo wszystko ten Computer Vision nie potrafił dobrze tam określić tych pomieszczeń. Więc jak dostaliśmy w końcu ten dataset z prawdziwymi flanami to się zaczęło, nie? Się okazało, że tam zupełnie nie radził sobie, nie? Więc to był totalnie ślepy zaułek. No to znaczy pamiętam jak morale wszystkim momentalnie padło. Jak pierwszy [odchrząknięcie] plan tak otwieram w tej paczce, klikam, patrzę i ty to w ogóle jest plan? [śmiech] Gdzie gdzie tutaj są pokoje? Tam jakiś
+
+00:36:58 - 00:38:07
+taki czarnobiały poligon wyglądający jak, że nie wiesz gdzie jest, gdzie są drzwi, gdzie jest wejście, gdzie jest pokój. Nic nie było widać. Nie >> no to było tak i długo się borykaliśmy. Nawet mieliśmy też takiego jednego radio engineera dostępnego, żeby skonsultować czasami te floorplany, bo nawet patrząc na nie człowiek nie wiedział co to jest i czy to jest pokój czy nie pokój. I dopiero on nam to był w stanie określić, bo często po prostu znał ten budynek i tylko dlatego wiedział, co tam
+
+00:37:33 - 00:38:39
+jest. >> Znaczy wiesz, no ja tu widzę duży potencjał, nie? że skoro mamy floplany florplany budynków to jest w Stanach i tylko jeden sposób żeby rozpoznać co jest czym to znać ten budynek to jest fajny potencjał na wycieczkę całego zespołu nie [śmiech] >> idealnie >> każdy dostaje konkretną listę budynków które ma odwiedzić nawet nie musisz sobie wiesz planować wycieczki po prostu tutaj masz atrakcj od razu. A [odchrząknięcie] y z ciekawych rzeczy to jak już trafił produkt do klienta, do
+
+00:38:05 - 00:39:11
+do jego pracowników, no to dostaliśmy w pewnym momencie zgłoszenie i byli bardzo oburzeni, że no wrzucili screenshot z Google Mapsa, wiecie, ze zdjęcia satelitarnego i czemu on mu tam nie wykrył pomieszczeń. Także czasami [śmiech] problem bywa też z edukacją klienta i jego pracowników. >> To jest klient ze Stanów. To jest ja to widzę inaczej. [odchrząknięcie] To znaczy, że tak bardzo wierzyli już w to narzędzie, że stwierdzili, że nawet [odchrząknięcie] ze zdjęcia satelitarnego Googlea doprowadzi do
+
+00:38:39 - 00:39:37
+wyceny. >> No. No jak nie? No przecież wiedzą, który [odchrząknięcie] to budynek, nie? [śmiech] >> Dokładnie. >> Tak. Użyjemy tych użyjemy modeli rządowych po to, żeby tam wejść do środka. Samemu sobie zbudujemy flot. >> Nie, nie mogliście tego zmapować przecież. Macie adres, no tu macie floor, no [śmiech] to przecież [wciągnięcie powietrza] >> ej, ale ale Google ma w sumie to API takie, że w niektórych budynkach da się po planach piętrach przechodzić. >> No oni mieli dostępne też takie API,
+
+00:39:08 - 00:40:10
+które udostępniało informacje o piętrach. Natomiast tam niestety nie pokoje, nie floorplany, ale >> wszystko przed nami. >> Dokładnie. Tu ten do Googlea trzeba wysłać ten >> fat to trzeba do tego napisać do rumby albo kto tam robi te odkurzacze, a oni mają wszystko [śmiech] >> w sumie tak. Ale wiesz, że to nie jest głupie w sumie, bo w którymś momencie ten pamiętam Google kiedyś miał chyba Google Tango czy jakoś tak się nazywało, że mieli taki tablet właśnie, który miał być wykorzystywany przez architektów
+
+00:39:38 - 00:40:50
+wnętrz właśnie po to, że wchodziłeś tym i to tak naprawdę chyba albo pod czerwieniem, albo czymś tak naprawdę po prostu liderem. Wszystkie odbicia ścian i tak naprawdę robiło taki rzut 3D pomieszczenia bez problemu. Nie no, >> no to montujesz na R. Dawaj. Nie, >> plan jest dobry. Temu klientowi by się jednak nie sprawdził, bo miał sporo budynków rządowych, takich tajnych, gdzie >> tam nie mają rumby. >> Rumbo ma te dane. [śmiech] >> Może mają to w sumie >> nie wiem jaki jest w tym,
+
+00:40:14 - 00:41:20
+nie wiem skąd jest rumba. Domyślam się, że nie mogą tam w tych rządowych używać Huaweiów. >> No to na pewno. >> Pewnie tak. Ani Xiaomi. >> A to przyklejają, no wiesz, inną naklejkę. na odkurzaczyum. [śmiech] >> Można i tak, można i tak. No dobra, ale wiesz, teraz tak patrząc trochę wstecz, nie, jakbyś miał wyciągnąć jakieś takie lessons learned, jakieś wiesz, co byś zrobił inaczej, gdybyś po raz kolejny dostał podobny projekt, nie wiesz, R&D, Stany, czy jest coś, co na przykład myślisz, że od razu
+
+00:40:50 - 00:41:51
+tak wiesz, pierwsza myśl? No od razu bym budował na pewno te kompetencje, które potrzebujemy, choćby highlevelowo na poziomie architekta albo kogoś, kto po prostu może mieć taki helikopter view na to, czy idzie w dobrym kierunku i czy gdzieś nie odpływamy w złą stronę. To jest na pewno drugie, na pewno bym poświęcił sporo czasu na analizę danych i od tego bym zaczął z klientem. Powiedział, że nie zaczynałem projektu jak nie ma danych, bo no bo to się nie da tak naprawdę. Nasz przykład pokazał, że się nie dało.
+
+00:41:20 - 00:42:34
+>> Dopiero jak zaczęliśmy dostawać dane, to zaczęło to przynosić jakieś wymierne efekty. [wciągnięcie powietrza] No i myślę, że od tego bym zaczął przede wszystkim. No i sprawdził infrastrukturę, czy można mieć GPU, czy nie. Piu też się okazały przygody, bo jak puściliśmy to na naszej infrastrukturze chmurowej na ażurze, to działało fajnie, szybko, powiedzmy poniżej 16 sekund potrafiło zejść, a na infrastrukturze klienta nagle się okazało, że to ledwo dobija do tych, znaczy ledwo, ledwo się mieści w tych 30 sekundach i
+
+00:41:57 - 00:43:06
+się co okazało po prostu mieli inne CPU, no innej architekturze i na to też trzeba było zwrócić uwagę, >> panie, bo my tu 48 jest 486 jeszcze Teorety na papierze oni mieli infrastrukturę dużo mocniejszą niż my na ty, >> ale w praktyce wychodziło, że jednak architektura procesora robiła większą robotę niż jego moc obliczeniowa i tak dalej. >> Przynajmnie w naszym wypadku. >> No ja ja bardzo bardzo bardzo wspominam ciekawie tą pierwszy raz, kiedy to padło to stwierdzenie, a może byście kupili
+
+00:42:32 - 00:43:39
+GPU? >> O tak. I ta odpowiedź, no w sumie możemy kupić, ale tak za rok. >> No [śmiech] zero dostępności wtedy było. >> Ja się totalnie zgadzam z tym co powiedziałeś, jeżeli chodzi właśnie o takie rzeczy, na które teraz bym patrzał w kontekście takich projektów właśnie te kluczowe kompetencje na poziomie architekta. Właśnie teraz widzimy po prostu jak istotne są te dane i praktycznie na każdym projekcie AIowym to dane to podstawa, nie? żeby rozumieć po prostu o czym właściwie gadamy.
+
+00:43:05 - 00:44:23
+wymagania takie infrastrukturalne, co jest możliwe, to nawet w tych nowych projektach AIowych jest dokładnie ten sam problem, bo fajnie się mówi, że możemy używać Open AI, co jeżeli nie będziecie mogli, może być tylko modele self hosted i nagle się okazuje, że posiadanie kilku modelu, który jest ogromny nie będzie możliwe i maksimum, które macie, to jakieś tam 31B albo i7 7b to [parsknięcie] trochę ogranicza. >> [śmiech] >> Tak mi jeszcze przyszło do głowy. Na pewno bym jeszcze zwrócił uwagę, aby
+
+00:43:44 - 00:44:54
+określić kryteria sukcesu na początku z klientem, żeby później móc te legendarne jabłka do jabłka porównywać, bo czasami się rozbija o ten, że klient ma inne oczekiwania, nie jesteśmy w stanie mu tego zaprezentować odpowiednio i to to też mieliśmy z tym cały czas problem, że klient nie do końca rozumiał tą część machine learningową, co mu pokazujemy, bo on tylko z punktu widzenia biznesowego patrzył. >> No to jest duży problem, nie? Jeżeli osoba jeszcze nie nie rozumie tego i musisz im to wytłumaczyć.
+
+00:44:19 - 00:45:25
+>> No szapoba, że dowiedzie się ten projekt. >> Znaczy to co jest myślę istotne to, że ten projekt zakończył się sukcesem. >> Tak właśnie to jest >> tutaj mówi możemy tu mówić o wielu wyzwaniach, problemach, barierach do przeskoczenia. Ostatecznie ten projekt zakończył się sukcesem. Co więcej, klient to używa i to niedawno specjalnie pojechaliśmy się dowiedzieć i rzeczywiście tak jest, że oni korzystają z tego systemu, więc >> no tutaj gratulacje dla całego zespołu.
+
+00:44:53 - 00:45:48
+Było ciężko. >> Nie ma rzeczy niemożliwych dla nas po prostu. >> Widzisz Andrzej, ty tego nie możesz powiedzieć, ale ja mogę powiedzieć, że dorzuciłem swoją cegiełkę, bo i to dosłownie kilka cegiełek. >> Ja też oznaczałem te floorplany. A no tak, >> także sorry, >> sorryopy to możemy powiedzieć, że dowieźliśmy ten plan. >> Dowiedź ten star, że poszedł na urlop, a myśmy flor plany oznaczali. [śmiech] >> Dowiedźliśmy to. >> No nie ma za co stachł, >> bez was by się nie udało. To na pewno.
+
+00:45:21 - 00:46:14
+[śmiech] >> Tego jestem pewien. >> I myślę, że tym miłym akcentem zakończymy ten odcinek. [śmiech] Nie, ale tak na serio myślę, że tymi spostrzeżeniami wszystkimi tutaj tymi lessons to możemy ten odcinek zakończyć. Dzięki Stachu za tutaj za dołączenie do nas. Dzięki wszystkim za wysłuchanie nas i co do następnego odcinka. >> Cześć. To jest

@@ -1,0 +1,162 @@
+ Witam Cię w podcaście "Tabby vs. Spacie".
+ Miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą i rozmawiamy o tym bez czego nie ruszysz dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie". Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef działu Frontend w The Software House.
+ Andrzej, wiesz w czym jest WendorLock?
+ A wiem.
+ To powiedz.
+ Chciałbyś, żebym Ci powiedział.
+ Jasne, że tak.
+ Ok, WendorLock. Rozumiem, że chcemy porozmawiać o WendorLocku w odniesieniu do infrastruktury na dzień dzisiejszy.
+ Czy też Clouda, o którym bardzo lubimy rozmawiać.
+ Ja bym powiedział, że dla nas tak naprawdę to wiesz, to WendorLock to nie tylko będzie chmura, natomiast na pewno chmura jest najlepszym przykładem.
+ Tak jest. No to jest tak prostymi słowami uzależnienie się od jednego dostawcy rozwiązania.
+ I możesz sobie to przenieść na jaką dziedzinę chcesz. Czy to będzie chmura, czy to będzie infrastruktura, ale możesz to też potem rozbijać na zupełnie inne miejsca.
+ Tak, czyli uzależnienie się w jakiś sposób, czy zamknięcie się na jednego dostawcę.
+ No właśnie. Dla mnie to oznacza, że idziemy mocno w AWS, idziemy mega mocno tylko i wyłącznie w GCP.
+ Ale też właśnie tak jak powiedziałeś, WendorLock może przejść wręcz na pewne konkretne rozwiązanie nie związane bezpośrednio z infrastrukturą.
+ Nie wiem, możemy się zwendorlokować na dany framework, możemy się zwendorlokować na daną bibliotekę.
+ Nie możemy użyć nic innego, bo to jest jedyna opcja dla nas.
+ Wiesz, patrząc nawet od strony biznesowej, możemy się zwendorlokować na jednego dostawcę rozwiązania do poczty, do rozwiązania, do zarządzania firmą i tak dalej.
+ Albo zwendorlokować się na dostawcę komputerów.
+ Albo.
+ Kiedyś pamiętam, bardzo popularne było budowanie tych zamówień publicznych w taki sposób, że tylko jeden dostawca komputerów mógł wziąć w nich udział.
+ To też jest WendorLock.
+ Tak. Ja myślę, że to się może dziać nawet do dzisiaj.
+ Myślę, że tak. Myślę, że akurat ten temat WendorLocka albo czegoś takiego tak naprawdę jest dość popularny.
+ I wiesz, dla mnie WendorLock to jest taki temat bardzo, powiedziałbym, kontrowersyjny.
+ Bo zazwyczaj wiąże się on. Bardzo często, jak wpisujemy frazę WendorLock, to od razu dostajemy cały szereg różnych praktyk, podejść.
+ How to avoid WendorLock to jest ten częstszy temat na blogach technologicznych.
+ No właśnie. Wydaje mi się, że dlatego fajnie jest trochę pogadać o tym, jak to wygląda tak realnie z naszej perspektywy.
+ Firmy, która te aplikacje dewelopuje pracuje nie z jednym klientem, tylko w sumie z kilkunastoma.
+ Więc mamy różną perspektywę w zależności od tego, gdzie jesteśmy, z jakim typem projektu pracujemy, jakie tak naprawdę mogą być różne aspekty związane z tą decyzją.
+ Bo to WendorLock to jest, powiedziałbym, pewna kluczowa decyzja biznesowa w którymś momencie. Czy to robimy, czy nie? Unikamy, czy nie?
+ Więc jakie tak naprawdę mamy zalety i wady? Wiesz, co może pomóc nam tą decyzję tak w ogóle podjąć?
+ W sensie, co może nam pomóc podjąć decyzję, że chcemy mieć tego WendorLocka?
+ Albo, że nie chcemy.
+ Ja myślę, że rodzaj aplikacji, którą robimy, czy zaczynamy, czy już jesteśmy w trakcie, jakie benefity dostaniemy od danego dostawcy.
+ Jeżeli się na niego zwendorlokujemy, czy ma jakieś dodatkowe plusy to, że wybierzemy AWSa i będziemy korzystać z jakichś rozwiązań, które on też daje ci tak jakby w paczce do tego wszystkiego. To mogą być jakieś tam plusy.
+ Co może być minusem? Jeżeli nieświadomie podejmiemy pewne decyzje, niezbyt dobrze zaplanujemy sobie swoją infrastrukturę i w nieprzemyślany sposób będziemy działać, to może się okazać, że za rok chcemy się przenieść do innego providera i niekoniecznie musi być to proste.
+ Widzę właśnie takie różne aspekty związane z tym. Aspekty związane, nazwijmy to, obszar z developmentem.
+ Jak tak naprawdę WendorLock wpływa na taki development experience, ale też jak wpływa na wydajność tego developmentu. Jak szybko jesteśmy w stanie na przykład developować aplikację, która bardzo istotne będzie, żeby była tak zwana vendor agnostic, kontra aplikacje zlokowane na te konkretne usługi.
+ Inna sprawa to jak tak naprawdę, jaki będzie potencjalny koszt ucieczki od tego WendorLocka w przyszłości i czy to będzie konieczne.
+ No właśnie i tu jest bardzo dobre pytanie. Czy to będzie konieczne? Czy to jest tak naprawdę taka częsta praktyka, że zmieniamy tego Wendora, bo nie wiem, bo nam się rachunek przestaje podobać, bo coś, bo nie wiem, bo gdzieś się pojawia coś nowego.
+ I czy to faktycznie jest tak częsta rzecz, nawet dla firm, które jednak zdecydowały, że hej, będziemy vendor agnostic, nie zwiążemy się z nikim, a i tak potem moim zdaniem zostają z jednym dostawcą przez bardzo długi czas.
+ I myślę, że to tak naprawdę jest powiązane z tym, jak na to patrzymy. Który temat tak naprawdę uruchamiamy. Bo jeżeli rozmawiamy o WendorLocku w kontekście chmury, to z naszych doświadczeń widzimy, że raczej klienci decydują się na konkretnego dostawcę i próbują tak naprawdę wykorzystać tak zwaną ekonomię chmury.
+ Czyli im więcej jej wykorzystujesz, tym technicznie mniej płacisz. Więc opłaca się po prostu wykorzystywać jak najwięcej usług, co więcej przenosić pewne rzeczy, które normalnie by trzeba było dewelopować ręcznie właśnie na te usługi.
+ Właśnie jakieś przykłady takich usług, jak masz gdzieś tam. Jest na przykład coś takiego jak AWS Recognition. Gdybym miał samemu budować aplikację, rozwiązanie, które będzie mi w stanie wyciągnąć informacje o tym, co jest na zdjęciu, jak tak naprawdę przeanalizować pewien zestaw informacji, to prawdopodobnie zajęłoby mi to parę miesięcy, parę tygodni.
+ W zależności od tego doświadczenia, od skali zespołu. Podczas gdy mogę tak naprawdę powiedzieć, ok, wykorzystajmy to rozwiązanie i mieć to gotowe. Całe rozwiązanie w ciągu paru dni, może tygodnia. Jeden sprint powiedziałbym, że to prawdopodobnie jest za dużo, żeby podpiąć Recognition pod jakieś konkretne zastosowanie.
+ Ten rachunek, zysków i strat nagle mówi wprost, że sorry, ale vendor log w tej sytuacji to jest zysk dość ogromny, kilkukrotny.
+ Ok, ale tu będziesz miał zysk taki, że będziesz miał już gotowe rozwiązanie, nie będziesz go musiał pisać sam. Ale może jest jakieś konkurencyjne rozwiązanie, które mógłbyś sobie po prostu użyć. Czy to nie jest czasami tak, że doszukujemy się tutaj na siłę, że będziemy mieć Recognition albo cokolwiek innego?
+ Nie jestem pewien, bo jasne, tak naprawdę nawet gdybyśmy wzięli jakieś inne rozwiązanie, to dalej będę miał vendor loga na kogoś innego. Bo to też jest usługa, za którą płacisz. To jest usługa, która ma swoje API, która ma w konkretny sposób.
+ Tak naprawdę to, o czym my tutaj mówimy i zazwyczaj vendor agnostic oznacza, że duża część tego kodu, który tworzymy jest zrobiona pod nas lub tak naprawdę jest zrobiona w takiej architekturze, czy to z wykorzystaniem hexagonala, czy np. w DDD, czy np. w sposób wykorzystująca narzędzia, które od razu dają nam pewien narzut.
+ Właśnie po to, żeby potem dało się to łatwiej wycinać. Gdybym miał zrobić startup i miał na niego 4 miesiące, żeby przejść z tego aspektu takiego zerowego do sytuacji, kiedy ten startup jest funkcjonalny, zarabia highs, jest wartościowy dla biznesu.
+ I miał wybrać, czy będę na tym etapie próbował robić vendor agnostic kontra vendor lock, to prawdopodobnie bym powiedział, robimy vendor locka, bo szybciej przyniesiemy wartość.
+ Wiadomo, mamy dostępne dodatkowe narzędzia. Ja bym się jeszcze zastanawiał, czy jeżeli korzystamy z, zostawimy przy tym recognition, albo jakichś innych usługach AWS, które mają też zależności z innymi usługami, czy to połączenie jakaś sieć wewnętrzna AWS, czy to nam też nie daje jakichś dodatkowych benefitów, jeżeli korzystamy z wielu rozwiązań jednego dostawcy.
+ Właśnie chmura wydaje mi się, że to jasno pokazuje, że, tylko chmura jest trochę specjalnym casem. Jeżeli wykorzystujemy rzeczy tego samego dostawcy, czyli coraz więcej funkcjonalności od niego tak naprawdę bierzemy, to oczywistym jest, że te narzędzia są, to jest jakiś ekosystem.
+ Czyli one tak naprawdę ze sobą współpracują w bardzo konkretny sposób. Przykładowo, jeżeli używamy LAMPT, to możemy wykorzystywać Step Functions. Jeżeli wykorzystujemy Step Functions, to możemy pod to podpiąć sobie też jakiś Event Bridge, coś w tym stylu.
+ Każdy z tych serwisów moglibyśmy zastąpić jakimś innym rozwiązaniem agnostycznym. Moglibyśmy postawić sobie Knative, moglibyśmy sobie wykorzystać jakiś Airflow, czy coś w tym stylu. Moglibyśmy sobie podpiąć zamiast Event Bridge, a jakiś inny Message Broker.
+ Kawkę, moglibyśmy sobie podpiąć Natsa, Rabita i sami nim zarządzać. Bylibyśmy w pełni agnostyczni. Opakowalibyśmy go w adapter zgodnie ze sztuką i potem byśmy tylko sobie podmieniali adapterek.
+ Natomiast w większości przypadków, jeżeli chcemy wykorzystywać w pełni akurat Cloud, to rozwiązanie, które... temu właśnie powstały stanowiska typu Cloud Engineer, AWS Cloud Engineer, bo to są właśnie osoby, które są w stanie w pełni wykorzystać potencjał tej chmury.
+ To trochę inaczej moim zdaniem może wyglądać w dewelopmencie, ale tu też mamy świetny przykład. Jeżeli używasz Reacta, to twoim pierwszym wyborem będzie Next.js do server-side rendering.
+ I teraz jeżeli używasz Nexta, to pierwsza twoja myśl do hostowania to nie będzie opakuj to w kontener, wrzuć to na EKS albo ECS, tylko będzie Versel.
+ Który i tak podstawowo ma AWS, ale OK, ale to będzie... Nie ma znaczenia. Tak, zgadzam się.
+ Więc od razu budujesz sobie vendor locka, bo wiesz, że ta usługa pozwoli ci znacznie przyspieszyć. Znacznie przyspieszyć development i przyspieszyć wydajność.
+ Więc ten vendor lock dla nas będzie na różnych poziomach. Natomiast pytanie, czy jesteśmy tego świadomi? Że gdyby za jakiś czas okazało się, że nie chcemy być już na Verselu, to jaki będzie koszt zmigrowania aplikacji opartej o Nexta z hostingu Verselowego?
+ Pomimo, że to jest AWS, na hosting AWS i bardzo często tego nie jesteśmy świadomi. Bardzo często tą decyzję, jak podejmujemy, to nie mamy z tyłu głowy, OK, że potencjalnie, gdybyśmy kiedyś musieli to zrobić, to będzie nas to kosztować tyle i tyle.
+ Zgadzam się. No wiesz, przy frontie jest trochę łatwiej. Powiedzmy sobie szczerze. Niż przy backendzie, bazach danych, migracjach, importach, nie importach, nie? Przy tym wszystkim. Ale wciąż jest to jakaś praca, którą trzeba wykonać i na pewno będzie to jakiś koszt.
+ No i tu masz rację pytanie, ile jesteśmy w stanie zaoszczędzić, a ile jesteśmy w stanie stracić, żeby te operacje wszystkie nie konali.
+ I tu właśnie wchodzimy w taki, ja bym to powiedział, świadomy development, nie? Bo wiesz, jeżeli pójdziemy w serverlessa, to taki wiesz, typowe Lambdy albo Cloud Functions, albo Azure Functions, to naturalnie mówimy sobie z tyłu głowy, że robimy vendor lock.
+ Nie da się zrobić pełnego serverlessa takiego na naprawdę wysokim poziomie bez vendor locka. To tak naprawdę sam o tym mówisz. To co możesz odizolować, to nie lockować swojego kodu, pewnej logiki, pewnych zewnętrznych integracji.
+ I wiesz, znajomość wszystkich patternów typu adaptery, architektura heksagonalna, techniki integrowania się zewnętrznymi systemami, czy to w oparciu o jakieś zdarzenia, eventy, to tak naprawdę wszystko powoduje nam, że ten coupling, ta zależność, ten vendor lock będzie mniejszy.
+ I nawet to słynne Domain Driven Design. Tak naprawdę głównym celem Domain Driven Design jest niezależnienie się od frameworka w pewnym stopniu.
+ Wydzielasz sobie ten kod typową logikę biznesową i w praktyce to powinienem móc wziąć to, wrzucić do innego frameworka, połączyć w odpowiednich miejscach i powinno działać.
+ Powinno.
+ To taka jest idea. Tak to przynajmniej wygląda na papierze. Czy tak jest, to myślę, że zależna jest bardzo od doświadczenia. Od tego, kto to tak naprawdę robi.
+ OK.
+ Natomiast, chmura ma pewną zaletę względem, w sensie vendor lock chmurowy ma pewną zaletę względem vendor locka opartego o kod.
+ Bo w przypadku kodu, jakbyś miał go zmigrować to cały koszt będzie zawsze na Tobie. A w przypadku chmury niekoniecznie. Da się to pewne triki zrobić.
+ Dobra a tu jeszcze bym chciał poruszyć, zaraz do tych trików wrócimy. Ale tu bym chciał poruszyć jeszcze jeden temat i wyboru dostawcy. Jakie kompetencje powinna mieć osoba, czy to będzie architekt, czy developer, czy jakiś product owner, biznes owner, ktokolwiek.
+ Żeby wybrać odpowiedniego dostawcy, jeżeli już OK, musimy zrobić tego vendor locka, bo wiemy, że korzystanie z wielu rozwiązań będzie trudne, zrobienie aplikacji w pełni agnostycznej w stosunku do architektury będzie po prostu zajmowało bardzo dużo czasu.
+ To co ja powinienem wiedzieć, albo jaką wiedzę mieć, albo kogo zatrudnić, albo z kim porozmawiać, żeby podjąć tę decyzję w jak najlepszej wersji.
+ Wydaje mi się, że to wcale nie jest tak bardzo techniczne jak się może wydawać. Jasne, z jednej strony, gdybym to ja wybierał, to pewnie bym patrzył na coś takiego jak development experience, na jakieś rzeczy typu SLA, niezawodność, coś w tym stylu.
+ To wymaga pewnego doświadczenia deweloperskiego, ale summa summarum, to raczej bym patrzył na to jakie dodatkowe benefity możemy mieć z biznesu.
+ Tylko ja mówię cały czas o kontekście chmury, jakichś takich eksternali, sasów, coś w tym stylu, bo gdyby chodziło o takie typowo deweloperskie rzeczy, to wybór biblioteki jednak bym zostawił po prostu architektom, czy jakimś lidom, czy po prostu teamowi deweloperskiemu.
+ Tutaj wy zdecydujcie, czy to jest wartościowe.
+ Dokładnie, natomiast zakładam, że taki zespół będzie brać pod uwagę co używamy w danym momencie w całej firmie, jakie są standardy, czy mamy kompetencje w tym, czy długofalowo, czy utrzymanie tych kompetencji będzie możliwe.
+ Ja mogę zbudować sobie app'kę opartą o Rasta, opartą o GoLang, tylko pytanie czy moja firma ma kompetencje w tym, żeby potem tą app'kę utrzymywać, czy to nie będzie problem.
+ Ok, dobra, ale tu wybierzemy ten framework, wybierzemy sobie język programowania, w którym chcemy napisać tę aplikację. Potem przychodzi drugi temat, czyli musimy wybrać sobie strzelajmy pomiędzy trzema największymi graczami, AWS, GCP i Azure.
+ Powiem ci, ja bym prawdopodobnie patrzył na popularność, tak szczerze. Kto jaki ma zakres rynku, ale też jeżeli moim celem będzie inwestowanie w jakąś konkretną działkę, to każdy z tych dostawców chmury ma pewien obszar, w którym się specjalizuje.
+ Jeżeli byłbym firmą, która specjalizuje się w dotnecie, budował system oparty o detnet, no to sorry, ale nie będę szedł w AWS albo w GCP.
+ Nazwa detnet bardziej mi się podoba niż dotnet.
+ Detnet, sorry. Ale serio, musiałbym tak naprawdę wtedy wiesz, oczywistym wyborem jest Azure.
+ Zgadzam się jak najbardziej.
+ Co innego, prawdę jest taka, większość dostawców chmury ma bardzo podobne usługi. One się używają pewnymi detalami, te detale oczywiście mają znaczenie jak wejdziemy głębiej, ale w większości wypadków da się zrobić dokładnie to samo praktycznie u każdego z dostawców.
+ Wcześniej czy później te usługi się w ogóle wyrównują. To widać, że trend jest taki, że jak ktoś wprowadzi coś fajnego, to po chwili inni też to mają. W innej formie, ale to mają.
+ No dobra.
+ I dlatego raczej bym się nie przejmował tym, nie przejmowałbym się tym wyborem aż tak bardzo, bardziej bym szedł może pod względem benefitów, które dostaniemy. Potencjalnie wiesz, każda z tych firm ma swoje programy partnerskie, które tam pozwalają start-upom dostać dofinansowanie.
+ Nie będzie raczej to miało większego znaczenia. Statystycznie Azur i AWS wprowadzają więcej nowych usług co roku niż Giecep, więc to może być też jakaś wykładnia, że prawdopodobnie lepiej iść albo w Azura, albo w AWS, bo po prostu widać większą taką inwestycję.
+ No okej, dobra. No i to jest fajny przykład, to co powiedziałaś. No i powiedzmy my, niedoświadczony team razem z product onerem, z biznesem podjęliśmy decyzję. Hej słuchajcie, idziemy nie wiem, na Giecepa. No i po roku się okazuje, kurczę ten Giecep to nie ma tam paru rzeczy, które by nam się bardzo przydały, a ma to nie wiem, AWS albo Azure.
+ Ja bym powiedział, że sytuacja może być inna. Ten Giecep zamyka usługę, którą używamy.
+ O, na przykład takie historie też już były.
+ To jest niedawna historia. Wiesz co się wtedy dzieje tak naprawdę? To jest magia, bo nagle inni dostawcy otwierają programy, które głównym celem jest sprawienie na specjalnych warunkach, żeby inne firmy się migrowały.
+ I generalnie z punktu widzenia, jeżeli jestem dużą firmą bądź fajnym startupem, to jestem pewien, że firmy będą o mnie zabiegać, żebym się do nich przeniósł, bo to jest generowanie, długofalowo jest to generowanie revenue dla nich.
+ Ok, no dobra, czyli chcemy się przenieść i co ja mam zrobić? Hej, słuchaj, przychodzę do ciebie. Cześć Adam, cześć, słuchaj, bo, kurczę, byliśmy na Giecepie, wyłączyli nam usługę i potrzebujemy iść na AWS. Co my mamy zrobić?
+ No, zaczynamy od audytu, wiesz, no niestety, ale trzeba to zaudytować. No, ale summa summarum, wynikiem tego jest tak naprawdę pewne zmapowanie. Jakie usługi, na co? Jeżeli jesteś, tutaj prawda jest taka, jeżeli jesteś agnostyczny infrastrukturalnie, czyli na przykład, wiesz, oparłeś sobie to wszystko o kontenery, o, no, może nawet jakiś klaster, o Kubernetesowy, no to przeniesienie takiej jednej aplikacji na drugą, to głównie tak naprawdę opiera się na migracji danych. To jest najtrudniejsze.
+ najtrudniejszy aspekt. Cała reszta, no to to jest proste. Gorzej i tutaj już, no taka jest prawda, jeżeli się ktoś zdecydował na to, że robi bardzo mocno zlokowane aplikacje, z wendor lokowane aplikacje cloud native i wykorzystuje ten stuprocentowo potencjał całej chmury, no to to już może wymagać pewnego developmentu, bo wiesz serverless w infrastrukturalnie i logicznie serverless oparty,
+ oparty o lambdy jest trochę inny niż ten oparty o cloud functions. I teraz największą zaletą by było, gdyby kod, który został stworzony właśnie był w pewnym stopniu odseparowany od samej infrastruktury, nie? Czyli na przykład wiesz ta logika przetwarzania tego eventu wchodzącego z zewnątrz była zamknięta w czymś zewnętrznym, sama udostępniała pewien interfejs, że na przykład wiesz musi wpaść
+ i ten request tak zmapowany. Bo my wtedy jedyne co musimy zrobić to co? Odpalić sobie Lambdę, wziąć event, który dostajemy, zmapować go na ten request, przekazać go do tego magicznej metody w handlerze o nazwie coś tam, handle czy whatever i działa.
+ Logicznie to działa, nic się nie zmieniło pod spodem. A teraz to jest ten najlepszy case, bardzo często te aplikacje nie są tak odizolowane bym powiedział. Tu znowu wchodzimy w ten aspekt co ja powiedziałem wcześniej, dobra architektura kodu.
+ Jeżeli potraficie wydzielić pewne warstwy u was i odseparować tą warstwę powiedziałbym zewnętrzną, czyli requesty przychodzące od tej warstwy takiej typowo aplikacyjnej, biznesowej to macie wystarczająco mocny vendor agnostic, który pozwoli wam przechodzić łatwo pomiędzy różnymi providerami.
+ To będzie kosztowne, to będzie coś kosztować, natomiast w większości przypadków wtedy możemy pójść do takiego AWS i powiedzieć, hej wiecie co, jesteśmy na GCP, chcemy uciec, jesteśmy na Azurze, chcemy uciec, co nam możecie zaoferować.
+ I zapewniam was, że dostaniecie warunki, które na przykład są w stanie pokryć 40-50% kosztów albo nawet całe koszty związane z migracją i potem jeszcze będziecie mieli zniżki przez następny rok.
+ No i to jest rzecz, która mnie przekonuje do tego, żeby w razie konieczności móc się przenieść.
+ Wiesz, ja bym powiedział, że moim zdaniem nie da się być w pełni agnostycznym. Albo inaczej, da się, ale jest to nieopłacalne.
+ Zawsze w każdej aplikacji są pewne decyzje podjęte. Nawet my jako firma nie jesteśmy w pełni agnostyczni od chmury. Nasze wewnętrzne rzeczy, jak na nie spojrzymy, to są mocno zlokowane na AWS.
+ Natomiast czy będzie niemożliwe przenieść się na inną chmurę? No już raz się przenosiliśmy. Kiedyś byliśmy GCPowi.
+ I się udało.
+ I się udało. Wymaga to oczywiście trochę czasu, wymaga to zmiany podejścia, ale jest to możliwe.
+ Natomiast kluczem do tego, i to nawet patrząc na naszych klientów właśnie, w większości przypadków staramy się nie lokować tak w stu procentowo.
+ Wiesz, że cały kod jest rozrzucony w taki sposób, że od AWS zależy na każdym etapie, że tu nam wlatuje jakiś klient od DynamoDB, tutaj jakiś klient od innego serwisu. I że technicznie, gdybym miał teraz to odłączyć, to to jest taka sieć naczyń.
+ Pamiętasz jak to wyglądało w Matrixie, że Neo tam miał milion różnych wtyczek. I teraz masz go odłączyć od tego. No to dokładnie tak by mogło to wyglądać.
+ I teraz chodzi o to, żeby to nie wyglądało w taki sposób, tylko żeby te wtyczki były ochronione jakimś tam dowolnym adapterem, który jak dowolną inną wtyczkę podepnę to i tak będzie działać.
+ Ok, no ma to sens. Czyli musimy dobrze zadbać o ten kod, musimy się do tego przygotować i wszystko powinno pójść gładko, a może nawet nigdy nie będziemy musieli się przenosić.
+ No to co ja mówię, bądźmy świadomi, nie bądźmy świadomi, nie da się odejść, nie da się zrobić czegoś 100 procentowo vendor agnostic, żeby było opłacalne tak naprawdę.
+ Chyba że, dobra jest jeden case, chcesz sprzedawać swój software jako pudełko.
+ Ale wiesz, wtedy też możesz to, hej tu masz pudełko, ale musisz korzystać z AWS, żeby to pudełko działało.
+ Myślę, że AWS musiałby mi dać niezłą ofertę na to, żebym w to poszedł.
+ No ok, to lepiej być agnostic, czy lepiej być log? Jak to wygląda tak w biznesie na co dzień? Ja wiem, że już dużo o tym powiedzieliśmy, ale tak patrząc z perspektywy naszych klientów
+ Myślę, że mogę ci śmiało powiedzieć, że jeżeli ktoś idzie w serverlessa, tak jak mówiłem, taki typowy serverless, to jest zlokowany.
+ I to jest w pełni świadoma decyzja, że w zamian za to, że idziemy w serverless, że nasze teamy deweloperskie będą w stanie dostarczać infrastrukturę wydajniej, szybciej, ten development będzie szybszy i to nam po prostu liczby pokazują, że tak jest.
+ To ponosimy ten kosz, że potencjalnie, gdyby kiedyś w przyszłości AWS padł albo chcielibyśmy z niego uciec, to będziemy mieli problem.
+ Więc to jest ta cena, którą płacimy za dynamikę rozwoju. Z drugiej strony mamy też klientów, którzy pomimo, że mogliby być agnostyczni, czyli mają aplikacje oparte o kontenerie i tak dalej, to pomimo tego starają się wykorzystywać ten potencjał chmury.
+ Zarówno mówimy o Ażurze, jak i o GCP, jak i o AWS. Bardzo podobnie to wygląda.
+ Natomiast prawda jest taka, że w tej sytuacji ta agnostyczność trochę jest.
+ Bo jak masz aplikację skonteneryzowaną, to już out of the box jesteś w stanie ją przenieść gdzieś indziej. Bo kontener to kontener. Instalujesz tak długo jak masz gdzieś albo Kubernetesa, to odpali sobie cokolwiek.
+ Więc generalnie poszedłbym w kierunku, gdzie klienci, nasi przynajmniej klienci, o wiele bardziej patrzą na to, jaka będzie wartość z tych rozwiązań od strony takiej dostarczania wartości niż czy będzie potem problem, żeby się przenieść.
+ Bo większość naszych klientów w ogóle nie myśli o tym, żeby się przenieść.
+ Dokładnie, bo to było moje kolejne pytanie. Ile razy tobie się zdarzyło usłyszeć od klienta, hej, słuchaj, musimy się przenieść w dziesięciu?
+ Hm, powiem ci bardziej, częściej to słyszę, że musimy uciec od jakiegoś właśnie Wersela i wrócić na AWS albo przejść na AWS niż spróbować uciec od AWS i być w pełni, przenieść się na inną chmurę bądź, w sensie nawet, wiesz, ta sama historia z Azurem, nie, że uciec od Azura i wrócić na jakąś inną usługę.
+ O wiele częściej jednak to ma miejsce w drugim, w drugą stronę. I też widzę, że nasi klienci, generalnie wiesz, te większe firmy raczej widać, że mają te dobre kontakty ze swoimi opiekunami z danej chmury.
+ Raczej chcą, jak mają jakiś problem, jeżeli na przykład coś im nie pasuje, to w danym providerze to albo są w stanie iść w kierunku takiego multi-clouda i po prostu postawić sobie jeden, dwa serwisy gdzieś indziej, albo po prostu korzystając z kontaktów wewnętrznych spróbować sobie coś wynegocjować.
+ Ja szczerze, u nas to spotkałem się chyba tylko dwa razy z migracją, dwa, trzy razy z taką migracją z jednego providera na drugą, ale bardziej podyktowaną tym, że jedna firma wchłonęła drugą firmę.
+ Obie mają różne chmury i teraz potrzebujemy to, wiesz, ustandaryzować, zbudować, tak naprawdę przenieść albo firmę A na chmurę A, albo firmę B na chmurę A. I tak, żeby to po prostu tutaj odpowiednio funkcjonowało.
+ No dobra, czyli to wychodzi na to, że tak naprawdę jak zrobimy to z głową, to nie powinniśmy się bać tego vendorlocka, bo tylko trzeba to zrobić z głową i czerpać po prostu garściami z tych korzyści, które daje nam vendorlock.
+ I wyrzucić z głowy, że o nie, związałem się z jednym dostawcą na zawsze i teraz myśleć całymi dniami jak to zrobić, żeby się uniezależnić od kogoś.
+ Ale ja się to sto procentowo zgadzam, że to nie chodzi o to, jak uniknąć vendorlocka, tylko w pewnym stopniu, które miejsca mogą być zlokowane, jak ograniczyć jego wpływ na potencjalną migrację i jak zostawić sobie kilka furtek bezpieczeństwa, jakiś wyjść na wypadek, gdybyśmy jednak musieli coś zrobić.
+ I vendorlock sam w sobie nie jest zły, on zwiększa nam wydajność. Taka jest prawda. Tak jak na samym początku powiedziałem.
+ Zrobienie systemu, który rozpoznaje mi czy na zdjęciu jest samochód w oparciu o grupie recognition to jest kwestia minut bądź dni. Zrobienie tego samego systemu samemu od zera w oparciu o w pełni agnostyczne rozwiązanie, zdeployowanie tego, zapewnienie, że to będzie wszędzie funkcjonować to na pewno nie jest kwestia dni.
+ Zgadzam się. To co mnie ciekawi, bo wiem, że chcesz teraz kończyć odcinek, to czy nasi słuchacze mają jakiegoś vendorlocka i czy są go świadomi. Jeżeli tak, to żeby nam albo w komentarzach, albo bezpośrednio na naszym Discordzie dali o tym znać.
+ To jest bardzo fajne i faktycznie a oprócz tego vendorlocka też piszcie z jakich usług korzystacie jeśli chodzi o providerów. Jestem bardzo ciekawy ile jest AWS, ile jest GCP, ile tam się pojawi tak naprawdę Azura.
+ Możemy zrobić jakiś taki pojedynek później. Nie wiem, będziemy rzucać się do czegoś z Adamem, ale to jest bardzo ciekawe z czego korzystacie. To jest interesujące czy nasza grupa odbiorców pokrywa się z takimi statystykami rzeczywistymi, w sensie tymi które są podawane.
+ Będziemy mieć swoje własne statystyki. O i wtedy będziemy mieć dane do analizowania, o których rozmawialiśmy w jednym z poprzednich odcinków.
+ Dokładnie. W końcu będą dane na których będziemy się mogli opierać. Zbierając to do kupy to tak jak mówiliśmy vendor agnostic kontra vendorlock. Ja bym powiedział, że żadne z tych. Tylko robienie z głową tak naprawdę czegoś co jest pomiędzy.
+ I korzystać tak naprawdę z tego co macie dostępne. Jeżeli już się decydujecie na jakiegoś dostawcę to bierzcie stamtąd wszystko co się da, zaoszczędzicie masę czasu i będziecie mieć fajne rozwiązania tak naprawdę out of the box.
+ Dokładnie. Jeżeli nie są wam znane takie pojęcie jak ekonomia skali to każda chmura generalnie na tym się opiera. Warto sobie przeczytać, warto to poznać, bo to jest coś co długoterminowo mimo wszystko pozwala zaoszczędzić dużo pieniędzy pomimo że może to się wydawać takie nieoczywiste na samym początku.
+ To co? Standardowo ja zachęcam was wszystkich do zostawiania jakiś komentarzy, subów, lajków na wszystkich platformach na których jesteśmy. Też zachęcamy do dołączenia do naszego Discorda tam widzimy, że coraz więcej tematów się pojawia bezpośrednio i staramy się właśnie wyciągać te tematy bezpośrednio z Discorda.
+ Ale też dużo tematów wpada bezpośrednio z maila. Podcast, Małpa, TSHIO. Albo do nas bezpośrednio na LinkedInie na przykład możecie też pisać. Jak nie jesteście gdzieś tam Discordowi albo nie lubicie pisać maili to na LinkedInie możecie nam zawsze wysłać jakąś wiadomość.
+ No my wszystkie te wiadomości czytamy staramy się potem wyciągać fajne tematy tak żeby tutaj właśnie je przegadywać. No to w takim razie dzięki wielkie za kolejny odcinek zostanie z nami do samego końca. Do usłyszenia.
+ [MUZYKA]

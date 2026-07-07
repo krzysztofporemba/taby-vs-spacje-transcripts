@@ -1,0 +1,906 @@
+ Albo ktoś robi ragequita w grze, wychodzi i tam wychodzi, wyskakuje jaka reklama? Snickersa na przykład, nie?
+ Przez ten gwiazdożyć, nie? No przypadków mamy masę, gdzie klienci po prostu chcą z tego korzystać, bo to jest super kreatywne rozwiązanie i za to gdzieś tam zdobywamy też nagrody.
+ Czterodniowy tryb pracy, startup, raczej mniejszy zespół niż większy. I teraz jak to pogodzić jednocześnie z szybkim reagowaniem, nie?
+ No nie deployowaliśmy w czwartek, już nawet nie w piątek.
+ - Tyle razy wysypaliście? - Kilka razy, nam się udało.
+ - Witam wszystkich w kolejnym odcinku Taby versus Spacie. Adam Polak. - Andrzej Wstoczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy naszym klientom dowodzić fajne aplikacje cloud-native, no a po godzinach prowadzimy ten podcast i całą zdobytą wiedzę próbujemy przekazać wam.
+ Dzisiaj będzie ciekawy temat, Andrzej, bo powiązany z naszą robotą.
+ - O! - A przynajmniej po części powiązany, bo my co prawda nie streamujemy live, ale nagrywamy na platformy streamingowe, czyli w naszym przypadku akurat YouTube, bo będziemy rozmawiać o tym, w jaki sposób buduje się systemy, które wspomagają streamerów podczas streamingu.
+ Chodzi o systemy, które na przykład wyświetlają wszelakie reklamy, bo jestem pewien, że na pewno oglądałeś kogoś na Twitchu.
+ Ja z racji mojego wieku może nie jestem zbyt dobrą grupą kontrolną, jeśli chcesz mnie pytać o Twitcha, ale coś tam widziałem.
+ - Powiem ci, to ja się zastanawiam, czy nie powinienem zrobić jakiegoś testu, dać kilka nazwisk. - No to od razu możesz powiedzieć, nie wiem.
+ Dlatego mam nadzieję, że nasz gość będzie tutaj lepszą osobą do rozmowy i powymienia kilku znanych streamerów.
+ Jest z nami Damian Konopka, CTO i co-founder w firmie Instreamly. Damian, super fajnie cię gościć, mam nadzieję, że będziesz w stanie uzupełnić braki Andrzeja.
+ - Damian, czy to coś oglądasz na Twitchu? - Witam wszystkich, witam, dzięki za zaproszenie.
+ Czy na Twitchu coś oglądam, siło rzeczy, siło rzeczy tak, czy nazwiska teraz Nikki wymieniać, nie wiem, czy to coś da, ale możemy później spróbować jak najbardziej.
+ - No to będzie ciekawe, no. - Zrobimy czas. - Ja bym na pewno coś znalazł.
+ - Spokojnie zaraz, ja wiem, mogę nawet opisywać i będziemy próbowali znaleźć, czy znamy.
+ - Damian, ale zanim tak naprawdę wyjdziemy w główny odcinek, to może trochę o tobie, może trochę o Instreamly, bo podejrzewam, że raczej nasi słuchacze nie mieli okazji usłyszeć tej nazwy, a robicie fajne rzeczy.
+ - No więc tak, ja tak jak wspomniałeś, już jestem co-funderem i CTO w Instreamly, a Instreamly to nic innego jak platforma, która łączy streamerów lub twórców, influencerów z markami.
+ Czyli tak naprawdę posiadamy teraz obecnie 100 tysięcy zarejestrowanych twórców, którzy korzystają z naszej platformy.
+ No i czasami pojawia się problem monetyzacji, bo ci jednak mali streamerzy nie mają dostępu do takich wielkich marek, z którymi współpracujemy, typu HBO, Netflix, Disney, czy Warner Bros.
+ A te marki zgłaszają się do nas, więc my jesteśmy tak jakby pośrednikiem pomiędzy tymi streamerami a markami i robimy to w zautomatyzowany sposób,
+ więc tak naprawdę oni sami decydują, streamerzy, twórcy, do którego sponsoringu chcą przyłączyć, a oni mają pełną kontrolę, kiedy to się wyświetla, zarobki zostają wedle swoich wyświetleń.
+ No i tak działamy od 2019 roku, więc chwile czasu już minęło, więc jesteśmy takim startupem technologicznym i sobie radzimy na razie.
+ Całkiem nieźle się chodzi o użytkowników i o marki. No teraz jesteśmy na kilku rynkach. Naszym głównym rynkiem jest Polska, Francja, Hiszpania.
+ Teraz wchodzimy na takie bardziej egzotyczne kraje, takie jak Brazylia, Stany Zjednoczone, Japonia, Zjednoczone Emiraty Arabskie, więc jesteśmy już powoli na całym świecie.
+ Razem z partnerami po prostu działamy i sprzedajemy też technologię w systemie SAS-owym tak naprawdę, więc też to działa na wielu płaszczyznach tak naprawdę.
+ Super, brzmi mega.
+ Czyli w tym momencie, jeżeli mamy jakiś słuchaczy, którzy mają właśnie, prowadzą jakiś swój streaming bądź zamierzają prowadzić streaming, to warto się zainteresować, bo...
+ Można wyświetlać reklamy od dużych graczy na swoim streamie.
+ Można sobie fajnie stream, zmonetyzować.
+ Będąc małym twórcą, bo do tej pory nie było takiej możliwości, gdzieś te 99%, tam 99,5% zarabiali ci najwięksi streamerzy, którzy mieli po 10 tysięcy, tysiąc widzów, a teraz mając swoje community 15-20 osobowe, które cię ogląda, możesz zarabiać na tym.
+ Wiadomo, ci mniejsi twórcy mają bardziej zżyte te community, więc ta świadomość tak naprawdę wspierania streamera i tego, że oni sprzedają lepiej, bo tak to wygląda, to nie ma co się oszukiwać, że ci mniejsi twórcy sprzedają lepiej, to tylko dla wszystkich jest zaleta, więc...
+ Ok, to możesz zdradzić jakiś taki największy deal, jaki się tam udało zrobić przez platformę waszą?
+ Chyba Netflix, bo tam byliśmy na kilku rynkach, byliśmy na Polsce, Niemcy i Francja, tam było bardzo dużo wyświetleń i streamerów było w kampanii około 6 tysięcy, więc na przestrzeni tam dwóch tygodni, czy trzech tygodni, bo kampania u nas trwają dość krótko, bo też klient się po prostu, nie wiem, była premiera filmu, nie pamiętam już jakiego, ale tak, bo mieliśmy kilka tak naprawdę kontraktów z Netflixem i co jeszcze, chyba to był taki największy deal.
+ No mamy też regularne kontrakty z Disney'em, z Warner Bros, więc to są takie te wytwórni filmowe, bardzo chcą iść w streaming i być tam aktywnym, więc to jest ciekawe.
+ To może mieć sens, nie? Bo wiesz, no patrząc na rynek, to generalnie streaming, generalnie właśnie ten kierunek stał się bardzo popularny, nie? No ja, jadąc tutaj do biura...
+ - Streamowałeś? - Nie, aż tego jeszcze nie robię, ale słyszałem właśnie opowieść, wiesz, jak młodzi ludzie dopiero co dający maturę opowiadali właśnie o tym, że mają zamyśle, żeby tutaj, nie wiem, założyć kanał, zacząć coś tak naprawdę nagrywać, robić właśnie jakiś streaming.
+ No i zapewne w którymś momencie spotkają się z tym, że no jest jakieś takie, wiesz, dla nich mniejsze, większe wyzwanie, jak sobie to zmonytyzować, nie?
+ No dobra, ale to jest o instreamie, a teraz o tobie. - A więc tak, ja zaczynałem swoją przygodę jako front-end developer, tak naprawdę zaczynając stawiając pierwsze stronki na WordPressie.
+ - Czyli bardziej PHP. - Tak, z 12 lat temu. No i ta kontynuacja mojej drogi front-endowa cały czas trwała, aż do czasu, kiedy razem wspólnik mój wpadł na pomysł stworzenia instreamly
+ i tak naprawdę zapytał mnie, czy będę w stanie coś takiego zrobić. Ja będąc front-endem powiedziałem, dobra, zrobię. - Wiadomo. - I zaczęła się przygoda z node'em. - To się będzie piło.
+ - Tak, zaczęła się przygoda z node'em, z back-endem i do tej pory, no i z AWS-em, bo to też teraz chmura, wszystko co trzymamy, więc tak naprawdę stałem się full-stackiem i tak wygląda ta moja historia.
+ - Słuszny kierunek, widać, wiesz, doświadczone chłopaki to na końcu full-stacki. - No tak, tak się kończy. - No ale właśnie, wiesz, tak ciekawi mnie, bo skąd ten pomysł, jak to się tak naprawdę zaczęło, nie?
+ Bo to nie wydaje mi się, żeby to było coś takiego, że nie wiem, budzisz się któregoś, stwierdzasz, że a więc zróbmy sobie apkę, będziemy monetyzować streamy.
+ - Wydaje mi się, że to tak jak każdy startup gdzieś, z potrzeby braku automatyzacji czegoś, gdzieś po prostu Maciek, który tak naprawdę posiadł, był w Esporcie już bardzo długo i w gamingu,
+ był też czynnym tak naprawdę współzałożycielem drużyny Esportowej, influencerów, twórców. No i tam pojawił się problem, że tych osób było 30.
+ No i gdy pojawiały się kontrakty sponsorskie, no to trzeba było każdemu streamerowi wysłać pliczek JPEGA, żeby wstawił na streama i żeby się pojawił, żeby coś tam wszystko pięknie wyglądało,
+ żeby nikt nie przestawił tej reklamy w innym miejscu niż trzeba i takie różne rzeczy, a co jeśli doszedł nowy sponsor za miesiąc, znowu wysyłamy wszystkie maile do tych streamerów, więc zautomatyzowaliśmy to tak naprawdę.
+ Ja MVP przygotowałem w dwa miesiące i zaczęliśmy testy na właśnie tej drużynie Esportowej, którą posiadał Maciek i zadziałało. Później poszliśmy tak naprawdę bardziej wszerzej w polski rynek i pykło, że tak powiem,
+ więc te kontrakty później przychodziły dość naturalnie. Streamerzy sami lgnęli do nas.
+ Może żeby tutaj trochę podrzucić osobom mniej doświadczonym. Zazwyczaj to wstawienie takiego obrazka na live streaming, to jest tak naprawdę odpowiednie skonfigurowanie OBS-a, miejsca, żeby to dobrze się pokazywało i z tym może być trochę problemów.
+ W szczególności, jeżeli właśnie w trakcie potem na pewno widzieliście, jak wasz ulubiony streamer nagle w środku streamu musi, nie wiem, streamując grę przesuwa swoje okienko z jednej strony na drugą, bo jest zasłonięta mapka, którą chce pokazać.
+ No to teraz wyobraźcie sobie, że gracie tutaj w środku na jakimś turnieju League of Legends czy coś i nagle okazuje, ktoś wam mówi, ty tą reklamę to musisz przesunąć tam na lewo. Ty sobie grasz, a tu...
+ No więc nie ma miejsca na takie błędy, a przy jeszcze większej skali to tym bardziej, więc 20 osób jeszcze tam można ogarnąć tymi mailami czy coś, albo mając ich na miejscu gdzieś.
+ Jeśli to jest 50-100, więc teraz też tak naprawdę są drużyny, są tak naprawdę MCN-y, duże jednostki, które posiadają influencerów i streamują, którzy korzystają też z naszego narzędzia jako SaaS, bo to Instreamly posiada dwie tak naprawdę odnogi. I jest ten Marketplace, gdzie jest Instreamly, mamy streamerów i kontrakty sponsorskie, ale jest też StreamCoin, czyli technologia SaaSowa, to samo co Instreamly tylko, że po prostu inaczej się nazywa.
+ I tam klienci mogą przyjść do nas i powiedzieć, mam 50 influencerów, streamują, chcę zarządzać ich contentem po prostu, bo to nie musi być reklama, to może być piękny overlay na streamie, piękna jakaś, nie wiem, ozdobniki tak naprawdę, sceny, przejścia, różne rzeczy i oni zarządzają tym poprzez po prostu wstrzyknięcie się do tego programu streamującego, który mówi, że jest OBS, więc tak to wygląda.
+ Ok, a technologicznie? Technologicznie to jest wstrzyknięcie się tak naprawdę jako browser source do OBS, czyli tam jest pod spodem jest Chromium, więc tam tak naprawdę możemy robić wszystko po stronie frontu, komunikując się z back-endem.
+ Dużo mamy komunikacji websocketowej, bo to też w real time jest super ważne, żeby to było tak, że klient kliknie w dashboardzie, zmień mu położenie artworka czy czegoś na inną stronę, to ma się zadziać to instant i nie może być problemu, że coś nie zadziałało, więc te websocketowe połączenia jest to niewdzięczne, ale działa i działa to od dłuższego czasu, więc tak.
+ No jak sobie tak przypomnę najgorsza rzecz do skalowania, którą kiedykolwiek musiałem skalować to były websockety.
+ Dokładnie, dokładnie, dokładnie.
+ Wszystko inne jest proste, ale jak przychodzą websockety to jest tak oku.
+ Tak, tak, tak, tak, tak, tak. No nie jest to prosty, lekki kawałek chleba, ale działamy z tym i całkiem, całkiem fajnie. Przeszliśmy na socket.io w ogóle, bo mieliśmy kiedyś natywne websockety, ale zdecydowaliśmy się, że jednak użyjemy socket.io i to działa dużo, dużo lepiej, więc tam też jest podgląd real time'owy jeśli chodzi o websockety.
+ Ok, dobra, a właśnie jeśli chodzi o stack technologiczny całkowicie tam, rozumiem, że node, tego wspominałeś.
+ No działamy ogólnie w ekosystemie JS'a, czyli po stronie frontu mamy React'a, Next'a, wszystkie tak naprawdę stack technologiczny dość nowy, no bo mamy i Tailwind'a i działamy na design systemie, jeśli chodzi o w ogóle tam dashboardy nasze wewnętrzne.
+ Na back-end'zie jest oczywiście node, bazę danych korzystamy z MySQL'a, ale też jeszcze dużo posiłkujemy się z Redis'em.
+ Co jeszcze, jeśli chodzi o stack technologiczny, taki czysto, czysto stack. No chyba, chyba tyle, ten ekosystem JS'owy jest jedynym.
+ Wiesz, bo brzmi to super, fajna wiesz, rzecz do streamingu i tak dalej, ja się tam spodziewałem zaraz jakiś Pythonów i tak dalej, bo nie wiadomo co się to musi łączyć, ale tak naprawdę ten JS załatwia nam jak zawsze wszystko.
+ Wiesz, natomiast to też tak z pewnej perspektywy to brzmi prosto, ale ja wiem, że tak nie jest, bo wiesz, jak na przykład wiesz, powiedziałeś, że to jest tylko tam HTML'owy overlay, który wyświetlasz, to co, co to za co robisz?
+ Rodzisz stronkę, wyświetlasz WordPress'a, czy tam inny ten, patrz, robisz sobie w Photoshopie takie coś, że tutaj jest dziurka, tu jest coś tam, tu się pojawi.
+ Adam, Photoshop, już jest paset, teraz jest Figma. Przepraszam, Figma, przepraszam, Figma, teraz Figma. Albo Adobe Firefly, który ci sam wygeneruje to po prostu, wyjają.
+ Przekażemy naszemu designowi. Dwa dwie nasze udziałowe, które właśnie zamknęliśmy.
+ Dokładnie, dokładnie. No to się wydaje proste, bo tak też myślała nasza konkurencja, gdzie za przestrzeni czterech lat pojawiły się trzy czy cztery byty, które też pomyślały, że to jest proste, bo przecież to jest proste.
+ Ale przy skali, przy zarządzaniu tyloma streamerami, wiecie, mamy kampanie, które sprzedajemy i tak naprawdę one muszą się w jakimś czasie wypalić, że tak powiem, te viewsy, te wyświetlenia.
+ No i to trzeba tak ułożyć, żeby i klient był zadowolony, i streamer miał wyświetlane te reklamy, te artworki.
+ Więc nasz system, na przykład kolejkowania, posiłkowany Pythonem, przepisany na doł, na AJSa, działa bardzo dobrze i jest dużo takich smaczków, których na pierwszy rzut oka ktoś nie zobaczy.
+ Przez te cztery lata my ten produkt tak sobie dziubiemy, dziubiemy i tam jest spod spodem dużo rzeczy, o których się nie wydaje.
+ No i właśnie, jedna rzecz, o której wspomniałeś przed tą rozmową, to że był moment, kiedy mieliście 40 single repo i jakoś tym zarządzaliście, ale w którymś momencie zdecydowaliście, że zrobicie pewną zmianę i ciekawi mnie ta historia.
+ No to była historia wystawiania 40 PR-ów, jak się zrobiło gdzieś błąd w globalnym po prostu miejscu, więc powiedzieliśmy sobie już stop, starcz tego, bo już tego robi się za dużo, tak naprawdę tych mikroserwisów, tych aplikacji.
+ Robimy mono repo, zrobiliśmy dość spory research POC i z NX, i z turbo repo.
+ Padło ostatecznie na NX-a, więc działa to rewelacyjnie razem z PNT z CIM. Świetnie tak naprawdę, korzystamy teraz, no mamy mono repo, działa to fenomenalnie, jeśli trzeba coś poprawić, poszerować wspólne utile, wspólne funkcje, no to nie ma z tym żadnego problemu.
+ Tym bardziej, że te nasze mikroserwisy, te aplikacje bardzo ze sobą się komunikują i potrzebują rzeczy, które szarują między sobą, a nie chcemy wystawiać kolejnego serwisu, który będzie szarował pomiędzy aplikacjami coś, więc trzymanie tego w jednym repo moim zdaniem super pomysł.
+ Wiesz, ja też widzę taki ogromny problem, w szczególności właśnie jeżeli shareujemy coś, bo w którymś momencie robi się cały taki chain zależności, że żeby móc coś dodać do tego i tego repo, to pierw musi się pojawić w tym.
+ Więc pierw mergujemy to, okej, tu jest gotowe, potem robimy kolejne, kolejne i kolejne i przy 40 repo, w szczególności jeżeli one są właśnie tak od siebie trochę jednak tutaj zależne, no to nie dziwię się, że jest to problem.
+ Tyle razy wysypaliście?
+ Kilka razy nam się udało, ale już gdy później już załapaliśmy tak naprawdę to jak ten Enix działa i całe web spięte to z CINem to było okej. Kilka to było też problemów z AWS i gdzieś tam zarządzaniem np. z sekretami, bo też to shareowalne ze sobą.
+ Nie było żadnych lików, to od razu mówię, nie będzie tutaj dobrego clickbaita, ale aplikacje chwilę nie działały, więc było tak, że mieliśmy taki downtime 15 minutowy gdzieś w Piku np. czwartek wieczór, gdzie streamerzy po prostu automatycznie nasz Discord po prostu płonął, więc tam było nie działa, nie działa, nie działa, nie działa, gdzie są moje pieniądze za te reklamy, które bym w tym momencie wyświetlił.
+ Więc taki overpromis od tych streamerów był, że ten produkt musi działać cały czas, więc teraz już mamy status page, jest tam cały czas uptime pokazywany, kilka serwisy wszystkie, więc jeżeli streamer wchodzi sobie tam i najpierw sprawdza, czy rzeczywiście mu nie działa, więc tak to wygląda.
+ Teraz mam właśnie pytanie do tego monorepo, bo jednym z powodów, dla których wiele osób zostaje jednak na single repo, to jest jednak prostota zdefiniowana jak takiego CI/CD, bo dla mnie zawsze właśnie monorepo w szczególności, jeżeli jest bardzo rozbudowane, to osiągnięcie takiego samego poziomu, trochę powiedziałbym to niezależności, jak w przypadku takiego typowego single repo CI, że wiesz, że zrobię zmianę w jakimś tam jednym module.
+ I to nie jest tak, że wszystkie muszą się przebudować, tylko ten jeden, to często jest ciężkie do osiągnięcia, na przykład wiem, że firmy typu Google, typu, właściwie takie duże korporacje, które idą w monorepo, to mają wręcz całe działy, które zajmują się pipeline.
+ Tak, tak, tak, tak, no to może tak być. Ja jestem super zadowolony z tego Enixa, bo on jest niezwykle mądry, w sensie mamy na przykład dyrektory folder, mamy apps i on idealnie wie, że jeśli coś w tym się stanie, albo mamy design system, gdzie komponent się gdzieś zmieniamy, komponent taba na przykład, to te aplikacje, które z tego korzystają, tylko tam się odpali deploy, testy, end to end, unity, tam to tylko się odpali, więc nie ma tak, bo byśmy wpadli w taką płapkę, że z ACIA byśmy płacili no przeogromne pieniądze, nie?
+ Właśnie o to chodzi, nie? Właśnie o to chodzi, że to jest takie największe ryzyko, które ja właśnie zauważałem i pamiętam, że jak ileś lat temu próbowaliśmy w to wchodzić, no to właśnie brak tych narzędzi na takim poziomie, żeby potrafiły po prostu aż tak wspomagać, powodował, że albo a, kończyłeś z budowaniem czegoś customowego pod siebie, jakąś szereg skryptów pisanych, czy to w shellu czy w czymkolwiek, nie? Albo tak naprawdę miałeś narzędzie, które było dość kosztowne.
+ Było dość kosztowne w takim ogólnym rozrachunku, nie? Bo może nie było ciężkie w utrzymaniu, ale wymagało ogromnych zasobów na ACIA, na CD, tylko nawet czasami setupowania własnych customowych maszyn, tylko po to, żeby to wszystko było w stanie udźwignąć, nie?
+ No, ja sprawdzałem to jakiś czas temu, ile nas kosztowało utrzymanie CIA, gdy mieliśmy single repo, a teraz, gdy mamy mono repo, no i to jest wzrost kosztu o 20%, ale to nie jest to, ile czasu zaoszczędzamy tak naprawdę i zarządzanie kodem, bezpieczeństwo, że nie powielamy kodów różnych repo, no to jest dla mnie złoto, jeśli chodzi o...
+ Czyli wiesz, fakt, że to wpływa właśnie na taki code quality, nie? No, developer experience, nie? To po prostu jest inny level, tak naprawdę mi się wydaje, więc...
+ No, ja sto procentowo się zgadzam. A, z ciekawości macie od razu też podpinane, bo ostatnio często pytamy właśnie, czy wykorzystujecie jakieś narzędzia, czy nasi goście wykorzystują jakieś narzędzia związane właśnie z utrzymywaniem jakości kodu, nie? Jakieś Sonar, Qube, coś w tym stylu.
+ Tego nie mamy. No, mamy tak naprawdę tylko w testach pokrycie Code Coverage, jeśli chodzi o Unity. Mamy dużo testów manualnych, bo jednak u nas na tym często można dużo wyciągnąć, jeśli chodzi o to i klienci klikają dużo, a chcemy to robić, więc...
+ Cypress jest naszym dość dobrym przyjacielem, jeśli chodzi o to, więc nie, z tego nie korzystamy, ale Code Coverage trzymamy, więc jeśli puszczamy coś bez testów i nie przechodzi ten węd, widać, że się pali, to nie ma zmiany niżej na 85%, tylko jednak trzymamy to.
+ Wiesz, jak słyszymy taką opowieść, to dla mnie moment, kiedy tak usłyszałem, że macie np. kampanie, które trwają tydzień, dwa, i że w tym okresie tak naprawdę to jest ten największy okres monetyzacji dla tych ludzi, no to dla mnie to jest oczywiste, że będą oczekiwać, że to działa wtedy tak naprawdę 24/7.
+ Więc jednak ta jakość tego systemu, ale też powiedziałbym, takie bezpieczeństwo wyraźliwego prostota, reagowania, takie możliwe jakieś monitoringy, observability jest dość istotne, chociażby właśnie ten status page, bo ja sobie potrafię wyobrazić, wiesz, robiliśmy taki system dla firmy, która zajmowała się streamowaniem eventów, koncertów live w trakcie pandemii.
+ Jak ktoś zapłacił za ten stream i chociaż przez 5, 10, 15 sekund był niedostępny, to jest koniec.
+ I pamiętam właśnie, jakie tam mieliśmy, wiesz, wyzwania, żeby właśnie mieć pewność, że to jest jak najbardziej tam wyskalowane, na pewno będzie obsługiwać ten ruch, że nawet jeżeli nam, nie wiem, padnie coś, to coś to przejmie, coś innego, że jesteśmy w stanie bardzo szybko to odbudować, wszystkie te pewne elementy były mega istotne.
+ A no jednak to, wiesz, eventy to się zdarzają tam raz na jakiś czas, a wasze kampanie jednak podejrzewam, że na pewno to jest tak praktycznie tryb ciągły.
+ No nie wiem, w tym momencie dzisiaj sprawdzam, mamy 8 kampanii na rynek polski, więc tego jest dużo i no to nie mam czasu na pomyłkę i na coś. Mimo, że tak naprawdę ci mi twórcy nie płacą, jeśli płacił taki event, no to może mamy jakieś podstawy do tego, ale no mimo wszystko świadczymy usługę, na której oni mogą zarabiać, więc jeśli nie mogą, to są niezadowoleni, że tak powiem.
+ Ale wiemy o tym szybko, że coś pada naprawdę szybko.
+ No raczej od razu do was napiszemy.
+ Od razu jest tak naprawdę. Ja nie zdążę czasami dostać alerta z AWS'a, że jakiś serwis nie odpowiada, bo tam nie jest użycie CPU, a już dostaję na.
+ No wiesz, bo on się już kąpi, on widzi co się dzieje. On jest szybszy niż te alerty.
+ Tak, że już nie wolno działa Dashboard, bo się wolno ładuje.
+ Widać, użytkownicy najlepszy system ostrzegania.
+ Tak, dokładnie.
+ Tylko trzeba trochę ich wyskalować, żeby trochę było więcej, bo jak się ma trzech to jest kiepsko, ale jak ma tam się tą setkę 100 tysięcy to nawet daje radę.
+ Czyli mówisz, najlepszy monitoring to taki dobry system, że mamy użytkowników, Discorda.
+ Tak, tak, tak i alerty po Discord'a, żeby wiedzieć, że dostaję, bo czasami jak się wyciszy to wtedy jest kiepsko, ale lepiej jakieś włączone.
+ Teraz wyciszyłem, ale jest ok, wydaje mi się, że się nie zapali.
+ Ale teraz auto streamuje od tego, że nie?
+ Tak, no właśnie, no teraz tak, właśnie teraz tak.
+ Tak, jedyne co to nasz stream, nie?
+ Tak, no właśnie.
+ No właśnie chcemy zrobić stream z naszego.
+ Właśnie, jak zmonetyzować in real life to w ogóle byłby teraz trend, nie?
+ GoProsy na głowę i backpaki, bo teraz też przecież to inaczej tego się nie wystreamuje, więc routery w plecach.
+ Czyli muszę to zapisać, Andrzej, to będzie kolejna rzecz, którą podeślemy do tego, do marketingu.
+ O, tak.
+ Kolejny improvement.
+ GoPro na głowę.
+ Taby versus Pacje 2.0.
+ Super moments.
+ Twitch version.
+ Twitch edition.
+ Twitch edition, sorry.
+ To by było dobre.
+ To być dobre, no.
+ Na in stream już chcę zakonać.
+ No, zapraszamy.
+ No, ale właśnie, wiesz, pomniałeś właśnie już tutaj, wiesz, monitoring, alerty, AWS, nie?
+ Jak to u was wygląda od strony właśnie takiej infry, nie?
+ No tak, jesteśmy w całym ekosystemie AWS-a i tak naprawdę wszystkie nasze aplikacje stoją na EC2,
+ więc tam mamy, korzystamy z bardzo przyjemnej funkcji z aplikacji, która się nazywa AWS Fargate,
+ więc tam naprawdę wszystko dzieje się za nas.
+ Nie mamy dostępu do powłoki Linux, a nie martwimy się, że jakaś paczka tam coś tam nie zaktualizowała się, wysypała się,
+ bo na początku tak robiliśmy.
+ Tak robiłem, bo wtedy ja stawiałem tą architekturę.
+ Komunikujemy się poprzez ECS-a, więc wysyłamy obraz dokera, to się wszystko ładnie tam zarządza,
+ ale no, jeśli chodzi o te wszystkie AWS-owe jeszcze rzeczy, no to co?
+ Tak naprawdę korzystamy jeszcze z takiego serwisu do wysyłania maili, czyli Simple Image Service.
+ Tradycyjnie ze strójki wszystkie nasze rzeczy są tam storowane.
+ CloudFront, no wiadomo, Load Balancer tak naprawdę też jeszcze tam jest trzymany.
+ Bardzo ciekawe rozwiązanie do trzymania sekretów, czyli AWS Secrets Manager.
+ Dużo tego jest i chyba tyle, jeśli chodzi o to.
+ Wspaniale pytanie, cały system właśnie takiego ostrzegania metric, logów CloudWatch,
+ czy jednak wychodzicie poza i na przykład Grafana albo jakiś inny dashboard?
+ CloudWatch, CloudWatch, ale też do tego podpięte Sentry, też fajny taki startup,
+ który teraz jest, Checkly się nazywa i też to fajnie tam działa.
+ Tak, no CloudWatch ogólnie.
+ No akurat fakt, że używacie Sentry to jest ciekawe.
+ To jest narzędzie, które mega mocno promowaliśmy swego czasu z Andrzejem,
+ bo my też jesteśmy wielkimi fanami.
+ W szczególności prostota tego, jak się wszystko po prostu podpina tam,
+ jak łatwo właśnie uzyskać taki wysoki poziom widoczności i wspomagania właśnie,
+ znajdywania potem, wyszukiwania, co tak naprawdę poszło nie tak.
+ Szczegóły, dużo szczegółów, tak można wszystko wyciągnąć, wszystko sobie pologować.
+ No jest tak, w ogóle wiesz, kierunek, w którym idziecie, Fargate, ECS,
+ no to taki bardzo mocny, powiedziałbym, wiesz, to już jest serverless, nie?
+ Nie serverless w rozumieniu funkcji, tylko serverless w rozumieniu tak naprawdę,
+ że nie zarządzacie praktycznie żadnymi serwerami, wszystko się troszkę magicznie samo dzieje.
+ I teraz mnie zastanawia właśnie, czy z punktu widzenia firmy macie kulturę DevOps,
+ czy bardziej macie właśnie DevOpsów, którzy się zarządzają tak naprawdę infrastrukturą?
+ Właśnie to działa na tyle fajnie, że my z AWS-em nie mamy dużych problemów.
+ Cały czas kolejne serwisy, kolejne mikroserwisy, które są wrzucane,
+ to jest działanie na Terraformie, te pisanie, to jest bardzo proste tak naprawdę.
+ Nie robimy żadnych wielkich ruchów w architekturze cloudowej,
+ bo wszystko nam działa od wielu, no od półtora roku, wydaje mi się,
+ że nie robiliśmy jakiejś ogromnej zmiany w cloudzie, więc nie potrzebujemy tak naprawdę
+ DevOpsa takiego full time, więc jeśli coś potrzeba, to raczej ja jakąś taką smykałkę
+ zapytałem do AWS-a i poszerzania horyzontów tak naprawdę cloudowych,
+ bo to jest bardzo ciekawy temat, więc nie, jeśli chodzi o DevOpsów,
+ to raczej sobie radzimy bez tak naprawdę full time'owej osoby.
+ Czyli można powiedzieć, że tak naprawdę zespoły też odpowiadają za tą infrastrukturę.
+ Tak, tak, tak.
+ To jest fajny kierunek, że to jest taki właśnie branie pełnej odpowiedzialności,
+ że pełne też zrozumienie tego, co tak naprawdę dostarczasz ostatecznie
+ i też w razie czego, jak coś się, nie wiem, wywala, no to, wiesz,
+ praktycznie każdy jest w stanie wejść, pomóc, nie? Nie musisz tam wołać.
+ No, budowanie takiej świadomości, nie? Że deweloper nie tylko napisze kota,
+ ale też myśli szerzej, nie? To jest w ogóle super, że to wnożenie w ogóle
+ coraz więcej osób chce dążyć w ogóle full staka, nie?
+ I interesuje się tym DevOpsem, więc to jest naprawdę,
+ u mnie wszyscy dzieci tam mają zainteresowanie tym AWS-em.
+ Dla mnie właśnie to jest, wiesz, taki super, dobra informacja,
+ że to jest coś, co powinniśmy tutaj jeszcze mocniej tak naprawdę wbić,
+ że jeżeli zaczynacie tak naprawdę swoją przygodę z IT,
+ albo zastanawiacie się, gdzie się rozwijać, taki prawdziwy full stack,
+ to nie jest tylko front-end i back-end, to jest tak naprawdę to jest zrozumienie,
+ jak potem wrzucić te rzeczy na dane środowisko,
+ zrozumienie tych obszarów właśnie takich, trochę obecnie już cloudowych,
+ dawniej to bym powiedział, że wystarczy znaleźć jakiegoś VPS-a
+ i to tam wrzucić z FTP. - Albo FTP, kopiowanie plików,
+ ręcznie pick, file z ILLI. - No właśnie, nie?
+ Teraz to już jednak właśnie jest zrozumienie jakiś tam serwisu,
+ właśnie dość popularny jest ECS, dość popularny jest Fargate, nie?
+ Więc to są takie fajne rady, które myślę,
+ że warto, żeby nasi słuchacze wyciągnęli właśnie z tej rozmowy.
+ Jeżeli chcecie ich więcej, to proponuję, żeby dać tam kliknąć suba,
+ kliknąć na tę ikonkę dzwoneczka, tak, bo ten dzwoneczek
+ na pewno będziemy po prostu więcej takich gości tutaj zapraszać,
+ właśnie żeby dzielić się takimi technicznymi spostrzeżeniami,
+ co warto tak naprawdę tutaj potrafić, nie?
+ No ale właśnie, nie? Tak mówisz, że tutaj taka pełna full-stackowość, nie?
+ Zastanawia mnie właśnie, my kiedyś z Andrzejem mieliśmy taką ciekawą dyskusję,
+ że każdy full-stack i tak ostatecznie robi sobie tam jakąś specjalizację,
+ że to nie jest coś doświadczony we wszystkich, nie wiem,
+ że ciężko być na tym samym poziomie eksperckim w infrastrukturze,
+ w back-endzie, we front-endzie, no ten rynek się za bardzo zmienia,
+ żeby być tutaj na bieżąco, nie?
+ I zastanawia mnie właśnie taki twój punkt widzenia na to.
+ Nie no, to na pewno nie da rady być przede wszystkim po prostu alfa i omega,
+ więc, ale świadomość taka i wiedza, co z czym się je i czym jest S3,
+ zadając komuś pytanie, no to, to by było dziwne,
+ jak ktoś by mi odpowiedział, że nie wie, co to jest.
+ Będąc, chcąc bym full-stackiem na przykład, nie?
+ Albo, albo jak właśnie pobawić się nawet chwilę na AWS, czy na GCP, czy na Azure,
+ nie? To, to moim zdaniem to jest taki mascef,
+ jeśli ktoś chciałby sobie postawić aplikację pierwszą i, nie wiem,
+ aplikować gdzieś do pracy, no to...
+ Tak, ale już też rozmawialiśmy kiedyś, że tak naprawdę, no, będziesz,
+ możesz powiedzieć, że zrobiłeś aplikację dopiero w momencie,
+ jak ją jesteś w stanie udostępnić całemu światu, nie?
+ Tak, dokładnie.
+ I to jest, wiesz, to, to jest taki moment, no musisz umieć
+ udostępnić swoją aplikację, nie?
+ Jak jesteś frontem, to wiadomo, będzie trochę łatwiej,
+ bo faktycznie rzucisz sobie to na S3 i tak dalej.
+ No, ale jak robisz to kompleksowo i nie wiesz, gdzie to wrzucić,
+ no to już jest wtedy problematycznie.
+ To wiesz, do niedawna bym powiedział, że na froncie rzeczywiście będzie prostiej,
+ po czym wszedł Service Side Rendering, jasne, mamy Versela, nie?
+ Tak.
+ No, ale jakbyśmy weszli głębiej i zapytali, okej, a jak to zdeployowałeś bez Versela,
+ no to już jest większe wyzwanie, nie?
+ Tak.
+ Także ja też uważam, że no, nie musisz być Alfą i Umegą,
+ ale właśnie to umiejętność zdeployowania swojej pracy, nie?
+ Albo w ogóle researchu takiego, nie?
+ Nie musisz tego wiedzieć, ale...
+ Tak, ale wiedzieć, gdzie to...
+ Co istnieje, szybko znajdę, przeczytam, nauczę się, nie ma problemu, nie?
+ Takie adaptacja w ogóle, nie?
+ Tak, bo to jest rozwiązywanie pewnych problemów, nie?
+ Na przykład, świadomość taka, że jeżeli mam stronkę,
+ która jest typowym HTML-em, takim statycznym,
+ to czy muszę rzeczywiście setupować jakąś EC2,
+ czy nie mogę wykorzystać czegoś tańszego, nie?
+ Tutaj postawić sobie E3, postawić sobie przed tym CloudFronta,
+ żeby jeszcze jakiś caching mieć, nie?
+ Żeby rozumieć trochę te koncepty, które potem sprawiają,
+ bo wiesz, z punktu widzenia front-endowca, na przykład,
+ bym powiedział, że takim głównym konceptem jest obecnie,
+ jak sprawić, żeby stronka, jeżeli to ma być taka stronka,
+ która będzie miała być wysoko w Google'u,
+ na przykład pozycjonowana, żeby miała bardzo wysoki score Lighthouse'a, nie?
+ Tak.
+ Czyli jak zredukować wszystkie czasy, ładowania i tak dalej, nie?
+ To nagle w którymś momencie wchodzi taki, OK, koncept, no dobra,
+ to jak to keszować, nie?
+ Bo przecież nie będziemy za każdym razem odpowiadać serwera
+ po to, żeby obrazek załadować, bo to będzie trwać, kurde, kupę czasu, nie?
+ I nagle wchodzimy wtedy w ten tematy CDN-ów, wchodziły w tego typu rzeczy, nie?
+ Na back-end'zie pojawiają się tematy keszowania zapytań do bazy danych,
+ jakieś właśnie wtedy redmittingi, wszystkie jakieś takie zarządzanie tymi tematami,
+ jakieś tematy security, bezpieczeństwa, nie?
+ Jak zdeployować, konteneryzacja, no, podstawa prawdopodobnie w tym momencie, nie?
+ Tak, no ale to właśnie tak jak mówisz, nie?
+ To wchodzi krok po kroku, nie?
+ Mam problem do rozwiązania i czy ja jestem w stanie go rozwiązać, nie?
+ No to muszę się dokształcić, nie?
+ Z tego i z tego tematu, nie?
+ No więc to są takie, powiedziałbym bardzo obecnie.
+ Kiedyś jak zaczynałem to wiesz, to było trochę, w sensie jak my z Andrzejem zaczynaliśmy,
+ to wydaje mi się, że to było dla nas trochę takie naturalne, nie?
+ Jak byliśmy jeszcze tymi web-developerami słynnymi.
+ Webmasterami.
+ No to webmaster musi potrafić.
+ Ja wiem, kiedyś taki tytuł.
+ No, swój chłop.
+ Dokładnie.
+ Wiesz, webmasterzy to były mocne chłopaki.
+ Tak, wszystko wiedział, wszystko zrobiły.
+ FTPa znały.
+ Wszystko, SEO też wiedziały jak ustawić, no.
+ Dokładnie, do pewnego momentu.
+ Ale działało?
+ Działało, no.
+ I te, i zmiany plików bezpośrednio na produkcji.
+ O, tak.
+ Niech pierwszy rzuci kamień, wiesz.
+ A repozytorium kodu?
+ Co to było?
+ Notepad.
+ Nie no, jedyne słyszne repozytorium kodu to był FTEP.
+ No, dokładnie.
+ 001, 002.
+ Wersja 1, wersja 2, dokładnie.
+ Lepiej nie mówmy o tym na głos, bo jeszcze ktoś to podchwyci.
+ Właśnie, tak.
+ Czy startup założy jakiś, o.
+ To może być niebezpieczne.
+ Oldschoolowy software, wiesz.
+ Oldschoolowy software house, kurczę.
+ Tak było.
+ Tak było.
+ No, ale właśnie, z jednej strony aspekty
+ techniczne, które wykorzystujecie, wiesz.
+ Budujemy system, który tak naprawdę, wiesz,
+ non stop może w konkretnych momentach
+ wyświetlać właśnie
+ reklamy albo
+ cokolwiek tak naprawdę związanego ze streamem.
+ Podwalać go w pewnym stopniu
+ kontrolować, w pewnym stopniu
+ wzbogacać. No, ale z drugiej strony, wy też
+ jesteście ciekawą firmą od strony takiej kulturowej,
+ bo w Polsce
+ znalazłem mało firm,
+ które kiedykolwiek próbowały
+ czterodniowego tygodnia pracy.
+ No tak, mieliśmy za sobą taką przygodę
+ w poprzednim
+ roku w kwartale.
+ Chociaż nie, to był właśnie
+ przełom czerwca i września,
+ gdzie testowaliśmy trzy dni, czterodniowy
+ tryb pracy, bo mamy taką
+ filozofię, że gdzieś tam pracujemy
+ asynchronicznie. Mamy biurę, a więc
+ zgodnie z bardzo
+ ciekawą książką
+ CEO Netflixa Rules No Rules,
+ którą super polecam,
+ chcieliśmy
+ spróbować czterodniowego trybu pracy, co
+ to zmieni tak naprawdę, bo
+ chcemy pracować razem
+ z Maćkiem i Wiktorią
+ i Szymonem, czyli naszymi wspólnikami
+ w miejscu, w którym nam się dobrze pracuje.
+ No ale to też będzie się pracować
+ innym też, wydaje mi się, że dobrze, więc
+ spróbowaliśmy tego czterodniowego trybu pracy.
+ No, ale gdzieś tam
+ realia tak naprawdę pandemiczno-
+ wojenne troszkę nas
+ zweryfikowały i
+ też tak naprawdę
+ to, że revenue
+ i zarabianie tak naprawdę startupu,
+ bo mimo wszystko jesteśmy w pociągu VC,
+ czyli fundusz cały czas
+ nas inwestuje, więc
+ wzrosty nie mogą być 20%
+ 50%, tylko to musi być skalowanie
+ biznesu trzykrotne rok do roku,
+ więc
+ po trzech miesiącach z tego zrezygnowaliśmy, ale
+ nadal mamy wewnątrz firmie obietnicę,
+ że jeśli wrócimy na te tory tak naprawdę
+ szybkiego wzrostu, to nie ma
+ żadnej przeszkody, żeby
+ to kontynuować.
+ Wiesz, właśnie to mnie ciekawi z punktu widzenia takiego
+ startupu firmy produktowej, która jednocześnie
+ musi mieć ten
+ no nazwijmy to dość niski
+ SLA, jeżeli chodzi
+ o reagowanie na
+ problemy
+ z aplikacją, nie?
+ Czterodniowy tryb pracy, startup,
+ raczej mniejszy zespół niż większy
+ i teraz jak to pogodzić jednocześnie
+ z szybkim reagowaniem, nie?
+ No nie deployowaliśmy w czwartek,
+ już nawet nie w piątek,
+ więc deploye były na początku
+ tygodnia,
+ poniedziałki, wtorki,
+ tak naprawdę, no ja brałem na siebie
+ większość tych rzeczy,
+ nie chciałem gdzieś tam obarczać
+ tego innych tak naprawdę
+ problemami, które pojawiały się,
+ nie było ich tak naprawdę dużo, to były jakieś
+ drobnostki, więc
+ poradziliśmy sobie z tym, że
+ te piątki nie było
+ zespołu developerskiego na straży
+ i nie trzeba było tam
+ tak naprawdę reagować, więc
+ bardziej mniejsze zrozumienie
+ mieli klienci, tak naprawdę nasi, którzy
+ z którymi współpracujemy, że no halo, ja tu
+ w piątek w biurze w Warszawie na Mokotowie,
+ a was nie ma, nie odpisujecie, nie?
+ To bardziej było, bardziej od tej strony klienckiej,
+ niż takiej developersko-technicznej, nie?
+ Ok, ale pracowaliście
+ od poniedziałku do czwartku? Tak, tak, tak.
+ Nie mieliście tak, że nie wiem,
+ na przemiennie jakoś tam, żeby firma
+ jednak działała te 5 dni? Nie.
+ Tylko ktoś tam pracuje w piątek, nie pracuje w poniedziałek
+ albo coś tam, nie było? Działy sprzedażowe
+ chyba troszkę się tak dzieliły, że tam
+ ktoś był na warcie, że tak powiem i tam na
+ maila odpisał, na początku tak nie było,
+ później było, jak już tam się większe
+ oburzenie czasami działo, bo klienci potrafili być
+ naprawdę niemili, no jak to w piątek nie pracujecie?
+ Co to, co to ma znaczyć, nie? Więc
+ tak to było, ale
+ nie, to był poniedziałek, czwartek, no i w
+ godzinach, gdzie każdy chce pracować, o której
+ chce, bo my też nie mamy sztywny godzin,
+ czy pracujesz 6, 14, czy
+ 15, 23, mamy tą
+ asynchroniczność pełną na klikapie,
+ bo też nie prowadzimy polityki
+ mailowej w ogóle w firmie,
+ więc wszystko to się dzieje,
+ asynchronicznie i
+ też w różnych strefach czasowych, no bo mamy
+ te różne rynki różnych sprzedawców na
+ różnych rynkach, więc
+ tak to wyglądało.
+ Czyli w sumie prawie 24/7.
+ Tak, tak, tak,
+ tak, no dokładnie.
+ Ale powiem Ci właśnie z tym
+ mykiem, że może być
+ trudne zrozumienie klientów, to ja się totalnie
+ z tym zgadzam, ja pamiętam, wiesz,
+ w takim
+ rozumieniu czterodniowy tryb pracy,
+ nie, że
+ właśnie piątek jest wolny, to
+ dla nas, tutaj
+ klientów na przykład z Polski, to może być
+ totalnie niezrozumiałe. Ja pamiętam, że jak my
+ wchodziliśmy na projekty
+ związane właśnie z klientami arabskimi,
+ to tam
+ kulturowo piątek jest wolny,
+ ale niedziela jest dniem pracującym.
+ Ja pamiętam, ile czasu zajęło
+ tak naprawdę przyzwyczajenie właśnie tamtym
+ klientom. Przestawienie się. I
+ przestawienie się do tego, że w piątek to
+ nie będziemy, nie uzyskamy odpowiedzi
+ od nich. Możemy pisać jak bardzo chcemy,
+ ale wszyscy wiedzieli, że to
+ to nie wyjdzie.
+ A potem w niedzielę tak naprawdę
+ sobie tutaj siedzieć na tym, na slaku
+ czy masz telefon popięty i nagle dostajesz
+ wiadomości. No po drugie, wszyscy się
+ dziwią, co jest.
+ A tutaj, wiesz, cała litania, nie,
+ że coś tam... No, wiesz, wróć w poniedziałek, już się
+ nie musisz zastanawiać. Tak.
+ Nie czekasz na maile, nie? Dokładnie, wiesz
+ od razu co robić, nie? Cały...
+ Pożona praca. Już w niedzielę ci
+ wszystko ustawiali. Win-win.
+ I wiesz, a w piątek nikt ci nie ma
+ ludzi, więc możesz dokończyć to wszystko, co
+ robisz w ciągu tego. Dokładnie. Idealnie.
+ Super sprawa. Widzę, że
+ Andrzej ciekawie to sprzedaje.
+ I ja pracowałem w tych projektach, więc... No tak, no racja,
+ no racja. Andrzej był właśnie w jednym z takich
+ projektów, ale to jest właśnie dla mnie trochę taka
+ kwestia mindsetu, nie? Ale też właśnie wyzwań,
+ bo, wiesz, właśnie
+ taka niekompatybilność,
+ nie? Firma pracująca pięć dni
+ kontra firma pracująca cztery dni,
+ i jeszcze bez właśnie takich overlapów,
+ to będą rzeczy, z którymi prawdopodobnie
+ będzie się trzeba wcześniej czy później zmierzyć,
+ w szczególności, że widać, że właśnie
+ jest taki trend, żeby
+ coraz bardziej w tym kierunku iść.
+ Żeby pracować mniej, nie? No bo
+ my też chcemy pracować jak najmniej, tak naprawdę
+ w firmie, więc mamy takie podejście,
+ że wiadomo,
+ wzrosty wzrostami, ale każdy z nas
+ jesteśmy właścicielami tej firmy
+ i chcemy naprawdę pracować mniej, mądrzej,
+ dlatego teraz u nas bardzo mocno
+ gdzieś tam naciskamy na AI
+ i na generowanie różnych rzeczy. Właśnie tak myślałem.
+ Które nam skracają pracę fenomenalnie,
+ więc
+ nie jest to jeszcze nie wiadomo jakie użycie, ale
+ widzę kilka już zastosowań
+ w firmie, gdzie ludzie korzystają z tego i
+ zaoszczędzają sporo czasu, i pewnie wychodzą
+ godzinę czy dwie wcześniej, nas to nie interesuje,
+ ta co jest zrobiona, i to bardzo dobrze,
+ to nie chodzi o to, że jeszcze tam była zrobiona, ale
+ tak jest zadowalająco. To teraz musimy
+ zadać to magiczne pytanie. Copilot
+ i chat GPT?
+ Testowałem, testowałem
+ Copilota. Nie jestem
+ jakoś super entuzjastą tego.
+ W kilku może miejscach pomoże, ale
+ jednak programiści
+ zostaną na dłużej, tak mi się wydaje.
+ My niedawno
+ bawimy się trochę Copilotem X,
+ czyli tą nowszą wersją.
+ Bawimy się
+ głównie chatem. Jest
+ to rozszerzenie Copilot X Chat,
+ który jest takim chatem GPT
+ wytrenowanym na danych
+ dla programistów. I powiem ci, że to jest
+ ciekawe związanie. To przy testu.
+ To jest taki asystent, dosłownie
+ o ile chat GPT
+ to jest bardzo duży taki poziom
+ rozmycia, że
+ coś tam ci pomogę, ale w sumie nie jestem pewien,
+ bo trochę wyściemniałem.
+ Skopiowałem gdzieś tam z repo
+ z 2005 roku. Tutaj skopiowałem,
+ tutaj dodałem na podstawie
+ jakiegoś tam mojego rozumowania
+ i może będzie działać.
+ To chat,
+ to Open
+ Copilot Chat
+ dla odmiany, przez to, że jest
+ wytrenowany na lepszej ilości
+ danych, takiej na lepszej, bardzo
+ konkretnej wybiórczej próbce
+ pod konkretne zastosowanie,
+ to ma lepsze wyniki.
+ Ale on real time'owo też analizuje ten kod
+ i podpowiada. On też patrzy na twój kod
+ właśnie. Tylko to wymaga do działania.
+ Nie możesz wykorzystywać,
+ jeżeli np. standardowo wykorzystujesz
+ VS Code'a, to nie wykorzystujesz tego
+ konkretnego VS Code'a, tylko jest
+ specjalny VS Code, który ma
+ wbudowane te narzędzia.
+ Więc to akurat jest
+ warto sobie przetestować.
+ Warto wydać po prostu trochę tego hajsu
+ na to, żeby sobie zobaczyć jak to działa,
+ bo to pierw trzeba mieć normalnego Copilota
+ po to, żeby potem tam wejść w betę.
+ Bardzo szybko dają obecnie
+ dostępy, ale
+ naprawdę to akurat
+ polecam sobie zobaczyć.
+ Wtedy cztery dni po cztery godziny
+ wejdziemy.
+ Do tego będziemy donoszyć.
+ Takie mamy podejście.
+ Widzę taki trend, że trochę takie...
+ Bo ja też nie wierzę
+ w to, że programiści zostaną zastąpieni.
+ Bardziej widzę, że programiści
+ zostaną wzbogaceni.
+ Zaczną pracować szybciej, żeby więcej robić.
+ I że wszystkie te narzędzia dookoła
+ też prawdopodobnie jakaś znajomość
+ tych narzędzi low-code, no-code.
+ Ona też będzie bardzo przydatna
+ właśnie, żeby wyeliminować pewne
+ rzeczy, które normalnie musieliśmy
+ klepać kodem. I zamiast to tak naprawdę
+ robić, zamiast pisać kolejne liniki, które
+ potem trzeba utrzymywać, które mogą się wywalić
+ prawdopodobnie, które jeżeli będzie
+ trzeba coś zmienić, to będzie trzeba
+ znowu cały proces interacyjny
+ przejść. A tutaj tak naprawdę
+ szybkość zmiany to jest
+ bardzo często kwestia wyklikania czegoś inaczej
+ i od razu masz nową wersję.
+ Nic tylko czekać jak na rekrutacji będą ludzie korzystać.
+ Już korzystają.
+ Ja powiem ci, bo my mamy live-coding u nas na froncie.
+ Ale mamy
+ taki live-coding,
+ nie taki, że wejrzysz z algorytmów,
+ masz coś tam do zrobienia po prostu w reakcie
+ i możesz korzystać z czego
+ chcesz. I byli
+ ludzie, którzy
+ się pytali, czy mogą skorzystać
+ z czata GPT.
+ Jest spoko, ale jedyna
+ prośba była taka, żeby
+ nie rozwiązywać całego zadania, że mu wklejać
+ i tak dalej.
+ No bo to już jest tak łatwiej.
+ Tak, tylko było jakieś zagadnienie,
+ zrób jakiś komponent, komponent,
+ albo coś tam. I co to jest?
+ Wykorzystowanie czata GPT jako asystenta,
+ a nie jako kogoś, kto
+ rozwiązuje za ciebie. Czyli tak na pewno nauczyć
+ wszystkich ludzi,
+ w jaki sposób można
+ czatem GPT w pewnym stopniu
+ zastąpić takiego Google'a.
+ Nie, że zamiast wyszukiwać te 10,
+ 20 stron wyników, czy tam jest coś
+ innego, to po prostu od razu mieć
+ pewną odpowiedź, pewien fundament
+ na bazie, którego możesz bazować.
+ Już pojawiają się do stanowiska prompt engineer, nie?
+ Tak. To może być tego
+ coraz więcej. Tak, ja tutaj od razu mogę
+ polecić. Super fajny
+ plugin do czat GPT.
+ Perfect prompt.
+ A on poprawia prompty.
+ To widziałem.
+ Tak na pewno robi pracę prompt
+ inżyniera trochę.
+ No to już nie masz tej pracy.
+ Wykorzystujesz AI
+ po to, żeby twoje pytanie
+ dostosowało do tego, żeby AI
+ zwróciło ci lepszy wynik.
+ No bo to jest, wiesz, to dokładnie
+ to samo, co było, wiesz, włączenie czata
+ GPT z midjourney, nie?
+ No wiesz, no midjourney zapytasz
+ tam, o, zrobił mi taki obrazek.
+ Hej, hej, ale przecież można to zapytanie
+ zrobić tysiące razy lepiej, więc czacie GPT,
+ napiszmy pytanie. I wtedy wychodzą
+ piękne rzeczy, nie? I wtedy wychodzą super rzeczy, nie?
+ No właśnie. I to jest, wiesz,
+ ale jak jesteśmy przy AI-u, to to jest ciekawe,
+ czy
+ wy macie jakieś takie, wiesz, wizje,
+ jak wykorzystać AI w waszym,
+ tak naprawdę, wiesz, w waszym biznesie,
+ bo ja tutaj potrafię, wiesz, tak, no,
+ my mówimy tu o pewnym przewidywaniu,
+ no ale kurczę, tutaj
+ da się zczytywać,
+ nie wiem, różne informacje, eventy,
+ co się dzieje aktualnie w grach,
+ więc prawdopodobnie da się przewidywać pewne rzeczy
+ i próbować tak naprawdę tutaj
+ w jakiś inny sposób reagować, nie?
+ No, kilka takich ciekawych mechanizmów,
+ z których korzystamy, no, jednym jest
+ z takich, kto powiedział, że na przykład
+ reagujemy na to, co dzieje się w grze, czyli
+ ktoś gra, nie wiem, w Fortnite'a
+ i ma mało HP, mało życia,
+ to mu wyświetlamy jakoś, jakiś
+ artwork z tej konkretnej rzeczy,
+ albo wygra 5 razy coś,
+ więc czytujemy eventy, które dzieją się w grze
+ i na podstawie tego reagujemy, co się
+ dzieje, więc
+ to wymaga zainstalowania dodatkowej aplikacji,
+ która czyta tak naprawdę i ma dostęp
+ do gry, no, bo my z poziomu tego
+ do BS-a nie mamy dostępu, bo to byłoby dość
+ duże security issue,
+ gdybyśmy mieli
+ dostęp do tego, więc
+ to jest super, z czego klienci teraz
+ korzystają, no, mieliśmy case Danio, gdzie właśnie
+ wyskakiwał ten głód, jak ktoś miał
+ mało HP, albo się denerwował, na przykład
+ było widać, że coś tam nie wychodzi mu.
+ Wyobraź sobie, Andrzej, grasz tutaj
+ w Fortnite'a, nie? Tutaj
+ jesteś poirytowany, bo cię ktoś zabija.
+ I wyskakiwał ci Danio. A tu
+ wyskakuje ci mały głód i mówi "ee,
+ coś ci słabo idzie".
+ Albo ktoś robi ragequita w grze,
+ wychodzi i tam wychodzi, wyskakuje
+ jaka reklama? Sneakersa, na przykład, nie?
+ Przez ten gwiazdożyć, nie? No,
+ przypadków mamy masę, gdzie klienci
+ po prostu chcą z tego korzystać, bo to jest super
+ kreatywne rozwiązanie i za to gdzieś tam
+ zdobywamy też nagrody, takie marketingowe.
+ Ale to naprawdę świetnie brzmi.
+ Ja sobie wyobrażam, wiesz, wszystkich
+ tych oglądających ten
+ stream, tutaj gość wychodzi,
+ ten i nagle pojawia się Sneaker
+ i już widzę po prostu jak chat
+ ożywa. No,
+ przypadków jest masa, żeby coś takiego
+ wymyśleć, więc to jest jeden z takich super
+ mechanizmów, który stworzyliśmy. A teraz
+ robimy koncept voice recognition, czyli
+ ktoś coś powie
+ i wtedy na podstawie tego będziemy
+ robili właśnie wyświetlanie jakiegoś
+ artworka, nie? Więc to też będzie super kreatywne.
+ No i też będziemy tam współpracować
+ trochę z czatem czy PT, bo on też będzie tam
+ troszkę analizował, troszkę rzucał
+ jakieś kąśliwe riposty
+ czy coś na tych
+ artworkach, które się wyświetlują, więc
+ no jest, mamy dużo, dużo
+ tematów takich kreatywnych,
+ więc możemy zrobić wszystko tak naprawdę, bo mamy
+ dostęp do streamingu
+ tak naprawdę streamera, nie? No właśnie, nie? I to
+ kurczę, dla mnie to jest, wiesz, taki ogromny
+ potencjał, nie? Że tak naprawdę
+ możliwości są praktycznie nielibitowane,
+ nie? Że tak naprawdę kwestia
+ tylko kreatywności i tego
+ sprawdzenia,
+ OK, jaki zestaw danych potrzebujemy,
+ żeby coś uzyskać, jak jesteśmy w stanie
+ te dane uzyskać, co, co jesteśmy w stanie
+ tak naprawdę wyciągnąć i na tej podstawie tutaj
+ zrobię właśnie, wiesz, analiza głosu,
+ potencjalnie właśnie analiza
+ tego, co się dzieje w grze, analiza
+ tego... - Face recognition
+ też robiliśmy, bo jest... - No face recognition, no na przykład. - Też byśmy próbowali w concept, też
+ było ciekawe, aczkolwiek
+ nie, nie, klient się nie zdecydował
+ ostatecznie na to, więc nie wdrożyliśmy tego,
+ ale jeśli ktoś z klientów będzie chciał,
+ to, to wdrożymy, zrobimy POC
+ i będzie grymas na twarzy,
+ albo coś, to od razu będziemy
+ skakiwać jakiś, chociaż lepiej
+ się kojarzyć z pozytywnymi emocjami, więc
+ może... - Tak, jak ktoś się
+ uśmiechnie, bo właśnie wygrał grę,
+ to tutaj... - Orbit.
+ (śmiech)
+ - No, blendamy.
+ - Ja, ja widzę,
+ że tutaj od razu pomysły.
+ - Ja to już... - Zamuszamy do kontaktu z nami.
+ - Tak, zmuszamy.
+ Myj na stronie.
+ - Więc tak.
+ - Fajnie, fajnie. Brzmi to dobrze.
+ - Tak, i jeszcze ten,
+ potem jeszcze Mentos i animacja takiego,
+ że się cały, ten, cały stream
+ z lodu Maciej... - Zmrażał. Mieliśmy,
+ mieliśmy Mentosa, więc tak, właśnie też
+ fajnie właśnie to, że się zmrażała
+ cała, cała ta, cały layout.
+ - Ale jestem tak stary, że dla mnie Mentos to się
+ kojarzy z odrywanymi obcasami u pani.
+ - A, to nie. - A, czyli to, to też
+ pamiętam i teraz najgorsze jest to, że to
+ powiedziałeś, to ja pamiętam muzyczkę.
+ - No, tak, tak.
+ No, no, no, no, dokładnie.
+ Więc pomysłów jest
+ masa, jak mówię, no. - Super.
+ - Niektóre nam podpowiada chat GPT, z którym rozmawiamy
+ sobie i sam wymyśla nam kreatywne pomysły
+ i skraca nam ten czas tego, że
+ na przykład musimy wysłać ofertę do klienta,
+ może nie, że wymyśla, ale poprawia
+ na przykład i jest jeszcze bardziej
+ kreatywny niż ten pomysł rzucony do niego,
+ więc... - Patrz, Andrzej, ciekawe
+ zastosowanie chatu GPT, chat GPT,
+ co mamy wrzucić do sprintu w tym...
+ - Podaj listę tasków
+ i z tego wybieraj. - Podaj listę deweloperów,
+ listę tasków, dobra. - To ma robić
+ to, jakie mają być
+ taski, jaki ma być cel
+ sprintu, kurczę. - Mamy
+ to. - Aż muszę sprawdzić,
+ jak działa ten eksperyment, gdzie
+ chat GPT był
+ CTO, CEO.
+ - Okej, wymyślił produkt, nie?
+ Sprzedam jeszcze... No, to ciekawe.
+ - To aż muszę zobaczyć, jaki jest
+ status tego, czy firma ciągle żyje.
+ - Damian, kawał fajnej
+ wiedzy, kanał,
+ kawał fajnej jego tak naprawdę tutaj
+ doświadczenia, natomiast, wiesz,
+ w tym podcastie jest jedno pytanie,
+ które jest prawdopodobnie trudniejsze, bo to nie jest
+ rozmowa o rzeczach, które
+ zazwyczaj robicie,
+ którymi się interesujecie, tylko
+ to są poważne kwestie, nie?
+ - Żarty na bok teraz. - Spotykamy się
+ tu w jednym celu. - Tak, dokładnie, teraz powinniśmy
+ wiesz, okręć światła,
+ gasną mnie, tutaj wszystkie
+ rektorie na ciebie, muzyczka taka...
+ - Werble? - Werble to jakaś muzyczka z horroru
+ powinna być. - A, dobra, dobra.
+ Taki klimat również, okej, okej.
+ - No nie no, robimy przesłuchanie.
+ - Dobra, dobra. - Taby vs
+ spacie. - Odpowiedź
+ dość prosta, znaczy prosta.
+ Taby, ale dlatego taby,
+ bo kiedyś zaczynając
+ projekt tak naprawdę skopiowałem
+ editor configs jakiegoś projektu
+ i tam były taby.
+ Teraz tak naprawdę, jeśli ktoś chce u nas
+ korzystać w projekcie ze spacji,
+ no to mamy w pretierze po prostu
+ do ogarnięcia to... - Nasz człowiek.
+ - Więc mamy pretiera,
+ jeśli ktoś bardzo chce to tak, ale jakoś
+ taby wielkiej historii za tym
+ nie ma skopiowany editor config
+ i vs code, który tak po prostu miał.
+ - Działa, działa, natomiast
+ ten, zaliczamy
+ cię właśnie jako taby, na samym
+ końcu będziemy musieli, Andrzej, pamiętać, zrobić
+ pełną listę. - Podsumowanie
+ sezonu. - Podsumowanie statystyki, będziemy mogli
+ w końcu powiedzieć, jak
+ kodzi cała Polska.
+ - Dokładnie. - To
+ próbka dość mocna, jak policzymy, wiesz,
+ ile jest developerów we wszystkich firmach,
+ z którymi gadaliśmy, to już trochę... - Będzie dobre.
+ - No, myślę, że przejdzie przez...
+ - I tak powinniśmy fałszywać te wyniki, więc...
+ - Tak, pytanie, czy bardziej
+ więcej nam zapłacą taby czy spacie.
+ - Właśnie, trzeba znaleźć klientów jeszcze
+ na to, nie?
+ - Ciekawe, czy jest firma tam
+ spacie.com?
+ - Może być.
+ - Chłopaki, wielkie
+ dzięki, natomiast jeszcze tak
+ na zakończenie, standardowo przypominamy,
+ że jeżeli by były jakieś pytania związane
+ właśnie na przykład z
+ tym, w jaki sposób działa
+ Instreamly, jak robić tego typu
+ systemy, to śmiało można pisać
+ oczywiście do nas na maila podcast@tshio,
+ którego my prawdopodobnie będziemy
+ forwardować do Damiana.
+ - Zapraszam. - Natomiast
+ nas też można złapać bezpośrednio na LinkedInie.
+ Myślę, że
+ w przypadku Damiana również...
+ - Damian chętnie odpisze.
+ - Tak, jak najbardziej. - Albo na streamach po prostu
+ piszcie. - Albo na streamach, dokładnie.
+ - W komentarzach.
+ - E, Damian.
+ - Pomóż.
+ - Mamy też
+ naszego Discorda,
+ tshio/programowanko,
+ na którym też razy czego jesteśmy
+ dostępni, więc jeżeli by były jakiekolwiek pytania
+ związane z technikami... - A już wiemy, że Damian też używa
+ - Tak, jestem użytkownikiem. Jestem, więc zapraszam.
+ Tak, jestem otwarty.
+ - W końcu mamy kogoś z tego pokolenia
+ Discordowego.
+ Mało któregoś tak naprawdę
+ wykorzystuje. Tak, tak, jest tak.
+ No i co?
+ Wielkie dzięki
+ wszystkim za
+ wytrzymanie z nami do samego końca.
+ Widzę, że Damian dalej
+ uśmiechnięty. - Dzięki wielkie.
+ - To znaczy, że było fajnie. - Było super.
+ - I co chłopaki? Do usłyszenia.
+ - Cześć. - Cześć.

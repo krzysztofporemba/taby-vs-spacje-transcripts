@@ -1,0 +1,183 @@
+ Witam Cię w podcaście "Tabby vs. Spacie".
+ Miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą i rozmawiamy o tym bez czego nie ruszysz dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki!
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie". Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef dział frontend w The Software House.
+ Andrzej, o czym w ogóle dzisiaj będziemy rozmawiać?
+ Ha, dzisiaj chciałbym porozmawiać o projektach greenfieldowych, czyli pisanych od zera, versus projekty legacy.
+ A w jakim kontekście?
+ Które projekty są lepsze?
+ O, no to tutaj to teraz wrzuciłeś właśnie granat, bo to będzie prawdziwa bomba w tym momencie.
+ Ja sobie wyobrażam, że od razu wiem co powiedzą deweloperzy, tak?
+ No jasne, że tylko greenfield.
+ No ale czy na pewno?
+ Tego nie jestem pewien, ale to jest bardzo fajny temat, bo wydaje mi się, że i w jednych, i w drugich projektach da się fajne rzeczy odnaleźć.
+ Natomiast ja zanim byśmy poszli właściwie do tego, co, co, jak tak naprawdę wygląda praca w konkretnych projektach tutaj, w konkretnych typach projektów,
+ to ja bym jednak wrócił do tego legacy, co to tak naprawdę oznacza?
+ Bo mam wrażenie, że mamy bardzo różne definicje, co to tak naprawdę, o co tak naprawdę tutaj chodzi.
+ Ok, dobra. No te League AC to będą projekty, które już są w jakiejś późnej, późnej albo już dość mocno rozwinięte, powinny już działać, powinny być na produkcji i tak dalej.
+ No i kod w nich niekoniecznie jest świeżym kodem, tak? Jakieś decyzje, które zostały podjęte już dość spory czas temu.
+ Projekt był cały czas rozwijany i teraz przychodzi nowy deweloper i nie bardzo chcę w takim kodzie pracować.
+ Zobaczcie, ja bym odseparował od siebie dwie rzeczy.
+ Aplikacje, które były robione jakiś czas temu i są ciągle rozwijane, ale dług techniczny w nich nie jest na wysokim poziomie, w sensie prawie nie istnieje,
+ bo moim zdaniem takie aplikacje to nie jest League AC. To jest po prostu normalna appka, która jest w fazie rozwoju, którą rozwijamy.
+ A z drugiej strony mamy systemy, o które nie dbaliśmy. Zespół zmieniał się co tydzień, nie było osoby, która tak na wysokim poziomie pilnowała, żeby ten aspekt techniczny był na wysokim poziomie.
+ Taki trochę YOLO development, że każdy robił po prostu co tylko się da. - Tak, porównywaliśmy to już w odcinku architekturze.
+ - Tak, dokładnie. Wydaje mi się, że to są dla mnie aplikacje League AC, bo mam problem z definicją, że aplikacja, która już jakiś czas temu była dewelopowana jest na produkcji,
+ bo to by oznaczało, że praktycznie wszystko jest League AC po trzech, czterech, pięciu, sześciu miesiącach.
+ - No to okej, dobra, wiesz, zaniedbane te aplikacje, nie? - Dobra, to dla mnie jest jak najbardziej fair.
+ No i dobra, z drugiej strony mamy Greenfield, nie? Appka, która nie ma nic kompletnie.
+ - Wiemy tylko, że inwestor ma pieniądze i chce zrobić aplikację. - Tak, i że trzeba po prostu zbudować system.
+ - Okej, no dobra, no to teraz, jakie w ogóle mamy tutaj wyzwania, nie? - Dobra, no to to, co już wspomnieliśmy, na pewno architektura przy aplikacji League AC już jakąś architekturę powinniśmy mieć, tak?
+ Ustaliliśmy, że ta aplikacja nie jest jakimś, nie jest jakąś zaniedbaną, zapomnianą rzeczą, tylko już jakąś tam architekturę lepszą czy gorszą mamy.
+ Znajdowanie rozwiązań danego problemu, to może być kolejny aspekt, o którym często zapominamy przy, przy tworzeniu aplikacji Greenfieldowym.
+ Tak, czyli wow, wszyscy się zajarali, robimy aplikację, możemy sobie użyć tego, tego, tego, tego, ale czasami deweloperzy właśnie nie patrzą na tą aplikację z góry, czyli nie ustalą tej architektury, tak?
+ Nie wiedzą, co ich czeka za pół roku, za rok, tylko mamy wow, robimy apkę.
+ Tak naprawdę mówisz, że błędne decyzje na początku powodują, że za pół roku mamy League AC.
+ Dokładnie, dokładnie, czyli to też jest taka, taka rzecz, o której warto pamiętać. No i ten kolejny aspekt, tu bym jeszcze poruszył coś takiego jak refactor tej aplikacji, nie?
+ To tutaj byśmy się do tego League AC mogli odnieść. Bo ja generalnie bym to widział tak, nie, że wyzwania, które są w istniejącym systemie, zawsze będą związane z tym, że już mamy coś, co jest zastane, mamy istniejącą architekturę i musimy się raczej w nią wstrzelić w 5, mamy istniejący kod i dług techniczny, który prawdopodobnie będzie wymagać podejść planowania refaktoryzacji,
+ bo refaktoryzacja to też nie jest coś, co wiecie, siadacie i zaczynacie robić. Jeżeli biznes usłyszy, że refactor zajmie dwa lata i że przez dwa lata nie dowieziemy żadnych feature'ów, to nigdy wam na to nie pozwoli.
+ No, dokładnie, no ale wiesz, to wtedy mamy inne rozwiązania, tak? Jeżeli wiemy, że ten refactor jest bez sensu w tym momencie, no to możemy zawsze mieć jakieś mikroservis, mikrofronty.
+ Tak, ale to wszystko wymaga tak naprawdę przemyślenia planu, jak tak naprawdę chcemy tą aplikację tutaj stworzyć. Z drugiej strony w Greenfield totalnie nie mamy przeszkód.
+ Tak na dobrą sprawę, jeżeli ktoś powie, że chce wykorzystać Mongo, a ktoś inny powie, że chce użyć Postgresa, no to możecie wykorzystać obie bazy.
+ Ok, dobra. Czy to ma sens? Nie. Niekoniecznie, no właśnie. Ale technicznie, wiecie, jest wolna Amerykanka. I teraz tu obracając, tak naprawdę w takich projektach Greenfieldowych o wiele większym wyzwaniem jest właśnie taki dobór rozwiązań, które naprawdę po pierwsze przeżyją jakiś czas, bo możemy wybrać wszystko. Hype jest ogromny.
+ Dokładnie i właśnie to jest chyba największy problem Greenfieldów. Ja nie mówię, że Greenfieldy są tak, mój Boże. Ale właśnie to zajaranie się na początku, że możemy to, to, to, to, to użyć, a nie do końca dobieramy odpowiednią technologię.
+ Natomiast to są wszystko fajne zalety. Natomiast ja widzę pewną wadę. I te wady, powiedziałbym, one są powiązane bardziej z tym, jak wygląda rozwój i w jednej, i w drugiej stronie, bo…
+ Rozwój deweloperów.
+ Rozwój deweloperów oczywiście. Greenfield pozwala nam bawić się bardzo często nowymi technologiami. Jednak jest tutaj z tym pewne ryzyko, że taka osoba, taki deweloper, który będzie tylko robić Greenfieldy non stop, wcześniej czy później stanie się tą osobą, która będzie tylko setupować projekty do pewnej części i nigdy, nigdy jest taka szansa, że może nie przejść przez pełny cykl życia aplikacji.
+ Znam osoby, które są seniorami z ośmiodziewięcioletnim starzem i nigdy nie zrobiły go live. Czyli nigdy żadnego Greenfieldu nie wydały tak naprawdę na produkcję. Można powiedzieć, że prawie nigdy nie przeżyły tego etapu takiego deploymentu pierwszego bądź kolejnego.
+ Pozostawały w tej pierwszej fazie życia.
+ Pozostawały zawsze w tej pierwszej fazie życia projektu.
+ Bo później już jest nudno, później już jest to samo i idziemy dalej.
+ I potem wracasz z powrotem, setupujesz znowu CI/CD, infrastrukturę, tutaj jakieś początki i znowu zmiana projektu.
+ I okazuje się, że możesz stracić bardzo dużo właśnie przez to, że pewnej... Nigdy nie spotkałeś się z pewnym poziomem skali, a niestety w wielu Greenfieldach ciężko jest na początku liczyć na ten efekt skali, który jest...
+ Nie zderzysz się z tymi problemami na pewno.
+ Nie zderzy się, tak dokładnie.
+ I to jest pewien poziom wiedzy, którego zawsze będzie ci brakować.
+ Z drugiej strony w ligacji będziemy walczyć z kodem, będziemy mieli ogromne wyzwania i to dla odmiany może powodować analogicznie, to jest to przeciwieństwo, że możemy nigdy nie spotkać się z tymi sexy technologiami,
+ które za niedługo mogą się okazać takim biorącym trendem. Serverless. Jeżeli jesteśmy w aplikacji typu League AC, bardzo możliwe, że nigdy nie wejdziemy w te rozwiązania chmurowe.
+ Ok, dobra, ale tutaj bym troszeczkę odbił, bo w tym League AC wprowadzanie nowych technologii jest pewnie trochę trudniejsze niż w Greenfieldzie.
+ Na pewno jest.
+ No dużo trudniej, że może bym tak powiedział, ale moim zdaniem jest bardziej rozwojowe. Bardziej rozumiemy rozwiązanie, które wdrażamy i ten refaktor czy zmiana, nie wiem,
+ wprowadzenie TapeScripta chociażby do aplikacji, którego wcześniej nie miała.
+ Generalnie od strony, ja bym to trochę porównał tak, projekty Greenfieldowe będą zawsze fajne dla osób, które na przykład zaczynają karierę,
+ osób, które takich midów tak zwanych.
+ Natomiast podejrzewam, że im wyżej tak naprawdę idziemy, tym bardziej jara nas właśnie tworzenie dobrej architektury, projektowanie, pewne wyzwania.
+ I na projekt League AC trzeba patrzeć jak na wyzwanie.
+ To jest ogromne wyzwanie, które jest stawiane przed kimś, żeby zaprojektować jak wyprowadzić ten projekt z tego.
+ Są nie bez powodu, są robione świetne kursy o tym, jak zamieniać, jak konwertować aplikacje League AC do dobrego kodu.
+ Przykładowo League AC Fighters Mariusza Gila. Super tak naprawdę kawał roboty pokazujący, jak w aplikacjach, w którym ten kod jest nie najwyższej jakości, stopniowo przechodzić przez różne etapy, aby doprowadzić ją do takiej naprawdę, naprawdę wysokiej jakości kodu.
+ No i kolejny aspekt, znaczy ja uważam, że League AC są bardzo, bardzo rozwojowe dla deweloperów.
+ Tylko tak, deweloper musi chcieć i biznes musi chcieć. I powiedzmy sobie szczerze Adam, no rynek deweloperów, rynek aplikacji ma już swoje lata.
+ No tak, o wiele więcej aplikacji. League AC jest po prostu cała masa.
+ Tak, każdy z nas wcześniej czy później spotka się z tym, że będzie wchodzić do istniejącej aplikacji, a wielu z nas chce pełnić rolę konsultanta, architekta.
+ I teraz ci ludzie, oni nie są, ich głównym zadaniem nie jest konsultowanie nowych aplikacji Greenfieldów i tak dalej, nie. Właśnie oni mają takie doświadczenie, które jest niezbędne,
+ żeby teraz móc wyprowadzić system, który nie jest taki ładny, czyściutki, na prostą.
+ I dlatego zatrudnia się często konsultantów właśnie w takich sytuacjach, dlatego zatrudnia się firmy, które mają ogromne doświadczenie na rynku.
+ Nie dlatego, żeby budować coś od zera, tylko właśnie przekonwertować to, co już istnieje na coś, co będzie używalne, co może się wiązać właśnie ze zmianą technologii niektórych,
+ co może się wiązać z wyniesieniem jakiegoś kodu, wzorcami architektonicznymi, które mają sprawić, że będzie to możliwe tutaj wydzieleniem jakiś mikrofontendów czasami.
+ Natomiast to wszystko wymaga ogromnej wiedzy, chęci i tak, no, takiego prawdziwego zaangażowania, nie, z co najmniej od strony i biznesu, i deweloperów.
+ Tak, i trzeba właśnie sobie ten mindset czasami przestawić, że te ligacy to jest naprawdę dobry krok w rozwoju każdego dewelopera.
+ Nie? Stosowanie może nie fancy rozwiązań, ale bardzo czasami technicznych rozwiązań. Tak jak wspomniałeś, na przykład mikrofronty u nas na froncie, nie?
+ I dokładanie nowych części właśnie w sexy technologii, ale łączenie ich z tą starą częścią, nie? Jest to na pewno duże wyzwanie zawsze, ale bardzo ciekawe.
+ Znaczy, natomiast nie odbierajmy wyzwaniom poziomowi trudności, nie odbierajmy poziomu trudności również Greenfielda, nie?
+ To jest zupełnie inna bajka.
+ To, co wspomniałem na samym początku, nie?
+ Ze wszystkich rzeczy, z którymi prawdopodobnie programiści mają do czynienia, najtrudniejszy jest pierwszy deploy, nie?
+ Tak.
+ Bo każdy kolejny to już jest procedura, nie?
+ To wszyscy już wiedzą, co się będzie, co się może wydarzyć, nie?
+ Pierwszy deploy i nie mówimy o środowisku stagingowym, mówimy o środowisku produkcyjnym, kiedy zaczynają wchodzić userzy ogromnej ilości.
+ Nagle wtedy odkrywamy, co tak naprawdę może się stać w aplikacji, nie?
+ Tak, no i przy tym Greenfieldie to jest też to, o czym już wcześniej rozmawialiśmy, to spojrzenie na tę aplikację w dłuższej perspektywie czasu.
+ Nie polecenie za tym hypem, nie zrobienie dużej ilości błędów na początku i ten mindset też musi być taki właśnie już ustawiony, zaplanowany, to wszystko.
+ To też jest niezłe wyzwanie, żeby tak naprawdę trzymać to wszystko w ryzach, bo w szczególności, jeżeli ktoś tutaj, nie wiem, jest właśnie takim senior, lead, deweloperem, coś w tym stylu
+ i nagle musi być tą osobą, która trochę hamuje zapędy wszystkich dookoła, że nie, nie, nie, nie blockchain, nie, nie, nie, nie, nie, to nie będzie w serverlesie.
+ Zaczniemy prostym monolitem i nagle trzeba tłumaczyć te decyzje.
+ Jasne, są te mechanizmy, o których mówiliśmy w jednym z poprzednich odcinków, właśnie ADR i tak dalej.
+ Natomiast to wszystko też wymaga, powiedziałbym, że w przypadku greenfieldów bardzo łatwo jest sobie wyrobić taką umiejętność bycia takim liderem.
+ Natomiast żeby tą umiejętność potem bardziej rozwinąć, to powinno się trafić do projektu ligacy, bo w greenfieldzie łatwo jest zostać liderem, kiedy nic nie ma.
+ W przypadku ligacy mamy już coś i teraz musimy zostać liderem nie tylko tej części nowej, ale również tej części istniejącej.
+ Tu bym dodał jeszcze jeden aspekt przy tym greenfieldzie, a mianowicie biznes, który też często nie do końca wie, jak rynek zareaguje na jego aplikacje,
+ te pomysły są nie do końca dopracowane, często jest dużo zmian i tak dalej.
+ Greenfield jest bardzo często tak dynamiczny, zmienny.
+ I to też jest czasami wyzwanie dla deweloperów, żeby potrafili pracować w tak dynamicznej i często zmieniającej się aplikacji.
+ Tak, to w szczególności kiedy robimy bardzo ładnie dopracowane sprinty i tak dalej i w ciągu dwóch sprintów okazuje się, że tą samą funkcjonalność musimy przeorać dwa razy,
+ bo okazuje się, że ona nie spełnia oczekiwań rynku, nie biznesu, bo biznes wtedy na początku był za tym, że jak najbardziej to będzie okej,
+ po czym weryfikacja przyszła z rynku i mówił, że to nie jest okej.
+ Kiedyś byłem w projekcie, gdzie nam się zmieniał PO co trzy miesiące i co przychodził nowy PO to zmieniał w ogóle całość aplikacji.
+ Natomiast to są uroki greenfieldów, takie bardzo powiedziałbym, nie każdy greenfield jest startupem,
+ ale bardzo dużo greenfieldów pochodzi ze startupów, które są na bardzo wczesnym etapie i w bardzo taki dynamiczny sposób te wymagania się potrafią zmienić.
+ Są oczywiście mechanizmy, można robić jakieś sesje big picture, event stormingu, ale nawet one nie dają nam tej stabilności,
+ bo coś nagle w późniejszym etapie się zmieni po prostu, zmienią się wymagania, zmienią się oczekiwania i my musimy na to zareagować.
+ Pod tym względem stabilna aplikacja, która ma już bazę swoich użytkowników, których już znają jest o wiele łatwiejsza do wdrażania takich rozwiązań już.
+ Tam już każdy wie, czego chce itd. Chociaż może się zdarzyć też taka sytuacja, że robimy wersję 2.0 jakiejś aplikacji.
+ I wypuszczamy ją na produkcję i nagle użytkownicy "Uuuu nie nie nie, przecież to jest zupełnie co innego niż umieliśmy, oddawać starą aplikację".
+ Ile razy ci zmieniono UI w banku?
+ No dokładnie, nie wiem czy pamiętasz tą wielką aferę jak Allegro zmieniło UI jeszcze z tego starego na coś nowszego, świeżego.
+ Jak ja to hejtowałem.
+ No ja akurat profesowałem, widzisz.
+ No widzisz, ja nienawidzę jak zmieniają im tak powiedzieć użytkownika.
+ No właśnie, ale to jest kolejny aspekt, z którym się trzeba mierzyć w Greenfield, boże, w League AC.
+ I ten etap też może być dość trudny dla developerów, bo wypuszczenie wersji 2.0 to jest tak jak praca w Greenfieldzie, bo nagle bank, zmieniamy to i to.
+ Tak, dokładnie tak jest. Miałem okazję pracować w trzech projektach, gdzie na bazie istniejącej wersji robiliśmy nową.
+ I dokładnie pamiętam jakie były reakcje użytkowników, też jak to wyglądało, jak bardzo dynamiczne to było.
+ I to dla mnie tak naprawdę pomimo, że to był projekt istniejący, to jednak to był projekt tak naprawdę Greenfieldowy, gdzie wszystko się zmieniało.
+ Natomiast jedna rzecz łączyła te projekty. Bardzo często w przypadku Greenfieldów często o wiele łatwiej jest wciągnąć biznes w pewną decyzyjność, w pewne etapy warsztatów.
+ Nie wiem czy to zauważyłeś, ale ja zauważyłem, że w przypadku projektów League AC czasami ten biznes nie chce po raz kolejny mówić tych samych rzeczy, które już kiedyś tam w przeszłości powiedział.
+ No tak, bo wiesz, oni z tym projektem już są dłuższy czas.
+ Są zmęczeni prawdopodobnie.
+ Nie, oni już dokładnie, oni chcą już mieć spokój i odcinać kupony czasami.
+ Natomiast to jest problematyczne dla nas, dla deweloperów, bo trudniej jest zdobyć całą tą wiedzę dookoła i mieć ją tak naprawdę...
+ Szczególności w ogóle projekt League AC bardzo często są bardzo rozległe i to znaczy, że to nie jest tylko taki jeden wycinek, tylko to jest coś ogromnego.
+ I teraz najfajniej pracuje się w projektach, gdzie wiesz wszystko o tym projekcie, a tu nagle trafiasz do projektu, który ma dziesięcioletnią historię i to jest fizycznie niemożliwe, żeby wszystko zrozumieć.
+ Tak, dokładnie, wiesz, po pół roku jeszcze potrafisz dostać strzał, że o kurcze, w tej części aplikacji jeszcze nie byłem.
+ No, dokładnie.
+ I o, kto to robił? O, ja.
+ I tak, Andrzej, najlepszym wspomnieniem to jest jak tworzyłeś jakąś apkę Greenfield i pół roku później idziesz do kuchni i słyszysz, jak ktoś tam mówi, że no...
+ Straszny syf.
+ W tym projekcie i tam jest taki straszny syf albo ligaci, nie?
+ Więc tak wszystkich was to czeka.
+ Tak, tak. Nieważne jak dobrze apkę zrobicie, to zawsze będzie syf dla kogoś innego.
+ Zawsze się ktoś znajdzie, kto was hejtuje.
+ Mimo tego, że na dzień tworzenia tej aplikacji dołożyliście wszelkich starań, żeby ona była jak najlepsza i jak najfajniejsza.
+ Tak, niestety to są takie subiektywne odczucia i obiektywnie ciężko to tak naprawdę tutaj zrobić.
+ No dobra, ale to tak naprawdę wychodzi na to, że i Greenfield i ligaci mają swoje zarówno dobre jak i złe strony.
+ I ciekaw jestem, czy jest coś, czy ty w ogóle sam się skłaniasz ku którejś tej opcji.
+ Kurczę, wiesz co, to jest naprawdę ciężki wybór. Jakbym miał do wyboru na przykład projekt Greenfield i projekt ligaci, to chyba bym teraz patrzył po prostu co to jest za projekt,
+ czy on jest dla mnie ciekawy, a kwestię tego, czy to już jest projekt istniejący czy coś nowego, bym dał na drugi plan.
+ Powiem ci, ja ostatnio patrzę na projekty właśnie od strony takich wyzwań, czy moim zdaniem to by było ciekawe wyzwanie, czy to już jest coś, co kiedyś robiłem czy nie.
+ I niestety, ale wiele projektów Greenfieldowych to jest powtórzenie przynajmniej na tym wczesnym etapie dla mnie czegoś, co już wielokrotnie robiłem.
+ Dokładnie, to już się zgodzę jak najbardziej. No a jednak w tym ligacji tam jest zawsze dużo wyzwań.
+ Tam są ciekawe wyzwania i na przykład osoby z moim doświadczeniem myślę, że o wiele ciekawiej spojrzą na projekt, którym dostaną informacje, że OK, mamy taki kod i teraz trzeba go przerobić,
+ trzeba przemyśleć jak to zrobimy i tak dalej i tak dalej. Przygotować całą roadmap, rozwiązanie architektoniczne niż, no tu masz czystą kartkę, musisz przygotować CI/CD,
+ postawić infrę. Standardowo znowu będzie to i to. Tutaj możesz użyć. To powinno już być wiesz, taki szablon Greenfield. Dobra, co chcecie? OK. Ile użytkowników tak? OK, dobra. No i klik i masz.
+ Jasne, Greenfieldy teraz potrafią być fajne i innowacyjne też, żeby tego nie negować, że jakieś tematy związane ze ja, jakieś tematy związane z analityką, to jest coś co na przykład ostatnio mnie mocno jadł.
+ Ale tak czy siak ostatecznie wiem, że będę budować jakiś front-end w reakcie, do tego jakiś endpoint, endpoint jakiejś API czy to GraphQL czy rest i summa summarum dopóki ta appka nie wejdzie w jakiś poziom,
+ to ta skala będzie na tyle niska, że nawet nie trzeba myśleć mocno o takiej optymalizacji, a przedwczesna optymalizacja jest bezsensowną optymalizacją.
+ Ale wiesz, bo to się też bierze tak naprawdę z lat doświadczeń. Teraz młody programista, deweloper będzie się cieszył, że jak kliknie przycisk to coś zadzieje.
+ Ty już tych przycisków zrobiłeś miliony i jak masz zrobić milion pierwszy to już wolałbyś coś innego.
+ Tak, tak, ja się dlatego mówię, że dla osób z dużym starzem te projekty Greenfield wcale nie muszą być takie fajne jak dla osób, które zaczynają. Natomiast dla osób, które zaczynają prawdopodobnie te projekty Greenfieldowe są lepsze,
+ bo dla nich najbardziej istotne jest doświadczenie. Jeżeli byśmy powiedzieli, że development ma 10 faz i powiedzmy ten go live jest tam nie wiem 6 punktem albo 7, to dla tych osób, które zaczynają to najważniejsze punkty to są te tam 1 do 5, 1 do 6.
+ A dla tych, które mają już doświadczenie to o wiele ciekawsze są te projekty, te punkty powiedzmy od 6 do 10, gdzie tam jest właśnie jak to utrzymać, jak to skalować, jak to rozwijać.
+ To tam wchodzą wtedy bardzo często tematy związane z feature flagami, tam wchodzą tematy z przenoszeniem na mikroserwisy, z refakteryzacją całej architektury i tak dalej. Tego mało kiedy stawia się Greenfield, który od razu ma 10 mikroserwisów. Prawie jest niepraktykowane, natomiast jak najbardziej przerabia się monolit istniejący w mikroserwisy.
+ No dobra, spoko, czyli co, mamy jakiś werdykt?
+ Werdykt jest taki, że trochę...
+ Trochę tego, trochę tego.
+ Trochę się łączymy, jednak widzę taki aspekt, że w zależności od tego jaki macie doświadczenie to trochę inne projekty będą dla was.
+ I projekty ligacy to nie jest kara, to nie jest katorga, to są projekty, które mają bardzo fajne wyzwania. Wyzwania, które zauważamy dopiero po zdobyciu jakiegoś poziomu doświadczenia, nie wcześniej, bo wcześniej tak naprawdę wszystko co robimy jest dla nas świeże, jest nowe, jest ekstra.
+ A potem dopiero dochodzimy do elementu, kiedy okazuje się, że okej, te istniejące rzeczy też są ekstra, bo mają inne problemy. Problemy, które wiążą się z większą odpowiedzialnością i też z koniecznością posiadania szerszej wiedzy w wielu aspektach.
+ Dobra, czyli mamy to, czyli developerzy, jak dostaniecie ligacy od swoich przełożonych kolegów, kogokolwiek, to najpierw to przeanalizujcie, zobaczcie, jakie to stawia przed wami wyzwania, a nie od razu hejtujemy.
+ No i przy Greenfield'cie jest to dokładnie ta sama zasada, czyli znajdźmy sobie tam wyzwania dla siebie, żebyśmy się mogli rozwijać i podążajmy po prostu tym projektem, który jest dla nas.
+ Dokładnie, więc co, na zakończenie, dzięki wielkie za to, że w ogóle dzisiaj wysłuchaliście, a dodatkowo co, standardowo, lajki, komentarze, gwiazdki, donajty.
+ Szalejcie, wszystko na koszt Adama dzisiaj.
+ Natomiast na mój koszt zapraszam was standardowo na nasze community discordowe, na którym można bardzo łatwo i mniej Andrzeja chwycić i zadać pytanie, porozmawiać o odcinkach tsh.io/programowanko.
+ Zapraszamy wszystkich niezależnie od doświadczenia programistycznego, tak naprawdę wszystkich, którzy są powiązani jakkolwiek z branżą IT.
+ Tak jest. I jeszcze, jakbyście mieli do nas jakiś feedback, chcielibyście nam podrzucić ciekawe tematy do kolejnych odcinków, to śmiało możecie też pisać do nas maila na podcast@tsh.io albo szukać nas na mediach społecznościowych na LinkedInie.
+ Nie wiem, czy gdzieś tam jeszcze jesteśmy, Adam, ale chyba nie.
+ Chyba nie, chyba tylko LinkedIn. Dobra, to co, dzięki wielkie i do usłyszenia.
+ Cześć.
+ Hej.
+ Cześć.

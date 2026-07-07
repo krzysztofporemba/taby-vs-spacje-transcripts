@@ -1,0 +1,1001 @@
+ Jestem frontendowcem, ale to jest rzecz back-endowa.
+ Nie chcę tego albo w drugą stronę, albo w drugą stronę.
+ Andrzej, ty już się nie broń.
+ Śmieję się, bo miałem parę dni temu medycynę pracy.
+ Rejestrowałem się na to dokładnie Chatbot.
+ Pierwsza rzecz, którą powiedziałem temu Chatbotowi, temu Voicebotowi.
+ Dokładnie.
+ Trzecia, czwarta nad ranem, a tu nagle wchodzi alkomat.
+ Szanowie, dmuchamy.
+ Ty, ty, ty robisz tego hotfixa.
+ Witam wszystkich w kolejnym odcinku Taby vs Spacje.
+ Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy budować aplikację Cloud Native.
+ No a po godzinach prowadzimy ten podcast i dzielimy się całą zdobytą wiedzą właśnie z wami.
+ Dzisiaj będzie dość ciekawy temat, bo odejdziemy od tego czym zajmujemy się na
+ tydzień, czyli pomaganiem innym firmom, budowaniem produktów.
+ A będziemy odpowiadać, tak naprawdę rozmawiać o tym, jak zbudować taki projekt
+ od zera, ale właśnie od tej drugiej strony.
+ Czyli chcesz mi powiedzieć, że dowiemy się
+ dzisiaj jak zrobić startup, tak żeby się udało.
+ Dokładnie, Andrzej, ostatnio rozmawialiśmy o tym, że mamy kilka pomysłów, nie?
+ Pamiętasz, że tutaj, wiesz, aplikacje do analizowania CV-ek i tak dalej, nie?
+ No to teraz w końcu się dowiemy, ktoś nam
+ powie od czego mamy zacząć i jakie będą kolejne kroki.
+ Super, ja się już nie mogę doczekać.
+ Widzisz, ten odcinek nie jest dla naszych słuchaczy, on jest dla nas.
+ Nareszcie, nareszcie.
+ W końcu coś, co będziemy w stanie posłuchać.
+ I z tego powodu zaprosiliśmy Mateusza, Tymka, CTO i co-foundera w firmie Kling.
+ Mateusz, mam nadzieję, że odpowiesz na wszystkie nasze pytania i powiesz nam jak
+ zbudować tą firmę, którą tutaj mamy z tyłu głowy.
+ Mam nadzieję, że was nie wystraszę, że nie jest to aż taki łatwy proces, jak
+ niektórzy sobie wyobrażają, ale jest to bardzo, bardzo ciekawa
+ droga, gdzie można się nauczyć naprawdę wiele i jest to ogromnie, ogromnie
+ satysfakcjonujące, także cześć i miło, że wpadliście tutaj do tego naszego Poznania,
+ mimo ciągle trwających remontów.
+ Remontów nie widzieliśmy, to wszystko przed nami.
+ Boże Polska, Poznań to jest taki start up ciągły w budowie?
+ To na pewno nasz stary rynek.
+ To jest dobre pytanie, czy Poznań jest start upem, scale upem, czy na jakim etapie
+ rozwoju teraz jest? Może powinniśmy tutaj zaprosić kogoś z Urzędu Miejskiego.
+ To jest pomysł na następny sezon.
+ Zaczniemy zapraszać prezydentów miast.
+ Ale ja naprawdę mam nadzieję, że z Andrzejem tutaj wyciągniemy,
+ weźmiemy tak naprawdę pod uwagę wszystko, co powiesz.
+ Jesteśmy ambitni. Podkaz nawet nam wychodzi.
+ Tak mówią.
+ Tak mówią. No dokładnie tak jest, tak mówią.
+ Więc mam nadzieję, że firma też nam wyjdzie.
+ Firma przy podkazie to będzie pikuś.
+ Ale macie już dobrą podstawę.
+ Tak mówiliśmy wcześniej przed włączaniem nagrywania.
+ Podstawą jest taka wytrwałość, odporność na przeszkody i nie poddawanie się.
+ Odporność na przeszkody.
+ Zatrudnimy kogoś do tego.
+ Nie, nie, nie. Chciałem powiedzieć, że tyle razy, ile
+ musieliśmy pewne rzeczy prostować, bo np.
+ zapomnieliśmy odpalić nagrywającą się kamerę.
+ Nikt o tym nie musi wiedzieć.
+ Mateusz, ale
+ będziemy dzisiaj na pewno dużo rozmawiać o Klingu.
+ Natomiast wydaje mi się, że fajnie, żeby na
+ początku trochę Twoją historię jako osoby, czym tak naprawdę
+ jak wyglądała Twoja ścieżka, taka osobista dojścia właśnie do Klinga.
+ Fajnie by było to opowiedzieć naszym słuchaczom, bo jestem pewien, że raczej
+ podobnie jak my, nikt nie jest w stanie o tym powiedzieć, a wszyscy jesteśmy ciekawi.
+ Super, więc mój background to jest oczywiście technologia.
+ Gdzieś tam już w podstawówce
+ robiłem na szóstki jakieś gry, jakieś węże.
+ Oprócz tego interesowało mnie zawsze, jak
+ nasz świat z takiego punktu widzenia fizycznego działał.
+ Miałem wszystko, moje zabawki, mniejszy lub większe rozwijać na czynniki pierwsze.
+ Gdzieś tam potem szedłem tą drogą dalej, poszedłem na studia, na UAM.
+ Fizyka z informatyką stosowaną, także
+ ciekawe, ambitne.
+ Mam bardzo wielki szacunek do tej pory do naukowców, do fizyków, natomiast
+ okazało się, że to, co jest takie fajne w tych programach popularno naukowych,
+ nie jest już takie fajne, jak trzeba do tego zaprząt z dużą ilości matematyki.
+ Ale Discovery fajnie wygląda, zawsze jak się ogląda.
+ Tamte pogromcy mitów, super, nie?
+ Tak.
+ Natomiast co się okazało, to był taki mój, jeden z pierwszych momentów w życiu, kiedy
+ miałem taką zapalającą się lampkę, no okazało się, że mogę robić kolegą,
+ koleżankom ze studiów jakieś programy, jakieś strony internetowe na zaliczenie i
+ zarabiać na tym kasę.
+ I tutaj do tego zainteresowania
+ doszedł jakiś taki aspekt przedsiębiorczości, więc
+ będąc jeszcze na studiach, poszedłem w to dalej.
+ Założyłem swoją działalność gospodarczą, myślałem o tym, żeby zrobić taką,
+ wtedy to się nazywało Agencja Interaktywna, no przygoda się skończyła po dwóch
+ latach, kiedy trzeba było zacząć płacić większy ZUS.
+ Ale nauczyłem się sporo rzeczy, jak nie prowadzić takiego biznesu przede wszystkim,
+ ale zostało mi takie zainteresowanie, które dalej mam do tej pory.
+ Później poszedłem do normalnej pracy na etat, do software house'u.
+ To znudziło mi się po pierwszym sklepie, który zrobiłem.
+ Żeby tutaj potwierdzić, to nie był D-software house.
+ To był jakiś software house, jest tylko jeden D-software house.
+ Zresztą wtedy to się nazywało Agencja Interaktywna.
+ Mogę się trzymać tego określenia w tej historii.
+ No więc to gdzieś tam się szybko znudziło, więc prowadziłem bloga, żeby dać
+ jakieś ujście tym moim zainteresowaniom.
+ W blogu pisałem o PHP, o Zenfremorku, który wtedy był taką topową technologią do
+ budowania startupów i pewnego dnia dostałem maila od Gila do Martini, czyli
+ fundera i obecnego CEO naszej firmy, który powiedział, że
+ chciałby założyć startup i czy nie jestem zainteresowany.
+ Więc w wieku dwudziestu czterech lat udało mi się zostać co-funderem tej firmy i
+ rozwinąć, współrozwijać tę firmę od sześciu osób do 120.
+ American Dream.
+ Tej historii mnie jedna rzecz urzekła.
+ Chcesz powiedzieć, że budzisz się któregoś dnia po imprezie, powiedzmy, otwierasz
+ skrzynkę mailową i tam jest "hej Mateusz, chciałbym z tobą założyć startup".
+ Nie było to aż takie jednoznaczne, bo myślałem też
+ wykazać się najpierw, dostałem zadanie, dostałem jakiś termin na zrealizowanie tego
+ zadania i musiałem udowodnić, że rzeczywiście mam te kompetencje.
+ Miałem 24 lata, nie umiałem nic.
+ Dla mnie to dalej jest taka abstrakcyjna
+ historia Rodems, że jestem księciem... Dokładnie, dokładnie, o tym sobie pomyślałem.
+ Że moja rodzina tam... Na milion dolarów na koncie tylko. Tak i chcę wesprzeć akurat ciebie.
+ No na pewno co przykuło moją uwagę to notka, że nawet jeżeli nie zaczniemy
+ współpracy, to oni mi zapłacą za ten czas włożony w to pierwsze zadanie, także
+ nie był to taki typowy case księcia z Nigerii, ale tak na poważnie
+ bardzo szybko skontaktowaliśmy się przez Skype'a, złapaliśmy kontakt, poczuliśmy taki
+ vibe, więc gdzieś to bardzo naturalnie
+ wyszło i jak się okazało z sukcesem.
+ To jest materiał na serial na Netflixie.
+ Dobrze się zaczyna.
+ Jeszcze pierwsze 5-10 minut, a już jest ciekawie.
+ Ale dobra, no i dogadałeś się i co, tworzyliście razem filmy?
+ Tak, od samego początku pracowaliśmy zdalnie w sensie, że
+ to nasze główne biuro było w Amsterdamie, a ja tutaj zostałem powierzona rola takiego
+ szefa technologii i szefa tego biura, więc zacząłem zatrudniać sobie stopniowo ludzi,
+ nie mając jeszcze żadnego pojęcia o zarządzaniu, ale na szczęście pozostali
+ funderzy mają mieć wtedy 10, kilkunastoletnie doświadczenie w firmach typu
+ Apple czy Philips na jakichś stanowiskach zarządczych, więc bardzo fajnie się
+ podzieliliśmy, że oni mi dawali tę wiedzę
+ menedżerską, natomiast to moje zdanie, przynajmniej te pierwsze lata polegało
+ tylko na tym, żeby dowieźć ten produkt od strony technicznej, tylko i aż.
+ Tylko, co to takiego, nie?
+ Kto by się tym przejmował?
+ Ale jest jedno bardzo ważne pytanie, które na pewno tutaj padnie.
+ Gdzie w tym wszystkim jest garaż?
+ Bo prawdziwy startup powstaje tylko w garażu.
+ Coś w tym jest.
+ Nasza pierwsza biura w Poznaniu to było
+ to był taki parter domku jednorodzinnego, które wynajmowała sobie jakaś
+ zaprzyjaźniona firma, ta zaprzyjaźniona firma podnajęła nam taki malutki pokoik, gdzie
+ udało nam się wstawić cztery biurka, no i ten malutki pokoik znajdował się
+ bezpośrednio nad garażem.
+ Czyli faktycznie każdy porządny startup zaczyna się odgarać.
+ Widzisz? Coś w tym jest.
+ Pierwszy, pierwszy odcinek.
+ Mam garaż, ale miałem coś.
+ Spoko, ten punkt odhaczamy, też myślę, że odhaczyliśmy ten punkt związany
+ z dużym Zusem, więc to też dobrze nam idzie.
+ Ale ja też widzę, że już kolejny odcinek tutaj wchodzi na Netflixie.
+ Pierwszy to jest odcinek właśnie wprowadzający do historii.
+ A teraz będzie cały odcinek o tym, jak szukamy biura
+ i ostatecznie nad garażem pokoik tutaj.
+ To będzie dobra seria.
+ No ale właśnie, wiesz, taki...
+ Myślę, że wiele osób interesuje ten wczesny okres startupu, bo
+ teraz jesteście już taką, powiedziałbym, dobrze prosperującą firmą.
+ A dla wielu ten okres taki bardzo początkowy, to jest właśnie ten okres, kiedy dużo się
+ dzieje, dzieje się szybko i nawet z naszej perspektywy, wiesz, firmie, która pomaga
+ startupom, to my widzimy, że jest takie duże rozgraniczenie między ok, firma, która
+ już jest tak uporządkowana kontra startup, nie?
+ Jak to wyglądało u Was?
+ Gdzieś ten punkt,
+ punkt środowy następuje mniej więcej w momencie, kiedy mamy 40-50 osób w firmie.
+ Wcześniej jesteśmy w stanie z każdym porozmawiać, więc te procesy, organizacja
+ w zasadzie są niepotrzebne.
+ Skupiamy się głównie na
+ rozwoju tego produktu, na spotkaniu z klientami, także ja będąc
+ teoretycznie odpowiedzialny tylko za programowanie, no to
+ latałem do naszych klientów, więc gdzieś tam bardzo szybko zwiedziłem
+ Paryż, Amsterdam, kilka miast w Stanach Zjednoczonych dzięki temu, więc
+ to było super, ale bliskość do klienta
+ pozwoliła nam na zrobienie, zaprojektowanie tego produktu tak, żeby
+ rzeczywiście spełniał jakieś potrzeby, dostarczał jakąś wartość.
+ Myślę, że na początku dopóki można, dopóki Skala na to pozwala, to
+ trzeba jak najbardziej z tego korzystać.
+ Później im mamy więcej osób, tym bardziej się specjalizujemy.
+ Dochodzi dział HR, dochodzi dział finansowy, marketingu
+ no i chyba najważniejszy w tym wszystkim dział produktu.
+ Jednak produkt to jest coś, co sprzedajemy i to wszystko musi się kręcić dookoła tego.
+ Natomiast na początku to jest naprawdę totalna, wolna Ameryka.
+ Zdobyliśmy
+ powiedzmy takie przebicie tej branży robiąc eventy pay per view, jakieś walki
+ bokserskie wszelkiego rodzaju wideo na żywo.
+ No i tutaj
+ mamy bardzo fajne wspomnienia z tego, mamy tą walkę bokserską, jest trzecia
+ nad ranem, walka oczywiście w strefie czasowej USA.
+ No to mamy wszystko gotowe, super.
+ Siadamy sobie, odpalamy sobie piwo bądź też nie za cięższe alkoholę, oglądamy
+ tę walkę bokserską, odbliża się do końca, potem ktoś tam podnosi rękę i mówi "słuchajcie,
+ no jak się skończy ten event, to system nam się wywali, bo coś tam coś tam".
+ Patrzymy po sobie, dobra, kto jest najbardziej trzeźwy w pokoju.
+ Od trzeciej, czwartej w nocy robimy hotfix na produkcję.
+ Teraz już nie możemy sobie pozwalać taką
+ wolną Amerykankę, ale wspomnienia są po prostu niesamowite.
+ I to jest prędziwy start.
+ Andrzej, ale wyobraź sobie, wiesz, jest trzecia, czwarta nad ranem, a tu nagle wchodzi
+ alkomat, panowie, dmuchamy, ty robisz tego hotfixa.
+ Ty robisz, ty klikasz cały deploy, my mówimy co można zrobić,
+ ale ty masz weryfikować, czy mówimy poprawić.
+ Ciekawe, a powiedz mi, bo od razu był taki
+ pomysł na te pay-per-view i tak dalej, czy tam były jakieś pivoty na początku?
+ Były, były i to jest też taka mega ważna rzecz.
+ Jak zakładamy startup, to
+ nie możemy wyjść z takiego
+ miejsca, że, dobra, chcemy zrobić jakiś biznes i zarabiać kasy, to nie ma prawa
+ się udać, dobra, możemy tam lecieć na jakimś hype'ie, AI, Bitcoin i tak dalej,
+ ale jeżeli chcemy zrobić startup, który rzeczywiście
+ ma mieć produkt, który zarabia, który rozwiązuje jakiś problem, no to musimy mieć jakiś
+ punkt wejścia do danej dziedziny, do branży, której chcemy pomóc.
+ Nasz CEO wcześniej w Apple'u pracował nad tym oryginalnym iTunes'em, który
+ zrewolucjonizował sposób płatności przez Internet, to znaczy wtedy,
+ żeby cokolwiek kupić, trzeba było wypełniać jakieś duże formularze, podawać dane
+ adresowe, które są nikomu niepotrzebne później.
+ Natomiast Apple zrobił to bardzo prosto, tam też mieli opcję zapamiętaj, jako jedni z
+ pierwszych zapamiętaj dane karty kredytowej, więc te piosenki na iTunes'ie można było
+ kupować jednym kliknięciem, więc
+ to nasz pierwszy pomysł, to było zrobienie właśnie takiego systemu dla
+ wszelkiego rodzaju dóbr elektronicznych, nie tylko dla muzyki, więc jakieś artykuły,
+ mieliśmy plugin do WordPressa,
+ filmy wideo i tak dalej.
+ Jeszcze jeden z funderów miał
+ jakieś znajomości w
+ prasie, mówiło się, że prasa wychodzi do Internetu, że odchodzi się od tradycyjnej
+ prasy, no prasa nie skończyła jeszcze wychodzić do Internetu.
+ Powoli idą, po prostu malutkimi kruszkami.
+ Więc
+ w pewnym momencie jako rzutem na taśmę udało nam się
+ zdobyć deal, naszą pierwszą walkę bokserską, no i to był może jakiś 12 czy 13 rok.
+ Okazało się, że ta walka bokserska zarobiła nam
+ więcej kasy niż wszystko, co zrobiliśmy do tej pory przez poprzednie dwa lata.
+ Więc to był taki już na wspólny, kolejny moment
+ zapalanej żarówki, że hej, może piwot, może, może wideo, może pay-per-view, bo na tym
+ można najwięcej zarobić.
+ Mam też tam kolejne fajne wspomnienia, bo oczywiście platforma zrobiona do prasy
+ nie nadawała się do takich skoków
+ liczby rekwestów i ta wydajność była zupełnie, zupełnie inna.
+ Mieliśmy już deadline, no nie dało się tego eventu przesunąć, no to
+ trzeba było zaopatrzyć się w sporą ilość redbula, posiedzieć przez weekend.
+ Ja chciałem tylko zauważyć, że te redbule zostały tu do dzisiaj.
+ Ja się nie obrócimy, tu jakieś redbule leżą, także mimo tego, że wyszliście już z tego
+ momentu, że na wypadek, gdyby ktoś miał taki moment.
+ Ale to wiesz, to jest fajny pomysł, wiesz, tutaj bierzesz taką tom, taką
+ skrzyneczkę budujesz, tutaj szybka, w razie czego stłucz szybkę i tam, wiesz, cała lodówka redbuli.
+ W razie potrzeby albo, nie wiem, deadline'u
+ trzeba tutaj uderzyć, nie, ok, wyciągnij.
+ Mając dwadzieścia kilka lat, to jest naprawdę fajne doświadczenie, bo
+ mega szybko człowiek się uczy i rzeczywiście uczymy się na rozwiązywaniu rzeczywistych
+ problemów, czyli jeżeli spieszymy się z takim deadline'em, bo event jest za
+ dwa tygodnie, no to okazuje się nagle, że jest kupa, kupa rzeczy, których
+ nie musimy robić i ta umiejętność będzie bardzo ważna później, kiedy nasz
+ seas już nabierze popularności, kiedy mamy już stabilne przychody z klientów.
+ Ci klienci zawsze czegoś chcą.
+ Taki feature, taki feature.
+ Mamy jakieś potrzeby wewnętrzne, jakieś
+ utrzymanie kodu legacy i tak dalej.
+ No i taka kluczowa umiejętność to jest mówienie nie, bo zawsze jest więcej
+ projektów niż czasu, więc musimy bardzo mocno wybierać.
+ No i tutaj w tym etapie po kilku latach
+ mega ważne staje się ten produkt, o którym mówiłem wcześniej.
+ Wydaje mi się, że też właśnie taki start-up, w szczególności właśnie to,
+ co powiedziałaś, że, wiesz, że pewne rzeczy muszą być dostarczone szybko.
+ To też uczy
+ nie tylko mówienia nie, ale też zrozumienia, co w danym momencie jest
+ najbardziej istotne, podejmowania pewnych, brania pewnych kompromisów nawet.
+ To jest coś, co wydaje mi się, że dużo osób, które wejdzie tak naprawdę już ten
+ bardziej rozbudowany projekt, który, wiesz, ma już wszystko ustrukturyzowane, może nawet
+ nie rozumieć, nie, że potem trafiać do takiego start-upu,
+ który jest naprawdę świetnym doświadczeniem, żeby nie było, nie, bo to
+ myślę, że jak byśmy tak wzięli naszą trójkę, to prawdopodobnie każdy miał okazję
+ pracować przy tego typu projekcie.
+ Powiem sobie szczerze, pracować po nocach i weekendach.
+ Tak, no taka jest prawda, że to może wymagać takiego
+ chwilowego zrywu po to, żeby coś dowieźć.
+ Coś jest mega istotne, bo jest jakiś, tak jak mówisz, nieprzesuwalny deadline, nie?
+ I to dla wielu może być takie abstrakcyjne, nieprzesuwalny deadline, no ale jest, no jest
+ event, tak jak mówisz, konkretny dzień, konkretna godzina, to musi działać wtedy.
+ To sprzedajemy wideo, a nie gazetę, no i coś trzeba z tym zrobić.
+ I po prostu to się musi wydarzyć, nie, i wtedy właśnie to jest uczenie się też ok,
+ że, tak jak powiedziałeś, te rzeczy mogą nie być istotne, nie, że, nie wiem, pewny poziom,
+ no ja to powiem wprost, nie, pewny poziom jakości kodu musi być zachowany, ale to nie
+ znaczy, że to musi być tak w kosmos odwalone, wszystko odpicowane.
+ To musi się trzymać, musi działać, musi
+ tak naprawdę dostarczyć konkretną wartość, konkretną funkcjonalność, która jest istotna
+ w tym momencie, nie?
+ Wiesz, jest taki mit, że na początku liczy się tylko dodawanie feature'ów i
+ adaptowanie się do rynku, ale to jest mit.
+ To nam pozwoli przejść, zbudować jakieś
+ próby w koncept, super, ale od razu w momencie, kiedy wjedziemy z czymś na
+ produkcję, kiedy zostanie to być używane przez prawdziwych użytkowników, no to
+ ci klienci powiedzą z prawdą i wtedy wyjdą
+ wszystkie braki, więc o tym długu technologicznym, o jakości kodu musimy
+ jednak myśleć o samym początku i oczywiście to nie musi być jakieś,
+ to nie powinien być priorytet, ale
+ tak jak zaczynaliśmy, to gdzieś dbaliśmy o to, żeby pokrycie testami było na poziomie
+ przynajmniej tych 50 procent na początku, teraz to jest 90,
+ więc to się oczywiście zmienia, ale jeżeli o to nie zadbamy, no to
+ w zasadzie mamy dwa scenariusze, albo znajdujemy jako firma tą tak zwaną dojną
+ krowę dosyć szybko i klient, który nam płaci za development i wtedy
+ możemy dalej sobie brnąć w legacy code, rozwijać nasze struktury, zatrudniać ludzi.
+ OK, wtedy nam wszystko puchnie.
+ No bo scenariusz drugi w pewnym momencie brakuje nam kasy, inwestorzy nie chcą już
+ się dokładać, a utrzymanie naszego systemu kosztuje tak dużo, że
+ bankrutujemy. No i żaden z tych scenariuszy nie jest dobry, bo na tym pierwszym
+ scenariuszu mamy pełną legacy, nikt utalentowany nie chce dla nas
+ pracować, bo nie chce się w tym grzebać, a ta dojna krowa, ten duży klient
+ zawsze może odejść, więc ja osobiście jestem za
+ takim bardziej zrównoważonym rozwojem.
+ Oczywiście są inne poetyty na początku, inne poetyty są później, ale dalej
+ ten czas dostarczania produktu, mimo tej
+ zwiększającej się jakości, jest jednym z
+ jakichś parametrów wskaźników, które obserwuję i o które dbam.
+ Wiesz właśnie, podoba mi się to co mówisz, bo to jest znowu spójne z pewnym takim
+ pewnym podejściem, że ten dług technologiczny to dalej jest coś z czym
+ urządzamy, to jest coś co monitorujemy, jak widzimy, że nie wiem przekracza pewne
+ punkty, no to wiemy, że musimy na pewno z nim coś zrobić, jednocześnie balansujemy to
+ z konkretnymi feature'ami, które są istotne. Mamy, w szczególności jeżeli
+ mamy daty, które są dla nas kluczowe, które wiemy, że po prostu
+ mistrzostw świata nie przesuniemy.
+ Raczej to nie jest wykonalne.
+ Nie wiem Andrzej, ja nie mam na numerze telefonu na szybkim wybieraniu kogoś, kto
+ przesunął, ale to są tacy, co przesunęli, żeby były w zimę, nie?
+ No dobra, da się to zrobić, ale wymaga to jeszcze więcej pracy, żeby to przesunąć.
+ No trzeba byłby być dobrym politykiem, myślę, żeby coś takiego zrobić.
+ Tak, bardzo.
+ Natomiast mimo wszystko większość takiej rzeczy nie będzie przesuwalna, nie, ale
+ dokładnie jest też tak jak mówisz, że co jeżeli
+ pozwolimy sobie na to, żeby ten system zapuścić, nie, i potem musimy dodać jakiś
+ drobny feature, deadline jest nieprzesuwalny i okaże się, że stworzenie tego jest tak
+ nierealistyczne, że nawet jakbyśmy tam rzucili 100 super świetnych developerów, to
+ się okaże, że to jest po prostu niewykonalne, nie?
+ Więc ten balans tak naprawdę...
+ Ja słyszałem historię startupów, które zbudowały POC, potem go zaorały i
+ przebudowywały się od zera, nie?
+ Dla wielu myślę, że to też tak...
+ Wiele osób myśli, że tak to wygląda, tak szczerze, nie?
+ No nie.
+ I właśnie to chciałem usłyszeć od osoby, która naprawdę w tym siedzi, nie, żeby
+ odejść od tego mitu, że to rzeczywiście niby tak będzie wyglądać, bo prawdopodobnie
+ nie będzie tak wyglądać.
+ Myślę, że mitem jest to, że dług technologiczny można zwalczyć.
+ Cokolwiek jest i działa na produkcji, ma już dług technologiczny.
+ Jeśli nie ma, to znaczy, że ja jako programista się nie rozwijam.
+ Jeżeli patrzę na swój kod sprzed połowy roku i
+ no patrzę jaki to jest super kod, to znaczy, że niczego się nie nauczyłem przez te
+ przez te pół roku. To jest mega, to jest mega to, co powiedziałaś.
+ Myślę, że właśnie to jest ta informacja, która
+ po raz kolejny naszym słuchaczom tutaj bardzo dużo wniesie, bo to jest ta rzecz.
+ Mieliśmy cały odcinek o długu technologicznym, w którym właśnie
+ powiedzieliśmy, że dług technologiczny zawsze będzie.
+ Nieważne jak w super kod zrobicie, zawsze będzie dług technologiczny, nie?
+ I teraz potwierdza nam to kolejna osoba, co
+ uważam, że jest super fajną radą od Mateusza, więc jeżeli macie dawać gdzieś
+ gwiazdki i łapki, dzwoneczki i tak dalej, to to jest ten moment.
+ Tutaj wszyscy klikamy dla Mateusza, o tutaj lepsza reklama.
+ Natomiast no myślę, że to jest coś, co
+ dla w przypadku właśnie osób, które budują startup, no to
+ to jest coś, co jednak się nauczy się trochę empirycznie, tak to nazwijmy, nie?
+ Tak, jest to kwestia
+ balansu i
+ o ile akceptujemy ten dług technologiczny, to nie oznacza, że go ignorujemy.
+ Musimy dosyć szybko, to myślę, że są dwa, trzy, maksymalnie cztery lata
+ cyklu życia aplikacji, jak musimy zacząć prowadzić sobie jakieś KPI i zastanawiać się,
+ co z tego nam najbardziej przeszkadza, ale jest jeden trik.
+ Czachy.
+ Jest jeden trik.
+ Usuwanie feature'ów i usuwanie jakichś starych funkcjonalności, bo cytując tutaj
+ Ilona Maska "The best part is no part".
+ Okazuje się, że
+ ten nasz produkt nie jest
+ sztywnym tworem, on się cały czas zmienia, zmieniają się nasi klienci, ich profile,
+ biznesy tych naszych klientów, przemowy klienci, no i nagle się okazuje, że mamy
+ jakiś zbiór API, jakieś funkcjonalności, które albo nie są używane, albo
+ są rzadko używane i to jest też świetny punkt, który możemy zaatakować i
+ zacząć to wszystko usuwać.
+ Oczywiście jak coś nie jest używane, to jest łatwo, bo to można zrobić
+ od ręki, to jest najlepszy sposób na eliminowanie legacy kodu i tak już osobiście
+ mamy już koło 40-osobowy zespół deweloperów, to ja już nie mam za bardzo czasu na
+ programowanie, ale moje takie guilty pleasure to jest usuwanie jakiegoś mojego starego kodu.
+ Usuwaj sobie tutaj, wiesz, poniedziałeczek wchodzi, Mateusz Kapka i tu...
+ Od miesiąca nikt tego nie dotkał, mogę to wywalić.
+ Co by tu dzisiaj usunąć i tak...
+ Płatności kartów.
+ Nikt tego nie używa.
+ Nie wiem czemu, ale sprawia mi to ogromną zresfakcję.
+ Dobra, a Mateusz, bo ja już pytałem wcześniej, czy mieliście jakiś pivot?
+ Oby były te gazety, przeszliście na wideo.
+ A były jakieś takie znaczące zmiany technologiczne?
+ Nie wiem, robiliście w PHP, przeszliście na Java.
+ Myślałem, że powiesz w Kobolu.
+ To by było bardziej spektakularne, albo przeszliście na Kobolę.
+ Nie robiliśmy tutaj zwrotu o 180 stopni, tak powiedziałeś.
+ System został napisany na początku w PHP i ten PHP służył do realizacji wszystkich
+ celów biznesowych.
+ Natomiast ja uważam, że to jest dalej dobra
+ technologia, zwłaszcza od kiedy jest PHP Foundation.
+ Język się fajnie rozwija, jest świetny do tworzenia skomplikowanej logiki
+ biznesowej, natomiast skomplikowana logika biznesowa to nie wszystko.
+ I
+ na przykład
+ przez pewnie zbyt długi czas
+ używaliśmy tego PHPa do realizowania różnych zadań, na przykład częściowo
+ jakiegoś raportowania, natomiast rozwiązaniem na to jest
+ dołączenie technologii, które są lepsze do realizacji
+ danego zadania, więc całą analitykę, ona jest teraz dla nas mega ważna.
+ To nie musimy tutaj wymyślać koła na nowo, nie musimy
+ budować od podstaw jakiegoś lejka danych, tylko korzystamy ze snowflake'a, z
+ lookera,
+ z
+ kilku rozwiązań humorowych, które pozwalają nam na spięcie tego wszystkiego.
+ I
+ nie jesteśmy zmuszeni, żeby walczyć z pamięcią wirtualną, wirtualnej maszyny Java
+ gdzieś tam na jakiejś infrastrukturze, bo po prostu kupujemy produkt, który nam to
+ daje. Sama analityka nie jest naszym corem biznesowym, ale
+ to co się liczy w tej analityce, wyniki, jakiejś KPI to już jest nasz core, więc
+ robienie tego postaw nas nie interesuje.
+ Drugą rzecz, którą dodaliśmy no to node i
+ pewna ilość, nie za dużo
+ mikro usług, które również nie realizują bezpośrednio tych zadań core'owych, ale
+ gdzieś tam jakieś zadania poboczne, nie wiem, wysyłanie maili, renderowanie
+ gdzieś ten platek obsługa w ramie płatności.
+ To są typowe rzeczy, których nie chcemy
+ trzymać w tym monolicie PHP'owym, tylko chcemy to oddelogować na zewnątrz.
+ Więc
+ w ramie tej ewolucji, ten
+ PHP zaczął tracić pewne zadania, które wykonywał wcześniej, ale
+ realizuje teraz to, co jest najważniejsze, czyli właśnie
+ liczenie podatku, dawanie dostępów do tego wideo i tak dalej, i tak dalej.
+ Ok, czyli to co mówiłeś, to nie, że tylko ty się rozwijasz, firma cały czas się
+ rozwija, ale to jest bardzo dobry znak, że właśnie idziecie technologicznie cały
+ czas do przodu, nie? Że jeżeli widzicie potrzebę użycia jakiejś technologii, to po
+ prostu jej używacie, bo będzie to lepsze, wydajniejsze
+ i też może czasami przyjemniejsze dla deweloperów.
+ Na początku wybiera się technologię, którą się zna.
+ Dlatego strzeliłem w tego PHP, jak powiedziałaś, że masz background PHP'owy.
+ Jak to było dla mnie to oczywiste, że robisz w PHP?
+ Nie można pozwolić, żeby ktoś w firmie był takim, jest takie określenie
+ Dungeon Keeper, który pilnuje i tam nie dopuszcza nikogo, żeby te inne osoby nie
+ mogły tam wprowadzić jakieś innowacje, trzeba być otwartym.
+ My robimy w taki sposób, że
+ co roku przeglądamy sobie nasze technologie,
+ aktualizujemy naszą strategię technologiczną i widzimy, dobra, mamy jeszcze jakieś tam stare
+ JSI w Angular JS. Trzeba się tego pozwolić, bo to już jest niewspierane i
+ teraz takim, takim trendy technologią jest React albo View, no to musimy wybrać
+ jedną z tych technologii, także...
+ React.
+ Już widzę fanboya, nie?
+ To powinna być taką koszulkę, po prostu, wiesz, I love React.
+ No, ja jestem lekendowcem z doświadczenia, wiem, że we front-endzie, no to w nowy
+ miesiąc, nowy framework, także, ojej, nie, nic, w każdym odcinku, w każdym, ok, no to
+ możemy wyciąć. Nie, nie, nie, to ma zostać, bo na końcu zrobimy statystykę i będzie,
+ że to nie tylko ja. Ale nie, ja chciałem zauważyć, że parę odcinków temu sam
+ przyznałeś też, że trochę się uspokoiło. Tak, jest trochę spokojnie, już nie ma tak, że...
+ Znaczy, nie wchodziłem dawno na tą stronkę, więc nie wiem, czy tam dalej jest zerówka.
+ Jest spokojniej.
+ Ale z takich dużych rzeczy, ostatnio, naprawdę,
+ powiedziałbym, że ta magiczna trójca, czyli Angular, View, React, trzymają się mocno.
+ Nie ucząc powiedzieć od trzeciego do pierwszego, więc wcale ok.
+ Tak, specjalnie to zrobiłem.
+ Jedyne, co to wiemy, że jeszcze do tej trójcy dochodzi Sveld, nie, więc to jest taki
+ "new kids on the block", nie, no ale poza tym to o dziwo się ustabilizowało i jestem
+ zaskoczony tym. To mnie trochę smuci, bo wiesz, mój stały żart powoli zaczyna być
+ nieaktualny. Jest tak.
+ Myślę, że gdybym teraz się podejmował
+ zaprojektowania takiej technologii pod nowy startup, to pewnie wybrałbym JavaScript
+ i Serverless. To były takie dwie technologie, które moim zdaniem
+ najlepiej pozwolą na zarządzanie długiem technologicznym i jakiś taki
+ zrównoważony rozwój technologiczny. Oczywiście wszystko zależy, co ten startup
+ miałby realizować, ale na pewno to byłoby na moim radarze.
+ To już nawet wiem w czym to robić.
+ Kolejny punkt odhaczony, dobrze idzie.
+ Dobrze idzie, to też możemy, tu też jesteśmy nieźli.
+ No, to już damy radę.
+ Andrzej, nasze doświadczenia full stackowe, nie takie rzeczy się budowało.
+ Najważniejszy, że my garaż.
+ To jest wiesz. Tak, mamy miejsce, to już jest odhaczone.
+ Ale fajną rzecz jedną powiedziała, że właśnie lubisz usuwać feature'y.
+ Żeby to usuwać, to w pewnym stopniu trzeba mieć dane, rozumieć, które feature'y
+ naprawdę nie są używane. I to padł już ten temat analityka.
+ Natomiast ciekawi mnie właśnie po prostu, jak to wygląda w takim startupie
+ mierzenie wykorzystania feature'ów, bo nie podejrzewam, że każdy startup
+ coś takiego od razu bierze pod uwagę.
+ My będziemy robić fajny startup.
+ Nie żeby Wasz nie był fajny, bo Wasz jest super.
+ Ale właśnie dlatego bierzemy doświadczenie, te wnioski od tych lepszych.
+ Dokładnie, nie jest to coś co jest super ważne na początku, ale
+ podobnie jak zarządzanie długiem technologicznym to się staje dosyć szybko
+ ważne i już chyba po raz trzeci padnie słowo produkt, ale musimy mieć mocnego
+ produktowca, który zbuduje nam jakąś strategię i powie OK, tu się wpasowujemy
+ w potrzeby naszych klientów.
+ To co zrobiliśmy kiedyś, OK, niekoniecznie to musimy już rozwijać.
+ Więc jeden komponent to jest strategia i ona dopiero może, mamy tą strategię, to ona
+ dopiero może bazować na jakiejś analityce, bo inaczej analityka to może doprowadzić
+ nas do złych wniosków, możemy bardzo prosto zapiąć sobie w jakieś narzędzie do
+ rejestrowania tego, co robią nasi użytkownicy w systemie, możemy
+ korzystać z logów API w zależności od tego, co robimy, z wiele różnych sposobów i
+ bardzo fajnych, niedrogich, prostych narzędzi, które to robią, ale
+ możemy z tego wyciągnąć fałszywe wnioski, jeżeli
+ nasz klient spędza w jakiejś części naszego dashboardu większość czasu, no to
+ niekoniecznie znaczy, że to jest najważniejsza część, być może to jest coś, co jest źle
+ projektowane i on tam spędza czas, bo tego nie rozumie, więc
+ ważniejsze byłoby rozmawianie z tymi klientami
+ i zbieranie jakiegoś regularnego feedbacku.
+ Widzisz Andrzej, jak zrobimy startup i zrobimy strąkę tam z pomocą frequent
+ ask questions, coś w tym stylu, to nie znaczy, że mamy tylko ją zostawić.
+ Niestety, jak załóżcie startup, to musicie rozmawiać z ludźmi.
+ Spoko, mamy wprawę.
+ Sorry, ale to nie można ten chatu GPT teraz podpiąć.
+ Ponoć dobrze udaje.
+ Przepraszam, jestem tylko sztuczną inteligencją.
+ Mam taką ciekawostkę, mamy...
+ Zajmujemy się też obsługą tego, tego użytkownika końcowego, jeżeli on ma jakieś
+ problemy, no najczęstszy problem, nie mogę się zalogować itd.
+ Do tego mamy...
+ Czy spróbowałeś włączyć i wyłączyć komputer?
+ Do tego mamy chatbota i ten chatbot
+ rozwiązuje 80-90 procent takich zapytań.
+ One po prostu nie idą do
+ takich rzeczywistych fizycznych agentów, czyli mamy,
+ myślmy, żeby nie skończyć, kilkaset tysięcy tiketów związanych z NFLem, który jest
+ naszym największym klientem w zeszłym sezonie i udało się to
+ obsłużyć przez ten chatbot plus kilkanaście osób.
+ Także to jest, to jest super. My się trochę śmiejemy z tych
+ chatbotów, ale w niektórych zastosowaniach one naprawdę...
+ My się totalnie nie śmiejemy, bo rozmawialiśmy już tu naprawdę z
+ wieloma firmami, które na różnym poziomie to wykorzystują.
+ Między innymi rozmawialiśmy z stock.ai,
+ które wykorzystuje właśnie akurat tutaj voice boty, nie chat boty, ale voice boty,
+ które są wykorzystywane i to jest ciekawe, może mieć nawet okazję wykorzystywać
+ przy rejestracji do lekarzy.
+ Dużo właśnie ostatnio widzę, że coraz częściej nawet Amazon zaczął
+ wchodzić w ten obszar, bo pojawiły się coraz więcej usług związanych
+ właśnie z takim generative AI i tego typu rzeczami.
+ Śmieję się, bo miałem parę dni temu medycynę pracy,
+ rejestrowałem się na to dokładnie chatbot. Pierwsza rzecz, którą powiedziałem temu
+ voice botowi, tam temu voice botowi, dokładnie.
+ To mogę na 100 procent powiedzieć, że to nie był voice bot Toki AI.
+ Tego jestem pewien.
+ Natomiast
+ niedawno na przykład słyszałem, że chyba Portugalia
+ będzie wprowadzać właśnie tego typu usługę ogólnokrajowo, że w swojej służbie
+ zdrowia publicznej po prostu już będą wdrażać chyba, że
+ telefony do pogotowia ratunkowego mają właśnie przechodzić przez taki automat.
+ I to pokazuje taki pewien kierunek, w którym
+ to nie jest tak, że to nam wyeliminuje 100 procentowo te fizyczne osoby.
+ Normalnie kogoś fizycznego, ale właśnie w taki sposób, jak ty to trochę
+ tutaj naszkicowałeś, że to będzie taki offload tych takich najbardziej powtarzalnych
+ przypadków, OK, dobra, to to nam wytnie
+ sztuczna inteligencja, a te takie najbardziej konkretne wymagające
+ to już będą przechodzić po prostu przez konkretną osobę i dzięki temu
+ małym teamem będziemy w stanie ogarnąć tak naprawdę setki tysięcy zapytań.
+ Zgadza się, zwłaszcza teraz przy braku rąk do pracy
+ to jest to jest świetne rozwiązanie i ten produkt do supportu jest dla nas
+ najbardziej marżowym produktem, więc nawet oferujemy go
+ bez reszty naszej naszej platformy, także
+ bardzo, bardzo fajnie to
+ działa. I teraz wyobraźcie sobie, żeby te
+ kilkaset tysięcy zapytań obsłużyć normalnie, to musielibyśmy mieć kilkuset tych
+ agentów, jakie to są skomplikowane procesy, żeby zatrudnić tyle osób.
+ To jest bardzo sezonowa praca, więc potem byśmy musieli ich zwolnić.
+ Właśnie sobie wyobrażam, że nagle byście mieli
+ piętro tak naprawdę tylko pod call center i ono by tak rotowało co chwilę.
+ Musi się znaleźć kolejne inwenty, które będą, macie NFL, NBA, NHL i tak dalej.
+ Niestety większość sportów jest sezonowa i większość sezonów zaczyna się koło września.
+ I tutaj jeszcze jest inny problem moim zdaniem, bo
+ jedno to jest akurat support, taki customer care tutaj dla mnie, to jest zawsze duże
+ wyzwanie, bo NFL, OK, język angielski tylko i wyłącznie, ale
+ nie wiem, załóżmy, że w którymś momencie podpisujecie umowę z
+ jakąś firmą japońską, streamowanie mistrzostw bejsbola, tam bejsbol jest
+ bardzo niepopularnym sportem bejsbola w tym momencie japońskiego.
+ I nagle okazuje się, że potrzebujecie również tyle samoludzi, ale z językiem japońskim.
+ Tak.
+ Nie wyobrażam sobie tego zwłaszcza, że Japonia jest jednak zamkniętą kulturą dosyć.
+ Mieliśmy tam okazję, jeden z naszych
+ builderów poleciał tam robić pitch naszego produktu i opowiadał jak chodził z taką
+ skrzyneczką, słuchaweczką i gdzieś tam był jakiś dedykowany tłumacz, który
+ tłumaczył mu to wszystko z japońskiego na angielski, on opowiadał, ten tłumacz
+ tłumaczył odwrotnie, więc ta bariera komunikacyjna była ogromna.
+ Ostatecznie nam się nie udało zdobyć tego klienta.
+ Trochę się nie dziwię.
+ Już teraz byśmy
+ teraz na przykład celujemy w rynek blisko wschodniej Ameryka Północna.
+ I już jesteśmy bardziej rozwinięci, możemy sobie na to pozwolić, no to zatrudniliśmy tam
+ w Abu Dhabi dedykowaną osobę, która zna język, zna kulturę i może tam pojechać z
+ kimś się spotkać, więc prędzej czy później pewnie wrócimy do tej Japonii, ale już
+ trochę trochę z innym podejściem.
+ Andrzej, kolejny krok na jakimś etapie, jak wchodzisz już właśnie w taki rozrost
+ wspólnoświatowy, jak zbudujemy już ten nasz produkt, który...
+ To jedziesz do Korei.
+ Tak, ja ogarnę Koreę, ogarnę Japonię, spokojnie.
+ Do tego czasu już język będę miał opanowany perfekt.
+ Ale bardziej mnie interesuje ten aspekt, że jest taki pewien moment, kiedy może się
+ okazać, że naprawdę trzeba mieć, nie wiem, takie trochę pomoc kogoś na miejscu, kto
+ rozumie kulturę, biznesową kulturę, nawet taką sprzedażę, nie, bo to jednak się
+ wydaje, że różne rynki inaczej tak naprawdę działają.
+ Tutaj dla nas kultura europejska może się nawet wydawać, że wszędzie jest tak samo, a
+ prawdopodobnie nie jest.
+ Zdecydowanie nie.
+ Też macie klientów z zagranicy, wiecie bardzo dobrze.
+ Dokładnie, mamy z całego świata, dokładnie wiemy, jak to działa.
+ Macie jakieś przedstawicielstwo w Stanach czy gdzieś dalej, macie kogoś na miejscu?
+ Mamy w Amsterdamie.
+ Dokładnie, mamy w Amsterdamie.
+ O, to tak jak wy.
+ Nie, tak żeby być w Stanach to nie, nie mamy.
+ Ale właśnie te Stany są właśnie dla nas też takim punktem, że na przykład jesteśmy
+ świadomi różnic w postrzeganiu tych samych rzeczy, że wiesz,
+ dla nas, dla ludzi z Polski, takie, jak ktoś z Ameryki powie
+ "Ok, that's fine", to wszyscy myślą, że "No, że spoko, fajnie wyszło".
+ Prawda jest taka, że to wcale nie znaczy.
+ Zazwyczaj są trochę bardziej entuzjastyczni, że "That's fine".
+ Nie, są takie ciekawe wątki kulturowe.
+ U nas tak naprawdę nasz biznes naprawdę wystartował w momencie, jak
+ od kiedy mamy taką stałą prezencję w Stanach.
+ Nasze biznesy się różnią z oczywistych względów, ale u nas jednak ten kontakt na
+ miejscu, znajomość tej kultury dużo, dużo pomogła, więc nawet
+ bardzo dużo rekrutacji, jak robiliśmy w tym roku, to były Stany tylko po to, żeby
+ być bliżej tych klientów, żeby z nimi rozmawiać i lepiej rozumieć ich potrzeby.
+ I to jest coś, co dużo osób nam też mówi, że
+ jeżeli chcesz robić startup, którego głównym źródłem będzie na przykład
+ konkretny rynek, to o wiele łatwiej jest, jeżeli jesteś na tym rynku, fizycznie jesteś
+ na tym rynku, czyli jeżeli całujesz w Stany i budujesz produkt dla Stanów,
+ to dobrze, żebyś tam był i rozumiał tą kulturę.
+ Jeżeli, nie wiem, robilibyśmy startup dla
+ Australii, to raczej ktoś tam powinien być, żeby być blisko klientów i rozumieć.
+ Nie wystarczy sobie skupić czapki z Daszkiem z napisem "Kangol".
+ Nie, nie wystarczy i te koszulki "I love Australia" też nie zadziałają.
+ Sorry Andrzej.
+ To może pokażę taką, później taką pamiątkę z Australii, ale może nie będę tego mówił na tenis.
+ Zachowamy sobie to na zdjęcie.
+ No ale wiesz, to kolejny taki dość istotny punkt, który ja widzę.
+ Że to jest takie bycie blisko klienta, że startup to nie jest tylko tak naprawdę
+ development, tylko rozumienie tego aspektu biznesowego, bycie jak najbliżej
+ użytkownika, który ostatnio twój software, tak naprawdę twój produkt, przepraszam,
+ będzie na końcu używać.
+ Ale podczas tej rozmowy pojawiło się też coś innego moim zdaniem.
+ Zahaczyliśmy o coś takiego,
+ może nie wprost, co ja nazywam kulturą organizacji, bo wcześniej czy później każdy
+ startup, przynajmniej tak słyszałem, ma pewne swoje DNA, że pewne takie
+ charakterystyczne cechy, które mogą opisać, OK, w jaki sposób, co jest dla was istotne,
+ w jaki sposób pracujecie i tak naprawdę na tej podstawie
+ można powiedzieć, że
+ ludzie, którzy będą fajnie pracować, pasować do tej firmy, to tak naprawdę to
+ DNA, tak w pewnym stopniu nam
+ determinuje.
+ I ciekawie mnie, jak to wyglądało. Uważ właśnie od takiej strony budowania kultury.
+ Kultura jest tutaj szalenie istotna.
+ Dalej prowadzę, jako część procesu rekrutacyjnego prowadzę rozmowy
+ z kandydatami na deweloperów, jest oczywiście jakiś hiring manager, który sprawdza umiejętności
+ twarde, sprawdza czy jest fit do zespołu, natomiast
+ ostatni etap to jest rozmowa ze mną i z
+ Gosią, naszą szefową działu HR, gdzie tak naprawdę jedyne co robimy, to sprawdzamy
+ dopasowanie kulturowe, to jest tutaj najważniejszy punkt.
+ I OK, niektórzy mówią z tych kandydatów, że ta nasza, nasz proces się trochę
+ przeciąga, że jest może trochę za dużo spotkań, spoko, ale dzięki temu osoby,
+ które zapuszczamy,
+ nie stanowią jakiegoś problemu dla tej kultury.
+ Bo jedna osoba,
+ niestety czasami się pojawiają jakieś
+ ludzie, którzy mogą być bardziej negatywni w danym kontekście.
+ Znowu uważam, że każdy jest,
+ może znaleźć miejsce, gdzie dobrze się odnajdzie, ale nie każdy dobrze odnajdzie
+ się w clingu i nasze zadanie polega na tym, żeby wyłapać
+ takie ryzyka, je zidentyfikować i albo się na to przygotować, albo
+ niestety czasem odrzucić tego, tego kandydata.
+ Samą kulturę zdefiniowaliśmy sobie, spisaliśmy sobie w formie jakiegoś plakatu
+ dosyć szybko,
+ już dosłownie po dwóch, trzech latach.
+ I ta kultura w zasadzie nam została.
+ Również to jest to, o czym w ramach zarządu rozmawiamy
+ mniej więcej raz na rok, bo nie chcemy, żeby to była taka kultura na papierze.
+ Chcemy, żeby ludzie rzeczywiście według tego pracowali.
+ I takim centralnym punktem dookoła, którego się kręci nasza kultura, nazywamy
+ to relaxed professionals, czyli ok,
+ możemy wyjść razem na imprezę, trzymamy się
+ blisko, też obiektywnie ludzie potwierdzają, że mamy fajną atmosferę,
+ ale jak mamy jakiś deadline, jakiś termin, no to spinamy się
+ i dowozimy wszystko i wokół tego relaxed professional kręci się
+ tak naprawdę ta nasza kultura.
+ Bardzo ważna jest autonomia, więc pozwalamy działać, pozwalamy popełniać błędy,
+ uczyć się na tych błędach.
+ Też nie jest dobre dla każdego, bo są ludzie, którzy preferują, żeby im
+ powiedzieć dokładnie co mają zrobić i to jest spoko, no ale
+ nie u nas, u nas oczekujemy, że taka sama wystarczająca, oczywiście w ramach
+ pracy w zespole, nikt nie pracuje w izolacji, ale ok, masz jakiś pomysł, dostaniesz do tego
+ zasoby, dostaniesz do tego czas i
+ tak będziesz chciał zrealizować ten cel, tak zrealizujesz, popełniesz błąd, trudno,
+ ale przynajmniej się nauczymy czegoś wszyscy razem.
+ Wiesz, ale to właśnie macie,
+ dla mnie to jest o tyle istotne, że taki kandydat, jak już idąc tak naprawdę
+ do was, do firmy, to on wie czego się spodziewać.
+ W sensie, ma pewne oczekiwania, wy macie pewne oczekiwania i teraz tak na prawdę
+ można sprawdzić, ok, czy mamy tutaj rzeczywiście mecz, nie, że jeżeli komuś nie
+ pasuje właśnie ten relaxed professionals, nie, że, nie wiem, co jakiś czas będzie,
+ trzeba się spiąć i coś dowieźć, no to prawdopodobnie nie będzie, po prostu będzie
+ się źle tu czuł, nie, i teraz odsianie tego na takim wczesnym etapie,
+ powiedzenie po prostu, ej, u nas kultura jest taka i taka, to dużo daje.
+ I to jest coś, co wydaje mi się, że, no właśnie, tak jak powiedziałaś,
+ u was to bardzo szybko poszło, jeżeli po dwóch, trzech latach tak naprawdę
+ weźmieliście to fajnie zmaterializowane, to bym powiedział, że to jest bardzo dobry
+ rezultat, bo ja pamiętam, ile nam zajęło takie naprawdę spisanie tej kultury.
+ My wiedzieliśmy, co się kryje pod spodem, nie.
+ Osoby, które były w firmie wiele lat czuły tą kulturę, nie, ale tak żeby, wiesz,
+ podczas rozmowy móc wprost powiedzieć, ok, takie, takie i takie rzeczy będą istotne,
+ to nam zajęło dość długo, nie, i to nie są dwa, trzy lata.
+ Powiedziałbym, że to było bliżej, pięć i wyżej, nie.
+ Dopiero wtedy tak naprawdę nam się to udało osiągnąć.
+ Ale to myślę, że też jest typowe dla
+ software house'ów i dla film produktowych, że tego typu rzeczy powstaną trochę szybciej
+ w firmie produktowej, nie wiem czemu, ale, bo wy pracujecie nad jednym projektem
+ faktycznie, nie, wy macie duży zespół, który pracuje nad jedną rzeczą.
+ U nas mimo wszystko te zespoły są podzielone do różnych projektów, pracują z
+ różnymi klientami i przesiąkają kulturą klientów, więc ustalenie tego w szybkim
+ czasie dla dużej grupy osób, która pracuje w zupełnie innym projekcie z innymi ludźmi
+ jest trudniejsze niż w produkcie, nie.
+ Trudniejsze i powiedziałbym, że byłoby ryzykowne, nie, bo właśnie mogłoby się okazać,
+ że tak naprawdę, wiecie, mając, nie wiem, 30 osób na pokładzie, z czego 20 pracuje
+ przy jednym projekcie, nagle tak naprawdę przejmujemy w pewnym stopniu kulturę
+ tego produktu, nie, tamtej firmy.
+ Tak by to mogło wyglądać, co nie jest powiedziane, że tak naprawdę byłoby
+ tym, co ostatecznie chcemy osiągnąć, gdzie w przypadku firmy produktowej,
+ właśnie jeżeli jesteśmy w stanie bardzo
+ wcześniej określić, ok, co będzie dla nas takim istotnym elementem i tak jak też mówisz, pilnować tego, nie,
+ żeby potem co jakiś czas weryfikować, czy rzeczywiście to jest nasza kultura, bo to
+ wydaje mi się najbardziej istotne, że to nie jest coś, co, nie wiem, spisaliśmy
+ tutaj trzy osoby sobie przyszły do pokoju i mówimy, od teraz będziemy naszym DNA, będzie to.
+ Nie, nie, to jest, no może być
+ bardzo często tak jest w firmach, że jest jedna kultura, która jest spisana, gdzieś tam
+ ładnie wisi w stołce na plakacie, a druga rzeczywista, która się bardzo różni.
+ Jak jest taki rozjazd, to
+ to nie jest za fajne, dlatego też trzeba o tym raz po raz, raz na rok się spotkać,
+ porozmawiać o tym i zobaczyć, czy dalej to jest to, do czego aspirujemy, bo mogło się coś
+ zmienić, to jest spoko, że coś się zmienia. Tak jak Google zmienił swoje motto "don't be evil",
+ to już mi to nie pasowało.
+ No wiesz, czasami motto potrafi ograniczać,
+ więc wtedy trzeba coś odciąć.
+ Może się z tego śmiać, ale wolę, że wolę Google, że jest szczere.
+ To jest firma, ma akcjonariuszy, chce zarabiać, no sorry.
+ Myślę, że, wiesz, fakt, że
+ że ta kultura ewoluuje, to jest coś, co po prostu tutaj trzeba być świadomym tego.
+ Że to nie jest coś, co, nie wiem, raz dajesz w kamyku tutaj, wyryjesz i potem myślisz,
+ że tak naprawdę przez cały czas to będzie dokładnie takie samo.
+ Prawdopodobnie wraz ze wzrostem, w szczególności ze skalą,
+ w szczególności jak wejdziemy w taki etap, i to wydaje mi się, że to może być
+ niezłe wyzwanie, etap takiego szybkiego rozrostu.
+ Przeciw czy później wiele startupów nagle musi wejść z osób, z 20-osobowego
+ składu na 100-osobowy, to jest 5 razy więcej osób na przykład.
+ Co znaczy, że 80 osób przychodzi, które w ogóle tej kultury nie rozumie, a 20
+ tą kulturę ma, nie?
+ Mieliśmy trochę szczęście, że nie mieliśmy tej dojnej krowy od początku.
+ Szczęście, wiadomo, chciałoby się sprzedać startup po dwóch latach z ogromnym
+ wynikiem, minęło 13 lat i dopiero teraz to przynosi takie fajne, ale dopiero teraz
+ przynosi owoce.
+ Więc u nas ten wzrost nie następował aż tak skokowo, no i ten moment właśnie tych
+ 40-50 osób, udało nam się go w miarę, oczywiście z problemami, bo każdy ma wtedy
+ problemy, ale udało nam się go dosyć fajnie przetrwać.
+ Gdybym miał teraz coś zmienić w naszej kulturze,
+ tak jest pisana, to dodałbym tam coś w stylu "getting shit done".
+ Czekalność, ktoś to powie.
+ Jak ja słyszę kultura startupu, to pierwsze co, to tak mówię "getting shit done".
+ To jest to, to jest to, co mi się kojarzy zawsze.
+ To jest taki element, który
+ zanika, kiedy przychodzi do nas, właśnie dobijamy do tych 100 osób.
+ Znamy 120 i
+ częściej pojawiają się osoby, które po prostu chcą robić swoje spoko, ale gdzieś
+ taka zdaniem grupy, że jak jest dużo osób, no to zaczyna się pojawiać
+ jakieś odbijanie piłeczki, wymówki, hej to nie jest mój problem.
+ Jestem front-endowcem, ale to jest rzecz back-endowa, nie chcę tego...
+ Albo z drugą stroną, albo z drugą stroną.
+ Andrzej, ty już się nie bronisz.
+ Tak, i to "getting shit done" polega na tym, że ok, jestem front-endowcem.
+ Jest rzeczywiście jakiś problem, ja widzę, że to jest problem na back-endzie, ale przy
+ najmniej opiszę dobrze, o co tu chodzi, napiszę, czego próbowałem, napiszę,
+ do którego klienta ten problem dotyczy i ten back-endowy dostanie już taką ładną
+ paczuszkę i nie będzie musiał powtarzać tego researchu, który ja robiłem.
+ Więc to jest takie pójście krok dalej w stronę
+ rozwiązania i znowu, no, zatrudniam osoby, które mają to w swoim DNA, ale jednak
+ taka dynamika grupy, trochę może kwestia pracy zdalnej powoduje, że
+ to jest aspekt, na którym trzeba aktywnie pracować, żeby ludzie nie zaczęli
+ pracować w silosach i żeby gdzieś tam ta kultura nie zaczęła nam się rozmywać.
+ Właśnie, wiesz, to brzmi trochę jak takie dość duże wyzwanie i ciekawi mnie, wiesz,
+ czy miałeś jeszcze jakieś takie, wiesz, najbardziej istotne wyzwania dla ciebie,
+ którymi musiałeś być w trakcie właśnie rozbudowy firmy się zająć i tak naprawdę je pokonać.
+ Mogłem powiedzieć o dwóch ciekawych.
+ Jeden stricte związany z ludźmi, jak jesteśmy przy tym temacie.
+ No właśnie gdzieś tam, jak przebijaliśmy tam 50 osób, no to
+ też pojawiły się jakieś problemy z powodu, że
+ pewne role i odpowiedzialności nie były dobrze doprecyzowane.
+ Więc na przykład zdarzało się, że ktoś się zastanawiał, jak to jest właściwy moim
+ szefem, czy project manager mówi mi, co ja mam robić, czy mój bezpośredni
+ przewożony mówi mi, co mam robić, więc trzeba było sporo rzeczy tam dodefiniować,
+ ale pobójaliśmy się trochę w taki sposób i to kosztowało nas jakieś
+ odejścia ludzi i opóźnienia projektów i tak dalej.
+ Więc tutaj
+ trzeba docenić ten moment przełamania, że nie możemy już rozmawiać
+ wszyscy ze wszystkimi, tylko musimy mieć te procesy.
+ Nie może tych procesów być też za dużo, bo nie chcemy być jakąś firmą
+ silnie zbiura krytyzowaną, no ale jak nie proces to przynajmniej jakiś
+ guideline, jak robimy kod to robimy go mniej więcej w taki sposób.
+ Tu są przykłady, nie musi być zbyt ścisłe, ale przynajmniej, że zgadzamy się co do
+ jakichś podstawowych zasad.
+ Wydaje mi się nawet Andrzej, że my to też przeżyliśmy.
+ Był taki moment, kiedy wiesz,
+ właśnie z firmy takiej 40, 50, 60 osób masz przeskok i nagle okazuje się, że
+ osiągasz tą granicę, kiedy nawet sam nie jesteś w stanie,
+ jest taki moment, kiedy bym nazwał, nie jesteś w stanie znać wszystkich osób w
+ firmie. To jest taka magiczna granica dla nas, kiedy okazuje się, że to nie jest tak,
+ że możesz być już szefem wszystkich, tylko tak naprawdę trzeba to podzielić sobie na
+ niż mniejsze grupy. Buduje się pewna struktura.
+ Kiedyś słyszałem, że
+ wiele osób w moment, kiedy pojawia się struktura to mówi, to jest korpo.
+ To jest stwierdzenie, które bardzo często będziesz słyszał, wcześniej czy później,
+ tylko na różnych etapach będzie, jest korpo, potem ktoś inny powie, nie, nie, to nie jest
+ korpo, korpo będzie jak będzie to. Pojawiają się jakieś właśnie procedury
+ opisane, jak są procedury to jest korpo, nie, nie, nie, to jeszcze nie jest korpo.
+ Nie cierpię takiego etykietowania, o to jest korpo, to nie jest korpo, o to nie jest
+ prawdziwy skram. Wtedy
+ łatwo jest coś takiego powiedzieć i potem siać takie
+ niezadowolenie, a trudniej jest powiedzieć ok,
+ mamy za dużo procesów, moim zdaniem ten proces powinien być tak uproszczony albo
+ tamten proces powinien być usunięty. To jest też element, ważny element kultury,
+ że ludzie nie wychodzili nam z problemami, tylko z rozwiązaniami, tak, albo to
+ akceptuję, no trudno, może nie jest idealnie, ale to nie jest to najważniejsze, big picture,
+ a jeżeli coś mi przeszkadza, no to przynajmniej robię coś aktywnie, proaktywnie,
+ żeby to zmienić, a ja jako
+ menedżer, jako jako jako funder tej firmy,
+ słucham takich głosów i upewniam się, że
+ ok, może być, że nie chcemy tego ulepszać z jakiegoś tam powodu i
+ przynajmniej ten powód wytłumaczę tej osobie, ale częściej jest tak, że
+ proszę tą osobę o dopracowanie tego pomysłu i jeżeli pomysł jest dobry, no to go
+ wdrażamy, więc to jest kolejny etap, kiedy
+ rośniemy, żeby dalej pozwalać na takie oddolne inicjatywy.
+ Wiecie,
+ ważne jest właśnie, żeby ludzie poczuli, że mogą też coś wnieść, tak naprawdę do
+ tej, do, do, do całego powstawania firmy. Tak, żeby było takie poczucie, że to też jest
+ trochę moje, a nie tylko, że tam z góry wszyscy mi narzucają, że będzie tak i tak.
+ Z drugiej strony powiedziałbym też, że to, co padło
+ wcześniej czy później, każda firma musi mieć pewne rzeczy
+ ustandaryzowane, jakieś właśnie takie procesy wprowadzone.
+ Teraz te procesy nie są po to, żeby
+ ograniczać, bym powiedział. Te procesy są po to, żeby właśnie, o ile nie ma ich
+ milion, nie jest tak, że masz księgę procesów, gdzie musisz wiesz,
+ procedura 58, nie? Albo 1800.
+ Jak zamówić myszkę dla leworęcznych.
+ No właśnie, jeżeli do tego dochodzimy, to to już jest przesadzone, nie?
+ Ale jeżeli dochodzimy do tego, że mamy
+ pewne rzeczy, które, okej, takie guideliney, tak jak powiedziałaś,
+ którymi możemy podążać, to to jest właśnie po to, żeby usprawnić całość, nie?
+ Przy 100, 200 osobach w firmie,
+ wiedzieć, do kogo trzeba, w którym momencie uderzyć, z jakim tematem,
+ to akurat jest dość wartościowa rzecz, nie?
+ Mam dobry przykład, bo kiedy
+ pracujemy na jakąś nową funkcjonalnością produktu,
+ dochodzi do procesu scopingu. Budujemy skop
+ biznesowy, skop funkcjonalny, skop techniczny, więc dobra biurokracja, czy duże
+ komentów, według skomplikowanych szablonów, no ale idea jest taka, że
+ biznesowy odpowiada na pytanie, po co my to w ogóle robimy, po co to jest
+ klientowi, funkcjonalny odpowiada na pytanie, jak to ma działać, a techniczny,
+ no to już jest wybór jakiejś technologii,
+ co tam chcemy monitorować, jakich potrzebujemy zasobu.
+ I teraz, jeżeli sprowadzimy to wszystko do tych trzech pytań, to nagle się okazuje,
+ że o, to ma sens, jednak warto spędzić ten dzień, dwa przed rozpoczęciem pracy,
+ żeby zanalizować projekt w taki sposób, a potem
+ tam platka, wypełnianie tam jakichś skomplikowanych dokumentów, no to jest już
+ sprawa drugorzędna, możemy to zrobić, proszę i odpowiem na te trzy pytania.
+ I wiesz, to na przykład to znowu mi pokazuje, że
+ nawet takiej firmie jak my, my to nazwalibyśmy warsztatami po prostu, że przed startem
+ projektu mamy jakieś takie chwile warsztatów, pewną analizę, tutaj siadają ludzie,
+ zmieniają ok, to, to, to będzie tak, są pewne klocki, wchodzi zespół i mniej więcej
+ wie, co będziemy grali, co tak naprawdę trzeba tutaj realnie wykonać, jaki jest
+ ostateczny cel, ale to jest birokratia w pewnym stopniu.
+ Tak, ale to jest potrzebne, bo to zaoszczędzi bardzo dużo czasu w tym projekcie.
+ Porównując taki wczesny etap startupowy, gdzie po prostu pojawia się, musimy zrobić to
+ i nagle ok, zaczynamy robić, w sumie jeszcze nie wiemy do końca, jak to zrobimy, ale już
+ zaczynamy robić, ludzie, ktoś robi to, ktoś robi tamto, summa summarum na końcu
+ próbujemy się zbić, okazuje się, że to nie do końca jest to, szybki piwot, nie?
+ Siedzimy właśnie, spędzamy ten czas wieczorem tutaj przy
+ dużej ilości Red Bulla, summa summarum, łączymy się, działa, nie?
+ Gdzie tak naprawdę większość procedur, większość jakichś takich podejść ma na celu
+ właśnie sprawić, żeby ten Red Bull nie był aż tak często potrzebny, nie?
+ Tak, bo to jest fajne, jak się ma dwadzieścia kilka lat, ale później jak już ma się
+ rodzinę, no to
+ ok, chciałoby się jednak wrócić, no dobra, mogę spędzić trochę więcej czasu w biurze,
+ ale niech to będzie 9 godzin, a nie 13 godzin i
+ łatwo jest powiedzieć, dobra, używamy scramów, w scramie się nie planuje.
+ To są, to są, to jest coś, co
+ usłyszałem nieraz, najlepszy mit ever.
+ No co można powiedzieć, no ok, ale co jest
+ napisane w tym Manifeście Edge'a, co tam jest najważniejsze, zrozumienie klienta, czyli why?
+ Musimy na tym spędzić czas.
+ Nie, to
+ o scramie myślę, że spokojnie możemy zrobić osobny odcinek.
+ Mateusz, jeżeli jesteś chętny, to się dogadamy.
+ Spoko.
+ Zaprosimy, wiesz, osoby, które są zarówno.
+ Możemy zrobić taką, wiesz, w ogóle batalię.
+ Panel zrobimy.
+ Nie, debatę.
+ Wyjaśnij jakąś walkę, jakieś scram, MMA, albo coś takiego.
+ Z Mateuszem zrobimy pay per view.
+ Dokładnie o tym pomyślałem.
+ Taka debata jest fajna, o ile właśnie nie etykietujemy, tylko o ile prowadzi do
+ jakichś konstruktywnych wniosków, ok, używajmy tego scramu albo różnych elementów,
+ ale po co, jaką to pełni funkcję w naszej organizacji.
+ Ale muszą być w rękawicach bokserskich, żeby tak.
+ No tak, z jednej strony.
+ Tutaj padł cios.
+ Z jednej strony zwolennicy, scramu z drugiej strony przeciwnicy.
+ Tak, jeszcze dorzucimy ten extreme programming, nie, to tak.
+ Wtedy na pewno będzie, będzie fajnie, będzie dynamicznie.
+ Będzie, będzie się klikał w odcinek na prawdę.
+ Tak, i tam musi być, wiecie, taki clickbaitowy tytuł, nie.
+ Scram powoduje opóźnienia projektów.
+ Nie wiem, no to by było dobre, to by było dobre.
+ Pod ten odcinek też musimy dobry clickbait tutaj zdać.
+ Ale to już, to już pomyślimy osobno.
+ Mateusz, bo powoli myślę, że domykamy sobie taki główny kort tego tematu.
+ Jest jedna rzecz, którą my musimy zapytać jako...
+ Przyszli startupowcy, tak?
+ Tak, to będzie, to jest najważniejsza rzecz przy tworzeniu startupów.
+ Taka jest prawda, nie ma.
+ I to przynajmniej jedną kłótnię nam zaoszczędnić.
+ Tak, dokładnie, jedną kłótnię, nie?
+ Że gdybyś miał teraz startować startup, to byś poszedł w taby czy spacie?
+ Mógłbym potraktować ten temat tak na poważnie, bo ja jestem zatwardziałem spacjowcem,
+ ale przeczytałem kiedyś na reddicie, że podobno
+ taby są lepsze, są bardziej inkluzywne, bo jeżeli mamy kogoś, kto ma jakąś wadę
+ roku, to taby może sobie ustawić tym edytorze, że wyświetlają się trochę inaczej.
+ Także to spowodowało taką ryskę na tym moim byciu spacjowcem.
+ Więc jest to tak temat trochę filozoficzny, ale...
+ Wydaje mi się, że jesteś drugą albo trzecim osobą, która o tym wspomina.
+ Mamy to w kilku odcinkach właśnie, że także te dostępność, że accessibility w tabach jest
+ lepsze i że to rzeczywiście jest potwierdzone to, co tam...
+ Rozłożyły mi to trochę, bo
+ jak przeczytałem, no bo rzeczywiście
+ to jest fajne, bo śmiejemy się, taby czy spacie, no ale
+ nie zawsze można myśleć tak jak większość, nie każdy ma taki punkt widzenia,
+ takie accessibility jak ja, więc
+ oczywiście wszystko mamy na spacjach, ale gdy miał teraz robić coś od nowa, to
+ bym się zastanowił nad tym.
+ O, i to jest dobra odpowiedź.
+ Kolejna opcja na zmianę, my, Andrzej, wtedy jak będziemy robili start-up, to już
+ możemy spac... My mamy prytiera, przepraszam, my mamy prytiera, zmienimy w prytierze, żeby było.
+ Widzisz, to jest kolejny powód, że jak zaczniemy JS-em, to będzie prytier.
+ Wtedy jest łatwiej, życie jest prostsze.
+ Tak to działa.
+ Chłopaki, myślę, że powoli możemy tak naprawdę tutaj domykać i ma to już mega
+ dzięki za to, że wystąpiłeś z nami tutaj w tym odcinku, że podzieliłeś się z nami
+ całą wiedzą i z nami, dla nas tak naprawdę to jest jedno, ale dla wszystkich naszych słuchaczy.
+ Czekamy na wysyp start-upów teraz tak naprawdę.
+ Tak, dokładnie, zrobimy ten boom w Polsce teraz, to my
+ postawimy tutaj, wiesz, moment, kiedy ten odcinek będzie opublikowany, plus, minus tam
+ zobaczymy w przyszłości, ile start-upów będzie, jeżeli się okaże, że jest więcej,
+ to będziemy zawsze już mówić, że to jest ten.
+ Tak, przypiszecie sobie.
+ Tak, że to taby versus spacie spowodowało.
+ Tak, i chcemy udziały w tych start-upach.
+ Super, na pewno praca na start-upem jest
+ mega ekscytująca i trzeba na efekty poczekać trochę dłużej, niż się zazwyczaj
+ zakłada, stąd ta wytrwałość, o której mówiliśmy sobie na początku, to jest taka
+ jedna chyba najważniejsza cecha, którą trzeba mieć, ale jest to też mega
+ satysfakcjonujące, wiecie, nie jest to taki,
+ jak to się mówi, instant gratification, to jest gratyfikacja, na którą trzeba czekać
+ lata, ale jest dużo, dużo większa.
+ Super.
+ Iż sobie wyobrażam, jak Mateusz tak co jakiś czas...
+ Nie, nie, nie, nie, nie, wyobraź sobie, że tak
+ co jakiś czas wchodzisz do swojego start-upu i tak "are we there yet?"
+ "Are we there yet?", nie, nie, nie, nie, i aż w końcu tam dobijasz do tego momentu i
+ teraz mówisz "teraz, w końcu, w końcu tu jesteś", potem myślisz o tym, co dalej.
+ Dokładnie, i teraz "w końcu mogę dostać wypłatę".
+ Nie no, tak źle nie ma, tak źle nie ma.
+ Ja wydaje mi się, że nawet to widać po
+ po Mateuszu, że jednak podoba mu się to, co robi, że jednak ta
+ odwleczona w czasie gratyfikacja ma tutaj sens i jest pasja i energia.
+ Dokładnie, jest pasja i energia i redból w żyłach.
+ No redból został już, no zawsze z wami zostanie pewnie.
+ Tak, to teraz już to wypromujemy na całego.
+ I myślę, że tym miłym akcentem możemy zakończyć.
+ Standardowo, jeżeli będą jakieś pytania, to śmiało można pisać do nas na podcast
+ Małpa.tsh.io, można też komunikować się na Discordzie.tsh.io/programowanko.
+ My jesteśmy na LinkedInie, bardzo chętnie odpisujemy.
+ Myślę, że do Mateusza, jeżeli napiszecie...
+ Przepraszam na swojego LinkedIna, zdarzę mi się coś tam czasem opublikować.
+ Sporo właśnie takich smaczków start-upowych, sporo błędów, które popełniłem.
+ No to przeczytajcie LinkedIna Mateusza i macie start-upy, które zarabiają.
+ I to mogliśmy tak szybciej.
+ Mogliśmy całej odcinka nie nagrać.
+ Trzeba wolno napisać, przeczytajcie.
+ Chłopaki, jak chcecie nakładać start-up, to tutaj u mnie jest.
+ Nie, ale tak jak mówię, jeżeli będą jakiekolwiek
+ pytania, to śmiało, tak samo pod odcinkami w komentarzach,
+ w razie czego będziemy tutaj robić redirekturę do Mateusza, żeby ekspert nam odpowiedział.
+ Bardzo chętnie, super.
+ To co chłopaki, myślę, że tym miłym akcentem kończymy i do usłyszenia.
+ Dzięki, do usłyszenia.

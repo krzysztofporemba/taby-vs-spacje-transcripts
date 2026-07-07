@@ -1,0 +1,206 @@
+ Witam Cię w podcaście "Tabby vs. Spacie".
+ Miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą i rozmawiamy o tym bez czego nie ruszysz dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie". Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef dział Frontend w The Software House.
+ Andrzej, ostatnio słyszałem takie stwierdzenie, że gdybym chciał komunikować się z ludźmi, to nie pracowałbym w IT.
+ I dzisiaj chciałbym pogadać właśnie o, nazwijmy to, komunikacji, skillach miękkich, czyli ogólnie tych, no, w temacie...
+ Rzeczach, które dotyczą nas wszystkich, a niekoniecznie chcemy o nich rozmawiać.
+ Dokładnie. Rzeczach, które, jak decydowałem się, żeby jednak być programistą, to nie brałem pod uwagę, że będę...
+ To szukałeś, która kłódka do piwnicy będzie najlepsza.
+ Dokładnie, dokładnie. To był mój główny cel.
+ No ale właśnie, ostatnio widzimy, że te umiejętności miękkie wychodzą coraz mocniej.
+ Że, nie wiem, czy ty też zauważyłeś, ale jest taki boom, że nagle zaczynamy się szkolić z tych tematów.
+ I teraz, ja mówię specjalnie z tych tematów, bo jestem ciekaw, czy zastanawiałeś się, jakie rzeczy w ogóle się wliczają w takie skille miękkie.
+ Tak, zastanawiałem się i tych rzeczy jest nie trzy, a raczej bym powiedział, że trzydzieści.
+ Oprócz komunikacji, o której ty mówiłeś, to jest rzeczy typu radzenie sobie ze stresem, praca w grupie, praca z klientem.
+ Nie wiem, co to mogło jeszcze być. Wiesz, zachowanie takiego zdrowego rozsądku podczas jakichś problemów w pracy, motywowanie się do pracy.
+ I tak byśmy mogli wymieniać, tak naprawdę to dotyka każdego z nas, a nie zawsze sobie zdajemy z tego sprawę, że jesteśmy w stanie się tego nauczyć albo poprawić swoje umiejętności w tej dziedzinie.
+ Dokładnie, bo dla mnie na przykład jak słyszałem umiejętności miękkie, to w sumie jedyne, co przychodziło mi do głowy to jakieś umiejętności dawania feedbacku, coś w tym stylu.
+ Nawet szczerze nie brałem pod uwagę, że umiejętność posługiwania się angielskim jest również umiejętnością miękką.
+ Tak, tak. Wiesz, to nie chodzi o mówienie sobie codziennie rano przed lustrem, że jesteś zwycięzcą. To nie o tym motywowaniu i skillach miękkich rozmawiamy, tylko o tym, co tak naprawdę wykorzystujemy w codziennej pracy.
+ No właśnie, no ale to co wykorzystujemy? Jak to tak naprawdę wykorzystujemy?
+ Wiesz co, no pierwsza, pierwsza i najważniejsza rzecz to jest raczej ta komunikacja. I to, dlaczego to, co wcześniej wspomniałeś, że to się robi teraz takie bardzo popularne, to wydaje mi się, że ten świat IT wychodzi,
+ inaczej, przenika się coraz bardziej z tą strefą biznesu. To już nie jest właśnie to, że to jest dział IT w jakiejś tam korporacji i siedzą sobie informatycy i coś tam sobie klepią na komputerach.
+ To jest często praca z klientem i musimy sobie to szczerze powiedzieć. Pracując w projekcie, masz bezpośredni kontakt z klientem czy produktorem.
+ I czy to jest firma produktowa, czy to jest firma, taki software house, jak my na przykład, to ta komunikacja z klientem, komunikacja w zespole, to ci będzie towarzyszyć cały, cały czas.
+ Ja na to patrzę troszkę również przez pryzmat narzędzi deweloperskich, bo zauważ, że coraz mocniej do takiego, nazwijmy to, kanonu narzędzi, które wykorzystujemy,
+ przychodzą jakieś warsztaty, przychodzą na przykład sesje event stormingowe. To jest nic innego, jak właśnie zniwelowanie tej granicy pomiędzy tego muru, zburzenie go pomiędzy biznesem a developmentem.
+ I okazuje się, że spotykamy się w jednym miejscu, pod jedną ścianą, nie przy stole zazwyczaj, specjalnie, żeby wszyscy stali. I okazuje się, że musimy po prostu ze sobą tutaj rozmawiać.
+ Kompletne przeciwieństwo takiej, przynajmniej dla mnie, takiego mindsetu, jak wyglądał development kiedyś, że przychodzi ktoś do ciebie z taką dziesięciotomową książką, tutaj jest specyfikacja i pisz.
+ I pisz.
+ I pisz, dokładnie.
+ No tak to kiedyś wyglądało, nie? Albo wiesz, bo tu patrzymy z perspektywy gdzieś tam dużej firmy, ale nawet te mniejsze firmy, to zawsze był taki frontman do pracy z klientem, on tam ustalał wszystko, a tak naprawdę programiści mieli osobny pokój, nikt ich nigdy nawet nie widział na oczy.
+ I oni sobie gdzieś tam klepali, siedzieli, dostali to, co mają zrobić, nie? I dzisiaj to jest zupełnie odwrócenie tej pracy. To programiści pracują z klientami tak naprawdę.
+ No to widać, to widać na, nie wiem, podejrzewam, że większość obecnie projektów jest zrobiona w jakiejś tam metodyce zwinnej, jakimś Agile, albo Scrum, albo Kanban, coś w tym stylu.
+ I jak przejdziemy przez wszystkie rytuały, które tam mają miejsce, to tak naprawdę wszystkie sprowadzają się do tego, że rozmawiamy i wyciągamy nawet informacje i potwierdzamy te informacje.
+ No i często nawet dyskutujemy i dajemy sobie feedback. No przecież retro to jest idealny przykład spotkania, na którym trzeba umiejętnie nie tylko dawać feedback, ale również go odbierać i przyjmować tak naprawdę od innych i potrafić to robić.
+ I okazuje się, że wcale to nie jest takie proste. Okazuje się, że trzeba się nauczyć, jak to robić efektywnie. No tak, ludzie często się wtedy, wiesz, zderzają z tym, że coś zrobiłem źle, nie?
+ Ale to nie chodzi o to, żeby ci wypominać, że ty coś zrobiłeś źle. To chodzi o to, żebyś wyciągnął z tego wnioski i następnym razem zrobił to lepiej, nie?
+ A wiesz, gdzie jeszcze fajnie mieć rozbudowane umiejętności komunikacyjne?
+ Zaskocz mnie.
+ W Code Review.
+ O.
+ To jest coś, co podejrzewam, że większość z nas totalnie nie bierze tego pod uwagę, a okazuje się, że właśnie Code Review to jest to pierwsze miejsce, gdzie my bezpośrednio ze sobą tak naprawdę się spotykamy.
+ I nawet wewnątrz zespołu potrafimy mieć problemy tutaj, sesje, jakieś konflikty, a właśnie umiejętność, umiejętności miękkie pomagają nam przechodzić przez te wszystkie sytuacje w sposób taki, żeby znaleźć fajny kompromis, nie?
+ Bo tak naprawdę Code Review to jest pewna forma kompromisu w którymś momencie, nie?
+ No tak i to jest, myślę już, wiesz, że mam masę przypadków gdzieś tam z Code Review i naprawdę to jest bardzo ważna rzecz, właśnie szukanie tych kompromisów i zarazem właśnie ta umiejętność pracy z innymi ludźmi w grupie, nie?
+ Żeby nie być tym takim, wiesz, samotnym wilkiem, tylko ta praca w grupie też jest bardzo ważna.
+ Ale też powiedziałaś fajną rzecz, że umiejętnością miękką nad którą warto pracować jest radzenie sobie ze stresem.
+ I to myślę, że dla wielu z nas to może jest, przynajmniej tych, którzy zaczynają dopiero swoją przygodę, możliwe, że są nawet nieświadomi tego, jak istotna jest to, jak istotny jest to element tak naprawdę pracy dewelopera w którymś momencie, nie?
+ Bo jednak ten stres będzie się mu pojawiać.
+ I to powiem ci, on się na pewno pojawi. Nie wiem, czy jest taka opcja, żeby ten stres się nie pojawił. On będzie mniejszy lub większy, wiadomo.
+ Ale tutaj w tym przypadku, jak się nie będziemy stresować, stres też dla mnie jest dobrą oznaką, w sensie, wiesz, że na czymś ci gdzieś tam zależy, masz cel, żeby coś dowieźć,
+ a jak gdzieś ci tam wpadnie jakieś kłody pod nogi, coś, wiesz, masz jakieś zagrożenie, że czegoś nie dowiedziesz, to zaczyna się ten element stresu.
+ I teraz są dwie opcje. Albo cię ten stres po prostu zniszczy i na bank nic ci się nie uda zrobić, albo cię zmotywuje do dalszej pracy, nie?
+ Ty tak naprawdę posługujesz się tym stwierdzeniem, że coś trzeba dowieźć i tak dalej. Prosty przykład, kiedy w sytuacji stresującej, pracujemy w projektach,
+ które działają 24 godziny na dobę zazwyczaj, nie? Jeżeli w trakcie twojej dniówki pojawi się krytyk, nie? Godzina tam 12.00, środek dnia, spokojnie jest, nie?
+ Nagle dostajesz informacje, że nie działa produkcja i ta produkcja nie działa, a masz świadomość, że, nie wiem, każda minuta…
+ To są stracone pieniądze.
+ To jest ogromna kasa stracona, nie? I nagle pojawiają się od razu tematy, nie? Co jest przyczyną, kiedy znajdziemy tak naprawdę rozwiązanie?
+ Wszyscy tak naprawdę wokół ciebie latają, może nie tylko wokół ciebie, może też z całego zespołu, ale jednak tak naprawdę pojawia się ta presja, nie?
+ I na pewno jest nerwowo.
+ I teraz to jest możliwe, że to jest taka trochę nieświadomość ludzi, nieświadomość deweloperów. Ja to bardzo często zauważyłem, że wszystko jest fajnie dopóki wszystko, tak wiesz, to idzie po prostu, działa, nie?
+ Po czym nagle pojawia się ta pierwsza sytuacja, kiedy jest gorąco, trzeba coś ogarnąć szybko, nie? Trzeba uratować sytuację.
+ I albo będziemy tym, który podejmie to wyzwanie, który nie da się tak naprawdę zachować tą trzeźwość umysłu, nie? Albo będziemy osobą, która będzie panikować.
+ I okazuje się, że osoby, które będą panikować, no, raczej nie będą w tym momencie wartościowe, będą robiły… będą łatwiej popełniać błędy w takiej sytuacji.
+ No, tu trzeba na pewno zachować właśnie tą zimną krew, nie, w takim czymś. I to też jest rzecz, której trzeba się nauczyć, nie? Niektórzy mają to naturalnie, ok, powiem sobie szczerze, jakieś tam doświadczenia życiowe i tak dalej, nie?
+ Ale wydaje mi się, że do tego jesteśmy się w stanie nauczyć, nie?
+ To jest właśnie zaskoczenie, nie, bo ja do niedawna myślałem, że to jest praktycznie niewykonalne, po czym, no, co, ostatnimi czasy korzystamy z wielu różnych firm szkoleniowych i okazuje się, że jak najbardziej jest to ciekawe.
+ Natomiast dla mnie na przykład interesujące było to, że… ja na przykład miałem wielką obawę, czy osoby techniczne w ogóle będą zainteresowane takimi szkoleniami.
+ Miękkimi, no. Ja też miałem taką obawę, powiem ci, dużą obawę i… ale szybko się dowiedziałem, że moje obawy były bez podstawy.
+ No właśnie, bardzo szybko się okazało, że większa ilość osób jest bardzo zadowolona z tych szkoleń i co ciekawe, ten, powiedziałbym, ten rozkład poziomów jest różny.
+ W szczególności widać, i to może jest coś fajnego, co dobrze, żeby nasi słuchacze, którzy są tam, zaczynają karierę, mieli świadomość, że im wcześniej zaczną to robić, tym lepiej będzie dla nich.
+ Bo u nas na przykład widać, że trochę to zaniedbaliśmy prawdopodobnie w którymś momencie i dopiero teraz duża część seniorów tak naprawdę odkrywa te kompetencje, że one są istotne, nie?
+ Natomiast gdybyśmy to zaczęli robić wcześniej, gdybyśmy zaczęli się szkodzić z takich tematów już na samym początku kariery, no to teraz to w sumie to by było takie proste, nie?
+ Albo przynajmniej byśmy zakładali, że będzie proste, nie?
+ No, byłoby łatwiejsze na pewno.
+ Byłoby łatwiejsze.
+ No tak, że młode pokolenie macie łatwiej.
+ Dobrze.
+ Przetarliśmy wam szlaki.
+ No właśnie. No ale w takim razie jak w ogóle można te umiejętności miękkie szkolić? Bo jedną z opcji są warsztaty, nie? Ale jak my to robimy?
+ Wiesz co, przede wszystkim musielibyśmy to rozbić na trochę mniejsze części i podzielić to tak na techniki, które możemy szkolić poprzez jakieś warsztaty i na rzeczy, które możemy wspomagać różnymi narzędziami.
+ Czyli na przykład, nie wiem, weźmy sobie dla przykładu dawanie feedbacku. Mamy różne techniki dawania feedbacku, których można się nauczyć.
+ Jest fuko, jest...
+ Spinka, tak, tak.
+ Natomiast tak jak powiedziałem, to są rzeczy, których możemy się nauczyć na warsztatach. Ktoś nas może ich nauczyć. Niekoniecznie to muszą być warsztaty. My tak naprawdę też...
+ Wydaje mi się, że jak znamy te metodyki, to możemy je przekazywać w dół, nie? To możemy nawet sami tak naprawdę się tego uczyć. Natomiast na pewno praktyka jest mega istotna i to, co ja często widzę, to że jest obawa wśród osób, które na przykład nauczyły się tych technik, żeby to wykorzystywać.
+ Tak, to zgadzam się z tobą, ale powiem ci, no też po tych naszych warsztatach, bo też faktycznie gdzieś tam naszą kadrę menadżerską i seniorów szkoliliśmy z tego, z dawania tego feedbacku, to naprawdę odzew był super, nie?
+ Ludzie po prostu byli bardzo, bardzo zadowoleni i to z jednej i z drugiej strony, bo ci, co dawali feedback i ci, co ten feedback otrzymywali, jak on był przekazywany w odpowiedni sposób,
+ to też łatwiej osobie otrzymującej ten feedback jest go przyjąć tak, jak powinien być przyjęty.
+ Dokładnie, nie? Bo tak, żeby żyć i trochę światła. Odeszliśmy po prostu od takiego feedbacku, wiecie, wszyscy słyszeli prawdopodobnie stwierdzenie "kanapka", tak?
+ O tak. Coś dobrego, coś złego, coś dobrego. Przeszliśmy po prostu na tzw. fuko bardzo mocno, nie? Czyli tak naprawdę gadamy o faktach, czyli co się stało, jaki to miało wpływ na nas, jaki to miało wpływ na organizację,
+ co tego oczekiwaliśmy od takiej osoby i co następnym razem chcielibyśmy, żeby zrobiło, nie? I to również działa w wersji pozytywnej, nie? Czyli co fajnego zrobiłeś, jaki to miało wpływ na organizację,
+ jak chcemy, żeby ta osoba dalej się zachowywała w tym temacie, no ale summa summarum to daje taki, konkrety po prostu, konkrety, nie?
+ No i tak jak mówię, każdy jest zadowolony, bo osoba dająca feedback jest w stanie przekazać właśnie to, co jest konkretne, to, co jest na rzeczy i czy to jest pozytywne czy negatywne,
+ a druga osoba po prostu dostaje to, co powinna dostać bez jakichś tam dodatkowych rzeczy.
+ No dobra, to teraz przejdźmy w coś bardziej trudnego, bo feedback i rozmawianie.
+ To jest takie.
+ Ja mówię, ćwiczenie angielskiego też jest proste. Organizacja czasu pracy, bo każdy deweloper wcześniej czy później ma tak zwany context switching.
+ Tak jest. Znaczy wiesz co, do tego też są różne narzędzia. Przede wszystkim pierwszym, pierwszym najważniejszym narzędziem jest kalendarz,
+ w którym powinniśmy organizować sobie cały dzień pracy. Ja bez tego nie potrafię sobie wyobrazić. Czasami sobie nawet domowe rzeczy wpisuję w kalendarz,
+ bo jest tego tak dużo i właśnie z różnych kontekstów, że bez kalendarza nie ma opcji.
+ Ja jestem wielkim fanem kalendarza, ale też jestem wielkim fanem. Jedna rzecz, którą zacząłem robić ostatnimi czasy,
+ to jak przychodzę do pracy albo zaczynam pracę o ósmej, to poświęcam 15-20 minut na to, żeby zaplanować, co dzisiaj zrobię,
+ jakie są dzisiaj moje cele na ten dzień i potem to po prostu realizuję stopniowo.
+ I ja ci powiem, ja to robię albo rano, albo czasami nawet robię to dzień wcześniej wieczorem i jak wiem, że mam na przykład pracę własną,
+ bo ja sobie tak nazywam do zrobienia, to slaka włączam dopiero o godzinie dziewiątej, mimo tego, że o 7.30 jestem już w pracy.
+ Tak, dokładnie, dokładnie. Zauważyłem, że komunikatory to są rozpraszacze, trzeba po prostu...
+ To jest moment, jak ktoś tylko zobaczy, że jesteś online.
+ I ciekawa rzecz, bo teraz nam każdy powie, ale jak to przecież programując musisz mieć włączonego slaka, bo musisz gadać z teamem?
+ Nieprawda. Jest, bardzo często zauważyłem u nas w zespołach, robiąc sobie, jak to się nazywa, focus session, coś w tym stylu,
+ że po prostu mają oznaczone na slaku, że od tej o tej godziny nie odpisują na wiadomości, skupiają się na kodzeniu, tyle.
+ To już jest moment taki, wiesz co, gdzie tego slaka musimy zacząć traktować, jak kiedyś się traktowało maile,
+ że maile, nie sprawdzasz ich co chwilę, tylko masz, nie wiem, od 9.00 siadasz, sprawdzasz maile, o 13.00 siadasz, sprawdzasz maile, nie?
+ Bo kiedyś ludzie mieli taki nawyk, że sprawdzali te maile co 5 minut, wpadał nowy mail i już się przełączali, robili coś innego niż przed chwilą, nie?
+ Także te komunikatory też są teraz takie dość odrywające nas od pracy.
+ No i takim jeszcze wspomaganiem tutaj jest dobre takie monitorowanie tego czasu na co my robimy. Albo ta metoda Pomodoro na przykład, nie?
+ Że włączamy sobie ileś tam minut na fokus, ileś minut przerwy, robimy coś innego.
+ Ostatnio w moim biurku odkryłem, tak, w biurku mam taki feature, który co 40 minut każe mi zmienić pozycję, że albo mam wstać, albo mam usiąść.
+ Dzięki Bogu nie to poradzicie prądem.
+ Dzięki Bogu nie. Dzięki Bogu jeszcze tego nie ma.
+ O, ale wiesz, no to jest idealny przykład, nie? I ludzie powinni z tego korzystać i się tego nauczyć. Ten fokus, przerwa. Fokus, tak jak działa, nie wiem, szkoła, tak? Studia, cokolwiek.
+ Znaczy gdzieś czytałem, że taki, znaczy wiem, że zaraz wszyscy powiedzą, że się mylę, nie? Ale, bo można kodzić przez 5 godzin ciągiem, jasne.
+ Ale wydajny spad.
+ Natomiast słyszałem, że właśnie dowolne spotkania powinny trwać mniej więcej 40-50 minut, potem tracimy fokus. Musi być 10 minut przerowy.
+ I często widzę to, jak organizujemy warsztaty, to właśnie są bloki po godzinę, gdzie 10 minut, 5 minut to jest przerwa wyliczona w każdy z tych bloków.
+ Dokładnie, dokładnie, bo tak, możesz sobie zrobić warsztat na 2, 3, 4 godziny, ale ludzie z tego więcej niż połowy nie wyniosą.
+ No dobra, a co ze stresem? Bo wiesz, organizacja pracy, komunikacja angielska, feedback, fajnie. I dochodzimy do tego momentu stres. Co można robić, żeby nauczyć się radzić ze stresem?
+ Pić.
+ No dobra, to jest hardcore, tego nie robimy.
+ Ja żartowałem, nie, tego nie popieramy.
+ Bo ja mam pewną rzecz, która bardzo często jest polecana właśnie po to, żeby zachować taką czystość umysłu i tak dalej.
+ Ja bym tu obstawał ten trochę taki work-life balance.
+ Work-life balance, ale jest jeszcze jedna rzecz. I to wszystkich po prostu rozwala. Nauczyć się medytować.
+ Super rzecz.
+ Naprawdę. Nauczyć się medytować. 15 minut, jak widzimy, że jest gorąca sytuacja, a 15 minut nas nie zbawi, naprawdę. To jest 15 minut, które ok, chwila spokoju, zastanówmy się, przemyśmy, oczyśmy umysł i wróćmy z nogu.
+ I tak, żebyśmy się zrozumieli, nie? Bo ja wiem, co ludzie sobie teraz myślą, bo ja dokładnie tych samych technik stosowałem, jeśli chodzi o walczenie ze stresem, czyli ta medytacja, kontrola oddechu, bla, bla, bla.
+ Nie, nie przebieramy się w żadne łachmany, nie robimy kwiatu lotosu.
+ Ej, no co ty, ja myślałem, że, wiesz, że to zawsze jest tak, że, wiesz, rączki na bogi, a...
+ Wiesz co, ale ja kiedyś miałem takie wyobrażenie o medytacji, nie? I naprawdę byłem na jakichś warsztatach i ktoś tam pokazał jakieś tam właśnie kontrola oddechu i tak dalej.
+ To były warsztaty w ogóle niezwiązane z programowaniem, to były warsztaty biegowe, nieważne.
+ I właśnie była kontrola oddechu i takie wyciszenie się na 15 minut, żeby uspokoić ciało, naładować energię i jedziemy dalej, nie?
+ Jakby mi ktoś teraz kazał zrobić kwiat lotosu, to nie wiem, czy to by było...
+ Mi się zapytał, w której doniczce.
+ Dokładnie, dokładnie. Ale właśnie, tak jak mówię, no te tematy medytacji, kontroli oddechu, takie uspokajanie się, to mocno pomaga.
+ No a jeżeli naprawdę czujemy, że jesteśmy już mocno nabuzowani, to prosta rzecz.
+ Jeżeli ktoś nie grał w Squash'a, polecam, bardzo fajna gra.
+ Aktywność fizyczna przede wszystkim.
+ Generalnie aktywność fizyczna, wyjście na dwór, pobieganie, pojeżdżenie na bowerze.
+ Nawet spacer, cokolwiek, przewietrzenie głowy, nie?
+ Cokolwiek, to wszystko działa.
+ W szczególności w tych takich sytuacjach, kiedy widzimy, ok, jest ciężko, dobra, reset.
+ Dokładnie, dokładnie.
+ No i ta rzecz, o której też wcześniej wspominałem, work-life balance, czyli wychodźmy z tej pracy, nie?
+ Bo ludzie często to robią, mimo tego, że skończą pracę o 15, 16, 17.
+ Dalej mają w głowie pracę i nie potrafią po prostu zrobić sobie tego przyłącznika, chociaż na chwilę, wiesz, co chodzi, żeby się wyłączyć.
+ Teraz myślę, że to jest w ogóle ciężkie, nie, bo wszyscy teraz mają pracę w domu.
+ Tak, dokładnie, to jest w ogóle kosmos.
+ I tak naprawdę, co, jeszcze w szczególności, jeżeli pracujesz na tym samym kompie, na którym, który jest twoim prywatnym, to już w ogóle, co, nawet nie możesz go zamknąć.
+ Tak, tak, no ja ci powiem, ja jeszcze kiedyś robiłem taki bardzo duży błąd i pracowałem w sypialni.
+ O kurczę.
+ Więc ja wstawałem, byłem w pracy, chładłem się spać, ja byłem w pracy, nie, i nie potrafiłem, nie potrafiłem odpocząć.
+ Dla mnie lekarstwem było to, że ja sobie wynająłem biurą, no.
+ Ale to widzę, to usłyszałem, że to jest dość popularne właśnie, że ludzie zaczynają właśnie jakieś co-workingi czy coś.
+ Chodzi o to, żeby mieć ten moment zamknięcia drzwi, nie?
+ Dokładnie.
+ Że ok, zamknąłem drzwi, praca się skończyła, idę do domu, nie?
+ Musi być ten switch off, po prostu przełączamy się, nie jestem w pracy, bo po prostu przeładujemy się tym i to właśnie powoduje stres, to powoduje zmęczenie, brak motywacji do pracy.
+ Tak, no ostatecznie to, tak żebyśmy tutaj mieli dobry kontekst, wszystko, praca nad właśnie tymi umiejętnościami miękkimi, to jest między innymi też coś, co wpłynie na nasze zadowolenie znacznie, zadowolenie z pracy i z tego, jak tak naprawdę sobie tutaj potrafimy ze wszystkim radzić.
+ No a to tym samym będzie też, bo jest ten słynny temat wypalenia zawodowego, nie?
+ O, tak.
+ Na prawdę to jest coś, co pozytywnie wpływa na to, żeby właśnie się nie wypalić.
+ Nie może ci się znudzić.
+ Dokładnie, nie może ci się znudzić, tak jak nam się nie nudzi ten podcast.
+ Dobra, Andrzej, myślę, że możemy zamknąć powoli już ten temat.
+ Z mojej strony jedyne, co mogę dodać to, że przez lata uważam, że zaniedbywaliśmy ten temat umiejętności miękkich.
+ Teraz fajnie, że to wszystko wychodzi, fajnie, że staje się popularne i widać, że nawet coraz więcej firm rzeczywiście potrafi z tego szkolić,
+ a nie tylko mówić, że ok, trzeba, zachowywujemy work-life balance i tyle, nie?
+ Że naprawdę zaczynają działać i prowadzić szkolenia chociażby wewnętrzne w zespołach,
+ jak tak naprawdę sobie radzić z takich, z konkretnymi sytuacjami, jak sobie organizować pewne rzeczy, nie?
+ Tak, a ja ze swojej strony jeszcze dodam, że też nie stawiajcie na to, że ktoś za was to wszystko zrobi,
+ tylko warto się właśnie tym tematem zainteresować, samemu też spróbować sobie poukładać to życie pracy i życia prywatnego,
+ korzystać z narzędzi, kalendarzy, pomodoro, czytajcie nawet artykuły w Internecie cokolwiek,
+ ale musicie się też sami tym zająć i będzie wam o wiele, wiele łatwiej.
+ Tak, i pamiętajcie, że te umiejętności miękkie są tak samo ważne jak umiejętności techniczne.
+ Na którymś etapie okaże się, że łatwiej jest kogoś nauczyć nowych rzeczy technicznie,
+ niż nauczyć tych elementów miękkich. Im wcześniej zaczniecie, tym lepiej tak naprawdę dla was, nie?
+ To jest bardzo dobra inwestycja w przyszłość.
+ Tak, zgadzam się. I jest to też bardzo oceniane u pracodawców.
+ Dokładnie. Dzięki wielkie w takim razie.
+ Do następnego razu standardowo zachęcamy was do wysyłania propozycji tematów na podcast małpa.tsh.io.
+ Możecie dołączyć do naszego Discorda.
+ Dokładnie.
+ tsh.io/programowanko
+ Tak, dokładnie. Tam również jest specjalny kanał, na którym z chęcią posłuchamy,
+ co tak naprawdę, o czym chcielibyście usłyszeć.
+ No i co? Standardowo...
+ Suby, lajki, komentarze.
+ Suby, lajki, komentarze. Wszystko to czytamy, staramy się odpisywać.
+ No i również staramy się robić ten podcast w taki sposób, żeby były tutaj treści, które interesują was.
+ Dzięki wielkie i do usłyszenia.
+ Cześć.
+ Napisy stworzone przez społeczność Amara.org

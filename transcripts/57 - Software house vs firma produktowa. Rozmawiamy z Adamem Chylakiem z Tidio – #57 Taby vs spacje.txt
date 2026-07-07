@@ -1,0 +1,438 @@
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie". Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie budujemy aplikacje, no a po godzinach robimy ten podcast, dzielimy się z wami wiedzą,
+ zbieramy tak naprawdę całe nasze doświadczenie projektowe po to, żeby tak naprawdę pomóc wam w wejściu bądź podbiciu swoich kompetencji w IT.
+ Dzisiaj wyjdziemy z trochę innym tematem niż normalnie. Nie będzie on techniczny, ale też nie będzie bardzo miękki, powiedziałbym, że jest gdzieś pomiędzy.
+ Ale będzie bardzo ciekawy na pewno dla osób z IT.
+ Tak, będzie ciekawy dla osób z IT, ponieważ będziemy rozmawiali o różnicach pomiędzy pracą w Software House oraz w firmach produktowych i czym tak naprawdę to się objawia.
+ No, my z Andrzejem jesteśmy z ekspertami z tematów Software House'owych, nie ma co ukrywać.
+ Dokładnie.
+ Natomiast nie jesteśmy ekspertami z tematów produktowych i dlatego mamy gościa.
+ Jest z nami Adam Hilak, Inżyniering Manager z firmy Tidio. Adam miło, miło cię witać.
+ Miło tu być, dziękuję i dzień dobry wszystkim.
+ Witamy serdecznie.
+ Tak, ja standardowo mam nadzieję, że tak samo radosny będziesz po tym odcinku.
+ Też mam taką nadzieję, no tak myślę, że tak.
+ Będziesz na pewno.
+ Na końcu zrobimy ankietę.
+ No, dla mnie zawsze jest wystoło, więc będzie dobrze.
+ No dobra, Adam, tak na początek, nie, trochę o sobie, trochę o Tidio, czym się zajmujecie, czym ty się zajmujesz, jak tak naprawdę wygląda twoja historia.
+ W Tidio jestem od siedmiu, ośmiu miesięcy jako Inżyniering Manager, w związku z tym gdzieś zarządzam trzema, trzema zespołami.
+ Wcześniej background mocno w firmie finansowej, nieciśle produktowej, no obecnie, i to był też jakiś taki trochę mój cel, żeby przejść do firmy produktowej.
+ Po prostu od, no, w sumie od jakiegoś czasu ta praca przy produkcie wydawała mi się ciekawa, no i taka też się okazała w praktyce.
+ Ale tutaj chciałbym jedną rzecz dodać, w firmie finansowej nie pracowałeś jako finansista.
+ Nie, nie, to też była praca w IT, też przy dewolopmencie, jak najbardziej, jednak, no, charakter, no dzisiaj mówimy o firmach produktowych i software'owych,
+ więc tutaj to jest jeszcze troszeczkę inny rodzaj, bo to jest wytwarzanie na potrzeby wewnętrzne firmy i tak jak mówiłem, to też od jakiegoś czasu bardzo mi się podobała ta ścieżka dziś pracowania w firmie produktowej.
+ No i właśnie, no i teraz jesteś w Tidio, to czym tak naprawdę zajmuje się Tidio?
+ Tidio tak naprawdę pomaga zwiększać sprzedaż poprzez obsługę klienta, sprawniejszą obsługę klienta i to jest ten główny cel, a robi to poprzez wytwarzanie e-softu, który to umożliwia, czyli live chaty, czyli chat boty, czyli asynchroniczna konwersacja, czyli ticketing i tego typu narzędzia.
+ No, czyli od razu jeżeli kogoś interesują właśnie takie tematy przetwarzania dużej ilości tekstu, websokety, tego typu tak na pewno rozwiązania, no to ciekawa propozycja dla każdej osoby, która chciałaby w takim kierunku się rozwijać.
+ Tak, to na pewno dużo danych, dużo wyzwań z ilością danych, ale też mocny rozwój, mocny rozwój produktu w oparciu właśnie o, z jednej strony potrzeby klientów, ale z drugiej strony właśnie też o te dane i gdzieś taką wiedzę specjalistyczną też product managerów.
+ Na samym początku powiedziałaś takie ciekawe zdanie, że właśnie ty sam chciałeś przejść z takiej firmy, która nie jest do końca produktowa w takim rozumieniu, do firmy produktowej, żeby właśnie być bliżej tego.
+ No i to jest ciekawa ścieżka, bo to jest ścieżka, którą my też często słyszeliśmy, często widzieliśmy i to się wiąże z moim pytaniem. Czym tak naprawdę charakteryzuje się praca przy produkcie, że aż tak cię zachęciła, żeby zrobić właśnie taki krok?
+ Praca przy produkcie? No to przede wszystkim praca przy tym produkcie, a nie jakimś projekcie można powiedzieć. I tutaj to, co mnie zachęciło, to przede wszystkim właśnie bazowanie na danych. To, co mnie ciekawiło, to właśnie rozwój oprogramowania w oparciu o dane takie masowe, można powiedzieć, niż konkretne wymagania pojedynczego klienta.
+ I tutaj cały szereg danych jest badany właśnie pod tym kątem, w którą stronę iść z developmentem, w jaki sposób i tak dalej. Wiadomo, to nie jest takie tylko w oparciu o te dane, bo tutaj też taka wiedza ekspercka jest istotna, rozmowy po prostu z klientami.
+ Ale ten rozwój produktu, czy rozwój softu w ogóle w takiej firmie produktowej jest w oparciu o troszeczkę innego rodzaju, można powiedzieć, takie drivery czy wymagania niż jak to wygląda chociażby w firmie, gdzie ten soft jest budowany na potrzeby wewnętrzne. W software house pewnie też trochę inaczej jeszcze.
+ W software house powiedziałbym, bo to, co teraz mówisz, to jest takie, że kierujemy się informacjami, które właśnie takimi wskaźnikami, które na bieżąco biznesowymi trochę, które śledzimy i na podstawie tego idziemy w odpowiednim kierunku.
+ W software house również budujemy jakieś aplikacje wewnętrzne i to jest właśnie ta sytuacja, o której powiedziałaś wcześniej, że coś tam masz na potrzeby własne, to nie do końca jest traktowane jako taki produkt sprzedawalny na zewnątrz.
+ Z drugiej strony to również będzie miało pewne wartości, to również będzie miało pewne metryki, które śledzimy.
+ Natomiast jeżeli chodzi o normalne projekty, no to przyznam, że w zależności od klienta albo możesz się spodziewać, że będziesz miał te dane na bieżąco dostarczane, będziesz miał nawet może do nich wgląd.
+ Jednak bardzo często rzeczywiście to jest zebranie pewnych wymagań, które pierw sami w ogóle musimy sobie wyciągnąć, dlatego dość istotne jest ta umiejętność, takie wyciągania danych.
+ Tak, tak, tak, to na pewno jeżeli jest taki klient, który po prostu chce coś stworzyć, no to w jakiś sposób trzeba te wymagania od niego wyciągnąć, ale też skonkretyzować i tak dalej.
+ Tutaj w firmie produktowej chociażby, no to jeżeli mamy sobie jakieś takie też kroki w ogóle używania tego naszego oprogramowania, no to pierwszy to jest jakiś tam setup, czyli że np.
+ ilu użytkowników, to jest też taka chemetyka już produktowa, ilu użytkowników w ogóle przeszło to, żeby mieć, zainstalować sobie ten widget np. chatu na swojej stronie.
+ No i to jest zmierzone, no i jeżeli jakiś tam odsetek nie przeszedł, no to też jest patrzone, ok, dlaczego, być może to się trudno jakoś robi, być może w tej konkretnym jakiejś sytuacji to to jest jakieś niedziałające.
+ Później z kolei jest też jakaś adopcja tego wszystkiego, czy tam aktywacja można powiedzieć, czyli ok, w przypadku akurat chatu, no to czy w ogóle zaszła konwersacja na czacie, że ktoś napisał i ktoś odpowiedział, no to jest też taki drugi krok tego używania tego produktu.
+ No i znowu jest tak, może być, że ktoś ok, przeszedł setup, ma ten widget na swojej stronie, ale tam nigdy nie zaszła konwersacja i znowu jest też takie badanie pod tym kątem, ok, dlaczego nie zaszła i z tego mogą wynikać jakieś konkretne też później zmiany w samym programowaniu.
+ I tych metrów tam jest wiadomo ileś, to jeszcze pewnie do tego wrócimy, ale mówmy tutaj to też pod tym kątem jest duży taki fokus, a jeżeli chodzi właśnie o takie wymagania pojedynczego klienta, no to ok, są klienci z którymi po prostu się spotykamy i dyskutujemy o ich potrzebach i tak dalej, ale to nie jest tak, że oczekujemy od niego jakieś formy dokumentów, wymagań i tak dalej.
+ Andrzej, czy jednak nie uda ci się przemycić dodatkowych feature'ów?
+ Trudno, ale właśnie mówisz o tym kliencie tutaj. Ja bym podszedł jeszcze troszeczkę inaczej, ja też jestem waszym klientem, darmowym, bo darmowym, ale jestem.
+ Najlepszym.
+ Ale najlepszym.
+ Kwestia czasu.
+ Kwestia czasu, to prawda, ale właśnie mówisz o tej pracy z klientem i chciałbym tutaj podpytać teraz jak zespół produktowy, ten deweloperski już, czy on ma kontakt z tym klientem końcowym, czy macie jakąś, nie wiem, warstwę pośrednią, na przykład, że nie wymienisz zespół, który tam tylko rozmawia z klientem.
+ Jak to u was wygląda? Ja ci zaraz powiem jak to wygląda u nas.
+ Na co dzień wprost nie ma takiego, wiadomo, są sytuacje kiedy ktoś z deweloperów bierze udział w spotkaniu z klientem na przykład, ale to nie jest taki standard, że to tam na jakiejś dużej ilości deweloperów to dotyczy.
+ Więc ten kontakt jest raczej poprzez właśnie, czy to PM-ów, czy support, bo klienci też zgłaszają pewne uwagi na support, product managerowie rozmawiają też z klientami o ich potrzebach i raczej to są takie źródła informacji na ten temat, plus właśnie wiele różnych metryk.
+ I o tych metrykach może jeszcze powiem później, ale tak, jeżeli chodzi o to, to wprost nie ma takiego i to też troszeczkę wynika ze skali, bo tam są dziesiątki tysięcy klientów, więc to też nie jest tak, że deweloperzy byliby w stanie w ogóle coś takiego.
+ I sami product managerowie też muszą wybierać konkretnych klientów. Adam ja też myślę, że bym współczuł, jeżeli bym musieli rozmawiać z Andrzejem. Adam sobie załatwił. Musielibyście mieć dodatek za trudne ważne prace.
+ Znaczy, na stronie TDO jest czat i można to o czacie porozmawiać. Pogadaj z deweloperem. Jeśli nazwasz się Andrzej, to nie korzystaj z tego czatu. Nie, ale to też jest inna działka, która w TDO funkcjonuje, to jest cały support, bo wtedy jest oczywiste, że klienci mają jakieś swoje tam problemy, pytania i tak dalej, jak coś zrobić, bo może po prostu nawet nie wiedzą, że coś takiego jest.
+ No, ale właśnie zmierzałem do tego, czy w firmie produktowej deweloperzy też mają to takie proxy do klienta końcowego, bo my jednak w software house to proxy mamy. Naszym klientem tak naprawdę jest firma, która zleciła nam wykonanie usługi.
+ Nie mówię, że nigdy, ale rzadko kiedy mamy kontakt z klientem końcowym. To zawsze spoczywa właśnie tam na barkach naszego klienta, który nam zlecił usługę. I wydaje mi się, że tutaj od strony deweloperskiej to będzie dość zbliżone podejście do pracy tego dewelopera.
+ Tylko, że oni mają nad sobą was, czyli jakiś tam management, jakiś product ownerów, jakiś biznes analityków, którzy są bardzo blisko i są cały czas dostępni.
+ Właśnie biznes analityków jako takich nie ma takiej roli też, ale to tak, z jednej strony ten klient faktycznie jest, można powiedzieć, za jakimś proxy, ale z drugiej strony to jest coś, do czego już wracam, czyli te miary, bo też opomiarowujemy zachowanie klientów, opomiarowujemy dobra, gdzie się zatrzymał, gdzie miał problem i to od dwóch stron, bo z jednej strony są operatorzy czatu, czyli ci nasi klienci można powiedzieć, którzy płacą za to rozwiązanie.
+ A z drugiej strony są klienci naszych klientów, którzy z tego czatu korzystają. I to też jest za każdym razem przy dewelopmencie, chociażby, są decyzje, ok, dodajemy taką funkcjonalność albo taki produkt, no bo to też nie jest jednolity produkt, można powiedzieć to jest rodzina produktów pod jednym brandem, bo są różne produkty dostępne w zależności od też różnych uruchomionych opcji i tak dalej w tym jednym produkcie.
+ Ale też tam przy okazji dewelopmentu zawsze jest rozmowa ok, to dorabiamy coś takiego, no to co chcemy wiedzieć na temat użycia tego, czy jak klient tam kliknie, czy jak coś wykona jakąś akcję, jak ona się zakończy i tak dalej i to są takie już właśnie tematyki też produktowe ściśle, więc też w ten sposób troszeczkę poznajemy, bo często to też jest tak, że to są jakieś pewne założenia co do kierunku rozwoju tego produktu, bo właśnie nie ma klienta, który by przyszedł,
+ takiego powiedzmy, który gdzieś płaci za to rozwiązanie i on mówi ma tak być, no i można dyskutować czy to na pewno dobrze czy nie, tutaj tych klientów jest wielu, więc czasami robimy pewien zakład, ok, zrobimy coś takiego, no i zobaczymy jak to będzie używane, w jakim kierunku to pójdzie, czy klienci na przykład tam będzie jakiś tam wizat czy coś, czy się będą zacinać na którymś kroku, czy się nie będą zacinać, czy to jest dla nich zrozumiałe czy nie i też jeżeli chodzi o tą pracę produktową,
+ to jest wiele dyskusji właśnie na tym też poziomie samego takiego interfajsa, bo mamy dyzajnerów i tak dalej, ale tutaj deweloperzy też byłem czynny udział w tym, żeby ok, ale czy ten tekst na pewno będzie zrozumiały, czy on na pewno pokazuje, czy mówi o tym co ta funkcja robi, no bo to jest bardzo istotne z punktu widzenia znowu adopcji takiej funkcjonalności, że ktoś ok, widzi, że jest, ale rozumie po co jest i zaczyna jej używać.
+ To tutaj ja widzę takie dwa ciekawe punkty, o których fajnie powiedzieć, jak to wygląda u nas, jak to wygląda w social house, bo to co jest taką fajną przewagą bycia w produkcie, to jest bliskość właśnie tych wszystkich miar, bo praktycznie wszystkie firmy produktowe opowiadają o tym, jak tak słuchamy, że deweloperzy właśnie mają w pewnym stopniu wgląd do tych metry, dzięki temu mogą w pewnym stopniu rozumieć,
+ jak dobrze performuje cały system, cały produkt, czy feature, który teraz dalej rzeczywiście jest używany, gdzie w naszym wypadku często jesteśmy trochę odcięci od tego, bo tak naprawdę to nawet w ogóle ciekawie widać, popularnym rozwiązaniem są zespoły hybrydowe, że jest zespół, część osób jest od posłania klienta, część zespół, część osób w zespole jest w posłanie naszej, uzupełniamy się wzajemnie kompetencjami,
+ ale widać potem taką prostotę, kto ma pełny zestaw informacji kontra my mamy pewne informacje, ale nie mamy wszystkich, czasami po prostu widać tutaj taki rozjazd ukierunkowania, natomiast to, co mnie zaskoczyło, to technicznie proces deweloperski, jak tak słucham, to jest bardzo podobny,
+ bo w naszym wypadku, właśnie jak przychodzi właśnie ten przykład, co wiedziałeś z tekstem, czy ten tekst, czy kopii, które będziecie wykorzystywać jest odpowiednie, to w naszym wypadku to właśnie jest przegadywane, zazwyczaj właśnie na warsztatach, na jakichś refinementach, gdzie my właśnie po, powiedziałbym trochę, latach doświadczeń właśnie doszliśmy do tego, że ok, trzeba się też zainteresować tym aspektem takim stricte biznesowym,
+ i to powoduje, że właśnie takie rzeczy też się pojawiają, natomiast nie będę ukrywać, to nie jest tak, że każdy software house tak robi, to bardzo często to jest dalej w obecnych czasach, że masz taką książkę magiczną, to jest dokumentacja, specyfikacja, to macie zrobić, jeżeli tam jest napisane, że tekst ma być Lorem Ipsum, to ma być Lorem Ipsum.
+ Tak, i tutaj, no praca w studio to zupełnie tak nie wygląda, w sensie tutaj nikt nie oczekuje, nawet i, no nie wiem, ciężko mi sobie wyobrazić taką sytuację, że ktoś spisuje parastronicowy dokument z wymaganiami i z tym przychodzi i mówi, dobra, zróbcie.
+ Ta współpraca to jest zespół deweloperski de facto, czy ten zespół, który wytwarza programowanie, to jest zawsze UX designer, to jest PM, to są deweloperzy, to jest QA i oni razem tak naprawdę dążą do tego, żeby to co zrobią, no to miała jakąś wartość dla klienta i tutaj właśnie jest, jeżeli chodzi znowu o te metryczki.
+ To wejdźmy może w to od razu, nie, że o jakich metrykach mówimy.
+ Ok, no to właśnie, teraz jeżeli chodzi o te metryki, to tak jak gdzieś tam wcześniej wspomniałem, no to też są różne kroki, jeżeli chodzi o sam produkt i etapy, kiedy się co mierzy, no to jest ten krok setupu, czyli właśnie, że klienci, co już też mówiłem, w ogóle sobie instalują jakiś tam widget w przypadku Tidia.
+ Później jest ten etap takiej adopcji, czyli faktycznie zaczynają tego używać i w jakim stopniu.
+ Następny, no to też może być już takie patrzenie na tą retencję, czy jakby ci klienci używają i odchodzą, czy nie odchodzą, jaki procent odchodzi tych klientów albo wręcz porzucają jakoś funkcjonalizm, znaczy zaczęli coś używać, no ale widzimy po jakimś czasie, że dalej używają oprogramowania, a akurat z tej funkcjonalności zazygnowali i to znowu jest jakiś sygnał do tego, że może z tym klientem porozmawiać, żeby się dowiedzieć.
+ Albo przyjąć jakiś zakład, że okej, bo tam faktycznie widzimy, że może ciężko się tego po prostu używa, jakoś niewygodnie cokolwiek i też taką istotną metryką na końcu jest, to chociażby, nie wiem, no wszyscy znamy duży soft do zarządzania taskami, bardzo popularny, ale może niekoniecznie zawsze byśmy chcieli go używać.
+ I dlatego jest taka metryka jeszcze NPS-owa po prostu, czy taka okoła NPS-owa, czyli na ile klient jest w ogóle zadowolony, bo też może używać, no ale on może nie być szczęśliwy z tego powodu.
+ To jest ciekawe, bo w naszym wypadku my tak naprawdę musimy się interesować dwoma NPS-ami. Po pierwsze musimy rozumieć NPS my i nasz klient, nie, czyli jeżeli na przykład robimy, nie wiem, dla firmy X, to jaki jest, jak ta firma jest zadowolona z naszych usług, a z drugiej strony też musimy się interesować NPS-em, firma X kontra klient końcowy.
+ Więc tak naprawdę śledzimy dwie metryki tylko po to, żeby mieć pewność, że spoko, nasz klient może być zadowolony z tego co robimy, no ale produkt, który robimy ostatecznie jest do niczego, nie?
+ No tak, no ale to tutaj, jeżeli zrobimy coś co jest do niczego, no to też od razu to widzimy, no bo klienci najzwyczajniej w świecie będą to widzieć, nie będą tego używać i to też jest wtedy jakiś tam sygnał, trzeba to przerobić, trzeba to schować, bo nie trafiony zakład.
+ To teraz mnie zastanawia, czy, bo w jednej firmie widziałem coś takiego, że wiesz był taki, to jeszcze było w czasach przedpandemicznych, czyli wszyscy pracowali na miejscu, biuro, ogromny telewizor i tam szereg metryk, tak pokazanych na bieżąco tutaj ilość sprzedanych, tych rezerwacji tutaj, aktualnie ilość klientów na stronie, macie takie coś?
+ Może bez takich ekranów, ale są dashboardy, które to agregują, które są gdzieś tam poukładane też po różnego rodzaju produktach i można sobie to przejrzeć, tak, to są takie dashboardy, ale tak jeszcze właśnie wracając do tych metryk i tego patrzenia na to,
+ ja pójdę po też takich dashboardów, no to istotne jest, jak na przykład często jest coś używane, ale też kiedy jest to używane, bo może być, że ok, coś w tym miesiącu zostało użyte tysiące razy, no i super, ale na przykład tylko w niedzielę, bo się okazuje, że akurat w niedzielę nie działa coś innego i dlatego jest to używane.
+ Na przykład, nie wiem, bo nie działa konwersacja live, no to wtedy jest duże użycie ticketingu na przykład, nie, czyli tej konwersacji już takiej asynchronicznej komunikacji, więc to jest tylko przykład, tak nie jest, żeby nie było, ale to też jest istotne właśnie, że jak często jest używane, ale też kiedy, bo to różne mogą być powody, że akurat ta część funkcjonalności jest wtedy częściej używana, daje to jakiś tam insight i to są właśnie takie te metryki, można powiedzieć, produktowe,
+ które no zapinamy przy developemencie do odpowiednich funkcjonalności.
+ U nas to nazywamy trochę takim kontekstem, nie, że mamy pojedynczych metryk pełno, nie, że właśnie widzimy, co zostało, kiedy, w naszym przypadku są to raczej metryki związane z produktywnością, są to metryki związane z tym, jak operujemy jako firma, jak operujemy jako zespoły, nie, ale ukazuje się, że wiesz, co z tego, że masz surowe dane, że nie wiem, w tym miesiącu, nie wiem,
+ zrobiliśmy tyle i tyle zadań, tak szybko byliśmy w stanie zmerżować, a w tym miesiącu mniej, jeżeli nie rozumiesz kontekstu, że na przykład, nie wiem, w maju dowiedzieliśmy 100 tasków, w czerwcu 30, no, ale okazuje się, że w czerwcu połowa zespołu, albo 3/4 zespołu było na uglopie, nie, i to są takie eventy, które potem trzeba nałożyć na tą linię czasową, to jest coś, co powiedziałaś, że właśnie, dobra, mamy, system ticketingu był użyty częściej,
+ ale chwilę wcześniej był event, że coś tam nie działało, nie.
+ Tak, no, ale to właśnie, to są tematyki produktowe, a ty też już mówisz o takich matykach, no, bardziej deweloperskich, no i tutaj też faktycznie tak jest, że działamy sobie w spintach, czy na kanbanie, to gdzieś tam w kadencjach, w zależności od zespołu i potrzeb, ale tutaj, no, to też patrzymy na to, i jakby nie patrzymy na to, ile story pointów, i czy rosną, tak, czy ile tasków, i czy co tydzień ma być o 2 taski więcej, bo to akurat,
+ no, troszeczkę nie do końca pokazuje dobry kierunek, ale na przykład, czy osiągnęliśmy ten cel, na który zespół się umówił, że dowiezie, i ten cel, no, w zależności, wiadomo, od rodzaju prac, no, ale on często jest taki też zahaczający, już jakiś taki efekt biznesowy, że po prostu klient może czegoś użyć.
+ I tutaj, więc tak naprawdę sprawdzamy sobie przewidywalność zespołów na tej podstawie, bo ok, to ile tych, powiedzmy, story pointów wzięli, ile z tego dowieźli, ale też, czy cel został osiągnięty.
+ I to są dwie miary, które mogą coś pokazywać, bo może być tak, że też zespół, no, jest bardzo optymistycznie podchodzi i, powiedzmy, bierze dwa razy więcej story pointów cyklicznie niż dowozi, no, to jest jakiś temat na retro chociażby, żeby o tym porozmawiać, no, ale z drugiej strony, no, to jest też z tym celem, bo być może tych wszystkich punktów tam, co prawda, nie wziął, na które się zakomitował, no, ale cel za każdym razem jest dowieziony, więc sprintu, który dotyczy już tam konkretnej funkcjonalności,
+ i to też jest jakaś kolejna miara. Też, jeżeli chodzi o same takie metryki, to jest, no, cała dora, można powiedzieć, no i głównie, co by nie było, no, to spojrzenie na psych time i na lead time i czas review i tak dalej,
+ bo tutaj akurat video review podlega każdą, każda zmiana. Nie ma takich review, można powiedzieć, automatycznych, bo tam nie wiem, są dwie linijki kodu, to może niech to automatycznie zrobili.
+ - To jest ciekawe, bo ostatnio coraz więcej firm właśnie opowiada o tym, że próbuje automatyzować, że podpinać systemy do automatyzacji Code Review, które na podstawie tego, jakie były patterny do tej pory,
+ automatycznie są w stanie określić, czy ta perka przejdzie w takiej postaci, jak jest, czy będzie musiała być zmodyfikowana. Naprawdę są do tego już systemy, są do tego bot.ai, które potrafią nauczyć się pewnych zachowań.
+ Z drugiej strony można to wykorzystać w taki ciekawy sposób, że jak już się wie, że ten bot jest, to trzeba klikać cały czas, a prób, on się nauczy, że wszystko przechodzi.
+ - Właśnie, żeby znowu nie robić tak pod to, jak jest bot wytrenowany. Ale nie, tutaj faktycznie każda PR-ka wymaga spojrzenia i to też nie jest zawsze takie oczywiste,
+ ale nie wszyscy deweloperzy mogą brać udział w tym review. Nie jest tak, że jest wyznaczony jakiś grono ludzi, w zależności, nie wiem, od stażu czy stanowiska, tylko faktycznie jesteś deweloperem, bierzesz udział.
+ - Ale wydaje mi się właśnie, że o tym mówiliśmy, że każdy powinien w zależności od poziomu i że jeżeli jest zrobiona po prostu taka wybrana grupa mędrców, którzy mogą jako jedyni tam określać,
+ to bardzo szybko podejrzewam, żeby wam... Właśnie powiedziałaś o dwóch ciekawych wartościach, lead time i cycle time i podejrzewam, że jedna i druga wartość bardzo szybko by wam znacznie wzrosła.
+ - Tak, no ale to są te twarde dane, żeby wzrosła, ale z drugiej strony sam NPS wśród deweloperów też nie wiem, żeby nie zmalał. I wiadomo, w każdej firmie jest tak, że są ludzie,
+ którzy są takimi mentorami dla innych i oni naturalnie częściej gdzieś będą występować w tych prośbach o review, ale nie jest to tak, że tylko oni mogą.
+ - Tak, tak, no a poza tym ci młodzi koledzy też muszą się z czegoś uczyć tak naprawdę i to jest bardzo wartościowe miejsce, gdzie można poznać i różne części projektu i czerpać wiedzę, jak coś należy zrobić poprawnie.
+ - Tak, tak, dokładnie, bo też dokumentacja dokumentacją, no ale podczas przeglądu no to wychodzą już takie rzeczy, które być może czasami nie ma ich w dokumentacji, czasami są tam nieaktualne, albo po prostu ktoś czegoś nie przeczytał, a tutaj no to jest od razu, nie, taka informacja zwrotna w formie jakiejś tam konwersacji, to jest też nabywanie to wiedzy, takiej domenowej też, bo ktoś może przyjść bardzo mocny technicznie, no ale tą wiedzę domenową zawsze musi nabrać, bo co firma to troszeczkę inny przypadek.
+ - A właśnie, wiesz co, ja bym tutaj jeszcze przy tych zespołach, jak jesteśmy cały czas, jedna rzecz mnie jeszcze nurtuje, jak już macie wewnętrznie, z tego co wiem macie dużo tych developerów, możesz powiedzieć liczbę.
+ - Znaczy to całe tidio to jest około 180 ludzi, ale developerów jest około 60.
+ - No, jak macie to wewnętrznie podzielone na zespoły, jak sobie nad tym panujecie, macie to wydzielone na jakiejś, nie wiem, część produktu, jak to jest?
+ - Nie wiem, na przykład wiesz, że zespół chat, zespół bazy wiedzy i tak dalej.
+ - Tak, tak, to jest wydzielone według, według właśnie gdzieś tam fragmentów produktu, czy tak naprawdę tych takich podproduktów w tym produkcie i jeżeli sobie mówimy o takich,
+ nie wiem, o takich konwersacjach, tych takich typowych, to jest zespół, który gdzieś odpowiada za te konwersacje.
+ Jeżeli jest na przykład wspomniany ticketing asynchroniczny, asynchroniczna komunikacja, no to jest zespół, który odpowiada za współpracę, czy tam za development też tego ticketingu.
+ Są też zespoły, które są takie nieściśle produktowe, no bo też gdzieś trzeba zadbać o jakąś tam sferę, nie wiem, związaną z bezpieczeństwem i tak dalej
+ i są zespoły, albo tak, albo są różne funkcjonalności, które są cross-produktowe, jakby one nie wynikają z konkretnej rzeczy w produkcie,
+ tylko nie wiem, na jakby tam sposoby logowania, autoryzacji na przykład.
+ Jakiś tam implementacja 2FA, no to to nie dotyka konkretnego miejsca w produkcie, tylko dotyczy całego produktu.
+ I są też takie zespoły, które dziś odpowiadają za takie, za takie implementacje.
+ A migrują deweloperzy między projektami wewnętrznymi? Czy raczej mają, wiesz, nauczyli się, to jest ich domena, ich bajka i po prostu siedzą tutaj, nie wiem, w tiketach
+ i nie chcą iść nigdzie indziej? Czy jednak zdarzają się takie migracje między, między produktami?
+ Zdarzają się, zdarzają się, ale bo to też ewoluuje, bo też część, jakiś produkt jest ważniejszy teraz, za pół roku jakiś inny będzie.
+ Wiadomo, że jakiś czas temu czy GPT tam zrobił cały hype na właśnie tego typu konwersacje tekstowe gdzieś z AI-em.
+ No to naturalnie gdzieś też taki kierunek, bo tego klienci oczekują też, no to też jest taki kierunek gdzieś tam rozwoju,
+ więc naturalnie te zespoły też troszeczkę się przekalibrowują, żeby robić coś pod to.
+ Ale tutaj bardzo istotne jest też to właścicielstwo gdzieś tam kodów i tak dalej przy tym wszystkim.
+ Właśnie to mnie zastanawiało, nie, bo dla mnie to jest, zawsze była dość istotna część firmy produktowej,
+ jeszcze jak pracowałem właśnie w firmie produktowej, to jednak czujesz taki ownership nad tym, co, co robisz, nie?
+ I to, to się wiąże z wieloma aspektami. Z jednej strony, że ok, czuję, że to jest takie twoje dziecko,
+ sam to zrobiłeś własnymi ręcoma, nie? I że za to odpowiadasz.
+ Z drugiej strony, jeżeli widzisz, że to nie działa, no to też musisz zareagować, nie?
+ Wydaje mi się, że ten mindset w firmach produktowych taki, że to jest moje, że ja muszę o to zadbać,
+ ja muszę tego pilnować, jest trochę bardziej rozbudowany niż w firmach właśnie takich software house'owych.
+ Tak, to na pewno ciężko takie spojrzenie, dobra, to teraz zrobię tam na skróty i przecież jakby tam, nie wiem,
+ jak klient coś znajdzie, to najwyżej się poprawi, no to tutaj, no jednak to spojrzenie na to,
+ na to właścicielstwo i na to, że, że my to robimy i jeżeli dojdzie do utrzymania, to też my to utrzymujemy,
+ no to powoduje jednak taką pętlę zwrotną, że no nie zbójdę teraz na skróty, bo co,
+ no za tydzień będę poprawiał błąd, bez sensu, nie? No to jakby zrobię teraz tak jak trzeba,
+ chociaż oczywiście to też nie jest tak, że, że tutaj, nie wiem, są miesiące, żeby tam po prostu
+ software craftsmanship uprawiać.
+ Właśnie to mnie zaczęło zastanawiać, jak to tak zaczęłeś powiedzieć, bo wiesz,
+ moje doświadczenia są trochę takie, że właśnie bardzo często ludzie pracujący w produktach
+ mają o wiele większe zrozumienie potrzeby, jak bardzo to jest istotne, żeby na przykład
+ ten feature dowieźć i to powoduje, że sami też potrafią właśnie trochę obniżyć koszt,
+ znaczy sprawić, że będzie dowiezione kosztem właśnie czegoś, w szczególności w startupach
+ to jest widoczne, w takich początkujących startupach, nie?
+ Tak, ale no tutaj też chodzi o taki balans, czyli żeby nie robić takiego overengineeringu
+ też na tym, co się robi, ale z jednej strony być może też od strony funkcjonalności,
+ żeby nie dostarczać wszystkiego naraz, tylko dać jakiś kawałek i właśnie zobaczyć,
+ jaka jest tego adopcja, jakie jest użycie tego, jak często ktoś tego używa
+ i dopiero wtedy też doradzić. I to jest takie właśnie, jeszcze tylko do końca,
+ taka troszeczkę pętla zwrotna, że ok, nie chcemy teraz strasznie dużo gdzieś tam
+ robić tego kodu, bo też nie chcemy wypuszczać całej funkcjonalności naraz,
+ chcemy dać troszeczkę, żeby sprawdzić w którym kierunku iść.
+ Czyli taki mindset mocno iteracyjny, że małe części, małe paczki, tak żeby zobaczyć,
+ ok, wypuszczamy coś, sprawdzamy czy działa, działa, lecimy dalej i na takiej zasadzie
+ po prostu oporować.
+ Tak, tak, tak, więc to też o tą jakość kodu wydaje mi się, że może jest łatwiej zadbać,
+ no bo to nie jest jakiś taki soft, który po prostu, no, bardzo dużo kodu muszę napisać
+ zanim ktoś zweryfikuje i powie, to to, to nie to, tylko faktycznie tutaj ta weryfikacja
+ jest bardzo cykliczna i w związku z tym pewnie tak dorabiając małe części,
+ no, łatwiej też znaleźć czas na refaktor tych poprzednich małych części,
+ żeby to faktycznie gdzieś tą jakość próbować utrzymać. Inna rzecz jest taka,
+ no, tak jakby dług technologiczny, wiadomo, po prostu jest.
+ No ale właśnie, to właśnie jak z nim jest, nie, bo myślę, że to…
+ Z nim się zarządza, pamiętam.
+ Tak, z nim się nie walczy, z nim się zarządza, natomiast właśnie dług technologiczny
+ to też jest jedno z takich tematów, które lubimy tutaj poruszać, nie,
+ bo bardzo często widzimy, że nieważne w jakim projekcie pracujemy, nieważne w jakim,
+ czy to jest firma produktowa czy nie, no to w którymś momencie dochodzimy do momentu,
+ kiedy ok, trzeba coś poprawić, ale jednocześnie priorytety są kompletnie inne, nie,
+ i jak to w takim razie u Was wygląda, nie, że, czy w ogóle jest możliwość wyjścia z takiego długu,
+ czy, czy jak w ogóle wygląda taki proces?
+ To na 100% to się nigdy nie da, zresztą to też zależy od jak sobie zdefiniujemy ten dług technologiczny,
+ bo, bo, bo z jednej strony mamy przestarzałą bibliotekę,
+ która nas nie bolała, dopki nie stała się przestarzała, a stała się przestarzała,
+ bo wyszła nowa, a może rok temu nie wiedzieliśmy, kiedy wyjdzie nowa,
+ no i tak w ten sposób się tworzy taki dług, ale to, mówię, zależy jak definiować,
+ można też po prostu gdzieś w kodzie pójść na skróty, no i z tego wynikają później problemy z performansem,
+ czy, czy z czymś, i tutaj dla mnie jest istotne, czy my ten dług zaciągamy świadomie, czy nieświadomie, nie,
+ czy, czy zaciąganie długu wynika z tego, że po prostu brakuje nam wierzy na jakiś temat,
+ czy wynika z tego, że ok, my się godzimy na to, my wiemy, że tak będzie,
+ że dla stu klientów to zadziała, dla tysiąca już nie, no bo teraz musimy to dowieźć,
+ więc w jakiś sposób sobie to odłóżmy w jakiejś tam naszej bazie, żeby to było świadome,
+ i to może być, nie wiem, czy to w postaci ADR-a, gdzie sobie mówimy, ok, podjęliśmy taką decyzję i taką i taką,
+ być może za rok ktoś tam wejdzie i powie, to chyba nie była najlepsza decyzja,
+ no ale była najlepsza wtedy, na stan wiedzy wtedy.
+ Z drugiej strony, jeżeli, jeżeli to jest taki dług, który chcemy spłacić,
+ to to może niekoniecznie zawsze zadziałają tudusy w kodzie,
+ ale odłożenie sobie tego na backlogu zespołu może też zadziałać,
+ bo to co planowanie, czy co przegląd backlogu, no to to będzie, to nie da się tego jakoś zamknąć na to oczy
+ i to też można wtedy uzgodnie z PM-em, ok, mamy takie i takie rzeczy, uznajemy je jako dług,
+ no i po prostu chcemy mieć przestrzeń na realizację tego.
+ Inna rzecz też jest taka, że realizację produktu jako takiego, w TDO są cztery dni,
+ a piąty dzień jest na realizację różnego rodzaju rzeczy właśnie związanych, czy to z długiem technologicznym,
+ czy z rzeczy, które de facto deweloperzy uznają za ważne i istotne, żeby w tym software zmienić.
+ Więc tutaj, jeżeli mówimy o czterech dniach, to to co robimy wynika często z route mapy produktowej,
+ ale ten piąty dzień to jest, to on wynika z route mapy takiej już dewelopercji.
+ Ok, takiej bardziej technicznej bym powiedział, ale mega mnie fascynuje to,
+ właściwie całą tą opowieść, którą powiedziałaś o długu technicznym, bo to jest mega spójne z tym,
+ co myśmy kiedyś z Andrzejemu opowiadali.
+ Dokładnie, i tak, o tym samym pomyślałem.
+ Że najgorszy dług to jest taki, o którym w ogóle nie jesteś świadom, że jest,
+ a taki więc lepiej, żeby po prostu podejmować decyzje świadomie i wtedy kontrolować,
+ czy coś musi być naprawione już teraz, czy z czymś jesteśmy w stanie żyć,
+ spisywać te decyzje właśnie w ADR-ze i na takiej zasadzie działać
+ i właśnie te najważniejsze rzeczy, które mamy, albo nawet wszystkie,
+ to po prostu wrzucać do backloga, tam to nie zginie, wcześniej czy później będziemy musieli przez to przejść,
+ zobaczymy, spiralityzujemy, uznamy, czy to jest coś, co robimy.
+ Dobra, długi długami, ale ważniejsze pytanie jest, czy jak powstają jakieś problemy w tych różnych częściach aplikacji,
+ czy są jakieś wojny między teamami i latają do nas i "Ej, to konwersację, to nam zrobiłeś coś tam".
+ "Nie, to tikety zepsuły".
+ Nie ma.
+ To jest oficjalna odpowiedź.
+ Ja myślałem, że będzie odpowiedź "To zależy, ale się nie udało".
+ Andrzej, spokojnie, to jest oficjalna odpowiedź, prawdę wyciągniemy w taby vs. spacje, po tabach vs. spacje.
+ Prawda jest taka, że tutaj właśnie istotna się znowu tego właścicielstwa kodu i tych przeglądów,
+ bo jeżeli ja mogę coś z jednego zespołu zmienić coś w kodzie, którego właścicielem jest inny zespół, spoko,
+ ale wtedy przy przeglądzie ja też dodaję osobę z tamtego zespołu i jakby wcześniej wiadomo,
+ że tamten zespół wie, że to będą zmiany, bo coś, więc to też jest tak, że to właścicielstwo też w jakiś sposób zostaje.
+ Bo ciągle ci, którzy mają właścicielstwo, też robią review, więc oni też de facto patrzą,
+ mówią "Tak, to jest ok, to spełnia nasze wewnętrzne przyjęte praktyki" itd.
+ Wiadomo, że im więcej zespołów, tym może powstawać więcej zależności,
+ szczególnie jeżeli jest jakiś temat rozwojowy, który dotyczy dwóch, trzech zespołów naraz.
+ No i tutaj, no to najzwyczajniej w świecie to już jest troszeczkę taka rola menereska, żeby zadbać o tą taką pętlę informacji,
+ żeby wszyscy byli jakby na tym samym etapie tego, co jest realizowane.
+ Właśnie do tego też trochę zmierzałem, specjalnie tak troszkę podkręciłem tą rozmowę.
+ Chodzi mi tutaj o skile miękkie. My w Software House mamy dwa, jakbym powiedział, takie dwie warstwy tych skili miękkich.
+ Jedne skile to są te, o których właśnie zacząłeś trochę mówić teraz, ta współpraca w zespole umiejętność rozmowy tam z kolegami i deweloperami.
+ Ale druga warstwa to jest jeszcze ta umiejętność rozmowy z biznesem. U nas jest to bardzo, bardzo ważne.
+ Tak, to jest ważne ze względu na to, że jednak u nas ten dystans pomiędzy takim właśnie klientem końcowym,
+ czyli naszym klientem, dla którego to wytwarzamy, a deweloperem, no jest praktycznie zerowy, nie?
+ Że to jest tak, że wiesz, jeden kanał na Slacku, wszystkie spotkania razem, zdzwoniasz się z klientem, rozmawiasz tam, nie wiem.
+ Klient jest tak naprawdę częścią zespołu, nie?
+ Nawet bez problemu gadasz z CTO tej drugiej firmy, jeżeli on jest częścią tego projektu, nie?
+ I to powoduje, że ci ludzie nie tylko muszą umieć rozmawiać między sobą.
+ Ale też z osobami z biznesu.
+ Z osobami biznesowymi, czyli tak naprawdę można powiedzieć są wizytówką, taką frontem dla całej naszej firmy, nie?
+ To, co tak naprawdę nasi deweloperzy, nasi pracownicy reprezentują, to musi być dokładnie to, co reprezentuje nasza firma.
+ I w wielu aspektach, w wielu software house'ach to właśnie tak działa, nie?
+ Że nie ma jeszcze, są jeszcze takie stare, powiedzmy, firmy, gdzie na froncie masz PM-a, wiesz, ładnie tutaj w marinareczka, krawacik, nie?
+ Ale to już jest przeżytek praktycznie. Mało kiedy tak to wygląda.
+ Obecnie widać, że jest ten PMES, albo bardzo często to jest Cramaster PO, on jest gdzieś tam obok.
+ On tak trochę patrzy, ale to zespół tak naprawdę robi większość dyskusji, nie?
+ I ciekawi nas, jak u was to wygląda właśnie od tego takiego nacisku, nie?
+ Skile miękkie tak czy inaczej są ważne, bo to jednak ciągle jest współpraca z ludźmi, chociaż może faktycznie konsekwencje są troszeczkę inne,
+ bo tu nie ma tego takiego klienta, który, jeżeli komuś brakuje tych skili miękkich, to żeby klient urażony czy nie urażony i tak dalej,
+ no to faktycznie ta komunikacja tu jest przede wszystkim wewnątrz samego TIDIO.
+ No niemniej zespół, deweloperzy nie pracują tylko z samymi deweloperami, bo tu jest i design, tu są i PM-owie i inne gdzieś tam też obszary.
+ No i ta forma komunikacji no musi być jakaś na jakimś odpowiednim poziomie po prostu,
+ bo jakby to i też ten zespół no tworzy po prostu zespół, więc to jakby czasy, że jest deweloper, który gdzieś tam dostanie na papierze czy mailem wymagania
+ i po prostu to jak zrobi to nie przyjdzie.
+ Siedzi w piwnicy, wyklepie, czyli słuchajcie, to nie jest ratunek pójście do firm produktowej, tam też trzeba rozmawiać.
+ Tak, ale to już zupełnie nie te czasy też i nawet gdzieś tam podczas rekrutacji, no bo też w TIDIO mamy jakieś takie cztery własne wartości
+ i to jest fokus on impact, learn and share, fair play i take ownership i pod tym kątem patrzymy też, jak ludzie faktycznie podchodzą do tego ownershipu,
+ jak się dzielą wiedzą czy jak nabywają wiedzę też to learn and share i tutaj ciężko jest dzisiaj współpracować z deweloperem, który nie ma skili miękkich,
+ no bo to też prowadzi do złej jakości kodu na końcu.
+ Fakt, że wartość jak tak naprawdę już macie te aspekty komunikacyjne to pokazuje, że to jest dla was istotne, bo my dokładnie mamy to samo,
+ tylko że właśnie my mamy bardzo często tam jeszcze ten aspekt, że dla nas ważni są szeroko pojęci ludzie,
+ ale jest od razu powiedziane, że ludzie to nie są tylko ludzie z TSH, tylko to są też wszyscy ludzie, z którymi współpracujemy, wszyscy klienci,
+ wszyscy pracownicy klientów i to znaczy, że traktujemy wszystkich na równi i że podchodzimy do nich z takim samym podejściem jeżeli chodzi o komunikację, o otwartość, transparentność.
+ I chwilę później masz następną wartość, która tyczy się dosłownie właśnie komunikacji, skili miękkich, jak bardzo to jest istotne i też właśnie na interviu,
+ podczas rekrutacji to jest mega mocno sprawdzone.
+ No tak, tutaj troszeczkę to co odproszyłeś, to w tych didiowych wartościach to jest fair play, to jest właśnie traktowanie też wszystkich w jakiś tam podobny sposób, czy to jest klient, czy to jest pracownik,
+ to gdzieś traktowanie właśnie na jakimś takim równym poziomie i też takim partnerskim po prostu.
+ Dobra, no właśnie, ale jest jeszcze jeden temat, trochę już do niego zahaczyłeś właśnie, że macie ten dodatkowy dzień na właśnie takie tematy techniczne.
+ Wiesz, jednym z wyzwań w każdym software house jest to, że trzeba być na bieżąco z technologią, trzeba właśnie robić jakieś R&D, jakieś rzeczy rozwojowe.
+ Ty wspomniałeś już, że w pewnym momencie pojawił się chat GPT, prawdziwy boom, nagle tutaj trzeba zrobić piwo, trzeba również się tym zainteresować.
+ Jak wyglądają takie tematy właśnie R&D w firmie produktowej?
+ Też jest cały zespół ML-owy, który de facto tym R&D się zajmuje, od tej strony właśnie EIA. Dużo na pewno tutaj wynika gdzieś tam z analizy rynku, czy właśnie jest potrzeb klientów,
+ w którym kierunku w ogóle idą te potrzeby i znowu tutaj też wracamy do tych danych z systemów.
+ Tak właśnie myślałem.
+ Bardzo wiele, więc tak naprawdę route mapa produktowa, no to na co kwartał może się zmieniać w zależności od tego, co się wydarzyło w poprzednim kwartale.
+ I też jakie są obecne potrzeby albo co w poprzednim kwartale zostało dostarczone i na bazie tego, co dostarczyliśmy, czego się nauczyliśmy, w którym kierunku coś rozwijać.
+ Więc takie R&D w takim ujęciu, to właściwie to jest bieżąca praca można powiedzieć, bo oczywiście TDO też nie zajmuje się R&D na takim poziomie, żeby tam jakieś patenty doprowadzać do jakiegoś patentów czy coś.
+ Ale jeżeli chodzi właśnie o takie ok, poszukiwanie to, co zrobić inaczej, co zrobić lepiej, co zrobić nowego, to jest właściwie codzienna praca, bo to jest praca z tymi danymi i praca z tymi funkcjonalnościami, które właśnie wychodzą, plus obserwacja rynku.
+ Co tak naprawdę, bo ChartGPT chociażby troszeczkę zmienił, czego klienci oczekują od czatu właściwie, od takiej formy interfejsu.
+ Znaczy powiem Ci więcej, ChartGPT też zmienił, czego ja oczekuję od wyszukiwarki nagle.
+ Tak.
+ Jakby ktoś mierzył teraz, jaki czas spędzam na Google'u kontra jaki czas spędzałem kiedyś, to jest ogromna różnica.
+ Ja Ci powiem, ja się jeszcze łapię czasami, że coś googluje i tak po co? I wracam do czata i mam od razu odpowiedź.
+ Ale to są właśnie takie rzeczy, że ja mówię o tego typu R&D, że się radzenie trochę trendów, nie tylko takich trendów biznesowych,
+ ale właśnie wiesz, mamy jakieś rozwiązania techniczne, też musimy trochę być up to date.
+ Teraz zanim zaimplementujemy coś, to musimy w jakiś sposób spróbować to zeksperymentować, czy rzeczywiście to rozwiąże nasz problem.
+ Niedawno na przykład znam kilka film, które ciekawe opowieści opowiadały o czymś takim, co się nazywa Scilla.
+ To jest baza, która jest spójna z Cassandrą. Wiele firm miało problem z Cassandrą i zaczęło szukać takich rozwiązań,
+ które sprawią, że już nie będą mieli problemów wydajnościowych.
+ Wtedy pojawił się w wielu firmach temat, spróbujmy przejść na coś innego.
+ Tylko że to jest taki research, który trzeba zrobić, taki trochę spike, eksperyment.
+ Tak, tak. No i tutaj od strony technologii, to też takie spajki się po prostu, przecież eksperymenty odbywają.
+ Też próby integracji z czymś, czy próby wykorzystania czegoś, ale na tym samym poziomie też odbywają się tego rodzaju eksperymenty
+ na tamtym poziomie już produktowym, czy jakby funkcjonalnym tego, co gdzieś dostarczamy.
+ I to też jakoś się tam łączy po prostu, bo też przewidujemy, ok, my dostarczymy coś takiego.
+ Tutaj pewnie iluś tam użytkowników będzie z tego korzystać, dzisiaj korzysta z tylu, ok, ale to zróbmy.
+ Musimy rozpoznać jak to zrobić, żeby w przyszłości to dalej działało na przykład i to też wchodzi w swego rodzaju R&D wtedy,
+ bo tam pod spodem może trzeba właśnie coś użyć po prostu czegoś innego lub implementować w inny sposób.
+ Więc na tym poziomie też jest R&D. No mówię, to tak troszeczkę przy dołączeniu do TDO, to mam wrażenie, że to R&D to jest taki...
+ nie ma osobnego działu, tu jest R&D, a tu robicie development, tylko to jest takie ciągłe szukanie, co może być lepiej, co można zrobić jakoś sprawnie itd.
+ Myślę, że to też jest ciekawe, bo wiele osób, z którymi ja się spotkałem właśnie ma takie wyobrażenie, że firmy produktowe mają osobny dział,
+ który tam jedyne co robi to rozkminiają coś. Znam firmę, która naprawdę taki dział ma, naprawdę znam taką firmę, tylko to jest jedyna firma, którą taką znam.
+ Może to tam ma jakieś uzasadnienie, bo to też zależy jaki jest model biznesowy i jaki jest gdzieś tam plan rozwoju firmy, więc może to ma jakieś uzasadnienie,
+ bo może jest część, która robi to, co ma robić teraz, ale jest dział R&D, który ma przyjść z czymś zupełnie nowym na przykład,
+ więc on siłą rzeczy jest oddzielony od reszty. Troszeczkę jak w IBM kiedyś powstały pecety, bo to też gdzieś tam było oddzielone przez jakiś czas.
+ Więc w TDO chyba po prostu nie ma takiej potrzeby, bo to jest... ta forma współpracy jest zupełnie inna.
+ Dla mnie wydaje mi się, że fakt, że to jest dla was taka codzienna praca w pewnym aspekcie, zaplanowana, że OK, dobra, mamy tu problem z wydajności,
+ nie wiem, zabukujmy tyle i tyle czasu na przeprowadzenie takiego spajka, znalezienie rozwiązania, zrobienie jakiegoś researchu.
+ To jest trochę bardziej naturalne niż, że nagle przekazujesz to odebrać. My mamy taki problem z wydajnością. Tu jest zespół Research & Development.
+ Więc weźcie tam wykmięcie, wróćcie do nas za dwa miesiące. Za dwa miesiące ten zespół wraca i mówi, nie znaleźliśmy rozwiązania.
+ Research & Development coś znajduje, po czym idzie do takiego zespołu architektów, którzy opracowują, jak to ma wszystko wyglądać.
+ Po czym to wraca do zespołu i zespół mówi, już naprawiliśmy.
+ W rok tego nie zrobimy, takie które zaproponowano, nie? Albo już to naprawiliśmy, nie?
+ Panowie, jesteście spóźnieni. Oni już są w salonie PJ. Już dawno wyszli.
+ Tak, no to nie. Właśnie i to jest troszeczkę też ta praca w firmie produktowej, jak ją sobie wyobrażałem.
+ Że tutaj jakieś tam silosy między tam odpowiednimi kompetencjami, przekazywanie sobie jakieś tam rzeczy czy pracy, no to wygląda to zupełnie inaczej.
+ To jakby te cele są dość istotne i też metryki są dość jasne dla wszystkich.
+ Bo są też jeszcze metryki, o których nie wspomniałem, no typowo finansowe po prostu.
+ Czyli jaki jest MRR, czyli ten miesięczny powtarzalny przychód, jaki jest roczny powtarzalny przychód, jaki jest przychód pojedynczego klienta.
+ I te metryki też są dostępne. To nie jest jakaś tam tajemnica.
+ I ludzie też widzą, że okej, wykonaliśmy coś takiego, coś takiego. To na tych metrykach takich ściśle produktowych widać, aha, zwiększyła się adopcja, coś, coś.
+ No ale też widać, okej, zwiększył się MRR. Po prostu więcej klientów chce za to płacić na przykład, albo po prostu przyszło więcej klientów.
+ Więc to są też takie metryki finansowe, które są czymś takim, z czym się po prostu żyje na co dzień.
+ Wydaje mi się, to są metryki, które są istotne, bo dzięki temu wiesz, tak naprawdę prostym spojrzeniem określasz sobie kondycję w danym momencie firmy.
+ Czy to, co teraz zrobiliśmy, czy tak naprawdę też jaki jest odbiór tego przez klientów, czy zaczyna to przynosić wartość, czy okazuje się, że dalej jesteśmy na tym samym poziomie,
+ czy w najgorszym wypadku okazuje się, że wdrożyliśmy coś nowego i klienci powiedzieli "e".
+ Nie, nie, nie.
+ Ewakuacja.
+ Ale to też zwiększa gdzieś ten ownership można powiedzieć, bo ten zespół deweloperski, on jest w stanie zobaczyć swój wkład.
+ Czy to na poziomie metryk właśnie takich finansowych, czy na poziomie metryk właśnie użycia.
+ Okej, super, wypuszczyliśmy coś i widzimy po miesiącu, że tysiąc osób to regularnie używa. No to daje takiego boosta do tego, że jak się robi...
+ Powiem ci, że wydaje mi się, że to jest... Jeżeli chciałbym, żeby firmy produktowe współpracujące z Software House'em coś miały zmienić,
+ to bardzo bym chciał, żeby zmieniły tę transparentność właśnie tych danych, bo bardzo często dla nas to są istotne informacje,
+ ale żeby dostać się do nich, to musimy się tak bardzo nachodzić, tak bardzo o nie poprosić, albo tyle osób po prostu uderzyć i to jeszcze przez przyproksji te dane dostaniemy,
+ żeby w końcu to zobaczyć, gdzie właśnie osoby, które są w tych firmach produktowych od razu mają tak naprawdę to zazwyczaj na tacy, po prostu wchodzą w jakiś system, dziękuję, jest.
+ Tak, tak, no bo dla piasowników firmy są łatwo dostępne, ale jestem w stanie sobie wyobrazić, że udostępnianie ich na zewnątrz to jest jakiegoś odzaju ryzyko i tak dalej, więc to też musi przejść swoją ścieżkę.
+ To też widać u nas po prostu jak deweloperzy pracują w projekcie, z którego korzysta dużo użytkowników.
+ Im się zawsze tam lepiej pracuje, jak oni mają w głowie, że uruchamiają właśnie jakiś nowy projekt, albo nową część projektu i dostają później statystyki.
+ Hej, słuchajcie, milion osób w przeciągu ostatnich trzech miesięcy skorzystało z tego, z tej platformy albo coś, to oni są zajarani, nie?
+ Mam dla Ciebie takiego tipa, następnym razem, jak będziesz w jakimś projekcie, gdzie, wiesz, albo ludzie będą w projekcie, gdzie jest mało użytkowników, to powiedz im, że Ty jesteś tym użytkownikiem.
+ O, to już w ogóle. Wtedy to będzie, wiesz, skyrocket. A jeden Andrzej to jak miliony, nie? Nawet trzy.
+ Tu od razu nagle wszyscy, wiesz, będą uważać jeszcze, jak im powiesz, że tego feature'a używasz.
+ To już ten feature będzie najlepszym feature'em w całym systemie. On będzie tak odwalony, że...
+ Będzie taki checkbox i nazwane checkbox Andrzeja. Ja się zastanawiam, co będzie w tydzień, w poniedziałek jakaś tam zaloguje.
+ Andrzej, SLA tego feature'a, że, ja wiesz, jakiś błąd tam, nie wiem, przycisk, checkbox, zmiany czegoś nie działa, to będzie parę sekund.
+ Tak, to już sam chcę naprawiać.
+ No, jak się samebu zepsuło, to trzeba samebu naprawić.
+ Dokładnie, to się nazywa ownership.
+ Tak, bo u mnie działa, nie?
+ To się dokładnie nazywa ownership.
+ Chłopaki, kawał informacji, kawał wiedzy, tak naprawdę, tutaj nam wyszedł.
+ Dla mnie, tak naprawdę, to jest super wiedza związana z tym, tak naprawdę, gdzie się różnimy.
+ I w szczególności te informacje o tym, wiesz, jakie metryki, jak podchodzicie, tak naprawdę, do developmentu w firmach produktowych, to jest trochę taki dla nas od eyeopener, nie?
+ Że widzimy w końcu to z innej perspektywy.
+ Widzimy, widzieli teraz coś. Dokładnie, dokładnie, nie chciałem tego powiedzieć w proza, teraz będziemy wiedzieli, o co uderzać, więc Adam, dzięki.
+ No nie masz prawie. Nasi klienci są ci w dzięciu.
+ Ale jest jeszcze jedno pytanie, totalnie niezwiązane z firmą produktową, ale związane z tym podcastem.
+ Tak, dokładnie. Taby versus spacje. Ta nazwa nie jest bez powodu. My tutaj próbujemy podgrzać stopniowo wojnę pomiędzy tabami i spacjami.
+ Już wiemy, że nie ma wojen pomiędzy zespołami frontend, backend, devops.
+ I tak samo nie ma wojen pomiędzy zespołami wewnątrz produktu.
+ Tak, dokładnie. Ale czy może chociaż walczą na taby i spacje?
+ To jest zdalnie ciężko zauważyć. W biurze to by było łatwiej zobaczyć, że ktoś tam kogoś spacją po głowie, a ktoś oddaje tabem.
+ Ale tak jak to, tak jak wspomniałem wcześniej, specjalnie sobie odpaliłem gdzieś tam edytor kodu, żeby zobaczyć jaki jest właśnie mój nawyk.
+ No i mój nawyk to jednak tab. Tak podświadomie gdzieś lecę do tego taba, ale to nie jest oficjalne stanowisko.
+ Tidio. Tidio stanowisko firmy jest takie, że nieważne co Adam powiedział, każdy ma swobodę wyboru.
+ Tak, tak. Ale to jest ciekawe, że powiedziałaś taby, bo to od razu uruchamia drugie pytanie.
+ Bo wiesz, ja też używam tabów. Ja też. Ale to tak naprawdę nie są taby. Nasze taby to są spacje.
+ Bo tak mamy pokonfigurowane edytory. OK, że tab to kilka spacji. To są trzy spacje przeważnie.
+ No dobra. Więc teraz pytanie, czy jesteś prawdziwym tabiarzem? To nie. To pod tym kątem to nie.
+ To właściwie mam obojętne mi czy to jest tab czy spacja. To może bardziej wolałbym mieć przycisk z trzema spacjami.
+ To teraz tak, jak do wszystkich twórców klawiatur. Musi być wersja klawiatury.
+ Ale tu zamawiasz kompo i sobie wybierasz, chcesz tab czy po trójną spację?
+ Ale widzisz, to jest ten, to jest nowe vertical, nowa branża. Tutaj specjalne klawiatury dla programistów, gdzie możesz skonfigurować tutaj i to, tutaj i to.
+ Tak, no właśnie. Przyciski takie programowalne. Ja myślę, że są takie klawiatury. Nie wiem czy wiecie.
+ Gdzie są?
+ Nie wiem. Dawno nie musiałem kupować klawiatury.
+ Gamingowe pewnie są z programowalnym.
+ Ja mam wiesz nastoletnie dziecko, więc.
+ Ja przestałem grać na komputerze, odkąd kupiłem konsolę.
+ Ja też.
+ No właśnie.
+ A kupiłem konsolę, jak mi się urodził pierwszy syn, bo wtedy się ciężko grało na kompie.
+ Nie, bo stwierdziłeś, że musisz kupić prezent dziecku.
+ No dokładnie. Trzeba było wydać na coś konkretnego te becikowe, bo to wiesz.
+ Więc konsola, fajna zabawka. Przynajmniej dziecko będzie miało na czym pograć.
+ Dokładnie.
+ I na konsoli odpada problem, spacje czy to by nie?
+ Dokładnie. Tam jest inna wojna, ale tej wojny nie zaczynajmy.
+ To nie jest odcinek o tym, jaką konsolę kto ma. O tym pogadamy już po.
+ Wiadomo, że wszyscy mają PlayStation.
+ Wszyscy mają najlepszą.
+ Dokładnie. Moja konsola jest najlepsza. Zawsze działa.
+ Adam, dzięki wielkie za przejęcie zaproszenia.
+ Na początku pytałem, zastanawiają się czy będziesz tak samo zadowolony na samym zakończeniu odcinka.
+ Więc teraz pytanie. Sprawdzamy.
+ O tym pytanie?
+ Tak.
+ Badamy NTS.
+ To zależy.
+ W skali od 1 do 10.
+ 10. Ale tak, bardzo mi się podobało. Także ja też dziękuję bardzo za tę rozmowę.
+ Bo faktycznie wprowadzacie taką atmosferę, gdzie to nagrywanie nie jest przeszkodą.
+ Jest po prostu taką sobie fajną rozmową.
+ I było mi bardzo miło uczestniczyć.
+ Musimy na stronce zrobić takie testimonia. On jest na dole.
+ I będzie było fajnie.
+ Ale w ramach podziękowania możesz sobie kogoś pozdrowić. Na mój koszt.
+ Mogę?
+ Możesz.
+ Dobrze. Fajnie. Bo nawet mam dwie osoby, które chciały.
+ Także tam Hania i Krzysiek pozdrawiamy.
+ Super.
+ Hania i Krzysiek my też pozdrawiamy.
+ Dokładnie. Natomiast pozdrawiamy też wszystkich naszych widzów.
+ Standardowo, widzów i słuchaczy.
+ Tak.
+ Standardowo, jeżeli będą jakiekolwiek pytania, jeżeli jesteście zainteresowani właśnie jak wygląda
+ jeszcze bardziej szczegółowo praca w software house'ie czy w firmie produktowej,
+ to śmiało podcast Małpa TSHIO do nas na LinkedIn'y.
+ Obstawiam, że do Adama też można na LinkedIn'ie pisać.
+ Pewnie, że można.
+ Więc jeżeli macie jakieś pytania czy to o TDO, czy właśnie o firmę produktową, śmiało.
+ Można również w naszym przypadku wejść na naszego Discord'a TSHIO/programowanku,
+ gdzie również jesteśmy dość aktywni.
+ No i oczywiście pozostają wszelkiego rodzaju komentarze pod wideo.
+ A nie poprosiliśmy was dzisiaj w ogóle o żadne suby i lajki itd. i dzwoneczki.
+ Także to dajecie teraz na maksa po prostu.
+ W tym momencie wchodzimy, jeżeli jesteście na YouTube'ie tam gdzieś na dole to jest klikacie.
+ Powinna być jedyneczka w górę.
+ O, tak?
+ Jak będzie 50 tysięcy lajków to co?
+ Zatańczy na stole.
+ Adam zatańczy na stole.
+ Andrzej jest nagrane, Andrzej zatańczy na stole. Teraz jest wideo, będzie widać.
+ 50 tysięcy lajków.
+ Brawo Andrzej.
+ O, dzięki, dzięki. No dobra.
+ Na to poświęcenie jestem gotów.
+ I myślę, że tym miłym akcentem jestem w stanie zakończyć ten odcinek.
+ Chłopaki, dzięki wielkie jeszcze raz i do usłyszenia.
+ Dzięki bardzo.

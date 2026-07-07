@@ -1,0 +1,317 @@
+ - Witam wszystkich w kolejnym odcinku Taby vs Spacie. Adam Polak, VP of Technology w The Software House.
+ - Andrzej Wistoczański, szef dział Frontend w The Software House.
+ - Andrzej, dawno nie było chyba u nas chmury.
+ - Oj, bardzo dawno. Już nie pamiętam kiedy, żeśmy o tym rozmawialiśmy.
+ - No, ostatnio cały czas w sumie tylko AI, nie? Tylko tematy związane z czatem GPT danymi.
+ - Tak, i to nie to, że było gorąco w tym temacie, ale było to bardzo interesujące.
+ - Dokładnie, nie? A teraz myślę, że to najbliższy czas, żeby wrócić do, można powiedzieć, naszego core'u, do naszego fundamentu
+ i w końcu poruszyć ten temat związany z budowaniem aplikacji opartych o chmurę, taki słynny temat, czym tak naprawdę jest Cloud Native.
+ - No wiesz, na froncie Cloud Native to trochę tak średnio bym powiedział.
+ - No u was to tam maksymalnie S3 i CloudFront, nie?
+ - No tak, ale jest w nazwie Cloud.
+ To jest najważniejsze, ale wiesz, cała, co by nie patrzeć, wszystkie bardziej skomplikowane, rozbudowane aplikacje na 100%
+ już bazują w dużej mierze na chmurze. Widać cały ten trend taki migracyjny.
+ I co? Myślę, że musimy sobie tutaj dołożyć kolejną osobę do kompletu, tak żeby móc fajnie porozmawiać na ten temat,
+ żeby mieć inne punkty widzenia nie tylko naszej firmy, nie tylko TSH. Dlatego dzisiaj zaprosiliśmy gościa specjalnego.
+ Jest z nami Wojtek Dąbrowski, Head of Cloud Architecture w DTIQ. Wojtek, miło nam cię gościć.
+ - Cześć, dzięki w ogóle za zaproszenie do waszego podcastu.
+ Mi bardzo miło również, że zdecydowaliście się akurat ze mną porozmawiać.
+ I też fajnie w ogóle też wychodzi to, że TSH jednak jest firmą, jak sama nazwa oskazuje, software house'em, natomiast DTIQ jest firmą produktową.
+ - Dokładnie. - I tutaj trochę ten model, jeżeli chodzi o zarządzanie, jeżeli chodzi o development, to różni się dość znacząco.
+ - No właśnie dlatego właśnie chcemy mieć taki inny punkt widzenia, bo nasz jest najszy, a wasz będzie bajszy.
+ - A poza tym, wiesz, masz w nazwie stanowiska i Head, i Cloud.
+ - I Architecture, więc wszystko tak naprawdę się łączy. To może tak na starcie Wojtek, trochę o sobie, trochę o tym czym się zajmujesz i w pracy, i poza pracą,
+ ale też właśnie opowiedzieć o firmie, bo tak jak powiedziałeś, jesteście firmą produktową, nas wszyscy znają, to teraz niech poznają jeszcze was.
+ - Jasne. To tak zresztą, moje stanowisko jest dość w sumie enigmatyczne, bo ciężko powiedzieć tak naprawdę czym się zajmuje.
+ No i ta moja rola trochę łączy kilka ról na raz. Przede wszystkim jestem po prostu cloud architectem, głównym cloud architectem u nas w firmie,
+ więc odpowiadam za projektowanie rozwiązań u nas opartych o chmurę, akurat o AWS-a głównie, które gdzieś się tam wpisują i w standardy organizacyjne,
+ no i spełniają takie przypadki biznesowe, które są założone u nas w organizacji. Oprócz tego jestem powiedzmy managerem zespołu cloudowego,
+ który jest naszym takim cloud center of excellence. To też jest dość widoczny trend w firmach, przede wszystkim produktowych, żeby budować takie zespoły,
+ które skupiają ludzi odpowiedzialnych za chmurę i odpowiedzialnych też za strategię rozwoju chmury w organizacji. Nie wiem, czy mieliście do czynienia też z taką organizacją,
+ która się troszkę bardziej rozrasta, to możemy albo regulować to środowisko pracy, albo dać trochę większą swobodę, tylko ta większa swoboda wiąże się z chaosem w pewien sposób.
+ No bo jeżeli damy dowolność różnym zespołom w dewolopowaniu rozwiązań chmurowych, no to sami dobrze wiecie, że możemy pójść w absolutnie różne strony.
+ Jeżeli dobrze rozumie, to tak naprawdę mówimy o takiej sytuacji, tutaj macie dostępne środowisko dla was, tutaj macie listę rzeczy, które używamy,
+ nie wychodzimy poza pewien zakres, to są takie, nazwijmy to nasze korowe, jeżeli potrzebujemy wyjść, to wtedy skonsultujmy.
+ Dokładnie, dokładnie tak. My służymy radom, jeżeli chodzi o pomoc w projektowaniu takich rozwiązań, natomiast dajemy również swobodę zespołom,
+ żeby też się same uczyły i popełniały błędy, bo to jest też bardzo ważny element jednak dewelopmentu i rozwoju w samych zespołach.
+ No powiem ci, jak słyszę "popełniać błędy" i łączę to z chmurą, to...
+ Ale spokojnie, spokojnie, spokojnie, to są bardzo często błędy kontrolowane, czyli zespół sobie coś zaprojektuje własnoręcznie,
+ natomiast my przychodzimy i na przykład dajemy rekomendacje, co można by było zrobić lepiej, albo co można by było poprawić względem standardów organizacji.
+ Jak ja słyszę "błąd kontrolowany", to sobie wyobrażam, że jest taki zespół, tak sobie siedzi i tak "patrz, patrz, patrz".
+ Zaraz nabiją rachunek taki "pozwólmy im to zrobić i potem im wyłączymy, będzie śmiesznie".
+ Reaktor wystrzymał.
+ Robimy to zazwyczaj przed włączeniem, takie rekomendacje, natomiast bywa różnie, jak to w życiu.
+ No i też zajmujemy się takimi trochę tematami, które często nie należą do żadnego zespołu.
+ Bo my staramy się prowadzić te nasze zespoły i w ogóle kształt organizacji w taki sposób, żeby te zespoły były jednak produktowe,
+ czyli nie skupione wokół komponentów technicznych, tylko raczej wokół produktów.
+ Ale to też niesie za sobą taką konsekwencję, że nie ma ktoś się zajmować takimi wspólnymi elementami w takiej naszej platformie chmurowej.
+ Bo jeżeli budujemy organizację i budujemy na przykład na AWS, to też zarządzamy jakąś pewną liczbą kontu, których jest zazwyczaj więcej niż 3.
+ Raczej więcej niż mniej w takiej powiedzmy organizacji, która gdzieś ma nie jeden projekt, że tak powiem.
+ No i to się wiąże między innymi z takimi wspólnymi komponentami, jak na przykład wspólna platforma do logowania błędów aplikacyjnych.
+ Strzelam, to taki jeden z tematów. Albo musi być ktoś, kto myślę, że o tym porozmawiamy, zresztą kto kontroluje w pewien sposób koszty chmury w organizacji.
+ No i my zajmujemy się między innymi również takimi wspólnymi elementami, za które nie ma kto odpowiedzieć.
+ To są takie porzucone elementy bardzo często w organizacjach.
+ Tak w sumie to ma sens. Jak ja tak spojrzę też na to jak my pracujemy, to właśnie zazwyczaj ta część taka, OK,
+ Wszystkie zespoły mają obowiązek, żeby się wpinać do monitoringu, żeby logować błędy w konkretny sposób, wykorzystując konkretne narzędzia.
+ Natomiast w sumie za te narzędzia ktoś mu się odpowiada i gdyby nikt nie odpowiadał, no to w razie gdyby padły, no to sorry.
+ Fajnie, że mamy logi, ale nie działają.
+ No dokładnie tak samo jak nietestowanie backupów.
+ W sumie to jest ciekawy temat. Czy testujecie, tak jeszcze zanim wejdziemy do tego głównego tematu, czy testujecie na przykład potencjalne disaster recovery u Was w systemie.
+ Co jakiś czas taki alarm przeciwpożarowy, spróbujmy odzyskać.
+ No to takie testy u nas się trochę odbywają na produkcji.
+ Najlepiej.
+ Najlepiej, ale to tak właśnie w nie do końca kontrolowany sposób dla odmiany tutaj, bo mieliśmy po prostu kilka takich przypadków, że robiliśmy jakąś aktualizację albo robiliśmy coś na przykład z danymi.
+ No i to powodowało pewne błędy i wtedy może mogliśmy w boju przetestować nasze procesy disaster recovery i wyciągaliśmy z tego pewne wnioski i usprawnialiśmy procesy.
+ Najważniejsze jest postmortem, jak jest postmortem, jak jest kultura to wszystko jest ok.
+ To jest ok, tutaj rachuneczek się zapłaci i potem już drugiego rachunku nie będzie.
+ Postmortem to jedno, ale to już lekcje trzeba wyciągnąć, a to jest gorsza, to jest ta trudniejsza część.
+ Zacznijmy od zanotowania, potem jakoś będzie.
+ No dobra, ale to tak wiesz teraz wróćmy do tego takiego głównego tematu, czyli cloud native development.
+ Co to tak naprawdę jest, o co tak naprawdę chodzi w takim natywnym developowaniu pod chmurę?
+ To dla mnie przede wszystkim to wykorzystanie możliwości, które oferuje dany cloud provider.
+ To jest takie dla mnie, jeżeli chodzi o takie podejście cloud native, to to jest kluczowa rzecz.
+ W takim podejściu powiedzmy tradycyjnym, my zazwyczaj projektowaliśmy jakieś rzeczy, czy to w oparciu o aplikacje monolityczne, czy to w oparciu o mikroserwisy,
+ ale jednak większość tego flowu aplikacyjnego, czy nawet biznesowego, odbywało się na poziomie kodu, na poziomie definicji różnych rzeczy.
+ Natomiast w takim środowisku cloud native, my z jednej strony mamy ułatwioną pracę, bo możemy wykorzystywać natywne integracje u cloud providerów,
+ ale też na przykład projektować niektóre procesy biznesowe za pomocą usług konkretnych, jak na przykład step functions, to jest taki fajny przykład.
+ Step functions też inny ciekawy przykład, to zamiast budować samemu jakiś system rekomendacyjny, możemy użyć AWS personalize.
+ Dużo jest tak naprawdę, tych usług jest 200 ponad obecnie, z tego co pamiętam, więc w sumie jest czego wybierać.
+ Większy problem to jest wiedzieć jakie są usługi niż potem dobrać konkretną usługę, ale właśnie to fajnie, że to mówi, że cloud native to jest takie budowanie z myślą o konkretnym providerze wręcz,
+ a nie tylko z myślą o samej chmurze, bo wiele osób mam wrażenie, że myśli, że tworzy aplikację w chmurze już w momencie, kiedy tak naprawdę ją tylko hostuje na chmurze.
+ Że wiesz, wzięliśmy sobie mamy jakiegoś tam, nie wiem, digitala uszyna, albo jakiś on-premise, jakiś serwerek pod naszą, nie wiem, pod stołem ukryty w jakiejś piwnicy czy coś
+ i nagle po prostu przenieśliśmy kod stamtąd na jakąś EC2 czy inną maszynę wirtualną i jesteśmy w chmurze i że to jest to.
+ To jest bardzo często jeden z etapów migracji też do chmury. Tak zwany lift and shift tak naprawdę na tym polega, że mamy jakieś serwery, które są powiedzmy wydewelopowane w tradycyjny sposób,
+ tak w cudzysłowie, tradycyjny sposób. No i najprostszym sposobem, żeby przenieść się do chmury, żeby można było pokazać i odhaczyć, a, to zmigrowaliśmy do chmury.
+ To postawić maszyny wirtualne w chmurze i zacząć się tym bawić. To jest trochę, może być traktowane jako krok pośredni.
+ Jeżeli mamy, na przykład mieliśmy taką sytuację, że dokładnie w ten sposób zaczęliśmy z AWS-em, takim lift and shift-em i to też powodów było kilka. Bardzo często aplikacje nie są gotowe na to, żeby je wdrożyć w takim środowisku cloud native i wykorzystać takie natywne usługi,
+ bo na przykład nie są skonteneryzowane. To jest taki jeden z częstszych powodów, dlaczego nie możemy użyć takich usług typu ECS na przykład, czyli jakaś orkiestracja kontenerów czy nawet lambdy.
+ To też często wymaga przepisania jednak i zupełnie innego podejścia. Na takie podejście lift and shift możemy po prostu przyspieszyć tą migrację do chmury.
+ Jak już tam jesteśmy w środku, to możemy się bawić i przepisywać i przestawiać klocki, wyciągać elementy do jakichś usług zarządzanych i iść gdzieś do przodu i modernizować te aplikacje.
+ Tak sobie to wiesz, trochę wyobrażam, że ok, przenosimy się, mamy jakiś większy system, przenosimy go, nie wiem, on wykorzystuje jakieś kolejki. Dobra, to pierw użyjemy tam rabita, który już jest jakoś tam wrzucony jako usługa, a potem możemy go przepiąć na albo jakiegoś SQS-a, albo inną usługę dostępną na udowolnego providera i stopniowo po prostu wyciągać te kawałki, a w którymś momencie wpaść na to, ok, dobra, to może to jest ten moment, żeby rzeczywiście,
+ zamiast płacić za ten serwer, jak nawet jeżeli nasza appka w sumie nie jest wykorzystywana przez ludzi, przejść na jakieś właśnie Lambdy, na jakieś usługi stoprocentowo serwer lesowe.
+ Natomiast powiedziałaś, że to jest proste, bo to jest proste, tu się zgadzam, ale czy to jest najtańsze rozwiązanie?
+ No zdecydowanie nie, to jest jeden z powodów, dla których chmura czasami w ten sposób rozumiana, że migracja do chmury rozumiana w ten sposób, że a, to przenieśmy teraz nasze tzw. workloady z jakiegoś on-prema,
+ albo z jakiś platform, które specjalizują się w hostingu tak naprawdę wirtualnych serwerów do jakiejś chmury publicznej, no i się okazuje, że jest drożej.
+ Tak, ale dokładnie tak jest, to jest najpopularniejszy algorytm, to jest powód, dla którego wielu klientów np. u nas, jak słyszy chmura, to jest trochę przerażonych, bo słyszałem, że to będzie o wiele, wiele droższe, no będzie, jeżeli to zrobimy w taki sposób.
+ Szczerze mówiąc, to dla mnie, jeżeli mamy aplikację jakąś monolityczną, czy nawet opartą o mikroserwisy i mamy stabilne środowisko on-premisowe, albo oparte na jakichś wirtualnych serwerach, które rzeczywiście mamy gdzieś hostowane i nie mamy w planach modernizacji tego systemu,
+ to bardzo często taka migracja nie ma sensu tak naprawdę. To, co nam przede wszystkim daje chmura, to elastyczność i dużo większe możliwości w rozwijaniu systemów, albo w tworzeniu nowych systemów.
+ I tak naprawdę dokładnie u nas GTEQ też z tego skorzystaliśmy, bo to, że my zmigrowaliśmy rzeczy z tego powiedzmy on-prema do chmury, to to jest jedno, natomiast to otwarło nam taką ścieżkę do rozwoju nowych aplikacji, już korzystając z tych serwisów zarządzanych.
+ No i tak naprawdę to nasz rozwój w chmurze odbywa się dwutorowo. Po pierwsze modernizujemy te stare aplikacje, żeby działały trochę nowocześnie, były skonteneryzowane, wydzielamy mikroserwisy,
+ tak żeby to miało sens, było skalowalne pod kątem rozwoju tych aplikacji, żeby zespoły miały fajnie rozdzielone zadania na przykład.
+ A drugi tor, to jest taki, że tworząc nowe rozwiązania, już korzystamy z tych usług cloud native, już nie cofamy się i nie robimy tego w taki sposób jak robiliśmy kiedyś tam, tylko rzeczywiście wykorzystujemy technologii jak właśnie serverless,
+ jak zarządzane usługi do ML-a, jak jakieś storage cloudowe, więc tutaj korzystamy z tych nowych możliwości.
+ No i tak naprawdę dostajecie automatycznie wszystkie możliwości związane z, powiedziałbym, z bezpieczeństwem, skalowaniem, też z taką niezawodnością.
+ Bo to tak wydaje mi się, że dla wielu firm takim celem, albo bardziej powodem, często migracji, to jest właśnie ok, żeby te usługi były niezawodne.
+ I to się często wiąże z tym, że ok, przejdźmy do chmury, zmigrujmy to, zmodernizujmy tą aplikację. No ale właśnie, powiedziałaś, że przeszliście tą ścieżkę od lift and shift do modernizacji,
+ w sumie przez modernizację do budowania takich stricte natywnych aplikacji. No i czym twoim zdaniem różni się najbardziej development takiej aplikacji cloud native od takiego standardowego systemu?
+ To jest tak naprawdę trochę wielowymiarowe pytanie, bo ja trochę mam niepopularne stanowisko na ten temat, bo moim zdaniem nie różni się aż tak bardzo, jak to jest przedstawiane i jak my byśmy chcieli, żeby się różniło.
+ Dlatego, że często ludzie zajmujący się chmurą, czy developujący aplikację w chmurze, sobie dodałem taki wyższy szczebelek, no to oni to w chmurze teraz developują, więc oni nie są takimi zwykłymi developerami.
+ Tak, dlatego trzeba dodać, że to jest cloud engineer, cloud developer, a nie normalny developer.
+ Tak, tak, tak, bo to jest z elita wtedy. Natomiast moje zdaniem jest trochę takie, że to jest po prostu kolejne narzędzie. To jest trochę tak, jakbyśmy dodali nowy framework, który nazywa się trochę na przykład AWS, który dostarcza nam nowe możliwości.
+ Andrzej, zanotuj nowy framework na front-endzie.
+ Ja już mam wszystko, co się nazywa poza tym. Tak, i wiele takich rzeczy, które są po prostu uniwersalnymi zasadami tworzenia oprogramowania, czy dobrymi praktykami tworzenia oprogramowania, jak najbardziej się też ma dalej sens i jest dalej prawdą w tym środowisku chmurowym.
+ Tylko po prostu mamy dodatkowy wymiar, który z jednej strony nam daje nowe możliwości, ale z drugiej strony wymaga na nas, żebyśmy się nauczyli nowych kompetencji.
+ Bo oprócz tego, że teraz mamy język oprogramowania, to musimy się na przykład nauczyć jakiegoś narzędzia infrastruktury, na przykład. No i musimy zrozumieć, w jaki sposób te usługi zarządzane, które mogą nam pomóc, ale też nie zawsze, jak działają i dokładnie jakie są tam meandry ich użycia.
+ A teraz tak, patrząc tak już z Twojego doświadczenia i wydajność tych aplikacji, ale i czas wdrożenia takich aplikacji, właśnie takiego robienia tej samej aplikacji na chmurze, a tej samej w sposób tradycyjny.
+ Co jest lepsze? Albo co stawia przed deweloperem tak naprawdę więcej wyzwań?
+ To jest takie pytanie, na które się nasuwa tylko i wyłącznie jedna prawidłowa odpowiedź konsultacyjna. To zależy. No i to zależy od wielu rzeczy. Przede wszystkim ja po latach też już pracy w chmurze, to dla mnie odpowiedź jest taka, że w chmurze lepiej.
+ Ale to nie zawsze jest prawdziwa odpowiedź, szczególnie dla zespołów, które są przyzwyczajone do takiego tradycyjnego modelu i mają kompetencje rozwinięte w takim tradycyjnym modelu. Takie zespoły na przykład, żeby przejść do efektywnego otworzenia aplikacji w chmurze, to potrzebują na pewno pewnego szkolenia, a najlepiej jakiegoś lidera, który ich poprowadzi w odpowiednim kierunku.
+ Ok, a czy oprócz tych kompetencji, tego doświadczenia i tak dalej, są jakieś takie rzeczy, że do tych rozwiązań to na pewno cloud, a do tych to na pewno cokolwiek innego?
+ Chyba ciężko by mi było tak jednoznacznie odpowiedzieć na to pytanie, bo to trochę zależy od przypadku. Natomiast wydaje mi się, że w zdecydowanej większości raczej bym w tym momencie wybrał chmurę, jeżeli abstrahujemy od kompetencji zespołu, abstrahujemy od naszych indywidualnych kompetencji czy preferencji, bo to często jest w ogóle taka dyskusja filozoficzna. Tak jak React vs. Angular, taka filozofia.
+ No teraz to już jest rozwiązane.
+ No ale właśnie teraz tak patrzę, bo szukam tego zaczepienia się, czy może faktycznie ta chmura to jest takim waszym reactem w dniu dzisiejszym?
+ Powiem ci, że jak ja bym miał na to spojrzeć, to albo będziemy robić w chmurze, albo będzie hybryda. Prawdopodobnie to jest najczęściej, najbardziej spotykane w dwie możliwości.
+ Bo potrafię sobie wyobrazić jedną sytuację, kiedy będzie hybryda, to kiedy musimy mieć naprawdę konkretną lokalizację danych.
+ I wtedy rzeczywiście, jeżeli w danym dany provider nie ma dostępnego przechowywania danych, storage'u, jakiś data center w danym kraju, no to rzeczywiście będziemy łączyć.
+ Będziemy budować te naprawdę mosty tutaj. Z drugiej strony, ja też bym trochę odseparował, bo chmura to nie tylko AWS, Azure.
+ Z punktu widzenia takiej wysokopoziomowego, to nawet Digital Ocean jest chmurą. Technicznie nie zarządzasz ty tą infrastrukturą, tylko oni zarządzają za ciebie.
+ Natomiast to nie jest aż tak rozbudowana chmura, nie masz tyle serwisów, pomimo że się zmienia. I tak naprawdę różnica jest taka, czy ty sam zarządzasz swoją infrom na takim poziomie, że masz tam serwerek i masz ludzi, którzy potem te kabelki przepinają.
+ No obecnie podejrzewam, że coraz mniej jest takich firm, które to robią. To jest kosztowne. To jest kosztowne, ciężkie w rozwoju, ciężkie w skalowaniu. Trzeba wszystko planować z dużym wyprzedzeniem. Wiesz Andrzej, wyobraź sobie sytuację, kiedy musimy postawić nową app'kę.
+ Postawić te 3-4 środowiska deweloperskie, jakieś tam skalowanie, produkcję i tak dalej. I okazuje się, że żeby to zrobić, czyli żeby te środowiska postawić, to pierwszy musisz zgłosić to do odpowiedniego działu.
+ Będziemy robić to i to. Musicie iść kupić serwerki, pamięci, dyski, postawić, poskładać to i dostajesz taką informację. OK, dobra, to za miesiąc możecie zaczynać.
+ No OK, dobra, czyli no, ale dobra, to teraz pytanie, czy będąc początkującym deweloperem na back-endzie powinienem się głównie skupić na cloudzie?
+ Ja bym powiedział, że, bo Wojtek powiedział świetną rzecz, że ten development wcale nie różni się tak mocno, bo są rzeczy, które są takim fundamentem standardowo.
+ Co jest ważne, co będziesz robić, to prawdopodobnie, wiesz, takie tematy jak konteneryzacja, development, aplikacji powinieneś potrafić. I taka prawda, bo to, gdzie ja na przykład widzę największą różnicę i to jest dokładnie to, co mówisz, że są zespoły, które są przyzwyczajone do takiego standardowego developmentu i są zespoły, które są przyzwyczajone do developmentu w chmurze.
+ Dla mnie częściej to się wiąże z tym, że osoby zespoły, które są przyzwyczajone do standardowego obecnie, to właśnie najczęściej będzie konteneryzacja, aplikacje budowane tak lokalnie, że wszystko mogę sobie zbudować lokalnie, odpalić z tym Docker i Compose'em albo Kubernetes'em i mieć w pełną, wiesz, pełne lokalnie 1 do 1 kopie produkcji kontra zespoły, które raczej skupiają się właśnie na przykład na aplikacjach serverlessowych.
+ Co jest bardzo taką, powiedziałbym, ciekawą różnicą, bo postawić w pełni lokalnie środowisko serverlessowe, które składa się z bardziej rozbudowanych serwisów niż endpointy, to jest wyzwanie.
+ I to było moje kolejne pytanie właśnie. Jak wy to stawiacie te chmury u siebie lokalnie, jak developujecie?
+ To ja zainteresowałem na to pytanie, to mam jeszcze kilka wątków, które chciałem pociągnąć, bo tutaj się ciekawe, ciekawe rzeczy pojawiły. Przede wszystkim, jeżeli chodzi o w ogóle użycie chmur w organizacjach.
+ Bo ja zauważyłem, też trochę rozmawiając z innymi ludźmi w branży, że ludzie wywodzący się z developmentu, czyli tak jak tutaj siedzimy we trójkę, to wszyscy się wywodzimy z developmentu, żyjemy trochę w takiej bańce.
+ A jeżeli chodzi o takie na przykład środowisko korporacyjne, to bardzo często wdrożenie chmury tam oznacza przede wszystkim na przykład użycie Office 365, albo Teamsów na dużą skalę.
+ I to bardzo często w takich środowiskach korporacyjnych, typu 10 tysięcy ludzi, to to są naprawdę duże projekty i rzeczywiście to jest pewna odnoga użycia chmury i też bardzo często to jest tak rozumiane.
+ I to ma sens, bo w sumie wiele firm wdraża, nie wiem, AD i prawdopodobnie na 99 procent ma Azura wtedy.
+ I nie dziwię się, że korporacje właśnie mogą postrzegać, OK, jesteśmy w chmurze, bo mamy Active Directory, bo mamy Teamsy, bo mamy Office, bo wszystkie w sumie usługi, które takie biurowe, które wykorzystujemy są na tym oparte technicznie, to w sumie Andrzej, my też jesteśmy w chmurze.
+ No tak, jak najbardziej.
+ Bo mamy AD.
+ Mamy i Google Drive.
+ No dokładnie, ale właśnie to można sobie śmieszkować oczywiście, ale to jest jednak, czasami ten w ogóle migracja z takich środowisk zarządzanych powiedzmy w jakichś firmach na on-premie i migracja tego do chmury pod kątem, żeby to było zarządzane w jakimś SASie, to też jest duże wyzwanie często w organizacjach.
+ Teraz już śmiechy na bok, ale naprawdę migracja, jeżeli był file system lokalny, taki file storage i przeniesienie tego na chmurę, to naprawdę jest niezłe wyzwanie.
+ Wszystko, żeby to działało dokładnie w taki sam sposób, wszystko się synchronizowało, bo zazwyczaj te systemy są stworzone tak, że się automatycznie synchronizują, to nie jest prosta piłka.
+ A z kolei jeżeli chodzi o znowu ten wątek dotyczący tego, że pewne rzeczy są niezmienne, to ja raczej w ogóle użycie chmury i tych zarządzanych usług głównie łączę jednak z częścią back-endową, bo jednak tutaj mamy dużo więcej możliwości i tak dalej.
+ Front-end aż tak bardzo się nie zmienia, można tam stosować różne takie usługi zarządzane, które nam pomagają w development na przykład albo fajnego CDN-a robią na przykład, ale to jednak nie jest ten sam poziom, co zmiana na back-endzie pod kątem tego, jak na przykład zamodelujemy transakcyjność w systemie, taką wieloetapową.
+ Jeśli chcieliście, żebym się poczuł gorzej, to wcale się nie poczułem gorzej.
+ Ale dlaczego o tym mówię, bo dla mnie to jest bardzo ważna analogia jeżeli chodzi o programowanie samo w sobie a użycie technologii chmurowych czy serwisów zarządzanych.
+ Ja to trochę porównuję do nauki jakiegoś frameworka front-endowego na przykład Reakta, a nauki rzeczywiście użycia JavaScriptu czy TypeScriptu.
+ I to jest często tak, że pewnie zauważyliście taki trend w swojej karierze, że ludzie się uczą frameworków, a nie uczą się podstaw tak naprawdę tego, jak działają podstawowe języki, w jaki sposób na przykład używać algorytmów i tak dalej.
+ I tutaj jest podobnie, jeżeli nie mamy tych podstaw związanych z programowaniem i z takimi dobrymi praktykami, a zaczniemy uczyć się korzystać z chmury, to bardzo wiele rzeczy będzie takim kultem cargo u nas.
+ Że robimy coś na przykład w jakimś serwisie, bo ktoś nam powiedział albo nam się wydaje, bo tak w tutorialy przeczytaliśmy, ale nie wiemy dlaczego.
+ Nie no wiesz, teraz to nie jakiś tam serwis, tylko ChatGPT. To jest podstawa, teraz o wszystko pytamy ChatGPT.
+ A wracając do twojego pytania, jeżeli chodzi o development taki nasz lokalny, w jaki sposób my testujemy nasze aplikacje, w jaki sposób my developujemy, jak mamy pętlę sprzężenia zwrotnego, żeby sobie sprawdzić czy działa to co chcemy.
+ No tutaj znowu, moje zdanie trochę jest takie, że to czego się nauczyliśmy w developmentie takim tradycyjnym dalej jest prawdą. To znaczy, że wiele rzeczy, które my robimy za pomocą usług chmurowych, za pomocą lambdy, wciąż możemy przetestować jednostkowo.
+ I tutaj wciąż uważam, że jeżeli nie jesteśmy tego w stanie odpowiednio przetestować jednostkowo, to prawdopodobnie mamy coś nie tak z poziomami abstrakcji i z separacją odpowiedzialności komponentów.
+ To jest taka pierwsza moja hipoteza. Druga jest taka, że jeżeli chcemy już przetestować coś integracyjnie albo jakąś całość serwisu w jaki sposób działa, to już nie robimy tego lokalnie, tylko wrzucamy nasz kawałek systemu do chmury.
+ No i po to mamy też między innymi tą separację na poziomie środowisk pod kątem konta AWS-owych. Czyli mamy konta służące do developmentu, mamy konta służące do testowania i mamy konta produkcyjne, na których możemy na różnym poziomie się bawić i na różnym poziomie weryfikować.
+ Teraz też w ogóle na serverlessie generalnie wiesz, dla mnie jeżeli mamy ten model z Infrastructure as Code, to zrobienie takiego preview environmentu po to, żeby chociażby zobaczyć czy coś działa, to nie jest coś skomplikowanego.
+ Nie da się to tak naprawdę postawić na chwilę, potem usunąć, to nie będą aż takie koszta. Kosztem to by było, gdyby to środowisko siedziało potem przez najbliższy rok i by generowało, ale w takiej innej sytuacji to raczej nie.
+ Ja się totalnie zgadzam z tym, co powiedziałeś, że serverless nie oznacza, że nie możemy testować. Co więcej, jeżeli mamy prawidłowo warstwy porobione, gdybyśmy sobie to porównali do takiego hexagonala, że te rzeczy związane z frameworkiem AWS-a tak naprawdę wstrzykujemy sobie.
+ Że to nie jest tak, że w każdym miejscu importujemy wszystko z SDK AWS-owego, stawiamy tutaj DynamoDB tutaj coś, tylko tak naprawdę opakowujemy sobie to w pewne adaptery i dopiero potem wykorzystujemy.
+ To pozwala nam na ogromne tak naprawdę pokrycie testami całej aplikacji, testami jednostkowymi, jakimiś nawet takimi trochę integracyjnymi trochę, ale zgadzam się też z tym, że raczej po tylu latach developmentu w serverlessie omijałbym próbowanie testowania typowo integracyjnego lokalnie aplikacji serverlessowych.
+ Szybko się okazuje, że coś działa inaczej, że ta usługa, którą mokuje, którą emulujesz, dostała update dwa dni temu i to, co działa na tej bibliotece, na jakimś tam frameworku testowym to już nie jest poprawne. Tak będzie.
+ I o wiele łatwiej jest postawić sobie nowe środowisko, poklikać, zdeployować to gdzieś, zobaczyć jak to działa. Teraz jest mega dużo fajnych narzędzi, które pozwalają ten development znacznie uprościć w ogóle.
+ Przecież ten, jak to się nazywa, Sam ma ten Accelerate. O Boże, jak to się nazywa? Generalnie ten feature, który pozwala Ci synchronizować z urodem z Webpacka Code, że za każdym razem jak coś napiszesz to od razu trafia na środowisko, które jesteś podpięty, więc technicznie masz cały czas podgląd.
+ Analogicznie działa SST, serverless stack, taki nowy framework. Mamy w końcu Andrzej, nowe framework i na back-endie. Dawno nie było. Uczymy się od najlepszych. Po dziesięciu latach. Uczymy się od najlepszych, więc spokojnie. Dacie radę.
+ Serverless stack ma podobną możliwość. Też pozwala tak naprawdę robić taki wręcz hot reloading. I tu widać, że ten development serverlessa idzie troszkę w takim kierunku, ok, Ty coś zmieniasz, od razu podglądasz, działa. Dzięki, nara. Lecimy dalej.
+ A to jest bardzo ważne też, co powiedziałeś, bo też ludzie o tym zapominają moim zdaniem, jeżeli chodzi o nawiązanie tego Hexagona. Tak samo możemy to też do clean architecture porównać, że tak naprawdę to, że my użyliśmy Lambdy jako sposób hostowania tej aplikacji, to jest tak naprawdę szczegół infrastrukturalny i nie powinien wpływać też na to, w jaki sposób jest nasza logika napisana, bo to nie te warstwy abstrakcji.
+ Znaczy, jak najbardziej właśnie chodzi o to, żeby sobie tutaj to odseparować. Oczywiście jasne, Lambdy mogą narzucać pewne ograniczenia związane z tym, że je wykorzystaliśmy. Przykładowo, no, jak mamy on-premisa, to albo, albo jakieś skonteneryzowaną aplikację, to pewnie możemy sobie pozwolić na to, żeby to uruchamiało, tam leciało w tle 30 minut. Pewnie nie powinno, ale to jest inny szczegół. Na co raz Lambdy pewne rzeczy nam narzucają i generalnie ja zauważyłem coś takiego.
+ Jestem ciekaw, co o tym sądzisz, że aplikacje generalnie chmurowe, przez to, że one są robione z myślą o skalowaniu, to te serwisy narzucają pewne rzeczy, które tak naprawdę powodują, że te serwisy muszą być robione z myślą o skalowaniu.
+ Że na przykład, wiesz, payload w messageach do kolejek nie może być tam gigabajtowy, że jest jakiś czas maksymalny przetwarzania, co powoduje, że trzeba te aplikacje albo wykorzystywać odpowiednie serwisy, albo budować w taki sposób, żeby to w pewne stopnie było komponowalne, żeby to były takie mniejsze części, które są uruchamiane, żeby to było w ogóle dzielone na jakieś mniejsze bacze.
+ I to wymusza na nas tak naprawdę sposób działania tych usług, a nie, że, nie wiem, my od razu w myślach to mieliśmy w głowie, że tak ten system zaprojektujemy.
+ Na mnie to jest takie trochę wymuszanie dobrych praktyk.
+ To trochę prawda, ale to, o czym powiedziałeś, że musimy dobrać odpowiednią usługę do naszych jakichś RAM, które mamy, jakichś driverów technologicznych, to to jest właśnie rola cloud architekta w zespole i w organizacji.
+ To niekoniecznie musi być taki wiecie cloud architekt w rozumieniu nazwy stanowiska, bo to niekoniecznie to musi tak wyglądać, to powinna być po prostu rola w jakimś zespole.
+ Czy to pełni senior developer, czy to pełni te role jakichś lider techniczny, to jest już wtórne.
+ Natomiast musi być osoba, która zna ograniczenia tych usług i podejmuje konkretną decyzję.
+ Natomiast masz rację, jeżeli chodzi o to, że te niektóre usługi po prostu wymuszają dobre praktyki, które i tak powinny być stosowane, np. inne potencje.
+ Nie możemy już np. napisać takiej lambdy, która nie jest jednepotentna w przypadku np. integracji tego z jakimiś serwisami, które oferują co najmniej raz dostarczenie jakiejś wiadomości i przetworzenie jakiejś wiadomości.
+ Więc te dobre praktyki, które powinny być używane zawsze, teraz muszą być używane zresztą, bo inaczej ten nasz system będzie działać inaczej niż sobie zamierzyliśmy.
+ I to też tak naprawdę narzuca, że na jakimś etapie jednak trzeba ten framework poznać trochę głębiej, bo gdybyśmy teraz pogadali i jaki serwis używamy do komunikacji, do kolejkowania, to prawdopodobnie padnie SQS.
+ Natomiast SQS działa dokładnie tak samo jak Rabbit MQ, który jest prawdopodobnie najpopularniejszym systemem kolejkowym obecnie na back-endzie.
+ Raczej nie.
+ Myślę, że dla wiele osób to tak naprawdę prawdziwym wyzwaniem to są te różnice, rozpoznanie tych różnic, gdzie tak naprawdę to działa trochę inaczej, a tym samym zrozumienie, takie świadome poruszanie się po tym.
+ Cloud Architekt albo rola takiego architekta dla mnie jest dokładnie tym, który pozwala, jest takim trochę przewodnikiem, tak to nazwijmy, że zbiera, OK, tu mamy wymagania, możecie coś zaproponować, powiedzcie, jakbyście to zrobili, słucha, słucha, słucha i mówi OK, ten serwis odpada, bo to, użyjmy tego, bo to.
+ I tak stopniowo po prostu tą wiedzę tutaj przekazywać. Ja pamiętam, że u nas na początku, na samym początku w TSH takimi przewodnikami w sumie byli nasi devopsi.
+ Potem stopniowo to zaczęło migrować w kierunku właśnie scenario deweloperów, architektów, obecnie to już bym powiedział, wręcz po prostu deweloperów, że ta edukacja się w którymś momencie tak rozprzestrzenia bardzo mocno i w którymś momencie, jak już masz taką masę krytyczną, to w sumie większość organizacji już rozumie OK, to działa tak i tak, raczej używamy tego niż tego, gdzie te osoby, architekci bardziej są wtedy odpowiedzialni, tak mi się wydaje, za te innowacje, czyli.
+ No średnio co pół roku coś się musi zmienić w AWS.
+ No ale też takie powiedzmy błahostka, że nowe serwisy dochodzą, które czasami rozwiązują problemy, które wcześniej rozwiązywaliśmy trochę na piechotę. To w ogóle mieliśmy też kilka takich przypadków w ogóle w mojej karierze było, że coś widzieliśmy, że czegoś brakuje, więc rozwiązywaliśmy to po swojemu trochę druciarsko, a na przykład po półtorej roku wchodzi serwis, który to rozwiązuje albo opcja w serwisie,
+ która to rozwiązuje.
+ Ale to jest właściwie fajne, bo to jest fajne dla osób, które naprawdę są, tak powiedziałbym, trochę żądne wiedzy, bo tutaj akurat podobnie jak na frontendzie, często się wszystko zmienia.
+ Ja widzę, że ten AWS wam zapewnia takie same doznania jak na framework'u.
+ Tak, dokładnie, dodaje nam adrenaliny, o to chodzi.
+ A dzisiaj wrzucimy tutaj coś nowego, a dzisiaj macie to, nauczcie się.
+ Tak, jak zaczęliśmy w tą rozmowę, Andrzej, to tak stwierdziłem, że to rzeczywiście tak jest.
+ A teraz pytanie, czy jak zrobiliście te druciarskie rozwiązania i po półtorej roku pojawiło się już jakieś prawidle rozwiązanie, to cofacie się i robicie refactor, czy zostawiacie te druty?
+ Znowu, to zależy. To zależy, czy akurat mamy w tym momencie czas, a poza tym po drugie, czy to wprowadza realną wartość.
+ No bo to, że coś można zrobić już natywnie, a nie tak jak robiliśmy wcześniej, to na przykład strzelam.
+ To druciarskie rozwiązanie kosztuje na 100 dolców miesięcznie więcej niż to, które byłoby natywne.
+ No i to raczej jest mały argument za tym, żeby to jednak zmodernizować.
+ Natomiast mieliśmy śmieszniejszą sytuację, związaną z Sagemakerem w ogóle.
+ Mieliśmy taką sytuację, że potrzebowaliśmy asynchronicznego przetwarzania danych w Sagemakerze, a na ten moment, w którym projektowaliśmy rozwiązanie, nie było takiej możliwości.
+ No i tam projekt powstał, zamodelowaliśmy całe rozwiązanie i tak dalej, no i miało się zacząć sprint, w którym będziemy to implementować.
+ I dzień przed rozpoczęciem sprintu, AWS upublikował announcement, że teraz wprowadza asynchroniczny, więc całe rozwiązanie było do przeprojektowania zaraz przed implementacji, bo cloud provider wprowadził nową możliwość.
+ Też teraz tutaj robimy teorię spiskową. Przez to, że używają chmury AWSa, to AWS się podpiął pod nich, na pewno podsłuchiwał i tak było "ej patrzcie, oni startują zaraz sprint, poczekamy, poczekamy, niech będzie na chwilę przed" i wtedy robimy rytm.
+ Ale to też tak można śmieszkować i teorie spiskowe, ale to jest w ogóle prawda. Tutaj tniemy. PS to prawda. Ale nie, tak zupełnie serio, to AWS poprzez swoich account managerów i poprzez solution architektów rozmawia z różnymi klientami i dowiadują się czego brakuje albo co klienci muszą obchodzić z tych serwisów.
+ Muszą obchodzić w tych serwisach, żeby można, żeby coś zrealizować i to trafia później do tych serwis, teamów, które zajmują się developmentem już tych konkretnych usług.
+ Ja to potwierdzam. Kilka razy mieliśmy okazję właśnie być na takich spotkaniach, też dawać taki feedback i kilka razy też my sami mówiliśmy właśnie po tym, jak użyliśmy paru usług, rozmawialiśmy z naszym opiekunem, że tutaj to tak
+ trochę trzeba było czegoś brakuje. Trzeba było coś tutaj pomieszać i może by, jakbyście nam to kiedyś tam w przyszłości zrobili, to by było fajnie. Na GCP to mają. Tak i potem jeszcze grasz na GCP to mają.
+ No patrz pan tutaj, czemu nabiałem. GCP lepszy. No ale dobra, wracając do takiego sedna. Trochę powiedzieliśmy o developmentie, trochę powiedzieliśmy o pricingu, o tym co tak naprawdę to znaczy. Jest jeszcze jeden temat, o który chciałbym wejść. Wendor locking, a cloud native, bo dla mnie tak naprawdę mógłbym powiedzieć, że to jest bardzo tożsame w tym momencie, że jeżeli idziemy, decydujemy się na taki prawdziwy cloud native, to raczej musimy być gotowi na to, że się zlokujemy.
+ Czy to jest problem?
+ Moja ulubiona odpowiedź to zależy, nie? To znowu.
+ Już widzę ten piękny tytuł. Chmura. To zależy.
+ To w sumie to prawda. Dobry tytuł. Powiem tak, ja się zgadzam z twoją tezą, że jeżeli chcemy rzeczywiście wykorzystać pełnię możliwości tworzenia aplikacji cloud native, to musimy się zalokować na konkretnego Wendora.
+ Inaczej nie będziemy byli w stanie na przykład wykorzystać fajnych triggerów, które nam oferują pewne usługi. Nie będziemy w stanie zaprojektować fajnie, dokładnie całego flow aplikacyjnego i tak dalej.
+ No i teraz pytań, czy to problem. To bardzo często nie jest problem, na przykład dla startupów, dla takich powiedzmy mniejszych firm, ale często jest to problem dla takich firm, takie klasy enterprise, które są jeszcze na przykład regulowane przez odpowiednie wytyczne.
+ Na przykład takie firmy z sektora finansowego albo firmy z sektora publicznego. Często one mają stricte w założeniach i wymaganiach swoich systemów, na przykład strategię wyjścia w danej chmury, że muszą taką posiadać.
+ No i wtedy ten vendor locking ma rzeczywiście znaczenie i może być kompletnym game changerem. No i to też, wracając trochę do tego pytania, kiedy chmura, kiedy nie, to to jest bardzo często bardzo decydujący czynnik w takim wyborze.
+ I w sumie ja się zgadzam, bo często widać, że taki naprawdę duży enterprise może być albo na jakichś impremisach, albo bardzo agnostycznie do tego podchodzą, czyli właśnie jakieś EKS, Kubernetes generalnie, wysoki poziom konteneryzacji, raczej faworyzowanie usług, które nie są takimi typowo chmurowymi, tylko można je w razie czego potem łatwo zastąpić.
+ I to widać. To bardzo widać. Tak, czasami też wchodzi element bezpieczeństwa, bo niektóre korporacje w swoich standardach mają to, że muszą na przykład wpiąć w sam runtime albo w jakiś element odpowiadający za kompiut swój system monitoringu.
+ No i na przykład nie możemy tego zrobić w przypadku Lambda. Tam ten system monitoringu powiedzmy jest ustalony i musi być taki, a nie inny.
+ No ale to daje też wiele do myślenia w kontekście trochę innym, do której właśnie teraz chciałem tak naprawdę wskoczyć. Gdybyś miał, wiesz, jesteśmy początkującym programistą, zaczynamy naszą karierę.
+ Czy jak szybko byś się zaczął skupiać na chmurze i jak tak naprawdę byś się zaczął tej chmury teraz uczyć?
+ Tak, jakbyś zaczynał. Szczerze mówiąc, bym to odroczył w ogóle w pierwszych latach swojej nauki. Trochę nawiązując do tego, o czym rozmawialiśmy wcześniej, czyli niektóre rzeczy, które rozwiązuje chmura i na których trochę bazuje chmura, to są takie rzeczy związane z podstawami programowania, algorytmiki i one rozwiązują problemy, których albo nie widzimy, albo nie rozumiemy na początku naszej drogi.
+ Bo na pewno się zetknęli z tym, że słyszeliście o czymś gdzieś tam na początku swojej kariery, a dopiero po kilku latach dokładnie zrozumieliście o co chodzi i czemu to jest problem.
+ Spokojnie, ja tak do niedawna miałem z klapsem filmowym, nie wiedziałem po co jest, teraz już wiem po co jest ten klaps.
+ Tak, Adam dzisiaj klaskał lepiej niż tam, wiecie, dziewczynę u Rubika.
+ No więc pewne rozwiązania dopiero przychodzą i mają sens, kiedy zetkniemy się z konkretnymi problemami, a często naszym problemem na początku kariery jest jak zrobić tablicę intów, a nie w jakiś sposób rozwiązać idem potencjał API.
+ Idem po te co?
+ Są to tabletki na to sobie.
+ Z doświadczenia mówisz, rozumiesz?
+ Nie, nie, z reklam.
+ O Boże.
+ No dobra, dobra, ale wracając.
+ Powiedzmy, że tak jak Adam powiedział, jesteś początkującym programistą.
+ Ok, już się nauczyłeś trochę programować, idziesz w tego clouda.
+ Już wiesz, że to idem potencjał.
+ Tak, i wiesz, że nie ma na to tabletek.
+ Z jakich narzędzi warto korzystać albo gdzie szukać jakieś źródła wiedzy do nauki tego clouda?
+ Ok, to w ogóle moim zdaniem, jeżeli chodzi o naukę samego clouda, to kluczowym jest jednak wykorzystywanie clouda w rzeczywistych projektach.
+ Dlatego, że nie mając tego kontekstu rzeczywistych projektów, które są rozwijane w cloudie, możemy się nauczyć takich suchych faktów na temat usług, na temat, możemy nawet certyfikaty zrobić tak naprawdę, nie mając tego kontekstu.
+ Natomiast ja śmiem wątpić, czy to wtedy ma jakąś rzeczywistą wartość.
+ No i w takim procesie nauki, w ogóle szczególnie dla mniej doświadczonych programistów, moim zdaniem kluczowy jest lider techniczny w danym projekcie, czy jakiś mentor ogólnie w zespole takim, które rzeczywiście wykorzystuje clouda.
+ Więc tu bym się na tym skupił przede wszystkim i podkreślił to, że moim zdaniem to właśnie tacy liderzy w konkretnych zespołach, w korentnych firmach umożliwiają taki rozwój tych umiejętności związanych z cloudem.
+ Kursy potem i certyfikaty to dla mnie wiedza uzupełniająca jednak.
+ Teraz dlaczego też? Dlatego, że mnogość tych usług AWS-owych jest na tyle duża, że bardzo często ciężko się odnaleźć i ciężko zacząć odczuwać konkretnego.
+ Bo nagle jak zaczniemy się uczyć o sieciach, no to musimy się nauczyć w ogóle podstaw sieciowych, żeby zrozumieć jak działa konkretna usługa.
+ Jeżeli podejdziemy do tego w ten sposób, że pracujemy w zespole projektowym, który korzysta z chmury, to my jesteśmy w stanie od razu złapać kontekst dlaczego używamy jakiejś usługi i co ona rozwiązuje w naszym konkretnym przypadku.
+ I to jest bardzo ważne w kontekście używania usług chmurowych moim zdaniem.
+ Ok, tu bym miał kolejne pytanie. Wybór tej chmury na start, ale to rozumiem, że wybieramy tą chmurę po prostu, do której mamy dostęp w projekcie.
+ Trochę tak, ale to nie jest też w ogóle decyzja zazwyczaj tych programistów, których się chcą nauczyć. To znaczy decyzja na poziomie strategicznym jakiejś firmy.
+ Więc to prawdopodobnie będzie tak, że ktoś dosyć dostanie w prezencie.
+ No i w zestawie dostajesz chmurę, jest jaka jest.
+ My robimy rozwiązanie hybrydowe, więc trzech naraz musisz się nauczyć.
+ Super, tutaj robimy prawdziwy multi-cloud, będziesz tym jednorożcem, który zna wszystkie trzy.
+ Za pół roku.
+ Tak, no a za kiedy?
+ No bo inaczej na rozmowie oceniającej to niestety.
+ No, tego getlepa to się nie nauczyłeś.
+ Powiem ci, ja byłem święcie przekonany, że powiesz coś innego też, że jednak tutaj podpromuje, że w wielu lokalizacjach jest coś takiego jak AWS User Group.
+ A, to w sumie nawet nie ten, to od razu przeszliśmy do konkretów, ale to prawda.
+ Pytanie było otwarte, to była twoja decyzja.
+ Oczywiście, natomiast to prawda. W ostatnim czasie, po pandemii już, mocno wróciliśmy do spotkań AWS User Group.
+ Takie inicjatywy lokalne powiedzmy, no i odbywają się w ogóle w całej Polsce, w wielu miastach.
+ Wrocław się reaktywizował, Lublin, Warszawa.
+ No i my na Śląsku również działamy w ramach AWS User Group.
+ Zresztą w tym tygodniu czy czwartek mamy następne spotkanie.
+ Niestety, ten tydzień jest bardzo problematyczny na podcastie.
+ Tak, tak, ja wiem, ale nagrywamy tutaj w marcu, więc 30 marca mamy następne spotkanie.
+ A później w maju się zresztą widzimy u was.
+ Dokładnie tak będzie.
+ Więc wszyscy, którzy zdążą odsłuchać ten odcinek do maja 2023, to będziemy mogli zaprosić. Pozostali, sorry.
+ Pozostali nie będą straci, bo na pewno będą następne spotkania regularnie odbywające się u nas.
+ Natomiast ja bardzo zachęcam właśnie do poszukania takich community lokalnych, bo to też jest fajne miejsce do wykorzystania.
+ Wiem, że na pewno analogicznie do AWSa są też community azurowe.
+ Z GieCepem podejrzewam, że troszkę trudniej. Chociaż chyba też są, ale nie jest to aż tak popularne.
+ Jest trochę trudniej. Ja robiłem na ten temat trochę research.
+ Też w innym kontekście, akurat w kontekście Cloudyny, takiej też konferencji, którą organizujemy.
+ Że rzeczywiście ten światek AWSowy jest najbardziej w ogóle rozwinięty pod kątem community.
+ I to wynika z różnych rzeczy, to już nawet nie ma sensu tutaj wchodzić w takie szczegóły konkretne.
+ Oczywiście GieCep na przykład ma dość małą rzeszę społecznościową u nas.
+ No to widać niestety, ale to widać. Dobra. Myślę, że powoli możemy domykać.
+ Ja mam jeszcze jedno bardzo trudne pytanie. To jest najtrudniejsze pytanie dzisiaj, które pada.
+ Zostawmy się dobrze nad odpowiedzią.
+ Ja się domyślam jakie. Tak jest religijne pytanie.
+ To jest religijne pytanie, tak, bo podkaz nazywa się jak się nazywa i nie możemy od tego uciec.
+ To taby czy spacje? Dla mnie to oczywiście spacje jednak.
+ Teraz chwila zastanowienia Andrzej. Dla mnie taby, ale oczywiście konwertowane na spacje pod spodem.
+ Dokładnie, u mnie też tak to działa, więc ostatecznie jest spacje.
+ Dokładnie, jeden tab, cztery spacje. Dobra, dobrze się zgadzamy.
+ Czyli jest ok, czyli nie będziemy wyciągać noży. Andrzej może schować.
+ Wojtku, dzięki wielkie za to, że dzisiaj z nami tutaj byłeś.
+ Fajnie było posłuchać właśnie tak opinię eksperta o Cloud Native.
+ Mam też nadzieję, że wszystkich naszych słuchaczy tak naprawdę ten temat mocno wciągnął,
+ że też dostali fajny kontekst, co tak naprawdę to znaczy dewolopować usługi,
+ serwisy w chmurze, że to nie jest tylko przeniesienie ich do chmury,
+ ale tak naprawdę cały koncept i podejście konkretne.
+ Jeszcze raz dzięki. Ja również dziękuję. Bardzo miło było.
+ Bardzo było miło, dziękuję. Jestem pewien, że będziemy cię zapraszać po raz kolejny.
+ Już widzimy, że jest dużo tematów do otwarcia.
+ My standardowo, Andrzej, co zapraszamy wszystkich naszych słuchaczy do podsyłania pomysłów.
+ Tak jest. Na Discordzie u nas na przykład. TSHIO przez programowanko.
+ Programowanko, dokładnie. Nigdy nie pamiętam.
+ Można też na maila podcast@tshio.
+ No i standardowo wrzucania lajków, subów, komentarzy na wszystkich platformach, na których jesteśmy.
+ Tak jest. A jak chcecie coś od nas personalnie, to możecie śmiało do nas pisać na LinkedInie.
+ Czy to do Adama, czy do mnie zawsze odpowiadamy.
+ Dokładnie.
+ Zapraszamy.
+ Dzięki wielkie za bycie z nami do samego końca i do usłyszenia.
+ Cześć.

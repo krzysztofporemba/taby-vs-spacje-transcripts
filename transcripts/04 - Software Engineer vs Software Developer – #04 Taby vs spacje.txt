@@ -1,0 +1,172 @@
+ Witam Cię w podcastie "Tabby vs. Spacie".
+ Miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą i rozmawiamy o tym bez czego nie ruszysz dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie". Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef dział Frontend w The Software House.
+ Andrzej, o czym dzisiaj gadamy?
+ A dzisiaj sobie porozmawiamy o podejściu do pracy, czyli o tym jak możemy porównać programistę oraz programistę jednej technologii czy frameworka.
+ Dobra, brzmi to ciekawie. Mam tutaj parę takich spostrzeżeń życiowych, bo podejrzewam, że Ty masz tak samo jak ja.
+ Z czasów tych 10-15 lat temu w sumie byli tylko web-developerzy?
+ Tak, byli web-developerzy.
+ Dosłownie. Pamiętam, że każdy z nas pewnie musiał wchodzić na jakiegoś dedyka, VPC, sorry, VPS-a.
+ Tak.
+ Wchodzić tam, instalować jakieś nawet systemy operacyjne czasami tylko po to, żeby móc postawić stronkę, postawić Apache.
+ O, dokładnie. Tak. I wszystko się robiło w PHP, HTML-u i CSS-ie.
+ Tak, to był piękny czas. Naprawdę piękny czas.
+ Natomiast teraz to się trochę zmieniło. Teraz wygląda to, wydaje mi się, że wygląda bardziej tak rozdzielone, bardziej odseparowane.
+ Bo co? Mamy frontend.
+ Mamy backend.
+ Mamy też DevOps-y. Mamy też ludzi zajmujących się mobile. Mamy zespoły zajmujące się coraz częściej tylko i wyłącznie chmurą.
+ Mamy też testerów automatycznych.
+ Mamy testerów automatycznych. Tak naprawdę cała branża poszła w takim kierunku, powiedziałbym, wąskiej, bardzo wąskiej specjalizacji.
+ Oczywiście w niektórych przypadkach to nie będzie aż tak wąskie, natomiast jednak wygląda to inaczej.
+ No, czyli teraz na przykład, żeby zastąpić tego web-developera sprzed 10 lat, potrzebujemy około 5 osób.
+ Prawdopodobnie tak. Prawdopodobnie tak to obecnie wygląda. Oczywiście mamy też to pojęcie full-staka, które również jest ciekawym,
+ bo okazuje się, że są różne definicje. Nie wiem, czy sobie zdajesz sprawę, ale obecny taki sposób opisywania właśnie
+ osoby, która jest full-stakiem to jest front-end i back-end. Tyle, nic więcej. Czyli to jest ktoś, kto zrobi API i ktoś, kto...
+ Kto skonsumuje te API. Tak, i ktoś, kto je skonsumuje. I wyświetli to użytkownikom.
+ Dokładnie. Nie ma nic o tym, że taka osoba powinna potrafić też to zdeployować.
+ Tak, i bardzo mocno się utarło, że front-end nie robią deployów. No, przecież back-end to zdeployuje, nie? To jest często spotykane podejście.
+ Ale no, czy to się czasami ostatnio nie zmienia? Wydaje mi się, że to się zmienia, natomiast dojdziemy do tego troszkę później.
+ Zastanówmy się, z czego w ogóle tak naprawdę wynika taka sytuacja i czy ona w ogóle jest wartościowa dla samych developerów.
+ Chodzi mi o ten podział, nie? Czy to w ogóle ma sens?
+ No teraz tak, patrząc z perspektywy developera najpierw. No i może to się okazać w pewnym momencie dość ryzykowne, ucząc się tylko...
+ A najgorzej ucząc się tylko jeszcze na przykład jednego frameworka. Czyli nie wiem, jestem programistą Angulara albo jestem programistą Reacta i nic innego nie dotykam.
+ Z mojej perspektywy no mocno, mocno ryzykowne podejście do kariery programistycznej.
+ Powiem ci, że jak patrzę z punktu widzenia back-endu, to u nas jednak jest to troszkę, w szczególności w Node'zie, wygląda to troszkę inaczej.
+ Raczej nie ma takiej, powiedziałbym, miłości do jednego słusznego frameworka. Natomiast gdybym odniósł to do świata PHP, do świata Java, no to tutaj już są jedyne słuszne wybory,
+ ewentualnie dwa słuszne wybory, bo jest na przykład Laravel, jest na przykład Symfony. To mnie zastanawia, z czego w ogóle taka sytuacja wychodzi, jak to tak naprawdę się ma do potrzeb po pierwsze z jednej strony deweloperów,
+ z drugiej strony biznesu, ale też jak to się ma do takich, wiesz, różnych podejść do rozwoju, bo nie wiem czy wiesz, są, jest kilka szkół, w jaki sposób deweloperzy mogą się rozwijać.
+ Jest taka szkoła bardzo wąskiej specjalizacji, że jesteś taki super ekspertem. W jednej dziedzinie. Tak, w jednej dziedzinie. Nie wychodzisz kompletnie poza nią. Technicznie mógłbyś być ekspertem Reacta, który…
+ Nie potrafi zrobić deploymentu.
+ Pomijajmy to. Możesz być ekspertem Reacta, który jak zaczniesz coś czytać w dokumentacji, to on będzie kończyć.
+ Naprawdę, że to jest mniej więcej poziom taki, że to jest osoba, która też będzie rozumiała cały kod w środku Reacta, jak to działa i tak dalej, i tak dalej.
+ Możesz też być tą takim, nazwijmy to, często to jest nazywane one man army, ale prawdopodobnie to jest nie w tym znaczeniu akurat.
+ Możesz być tą osobą, która na każdym obszarze jest po prostu takim średniakiem. Mam doświadczenie wszędzie, potrafię zrobić wszystko, ale nie jestem ekspertem,
+ jeżeli pojawi mi się problem związany z bardziej zaawansowanymi aspektami, czy to architektury…
+ No to będę musiał zaczekać gdzieś w wiedzy.
+ To będę musiał do kogoś na 100% sięgnąć, ewentualnie, bo sam tego nie zrobię.
+ No i jest jeszcze trzecia szkoła, coś, co kiedyś tutaj w świecie IT się pojawiło, to jest to tak zwany T-shape developer.
+ Można powiedzieć, że to jest trochę zmerżowanie tych dwóch pozostałych szkół, nie?
+ Masz wąską specjalizację, na której jesteś biegły, ale jednocześnie wszystkie inne poziomy, wszystkie inne obszary masz rozwinięte do jakiegoś…
+ Do jakiegoś tam podstawowego…
+ Tak, konkretnego etaku, nie? Natomiast, zabawa pojechała na tym, że to zazwyczaj łączy się z obszarami technologicznymi,
+ a nie z konkretnymi frameworkami. Raczej się tego nie odnosi do, nie wiem, React, Angular, Express, Nest, serverless framework.
+ Raczej do takich rzeczy się tego nie odnosi po prostu, tylko, że okej, robię backend, robię frontend, nie?
+ Tak, tak.
+ No i teraz to, co mnie zastanawia, nie, to jesteś szefem frontu, gdybyś miał zatrudnić kogoś, nie?
+ Gdyby przyszedł do ciebie developer, to jak byś spojrzał na jedną i drugą grupę, nie?
+ W jaki sposób? Która by cię bardziej zainteresowała?
+ No i to jest dobre pytanie. Zresztą ja lubię ludzi wszechstronnych, nie?
+ To jest dla mnie, to jest dla mnie duży plus, bo, no powiem sobie szczerze, łatwiej znaleźć dla nich miejsce w projekcie, nie?
+ Potrafią poradzić sobie z każdym aspektem. Nie musimy aż tak bardzo skupiać się na, nie wiem, frameworku technologii, w którym będą pracować.
+ A z drugiej strony osoba, która jest, wiesz, ninja w, nie wiem, Reactie, tak, też mi się przyda w firmie, nie?
+ Też może być jako, jako ten ekspert, tylko teraz tak, ja nie potrzebuję na przykład 10 ekspertów, więc ta stosunek ilości tych ekspertów do ilości wszechstronnych powinien być, większość powinna być wszechstronna, nie?
+ No prawdopodobnie tak, natomiast ja mam trochę inny punkt widzenia tutaj, nie? Bo ja bym to jednak odseparował pomiędzy firmą, jaką jesteśmy my, czyli software house'em, a firmą produktową.
+ Ok.
+ Bo prawdopodobnie w firmach produktowych o wiele bardziej wartościowe, przynajmniej mam takie wyrażenie, co najmniej na tym wczesnym, może nie na wczesnym etapie, na tym etapie powiedzmy już kiedy ta firma wyszła z takiego etapu startupowego, kiedy…
+ Ale już coś robi, nie? Już produkt jest.
+ Już jest produkt, już on funkcjonuje, to prawdopodobnie na tamtym etapie o wiele bardziej wartościowe są osoby, które wchodzą w ten stack, po prostu jak, jak nóż w masło, momentalnie po prostu rozumieją wszystko, wiedzą jak to działa.
+ To znaczy, że mają taki mecz technologiczny 1 do 1, że nie chodzi do końca o osoby, które chcą się nauczyć tego startupu, tylko już po prostu są nim dobre. I bardzo często właśnie tacy eksperci jednej technologii będą się świetnie odnajdywać w firmach produktowych.
+ Tak, no bo oni tam, tu masz 100% racji, nie? Oni są już ukierunkowani, oni nie będą robić jakichś fikołków tam, żeby coś pozmieniać, nie? Im ma działać produkt, ma być bezpiecznie i ma być stabilnie, nie?
+ Więc jak to działa, to weźmy ekspertów, którzy zrobią, żeby to będzie działać po prostu cały czas. I możemy to rozwijać.
+ Natomiast jeżeli w którymś momencie będzie wielki pivot, ewentualnie zapragniemy pracować w startupie, no to raczej ta wszechstronność jest kluczem do otrzymania naprawdę fajnej, fajnej pracy.
+ No nie ukrywajmy, nie? Startupy wymagają po prostu wszechstronności, wymagają brania się za rzeczy, których normalnie większość z nas, prawdopodobnie, nie robiłaby, bo po co, nie?
+ Nie mamy od tego kogoś innego, a tutaj nie mamy po prostu. Tak, a tutaj nie mamy. Mamy ograniczony zespół i na pewno próbujemy to wziąć, nie? Ale sama ta wszechstronność, chociaż posiadanie minimalnej wiedzy na ten temat, też trochę poszerza perspektywy programisty, nie?
+ Też dobrze, żeby wiedział, czym jego koledzy się zajmują tak naprawdę, nie? Żeby ta współpraca była jeszcze lepsza. To jest dodatkowy plus zawsze.
+ To jest dodatkowy plus i tu się zgadzam. Ja bym to odniósł do Scrum'a. Scrum mówi, że zespół powinien być samoorganizujący się i idealnym tak naprawdę przykładem zespołu Scrum'owego zazwyczaj są zespoły cross-funkcyjne, czyli zespoły, gdzie praktycznie każdy z członków zespołu w jakiś sposób może wspomóc realizację zadania innej części.
+ Tak. I jasne, można to budować na zasadzie, że mamy specjalistę takiego, takiego, takiego i takiego, natomiast to ma swój bottleneck, nie? To będzie miało takie wąskie gardło w postaci, co jeżeli ta osoba zachoruje?
+ Nagle cały zespół jest sparaliżowany, bo prawdopodobnie nie będziemy mieli w zespole dziesięciu devopsów albo dwóch devopsów, żeby w razie czego mogli pomóc, dwóch QA'ów, żeby w razie czego mogli pomóc i jeszcze obowiązkowo dwóch frontów i dwóch back-endów, bo inaczej jak nie mamy tej duplikacji to...
+ No to leżymy.
+ No dokładnie, nie?
+ Tak, no ale samo właśnie to dowożenie też, tutaj fajny motyw poruszyłeś, bo samo dowożenie tych projektów, a nawet nie już całych projektów, tylko przejdźmy trochę, trochę niżej, dowożenie sprintów, nie?
+ Możemy dzięki temu też uniknąć sytuacji "O, czekamy na back-end front-end gotowy", nie?
+ No tak, dokładnie.
+ No okej, skoro czekacie, to możecie pomóc na back-endzie, nie? Okej, nie macie takiej wiedzy jak programiści na back-endzie, ale może coś, jakieś proste tasky można tam pomóc zrobić, czy pomóc QA'om, czy pomóc PM, cokolwiek. Ten zespół wtedy byłby dużo, dużo bardziej wydajny, nie?
+ No dokładnie, taki zespół jest o wiele bardziej efektywny, potrafi łatwiej reagować, szybciej reagować na wyzwania, na problemy, które mogą się pojawić, nie?
+ I to tak naprawdę, no ta wszechstronność tutaj się po prostu przydaje. Inna sprawa to jest to, co ty powiedziałaś na początku, że fajnie jest wiedzieć, czym zajmują się twoi koledzy, nie? Rozumieć przynajmniej, o czym tak naprawdę oni mówią.
+ Bo często może być tak, że nie rozumiemy skomplikowania pewnego problemu, albo nie rozumiemy nawet jak możemy pomóc, tylko dlatego, że kompletnie nie jesteśmy w danej technologii, nie?
+ Wielokrotnie pamiętam, jak jeszcze ja byłem w projektach, pojawiały się sytuacje, kiedy ja akurat byłem back-endowcem, więc słuchałem bardzo mocno, co mówią front-endowcy, nie?
+ I że na przykład, że to będzie wymagać połączenia z API i to będzie jakoś tam bardziej skomplikowane, bo to, to, to i to.
+ I co najmniej kilka razy proponowaliśmy, że okej, to może back-end zrobi to połączenie, wy się zajmijcie tam komponentami z tym stylowaniem, my sobie to połączymy wszystko, tylko nam powiedzcie, jak to zrobić, nie?
+ Totalnie nie wiedzieliśmy, jak działa React.
+ No tak.
+ Ale biorąc pod uwagę, że widzimy właśnie, że sprzęt jest zagrożony, że dostarczenie czegoś jest zagrożone, że nasze milestoney, deadline'y wszystko tak naprawdę wskazuje na to, że będzie ciężko, to podejmowaliśmy takie ani inne decyzje, nie?
+ I to jest prawdopodobnie największa wartość mocnych developerów, że wychodzą poza taką swoją strefę komfortu, nie?
+ I są w stanie po prostu dotknąć każdej innej części projektu, nie? To jest, dla mnie to jest mega wartość, nie?
+ I wydaje mi się, że dokładnie taką samą wartość, tak samo postrzegają to, czy to firmy produktowe, czy właśnie na przykład klienci, nie?
+ Jeżeli jesteśmy, dla nas na przykład, dla Software House'u, firmy, dla których robimy, to to są klienci, nie? I oni też mają pewne swoje przyzwyczajenia, mają pewien sposób rekrutowania ludzi.
+ I okazuje się, że najczęściej rekrutują właśnie osoby, których nie nazywają w ogóle programistą, nie wiem, back-endu, programistą front-endu.
+ Teraz jest taki trend, że jest po prostu software engineer.
+ Tak, dokładnie, dokładnie.
+ Osoba, która potrafi developować software.
+ Tak, tak, dokładnie. No, tam czasami jest później wykazane, że no, musi być mocniejszy z frontu, słabszy z back-endu, bo mocniejszy z back-endu, słabszy z frontu, ale musi rozumieć obydwie technologie, nie?
+ Tak, tak. I to jest taki, to jest bardzo ciekawy trend. To jest też w ogóle bardzo ciekawy trend, który widać w sposobie przeprowadzania wszelkich rodzajów interview.
+ Bo to, co zauważyłem ja na przykład w wielu projektach, w których pracujemy, to coraz częściej pojawia się taki element system design.
+ To jest ciekawe, bo system design to jest nic innego, jak interview na zasadzie Andrzej, jakbyś stworzył Messengera.
+ Dokładnie.
+ I teraz to ty, tak naprawdę, masz od A do Z zaproponować rozwiązanie. Jeżeli znasz tylko front-end...
+ No to leżysz.
+ No to leżysz. Jeżeli znasz tylko back-end, to też leżysz, nie? Jeżeli nie znasz jakichś aspektów infrastruktury, tematów tak zwanych DevOps, nie? To też leżysz, bo nie postawisz tej aplikacji, nie?
+ Suma summarum okazuje się, że na końcu musisz mieć wszystkie bloczki w jakiś sposób odhaczone.
+ No tak, tylko tutaj właśnie, żebyśmy byli dobrze zrozumieni. Ty nie masz umieć zakodować całej tej aplikacji. Ty masz wiedzieć, jak ona powinna działać w każdym aspekcie, w każdej części, czy to właśnie back-end, czy front-end, czy DevOps.
+ Dokładnie.
+ Ty musisz mieć tą wiedzę, chociażby tę teorię, tak? Ty nie masz siedzieć i tam kodzić tego back-endu czy frontu, w zależności od, gdzie pracujesz, ale musisz rozumieć, co się dzieje w każdej warstwie, nie?
+ Dokładnie, bo powiedzmy sobie szczerze i to fajnie, żebyśmy wszyscy po prostu rozumieli. Nie da się być ekspertem w każdej dziedzinie, nie da się być najlepszym we frontie, back-endzie, DevOps, cloud, testach.
+ No to są zbyt szerokie dziedziny, za dużo się zmienia. Natomiast jesteśmy w stanie wiedzieć pewne rzeczy, jakieś takie podstawy, pewne fundamenty każdego z tych obszarów właśnie po to, żeby móc robić fajny soft, nie?
+ I to wydaje mi się, że ma jeszcze jedną zaletę. W szczególności chodzi mi o taką dywersyfikację technologiczną, nie? Szczególnie dla developerów, szczególnie dla tych, którzy szukają jakiejś możliwości zmiany, nie?
+ Swojego miejsca na świecie.
+ No dokładnie swojego miejsca na świecie. Niestety niektórzy developerzy już tego miejsca nie znajdą. Są technologie, które stały się zapomniane i jeżeli ktoś postawił wabank, zagrał, stawiając na tą technologię, no to jeżeli odpowiednio wcześniej się nie ewakuował, to źle na tym prawdopodobnie wyszedł, nie?
+ No tak, tu się zgoda. Świat developerów programistycznych ciągle żyje, to się ciągle zmienia, nie? Także tutaj nie można się zamykać. Znaczy nie powinno się na jedną technologię, bo nie wiadomo co będzie za 5 lat.
+ Dokładnie, nie wiadomo co będzie za 5 lat. Jeszcze 7 lat temu, pamiętam, byłem wielce zafascynowany programowaniem gier w Action Skrypcie. Niestety mi odebrano tą możliwość, już więcej gier we flashu nie napiszę.
+ Rozumiem, że nie postawili wszystkiego na jedną kartę.
+ Jak widać, nie. Jak widać, nie. Ciągle przeskoczyłem w odpowiednim momencie na inną technologię, trochę zdywersyfikowałem sobie swoje umiejętności.
+ Natomiast co by nie mówić, był okres, kiedy z Action Skryptem naprawdę wiązałem bardzo dużo.
+ Także nie wiadomo co nas czeka. Nie jesteśmy w stanie tego przewidywania. Ok, jakieś tam przewidywania na rok, dwa do przodu, to jest ok.
+ Ale nie wiemy, czy zaraz nie wiedzieć coś super, hiper, wow i wszyscy się na to rzucą.
+ I zapomną, nie wiem, o Node'zie, o JavaScript'cie i tak dalej, bo wymyślimy coś, co jest wydajniejsze, szybsze do pisania i tak dalej.
+ To gdybyś miał wskazać takie kilka rzeczy, które uważasz, że są najbardziej istotne dla programistów, dla developerów.
+ Na co tak naprawdę powinni zwracać uwagę, czego powinni się uczyć albo gdzie powinni mieć te naprawdę mocne fundamenty.
+ Co powinni się użyć programować. To jest pierwsza rzecz i nie zamykać się właśnie na jedną technologię.
+ Ok, fokusować się na czymś, nie wiem, chcesz być frontem, rób sobie, ucz się tego JavaScriptu.
+ Ale jak już się uczysz tego JavaScriptu, czy uczysz się już Reacta czy cokolwiek, to dotknij czasami tego Node'a, nie?
+ Zobacz może jak coś tam wygląda w PHPie, nie wiem, w Go, w czymkolwiek. Ja nie mówię, że masz tego się uczyć od A do Z,
+ ale zobaczyć jak inne różne rzeczy można robić w innych technologiach. Dodatkowo na pewno, na pewno każdy, nie ważne,
+ że to front czy to backend, powinien zainteresować się trochę infrastrukturą, nie? Bo każdego z nas to dotyka.
+ Ja wiem, że te narzędzia są coraz prostsze, typu nie wiem, jakieś versele, nieversele, jedna komenda i mamy wszystko z deploy'em.
+ No tak, no przecież teraz deploy to wchodzisz do UI i klikasz deploy.
+ No dokładnie, tylko ktoś to wcześniej musiał skonfigurować, nie? I każdy kiedyś się może zderzyć, że trzeba będzie te pipeline'y chociażby skonfigurować.
+ No cokolwiek. Warto by się tym zainteresować, żeby wiedzieć, co tam się pod spodem dzieje, a nie zostawiać tego po prostu magii i przypadkowi.
+ Nie? Czyli drążyć, drążyć, drążyć i będzie dobrze.
+ Ja bym coś tego od siebie dodał, to jeżeli w tym momencie potraficie Reacta, to naprawdę kolejnym krokiem jest zgłębienie właśnie tych, powiedziałbym,
+ fundamentów programistycznych, jakichś wzorców projektowych, tego typu tak naprawdę elementów, a następnie możemy iść albo na inny framework,
+ albo właśnie przeskoczyć na inną warstwę, chociażby zobaczyć, tak jak Andrzej powiedział, co tam się dzieje, nie?
+ Tak jak mówiliśmy na początku, jest kilka obszarów, które warto sobie zagospodarować całościowo, nie? Jest frontend, jest backend, jest DevOps, są testy, nie?
+ Tak naprawdę te cztery elementy, jeżeli je zagospodarujemy czymś, jakąś wiedzą, to ostatecznie dopiero wtedy będziemy mogli powiedzieć,
+ OK, jestem full stackiem albo powiedzieć w dumnie, jestem web developera. Tak, ale to się już dzieje, to się już dzieje wszędzie, nie?
+ Tego będą po prostu od was wymagać firmy i pracodawcy, to jest po prostu dzisiejsza rzeczywistość, nie?
+ Dokładnie tak jest, dokładnie tak jest i to jest nic innego. Jeżeli potrzebujecie prostej definicji, jak wejść w tą słynną kulturę DevOps,
+ to to jest właśnie jeden z kroków, nie? Że wejść poza swoją taką standardową przestrzeń związaną tylko z developmentem,
+ dodać do tego jeszcze infrared, dodać do tego tematy związane z cloudem i odpowiedzialność za taki pełny cykl wdrożenia,
+ zbudowania aplikacji od A do Z, utrzymania jej i wtedy tak naprawdę możecie powiedzieć, że jesteście, potraficie pracować zgodnie z kulturą DevOps, taką prawdziwą.
+ Super, myślę, że dobre podsumowanie.
+ Dobra, Andrzej, to co, to na tym moglibyśmy zakończyć odcinek, natomiast ja potrzebuję jeszcze jednej rzeczy od ciebie, usłyszę.
+ Bądź to jest najtrudniejszy moment nagrywania tego podcastu za każdym razem, ale jestem dzisiaj przygotowany.
+ Jaki jest najkrótszy dowcip programistyczny?
+ Powiedziałbym będzie na jutro.
+ Już prawie skończyłem.
+ Kiedyś tak mówiłem, teraz już wiem, że wolę nie.
+ Ok, wydaje mi się, że to jest dobry moment na tym, żeby zakończyć.
+ Dzięki wielkie za bycie z nami do samego końca.
+ Standardowo przypominamy o subskrybowaniu.
+ W lajkach, komentarzach.
+ Dokładnie.
+ Dodatkowo, jeżeli chcecie podesłać nam jakieś pytania, coś jest niejasne, to śmiało wysyłajcie na adres podcast@tsh.io.
+ Wysyłajcie też propozycje kolejnych tematów, o których chcecie, żebyśmy porozmawiali, pogadali tutaj z Andrzejem.
+ Mamy pełną elastyczność tematyczną.
+ Tak, jesteśmy dla was, także podzielimy się z wami naszą wiedzą.
+ Dokładnie. W takim razie jeszcze raz dzięki i do usłyszenia.
+ Dzięki, cześć.
+ [MUZYKA]

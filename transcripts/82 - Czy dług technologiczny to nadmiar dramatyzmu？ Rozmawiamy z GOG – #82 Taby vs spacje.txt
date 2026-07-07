@@ -1,0 +1,325 @@
+ Natomiast tak jak mówię, specjalnie tutaj dla Krzyśka suby, łapka, lajki.
+ Krzyśkowi nawet donajtę możecie dać.
+ Wymyślimy w jaki sposób. Wejdźcie na goga.
+ Wejdźcie na goga i kupcie Kilosów 3, żeby ciągle tam.
+ Czyli da się. Ciągle wszystko się zmienia.
+ Tak, dlatego mamy prytiera.
+ Tak.
+ Podejrzewam, że jak za rok puścimy ten podcast, to się okaże,
+ że gdybyśmy się spotkali za rok, to będziemy rozmawiać już o innych rzeczach
+ i będziemy się odnosić do tego odcinka.
+ Ja myślę, że za rok to nasze spotkanie będzie do refaktoringu.
+ Tak.
+ To umawiamy się, za rok się widzimy.
+ Tak, tutaj data w kalendarzu.
+ Sprawdzimy, że Kilosi dalej na szczycie.
+ [MUZYKA]
+ [MUZYKA]
+ [MUZYKA]
+ [MUZYKA]
+ [MUZYKA]
+ [MUZYKA]
+ [MUZYKA]
+ [MUZYKA]
+ [MUZYKA]
+ [MUZYKA]
+ Tak.
+ [MUZYKA]
+ Jest z nami Krzysztof Sobczak, director of IT and engineering w GOG.
+ Krzysiek, miło nam cię gościć.
+ Naprawdę trochę czasu minęło, zanim udało nam się to rozmowę zorganizować,
+ ale w końcu jesteś.
+ Zajęty człowiek.
+ Tak, jest, cześć.
+ Mi również bardzo miło, że możemy tu być.
+ Dzięki bardzo za zaproszenie.
+ Tak, faktycznie pamiętam, że mieliśmy te dwa podejścia do tematu.
+ Dobrze, że w końcu się widzimy.
+ Najważniejsza jest determinacja, nie?
+ Nie poddajemy się.
+ Ktoś jest fajny, zależy nam, to będziemy go męczyć do skutku.
+ Trzeba walczyć i udaje się.
+ Tak jest.
+ Dobra, ale zanim przejdziemy do tego głównego tematu, Krzysiek, może coś o sobie, może coś o GOGu?
+ Czym się zajmujecie?
+ Myślę, że jednak ludzie mogą was kojarzyć, ale mimo wszystko pewnie ktoś się znajdzie, kto nie zna.
+ Pewnie.
+ To tak, drugi raz się nie będę przedstawiać, natomiast ja pracuję od około 15 lat z różnymi produktami,
+ z aplikacjami po drodze mobilnymi, webowymi, desktopowymi.
+ Ostatnich też 8 lat spędziłem w grupie CD Projekt.
+ Na początku pracując nad grą karcianą ze Świata Wiedźmina Gwentem.
+ Tam też są usługi online.
+ Zaczynałem jako back-endowiec, to jest moja dusza inżynierska.
+ Plus jeden.
+ No i tak już lubię was.
+ Tak, po drodze również leader product owner obecnie odpowiadam za część technologiczną w GOG.
+ No właśnie. GOG, tak jak powiedzieliście, myślę, że wiele osób znak kojarzy, mam nadzieję, że też korzystacie.
+ Korzystam, potwierdzam.
+ Ja również.
+ Tak, w skrócie GOG to Platforma Cyfrowej Dystrybucji, sklep internetowy z wyselekcjonowaną kolekcją gier.
+ I myślę, że wiele osób kojarzy GOG jako Good Old Games.
+ Zaczynaliśmy od klasyków.
+ I szczerze mówiąc, do tej pory jesteśmy Platformą, która jest pierwszym wyborem dla osób, które chcą do tych klasyków wracać.
+ Ja właśnie to mogę potwierdzić, bo za każdym razem, jak jest jakaś taka gra, do której czuję jakieś tam nostalgiczne podejście, to pierwsze co, to OK, dobra, sprawdzam sobie na GOG, czy jest.
+ Jeżeli jest, to instaluję, jeżeli nie, to szukam dalej.
+ No właśnie, no i teraz ciekawostkę, dlaczego akurat na GOG-u, dlaczego nie gdzieś indziej.
+ To jest myślę ten różnik GOG-a, że my właśnie staramy się przewrócić do życia te gry, które już może nie są kompatybilne, dostosować je do dnieżących realiów.
+ Bo to jest dobra rzecz, bo to nie jest tak, że te gry tylko tam są, ale wy dbacie o to, żeby one działały na komputerach, które mamy obecnie, prawda?
+ Tak, dokładnie. Powiem nawet więcej, jakby od tego zaczynaliśmy. Dzisiaj mówimy, jakby my chcemy, żeby gry trwały wiecznie, tak.
+ Że jakby nie to, żeby one były tylko kompatybilne. My chcemy, żeby ludzie jakby chcieli wracać do tego właśnie sentymentu, do tych gier z młodości.
+ Chcemy też, żeby jakby pobudzać to zapoznawanie się z nowymi grami, tak, jakby klasyki cały czas powstają, tak.
+ Więc to też chodzi nam o to, żeby jakby budować na tym, żeby pokazywać tą też taką, kurczę, połączenie emocjonalne, tak.
+ I to cały czas się dzieje, my w tym chcemy pomagać i to jakby GOG jest w pełni platformą dla graczy.
+ No to skoro jesteśmy przy klasykach, to klasyk, którego najbardziej cenisz, najbardziej lubisz to?
+ No oczywiście, no dla mnie to jest Heroes of Might and Magic. Trójeczka. Idealnie, idealnie. Zgadza się.
+ Możemy kontynuować rozmowę. To teraz następne trudne pytanie, Andrzej.
+ Gra numer jeden, która najlepiej się sprzedaje na GOG-u.
+ No to muszę was zaskoczyć. To jest dokładnie ten sam tytuł. Heroes of Might and Magic.
+ Na pewno, wiesz, tutaj dyrektor w IT nie miał żadnego wpływu na tą sprzedać.
+ Nie, na pewno nie. Więc tutaj cały marketing i pompowanie szło w tę grę.
+ Oczywiście tytuły, tak jak Cyberpunk, tak, to wiadomo są też znacząco widoczne na GOG-u i pewnie też wielu osób w ten sposób kojarzy.
+ Niemniej widać też te klasyki, te jakie Heroes się wybijają.
+ Właśnie, bo to jeszcze chciałem dodać, że GOG, OK, Good Old Games, ale nie tylko, tak?
+ Też macie nowe produkcje, takie właśnie jak Cyberpunk, Człowiek Wiedźmin i masy innych gier.
+ Dokładnie. W GOG-u mamy blisko 8 tysięcy gier w katalogu. Kilkaset rocznie dołącza do tego katalogu.
+ I nasz katalog to są zarówno niszowe produkcje, jak i tripuleje, tak jak wspomniany Cyberpunk.
+ Więc pełne spektrum i na każdym z tych poziomów są po prostu perełki, tak?
+ Które na GOG-u można znaleźć. Staramy się, żeby ich było jak najwięcej.
+ Super. Ale dobra, żeby ludzie mogli kupować te gry na GOG-u, korzystać z waszej platformy, no to potrzebujecie mieć tę platformę.
+ To może teraz przejdźmy właśnie do tej części technicznej, bo skoro ta platforma już jest 15 lat na rynku,
+ 15 lat na rynku, no to pamiętasz może ty, albo wiesz, jak to wyglądało gdzieś tam na początku?
+ Czy są tam jakieś rzeczy, meandry, wiesz, technologiczne, techniczne, z którymi się mierzycie do dzisiaj?
+ Myślę, że osobiście tych meandrów sprzed 15 lat nie pamiętam, bo jeszcze mnie wtedy tutaj nie było.
+ Natomiast myślę, że rozwijamy tutaj wszystkie technologie.
+ Produkt, który istnieje szczególnie tak długo, nie może istnieć bez tych meandrów.
+ Myślę, że jest to po prostu wpisane.
+ Sam pamiętam ileś kawałków kodu przedsięwzięcia, nie mówię, że tutaj w ogóle jako inżynier.
+ Gdzie wiem, że jakby dzisiaj bym to zrobił inaczej, gdzie wiem, że pewnie dobrze by było to zmienić,
+ ale czy zostało zmienione, nie wiem.
+ Wiecie, ja zawsze mówię, że swojego kodu to ja nie pamiętam, ale z mojego doświadczenia wiem, że inni mój kod pamiętają.
+ Ale wiecie, działało w danym momencie, tak?
+ Było dobre i jako inżynierowie zawsze staramy się zrobić coś najlepiej, jak potrafimy w danym momencie.
+ To, że później nabywamy inną wiedzę, lepszą, może gorszą różnie, to niekoniecznie jest to, że na dany czas to było złe, prawda?
+ Dokładnie tak.
+ Wiecie, są różne powody, dla których coś wykonywaliśmy, było zaimplementowane w danym momencie w taki, a nie inny sposób.
+ Na to może wpływać aktualna dostępność technologii, aktualne narzędzia, które są dostępne na rynku.
+ Na to może wpływać też, nie wiem, deadline, który mamy, czas, jak szybko musimy zareagować, żeby coś zaimplementować.
+ Jeżeli mamy więcej czasu, to robimy coś w inny sposób niż jak, nie wiem, to musi być na jutro, nie?
+ Bo nie wiem, jest jakaś, wyszedł chart GPT i nagle wszyscy chcąć na ATVI i potrzebujemy coś, żeby wejść w ten rynek jako jakiś taki marketingowy.
+ No to nie będziemy tego dopieszczać na wszystkie możliwe możliwości.
+ To jest pewna decyzja, którą podejmujemy, która będzie wpływać na to, że już na samym początku prawdopodobnie zaciągamy sobie jakiś dług, nie?
+ I tak jak powiedziałeś, to jest świadome, aczkolwiek też są sytuacje, gdzie to się dzieje nieświadomie, tak?
+ Myślę, że obie te sytuacje mają miejsce. Również to nie, powiedziałbym, że nie tylko jest kwestia wyboru w danym momencie, ale też wyboru dalej, tak?
+ To znaczy powstało i jak dalej decydujemy się inwestować w dalszy rozwój i utrzymanie tego, co stworzyliśmy, trochę tak jak z ogródkiem, tak?
+ Dokładnie rozmawialiśmy tutaj przed tak naprawdę odcinkiem, że ten dług technologiczny to jest trochę jak takie dbanie o ogródek.
+ Budujesz sobie fajne tutaj kwiatuszki, wszystko ładnie, pięknie rośnie, zero chwastów, zostawiasz go na tydzień i nagle coś tam się pojawia, coś zaczyna, nie wiem, więtnąć.
+ Jeżeli u niego nie dbasz, jeżeli nie robisz chociażby jakichś takich prostych, szybkich prac, nie wiem, żeby podlać te kwiatuszki, no to to zaczyna się zmieniać, nie?
+ Tak, tak samo jak wcześniej nie sprawdziliśmy jak pielęgnować daną roślinę, to efekt może być ten sam, tak?
+ Wszystko robiliśmy dobrze, ktoś może taczką potem przejechać i też jest do korekty, tak?
+ Taczką, buldożer, to się nazywa ten, nie refactor, tylko trzeba zaorać projekt i zbudować autnowa.
+ No, ale to wiesz, to masa rzeczy może się zdarzyć w ogródku, nie wiem, ja sobie na przykład zasłoniłem płot, żeby mój pies nie skakał i nie szczegał,
+ ale nie przewidziałem tego, że odbieram jedyne źródło światła do kawałka trawy i na przykład w tym miejscu, gdzie pada cień, są cały czas kałuże, nie?
+ I źle to zaplanowałem, no i będę musiał to zrefakturować w przyszłym roku, nie? Także tak, uważam, że aplikacja to jest taki ogród i tak to potem wygląda.
+ No i właśnie, nie? I ten dług ma zawsze konkretne, bym powiedział, konkretne konsekwencje, nie?
+ One mogą się przejechać w różny sposób, nie?
+ Bo z jednej strony myślę, że dla większości deweloperów, z punktu widzenia większości nas tak naprawdę, jak myślimy dług technologiczny, to myślimy o Boże,
+ to znaczy, że jak będę musiał dodać nowy feature albo będę musiał coś nowego zdewelopować, to to będzie zajmować, będzie kosztować o wiele więcej, będzie zajmować o wiele więcej czasu,
+ że wszystko będzie bardziej skomplikowane, nie? Ale to raczej nie są jedyne powody, jedyne takie, nie wiem, konsekwencje tych decyzji, nie? Mogą być również inne.
+ No, konsekwencje, które mogą się pojawić na pewno te, które wymieniłeś, tak, jest koszt dewelopmentu nowych, funkcjonalności rozwijania tego naszego ogródka, tak?
+ Jest wpływ na dostępność aplikacji, tak? Mogą pojawiać się konkretne ryzyka, których może wcześniej nie było, mogą zmieniać się w czasie, związane z wydajnością,
+ związane z bezpieczeństwem, to może być też kwestia wprowadzania jakby nowych ryzyk przy dewelopmencie, znaczy może ten kod staje się bardziej podatny na pewne regresje, tak?
+ Może tam brakowało pokrycia i strach, strach ruszać, tak? Więc te ryzyka potem są konkretne, no bo to wpływa potem na błędy produkcyjne, czy znowuż na tę naszą dostępność.
+ No i może być też wpływ na developer experience, tak? Czyli de facto na motywację zespołu. No i wszystkie te czynniki są tutaj istotne do zważenia, możemy je kwantyfikować.
+ Ja bym nawet dożycił jeszcze jeden czynnik, nie? Że coś, o czym często możemy zapominać, nie? Że kod, który, generalnie baza kodu, która będzie mocno przestarzała,
+ naprawdę mocno przestarzała, znaleźć potem kogoś, kto będzie nad tym pracować, to jest bardzo duży koszt, bo często będzie problemem z rekrutowanie odpowiednich ludzi, kogoś, kto będzie chciał to robić.
+ Bardzo często pojawia się wtedy właśnie taki przypadek, hej, czy jesteśmy w stanie w jakiś sposób, nie wiem, wprowadzić jakieś zmiany w trakcie, żeby właśnie, nie wiem, chociaż trochę to jakiś plan refaktoryzacji, modernizacji tak naprawdę zrobić, nie?
+ Więc tych powodów, tych takich obaw, które mogą mieć, na które dług technologiczny tak naprawdę może bezpośrednio wpływać, jest ogrom. Ten przykład security to jest ciekawy case dla mnie.
+ Bo pamiętam swego czasu była taka lipka nołdowa, event stream chyba się nazywała, albo coś w tym stylu. To pełni open source oczywiście, w którymś momencie ktoś tam wrzucił kod, który wyszukiwał na dysku portfele bitcoinowe.
+ Wiemy w którym kierunku to idzie.
+ No i wiesz, jeżeli ktoś od tego momentu nie zaktualizował tej lipki, żeby właśnie po tym jak to wyeliminowali już tą lukę, albo zrobili nową wersję, no to dalej ma bardzo dużą podatność.
+ Tak naprawdę cały jego serwer w tym momencie, o ile jest źle festowany, jest przeszukiwany i jeżeli ma tam jakieś bitcoiny, to może ich już nie mieć.
+ No właśnie, ja myślę, że też w takich sytuacjach to jest kwestia trochę zważenia. Jest to ryzyko bezpieczeństwa, jest pewna podatność.
+ No i kwestia też jest tego, jakie to jest dla nas ryzyko biznesowe, w jakim miejscu jest ta aplikacja, jak ona jest używana, czy ta podatność faktycznie ma zastosowanie w tym miejscu, gdzie ta aplikacja jest.
+ Więc no też bym powiedział, że o ile są sposoby na to, żeby dosyć automatycznie low effort te paczki aktualizować o tyle, no też nie zawsze ta podatność potem może być wykorzystana i też możemy sobie ważyć.
+ To jest coś, co ja bym określił trochę, jak mierzenie, tak naprawdę wprowadzenie pewnych miar, jak duży wpływ ten duch technologiczny będzie miał na nasze procesy.
+ Jestem ciekawy, czy masz jakieś doświadczenie, czy miałeś do czynienia z tego typu tak naprawdę narzędziami albo procesami?
+ Tak naprawdę myślę, że trzeba by było spojrzeć na każdy z tych wymiarów, konsekwencji, o których mówimy i by przyłożyć lupę do tego, którym jesteśmy najbardziej zainteresowani.
+ I na pewno tutaj pomocne są metryki Dora. Wydaje mi się, że też w jednym z odcinków ten temat się przewinął, także jest już pewnie bliższy.
+ Nie mniej mamy tam lead time, ile czasu nam zajmuje tworzenie aplikacji, tych konkretnych przyrostów, częstotliwość wydawania, ilość błędów, które wprowadzamy z naszymi zmianami,
+ jak szybko jesteśmy w stanie naprawić. Więc jakby te metryki na pewno kwantyfikują jaki jest stan technologii, jaki jest też wpływ tego stanu.
+ Celowo trochę unikam powiedzenia dług, bo myślę o tym, że ten dług technologiczny to też jest takie stwierdzenie dosyć generalizujące, które na różne sposoby można interpretować.
+ A tak naprawdę myślę, że ważne jest to, żeby wchodzić w konkret. Czyli nie tylko mamy dług, tylko konkretnie gdzie nas boli, po czym to widzimy, co możemy z tym zrobić, czy to jest ten moment.
+ No i jakby kontynuując też kwestie tych miar, poza DOR-ą też jest dostępność aplikacji, też możemy patrzeć jak wypadamy na Auditak Security, żeby gdzieś zwalidować sobie,
+ to co widzimy tutaj w tych podatnościach, jak bardzo jest dla nas ryzykowne, jak nas dotyka, żeby po prostu przyłożyć odpowiedni priorytet.
+ Motywacje zespołu też możemy badać, też są do tego narzędzia. Oczywiście świetnym darzeniem jest też po prostu rozmowa, żeby zbadać to, co widzimy, to co słyszymy.
+ No i jakby z tych wszystkich danych sumarycznie możemy potem podejmować decyzje. Ja też mam takie mocne przekonanie, że tak do świadczenia widzę, że jak dobrze zidentyfikujemy problem, gdzie nas boli,
+ to miary się znajdą. Tylko kwestie, żeśmy my wiedzieli, co my chcemy w ogóle zaadresować, po czym my widzimy, że ten stan technologii faktycznie jest bolesny.
+ Ja lubię patrzeć przez pryzmat celów, które sobie stawiamy. Tworzymy tę technologię po coś. Nie jest to sztuka dla sztuki, chociaż jest to sztuka oczywiście.
+ I w naszym przypadku mamy konkretne cele produktowe, mamy konkretną strategię, którą chcemy realizować. No i teraz kwestia, co nam przeszkadza. Które bolączki możemy dotknąć, żeby sobie po prostu pomóc.
+ No i jakby wkligajmy się, co konkretnie w jaki sposób nas dotyka. Czy akurat teraz się tym zająć, czy potem. Czy jak teraz się tym zajmiemy, czy może wiedząc, że z tym projektem będziemy pracować przez kolejne dwa lata,
+ pomoże nam. Więc to są takie niuanse, które bym dotykał. Wiesz, dla mnie to jest fajne, co powiedziałeś. Wydaje mi się, że to jest mega taka wartościowa część związana właśnie z mierzeniem tego długu.
+ Że w ogóle, żeby zacząć go mierzyć, to trzeba zastanowić się, co jest tak naprawdę naszym głównym problemem. I właśnie potem można korzystać z pewnych takich trochę gotowców. Dora to jest trochę taki zestaw, który jest sprawdzony w boju.
+ Fajnie się sprawdza. My też stosujemy w projektach właśnie dlatego, że daje dobre wymierne liczby i jeżeli nie stosujecie, to naprawdę polecam przeczytać, ewentualnie obejrzeć odcinek z Piotro Kiemkacałą, gdzie bardzo mocno rozmawialiśmy właśnie o Dora i o Space.
+ O dwóch takich trochę łączących się, trochę odizolowanych od siebie sposobach mierzenia, czy to produktywności, czy generalnie developmentu. Tu jeszcze bym dodał, że też dosyć niedawno wyszedł nowy State of DevOps za ten rok, który już po tym czasie pokrywa więcej niż Dora.
+ Więc też tam można znaleźć trochę ciekawych inspiracji, jak można mierzyć konkretny wpływ. I to jest ta wiedza, którą na sto procent zasługuje tutaj na łapkę w górę.
+ To jest wiedza, którą mamy nadzieję, że będziemy się jeszcze częściej tutaj w kolejnych odcinkach również dzielić. Natomiast tak jak mówię, specjalnie tutaj dla Krzyśka suby, łapka w lajki.
+ Krzyśko, nawet donajkę możecie dać. Wymyślimy w jaki sposób. Wejdźcie na goga. Wejdźcie na goga i górczych i losów, trójkę, żeby wciągle tam. Podbijmy sprzedaż.
+ Fikurowały na pierwszym miejscu. No ale właśnie, wiesz, jedno to jest odnaleźć te rzeczy, które nas bolą, a drugie to potem potrafić je sprzedać i potrafić o nich rozmawiać.
+ Bo myślę, że gdybyśmy to teraz tutaj postawili, wiesz, zaprosili dziesięciu różnych deweloperów i zapytali, hej, w jaki sposób, czy wiecie w jaki sposób zaproponować pewną zmianę aplikacji,
+ nie wiem, jak sprzedać to, że musimy coś usprawnić, to większość albo powie nie wiem, albo prawdopodobnie nie będzie do końca wiedziała, jak to zrobić efektywnie.
+ Albo będzie patrzyła ze swojej perspektywy. A tu jest rzecz, o której ty wcześniej fajnie powiedziałeś, że musimy patrzeć, co nam da naprawienie tego naszego długu, tych gdzieś tam problemów, które mamy.
+ I tu przechodzimy do kwestii tak naprawdę biznesu.
+ Co mi to da? No będę miał nową wersję Reacta.
+ No tak, ale jak to się przełoży na biznes tak naprawdę? No robimy te aplikacje, powiedzmy sobie szczerze, żeby to kręciło nam biznes, tak?
+ Biznes to React.
+ Żeby robił kasę, nie?
+ Ja myślę, że czasem to wcale nie są takie łatwe pytania, żeby sobie samemu odpowiedzieć. Czasem może nie być łatwo w ogóle odpowiedzieć samodzielnie, może być łatwiej jakby w grupie porozmawiać,
+ bo do mojego doświadczenia czasem jest taka intuicja, że coś może powinno być inaczej, coś powinniśmy dotknąć. No i trzeba się wklikać, tak żeby dojść do tej esencji po co, dlaczego, czy to ten moment, co chcielibyśmy zmienić.
+ To, o czym wspominałem wcześniej, co myślę, że może pomagać w tych rozmowach, to ja bym bardzo rekomendował jak najrzadziej nazywać dług długiem, tak?
+ Ale dlaczego? Bo wiesz, dług to jest trochę taki kredyt tak naprawdę, nie? I jeżeli robimy to świadomie i zaciągamy sobie ten kredyt w tej naszej aplikacji świadomie, dobra,
+ pójdziemy teraz na skróty, bo musimy dowieźć jakąś wartość biznesową, bo, nie wiem, technologicznie nie jesteśmy w stanie zrobić tego inaczej na dzień dzisiejszy,
+ ale tak długo jak mamy tego świadomość i zarządzamy sobie tym, to po prostu w pewnym momencie wiemy, że ten dług musimy spłacić, nie?
+ I dałeś świetny przykład. Znaczy, jak fajnie opisałeś to, co chcemy zrobić po tym, jak powiedziałaś, dług, nie? Teraz z perspektywy tego wspólnego języka, żeśmy się dobrze rozumieli, rozmawiamy właśnie z biznesem,
+ to to wszystko, co padło po słowach dług technologiczne, ten kredyt, to jest ta esencja, tak? Chcemy szybciej, to jest ten wybór, który teraz potrzebujemy zrobić, konsekwencje będą takie
+ i o tym możemy rozmawiać, jakie są opcje, jakie są scenariusze, dlaczego chcemy to zrobić? I to wtedy naprawdę pomaga, bo właśnie ta fraza dług technologiczny, każdy ją jakoś interpretuje, nie?
+ Ja myślę, że każdy nas w tym momencie ma jakieś myśli z tym związane i im bardziej skupimy się na nazwaniu, tym bardziej pomożemy i sobie innym, tak?
+ Ale wiesz, dokładnie jak Andrzej powiedział dług, no to ja tak mówię, no dobra, ten dług to jest tak genericzne, to jest kurcze wszystko, nie? I po czym nagle zacząłeś, wiesz, tłumaczyć?
+ Tłumaczyć, jak ja to rozumiem dobre, okej.
+ Moja myśl była taka, nie? No, ja już widzę, że Andrzej to nie jest reprezentatywna grupa, bo widać, że chłopak wyćwiczony w boju. Widać, że dużo już…
+ Tak, mam kredyt na dom.
+ Mówisz, że o kiedy cię tak samo rozmawiajesz. Tak, ale świadomie go wziąłem, więc…
+ Świadomie bierzemy kredyt tutaj na dom, tak?
+ Tak, właśnie, wiesz, powinniśmy zmienić to słowo dług na kredyt, nie? Bo to jest rzecz, którą robimy świadomie i w tym momencie…
+ Ja bym bardziej powiedział, że to nie chodzi o to, żeby wykrysywać czy to dług, czy kredyt, tylko mówić, okej, jaki był powód, jakie były przyczyny, jakie będą tego konsekwencje.
+ Żeby rozmawiać na przykład może o takim horyzoncie czasowym, kiedy czujemy, że będzie trzeba się za to wziąć, bo inaczej to nam wybuchnie z takiego i takiego powodu.
+ Tylko to są konkrety, nie? To nie jest takie mówione, nie?
+ Tak.
+ No, że w sumie to musimy podbić tą lipkę, bo wyszła nowa wersja, nie? Ale czy to nas boli? Czy to naprawdę nas boli w tym momencie, nie?
+ Jakie to będzie miało wpływ, nie? Jeżeli to jest… przykładowo ta lipka z Bitcoinem, nie? Jeżeli się okaże, że jesteśmy w stanie podjąć ryzyko,
+ że nigdy nie będziemy mieli na tych serwerach rzeczy związanych, nie wiem, z krypto czy coś, to może to wcale nie jest problem, nie?
+ I może nie ma sensu nawet tego tykać w tym momencie, nie?
+ Tak jest, możemy wejść w konkret i powiedzieć, że może środowisko deweloperskie jest z jakiegoś powodu nieoptimalne.
+ Projekt stawia się długo i tygodniowo tracimy na tym dwie godziny. Te różne minuty się sumują.
+ Możemy powiedzieć, że tak naprawdę z tym środowiskiem deweloperskim w tym projekcie będziemy przez kolejny rok albo dwa lata, bo takie mamy cele.
+ Możemy spędzić tydzień, żeby te dwie godziny tygodniowo móc zaoszczędzić, załóżmy dla każdej osoby.
+ Możemy sobie to przeliczyć, ile to jest tydzień tej pracy, ile zyskujemy w skali roku. Możemy sobie zważyć te słupki.
+ Czy powinniśmy to zrobić teraz? Może się okazać, że my ten projekt kończymy w miesiąc.
+ Tak naprawdę to, że tydzień spędzimy na poprawę środowiska deweloperskiego, to mówi tyle, że zaoszczędzimy sześć godzin przez kolejne trzy tygodnie.
+ To może się nie spinać i tutaj właśnie jest ten konkret. Środowisko deweloperskie, tyle tracimy czasu, tyle możemy zainwestować.
+ Siadamy, się stawiamy razem, czy teraz, czy warto, czy powinniśmy i na żadnym etapie nie byliśmy dług.
+ I teraz patrz, jeszcze jak podeprzemy to liczbami, metrykami, że mamy mierzony lead time, mamy mierzony średni czas deploymentu na produkcję i widzimy, że od dłuższego czasu rośnie nam, że zaczynaliśmy deployment w ciągu trzech minut, obecnie trwa 20-25 minut.
+ I teraz to jest argument, który na przykład do mnie by trafiał. Adam, bierz o tym, że teraz, gdyby pojawiła się konieczność robienia jakiegoś super pilnego hotfixu na produkcji, to to jest minimum 25 minut. To jest absolutny minimum, pewnie więcej.
+ I teraz, czy jesteś w stanie z tym żyć? Czy to jest dla ciebie ok czy nie? Dodatkowo to znaczy, że każdy build, za każdym razem, nie wiem, jak setupujemy jakieś środowisko testowe, żeby ktoś sprawdził tą funkcjonalność, to też będzie tracić 25 minut.
+ Czy ja jestem w stanie żyć z tym, że ten tak naprawdę czas developmentu prawdopodobnie się wydłużył? Jestem pewien, że na tym etapie, jakbym spojrzał na lead time, to dziwnym trafem by było widać, że to ze sobą koreluje.
+ Zaskoczę, nie? Ale prawdopodobnie by tak było. I nagle patrzeć w te metryki, dostajesz to też od osób, które na to patrzą, bo ja zakładam jednak, że cały development, cały zespół tak naprawdę te metryki mierzy i oni są świadomi tego, co się właśnie dzieje. Przychodzą do mnie z tym i wtedy ok, robimy to czy nie robimy. Taki koszt, czy jesteśmy w stanie z tym żyć, czy nie? Jeżeli patrzę, że to jest już na tyle bolesne dla nas, że to jest wartościowe, ten development experience też.
+ Tempo dostarczania, development cost, tak bym to powiedział całościowo, jest wystarczająco duży, to mówię, dobra, poświęcamy tyle i tyle czasu, żeby to naprawić. Na żadnym poziomie nie padło słowo dług.
+ To jest dokładnie taka sama rozmowa jak rozwój produktu, gdzie zastanawiamy się, co lepiej zrobić teraz, co da większą wartość, co nas przybliży do naszych celów, co da większą wartość dla użytkownika, dla biznesu.
+ Po rortytyzacji, czym się teraz zająć. Dla mnie to jest takie odpowiedzenie sobie na pytanie, coś, co może być kontrowersyjne dla wielu. Dla mnie na pewno to było kontrowersyjne, tak nie wiem, z 5, 6, 7 lat temu, jak jeszcze bardzo mocno kłodziłem, jak jeszcze byłem takim bardzo zawziętym deweloperem, że wszystko musi być najnowsze, że są rzeczy, które w danym momencie nie są warte naprawiania.
+ Albo nie są najbardziej istotne.
+ Tak, no bo to jest, wiesz, potem mnie zawsze to pytanie, ok, ja podmienię te biblioteki, zrefaktoruję pół tej aplikacji, ale czy to, co jest zmieni w tej aplikacji, oprócz tego, że ja będę mieć z tego fan i zaspokoję swoje jakieś tam potrzeby, czy to będzie miało przełożenie na biznes, na produkt, na cokolwiek innego niż tylko na mnie?
+ Tak, są też takie sytuacje, bo my tu mówiliśmy o bezpieczeństwie, mówiliśmy o lead time, jeszcze bo temat wydajności. Też się spotykam z takimi motywacjami, też jakby z własnym przemyśleniem, że kurczę, to mogłoby działać wydajniej, czy przez aktualizację frameworka, czy przez inne optymalizacje.
+ No a potem pytanie, czy widzimy po doświadczeniu rzutkownika, że potrzeba wydajniej, czy to coś zmieni? No może nie, potem będziemy zużywać mniej zasobów, ale jaka to jest różnica w tych zasobach, czy faktycznie kosztowo nam się zmieni?
+ Nasza rzeczywistość jest taka, że mamy dosyć dużo własnych serwerów, one już stoją, więc często nie jest tak, że optymalizacja od ręki daje nam oszczędność. W dużym obrazku pewnie można tego dojść, natomiast to nie jest tak jak na serweresie, że od razu to się zmieni, więc to też warto brać pod uwagę, czy to co widzimy, że zoptymalizuje,
+ to czy się przełoży na końcu na to, co nam się wydaje?
+ To jest mega fajny przykład, bo teraz ja obecnie siedzę mocno w świecie node'owym, więc serweres między innymi też, ale większość aplikacji na node'zie to jednak jest typowy eXpress, czyli kontenery, czyli normalne serwery, wszystko setupowane. I teraz obecnie idziemy coraz mocniej w kierunku, że ta technologia trochę się zaczyna dywersyfikować.
+ Od standardowego node.js, ale pojawiają się też inne runnery, na przykład pojawił się ban, który niby na papierze ma dziesięciokrotnie wyższą wydajność.
+ No i teraz wchodzimy w ten taki główny punkt, czy moje endpoints w tym momencie odpowiadają tam maksymalnie 60-70 milisekund, czy teraz, czy ten dziesięciokrotny wzrost, który otrzymam, czy on naprawdę jest użytkownikowi potrzebny w tym momencie, czy jest problem jakiś UX'owy, czy te zasoby, które generujemy, czy ruch na przykład na naszych serwerach rzeczywiście jest tak duży, że potrzebujemy to optymalizować,
+ czy to się zwróci w ogóle.
+ No i może być tak, że na te wszystkie pytania jest odpowiedź twierdząca, tak?
+ Tak może być.
+ Może być tak, że użytkownika będzie lepiej, dla nas będzie taniej, jeszcze nam może będzie wygodniej, w ogóle same tiki. I potem jest pytanie, czy ten czas, który na to zainwestujemy, czy to jest najlepsza inwestycja naszego czasu, bo może się okazać, że inne inicjatywy może być konieczne.
+ Bo może nowego feature'a przyniesie nam pięć razy więcej zysku niż oszczędności na ten tydzień, nie?
+ Dokładnie, tak. Więc to cały czas jest kwestia skwantyfikowania i priorytetyzacji, co teraz jest ważniejsze. I celowo mówię, że teraz, bo oczywiście, że można potwierdzić, że to jest ważne, to jest cenne, to jest wartościowe, tylko czy teraz?
+ Ale to, co właśnie mówicie, i jeden, i drugi, to jest cały czas ta świadomą podejście do tego, czyli wiedzieć o tym, że to, to, to i to możemy naprawić, to, to, to i możemy zmienić, ale zarządzamy sobie tym naszym, mam nie używać tego słowa, ale zarządzamy sobie tym naszym długiem technicznym w świadomy sposób.
+ I to jest moim zdaniem najważniejsze, żebyśmy mieli świadomość, patrzyli w te metryki i dobierali w odpowiednim momencie to, co chcemy zmienić, to, co chcemy poprawić, dołożyć albo wyłączyć zupełnie, nie?
+ Zapewne nawet można mieć zbudowany jakiś backlog tych rzeczy technicznych, które uważamy, że mogą być w którymś momencie fajne do zrobienia, natomiast ta priorytetyzacja, to ona z jednej strony wiąże się właśnie z tym, co będzie miał największą wartość, to też tu wcześniej padło, że dług musi być skorelowany z celami.
+ Jeżeli naszym celem, nie wiem, akurat byłoby zredukowanie kosztów infrastruktury, no to prawdopodobnie zaczęlibyśmy bardzo mocno wchodzić w te rzeczy, które możemy usprawnić właśnie w tym kontekście, nie dowolne rzeczy, tylko w tym konkretnym kontekście.
+ Nagle się może okazać, że zmiana tej, nie wiem, podbicie tego framework'a będzie miało ogromny wpływ na koszta, bo nagle ilość zasobów będzie wykorzystywana, albo nie wiem, zmiana jakiejś bazy z jednej na inną, nie?
+ Może to będzie ten powód, że uzasadnimy przejście z PHPa na Gulanga, czy dowolną inną zmianę technologii, tak, dokładnie tak.
+ Jeszcze przychodzi mi taka ciekawostka, nie wiem, czy śledzicie, ja generalnie polecam blog Pragmatic Engineer, więc w ramach tego pragmatycznego podejścia, to na co trafiłem tam jakiś czas temu, to takie stwierdzenie "just enough tech depth", tak?
+ To znaczy, jakby to też była taka perspektywa tego, że konsekwencją jest inwestować w dług ileś, tak, jest też konsekwencją to, że próbujemy, żeby tego długu nie było, albo żeby była jakaś konkretna ilość.
+ Dążę do tego, że gdybyśmy chcieli nie mieć w ogóle długu, no to możemy doprowadzić do tego, że po prostu w którymś momencie krytycznym dla firmy, dla produktu, no nie spełnimy tych celów, jakby tak bardzo się skupimy na tym jednym, więc jakby tutaj to pragmatyczne podejście, które jest naświetlane, no to wyważymy.
+ Wiesz, dla mnie gdzieś kiedyś słyszałem, znaczy jest takie stwierdzenie, że często te zdobycie, osiągnięcie tych pięciu, dziesięciu procent wydajności, tych takich, albo perfekcji jest o wiele bardziej kosztowne niż dobycie do tych osiemdziesięciu, dziewięćdziesięciu, które w dziewięćdziesięciu procent w przypadkach okażą się, że są wystarczające.
+ Pareto.
+ Tak, pareto, dokładnie. I to jest prawdopodobnie taka dobra reguła, którą większość software developerów, dobrze żeby sobie poznała, przeczytała, że jest taka wartość, która naprawdę jest wystarczająca i powyżej tej wartości, najczęściej, o ile nie mamy bardzo niszowego problemu, konkretnego problemu, to naprawdę nie warto, nie warto usprawniać tego procesu mocniej, bo po prostu to nie będzie warte inwestycji, którą musimy ponieść.
+ To nie będzie z tego takiego zysku. I właśnie między innymi to, te modernizacje, usprawnianie procesów, to jest między innymi coś takiego. No ale właśnie, wiecie, jedno to jest mówienie o tym, jak o tym gadać, drugie to, co możemy zrobić, jakie są, jak możemy tak naprawdę temu przeciwdziałać, jak już, jeżeli już mamy jakieś rzeczy do usprawnienia, to jak to w takim codziennym życiu dewelopera możemy tak naprawdę, jak możemy wejść, jak możemy tutaj pewne rzeczy redukować, nie?
+ Ja myślę, że technik jest sporo, pewnie nie wymienię wszystkich raczej jakieś inspiracje. Znaczy tak, myślę, że jest różnej wielkości dług, albo wyzwania, z których się mierzymy.
+ I teraz myślę, że jest dobra zasada tego skałta, tak, czyli jeżeli…
+ Myślałem, że ja to powiem.
+ Czyli po prostu robiąc naszą pracę na co dzień są niektóre tak małe rzeczy, że nawet nie warto w ogóle rozpoczynać rozmowy, po prostu jest najszybciej poprawić, tak, czyli drobne usprawnienia tam, gdzie jesteśmy i to procentuje, tak.
+ Leave it better than you found, tak. To myślę, że warto.
+ Potem mamy takie inicjatywy, które już nie da się zrobić tak przy okazji, powiedzmy takiej średniej wielkości, no to mamy ten backlog, no to planujmy to, tak, jakby wrzućmy to do sprintu, czy jakby innej metodologii, z której korzystamy.
+ Zakładam, że nie wszyscy muszą działać w sprintach.
+ I też myślę, że to, co jest pomocne, my też z tego korzystamy, to ustalenie sobie, ile my chcemy w ogóle w to inwestować, bo czasem te negocjacje są trudne, tak.
+ I akurat w naszym przypadku, no to jest powiedzmy w spółach 30%, tak, mówimy, że tyle jesteśmy w stanie poświęcić czasu na to, żeby pomóc sobie na przyszłość.
+ I tutaj też jest, myślę, warto sobie dać jakiś taki drogowskaz, tak, co powinno być za tym splitem, tak.
+ I skoro mówimy o celach, że cały czas zespół ma pewne cele, to jakby w naszym przypadku, no my, jakby wskazujemy na to, że chcemy się skupiać na tym, co pomoże nam te cele realizować w przyszłości, tak.
+ Czyli tutaj bym zwrócił uwagę na to, żeby nawet niekoniecznie dla zasady ileś czasu poświęcać na dług, tylko mieć bufor, tak, dostępny na to, żeby inwestować w to, co nam pomoże za jakiś czas.
+ No ale jeżeli ma nam nie pomoc, bo nie będziemy pracować z tymi projektami, w ogóle nie pomaga w naszych celach, no to wtedy jakby pytanie, czy to w ogóle powinno się tam znaleźć, pewnie nie.
+ A z drugiej strony też to jakby zachęca do tego, żeby mieć tą refleksję, tak.
+ Mogę poświęcić czas, możemy skutecznie jakby pracować w przyszłości, to co możemy wybrać.
+ I chyba moje ulubione to jest szukanie po prostu synergii z nowym developmentem, tak.
+ Idealny case jest wtedy, kiedy wiemy, że mamy konkretną potrzebę, chcemy produkt rozwinąć w konkretny sposób, w konkretną część produktu.
+ I robimy to w sposób, który przesuwa naszą architekturę w lepszą stronę, które adresuje konkretne bolączki, który sprawia, że poprawiamy znowuż sobie środowisko na przyszłość.
+ W jak dużym stopniu to robić to znowuż, jest kwestia tych dywagacji, które zmiany nam pomogą, które nie.
+ Ale jakby ta synergia jest wtedy najlepsza, bo wiemy, że równocześnie wiemy czemu to ma służyć, dajemy od razu tą wartość biznesową, czyli no dwie pieczenie na jednym ogniu.
+ I myślę, że takie sytuacje są najlepsze. Myślę, że w idealnym świecie gdybyśmy byli w stanie każdą inicjatywę tak łączyć, no to byłoby świetnie.
+ Rzeczywistość jest taka, że nie zawsze tak się da, ale warto tych synergii szukać i wyważyć. Co przy tej okazji możemy zrobić?
+ Bo właśnie ta synergia wydaje mi się też, że daje trochę największe możliwości, bo na przykład, nie wiem, potrzebujemy jakąś część systemu sprawić, żeby była, nie wiem, szerzej dostępna.
+ I nagle pojawia się pomysł, okej, to wydzielmy go jako osobny mikroservis przykładowo. To wtedy daje nam, to ja bym powiedział, czystą kartę, żeby setupować pewne rzeczy tak jakbyśmy chcieli, żeby to było w danym momencie najbardziej optymalne.
+ W kontekście tego coś, co powiedziałaś, właśnie tego 30% czasu, nie, ja spotkałem się z dwoma szkołami. Jedna to jest właśnie szkoła 30% w Sprincie, tak jakby mamy zabukowane, nie, że potencjalnie tyle możemy sobie przeznaczyć na jakieś rzeczy, że wciągamy z backlogu jakieś rzeczy związane z refaktorem, jakimiś usprawnieniami.
+ A drugą szkołę, którą widziałem, to, że raz w miesiącu tam zespoły mają jakiś, to się nazywa często jakiś dzień techniczny, coś w tym stylu, że jeden piątek w miesiącu poświęcają, tak naprawdę, wiesz, cała firma nie pracuje, pracuje, ale nie nad feature'ami, tylko nad jakimiś usprawnieniami.
+ Ja myślę, że to też są ciekawe pomysły, każda organizacja ma jakąś swoją kulturę i specyfikę i to trzeba dobrać. Natomiast powiedziałbym, że to jest ta sama strategia, to znaczy mówimy eksplizita, jest inwestycja w to, widzimy ją więc na takim poziomie i to może się zmieniać, to nie jest set up na wieczność.
+ W danym momencie mówimy, że tyle jesteśmy gotowi albo chcemy przeznaczać na ten cel i potem taktyki różne. Jedną taktykę wezmę w sprinty, inną może być co drugi sprint.
+ A bo cały sprint może być nawet gdzieś tam, wiesz, pół key mu siedzi. Jeżeli w całym stopcie to spina się z tymi ramami, które sobie postawiliśmy, to ok, może to być jeden dzień. Ja się zysknąłem też z taką praktyką, że jedna osoba była wyznaczona do tego, czyli znowu już była rotacja i ktoś zawsze coś progresował, więc tych taktyk jest sporo.
+ No i nadal się to kręci wokół tego, że mówimy sobie świadomie, chcemy przeznaczyć czas na to. No i znowu wyzwanie jest w tym, żeby w tym czasie wybrać właściwe rzeczy, bo może być pułapka, że jest ten czas, a impact nie jest taki, jak byśmy chcieli.
+ No i to jest... Często, często tu planowanie tego w ogóle, tych zmian, wprowadzanie tych usprawnień, to zajmuje też dużo czasu, żeby to zrobić odpowiednio. My też mieliśmy takie przypadki, gdzie, nie wiem, mieliśmy już dość leciwą aplikację
+ i potrzebowaliśmy tam podbić Reacta o ileś wersji, dodać Typescripta i jeszcze otestować to wszystko. No to rozmowy z klientem trwały najpierw dość długo, no ale potem musieliśmy to mieć właśnie bardzo dobrze rozplanowane, czyli gdzieś to do sprintach popakowane.
+ Metoda scouta, jak już gdzieś jesteśmy, używamy jakiegoś starego komponentu, to od razu go refakturujemy, nie? Także tych metod, tak jak mówisz, to jest na pewno będzie bardzo dużo,
+ ale wydaje mi się, że też tutaj bardzo ważny jest ten plan i te świadome działanie, żeby tego nie robić gdzieś tam na huralnie.
+ I teraz rzucę prawdziwą bombę. Akurat przed tym odcinkiem się przygotowałem i przeczytałem, przypadkiem, naprawdę przypadkiem, przeglądając Google'a wiadomości, które mi tam wybrało,
+ dostałem taki piękny artykuł o właśnie, tamte słowo "dług technologiczny" padło w zarządzaniu długiem technologicznym i jeden z guru developmentu,
+ wydaje mi się, że to jest Fowler, powiedział, że powinniśmy wprowadzić taką metodykę bezwzględnej refaktoryzacji.
+ To znaczy, że nieważne, jak bardzo biznes potrzebuje jakiś feature, to jeżeli musimy zrobić refaktor, to w pierwszej ekonomiczności robimy ten refaktor. Nieważne, co się dzieje.
+ Prawdziwa bomba. Panowie, co wy na to?
+ Dla mnie to było szokujące, nie ukrywam. To jest właśnie totalne przeciwieństwo tej synergii, o której cały czas mówimy, że to powinno być tutaj zbalansowane, tylko nagle mówimy...
+ To znaczy, ja bym powiedział, są nieszablonowe podejścia. Dobrze się zaczyna. Ja bym się wklikał, z czego wynika w ogóle taki pomysł.
+ O ile, tak jak tutaj rozmawiamy trochę w kluczu, złączenia ze scenami, co chcemy tym osiągnąć, może jest organizacja, w której tego typu podejście z jakiegoś powodu adresuje jakąś bolączkę i może pomaga.
+ Więc ja bym powiedział, cokolwiek służy, jak się pod tym podpisujemy, to fajne. Czy w naszym przypadku akurat to podejście by się sprawdziło?
+ Ja nie wątpię. Na podstawie, na naszych doświadczeniach, Andrzej, myślę, że u nas by to się nie sprawdziło. Byłoby ciężko.
+ Natomiast zgadzam się, jeżeli jest jakaś organizacja, gdzie to działa i gdzie jest na to przyzwolenie, jest to zgodne z celami, z założeniami, fajnie.
+ Tak, trochę, wydaje mi się, o tym mówiłem wcześniej, ale to może się zmieniać w czasie. Organizacja się zmienia, biznes ewoluuje, środowisko się zmienia.
+ Nie jesteśmy w rzeczywistości takiej, że to nasze otoczenie jest stałe. Technologia, jesteśmy w miejscu takim, że to wszystko żyje, jest olbrzymia dynamika.
+ I zdecydowanie nie zakładałbym, że to, że dzisiaj mamy podejście, strategie, taktyki takie, to, że takie będzie. Za chwilę organizacja może być w punkcie takim, że powiemy, teraz będziemy robić tak, bo to nam najbardziej pomoże.
+ Myślę, że w tym wszystkim jest ważna taka otwarta głowa, taka reflekcja, świadomość, żeby tak chłodno spojrzeć, dobra, to jak robimy to do tej pory, czy nam pomaga, czy wybieramy odpowiednie metody, czy w ogóle widzimy, że jest lepiej.
+ Może nie, tak, i może trzeba się zastanowić. Więc tutaj, no właśnie, otrzymamy się tego, że nic nie musi być wyryte w kamieniu, nawet nie powinno być.
+ I to jest idealny przykład, bo to jest tak samo jak z technologią. Robimy na dzień dzisiejszy, napisanie jakiegoś komponentu wydaje nam się najlepszą opcją, tak, ale za pół roku może będzie jakaś gotowa paczka do tego, która zrobi to sto razy lepiej, tak?
+ Moje story, były czasy, w których pisałem paczkę do obsługi Kesha, bo wtedy nie było dostępnej, genericznej, tak? Parę lat później, albo nawet mniej niż parę, powstała i gdyby była wcześniej, to bym jej od razu użył, tak?
+ Natomiast potem, znowu, ten twór żyje, tak, bo już gdzieś został zaadaptowany, a rzeczywistość się zmieniła. I im wcześniej skonfrontujemy tę rzeczywistość, tym wcześniej możemy dojść do decyzji, że może coś zmieniamy, tak? Może to podejście będzie teraz inne.
+ I to w sumie to się przekłada. I to jest ciekawe w naszej braży, że cały czas jest coś nowego i... Wszystko ewoluuje. Kod, który napisałem dzisiaj, i prawdopodobnie za pół roku, albo za rok okaże się, albo nawet za tydzień, czy za dwa okaże się, że już jest, z punktu widzenia innych moich kolegów, już jest długiem, bo tak może być, coś wyszło w międzyczasie.
+ Tak mówiłem o tej parce, co zrobiłem, nie?
+ Spokojnie, ja mówiłem o swoich rzeczach. Sorry chłopaki.
+ Ja dwa lata walczyłem o klienta, żebyśmy przeszli z View na Reacta, żeby nikt mojego kodu nie oglądał.
+ To jest strategia. To jest dobra strategia, wiesz, zarządzania długie bardziej. Ale taka jest prawda, wiecie, im bardziej dynamiczne, w szczególności im bardziej świeży, dynamiczny rynek, dynamiczny obszar technologii.
+ Przykładowo osoby, które zaczęły pracę nad rzeczami związanymi z OpenAI, z Generative AI, pół roku temu wygenerowały prawdopodobnie najwięcej kodu, który już jest niepotrzebny ever.
+ Bo w tym momencie już są narzędzia, są frameworki, które to wszystko usprawniają. Cały kod, który pisaliśmy customowo pod siebie jest do wyrzucenia, albo potencjalnie mógłby być wyrzucony.
+ I to pokazuje. Technologie, które są bardziej stabilne, rozwiązania, które są zazwyczaj takie trochę bardziej enterprise'owe, to one raczej wytrzymują dłużej w swojej postaci niż rzeczy, które są bardzo dynamiczne.
+ Enterprise nie lubi zmian. To chciałeś powiedzieć.
+ I tu bym znowu wrócił do tego, że te rzeczy, które wtedy powstały pod tego Generative AI, które teraz są do wyrzucenia albo do zmiany, bo od razu są inne gotowce, prawdopodobnie w dużej ilości spełniły swoje zadanie.
+ Dokładnie. Na żadnym poziomie nie powiem, że one są złe. Powiem, że w tamtym momencie one spełniły to, co miały spełnić.
+ Teraz tak naprawdę powiera się pytanie, czy jest w ogóle sens, żebyśmy inwestowali w przejście na gotowce, na narzędzia, które już zostały stworzone, czy zostajemy przy tym, co mamy, co działa.
+ Prawdopodobnie spełnia dalej nasze wymagania, możliwe, że jest nawet dalej rozwijalne. To jest tak naprawdę ta decyzja biznesowa, którą ten koszt, który musimy podjąć, w którym kierunku tak naprawdę teraz chcemy iść.
+ I to samo, tak naprawdę moim zdaniem, dzieje się z technikami określania, czy warto coś modernizować, refaktorować, czy nie.
+ Bo parę lat temu, parę, parenaście lat temu metryk typu Dora, Space nie mieliśmy. Obecnie, po czym one weszły i nagle jest takie ok, że coraz częściej zaczynamy o nich rozmawiać. To jest bardzo fajne, nie? Że zaczyna się ta taka edukacja, więcej osób na to patrzy i jednocześnie wykorzystujemy je właśnie jako miary, może nie miary, jako takie punkty decyzyjne, czy warto coś modernizować, czy jednak nie.
+ Czy to jest ten moment, czy jednak nie w pewnych sytuacjach. I to pokazuje, że też ten cały temat, podejrzewam, że jak za rok puścimy ten podcast, to się okaże, gdybyśmy się spotkali za rok, to będziemy rozmawiać już o innych rzeczach i będziemy się odnosić do tego odcinka.
+ - Ja myślę, że za rok to nasze spotkanie będzie do refaktoringu. - Tak, to umawiamy się, za rok się widzimy. - Tak, tutaj data w kalendarzu. - Sprawdzimy, że Kira osi dalej na szczycie. - Update.
+ - Chłopaki, myślę, że to jest idealne podsumowanie właśnie dzisiejszego odcinka, też tego w jaki sposób rozmawiać o tych usprawnieniach w aplikacji, w jaki sposób możemy to mierzyć. Ale jest jedno pytanie, które ominęliśmy do tej pory, najtrudniejsze pytanie w tym podcastie, bo nie związane z tematem, jak zwykle.
+ - Chociaż można by tutaj podciągnąć też pod ten temat. - Chyba to taby czy spacje są długie. - Taby czy spacje. I czy zawsze używałeś tabów, czy zawsze używałeś spacji, czy była jakaś zmiana?
+ - Poczekaj, najpierw muszę usłyszeć nawiązanie do tematu. - No to zaraz będziemy patrzeć, jak odpowiesz. - Trochę na kamie rozmowy bym powiedział, to zależy. To zależy, zależy do czego.
+ No ale tak, jakbym miał wybierać, to tak, spacja wydaje się łatwiej dostępna, mogę oburąć działacz, więc dostępność jest o wiele większa. Natomiast może domykając w klamrze całego tematu, no to mówiliśmy o impactzie.
+ Ja jestem zwolennikiem tego, że im większy impact, mniejszym efortem tym lepiej. Tab jest mały, duży impact, wybieram taba. - Nieźle. No dobra, jakbyś musiał to zrefaktoryzować teraz i co?
+ Jak ci przyjdzie i powie ci deweloper, że jednak taby nie. - No wiesz, jak ktoś przyjdzie i powie, że do mojej codziennej pracy ten tab zaczął być kulą u nogi i spacja wygrywa, to powiem, biorę spację.
+ No, czyli da się, ciągle wszystko się zmienia. - Dlatego mamy pretiera. Dlatego, dokładnie dlatego mamy pretiera, że jak się okaże, że jednak potrzebujemy zmienić tabę na spację albo spację na tabę, to trzeba tylko przelecieć przez kod.
+ No i właśnie to też było, wiesz, usprawnienie dewelopmentu, bo pojawiał się problem z jakością kodu. - Dokładnie. I myślę, że tym miłym akcentem naprawdę możemy zakończyć dzisiejszy odcinek.
+ Dzięki wielkie Krzysiek za to, że z nami tu byłeś. Widzę, że dalej uśmiechnięty, to znaczy, że po raz kolejny było nieźle. - Dzięki wam również. Świetna rozmowa, myślę, że bardzo cenny temat.
+ Super. Dużo wiedzy przekazane, mam nadzieję, że wszystkim się podobało. - Dokładnie. - Dzięki wielkie i do zobaczenia. - Dzięki wielkie i do zobaczenia. - Hej.

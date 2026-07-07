@@ -1,0 +1,422 @@
+ Witam Cię w podcaście "Tabby vs. Spacie",
+ miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wsetrzański, szef działu frontend w The Software House.
+ Andrzej, czy wiesz jakie słowo przeraża deweloperów najbardziej?
+ Dług techniczny.
+ Myślałem, że powiesz deadline, ale trafiłeś.
+ Naprawdę myślałem, że będzie deadline.
+ Szukałem słowa deadline w swojej głowie, ale nie mogłem sobie przypomnieć.
+ Często powtarzane.
+ Domyślam się, że chciałeś wiesz, że tak...
+ Ja to słowo wyparłem ze swojej głowy.
+ Dokładnie chciałeś wyprzeć. Tak, tak, tak.
+ A wiedziałem o czym dzisiaj rozmawiamy, więc szybko zrzuciłem.
+ A to to jest nie fair.
+ Nie, dokładnie chcemy, dokładnie tak.
+ Fajnie by było pogadać o długu technicznym.
+ O czymś co w sumie powtarza się często.
+ Bardzo wiele osób prosi o tym, żebyśmy pogadali o tym jak można,
+ czy znamy jakieś techniki na niwelowanie,
+ jakieś techniki jak na pewno zarządzać długiem technicznym
+ i jak w ogóle do niego podchodzić.
+ Więc od czego możemy zacząć?
+ No, zastanawiam się czy w ogóle da się uniknąć długu technicznego.
+ No, to jest bardzo dobre pytanie.
+ Wydaje mi się, że nie.
+ Wiesz, kod, który tworzymy dzisiaj,
+ za jakiś czas może zawsze być już postrzegany jako dług techniczny
+ albo, wiesz, legacy.
+ No, wiesz, ja tam znam taką warstwę,
+ gdzie co tydzień wychodzi nowa wersja frameworku
+ albo nowy framework i to znaczy...
+ To się już dawno zmieniło.
+ Bo teraz już codziennie.
+ Nie, ale to nawet nie o to chodzi.
+ Tylko rozwiązania w danym momencie mogą być...
+ Nie chodzi mi nawet już tutaj o jakość kodu,
+ czy o framework, z którego korzystamy,
+ tylko na przykład, patrząc też bardziej z perspektywy biznesowej,
+ że to, co mamy zrobione, nie do końca jest adekwatne do tego,
+ co potrzebujemy już, nie wiem, za rok, za dwa, za trzy.
+ Ja się zgadzam, że...
+ Software development, generalnie budowanie aplikacji, to są pewne decyzje, nie?
+ Tak.
+ I każda z tych decyzji ma konkretne konsekwencje
+ i konsekwencją tych decyzji właśnie jest jakiś dług technologiczny.
+ I teraz albo on będzie większy, albo on będzie mniejszy, nie?
+ Jeżeli...
+ Gdybyśmy mieli nieskończenie wiele czasu na development
+ i prawdopodobnie mało kiedy byśmy wypuszczali software,
+ to prawdopodobnie...
+ To podejrzewałem, że byśmy tak próbowali wszystkie rzeczy dopieszczać,
+ że tego długo technicznego praktycznie w ogóle by nie było, nie?
+ Natomiast z drugiej strony, no, potrzebujemy wypuszczać nowe iteracje.
+ Tak. Mamy deadline'y.
+ Mamy deadline'y, dokładnie, tak, czyli możemy kończyć odcinek,
+ dług techniczny jest spowodowany przez deadline'y, koniec.
+ Więc nie ma deadline'ów, nie ma długo technicznego, problem solved.
+ Od razu.
+ No, PM nas nienawidzą.
+ Nie, a teraz, no, co?
+ Prawda jest taka, że właśnie przez to, jakie decyzje podejmujemy,
+ to ten dług albo będzie rosnąć szybciej, albo wolniej.
+ Natomiast te decyzje też są spowodowane wieloma czynnikami, nie?
+ Jeżeli budujemy system do, nie wiem, system księgowy, na przykładowo,
+ i w ciągu roku zmian podatkowych jest milion, albo nawet nie wiemy,
+ jak to się będzie zmieniać i nagle...
+ No, to musimy dostosowywać aplikacje cały czas do obowiązujących.
+ Tak, i nagle na dwa miesiące przed dowiadujemy się, jaki jest ostateczny kształt.
+ To znaczy, że mamy dwa miesiące na to, żeby na przykład przeorać cały system,
+ z jakiegoś powodu, nie?
+ Dokładnie, tak?
+ I oczywistym jest, że wtedy, żeby to zrobić, to będziemy ścinać rogi w różnych miejscach, nie?
+ I te rogi, te ścięcia, to jest właśnie dług techniczny w większości przypadków, nie?
+ I tu wchodzi taka ważna rzecz, że musimy sobie zdawać z tego sprawę,
+ że to jest dług techniczny, z którym kiedyś będziemy się musieli uporać.
+ No właśnie, i teraz dla mnie tak naprawdę cały problem długu technicznego to nie jest to, że on jest,
+ tylko bardziej jak nim zarządzać, co możemy wykorzystywać, żeby ten dług, wiesz, minimalizować w razie czego,
+ albo co w ogóle możemy wykorzystywać, żeby ten dług zauważyć, nie?
+ Bo jedno to jest, wiesz, mieć świadomość w projekcie, że dług techniczny jest ok, mieć jego taką pełną widoczność,
+ a drugie to mieć po prostu projekt i uważać, że tam wszystko jest ok przez cały czas,
+ albo nawet nie wiedzieć o tym, że gdzieś tam głęboko w czeluściach ukryte są pewne smoki,
+ jest taka grota, gdzie jak wchodzisz, to nie jest jeden, tylko jest ich pięćdziesiąt, nie?
+ I tak czekają na ciebie, ty wchodzisz...
+ I tylko czekasz na zmianę projektu, żeby cię to nigdy nie dotknęło.
+ Dokładnie, wchodzisz do tej groty, a te smoki tylko zakładają sobie, wiesz, te...
+ Śliniaczki.
+ Śliniaczki i wyciągają nóż, widelec i mówią "O, kolacja przyszła".
+ Powiem ci, Adam, bardzo ciekawe porównanie.
+ Starałem się, jak mogę, żeby było jak najciekawsze.
+ Myślę, że każdy teraz to będzie miał przed swoimi oczami i zrozumie dokładnie, czym jest dług techniczny.
+ No ale dobra, to co z naszej perspektywy, co znaczy zarządzanie długiem technicznym?
+ Jak do tego podchodzisz w tych projektach, jak ja do tego podchodzę?
+ Ja bardzo zwracam uwagę na to, żebyśmy ten dług techniczny robili świadomie.
+ Czyli jeżeli wiemy, że jest dług techniczny, w sensie, że robimy coś nie tak, jak powinno być zrobione,
+ że idziemy na skróty, to zawsze uczulam na to, żeby dodać taska na refaktoryzację danej części.
+ I też staram się, żeby było wywalczone z PM-em, product owner'em, klientem, kimkolwiek, kto tam zarządza czasem w sprincie,
+ żebyśmy mieli czas na to przeznaczony w nadchodzących sprintach.
+ Czyli już mamy zaplanowane od razu, kiedy ten dług techniczny może być.
+ W tym momencie głos wszystkich developerów z całego świata, że te taski nigdy nie wejdą do sprintu.
+ A właśnie tu bym też tak do tego podchodził, ale znam takie przykłady takich projektów, gdzie faktycznie klient był o tym informowany
+ i był przeznaczony czas na tę refaktoryzację w nadchodzących rzeczach.
+ A bo na przykład to już było też planowane, robiliśmy jeden feature i wiedzieliśmy,
+ że za dwa miesiące będziemy robić duży, wielki feature, który będzie korzystał z tego rozwiązania.
+ I na przykład refaktoryzację mogliśmy zaplanować na ten kolejny milestone tak naprawdę.
+ Więc ważne, żeby mieć to z tyłu głowy, żeby mieć te rzeczy w backlogu.
+ No i z tego co mówić, to właśnie ważne, żeby te wszystkie rzeczy były otwarcie dyskutowane, żeby wziąć tak naprawdę oba aspekty pod uwagę.
+ Czyli aspekt developer experience, który bezpośrednio wpływa tak na pewno na wydajność,
+ ale też aspekt dowożenia, dostarczania biznesowej wartości.
+ No tak, dokładnie. Nie ma biznesu, nie ma pieniędzy, nie ma pieniędzy, nie ma pracy.
+ No dokładnie, więc w pewnym momencie okazuje się, że długotechnicznego też nie ma, bo nie ma developerów.
+ Tak.
+ To jest ciekawe ci powiem. Nie ma developmentów, nie ma developerów, nie ma problemów.
+ Tak, ja czuję, że dzisiaj dojdziemy do ciekawych wniosków. Robi się niebezpiecznie.
+ Nie, ale właśnie ten temat zarządzania długiem, to o czym powiedziałeś, żeby dodawać zadania i tak dalej,
+ ale też jestem wielkim fanem tego, żeby każda decyzja, którą podejmiemy, była w jakiś sposób dokumentowana.
+ Ja jestem fanem zarówno zadań, ale też pewnych decyzji, które ostatnio zostali podjęte, czyli np. ADR.
+ Jest taki specjalny... Rozmawialiśmy o tym na razie.
+ Tak, specjalny log, w którym po prostu widać, ok, taka decyzja, bo to, taka decyzja, bo to.
+ I potem jak to zmieniamy, to też to logujemy. I to nam pozwala pewien mindset zachować, ok.
+ Jestem pewien, że każdy z nas był wcześniej czy później w takiej sytuacji, gdzie wychodzisz z projektu,
+ wychodzisz z projektu i idziesz sobie zrobić kawę. Drugi zespół, który akurat przejął ten projekt...
+ Już walczy ze smokiem.
+ Już mówi o tym twoim kodzie, z którego zasłynąłeś i byłeś tak dumny, bo on produkcję postawił w ciągu takiego i takiego czasu,
+ a teraz wszyscy mówią, jezu, kto panu tak skopał ten kod, nie?
+ Kto to pisał?
+ A ty tak, hmm, ja.
+ Ja, ale? Wtedy już nie ma czasu na ale.
+ Wtedy już nie ma ale. Wtedy jest ale, żeś...
+ Nie, to i, ale właśnie wiesz, właśnie te decyzje, to powody...
+ Powinno być to jawne.
+ Powody tak naprawdę otwarcie, otwarcie o tym mówią, nie?
+ A jak się ma dług techniczny, twoim zdaniem, do code review?
+ Bo niedawno o tym gadaliśmy, właśnie o samym code review i teraz wiesz, ja mam taką obawę, nie?
+ Tak szczerze, że wrzucam jakiś kod, który wiem, że ma pewne rogi ścięte, daję go do code review
+ i momentalnie wszyscy się na mnie rzucają, że tak nie może być, tak nie może być, to trzeba zmienić, to trzeba zmienić.
+ Ale właśnie to jest ta komunikacja, to jest to, o czym po prostu powiedziałeś dosłownie minutę wcześniej, tak?
+ Musimy podjąć tę decyzję, niekoniecznie musimy podejmować ją sami, powinniśmy podejmować zespołem
+ i w tym momencie nie mamy tego problemu na code review.
+ Jeżeli podejmiemy decyzję, hej, słuchajcie, żeby dowieźć ten feature, to musimy go ściąć tu, tu, tu i tu.
+ Wiem, że to będzie wyglądało średnio, poprawimy to kiedyś tam, tak?
+ Zapisujemy to, no to wtedy jak idziemy do code review, no to każdy uczestnik tego zespołu,
+ czyli osoba też, która będzie robiła ten code review, była z tym tematem zaznajomiona i powinna to wiedzieć, nie?
+ O ile nie wykorzysta magicznego do joker'a, to nie mój kod.
+ [śmiech]
+ To jest ta karta Uno Reverse.
+ [śmiech]
+ To by było dobre.
+ Ja widzę, że jesteśmy w stanie zrobić wersję deweloperską Uno.
+ Uno ID, to by było dobre.
+ Mam nadzieję, że ktoś, właściwie kto zajmuje się robieniem takich gier, nas słucha i że już przygotowywuje.
+ Plus pięć bugów dla ciebie.
+ Ale to jest pomysł, patrz tutaj, minus do deadline'u, nie? I że musisz szybciej podejmować decyzje.
+ Kurde, nie sprzedajemy tego, musimy to wyciąć, zrobimy tę grę sami.
+ Mam pomysł na startup.
+ Zrobimy sobie grę.
+ Zrobimy grę karcianą dla deweloperów, Kickstarter, no panie, już wszystko mamy, ja już liczę te pieniądze.
+ I nazwiemy ją dług techniczny.
+ Może być, no.
+ Także, gdybyście kiedyś kupowali taką grę i my byśmy jej nie wydali, to pamiętajcie, że to my ją wymyśliliśmy.
+ Tak, więc prosimy wtedy pisać na, czy to tam na YouTubie, czy na Discordzie, czy gdziekolwiek indziej.
+ Od razu info ze zdjęciem, my będziemy ścigać.
+ A jak sami to zrobicie, to po prostu przelejcie nam pieniądze.
+ Tak, tak, tak, dokładnie.
+ I udziały.
+ Tak będzie łatwiej, tak będzie łatwiej.
+ No ale dobra, wracając do tematu.
+ Dług techniczny możemy przegadywać, nie, ale to więc za każdym razem gadać to jest też strata czasu.
+ Pytanie, czy możemy to jakoś zautomatyzować.
+ Czy są jakieś narzędzia, które ten dług techniczny pozwalają nam znajdywać, albo nawet wręcz powiedziałbym, eliminować na wczesnym etapie.
+ O, to jest bardzo ciekawe, ci powiem.
+ Nie wiem.
+ A, to ja wiem.
+ A ja ci powiem, no, tutaj bardzo, bardzo fajne, no.
+ Znaczy, dobra, może nie do końca eliminować, ale na pewno wskazywać, nie.
+ Z narzędzia typu Statyczny Linter, jakieś Sonar Cube.
+ Ok, w tą stronę, jasne.
+ W szczególności Sonar Cube, którego można sobie fajnie zautomatyzować, fajnie poustawiać.
+ On wyłapuje różne ciekawe reguły.
+ Natomiast tutaj od razu uwaga do wszystkich.
+ Domyślne reguły wcale nie oznaczają, że są dobre.
+ I bardzo często te reguły trzeba sobie dostosować do projektu, bo inaczej będziecie walczyć z nie z długiem technicznym, tylko...
+ Z narzędziami.
+ Z narzędziami i próbą zrobienia kodu, którego po prostu, poziomu jakości kodu, który nie jest odpowiedni do waszego projektu.
+ Co będzie skutkować niezadowoleniem klienta PM-ów, co potem będzie skutkować tym, że będziecie mieli jeszcze większy dług techniczny, bo wam powiedzą po prostu, że macie to wywalić, nie.
+ Więc balans, nie. Taki prawidłowo rozdzielone odpowiedzialności i te sprawy.
+ No to ma sens. No tutaj zadbamy o tą jakość kodu jak najbardziej.
+ No ale nie zadbamy do końca o te rozwiązania, które gdzieś tam chcemy zastosować, nie.
+ Typu zrobimy coś na szybko.
+ No niestety nie da się wyeliminować właśnie tym, okej, dług techniczny, ja bym podzielił właśnie na ten aspekt kodowy, jakość kodu, nie.
+ I trzymanie się jakichś standardów i tu wyłapywanie, co może być ryzykowne.
+ I do tego właśnie, tak jak mówię, są fajne narzędzia.
+ Są narzędzia, które można sobie podpiąć pod GitHuba, które na przykład wyłapują ci, czy potencjalnie w twoim kodzie.
+ Nie ma jakichś circle or dependencies, nie.
+ Albo budują ci całą gra w złożoności i widzisz po prostu, okej, czy ta klasa już jest tak skomplikowana, że się jej nie da dalej rozwijać, czy jednak jest jeszcze okej.
+ To jest spoko, ja bym tu dodał jeszcze jakieś, wiesz, duplikacje kodu, jakieś takie rzeczy, nie.
+ Tak, dokładnie, bo w ogóle ten, wszystkie IDE ostatnio, znaczy te lepsze IDE mają funkcjonalności, które dosłownie wyłapują ci, okej, ten kod już kiedyś był, podobny kod był gdzieś użyty, nie.
+ To jest super.
+ I w tym momencie mówicie, okej, dobra, czy chcesz czasem, czy nie chcesz czasem tego wydzielić, nie, bo tutaj znowu wchodzimy w ten aspekt, że czasami duplikacja kodu jest okej, nie.
+ To trzeba naprawdę jawnie do tego podchodzić, nie.
+ Podejrzewałem, że za chwilę pojawią się też jakieś narzędzia typu AI, które będą analizować twój kod i dosłownie proponować.
+ Rozwiązania, tak, żeby to sprawdzić, nie.
+ Podejrzewałem, dla mnie na przykład to jest przyszłość Copilot'a, Tab9'a, tych narzędzi, nie, tych pluginów, które podpinamy, że taki asystent jakości kodu, nie.
+ No, ale to jest bardzo dobre rozwiązanie wtedy, nie.
+ I wiesz, piszesz sobie w reakcie proptype'y, a to ci mówi, ty, tego się już nie używa.
+ No, kto pisze proptype'y dziś już czasem.
+ Teraz to tylko TypeScript.
+ No właśnie, musimy kiedyś porozmawiać o TypeScript'cie.
+ Musimy, musimy, natomiast wtedy muszę sobie wziąć popcorn, bo będzie to ciekawy temat.
+ No okej, no to mamy te narzędzia.
+ Reakcję to jest tylko jedno z wielu narzędzi, nie, bo wiesz, bo możemy robić, możemy właśnie wykorzystywać SonarCube'a, wszelkiego rodzaju języki mają właśnie również tego typu mechanizmy.
+ Natomiast wiesz, są też przeróżne techniki, które ten dług techniczny pozwalają, pozwalają nam tak naprawdę o niego dbać, o niego zarządzać, nie.
+ I jedną powiedziałaś, to jest jasne zadania, rozbijanie czegoś na mniejsze, na mniejsze taski.
+ Natomiast są również narzędzia, które pozwalają nam zautomatyzować właśnie te aspekty kodu, tak naprawdę tworzenia kodu.
+ I tutaj mówię, jasne, nie będzie to nic zaawansowanego, ale przykładowo wszelkiego rodzaju, jednym z długów, powodów długów technicznego jest bardzo często to, że mamy przestarzałe zależności.
+ I o ile wiesz, na jakimś GitHubie to jest dość proste, bo mamy dependa bota zazwyczaj, to jednak często możemy wykorzystać jakieś Azure DevOps, często możemy wykorzystywać jakieś GitLab, CI, Bitbucket Pipelines, albo inne platformy, które w sumie tego narzędzia nie mają.
+ I niedawno wyczaiłem, że jest taki software jak Renovate. I Renovate to jest tak naprawdę taki dependa bot, ale w wersji skonteneryzowanej, który sobie stawiasz w dowolnym, w swojej infrastrukturze.
+ Jego zadaniem jest wyłapywać co jakiś czas sprawdzać aplikacje, czy zależności wykorzystywane, czy to w package.jsonach, czy w kompozerach. Tak, tak, dokładnie. I od razu robi PRQ ze zmianami, jeżeli masz odpowiedni poziom testów automatycznych, bo to jest teraz istotne, żeby mieć dobrze zrobione testy, no to zrobi PRQ, powie, że przeszło.
+ I ty tylko jedyne co musisz zrobić to kliknąć z Merge, nie? Merge, nie? I tyle. Trochę risky, ale... Ale powiem ci, to działa. Wykorzystujemy to w kilku projektach i w tych projektach w ogóle nie myślimy o czymś takim jak maintenance, nie? Bo to przynajmniej maintenance na tym poziomie, bo jest taki cykl życia projektu, kiedy on po prostu działa i nie musisz tam nic robić. Wtedy się zazwyczaj generuje właśnie dług techniczny w postaci przestarzałych bibliotek, przestarzałych podejść, nie? Ale ciebie tam nie ma, nikt tego nie tknie, nie?
+ Nikt tego nie tknie, nie zrobisz dodatkowych tasków, a jednocześnie chcesz, żebyś nagle nie był 10 wersji Reacta w plecy. No właśnie, ale jaką się zachowa w takiej sytuacji? Bo to mnie właśnie ciekawe tutaj, nie? Jeżeli mamy... No spróbuję zrobić podbicie do wersji... OK, ale testy nie przejdą. Ale testy nie przejdą, dokładnie. OK. Więc tu się zatrzyma, no i co? Dostanę powiadomienie, hej, dościu. Tak, że bilnie przeszedł, nie? I tyle. To jest jedyne co dostaniesz, ale... Ale jesteś w plecy z wersją, nie? Tak, ale widzisz przynajmniej, że jesteś w plecy z wersją, nie? OK. I wtedy jest decyzja, OK, może kogoś powinniśmy tam... Nie wiem.
+ Może kogoś powinniśmy tam jednak podpiąć teraz, żeby nadrobić. I teraz wyobraź sobie, że ktoś to zapina, a ma nie do końca napisane testy, bo ktoś komuś się nie chciało.
+ Tak, dlatego to jest istotne, że akurat ta warstwa testów, automatyzacji, żeby móc używać rzeczy, które automatyzują, musicie mieć automatyzację. To taka jest prawda, nie?
+ Czyli widzicie, dlaczego te testy są takie ważne? Tu nie chodzi prawdopodobnie też o jakieś takie super, nie wiem, pokrycie 80-90%, nie? Raczej podejrzewam, że chodzi po prostu o to, żeby najbardziej krytyczne flow działało, bo jeżeli ono działa, to znaczy, że zarabiacie hajs.
+ Tak. Ale wiesz, to jest fajny przypadek tego, żeby np. iść do swojego szefa i powiedzieć mu "Hej, słuchaj, jesteśmy w firmie jakiejś tam, która nie chce pisać testów".
+ I dzięki tym testom możemy sobie zautomatyzować, wiesz, jakąś część eliminacji długu technicznego, bo będziemy mieli automatycznie podnoszone wersje naszych tam bibliotek, zależności itd.
+ To jest taki dobry argument do podniesienia jakości kodłu, nie? I do wprowadzenia automatyzacji, nie? Że, okej, teraz może to nie jest aż tak dla nas istotne, ale w momencie, kiedy będziemy chcieli jeszcze bardziej zautomatyzować pracę, właśnie wywalić tą konieczność, że ktoś musi co jakiś czas przechodzić przez wszystkie wersje bibliotek, badać, podnosić manualnie, to podepnijmy pod automat.
+ Ale wiesz, bo to co tutaj, dla mnie np. brak testów to też jest trochę dług techniczny, nie? I kurczę, ja, jest 2023 rok, ja rozmawiam z ludźmi z innych firm, z developerami i oni dalej nie piszą testów, nie? Dalej jest to gdzieś zrzucane na bok, bo najpierw trzeba dowieźć, wiesz.
+ Tak. Natomiast ja znowu powiem to, co powtarzam dość często, to nie chodzi o to, poziom pokrycia testów, rodzaj testów będzie zależeć zawsze od aplikacji.
+ Tak, to się zgadzam. I teraz wydaje mi się, że największa obawa biznesu, dlaczego tak naprawdę tych testów nie ma, to jest dalej to samo, że w którymś momencie będziemy pisać i utrzymywać testy, a nie tworzyć feature, nie?
+ I to widać, że jeżeli to podejście do pisania testów jest niepoprawne, że właśnie naciskamy na to, żeby testy były, a nie na to, żeby były wartościowe, to w którymś momencie wchodzisz w projekt, musisz zrobić jakiś lekki refactor i jednocześnie będziesz zmieniać milion testów.
+ To to jest bezsens, to jest bezsens.
+ Zmieniasz pięć linii, a w zamian za to zmieniasz pięćdziesiąt testów. Takie przykłady widziałem. I to jest bezsens, to jest totalny bezsens, ale właśnie robienie tej wersji, tej ścieżki takiej głównej uważam, że to powinno być must have w każdym projekcie.
+ To się zgadzam. Ja też nie jestem fanem pisania bezsensownych testów.
+ Zabezpieczenie tej ścieżki, która przynosi nam hajs, to powinno być kluczowe. I to jest prawdopodobnie największy dług techniczny w większości projektów, że ta ścieżka nie jest zabezpieczona.
+ W ogóle podejście takie, to jest też wada właśnie związana z długiem technicznym, że bardzo często ten dług techniczny, rozumiemy dług techniczny jako w wersję bibliotek, jako jakość kodu, tego typu rzeczy.
+ Ale w ogóle nie patrzymy na dług techniczny jako fakt, że nie mamy np. zautomatyzowanych jakiś smoke testów na krytycznych flow, nie wiem, zrobionych tam, nie wiem, cypress, playwright, nawet wyklikanych, bo da się to zautomatyzować jakimiś tam klikaczami.
+ To nawet to powoduje, to jest prawdopodobnie o wiele bardziej krytyczne w wielu aspektach, nie? Bo kod to generalnie, wiesz, ja mam taką technikę, kiedyś ją tutaj sprzedawałem, dowiedziałem się teraz, że jest jeszcze druga nazwa, jest podejście harcerza, nie?
+ Teraz się dowiedziałem, że to jest, niektórzy nazywają to taką naskauta. O właśnie, tak myślałem, że to będzie naskaut, bo to w Ameryce nie ma harcerzy, tylko skauti, nie?
+ Dokładnie, więc są dwie wersje już teraz, teraz muszę jeszcze się dowiedzieć, jak to jest nazywane, bo tutaj mamy taki, wiesz, Ameryka, Polska, Azja i wtedy już będę miał komplet, nie?
+ Że wchodzisz w jakieś miejsce i zostawiasz je lepsze niż ono było, nie? Czyli coś tutaj poprawiasz, przynajmniej na takim zakresie, jak to się da zrobić w ramach tego czasu zadania, nie?
+ Więc powiedziałbym, że o kod staramy się dbać, nie? Ale o to, żeby ktoś padł na pomysł "Ej, to może ja napiszę taki automat, który przeklika coś", to raczej…
+ To już nie do końca, dokładnie. A czy to też potem wychodzi, że zawsze z braku czasu, to jest zawsze to, że sprowadzamy się do tego samego, czyli do deadline'ów?
+ No ale to właśnie, wiesz, w którymś momencie odobijamy się właśnie do tych drzwi biznesu, tak to nazwijmy, i trzeba podejść i powiedzieć, wytłumaczyć, dlaczego, uargumentować, dlaczego chcemy zrobić refactor.
+ Jak do tego podejść?
+ O, to jest, wiesz co, fajny przykład, bo to w zależności od tego, co refaktoryzujemy. Jeśli patrzymy, to wiadomo, na froncie mamy jakąś, wiesz, przestarzałą wersję Reacta, możemy nie mieć TapeScripta,
+ więc możemy, wiesz, mieć właśnie stare biblioteki, gdzie już wchodzimy w aspekty security, developer experience i faktycznie przy dynamicznie zmieniających się standardach, w pewnym momencie może być tak, że nie będzie się miało ludzi, którzy będą chcieli pracować w swoim projekcie.
+ No ale jak tak możesz mówić? Przecież my mamy super aplikację zrobioną w Angularze JS i ona przecież zarabia kupę hajsu, przecież każdy chce pracować w takim projekcie.
+ Ok, może tak, może nie.
+ I na back-endzie w ogóle mamy nową wersję PHPa 4.0.
+ Ok, no właśnie widzisz, dlatego te rozmowy przeważnie nie są łatwe i uważam, że takie rozmowy trzeba się porządnie przygotować i mieć mocne argumenty per aplikacja.
+ Panie Andrzeju, co pan mi tu mówi? Przecież ja pójdę na uczelnię, wezmę studenta.
+ Ok, ale właśnie nie wiem, czy studenci nawet by teraz chcieli pracować w czymś takim, albo czy by umieli pracować w czymś takim, nie? To jest właśnie ten problem.
+ Plus jest taki, że rzeczywistość wcale nie jest taka zła, jak teraz mówimy, nie?
+ Tak, tak. Znaczy my wiele takich refaktoryzacji robiliśmy i no nie jest to łatwe, bo to jest zawsze dzielenie czasu na dwie części, bo nowe feature'y muszą powstawać.
+ Warto sobie zawsze gdzieś zrobić ten bufor, albo zwiększyć zespół, albo zatrzymać na chwilę pracę, żeby rozpocząć tą refaktoryzację typu, nie wiem, dodając TypeScripta, podnosić wersję Reacta, czy cokolwiek innego tam jest potrzebne.
+ Coś, co wymaga dużego zaangażowania czasu. No to może czasami są potrzebne takie dwa sprinty, trzy sprinty takiej pauzy.
+ W kilku firmach, w kilku projektach widziałem coś takiego, że, bo to, co mówisz, to jest fajne właśnie, nie wiem, na przykład jak zaczynamy projekt, albo jakiś nowy etap, to możemy sobie po prostu pozwolić na to, żeby na chwilę przerwać, okej, zrobić tutaj refaktor.
+ Ale gorzej, jeżeli tak naprawdę...
+ To musi lecieć cały czas.
+ ...mega ciągły, nie? I w kilku firmach widziałem takie podejście, że jeden albo dwa piątki w miesiącu tak naprawdę na cały development są przeznaczone właśnie na pewne refaktoryzacje, nie?
+ I wtedy cała ta grupa osób, wszyscy, na przykład, nie wiem, back-endowcy, mają tematy, tylko to jest istotne właśnie, żeby...
+ Żeby mieć listę tematów, tak, dokładnie.
+ ...listę tematów, którymi trzeba się zająć i stopniowo po prostu to jest rozbijane i jest zarządzane.
+ No tutaj sobie trzeba uświadomić, że ten refaktor tak naprawdę to jest projekt w projekcie.
+ Nie, to nie jest tak, że, o, podbijmy sobie tutaj coś tam, to sobie zmieńmy, nie, to tak nie działa, to trzeba naprawdę bardzo dobrze zaplanować i tu się zgadzam w stu procentach i nie jest to łatwe.
+ W szczególności to jest, no, wszyscy raczej kojarzymy, wiesz, same version, nie, te techniki wersjonowania, major, minor, patch i powinniśmy, oczywiście wszyscy je przestrzegamy.
+ Tak, oczywiście.
+ W każdym projekcie, w każdej bibliotece to jest zawsze przestrzegane, bo to jest standard ogólnoświatowy przecież i ten, kto tego nie przestrzega, no, to powinien zostać wykluczony ze środowisk deweloperskich, co nie?
+ Nie może się nazywać scoutem.
+ Nie może się nazywać scoutem, dokładnie.
+ Ej, to jest, kurczę, muszę zaproponować Githubowi taki batch scout. Osoba, która wchodziła w inne miejsce i...
+ I zostawiała je lepsze niż było jaka przeszła.
+ Tak, dokładnie, dokładnie, już sprzedane.
+ Kurczę, no. I woda by już miała senior scout.
+ Dokładnie. Ale właśnie, wiesz, całe wersjonowanie było zrobione właśnie po to, żeby, wiesz, żeby się nie obawiać podnoszenia zmian, jakichś bibliotek i tak dalej, nie?
+ A jednak to się zdarza, nie? Jednak to tak naprawdę ma miejsce. Byłem wielokrotnie świadkiem tego, że podbicie, wiesz, tam wersji patch rozwalało całą aplikację.
+ No tak.
+ Wiesz, wiesz, przy tej refaktoryzacji, nie? Nawet właśnie takim, wiesz, pozornie proste zadanie, nie? Hej, tu masz blibkę, podbij tam wersję 1.0.10 na 1.0.11. Na pewno się nic nie wywali, nie?
+ Co się może stać?
+ Co się może stać, dokładnie, nie? A tutaj jednak się wszystko, jednak okazuje się, że wszystko, dużo rzeczy się tam zmieniło, wrzucili jakieś, dodali jakieś breaking changer, nie?
+ I zapomnieli, że to jednak jest większa, większa zmiana.
+ I ja pamiętam, że często robiliśmy po prostu takie podejście, że pierw to tak naprawdę ktoś robił, nazwijmy to taki spike research, czy to w ogóle będzie sensowne, a potem estimowaliśmy, ile to zajmie, nie?
+ Bo jeżeli się okaże, że po tej prostej zmianie, jak, wiesz, próbujemy podbić, nagle okazuje się, że to nie zajmie tam jednego dnia, tylko 10 dni, to trzeba się wtedy zastanowić, jak do tego podejść.
+ Czy czasem właśnie to zadanie powinno bardziej wpaść do, naprawdę do sprintu, a nie być robione właśnie w tym takim, tym jednym dniu, w którym chcemy robić jakieś refaktoryzacje.
+ Bo oczywistym jest, że w tak krótkim czasie, wiesz, nie zmienimy nagle, nie wiem, zadanie przejść z memcached na, na Redisa, nie?
+ Tak, albo na froncie z webpaka 3 na 5.
+ No na przykład, nie? Albo webpack webpackiem, gdybyście mieli przejść na innego w ogóle bundlera, to już w ogóle, nie?
+ Tak.
+ A były przecież z tego czasu, pamiętam podejścia, że dużo osób przychodziło na ES Builda, nie?
+ I to, to wszystko ma pewien, pewien wpływ, nie?
+ Teoria może być, albo przynajmniej pomysł może być dobry, na backendzie przykładowo przejście na ES Builda, nie? Super pomysł, nie?
+ Dopóki nie skapniesz się, że jeżeli używasz dekoratory i bardzo mocno dekoratory, to ci to nie zadziała, nie?
+ Oj tam, oj tam.
+ Pomysł fajny, ale wykonanie już okazuje się trudniejsze.
+ Tak, to tak na pewno trzeba, wiesz, sprawdzać przed każdym refaktorem te nasze pomysły i my robimy to tak, że po prostu podnosimy te rzeczy i patrzymy, jak dużo się wysypuje.
+ I wtedy przechodzimy do planu co, jak, kiedy.
+ Ale to znaczy, że macie testy.
+ Tak, tak, no tak. U nas testy są must have.
+ I teraz sobie nie wyobrażam podbijania wersji. Znaczy to, nie no, to musi być fajne, wiesz, zakładasz hełm, nie?
+ Bierzesz tam całą kamizelkę, wszystko, nie? Tutaj okopy i mówisz "Uwaga, podnoszę wersję bez testów", nie?
+ I co? I nagle tutaj wiesz, coś wybucha, tutaj coś.
+ No wtedy wiesz, wtedy sprawdzasz, czy build działa, nie? I ci się appka uruchamia i...
+ No to wiesz, appka się uruchamia.
+ I dajesz do QA'ów.
+ Dokładnie, ten landing page działa i potem mówisz "Teraz wy się tym zajmujcie".
+ I nagle wiesz, tak z każdej strony taki ostrzał, tutaj to nie działa, to nie działa, tu regresja, tu regresja, ok, wracamy.
+ No nie, nie podnosimy tego, trzeba będzie z tym żyć.
+ Jednak poczekam, aż ja wyjdę z projektu i powiem komuś innemu przy wyjściu, wiesz co?
+ Tam jest fajny task do zrobienia.
+ Tam jest taki task podbicie wersji.
+ Mała rzecz, tylko bibliotekę trzeba podnieść.
+ Widzisz, tam wersję 0.1.
+ No, dasz radę.
+ To nic nie zrobisz.
+ To na rozgrzewkę sobie zrób, zapoznasz się z projektem.
+ Dokładnie, taski związane z długiem technicznym są po to, żeby nowe osoby mogły poznać całą aplikację.
+ Tak, zgadzam się.
+ To jest najlepsza teoria.
+ Czyli wychodzi na to, że jeżeli nie chcecie mieć długi technicznego, to po pierwsze nie możecie mieć deadline'ów,
+ po drugie nie może być w projekcie deweloperów, ale jak już są, to jak się wdrażają, to muszą poprawiać ten...
+ Tak, walczą ze smokami w śliniachach.
+ I najlepiej jakby to byli scoutsi.
+ Pełna kombinacja.
+ Idealnie.
+ I ewentualnie, jak nie macie zadania, żeby ktoś się wdrażał, to niech pisze testy automatyczne.
+ O, no i też spoko.
+ Problem rozwiązany.
+ Mamy to.
+ Jak ogarnąć dług techniczny by Andrzej, by Taby vs. Pacje?
+ Czuję, że to będzie sławne.
+ No, damy radę.
+ Nie, ale właśnie ja bym jednak powiedział, że takim głównym, najbardziej istotną częścią walki z długiem technicznym,
+ to jest jednak świadomość i uświadamianie obu stron, z czego ten dług powstaje.
+ I taka jednak transparentność, że ok, jeżeli zrobimy to, to zrobimy to.
+ I od razu to, co... Wiem, że to, co my robimy najczęściej.
+ Jeżeli wchodzimy właśnie w temat dług technicznego, jeżeli mówimy ok, zrobimy to szybciej, ale...
+ To od razu mówimy to, ale, co to oznacza, nie?
+ Że to, ale oznacza, że to, to, to, to, to.
+ I potem będziemy musieli zrobić to, to, to, to, to, to.
+ I dajemy na to taski już, że...
+ No trzeba sobie zdawać sprawę, że to szybciej to znaczy, że po prostu odkładamy to w czasie, nie?
+ Że to naprawdę, nie wiem, potrzebujemy trzy dni, żeby to zrobić, a to, że zrobimy to w jeden, to te dwa dni musimy odzyskać później.
+ No tak, dokładnie.
+ A czasami nawet potrzebujemy odzyskać powrotem trzy.
+ Bo to jednak myślę, że to, to, to, to jest ten aspekt zrozumienia znowu, nie?
+ Że na początku jak jedną rzecz odłożymy to jest fajnie, jak drugą rzecz odłożymy to jest fajnie, ale potem to się zaczyna nawarstwiać, nie?
+ I w którymś momencie to już jest nie, nie utrzymywalne.
+ Natomiast żeby to móc utrzymywać, no to po pierwsze musimy wiedzieć, które rzeczy nam się nawarstwiają,
+ które rzeczy robimy w taki, a nie inny sposób i potem móc ściągać stamtąd konkretne rzeczy do poprawki, nie?
+ To, co ja zauważam, to bardzo często brakuje tego, żeby te rzeczy ściągać albo żeby te rzeczy w ogóle się pojawiały.
+ Po prostu jest powiedziane, że kiedyś to poprawimy, ale nie ma powiedziane co.
+ I teraz za miesiąc ja przejdę do tego projektu i w sumie nie ma nic do poprawy, bo nie ma żadnych zadań z tym powiązanych,
+ albo nigdzie nie ma jakichś decyzji, które oznaczają, że ok, trzeba będzie coś zmienić, nie?
+ No to jest ten najgorszy moment, nie?
+ Jeżeli takie mylne podejście, może być takie, że jeżeli coś jest w kodzie oznaczone jako to do, to prawdopodobnie wszyscy będą o tym pamiętać.
+ Ja odnalazłem pewne to do trzy lata po tym, jak dołączyłem do projektu.
+ I była informacja, że w następnym sprintie to poprawimy.
+ No a kiedy był następny sprint?
+ Nie wiem, to w "Pop Git Blame" dość dawno temu.
+ Oj tam.
+ Więc dlatego zamiast zostawiać w kodzie komentarze to do, to prawdopodobnie...
+ Tak, jak jest gdzieś bardziej w ogólnodostępnym miejscu, to zdecydowanie lepiej to działa, nie?
+ Bo w pewnym momencie, czy to PM, czy to klient sam będzie chciał to poprawić.
+ Natomiast prawdopodobnie da się podpiąć ciekawe narzędzia, które właśnie wyłapują te to do i automatycznie sprawdzają, czy są jakieś taski do nich przypięte.
+ Domyślam się, że jest takie narzędzie, taki poziom automatyzacji.
+ W WebStormie nawet możesz to ustawić.
+ Więc myślę, że to też może być ciekawe rozwiązanie.
+ Dobra, to tak reasumując.
+ Dług techniczny.
+ Dobra, jak sobie z tym poradzić? Wywali zadlajny, nie ma długu technicznego.
+ Tak, trzeba też oczywiście założyć zbroje pogromcy smoków, bo bez tego nie mamy odporności na ogień.
+ Zdobyć badża skauta na GitHubie, jak już to wprowadzą.
+ Dokładnie i dopiero wtedy jesteśmy gotowi.
+ I można też zabrać drużynę, bo to wszyscy mówią, że najważniejsze to zabrać drużynę.
+ A tak na serio, to pierwszym krokiem do pozbycia się długu technicznego, no jednak są, jest pewien aspekt automatyzacji, testy.
+ Chociażby minimalne, jakieś pokrycie tych najważniejszych punktów.
+ Potem rozmowa, dyskusja, pełna transparentność tego, co należy zrobić, dlaczego pewne decyzje zostały podjęte.
+ A dopiero potem tak naprawdę wchodzimy w ten aspekt, jak z tym bezpośrednio walczyć.
+ Czy to jakąś automatyzacją, nie wiem, jakieś proste narzędzia typu Renovate, Dependabot, SonarCube.
+ Czy już niestety będziemy wymagali, będziemy potrzebowali jakiejś aspekty procesowej.
+ Wtedy znowu trzeba fajnie jest pogadać, żeby to uargumentować.
+ Najlepszym argumentem dla biznesu, jeżeli chodzi o walkę z długiem technicznym,
+ jest pokazanie, że to realnie przyspieszy nam albo a) działanie aplikacji, co przekonwertuje się na highs,
+ albo przyspieszy nam development, co również przełoży się na highs.
+ Więc szybszy development oznacza więcej feature'u, więcej feature'u oznacza bardziej zadowoleni klienci.
+ A bardziej zadowoleni klienci oznaczają więcej pieniędzy w naszej kieszeni.
+ Dokładnie. Natomiast to oznacza, że trzeba po prostu tutaj rozmawiać i używać konkretnych argumentów
+ i nie mówić, że potrzebujemy zmienić sobie ten kod, żeby te nazwy były bardziej czytelne,
+ tylko dlatego, że tak mówi DDD czy coś.
+ Tak, trzeba rozmawiać z biznesem, podawać argumenty, a jak już mamy ten dług technologiczny,
+ no to nie wolno go zamiatać pod dywan, nie? Musimy to mieć zawsze zaplanowane, spisane, omówione
+ i działać z tym, żeby się go pozbyć tak naprawdę w zaplanowany sposób, tak?
+ Dokładnie.
+ Czyli robimy projekt w projekcie, ustalamy zasady gry z biznesem i usuwamy te rzeczy, które nam...
+ Bo z długiem technicznym się nie walczy, tylko się nim zarządza.
+ Tak, dokładnie.
+ Taka jest prawda, nie? Tak jak projektem się zarządza, nie?
+ Tak, dlatego to trzeba patrzeć na to zupełnie z innej perspektywy, nie ukrywać tego,
+ tylko każdy powinien być tego świadomym, dlaczego ten kod wygląda tak, a nie inaczej,
+ dlaczego ta aplikacja działa tak, a nie inaczej, dlaczego, nie wiem, musimy wykonać 5 klików,
+ a nie jeden, żeby wykonać jakąś akcję, bo po prostu nie mieliśmy czasu wcześniej,
+ ale jesteśmy w stanie to zrobić, żeby było lepiej.
+ Dokładnie, jesteśmy w stanie to zoptymalizować.
+ Tak.
+ Dobra, myślę, że na tym możemy zakończyć odcinek.
+ Standardowo, co, zachęcamy wszystkich do komentowania, do zostawiania subów, lajków,
+ łapek w górę, czegokolwiek, na YouTubie, na Spotify, na Apple Podcast,
+ na wszystkich platformach, ale również zachęcamy do pisania bezpośrednio do nas,
+ czy to w formie komentarzy, czy na Discordzie.
+ Albo na LinkedInie, ostatnio dostałem bardzo dużo wiadomości, za które bardzo dziękuję,
+ były bardzo miłe.
+ Dokładnie, można też pisać do nas na maila, podcast@tshio, tak jak powiedziałem na Discordzie,
+ tshio/programowanko, bądź po prostu programowanko, tak się nazywa nasz Discord,
+ tam mamy osobny kanał, więc łatwiej nam tak naprawdę tutaj dyskutować.
+ No i co, dzięki wielkie i do usłyszenia.
+ Cześć.
+ (muzyka)

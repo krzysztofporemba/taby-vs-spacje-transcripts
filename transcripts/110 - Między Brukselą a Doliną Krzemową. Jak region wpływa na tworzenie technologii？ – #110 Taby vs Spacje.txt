@@ -1,0 +1,225 @@
+ [muzyka]
+ Witam wszystkich w kolejnym odcinku Taby versus Spacie. Adam Polak.
+ Andrzej Wysoczański.
+ Na co dzień budujemy appki w The Software House, a po godzinach standardowo dzielimy się tutaj całą zebraną wiedzą.
+ Andrzej, ostatnio był fajny odcinek. Mówiliśmy o różnicach, jak różna kultura, jak znajomość różnych kultur wpływa tak naprawdę pozytywnie na nasze działania w biznesie.
+ Pozdrawiamy Paulina przy okazji.
+ Dokładnie, pozdrawiamy Paulinę. Natomiast jest też druga strona tego medalu, bo biznes biznesem, kultura kulturą, ale my też od strony takiej technologicznej widzimy pewne różnice w podejściu, jeżeli chodzi o software development w różnych regionach.
+ No tak, zgadzam się z tym jak najbardziej, bo mając doświadczenie w pracy z klientami tak naprawdę z całego świata, czy to z bliskiego wschodu Europy, Stanów, Skandynawii, wszędzie, to oprócz tych różnic kulturowych bardzo często widzimy różne podejście do tworzenia software'u.
+ To w ogóle jest fascynujące, bo technicznie to nie ma żadnych granic jeżeli chodzi o wykorzystywanie jakiejkolwiek technologii. Natomiast jak weźmiemy już taką odpowiednią dużą próbkę, to w którymś momencie zaczynasz widzieć pewne wzorce, które się powtarzają i to tak mega często.
+ Tak, no i wiesz, to jest wpływ otoczenia tak naprawdę lokalnego, czy jakichś przepisów, czy tego co lokalni deweloperzy gdzieś tam promują, lokalne firmy wykorzystują jakichś określonych frameworków, technologii itd.
+ No i kolejna rzecz jest taka, że mimo właśnie tej globalizacji to jednak zawężamy to po tym regionalnie.
+ Wiesz, że to jest o tyle ciekawe, że to widać na wszystkich płaszczyznach, nie tylko na tym jak budujemy software w jakiś taki development lifecycle, tylko jakich technologii używamy, jak podchodzimy do pewnych rzeczy, które elementy są bardziej istotne.
+ Powiedziałeś właśnie o prawie i może zacznijmy sobie trochę bardziej od Europy, bo to jest prawdopodobnie nam najlepiej znany rynek, choć to by było dziwne, gdyby nie był.
+ Nie no wiesz, moglibyśmy pracować głównie z klientami z Stanów na przykład.
+ No tak, ale jednocześnie jesteśmy, mieszkamy w Europie na co nie.
+ Chyba ty.
+ W sumie mógłbym tak powiedzieć.
+ No właśnie Adam, chcesz z tym porozmawiać?
+ Może później, może później.
+ Ale prawda jest taka, rynek europejski ma pewną bardzo konkretną charakterystykę i on jest związany, bym powiedział, generalnie z naszym aspektem prawnym z Unią Europejską, tym, że dużo rzeczy jest powiedziałbym uwspólnione.
+ Są pewne regulacje, które na to wpływają.
+ I to w ogóle powoduje, że bardzo często, jak tak spojrzymy na to, jakie technologie są wykorzystywane, jakie możliwości mamy, to musimy patrzeć, nie wiem, na GDPR, musimy patrzeć albo po polsku zwane RODO.
+ Musimy patrzeć na RODO, musimy śledzić przeróżne regulacje, na przykład nie wiem, tegoroczna regulacja dotycząca accessibility.
+ Tegoroczna, chyba zeszłoroczna, która wchodzi w tym roku, albo zaczyna wchodzić, regulacja związana z wykorzystaniem AI w aplikacjach, jakie rzeczy są narzucone, żeby, jakie elementy są w tym roku?
+ Chyba zeszłoroczna, która wchodzi w tym roku, albo zaczyna wchodzić, regulacja związana z wykorzystaniem AI w aplikacjach, jakie rzeczy są narzucone, jakie elementy systemu muszą być stworzone,
+ albo jakie praktyki muszą być wdrożone, żeby móc w ogóle w pewnych typach aplikacji korzystać z AI.
+ Z jednej strony fajne, z drugiej strony trochę utrudnia życie, ale jesteśmy dodatkowo gotowi zawsze, w sensie musimy się dostosowywać do tych regulacji i właśnie ta technologia musi podążać za tym, co tam się pojawia.
+ Wiesz, w którymś momencie dochodzisz wręcz do tego, że tak widzisz, że przez to, że są pewne regulacje, że jak to tak naprawdę działa, to nazwałbym Europę jako takim bardzo regionem korzystających raczej ze stabilnych technologii, a nie takim pchającym się w kierunku innowacji.
+ Tak, zgadzam się. Ja mam takie określenie, że to jest trochę jak taka duża korporacja założona w latach 90., która sobie dobrze działa, ale jednak te innowacje to nie jest jej mocny punkt.
+ Wiesz, spójrzmy na przykład chociażby na rynek Polski. Nie wiem, czy wiecie, ale polski rynek jest o tyle specyficzny, że w większości przypadków możemy korzystać z dowolnej chmury.
+ Możemy używać GCEP-a, Azure-a, AWS-a, możemy nawet wykorzystywać AI-a, o ile jest to zgodne ze wszystkimi regułami bezpieczeństwa. Natomiast w momencie, kiedy wchodzimy do takich obszarów bardziej rządowych, związanych z edukacją, związanych mocno z finansami, ale takimi finansami publicznymi, tak bym to nazwał, to momentalnie odkryjecie, że pewne drzwi przed wami się zamkają.
+ Na przykład wchodzenie do chmury publicznej, AWS, Azure itd. staje się o wiele bardziej problematyczne. Głównie przez to, że mamy pewne regulacje, które mówią, że takie strategiczne rzeczy muszą mieć tzw. data residency.
+ I okazuje się, że Europa generalnie jest jednym z tych krajów, które bardzo słynnie z tego, że musi mieć data residency. Co więcej, to data residency bardzo często jest zawężone do konkretnego kraju.
+ Ale dobrze pamiętam, to AWS chyba nie ma data center w Polsce. Najbliżej chyba jest Frankfurt, nie?
+ Tak, najbliżej jest Frankfurt. Natomiast generalnie jest tak, że w pewnych przypadkach możemy się przenieść gdzieś indziej, ale jednak z tego powodu przez wiele lat, bo to obecnie trochę się zmienia.
+ Generalnie wiecie, GCEP, Azure, z tego co wiem, już mają data center w Polsce. I to właśnie powoduje, że cała taka słynne pojęcie "chmura krajowa", jeżeli ktoś nie kojarzy, warto sobie generalnie to zrozumieć.
+ Nie chodzi o smok.
+ Tak, nasza chmura krajowa. Co jakiś czas się przemieszcza i wtedy można w tym mieście hostować rzeczy.
+ Nie, nie, nie. Chodzi tak naprawdę o rozwiązanie takiej chmury publicznej, która może być wykorzystywana też w systemach rządowych, w systemach publicznych.
+ I to tak naprawdę właśnie była pewna rewolucja, która nastąpiła ileś lat temu, bo za czasów kiedy, pamiętam, rozpoczynałem ja, ty, przygodę w TSH, to w ogóle nie myśleliśmy o tym, jak było, okej, finanse Polska, okej, on premis.
+ Tak, tak. 100% on premis. Tak, ale widzisz, idzie to jednak do przodu. Te regulacje z jednej strony, tak jak mówię, daje jakieś takie poczucie poukładania tego wszystkiego i jakiegoś takiego bezpieczeństwa.
+ Nie wiem czy pozornego, czy nie, ale jednak wpływa to wtedy bardzo mocno na nasze decyzje technologiczne.
+ Powiedziałbym nawet więcej, że praktycznie sam fakt tego, jakie regulacje są, wpływa w ogóle na to, jak cały nasz system ostatecznie będzie wyglądać, jakie moduły w ogóle muszą mieć.
+ Bo nie wiem czy wiesz, najnowsza regulacja związana z AI-em mówi coś w stylu, że w zależności od poziomu jego integracji i branży, w której pracujesz,
+ czyli jeżeli np. AI będzie wykorzystywane w branży finansowej i będzie miało jednocześnie dostęp do danych finansowych użytkowników, żeby nie wiem, jakieś rzeczy automatyzować,
+ to musi mieć zaimplementowane szereg różnych systemów z systemem, który tak naprawdę przez ileś lat będzie przechowywać logi, a przez logi ma na myśli, jakie prompty zostały odpalone w kontekście danego użytkownika,
+ przez ileś tam lat, żeby to było do wglądu w dowolnym momencie, jeżeli się okaże, że AI zaproponowało coś dziwnego.
+ No dobra, ale właśnie i teraz tutaj wchodzimy w regulacje, które obowiązują nas w Unii Europejskiej. A co jeśli korzystamy z aplikacji, które są w Stanach napisane?
+ To nie trzeba tego robić. To jest ogromna różnica, bo wiesz, my generalnie jako Europa, ja bym nas nazwał, my raczej korzystamy ze stabilnych technologii, nie wiem, Java, .NET, PHP.
+ Niemcy są jednym z najbardziej znanych krajów PHPowych na świecie. Jeżeli szukasz kraju, gdzie jest najwięcej albo najczęściej wykorzystywane, nie wiem, symfony albo Laravel,
+ to będzie albo Polska, albo Niemcy. Jedno z dwóch. Wszystkie inne kraje nie są aż tak mocno na świecie, nie są aż tak mocno w tym ekosystemie osadzone jak my.
+ Natomiast jeżeli pójdziesz już dalej, pójdziesz wiesz, w kierunku zachodu, polecisz im bliżej Stanów, tym bardziej zaczniesz obserwować wykorzystywanie technologii, których ja bym, ja byłem zaskoczony pierwszy raz, jak się dowiedziałem, że bardzo dużo banków w Holandii,
+ albo ogólnie fintechów w Holandii, stoi na Node.js i Lambdach, i AWS. I wiesz, nagrywasz takie jak, ale jakim cudem, że to nie są. Ja jestem przyzwyczajony kulturowo, że banki w Polsce to będzie albo .NET, albo Java,
+ nie, że to będą ogromne data center, on-premise, nie, po czym idziesz tam troszkę dalej, nie wiem ile dokładnie leci się z Polski do Holandii, ale podejrzewam, że to się zamyka maksymalnie w trzech godzinach samolotem.
+ Trzy godzinki i okazuje się, że jest inny świat.
+ Że jednak Chmura jest ok, Serverless też i w ogóle takie inne technologie. I mimo wszystko tych samych regulacji. Mimo wszystko dokładnie te same regulacje, nie?
+ Także no widzisz, jak ktoś chce to potrafi. No właśnie, ale skoro jesteśmy już przy tej technologii, to na back-endzie właśnie mamy te rzeczy jak Java, jak .NET, jak PHP. Na co z frontem?
+ To generalnie jest ciekawe, bo uważam, że wiesz tutaj raczej we wszystkich rynkach będzie poza jednym, to jest interesujące, poza jednym, praktycznie wszędzie będzie ta stała dominacja Wielkiej Trójcy bym to nazwał.
+ React View Angular. Aczkolwiek ten Angular uważam, że jest troszkę już na wypadzie, coraz częściej tak słyszę, i to jest w ogóle dla mnie zaskakujące, że w Europie korzysta się w niektórych miejscach ze Svelta.
+ Svelt, który jest dla mnie trochę taką technologią powiedziałbym startupowo egzotyczną, a jednak zaczynamy w to wchodzić, ale podejrzewam z czego to wynika.
+ Bo Europa jest tym rynkiem, gdzie takim głównym napędem front-endowym są regulacje WCAG i generalnie robienie wszystkiego, żeby ta dostępność była na wysokim poziomie i sprawianie, żeby te strony szybciej się ładowały i tak dalej.
+ Więc my tak naprawdę zatoczyliśmy magiczne koło, powiedziałbym, gdzie w przeszłości był taki bardzo wysoki trend SPA, gdzie teraz wróciliśmy SSR jest spoko.
+ To jest właśnie to, o czym tam rozmawialiśmy, już nawet jak masz jakieś pytania czy to z Google'a, czy z AWS'a i tak dalej, w jakiej technologii pracujesz, to już nawet przy tym reakcie, tak jak ci mówiłem, już od razu w nawiasie jest napisane Next JS.
+ Raczej wiadomo jest, że bardzo duża liczba osób patrzy na tego SSR przychylnie, to też nam mocno pokazało state of front-end, to zapraszamy gdzieś tam do odcinków o state of front-end, to poruszamy te tematy.
+ Że jednak ten SSR zaczyna królować, to jest raczej pierwszy wybór, a ja bym tu dołożył jeszcze właśnie to, że trochę mi się wydaje, że my lubimy jak te framework'i są jednak w jakiś sposób poukładane.
+ Ok, ten reakt jest super, nikt nie powie, że nie, bo jest ciągle gdzieś tam zawsze na pierwszym miejscu, możemy go sobie dostosować do siebie, ale Next JS, który oprócz tej technologii SSR jednak jakieś tam pewne narzuty swoje ma, które nam w jakiś sposób układają tą pracę.
+ Mówisz, że lubimy, jeżeli to wszystko jest uregulowane.
+ Trochę tak, trochę tak, widzisz, ten Next JS to jest odpowiedź na framework'a na Unię Europejską.
+ Poukładane, ale bez przesady, bo Angular już jest przesadnie poukładany.
+ Potrafię to zrozumieć, jak ostatnio rozmawiałem z szeregiem różnych osób, to wszyscy mówili, że teraz obecnie to raczej siedzę na Next, ale głównie właśnie przez to, że React to jest taki trochę dziki zachód.
+ Po prostu jak sobie poukładasz, tak będziesz miał, albo ci się uda i będzie spoko, albo wszyscy będą narzekać. Natomiast w przypadku Nexta to jest tak, ma być tak, masz jakiś tam poziom swobody, ale nie aż tak duży, żeby nie wiem.
+ Ale wiesz, i znowu żyjemy w świecie, gdzie ciągle musimy podejmować jakieś decyzje, decyzje, decyzje, a tutaj właśnie już kilka mamy podjętych. Jest tak, ok, działa spoko, robimy.
+ Wiesz, to generalnie też jest dla mnie interesujące, bo coraz bardziej, właśnie Europa powiedziałbym jest tym krajem, gdzie tych decyzji mimo wszystko musimy dużo podjąć.
+ Bo gdybyśmy teraz tak zrobili taki przeskok, wiesz, kilka tysięcy kilometrów, jeżeli dobrze liczę. - Myślałem, że powiesz lat. - Dokładnie, kilka tysięcy lat temu nie musieliśmy podejmować tylu decyzji.
+ Nie, kilka tysięcy kilometrów dalej od nas na zachód, w ekosystem, albo środowisko generalnie Stanów Zjednoczonych jest o wiele bardziej tutaj technologicznie nazwałbym to liberalne.
+ O, fajnie, fajnie powiedziane. - Ale to naprawdę bardzo mocno widać, bo bardzo często przez lata, nie wiem czy sobie zdajecie sprawę, było takie przeświadczenie i dalej uważam, że ono jest dość prawdziwe, że wiele technologii napływa do nas ze Stanów, jakiś czas później stają się popularne w Europie.
+ Swego czasu jednym z najpopularniejszych framework'ów w Stanach było Ruby, dokładnie Ror Ruby on Race i skończyło się na tym, że był taki boom europejski w którymś, przez jakiś tam krótki okres czasu właśnie na tą technologię.
+ Serverless, podejście serverlessowe, Lambdy tego typu rzeczy w Stanach dalej są bardzo popularne. U nas też w którymś momencie zaczął się ten boom, właśnie to co wspomniałem, że nagrywasz, banki holenderskie zmieniające się w pełni rozdystrybuowaną architekturę.
+ Słynna architektura mikroserwisowa, o której kiedyś gadaliśmy Uber Architecture albo Netflix Architecture. Generalnie dużo rzeczy takich do nas tutaj napływa i to widać generalnie, że jeżeli szukasz, na przykład gdybym ja szukał takiego mindsetu wolności i że mogę budować bardzo takie brudne MVP, POC, poskładać to z klocków, wykorzystywać rzeczy.
+ Często nawet eksperymentalne, które jeszcze nie są pewne w 100%, to prawdopodobnie szukałbym startupów w Stanach, a nie w Europie.
+ Tak, brak regulacji, fajność, uważam, że to jest właśnie ten aspekt takiej fajności, że to będzie fajne, zróbmy w tym, bo to będzie super. Nie zastanawiamy się nad tym, czy to będzie stabilne i tak dalej. Nie, to ma się nam fajnie w tym robić i że będziemy się mogli pochwalić, a jak ta technologia się przyjmie, to będziemy pierwsi. To jest trochę taka też ta nutka takiego ryzyka, które może bardzo popłacić.
+ I wiecie, to bardzo widać, bo pierwszy projekt, który na przykład poznałem swego czasu w Sfelcie, a dokładnie nie w Sfelcie, bo w Sfelcie to my robiliśmy pierwszy projekt i wtedy to było wielkie wow dla nas, ale taki pierwszy projekt produkcyjny w Sfelcie, w ogóle na Sfeltkicie, to pomimo, że deweloperzy byli z Europy, to sama firma jest ze Stanów.
+ Czyli tak naprawdę podlegali pod wszystkie regulacje amerykańskie, czyli pod prawie żadne.
+ Hulaj dusza, piekła nie ma.
+ I generalnie jedyną ich decyzją, dlaczego poszli w tym kierunku, to było, że chcieli spróbować poeksperymentować coś nowego. Nie było jakieś takiej konkretnego biznesowego wymagania, jedyne jakie wymaganie było, że to ma być wydajne i ma być server side, bo będzie istotne SEO, koniec.
+ Człowiek jak czapka i róbcie sobie, w czym chcecie.
+ Mając za wyboru Next.js, który jest sprawdzony, stabilny, ma za sobą tonę różnych firm kontra Sfeltkit, wybrali Sfelta.
+ No, bo będzie fajnie.
+ Bo będzie fajnie, dokładnie.
+ I to jest ta różnica podejścia, nie? A jak się nie uda, to się nie uda, pójdziemy do następnego startupu.
+ To nawet bym powiedział, że ta różnica podejścia, właśnie ta kultura startupowa, mocno napędza, jest charakterystyczna dla Stanów, nie? Bo startupy mają swoją specyfikę.
+ Jak spojrzymy na Europę, to taki typowy team composition, nawet jak my na to patrzymy, to są bardzo, powiedziałbym, odseparowane od siebie role.
+ To się teraz zmienia, ale przez długi czas było tak, że masz front-endowców, masz back-endowców, masz devopsów, masz QA'ów, masz kogo tam jeszcze potrzebujesz, nie?
+ Że to są takie wertykalnie pocięte, oddzielone od siebie trochę takie mikrozespoły, coś w tym stylu.
+ Nawet jeżeli mówimy, że to jest tam cross-funkcyjny zespół, to z tyłu głowy tak naprawdę rozumiemy to tak, że jest back-endowiec, front-endowiec, devops w tym zespole.
+ Nie patrzymy na to, że to ma być team, który po prostu dowiezie, a kto tam co będzie robił, to nas nie obchodzi.
+ Tak, a dla odmiany, jak spojrzymy na to, jak to wygląda w Stanach, to raczej jest ta kultura bardzo często ninja, tak bym to nazwał, nie? Że ludzi, którzy, w szczególności w startupach.
+ No wyobrażasz sobie, że w startupie miał być zespół dziesięciu osób?
+ No nie, to w ogóle nie ma sensu, nie? To nie zadziała. To sobie możesz zrobić potem, jak już masz jakiś maintenance itd. i potrzebujesz to utrzymywać, to wtedy można siedzieć tam nad tym i zastanowić, żeby ten team podzielić.
+ No ale nas na początku w startupie, no to tam po prostu wszyscy podwijają rękawy. Musimy to jak najszybciej dowieźć, ten MVP i sprawdzić, czy w ogóle działa, nie?
+ To jest w ogóle generalnie ciekawy właśnie sposób tej szybkości, dowożenia i jak pewne rzeczy robić, bo pewne rzeczy w Stanach, tak naprawdę, szczególnie na tym early stage, to jest często taki fake it till you make it.
+ Tak, tak. Że czasami, jak idziesz do inwestora i to jest może zaskakujące dla wielu osób, że idziesz do inwestora, to nie pokazujesz mu, nie wiem, projekt, produktu, który ma tam, nie wiem, jakieś fundamenty rzeczywiście działa, tylko pod spodem.
+ Mega dużo rzeczy jest tak zahardkodowane, żeby tylko pokazać podczas jakiejś takiej prezentacji, która trwa minutę maksymalnie, że patrz jakie to jest fajne, klikasz tu, pyk, pyk, pyk i działa. Kis z tym, że to, nie wiem, zwraca praktycznie te same rezultaty.
+ To pod spodem, to jakbyś to miał teraz, nie wiem, jakby ktoś się poprosił, że no dobra, to kiedy to odpalamy, to powiesz, no, za cztery miesiące, ale jednak pokazujesz coś, robisz taką bardzo brudną, niestabilną rzecz, na szybko, tylko po to, żeby to...
+ Żeby dostać kasy, żeby to tak naprawdę zrobić, nie?
+ Tak, a potem zaczynasz tak zwane 100 dni. To też jest ciekawy aspekt developmentu w Stanach. Jest taka kultura, że wśród wielu startupowców, że projekt powinien być rozpoczęty i skończony w ciągu 100 dni, żeby dojść do takiej wersji MVP.
+ Te 100 dni, tak żebyśmy dobrze rozumieli, to nie są 100 dni, to nie jest 100 dni roboczych, to jest po prostu 100 dni, nie?
+ Taka studniówka.
+ Tak, tak i po tych 100 dniach powinno być coś tak efektywnie widocznego. To jest bardzo ciekawy okres.
+ No i wtedy się nie zastanawiasz, czy to jest stabilne, czy nie, po prostu bierzesz to, w czym ci się fajnie i szybko będzie pracować.
+ Wtedy nagle odkrywasz setupowanie czegoś na super skalowalnym Kubernetesie, w on-premisach z super fajnym hostingiem i tak dalej, że wszystko sobie sam wyklika, że wszystko sobie sam napiszesz w kodzie i tak dalej, że chyba w tych 100 dniach ci się nie mieści, więc wracasz do starego, dobrego Heroku.
+ Nie, no teraz już wiesz, Heroku plus werser i masz. Nie musisz się nad niczym zastanawiać, stary, klik, klik.
+ Teraz to ten, teraz nie Heroku tylko SuperBase.
+ O, tak, tak, tak.
+ Cały backend na SuperBase, na tym, na Dino.
+ No i sprawdzasz, czy działa. Działa ok, budujemy team, przepisujemy to na coś porządnego i tyle. No ale kasa już zaczyna gdzieś tam lecieć.
+ No dobra, trochę popłynęliśmy w innym kierunku. Dobra, czyli wiemy tak, w Europie regulacje, w Stanach regulacji brak, technologicznie w Europie mamy te sprawdzone technologie, które są stabilne i działają,
+ a w Stanach znowu wolna Amerykancia, dziki zachód, korzystamy z czego chcemy. No dobra, ale to nie są tylko te części świata, które znamy.
+ Jeszcze bym się tutaj trochę pochylił nad tym Middle Eastem. Tam też trochę doświadczenia mamy, też trochę wiemy jak to wygląda. No i tamte regulacje też są zupełnie inne.
+ Są i powiedziałbym, że są o wiele bardziej restrykcyjne niż, od strony technologicznej są bardziej restrykcyjne niż nasze europejskie, bo tutaj jest taki ciekawy myk tego rynku.
+ O ile u nas są regulacje, ale nie mamy czegoś takiego wymogu, że powinniśmy wykorzystywać rzeczy, które są typowo europejskie.
+ Wiecie, nie ma wymogu, że jeżeli robimy AI, to musimy korzystać z Mistrala. Nie ma wymogu, że jeżeli hostujemy coś w chmurze, to musi być OVH.
+ Natomiast w przypadku rynku blisko wschodniego Middle East, w zależności od kraju, o którym mówimy, to będzie trochę inne. Bo powiedziałbym, emiraty arabskie generalnie, Duba i te sprawy, to jest trochę taki, powiedziałbym, bezpieczna przystań startupowe.
+ Kolonia Ameryki. Kolonia Ameryki, takie trochę dolina krzemowa wręcz, że startupy tam wchodzą, AWS i te sprawy w większości przypadków nawet nie mają jakiś tam konkretnych wymagań dotyczących data residency.
+ I jak pojawia się temat AI, to bardzo często Open AI wchodzi w grę i jest ok. Kompletnie inaczej to wygląda w przypadku, kiedy na przykład spojrzymy na rynek Arabii Saudyjskiej.
+ To jest rynek, na którym jeżeli chcielibyście kiedyś robić Kubernetesa na takich data center on-premisowych, to na pewno się spełnicie. To bardzo mocno się spełnicie.
+ Bo to jest rynek, gdzie ta po pierwsze używanie rzeczy self-hosted, taka kontrola nad tym, żeby to było hostowane u nas w obrębie kraju jest mega istotne.
+ Jeszcze bardziej niż kiedykolwiek było w przypadku Polski, tych aspektów edukacyjnych, rządowych. Tam jest na to ogromny nacisk łącznie z tym, że ten nacisk idzie też w kierunku, żeby wykorzystać, wykorzystywać narzędzia, które są z tego regionu.
+ Gdybyście kiedykolwiek chcieli pracować właśnie dla firm z tego regionu, to pierwsze co, to naprawdę zachęcam zainteresować się, co właściwie tam mają i jakie rzeczy wykorzystują.
+ Bo jeżeli na przykład mówimy o płatnościach, to w Europie pewnie wszyscy znają ADN, Stripe, możliwe, że nasze polskie PEJU, BLEEK, tego typu rzeczy. I jak masz zbudować system, który będzie integrować, pozwalać płacić użytkownikom, to nie wiem, wykorzystasz Clarnet, wykorzystasz PayPo, wykorzystasz ADN, cokolwiek.
+ Masz szereg różnych takich opcji do wyboru, światowych, nieświatowych, nie będzie się tym przejmować, będzie OK. W przypadku projektów bliskowschodnich prawdopodobnie jedynym słusznym wyborem jest HyperPay.
+ Możesz znać wszystkie inne, możesz nawet je zaproponować. Prawdopodobnie dostaniesz nawet odpowiedź na początku, że to raczej będzie OK.
+ A na końcu i tak będzie HyperPay. Znaczy to ma też właśnie pokłady w tym, że Arabia Saudyjska bardzo mocno zaczyna się rozwijać technologicznie.
+ I ten nacisk rządowy jest też po to, żeby wzmóc ten rozwój lokalny. Czyli OK, weźcie sobie tych zagranicznych deweloperów, bo swoich jeszcze za dużo nie mamy, ale oni mają korzystać z naszych rozwiązań, bo OK, pozwolimy im tutaj pracować, ale oni muszą nam pompować ten rynek.
+ Tutaj jest szereg takich, powiedziałbym, kulturowych powiązań, że tak jak u nas w Polsce, jeżeli wchodzisz z FinTechem albo z czymś, co pozwala płacić, to prawdopodobnie musisz mieć ten magiczny feature, że można przelewem instant zapłacić albo blikiem.
+ To są takie systemy, że jeżeli ktoś by tego nie miał, wszedł na polski rynek, to by przegrał w ciągu pierwszych 5 minut. Po prostu ja by na to spojrzał, doszedł do ekranu płatności i mówię zapomnij, nara. Idę szukać gdzie indziej.
+ To w przypadku Arabii Saudyjskiej na przykład takim systemem jest ich sposób logowania przez rządowe ID. Jeżeli tego nie masz, a potrzebne są jakieś twoje dane osobowe, to przegrywasz życie momentalnie.
+ To było, wiesz, szereg takich uwarunkowań znowu regionalnych, związanych z językiem. My jesteśmy przyzwyczajeni do LTR, Left to Right. W przypadku Arabii Saudyjskiej, jeżeli chcecie robić tam jakiś projekt, RTL nie chodzi o włoską.
+ Nie chodzi o niemiecką telewizję.
+ Niemiecką telewizję, tylko chodzi o Right to Left, sposób w jaki są tak naprawdę pisane i twoprojektowane interfejsy nabiera ogromnego znaczenia. Albo sam fakt, nie wiem czy to zauważyłeś.
+ Jak my projektujemy w europejskie systemy bardzo często, to taki główny nacisk, powiedziałbym, jest obecnie dalej na web. My zakładamy, że wszystko będziemy patrzeć na komputerze, będziemy przeglądać te strony na monitorze.
+ Nie ma takiego obowiązkowego nacisku, że, nie wiem, ta strona jest mobile first.
+ Niby jest, ale nie jest. Dobra, ale statystycznie powiedziałbym, że większość stron, pomimo, że nawet ja chodzę z telefonem non stop w ręce, to też aż tak bardzo nie korzystam, bardziej czytam niż, nie wiem, robię jakieś tam zaawansowane rzeczy, gdzie w przypadku tego rynku arabskiego, ta ekspozycja na mobile first jest na tyle istotna, że pamiętam, że kiedyś jak budowałem jeden projekt arabski,
+ to pierwsze co to dowiadywałem się, jakiego telefonu używa CEO, żeby na ten telefon mieć pewność, że ta aplikacja działa perfekcyjnie.
+ Tak, teraz jest trochę łatwiejsze. Powiedzmy sobie szczerze, że to ustandaryzowanie tego Android'a, że już używa Chrome'a i do tego mamy iPhone'a i tak naprawdę to jest koniec, z czym się musimy martwić, czyli Safari plus Chrome, to kiedyś było coś takiego, co się nazywało Internet.
+ Telefon implementował sobie po prostu przeglądarkę po swojemu i to była zmora dla frontendowców, to po prostu była masakra, żeby to dostosować do wszystkich telefonów, jakie były i faktycznie przy projektach arabskich to była totalna rzeźna.
+ No, to też to pamiętam. No i generalnie wiecie, ten nacisk właśnie im bardziej, bo teraz jesteśmy w takim ciekawym momencie, Vision 2030, który jest takim ogromnym skokiem Arabii Saudyjskich w stronę digitalizacji,
+ przenoszenia tak naprawdę większości usług, które nie wiem, do tej pory albo cyfryzacji większości usług, które do tej pory miały miejsce. No i tam bardzo widać właśnie ten nacisk na powiedziałbym UX, UI.
+ Wiecie, Arabia Saudyjska to jest jeden z niewielu krajów na świecie, który ma swój własny design system.
+ Ma design system w figmie, który jest upubliczniony i systemy, w szczególności te rządowe, ale też prywatne, im bardziej są nastawione na to, żeby być zgodne z tym design systemem, tym bardziej będą promowane.
+ Wyobraź sobie, że teraz taki design system robimy w Europie albo narzucamy coś takiego w Stanach. W życiu. Odbieramy wtedy wolność, swobodę i tak dalej, bla, bla, bla.
+ Natomiast tu generalnie jest coś takiego, to oczywiście jest bardziej taki guideline, można go trochę modyfikować, to nie jest tak, że nie, natomiast on bardzo jasno pokazuje, jakie funkcjonalności albo dla kogo pewne rzeczy powinny być przygotowane.
+ To jest trochę taki odpowiednik naszego aktu związanego z Accessibility na rynek blisko wschodniej.
+ Tak, tak, tak. Gdzie oni też te Accessibility bardzo mocno podkreślają teraz, nie? I też mają duży narzut na to. Ok, no a jeśli chodzi o technologię, no to na front-endzie standardowo Reactik?
+ No myślę, że front-end to jest prawie niezmienny, stabilny. To jest w ogóle...
+ Patrz, patrz, co się dzieje w ogóle, widzisz to? Stary, wszędzie jedna technologia.
+ Ja bardziej bym wolał, żeby była jedna technologia i te same biblioteki, więc na tym... Przeszliście już bardzo duży, zrobiliście bardzo duży krok, już macie frameworku, nie zmieniacie co chwilę.
+ Tak, no już nie ma takich żartów nawet, zauważyłeś?
+ Tak, właśnie dlatego mi smutno, ale teraz spokojnie, ja dalej będę miał żarty związane z bibliotekami, bo tyle bibliotek do zarządzania Stanem, ile wy macie, to nie ma nikt.
+ O, nie, teraz najpopularniejsze to są headless CMS, które rosną jak grzyby po deszczu tak naprawdę.
+ Tak, i już nie potrafię... Czasami jak słyszę nazwę, to dopóki ktoś nie doda CMS, to nie wiem czy to jest nowa lipka, czy CMS.
+ Dlatego w myśl uspokoiliśmy i przenieśliśmy to po prostu w inny obszar. To plus, do tego dochodzą jakieś no-cody, low-cody, ale o tym też wcale nie musimy dawać.
+ Jest tak, jest tak. Ale nie, generalnie zgadzam się, że w większości przypadków widzi się Reacta. Powiedziałbym nawet, że w większości przypadków w ogóle widzi się Nexta, przez te aspekty związane z accessibility.
+ Duża część tych platform to są jednak platformy, które mają być wyszukiwalne i mieć wysoką wydajność, więc tu po prostu widać ten nacisk.
+ Natomiast Backend jest ciekawy i tu powiedziałbym, on jest ciekawy z naszej perspektywy, bo wydaje mi się, że trochę inaczej wygląda ogół rynku kontra nasze doświadczenie takie firmowe.
+ Bo dla nas, jako firmy, Arabia Saudyjska albo generalnie Midway jest jednym z tych rynków takich bardzo mocno nasiągniętym PHP. I tak to dla mnie wygląda.
+ Natomiast w praktyce, jeżeli wyjdziemy poza tą bańkę, to okazuje się, że ten rynek jest o wiele bardziej nasiągnięty Java, dotnetem, tego typu technologiami.
+ I to ma trochę sens, bo nie wiem czy wiesz, ale taką, jak spojrzymy na przykład na chmury, to obecność, jeżeli u nas w Europie patrzymy na to, to najpopularniejszą chmurą jest AWS, potem jest Azure, potem jest Giecep.
+ W Stanach to wygląda podobnie. Natomiast w przypadku Arabii Saudyjskiej na pierwszych miejscach prawdopodobnie będzie albo Oracle, albo IBM, jedno z tych dwóch.
+ Właśnie przez to, że ma obecność lokalną, swoje datacenter, serwisy stworzone pod Arabię Saudyjską. Na drugim miejscu prawdopodobnie będzie obecnie Giecep. Głównie przez to, że można powiedzieć, że Giecep wygrał pewną wojnę.
+ Jako pierwszy postawił datacenter z tych wielkich chmur. Azure ma pewien bonus, bo generalnie powoli zaczyna tam wchodzić i już widać jego coraz to większe zaangażowanie.
+ To też powoduje, dlaczego dot.net staje się coraz bardziej popularny. Skoro wchodzi Microsoft, to witamy dot.net. Natomiast AWS. Mieliśmy projekty na AWS, w którymś momencie musieliśmy je migrować.
+ Powód jest dość prosty. Jeżeli patrzymy na Arabię Saudyjską, to AWS jest dość ryzykowny, bo nie ma data residency. Jeżeli patrzymy na Dubaj, Zjednoczone Emiraty Arabskie, to jest o wiele lepiej.
+ Przez to, że jest trochę luźniej, to spokojnie można. Znowu, patrząc na to, jakiego typu dane przechowywujemy, to albo może być łatwiej, albo trudniej. Nie mówię, że w Arabii Saudyjskiej nie ma projektów na AWS.
+ Natomiast trzeba biać pod uwagę, że jeżeli patrzymy właśnie na te wytyczne, związane z tzw. DGA, to AWS na pewno nie będzie na pierwszym miejscu, głównie przez to, że efektywnie cały computing, najbliżej gdzie możecie mieć, to chyba jest Bahrain.
+ Tak, no właśnie. Mamy fronty, mamy back-endy. I chyba został nam jeszcze jeden region, taki twój ulubiony bym powiedział.
+ Region biegunowy, tak? Tam chyba nie ma takich technologii, Andrzej. Tam nie robiliśmy jeszcze projektów. A może powinniśmy. To może być ten niebieski ocean, jak to się mówi.
+ No dobra, to teraz szybko wsiadamy w samolot i lecimy jeszcze dalej, czyli lecimy do Azji.
+ I powiedziałbym, Azja, w zależności od tego znowu, na który rynek patrzymy, jest dość ciekawa, nie? Bo wyeliminujmy na dzień dobry największy kraj Azji, jakim są Chiny.
+ Dlaczego chcesz Chiny eliminować?
+ Bo Chiny są specyficzne, dlatego chcę po prostu na dzień dobry przejść przez wszystkie technologie związane z Chinami i specyfiką tego rynku.
+ Tak, bo tam jest jedna ciekawa rzecz na front-endzie.
+ Tak, dokładnie. Ale teraz zaczynam rozumieć, dlaczego. Bo Chiny generalnie są rynkiem. Myślę, że wszyscy sobie zdajemy sprawę, że Chiny bardzo mocno inwestują w technologie.
+ Chcąc, niechcąc, nieważne co możemy o tym kraju mówić, bardzo mocno inwestują w technologie. Głównie przez to, że są od wielu technologii odcięci, to mają swoje własne technologie.
+ I na przykład fakt, że AWS, GCEP, Azure musiały przez długi, długi czas budować tak, aby swoją osobną wersję chmury pod Chiny, bo cenzura i te sprawy, to w którymś momencie zrobili swoją własną chmurę. Alibabę.
+ Tak jest.
+ I jakby patrzeć na popularność, gdzie jest coś najczęściej hostowane, to będzie na Alibabie.
+ Teraz idąc dalej, mamy aspekty związane z frameworkami. I przez lata na front-endzie, to Chiny prawdopodobnie korzystały z czystego HTML, a może nawet coś tam z Reacta.
+ Ale odkąd wszedł Vue, który jest w dużej mierze dewelopowany przez osoby z tamtego regionu, to siedzą na Vue.
+ No właśnie. Nie na Reactie. Może to się da jakoś po chińsku łatwiej mówić. Nie wiem. Może im się łatwiej. Nie mam pojęcia. Jeżeli ktoś jest w stanie nam powiedzieć, jak się Vue wymawia po chińsku, to prosimy o nagranie na maila, bo to może być interesujące.
+ Natomiast dużo jest takich rzeczy, gdzie powiedziałbym czuć taki aspekt chińskości w technologii. Na przykład przez lata jednym z popularniejszych design systemów nie był wcale materiały UI, albo teraz, co tam teraz jest? Shadyn.
+ Tylko Ant Design. Dalej w swoją drogą jest popularny. Tak, który pochodzi właśnie z Chin. I też na nim dużo pracowaliśmy. Tak, tak. I to pokazuje, że bardzo mocno inwestowali w te obszary.
+ Teraz ostatni prawdziwy hit to aspekty AI-owe. Ich własny model Deep Seek, który można powiedzieć, że trochę tutaj zrobił bałaganu na rynku. Ale generalnie Chiny, powiedziałbym przez to, ze specyfika tego rynku jednak wymaga, że oni mogą być w chmurze, ale to musi być chmura u nich.
+ Mogą używać rzeczy z zewnątrz, ale mają bardzo dużo takich rzeczy, które są zbudowane pod nich. I to bym powiedział, że to jest właśnie ciekawa rzecz, że masz kulturowo przygotowane pewne rozwiązania, które są tylko i wyłącznie robione z myślą o twoim własnym kraju.
+ Bo grupom docelową, userzy, którzy będą w szczególności korzystać z tych rozwiązań, prawdopodobnie są już u ciebie w kraju. To jest tak jak, wrócę tu znowu do świata płatności, bo dla mnie to jest właśnie bardzo interesujące, jak to wygląda w różnych krajach.
+ W Polsce powiedziałem, że jeżeli nie ma blika albo nie ma jakiś tam instant payment payout, to jesteś skończony. W Chinach, jeżeli nie obsługujesz jednej z tych popularnych apek typu, że skanuje ci twarzy, płacisz twarzą albo QR kodem, to jesteś skończony.
+ Repay to się nazywa. W Korei Południowej, jeżeli nie obsługujesz jednej z popularnych aplikacji typu Naverpay, KakaoPay, które dosłownie pozwalają ci, nie wiem, mesenżerem zapłacić, takim odpowiednikiem naszego mesenżera, to jesteś skończony.
+ Chyba, że robisz to dla turystów, to wtedy wygrywasz życie, bo turyści nie mogą z tej aplikacji korzystać, więc jeżeli wspierasz na przykład, nie wiem, płatność zbliżeniową Apple Payem albo Google Pay, to wygrywasz życie, bo turyści będą cię kochać, bo to jest jedyne miejsce albo jedno z niewielu miejsc, gdzie możesz po prostu telefonem sobie zapłacić.
+ Dużo jest takich aspektów właśnie w Chinach, to widać jeszcze mocniej, bo cała Azja albo bardziej powiedziałbym cała ta daleka Azja, Azja Południowa, Azja Daleko Wschodnia itd., one mają bardzo charakterystyczną rzecz, jeżeli chodzi o pewne wykorzystanie aplikacji.
+ To jest rynek, podobnie jak Bliski Wschód, mocno komórkowy. Aplikacje mobilne to jest po prostu must have. Większość czasu, które, to co ja czytałem na swoim komputerze w przeglądarce na Chrome, to oni czytali po prostu w telefonie.
+ A czyli nie wydaje ci się, że my po prostu jesteśmy już starymi grzybami i u nas też tak trochę jest?
+ Ja tam mówię o osobach starszych ode mnie, które siedziały i to robiły tylko na telefonie, więc nie, sorry, ale to nie jest związane tylko i wyłącznie z nami.
+ Po prostu tam tak jest, że cały ten rynek bazuje na telefonach. I teraz przez to, że on bazuje na telefonach, to mają takie pojęcie jak super app. Generalnie właśnie super appy, super app tak zwane, to to jest nic innego jak specyfika, taka bardzo charakterystyczna specyfika właśnie rynku daleko wschodniego.
+ Nie znajdziesz tego praktycznie nigdzie indziej. W Europie wydaje mi się, że my raczej jesteśmy przyzwyczajeni do tego, żeby mieć pojedyncze aplikacje na konkretne zastosowania. W Stanach tym bardziej.
+ W Stanach tym bardziej. No tam każda firma jeżeli może zrobić aplikacje do czegoś, to po prostu ją zrobi, a jak się da zrobić dwie, to zrobi dwie, bo zmodycyzuje dwie.
+ W bliskim wschodzie widziałem kilka takich podejść do tego, ale dla odmiany im bardziej polecisz na wschód, tym większa szansa, że znajdziesz właśnie w tych krajach typu Korea, Chiny, Japonia, całe takie ekosystemy.
+ Wydaje mi się, że tutaj też mogą potem wejść takie rzeczy jak te wszystkie ustawy antymonopolowe itd., których podejrzewam, że w Azji jest trochę mniej niż w takich Stanach, bo teraz wyobraź sobie jakby był ktoś, kto rządzi
+ całymi Stanami, bo ma jedną apkę, w której ma twitera, płatności, zamawianie żarcia itd. No teraz tak jak tak na to patrzę, to zaraz bych dojechali. No prawdopodobnie tak jest, bo teraz jak tak przypominam sobie po prostu jak jest zorganizowany biznes generalnie w na przykład w Korei Południowej, to to nabiera sens, że nie ma po prostu takich regulacji antymonopolowych. Masz jedną firmę, która rządzi nimi wszystkimi i koniec.
+ Dosłownie. Nie bez powodu. Nie bez powodu korea zwana Republiką Samsunga. True story. Polecam zgłębić kiedyś. No natomiast wiesz, to co dla mnie jest najbardziej istotne, to wiesz, że pomimo, że przeszliśmy tutaj przez cztery takie główne regiony,
+ no to te różnice są. I jeżeli naprawdę ktoś z nas chciałby się bardzo specjalizować w tym konkretnym rynku, to nie tylko jest konieczność znajomości pewnych zachowań, ale też naprawdę zaznajomienia się z technologicznym rynkiem, co tak naprawdę ostatecznie będzie istotne.
+ Jeżeli będziecie próbować kiedykolwiek przenieść pewne technologiczne podejścia europejskie na te inne ręki, to okaże się, że możecie się bardzo szybko odbić. Odbić od tego, że my tego to po prostu nie robimy, albo jesteśmy parę kroków do przodu.
+ Tak, dokładnie. Trochę inaczej, mamy pewne inne podejścia. To też się odbija, właśnie nie wiem, ten prosty przykład full stackowości w Stanach kontra wchodzenie tego w Europie, kontra jak to wygląda właśnie im bardziej na wschód.
+ Tam jest totalny jeszcze podział cały czas. Jesteśmy dalej na tym bardzo mocnym podziale i to strasznie widać na razie.
+ Tak, tak. No i to można by tak właśnie podzielić, że te Stany, Europa i ten bliski wschód. Ja nie mówię, że ktoś jest z tyłu czy coś, tylko ten rozwój technologiczny może iść w zupełnie innym kierunku.
+ I z tym się trzeba liczyć, dlatego mówię, jak ktoś jest osobą, która uwielbia nowe technologie, lubi sobie poszaleć i tak dalej i nie przyjmuje się tym, że musi pracować w nocy, to zapraszamy do pracy w Stanach.
+ Stany, startupy, tam na pewno odnajdziecie swoją niszę. Europa na pewno jest o wiele bardziej ustabilizowana. To ma swoje zalety, ma swoje wady.
+ Nie wiem, jak tutaj właśnie sklasyfikować trochę ten bliski wschód. Nie chciałbym ich nazywać konserwatywnym podejściem, ale jest to taka, nie jest to na pewno miks Europy i Stanów.
+ To bardziej Europa jest miksem bliskiego wschodu i Stanów. My jesteśmy totalnie po środku.
+ Tak, gdybym miał przedstawiać to na jakiejś osi, to my na pewno nie jesteśmy skrajni. Powiedziałbym, że jesteśmy bliżej środka.
+ Aczkolwiek powiedziałbym, że jednocześnie jesteśmy trochę też bardziej w kierunku tego wschodu, bo nie jesteśmy aż tak bardzo liberalni, jeżeli chodzi o wykorzystanie technologii.
+ Nasze startupy oczywiście są, ale ilość startupów europejskich jest mimo wszystko mniejsza niż się wydaje. I to też powoduje, gdzie tak naprawdę ten ciężar ostatecznie jest położony.
+ Natomiast co by nie mówić, myślę, że takim głównym wnioskiem z tego odcinka, który puszczamy dalej, to jest jednak pamiętajcie, żeby zainteresować się tym, jaka technologia jest wykorzystywana w danym regionie.
+ Posłuchajcie poprzednich odcinków z Pauliną, gdzie właśnie poruszyliśmy te aspekty kulturowe i dokładnie tak samo się to przekłada później na tą technologię i warto o tym pamiętać, pracując z firmami z różnych części świata.
+ Dokładnie, dokładnie. Myślę, że na tym co możemy zakończyć dzisiejszy odcinek, dlatego jeszcze raz dzięki wielkie i do usłyszenia.
+ Cześć.

@@ -1,0 +1,418 @@
+ Witam Cię w podcaście "Tabby vs. Spacie",
+ miejscu, gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać, co Ci się podobało.
+ Dzięki!
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef dział frontend w The Software House.
+ Andrzej, jest taki jeden temat, o którym w ogóle jeszcze nie gadaliśmy.
+ Tak, telefony komórkowe.
+ Dokładnie. Dzisiaj porozmawiamy o tym, czy nowy iPhone i czy Pixel 7 mają sens.
+ Świetny temat. Myślę, że potrzebujemy do tego kogoś, kto nam to wyjaśni.
+ A tak naprawdę, myślę, że co, w końcu musimy pogadać o dewolopmencie mobilnym,
+ o tym, co tak naprawdę się tam wydarzyło, jak uległ zmianie cały ten ekosystem
+ od czasów, kiedy pamiętamy my, czyli czasów nieśmiertelnej, Nokii 3030,
+ do czasów, które jednak już pamiętają o wiele młodsze osoby,
+ czyli pojawienia się w sumie czego? iPhone'a, Android'a właśnie.
+ Dokładnie. Czyli iOS, Android i jak naprawdę powstają te aplikacje na te nowe telefony.
+ Dokładnie. Natomiast ani ty, ani ja kompletnie nie mamy doświadczenia.
+ Dlatego z okazji nadchodzących albo już będących świąt zaprosiliśmy świetnego
+ naszego eksperta w tej dziedzinie.
+ I nie jest to święty Mikołaj.
+ Nie jest to święty Mikołaj, a jest to Olek Paczek, który jest tutaj razem z nami.
+ Cześć wszystkim.
+ Olek, jakie prezenty masz dla nas?
+ Nie wiem, co ja mam w worku nowego iPhone'a i PWA, które działa na safari.
+ Co? Masz PWA, które działa na safari?
+ W końcu działa?
+ Wszyscy byśmy tego chcieli, prawda?
+ Ja już kilka razy słyszałem właśnie od klientów, że no, chcielibyśmy PWA,
+ ale głównie na rynek amerykański, czyli iOSy i te sprawy i tak patrzeć.
+ Wiecie co? Chyba będzie trudno.
+ Zaczyna się zawsze prosto, a potem jest takie, no bo w sumie tutaj byśmy chcieli
+ uwierzytelnianie, face ID i kolejne rzeczy, kolejne rzeczy.
+ I potem tak patrzysz na tą listę i tak, no w sumie na Chrome to spiera, ale safari tak.
+ Ale ja wiem, co można wtedy zrobić.
+ Wtedy trzeba się cofnąć do samego początku mobile i przypomnieć sobie, od czego to wszystko wyszło.
+ Zaczynaliśmy od bardzo prostych aplikacji, te telefony jak słyniecie Nokia 310.
+ Tam chyba jeszcze te aplikacje to były jawowe, te wszystkie gabelki jawowe.
+ I można było wgrywać dzwonki midi po kablu.
+ Te magazyny, w których były całe dwie strony ostatnie z tymi numerami do pobrania gier i dzwonków.
+ Bardzo mi się podoba to, jak powiedziałaś, że można po kablu wgrywać, bo internet był drogi.
+ Czekajcie, iOS usunie te porty, to też już będzie historią wgrywanie czegokolwiek po kablu.
+ A w sumie tak szczerze, ja zastanawiam się, kiedy ostatni raz podpinałem telefon kablem, pomijając ładowanie oczywiście.
+ Bo ładowanie też da się zrobić inaczej.
+ Tak, bezprzewodowo, ale...
+ Widać, że nie robisz mobile, bo łatwiej jest Xcode, a jednak do iOSa podpiąć kablem, żeby wgrać w mobilkę.
+ No ale właśnie, to są jeszcze nowoczesne czasy.
+ Dalej wróćmy do czasów, tak jak powiedzieliśmy w początku.
+ Co? Ja pamiętam, że jasne, pierw była Java, ale potem zaczęliśmy w końcu wchodzić w takie realne systemy operacyjne.
+ Tak, Nokia wprowadziła Symbiana.
+ Tak, Nokia wprowadziła Symbiana, pamiętam, że to była ogromna zmiana.
+ Pamiętam też popularność, jaką, tak naprawdę można powiedzieć, że siła Nokii w którymś momencie była zbudowana na tym, że mają Symbiana i go rozwijają, nie?
+ No ale powiem sobie szczerze, na tamte czasy to było wow, po prostu rozwiązaniem, nie?
+ Było wow.
+ Z tego co pamiętam Symbian, jak najbardziej dalej się dało kodzić aplikacje w Java, Java w sumie chyba była wtedy głównym językiem programowania pod aplikacją.
+ Pamiętam, że kilka razy miałem podejście do tego. Chyba nawet jedną aplikację jakąś tam na mojego starego Sony Ericsona napisałem i udało mi się wgrać po kablu.
+ O, bardzo dobrze.
+ Po kablu.
+ No dobra, ale w tamtym czasie jeszcze mieliśmy coś takiego, co się też nagle pojawiło.
+ Czyli wszyscy korzystaliśmy z komputerów z Windowsem i pojawił się Windows Phone.
+ Tak, tu zapal świeczkę, tak?
+ Tak. Całe 10 lat, Windows Phone chyba 10, 20.
+ Windows Phone miał jedną fajną rzecz. Dla mnie to był system, który, ja zawsze patrzyłem na niego z dużym respektem, przez to, że to był ten system, który wiązał się z takim, nie wiem, światem biznesowym.
+ Wszystkie te telefony z ekranem dotykowym, zazwyczaj, te takie bardziej biznesowe, co miały jakieś, wiecie, fancy planery i tak dalej, to prawie zawsze był Windows Phone w którymś momencie.
+ I no to było fajne, to budowało taki pewien respekt. Natomiast oczywiście wymagało to tego topornego rysika za każdym razem, konkretnego rysika, bo palcem to się nie dało tego obsługiwać.
+ No okej, dobra, ale to jest taka historia i tak naprawdę największe zmiany to co? iOS i Android.
+ Tak, to jest największa zmiana, która nastąpiła, nie?
+ Tak, wielka prezentacja Jobsa z pierwszym iPhone'em i prezentacja tak naprawdę nowego systemu iOS, gdzie jakby odwracamy możliwości mobilki i mówimy, że aplikacje będą sterowały wszystkimi urządzeniami i to one będą kreowały, jakby użytkownik będzie korzystał z tych urządzeń.
+ Natomiast tam to też była jeszcze inna wielka zmiana. Nagle taki, co? Zmiana mindsetu wytwarzania oprogramowania, nie? Przynajmniej dla mnie dopiero iOS i Android, ich popularność tak naprawdę, spowodowały, że firmy w ogóle zaczęły rozważyć coś takiego, że po co nam aplikacja webowa? Możemy mieć wszystko na aplikacji mobilnej.
+ Tak, ale to też bym to połączył z rozwojem, tak naprawdę, wiesz, dostępności internetu i tak dalej w koniec. Nie, no bo to o to się też rozchodziło, nie?
+ No ale wiesz, no dalej, dużo firm w ogóle nie ma aplikacji mobilnej, nie? Natomiast powstały biznesy, które tak naprawdę żyją z tego, że ta aplikacja mobilna jest, że wiesz.
+ Prawda jest taka, że dużo z tych aplikacji do sprzedaży, biletów przez telefon, nie? Wiecie, jakiś Skycash, nie? Szczerze, gdyby ta aplikacja była tylko webową, to używalibyście jej?
+ Nie.
+ No bo właśnie, bo po co? Przecież ja nie mam przy sobie komputera cały czas, żeby kupić.
+ No ale wiesz, może być też RWD i tak dalej, coś tam by można było ogarnąć, ale nie byłoby to tak wygodne, nie?
+ To jednak nie jest to samo. Nawet ja, jak szukam jakiegoś nowego narzędzia czy coś, no to pierwsza rzecz, taka sprawa, to to czy ma wersję mobilną, która jest faktycznie fajna w użytkowaniu?
+ Tak. Ale są też inne przykłady, na przykład mamy Zalando, który ma normalny sklep internetowy online, ma też swoją apkę, ale jest jeszcze to Zalando Launch, tam są te jakieś wyprzedażowe rzeczy i tak dalej, i Zalando Launch nie ma w ogóle wersji online takiej webowej, nie? Oni mają tylko i wyłącznie apkę.
+ No ale widzisz, to jest właśnie taki kierunek, który jest dość interesujący. I teraz wiesz, problemem, który dla mnie się pojawił w którymś momencie, to jest fakt, że iOS w tamtych czasach to był Objective C, co nie? Teraz obecnie Swift, obecnie Swift, ale w tamtych czasach to był Objective C, Android w tamtych czasach to była Java, obecnie jest to Kotlin, co nie?
+ Tak. I mamy dwa środowiska, które ideowo mniej więcej działają tak samo, jest sklep, jest weryfikacja i tak dalej i tak dalej, trzeba tam publikować wersje, ale totalnie różne technologie, totalne różne języki, inne podejścia do developmentu i teraz, żeby obsługiwać rynek taki typowo rynek polski, gdzie nie wiem ile procent to jest iPhone, natomiast podejrzewam, że koło 15-20 pewnie jest, nie?
+ I też biorąc pod uwagę wszystkie te standardowe metryki mobilne, które mówią, że użytkownicy iOSa są bardziej chętni do wydawania pieniążków niż…
+ My jesteśmy do tego przyzwyczajeni po prostu, bo za wszystko trzeba płacić w App Store.
+ Tak, dokładnie, wy zawsze, dokładnie, wy musicie za wszystko płacić, nie? Tutaj, wiesz, opcja wyłączenia czegoś, okej, płat na płace, tego Androidowcy nie mają, ale mimo wszystko to pokazuje, nie, że mamy dwa różne światy, które nagle trzeba obsłużyć i jeden i drugi w pewnym stopniu może być istotny dla naszej, dla naszego ekosystemu, nie? I to jest koszt.
+ I to bardzo często wysoki, bo to nawet nie da się porównać, że to są na przykład dwa różne framework jak w przypadku front-endu, nie wiem, View i React.
+ No nie, to tutaj bardziej to można było pewnie porównać front-end, back-end, nie wiem, back-end typowo taki w Go, pod zastosowania cloudowe, czy tam devopsowe, a zwykły back-end, na przykład właśnie node'owy, tutaj mamy zupełnie różne…
+ Czyli właśnie widzę, że specjalnie, specjalnie odseparowałeś technologie, żeby były różne, bo przez chwilę jak zrozumiałem, jak powiedziałaś front-end, back-end, to mówię, no akurat to, to wiesz, to tak może być ciekawe, bo JS jest wszędzie, w lodówce też.
+ Ja to bardziej właśnie Go albo Python i Node, nie?
+ Tak, tak, tak, to moim zdaniem to jest dobre porównanie, że ideowo niby to samo, ale językowo kompletnie coś innego, nie?
+ Językowo, platformowo, sposób w jaki działa ten język, tak? No to mamy bardzo duże różnice i się ciężko przestawić.
+ No w sumie, w sumie nie znam dewelopera iOS, który jest jednocześnie deweloperem, nie znam takiego, takiej osoby, żeby miała takie stanowisko jakby to nazwać…
+ Full stack mobile developer.
+ No po prostu, o, mobile developer nawet, nie? Bo mobile engineer, nie? Nie spotkałem się z takim, z takim określeniem, raczej wszędzie było iOS developer, Android developer, nie?
+ Także to widać, że jest odseparowane, nie? Bardzo mocno.
+ Tak.
+ No dobra, ale Olek, bo ty też nie jesteś takim iOS, ani Android deweloperem.
+ Ani trochę.
+ No właśnie, ty jesteś front-end deweloperem.
+ No tak, jakby przez 90% czasu to zdecydowanie front-end developer.
+ Ok, no i gdzie, gdzie w tym wszystkim ten iOS i Android?
+ No pojawiła się, kiedyś w projekcie potrzeba aplikacji mobilnej, no i mieliśmy wtedy do wyboru, tak naprawdę albo, no oczywiście, wiedzieliśmy, że nie mamy zasobów na to, żeby uczyć się iOSa, Androida i robić natywnie.
+ Zespół był relatywnie mały jak na takie przedsięwzięcie, natomiast mieliśmy do wyboru opcje pośrednie hybrydowe, czyli np. Ionic cordowa, no lub React Native.
+ Na szczęście dla nas wtedy podjęliśmy dobrą decyzję i poszliśmy...
+ Ionic'a.
+ Tak myślałem, tak myślałem, że dokładnie, że poszliście w Ionic'a, a tutaj teraz mnie mówisz, że jednak podjęliście tą złą decyzję.
+ Dla nas to wtedy była na pewno dobra decyzja, że nie chcieliśmy Ionic'a, bo jakby stara aplikacja była napisana w Ionic'u i mieliśmy z nią tyle problemów, że po prostu nie chcieliśmy tego robić.
+ No a po drugie React Native był taki fajny, świeży to.
+ No właśnie, ale czy ten Ionic, czy tam Fonga jeszcze, co tam jeszcze było?
+ Cordowa, właściwie to są te trzy główne, nie?
+ No to był chyba taki pierwszy krok, nie?
+ Tak, wydaje mi się, że to był pierwszy.
+ Tęknięcie co, to była normalna aplikacja webowa wtedy, nie?
+ Tak odpalana jako WebView bodajże w większości przypadków.
+ Tak, aplikacja mobilna, na całym ekranie był ten WebView i odpowiednik tam, Android Fire, bo oni oczywiście to nazywają.
+ Natomiast pamiętam, że to miało ogromne ograniczenia.
+ I w sumie, żeby nie było, to dalej można używać, to dalej jest wykonalne.
+ Natomiast pamiętam, że było szereg kontrowersji z tym, po pierwsze ograniczenia możliwości używania niektórych rzeczy.
+ Często to wymagało obudowania, tak naprawdę pisania natywnego kodu w danej platformie po to, żeby dodać sobie pewien poziom integracji, żeby na przykład móc chyba...
+ Bo ja pamiętam, żeby robić zdjęcia telefonem albo móc coś tam przetwarzać, to trzeba było mieć odpowiednie zgody i trzeba było mieć odpowiedni kod, który to pozwalał, odpowiedni plugin natywny, nie, że coś w tym stylu było.
+ No ale też były inne kontrowersje, w szczególności związane z iOSem.
+ Nie wiem jaki jest obecny status, czy iOS dalej wpuszcza aplikacje właśnie w Cordowie, w PhoneGapie, w Ioniku do swojego sklepu.
+ Był taki moment, kiedy było wręcz mówione, że nie będzie można wrzucić aplikacji hybrydowych, w rozumieniu właśnie ich, to był ten WebView.
+ Ten WebView, tak.
+ Tu mnie zupełnie to nie dziwi, bo jakby iOS bardzo pilnuje swojego sklepu, Apple, więc nie dziwi mnie to.
+ Nie wiem dokładnie jaki jest status, natomiast już coraz mniej widzę takiej aktywności typowo pod kątem Ionika, Cordowy i tak dalej.
+ Już wszystkie grupki nawet na Facebooku po prostu one wymierają, tam już nie ma ruchu.
+ Czyli potencjalnie właśnie mówisz, że to jest to miejsce, gdzie jeżeli chciałbym zarabiać niezłą kasę w tym momencie, to powinienem powiedzieć, że potrafię Cordowej i Ionika, bo mało takich ludzi jest.
+ Tak, albo potrafisz przepisać to na albo Reacta Native, albo na PWA, bo pytanie, czy w ogóle w czasach, kiedy mamy już PWA, potrzebujemy Cordowe i Ionika?
+ To jest dobre pytanie właśnie, bo tak ideowo, jak na to spojrzymy, to tak naprawdę PWA to jest Cordowa, Ionika, PhoneGap, ale bez tej otoczki WebView, która tam jest dodatkowo potrzebna.
+ Powiedzmy prawie natywnie wspierane.
+ Tak jakby to system właśnie robi, tylko właśnie tak mówisz prawie natywne i wiem, że na pewno są, wiem, że są różnice pomiędzy tym, jaki poziom tak naprawdę wsparcia oferuje Android dla PWA, a jaki poziom wsparcia oferuje iOS.
+ I to na przykład widać, wiecie, Android prócz PWA ma też to całe Trusted Web Activity chyba tak to się nazywa, co jest jeszcze wyższym poziomem, bo to już wymaga w ogóle odpowiednich poziomów wydajności i tak dalej i tak dalej, nie?
+ No i łączy z tym, że te aplikacje można normalnie w sklepie Google Play pobierać.
+ Dokładnie, dokładnie, więc oni są, znowu dają się trochę o krok dalej, gdzie z iOSem przez długi czas, pamiętam, były problemy właśnie z jakimiś powiadomieniami, tak, nie wiem na jakim etapie to stoi, czy w tym momencie to jest możliwe już do robienia?
+ Oni coś tam rozwijają, ale chyba powiadomienia dalej na moment, kiedy rozmawiamy chyba dalej są albo niemożliwe, albo bardzo utrudnione.
+ Tutaj, no, ewidentnie widać, że Apple robi pod górkę wszystkim deweloperom i to nawet nie jest kwestia samej przeglądarki, tylko to jest kwestia już platformy, bo to nawet Chrome pod spodem korzysta na urządzeniach iOS, Chrome to tak naprawdę jest nakładka troszeczkę na Safari, bo tam dalej silnik jest używany ten sam.
+ No w sumie, to jest akurat ciekawe, o tym nie wiedziałem, o tym nie miałem pojęcia, że tak to działa pod spodem.
+ Apple, z tego co wiem, to aktualnie się toczą jakieś batalje w Ameryce właśnie o to, żeby zmusić Apple do tego, aby dopuścił innych twórców tych silników JSowych na swoją platformę, bo na razie oni wszyscy muszą korzystać z tego silnika typowo od Safari.
+ A jak się w Ameryce nie uda, to poczekaj na Unię Europejską, oni zaraz do tego zmuszą.
+ No ale dobra, to wychodzimy z Ionika, wychodzimy z Fundgapa, przeszliśmy przez PWA i dochodzimy do tego momentu, w którym...
+ Do jednego słusznego wyboru na dzień dzisiejszy.
+ Dochodzimy do the final form of hybrid mobile development, czyli tak naprawdę rozwiązań typu, no może nie final form, bo jest jeszcze jeden poziom, tak teraz sobie przypomniałem, dochodzimy do etapu React Native i Native Script.
+ I ja też pamiętam, że z React Native wcale nie było tak kolorowo na samym początku.
+ Jak z każdą biblioteką.
+ Bo do teraz pamiętam, że pierwszy problem z narzędziami, ze środowiskiem, jak to tak naprawdę budować, jak ich narzędzie wykorzystywać, ale też wsparcie chociażby tych natywnych rzeczy.
+ Do teraz pamiętam, że chyba był problem albo z mapami, albo z czymś takim podstawowym, co jest niezbędne, natomiast to rozwiązało pewien problem.
+ Rozwiązało problem tego, że klient potrzebuje szybko zrumienić aplikację mobilną, która w większości wypadków jest prawie 1 do 1 aplikacją webową, tylko dostosowanym widokiem i nie ma funduszy na osobne iOSa i Androida.
+ A co tracimy tak realnie, nie? Czy w ogóle coś tracimy wybierając właśnie taki development hybrydowy, czy to Native Script, czy właśnie React Native?
+ Na pewno tracimy troszeczkę wydajności, ponieważ tu już jest lepiej niż Ionic, ponieważ komponenty są natywne, natomiast cała logika siedzi sobie w osobnym wątku JavaScriptowym.
+ No i komunikacja jest pomiędzy tym natywnym widokiem, a tym silnikiem JS-a, więc w przypadku bardzo takich multimedialnych aplikacji, rzeczy, które potrzebują bardzo wysokiej wydajności, jakieś nie wiem, bardzo zaawansowane animacje i tak dalej, tutaj możemy mieć jakieś problemy.
+ Może nie mam zaawansowanych animacji w głowie, ale pamiętam, że przykładowo tworząc gry na iOS-a, to w ogóle bardzo często trzeba było zejść nawet jeszcze poziom niżej i kodzić po prostu w jakichś framework'ach stworzonych w C+ czy coś w tym stylu, właśnie po to, żeby tę wydajność mieć tak naprawdę, naprawdę na najwyższym poziomie.
+ I zastanawiam się, czy są jakieś gry tworzone w React Native, ale mam na myśli takie gry, wiecie, bardziej nie match-free, że te trzy bloczki się ze sobą łączy czy coś, tylko takie prawdziwe gry.
+ Chyba nie, przynajmniej ja bym się nie odważył pisać takich gry w React Native, bo ilość problemów, żeby np. dopasować do obu platform, mogłaby być dużo wyższa niż zrobienie tego natywnie w narzędziach, które są do tego stworzone.
+ Nie wiem, czy tu już bym szybciej nie poszedł do strony np. jakiegoś Unreal'a czy Unity, który potem by mógł faktycznie wewnętrznie to skompilować do… Myślę, że spokojnie poszedłbym w Unity, to wiem, że wielu twórców przetestowało w którymś momencie.
+ W Unity ewentualnie właśnie jest taki framework, tylko on jest pisany w C+ bodajże. Nie wiem, czy jeszcze jest, jak za moich czasów pamiętam Marmalade i to był framework, w którym była pisana taka gierka Jetpack Joyride. I ona właśnie była w Marmalade.
+ No to fajna rekomendacja.
+ Dobra, mamy to.
+ Więc jeżeli ktoś chce budować tego typu gry, to proszę sprawdzić, czy ten framework dalej istnieje, jeżeli istnieje, to polecam.
+ No dobra, ale Olek, czyli w takim razie tak, do jakichś biznesowych aplikacji, typu mamy app'kę na webie, która nie jest aplikacją multimedialną, to jak najbardziej ten React Native z tego wychodzi, że jest spoko opcją?
+ Jak najbardziej, no bo umówmy się, 90% takich aplikacji biznesowych, przynajmniej na froncie, no to jest jakaś lista, szczegóły listy, edycja, usuń, dodaj nowy. Jakby szczegóły są najczęściej albo warstwy widoku, jakieś tam kroki w jakie trzeba zrobić, żeby formularz dodać, natomiast no tam nie ma nic więcej, jeżeli popatrzycie na większość aplikacji, no to się sprowadza do jakiegoś dziesiętania listów.
+ Dokładnie, czyli wchodzimy na mój ulubiony temat tego, czym tak naprawdę zajmuje się frontend.
+ Ja wiedziałem, po prostu ja widziałem jak Adam się śmieje i jak ty to mówisz, nie?
+ Tak, to też zapamiętam ten odcinek, zapiszę sobie do mojej ulubionej listy.
+ Już kolejny.
+ Natomiast mnie coś innego ciekawi, bo właśnie powiedziałaś, że to są dalej wyświetlania jakichś list i tak dalej, nie? To jak wygląda sprawa shareowania kodu, bo ja pamiętam, że jak wchodził React Native, to wszyscy mówili, no, że teraz devolupujemy to raz i będzie dostępne wszędzie, nie?
+ Nie, nie, nie ma opcji, już mieliśmy chyba kilka podejść do tego i tak jak logika jak najbardziej, to się wszystko fajnie da shareować, jeżeli ma się czyste pliki javascript, czyli tam typescript,
+ natomiast typowo komponenty widokowe, no nie, to po prostu jest prościej tworzyć osobno, mimo że mamy takie rozwiązania jak React Native for web, czy to co się ostatnio pojawiło jako alternatywa dla elektrona, React Native for desktop.
+ A jak to w ogóle się ma, bo właśnie mówisz biblioteki, bo ja pamiętam, że jednym z głównych problemów dla właśnie dla React Native i dla Reacta było to, że w React Native trzeba wykorzystywać pewne komponenty stricte dla React Native, nie?
+ Że to na przykład jakiś tekst, który służy do wyświetlania tam labelek, czy coś w tym stylu, ale kojarzę, że były takie biblioteki, chyba nawet od Microsoftu, była biblioteka interfejsowa, taka UI-owa, coś jakby material, chyba React XD, albo coś w tym stylu, co ideowo miało być coś takiego, że używasz dokładnie tych samych komponentów na froncie i na back-endzie do budowania widoków.
+ I że właśnie to powinno w jakimś cudem pozwolić połączyć te dwa światy, żeby budować raz taki trochę właśnie React Native for web.
+ No właśnie to pierwsze słowo, które tam powiedziałeś, że Microsoft, nie?
+ Wiecie, ja nie wiem, teraz wiecie, Microsoft jest dość istotny w świecie dewelopmentu, wiecie, GitHub, chyba MPM też jest teraz Microsoftowy, więc dla mnie teraz Microsoft to jest synonim tego, że dewelopment.
+ Z tymi wszystkimi rozwiązaniami jest fajnie, bo one działają ładnie w demo, działają w polskich aplikacjach, w prawdziwych projektach po dwóch tygodniach przychodzi klient i wymyśla taki case, że i tak się tego nie da zrobić przy pomocy jednej biblioteki, żeby wszędzie wyglądało tak samo.
+ OK, ale to kiedy tak naprawdę byś na przykład polecał wykorzystanie tego React Native for web?
+ Kiedy aplikacja web, kiedy aplikacja mobilna jest tym głównym targetem, zależy nam bardzo na tym, żeby mieć aplikację mobilną, natomiast nie zależy nam tak bardzo na webie, może to być jakiś fajny nice to have, ale nie jest takie biznesowo ważne.
+ Takim przykładem mógłby być Instagram, gdzie Instagram jest typowo aplikacją mobilną i przez wiele, wiele lat webówka była naprawdę uboższą wersją Instagrama i tu bardzo ubogą.
+ Wiecie kto używa React Native for web? Twitter.
+ O, Twitter to jeszcze działa? Czekaj, bo zaraz nie wiemy, że to jeszcze działa.
+ I nie wiadomo czy tam jest jeszcze React Native for web.
+ No to jest dobre pytanie, ale generalnie jak patrzyłem to właśnie React Native for web był robiony pod Twittera, właśnie po to, żeby chyba zwiększyć wydajność dewelopmentu pewnych widoków, tam któryś widok w ogóle był przeorany właśnie, że został wzięty z mobilki, z tej mobilki, która na Androidzie ponoć wolno działa.
+ Nie wiem, ja w ogóle Twitter w ogóle miał aplikację PWA jako jestem. Na Androidzie dało się z tego korzystać jako PWA.
+ To może mają kilka. Natomiast właśnie React Native for web jest bardzo często reklamowane jako rozwiązanie wywodzące się od Twittera.
+ A jak jesteśmy przy reklamowaniu React Native to co z KSM Airbnb?
+ I właśnie to jest drugi taki ciekawy przypadek, bo Airbnb to jest świetna firma, która zaczęła od dewelopmentu iOS i Android osobno i w którymś momencie powiedziała, że kończymy z tym, że to jest nieopłacalne, że przechodzimy na React Native.
+ Tak, zajęło im to całe cztery lata i w momencie, kiedy musieli wprowadzić nową funkcjonalność i nie mieli ludzi, żeby zrobić to jednocześnie na webie i na obu platformach, powiedzieli a może byśmy to przynajmniej z mobilki zrobili jedną aplikację i wszędzie będzie wyświetlane.
+ No i super się zaczęło. Natomiast po paru latach okazało się, że jednak ta zmiana jest anulowana i wracamy z problemem do stanu obecnego.
+ I to nawet nie tak długo, bo w 2.16 się przerzucili na React Native, a w 2.18 ogłosili, że już się z tego wycofują.
+ Może po prostu nie umieli.
+ Tak mówiliśmy klientom Andrzej, tak mówiliśmy klientom.
+ Coś musiało być na rzeczy.
+ No właśnie, kojarzycie co było?
+ Problemem była wydajność, tam chyba nawet ten case, o którym wspominałeś, czyli z mapami, oni chcieli mieć, wiadomo do czego ta aplikacja służy, więc oni musieli mieć super dokładne lokalizacje i pokazywanie gdzie użytkownik się znajduje, gdzie znajduje się jego pokój.
+ I to, że i tak musieli pisać bardzo dużo tego kodu natywnego, te pluginy własne, oni mieli bardzo dużo własnego kodu pluginów, tak naprawdę trzeba się zastanowić czy to faktycznie był React Native, czy zupełnie platforma, którą oni sobie stworzyli od zera, bo tam pewnie tego kodu React Native było stosunkowo mało w porównaniu z tymi natywnymi komponentami.
+ To jest właśnie to co, to wydaje mi się to co teraz powiedziałaś, to się wiąże z tym, że React Native to nie jest tak, że musisz kodzić tylko w JS, w TS, możesz też tak naprawdę pewne rzeczy robić natywnie, nie, integrować, i teraz przez to, że jeżeli chcesz naprawdę dużą wydajność, to przykładowo gdybyśmy mieli kodzić grę w React Native, to i tak byśmy większość kodzili w natywnym i gdzieś tam, czyli technicznie mogłoby skończyć się na tym, że mamy komponent, który nazywa się tam nie wiem, engine i ma run.
+ - Cały run jest zakłócony w Swiftie, nie? - Właśnie o to chodzi, że nie w Swiftie, Objective-C.
+ - O, sorry, dobra, czyli ok, jeszcze gorzej, w Objective-C i w Java w tym momencie, tak, więc no jak najbardziej, i dokładnie to chyba robiło Airbnb prawdopodobnie i ich to bolało.
+ - Bardzo, bo tak naprawdę niby mieli jedną platformę na iOS, Android, ale jak się popatrzyło na to głębiej, to potrzebowali nie dość, że developerów, którzy rozumieją React Native, potrafią je pisać, ale również natywne osoby do pisania tych wszystkich komponentów.
+ - Lub potrzebują, co gorsza, osoby, które potrzebują umieć wszystkie trzy rzeczy na raz, co jest prawie niewykonalne prawdopodobnie.
+ - Nie, Olek, a czy jest potrzebna wiedza z tych natywnych technologii, żeby dobrze pisać w React Native?
+ - Na początek nie, natomiast przydają się umiejętności i znajomość tych dwóch platform, ponieważ bardzo często błędy, jakie się pojawiają, wymagają przynajmniej minimalnej wiedzy, czy to z jakiegoś debagowania z poziomu Android Studio, czy wydawania aplikacji iOS-owych.
+ Tutaj nie uciekniemy od tego, musimy wiedzieć, jak działają obie platformy, już choćby samo wysłanie aplikacji do sklepu, to są zupełnie dwa różne procesy, różny stopień trudności, z Androidem nie ma żadnego problemu, bo to równie dobrze pliki można wysłać sobie mailem i wgrać, natomiast na iOS-ie trzeba i tak przejść całą ścieżkę certyfikacji u Apple'a.
+ - Androida w ogóle to chyba może nawet wrzucić przez webówkę, a z tego co pamiętam, to w Apple'u można tylko i wyłącznie przez Xcode'a, dobrze pamiętam?
+ - Tak, bo przez Xcode'a trzeba wysłać do Apple Center, to tak chyba się nazywało, to środowisko do weryfikacji i potem, żeby wysłać do testerów, trzeba skorzystać z ich rozwiązania, tam test flight, nie da się tego obejść na około, więc...
+ - Pamiętam po prostu, że właśnie jak robiłem appki pod Androida, no to wchodziłem sobie w ogóle w swój profil dewelopera na webie, przenosiłem swój plik, pek, wrzuć, działa, nie?
+ - Tak, innym problemem jest, że React Native, mimo że jest tworzona na obie platformy, się inaczej zachowuje na iOS-ie i na Androidzie, mamy komponenty, natomiast niektóre propsy w komponentach są jawnie określone, że są tylko dla iOS-a, niektóre są tylko dla Android-a,
+ niektóre funkcje działają, jeżeli zostawimy domyślne ustawienia, inaczej na iOS-ie, inaczej na Androidzie i dochodzi tutaj duży problem, że trzeba robić podwójną pracę przy testowaniu, bo musisz zarówno przetestować iOS-a, jak i Android-a, bo to, że działa na jednym, niekoniecznie o zawsze, że będzie działało na drugim.
+ - No dobra, ale czy to nie wynika właśnie z różnic platform? - Bardzo często tak, wynika z różnic platform, ale w przypadku Android-a wynika z mnogości wersji jeszcze, więc tutaj, mimo wszystko te debugowanie i tak dalej, to jest troszeczkę utrudnione.
+ - Ej, ej, ej, sorry, ale ostatnio to iOS robi zmiany pomiędzy wersjami, że się nagle zmieniają w wielkości dostępnych rozdziałek, ekraników i tak dalej.
+ - Ale przynajmniej na iOS-ie mamy tylko dwie wersje do supportowania, a nie piętnaście. - Tak, dalej dwie? - Tak.
+ - No, zazwyczaj wspierasz aktualną i jedną wcześniej. - A, to spoko to. - A, na Androidzie no to...
+ - Ale co, na Androidzie się te wielkość ekranów nie zmieniła od dawien dawna już. Zawsze jest to samo teraz.
+ - Teraz, powiedziałaś jedną rzecz, która mnie zaciekawiła, nie, właśnie, że na początku to nie jest potrzebne, z czasem tak naprawdę okazuje się, że jednak się ta wiedza przydaje, nie, czyli tak naprawdę, jak to się ma do tego, takiego słynnego podejścia, że front-end może robić React Native?
+ - Bo może, jakby, jeżeli zna Reacta, to nie ma żadnych przeciwwskazań, natomiast problemy się pojawiają czysto czasami takie, właśnie przy wydawaniu aplikacji, jeżeli faktycznie chcemy iOS-a, no i problem antyczny jest czasami ten setup, konfiguracja tutaj tych rzeczy.
+ Natomiast samo pisanie aplikacji, no to jest tak naprawdę czysty ryjak, to jest skorzystanie z gotowych komponentów, więc tutaj to nie jest problemem, problem jest jakby otoczka troszeczkę ekosystem.
+ - A, myślisz, że, bo ja też słyszałem taką wersję, że jednak tworzenie aplikacji mobilnych to jest coś kompletnie innego niż aplikacje webowe, że jednak się to tak, wiesz, kontekstowo mocno różni i nawet pewne coś, co, nie wiem, rozłożenie batonów, układ rzeczy, które znamy z front-endu, gdzie, wiesz, front-end tak naprawdę może coś polecić, że hej, to raczej powinno być tak i tak od strony użytkownika, to gdybym miał zrobić to samo na iOS…
+ - No, ale, w sensie, jeżeli chodzi o aplikację mobilnej, to, że może być o wiele trudniej. Myślę, że to ma jakieś znaczenie w ogóle?
+ - Tak, tutaj to zdecydowanie, przy czym myślę, że to już też jest kwestia designera, żeby wiedział, jakie są wzorce takie na mobilkę, bo na przykład nawigacja, tak, wygląda zupełnie inaczej, mamy pewne wzorce z animacjami, układ przycisków, tekst, to wszystko, co się składa na tą aplikację mobilną.
+ I co więcej, są też różnice pomiędzy platformami. Troszeczkę inaczej pracują użytkownicy Androida, na przykład mają ten fizyczny przycisk wstecz, a inaczej pracują użytkownicy iOS-a, gdzie my wszystko robimy przesunięciem palca.
+ Na to wszystko trzeba mieć na uwadze, na ten plus jest taki, że większość komponentów to respektuje i one się domyślnie zachowują tak, tak, żeby to było jak najbardziej native feel, tak, żeby użytkownik nie potrafił odróżnić, czy to jest mobilka faktycznie natywna, czy React Native.
+ No dobra, a jak to wygląda od strony takich narzędzi, w sensie budowania aplikacji React Native, nie? Bo pamiętam, było coś takiego jak Expo?
+ Było, jest dalej.
+ Jest dalej, całkiem popularny.
+ No ale właśnie, to ten ekosystem się jakoś rozwinął teraz, czy dalej jesteśmy na tych samych, wiesz, bazowych narzędziach, które były wcześniej?
+ Ekosystem się na pewno rozwija, szczególnie tu widać na przykład, jak się ma jakąś przerwę i wraca się po jakimś czasie do React Native, to na pewno są już, są, widać, że są nowe narzędzia, które ułatwiają, natomiast chociażby samo debugowanie nie jest tak proste, jak w przypadku webówki, samo możliwość braku konsoli, czy sprawdzania elementów, dlaczego coś się źle wyświetla, jest tutaj bardzo takim problematycznym elementem.
+ Czekaj, chcesz powiedzieć, że nie mogę sobie zrobić konsol log, tak?
+ Nie, nie, konsol log działa, natomiast nie możesz.
+ Dzięki Bogu, Jezu, uratowałeś mnie.
+ I to jest główny sposób debugowania najczęściej.
+ Tylko tak możesz debugować.
+ Czyli, czyli ja czułbym się jak w domu.
+ Dokładnie.
+ Back-endowcy do mobilek.
+ Ale dobra, dobra, bo tu jest jeszcze jeden ważny aspekt, o którym powiedziałeś.
+ Ten ekosystem cały czas się rozwija.
+ I co w przypadku, jeżeli ja sobie napiszę aplikację w React Native dzisiaj, albo dobra, napisałem ją dwa lata temu i ona sobie gdzieś tam lata w sklepie i nagle hej, dodam z tym nowy feature.
+ Nie masz może tego budżetu, żeby napisać od nowa, będzie szybciej?
+ Nie, to jest faktycznie zmora.
+ Podnoszenie wersji React Native jest bardzo taką operacją wrażliwą.
+ Szczególnie, jeżeli nie robi się tego regularnie z wersji na wersję.
+ Bardzo problematyczne są aktualizacje Maca, gdzie wchodzi nowa wersja XCode'a i nagle trzeba po prostu podnieść projekt, bo się nie kompiluje nagle w nowym XCode'ie.
+ To dosłownie mieliśmy sytuację taką rok temu w projekcie, gdzie jeden z członków zespołu, czy tam parę osób, miało nową wersję XCode'a i nagle mobilka po prostu przestała się kompilować.
+ I nagle musieliśmy przerwać troszeczkę nasze funkcjonalności i trzeba było naprawić mobilkę.
+ Zajęło to około dwóch tygodni, podczas których aplikacja mobila nie działała, nie budowała się i nie można było nic wypuścić do sklepu.
+ Oprócz osób, które jeszcze miały starą wersję XCode'a i miały zabronione aktualizowanie dopóki nie zostaną rozwiązane problemy.
+ Ja też znam inny framework, który po dwóch latach, jak ktoś nie robił nic w aplikacji, musiał podnieść do nowej wersji, to też było bardzo bolesne.
+ Też się zaczyna na R.
+ Rust?
+ Angular, ale on ma w środku R.
+ Rview?
+ Rnode.js, o.
+ Rnode.js, tak.
+ Nie, no pamiętam, że jak ten, jak przychodził na Hooky, to jeżeli ominąłeś wersję 16, tak, i byłeś jeszcze na 15, i potem tam skoczyłeś, teraz jest chyba 18, tak.
+ Eee, no boże, raz się zdarzyło.
+ To też było bolesne, też było bolesne.
+ Angular to swoją drogą ma też ciekawą historię, tam wersje pomiędzy RC, Release Candidate miały bardzo ciekawe przejścia, więc spokojnie.
+ Ja to po prostu traktuję jako typowy, typowy dzień na front-endzie dla mnie.
+ Czyli jednak coś robimy.
+ My też musimy mieć swoje wyzwania.
+ A nie, tylko to CSSy i piksele wszędzie.
+ Tapeta, tak zwana.
+ Dobra, ale zostaje jeszcze w sumie jeden temat, bo React Native to nie jest najnowsze dziecko, w sensie najbardziej, wiecie, gorący temat,
+ gorący temat na rynku.
+ Prawda jest taka, że najbardziej gorącym tematem, a przynajmniej do niedawna był Flutter.
+ No, zdecydowanie, jakby dużo osób poszło we Flutter'a, duża część rynku, przynajmniej widać tą aktywność, jeśli chodzi o Flutter'a.
+ No ale właśnie, czy tak realnie widzisz, bo w przypadku React Native mamy słynne Airbnb, które już nie jest React Native, ale dalej możemy o nim mówić.
+ Dalej to można sprzedawać.
+ Tak, dalej możemy mówić, że Airbnb było w React Native, ale na pewno, wiesz, jestem pewien, że możemy powiedzieć, że część chyba Messengera, o ile pamiętam, jest w React Native.
+ Generalnie część aplikacji Facebookowych była przepisana na React Native, więc są jakieś konkretne, grube przykłady.
+ Ja osobiście nie znam przykładu aplikacji, która jest wprost mówione, że jest we Flutterze.
+ Też nie. Raczej widziałem sytuacje, gdzie Flutter był wykorzystywany, żeby bardzo szybko napisać jakieś MVP, z racji narzędzi, które wokół się niego zbudowały, właśnie do takiego bardzo szybkiego prototypowania.
+ No tylko to właśnie pokazuje, że brakuje mi takiego zbadania w boju, bo co, u nas zrobiliśmy jeden projekt we Flutterze, pamiętam, że był to jeszcze na tak wczesnej fazie, że znowu był problem z mapami.
+ Najwyraźniej każda technologia mobilna jak wchodzi, to ma problem z mapami.
+ Czekamy na pierwszą, która będzie radziła sobie z mapami, ale z czymś innym.
+ Znaczy nie, no wiesz, teraz jak byśmy tak poszli mindsetem, to wszyscy powinni od razu, a okej, pierwsze wam mapy.
+ Jak zrobimy mapy, to już nam uwierzą we wszystko.
+ Dokładnie, to znaczy, że wszystko działa.
+ Potem chcesz dodać uwierzytelnianie, ojej.
+ Nie można nic wszystkiego, nie wszystko naraz.
+ Mapy, uwierzytelnianie, wiesz, musisz zdecydować.
+ Ale tak naprawdę Flutter na przykład ma bardzo dużo miłości dostaje od osób, które wcześniej kodziły w Androidzie, generalnie osób, które kodziły w mobilkach.
+ On im pozwala też przejść na takiego właśnie full stack mobile developera.
+ No, to jest dokładnie taki kierunek.
+ Natomiast język trochę inny znowu, bo tu robimy recycling.
+ Flutter dalej jest na Dartie, prawda?
+ Tak tak mi się wydaje, że to dalej jest Dart.
+ I przez to, że to jest Dart, to znaczy, że wykorzystaliśmy język znany z Angulara 2, który miał być głównym językiem.
+ Nie wyszło.
+ No widzisz, no i dlatego używamy React Native.
+ Natomiast, no co by nie mówić.
+ To jest ciekawe, bo za Flatterem stoi duża marka mimo wszystko, nie?
+ Google, Flutter to jest Google.
+ No tak.
+ Jakby wyjaśnia to Darta.
+ Może Google postanowił inaczej rozpromować Darta i wsadzić go do Angulara, więc wymyślił Flattera.
+ Nie wiem, czy widzicie pewną tutaj zależność, bo Google wiecie, ma Androida, ale jednak mimo wszystko zobaczył tę siłę rynku,
+ że nie wszystkie aplikacje najwyraźniej potrzebują tej mocy natywnego developmentu i że chyba lepiej mieć w zanadżu też coś innego,
+ co pozwala na tą konkurencyjną platformę bez problemu wejść, nie?
+ I tak naprawdę zbudować jedną apkę za jednym razem, nie?
+ Rzecz, która będzie lepiej działać na Androidzie niż na iOSie i wtedy ludzie będą się przerzucać z iOSa na Androida.
+ Pewnie tak będzie.
+ Jednocześnie mamy developerów, którzy się uczą darta i następna wersja Angulara już tylko Dart Only.
+ Ale wiecie, idziemy dalej, nie? Flatter w którymś momencie zasłynął z tego, że właśnie dodał ten feature Flatter for Web, nie?
+ Że nagle tak naprawdę zaczął budować taką platformę co, all-in-one, nie?
+ No kopiuję Reactor Native, powiedzmy sobie wprost.
+ Właśnie nie jestem pewien, czy czasem Flatter nie był, Flatter for Web nie był przed Reactor Native for Web.
+ Tak szczerze nie jestem pewien, czy tutaj nie było na odwrót, bo wiem, że ten feature Flattera był bardzo mocno promowany.
+ Tak, prośba do słuchaczy, sprawdźcie, jak coś to nam napiszcie, bo tak mówię nie jestem pewny, ale wydaje mi się, że możliwe, że Flatter był pierwszy.
+ No to jest ciekawe, naprawdę.
+ Ale dobra, a co jeszcze z desktopem?
+ No bo i tego właśnie też nie sprawdziłem, możemy za chwilę sprawdzić.
+ Wydaje mi się, że co, React Native pozwala robić desktop?
+ Tak, od jakiegoś czasu jest wsparcie dla...
+ Widzę, że jest Flatter desktop, ale tak.
+ Jest, jest.
+ Oficjalny?
+ Jest oficjalny i jest na Microsofta.
+ Flatter to w ogóle ma bardzo ładną stronkę, tu widać, że dział marketingu Googla się postarał.
+ Nie użyli materiala?
+ No, nie wygląda jak material, ale wygląda ładnie generalnie.
+ Robią wszystko, żeby nie połączyli Flattera z Google.
+ Ale powiem wam, szukam właśnie, czy są jakieś grube marki w użytkownikach Flattera.
+ I poza Googlem, jasne, są, jest na przykład Groupon, jest eBay, nie?
+ Ale nie ma tu dla mnie takiego, takiej naprawdę ogromnej, wiecie, apki, która jest naprawdę 100%, tylko i wyłącznie mobilna
+ i jest pokazywana właśnie w taki sposób, nie?
+ Więc to dla mnie jest ciężkie, bo wydaje mi się, że na rynku dalej Flatter to jest, ma mniejszy udział niż React Native.
+ Też bym się, też bym się tak wydaje i może to też jest kwestia, wiesz, tego, że jednak we Flattera idą mobile developerzy,
+ których i tak jest mniej niż frontem developerów.
+ I te community, tego React Native, no zawsze będzie większe niż tego Flattera, nie?
+ Zapotrzebowanie na takich developerów będzie dużo większe niż na same mobilki, nie?
+ To ma sens, tu się zgadzam.
+ To jest to, co Olek też powiedział, nie?
+ Że frontendowiec spokojnie może robić, jeżeli zna Reacta, może się zająć robieniem apek w React Native, nie?
+ Nie ma się to pewnie ad hoc, tylko będzie musiał się tam czegoś douczyć, ale będzie to dużo łatwiejsze niż teraz uczyć się zupełnie nowego języka i tak dalej.
+ Pytanie brzmi, skoro Flatter jest bardziej popularny u mobile developerów,
+ dlaczego mają robić aplikacje we Flatterze, a nie natywnie w Androidzie i iOSie?
+ Czy faktycznie tutaj nie wpadamy w sytuację, że oni biorą Flattera, kiedy wiedzą, że muszą zrobić coś na szybko na obie platformy
+ i nie mają czasu na to, żeby robić to natywnie?
+ Tu niestety byśmy potrzebowali kogoś, kto nam odpowie, więc znowu, jeżeli mamy słuchaczy, to którzy robią we Flatterze,
+ to jak najbardziej chcielibyśmy słyszeć, dlaczego Flatter, co było powodem, nie?
+ Ale też może fajnie, gdybyście powiedzieli swój background techniczny.
+ Czy jesteście na przykład frontend developerami, którzy przeszli na Flattera, czy mobile developerami?
+ Jak tak, to której platformie, nie?
+ Bo to moim zdaniem może być dość istotne, nie?
+ A teraz gdybyśmy mieli, wiecie, określić taki nasz wniosek, nie?
+ Że gdybyśmy teraz mieli tworzyć appkę, nie?
+ Która ma być dość istotną częścią całego ekosystemu, nie?
+ Appkę mobilną, to w czym byście ją zrobili?
+ Znaczy myślę, że jesteśmy złą grupą, docelową, w sensie odbiorców, wiesz, docelową.
+ Od razu mi się nasuwa, to zależy, bo to zależy tak, od budżetu, od tego jaki mamy czas na wykonanie aplikacji.
+ React Native może być fajnym pomysłem, żeby szybko wystartować, dostarczyć jakąś wartość klientowi końcowemu,
+ zacząć zarabiać pieniądze i na przykład wtedy się zastanowić, czy faktycznie potrzebujemy,
+ czy nam wystarcza React Native, bo nasza aplikacja na to dosłownie jest krót wyświetl, zamówienie,
+ usuń zamówienie, zrób nowe zamówienie, czy potrzebujemy wydajności tej natywnej aplikacji.
+ Tego nie wiemy w momencie, kiedy, bardzo często nie wiemy, kiedy startujemy z projektem.
+ Ale wydaje mi się, że to się da wiedzieć, nie?
+ Bo dla mnie na przykład, jeżeli, ja raczej bym to klasyfikował na taki sposób,
+ że jeżeli to jest aplikacja, która dosłownie jest takim typowym właśnie znowu formularzem
+ i na przykład nie będzie tam, wiecie, przetwarzanie jakichś zdjęć, przetwarzanie jakichś grafik, coś w tym stylu, nie?
+ To prawdopodobnie bym powiedział, że ok, zróbmy to w React Native, tak bez zastanowienia.
+ Nawet bym się nie próbował z tym walczyć. Powiedziałbym, że po prostu to nie ma sensu, żeby aplikacja,
+ wiecie, na przykład jakaś wyszukiwarka połączeń lotniczych, nie?
+ Ja bym to zrobił w React Native, czemu?
+ Bo tam nie ma na pewno logiki, cała logika, cała moc, to jest backend, nie?
+ No, natomiast gdyby mi teraz ktoś powiedział, że mam zrobić apkę, w której będę mógł
+ edytować jakieś obrazki, grafiki, coś w tym stylu, to chciałbym wykorzystywać pełni moc
+ procesora tego systemu, nie? Z tego telefonu.
+ I więc tym bardziej chciałbym przejść na rozwiązania natywne, nie?
+ Może jakimś takim dla mnie wykładnikiem by były jeszcze jakieś integracje natywne,
+ które rzeczy chciałbym wykorzystywać, nie?
+ Bo tu nie mam pewności właśnie, co działa na React Native, co może nie potencjalnie,
+ nie działa na React Native. Zakładam, że działa wszystko, nie?
+ No ale to by mógł być jakiś wykładnik, no ale w każdej innej sytuacji,
+ jeżeli, wiecie, to jest prosta apka, parę powiadomień, nie?
+ Tutaj jakiś taki interfejsik, lista i tak dalej. React Native.
+ Ja jestem za, dopóki my wchodzimy właśnie w wydajność multimedia i tak dalej, to tak naprawdę React Native.
+ Zdecydowanie. Ja bym jeszcze tylko dodał, że jeszcze mogą być kwestie tak zwanego
+ jakiegoś bezpieczeństwa i tak dalej, gdzie natywne platformy też mogą,
+ będą lepszym rozwiązaniem od tej strony typowo security.
+ Czyli strony apki dla banku nie robimy w React Native.
+ I teraz musimy sprawdzić, który bank ma apkę w React Native.
+ I zamknąć tam swoje konteksy.
+ Więc tym miłym akcentem myślę, że możemy kończyć.
+ Sprawdźcie sobie swoje konta bankowe.
+ Wszystkie pieniądze są w naszej kieszeni.
+ Więc tym miłym, tak jak mówię, tym miłym akcentem możemy kończyć.
+ Co? Olek, dzięki wielkie za dołączenie tutaj do nas.
+ W końcu dostaliśmy specjalistę mobile.
+ Wychłonącego się z frontu, ale jednak.
+ Ale jednak, dokładnie.
+ Natomiast też, co, dziękujemy wszystkim słuchaczom tutaj.
+ Jako, że to jest odcinek świąteczny, to życzymy wesołych świąt.
+ O tak, dużo prezentów podchodzimy dalej.
+ Tak, i pamiętajcie, że już za tydzień będzie następny odcinek standardowo.
+ Zachęcamy was też, co, do wysłania propozycji tematów,
+ jakichś komentarzy, zarówno pod wszystkimi profilami,
+ gdzie nas znajdziecie na wszystkich platformach,
+ ale również na maila podcast@tshio.
+ Ci, którzy są bardziej zainteresowani takiej bezpośrednią interakcją,
+ no to zachęcamy do Discorda.
+ Tak, Olek chyba też jest na naszym Discordzie.
+ Jak najbardziej.
+ Jak najbardziej, więc jakbyście chcieli...
+ Dosłownie, cała, cała ekipa, cała ekipa jest na tshio/programowanko,
+ czyli naszym Discordzie.
+ Chcieliście po prostu sobie kliknąć i tam popisać.
+ No i co, standardowo bardzo lubimy, jak dajecie lajki.
+ Tak, lajki, komentarze, donate, wszystko, co nam się daje.
+ Dokładnie.
+ Zapraszamy.
+ Takie numer konta znajdziecie w opisie.
+ Musimy w końcu tego patronite'a założyć.
+ O, super pomysł.
+ To jest to, co nam jest teraz potrzebne, patronite.
+ I co, w razie gdybyście potrzebowali jakiejś wiedzy na temat mobile,
+ myślę, że Olek z chęcią na Discordzie również podpowiada.
+ To co, dzięki, jeszcze raz wielkie dzięki za wysłuchanie nas i do usłyszenia.
+ Cześć, na razie.
+ [MUZYKA]

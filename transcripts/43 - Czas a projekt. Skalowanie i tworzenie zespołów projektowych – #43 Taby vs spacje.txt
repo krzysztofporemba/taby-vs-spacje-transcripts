@@ -1,0 +1,300 @@
+ Witam Cię w podcaście "Tabby vs. Spacie",
+ miejscu, gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym, bez czego nie ruszysz dalej.
+ Podziel się z nami swoją opinią i daj nam znać, co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wzoczański, szef działu frontend w The Software House.
+ Andrzej, zawsze mnie zastanawiało, a bardziej nawet może nie zastanawiało,
+ tylko wiem, że naszych ludzi zastanawia, naszych pracowników, ale też osoby z zewnątrz,
+ jak tak naprawdę wygląda taki typowy cykl życia projektu.
+ I to nie mówię tylko od strony takiej, wiesz, co się dzieje w projekcie,
+ ale też od takiej strony, w sensie nie tylko od strony implementacyjnej mam na myśli,
+ ale też od strony takiej biznesowej, procesowej, tak od samego początku, nie?
+ Od takiego momentu, nazwijmy to zero, kiedy nie ma nic, jest pusta ziemia
+ i teraz będziemy tutaj budować.
+ I przychodzi klient, który ma pomysł, ma kasę i chce zrobić sobie super biznes.
+ Bo wydaje mi się, że dla wielu osób, w szczególności tych, które po raz pierwszy
+ trafiają do jakiegoś projektu od zera, albo wręcz tak zwanego Greenfieldu, nie?
+ Albo wręcz, no były już w kilku projektach, ale wchodziły do nich później,
+ lub dopiero zaczynając swoją karierę, jest kilka takich, powiedziałbym,
+ może nieoczywistych momentów w życiu każdego projektu, z którymi mogą mieć do czynienia.
+ I przy których mogą czasami robić duże oczy.
+ Tak, mogą robić duże oczy, mogą tak naprawdę wręcz czasami poczuć albo czuć,
+ że coś jest nie tak, pomimo, że wszystko idzie zgodnie z planem, bo weźmy sobie taki,
+ nie wiem, przykładowy startup, nie?
+ O, idealny przykład. No, startupy są bardzo fajne.
+ W startupach zawsze się dużo dzieje.
+ Zawsze. Jest chaos.
+ Znaczy, i co? I zaczynamy taki startup i wyrzucamy od razu team 20 developerów,
+ żeby developował, co nie?
+ Tak, no bo oni muszą szybko wystartować, szybko dużo zrobić, niekoniecznie dobrej jakości,
+ ale ma być szybko i ma być co do pokazania inwestorom.
+ Tak, właśnie, więc dlatego wyrzucamy jak najwięcej osób od razu, bo jak wszyscy wiemy,
+ ten sam feature da się zrobić większą ilością rąk odpowiednio szybciej.
+ Tak, tak, dziewięć kobiet w miesiąc urodzi dziecko.
+ Dokładnie, dokładnie. No, to oczywiście jest żart, oczywiście tak się nie dzieje,
+ ale właśnie jest ku temu powód, dla którego większość startupów nie zaczyna dużą ilością
+ developerów. Nie wiem, czy was zastanawiało, dlaczego najczęściej w startupach występują
+ full-start developerzy, albo one-man army, albo ninja, tego typu osoby.
+ No, dlaczego?
+ No, bo tak naprawdę celem startupu jest możliwość efektywnego developmentu jak najmniejszą
+ ilością osób. I teraz to nie jest spowodowane tym, że taki startup nie ma funduszy.
+ Ok, często to może być powód, ale też chodzi o to, żeby te fundusze wykorzystywać
+ się efektywnie, ale z drugiej strony też o to, żeby im więcej masz osób w projekcie,
+ oczywistym jest tym bardziej musisz mieć dla nich co robić, czyli backlog musi być bardzo
+ dobrze przygotowany, musisz też mieć odpowiedni poziom, nazwijmy to architektury,
+ infrastruktury, tak żeby developerzy sobie wzajemnie nie przeszkadzali.
+ No tak, i też musisz mieć odpowiedniej osoby, który inaczej, który popełnił jak najmniejszą
+ ilość błędów na starcie projektu. Bo pamiętajmy, że te błędy z początku, później zazwyczaj
+ ciągną się z nami najdłużej.
+ Tak, to jest taki efekt kuli śnieżnej, że ok, decyzje, które podejmujemy na samym
+ początku, jeżeli nie jesteśmy świadomi ich podjęcia, to prawdopodobnie ten dług techniczny
+ będzie narastać. Mówiliśmy o tym w jednym z poprzednich odcinków, że dług techniczny
+ jest zawsze, nieważne jaki będziecie mieli projekt, zawsze będzie dług techniczny,
+ natomiast pytanie, czy jesteście świadomi tego, że go macie i podjęliście decyzję świadomie,
+ czy tak naprawdę ten dług po prostu powstaje tak mimo wolnie.
+ Tak, czy jednak nim zarządzacie w sposób świadomy, tak?
+ Tak, i nagle w którymś momencie się budzicie i okazuje się, o kurde, my tego nie jesteśmy
+ w ogóle w stanie zrobić, tego feature'a, bo blokuje nas to, to, to od strony technicznej.
+ I teraz, typowy cykl życia projektu, to mimo wszystko nie jest startowanie właśnie
+ tą hordą, tylko właśnie stopniowe skalowanie zespołu, zaczęcie jakimś takim core'em,
+ tak, bardzo często to stwierdzenie pada, core, nie? I takim zespołem deweloperów,
+ którzy będą pewną, kształtować pewną wizję tego projektu, wokół których, którzy będą
+ odpowiadać za to, żeby w przyszłości to było jak najbardziej skalowalne, to mogą być
+ inni deweloperzy, to może być jakiś architekt i deweloperzy. Różne są kombinacje tutaj,
+ nie? W zależności od tego jak wygląda taki aktualny setup tego startupu. I taki cykl
+ trwa przez jakiś czas, nie? W sensie mam na myśli ten zespół, ten mały zespół,
+ bardzo często utrzymuje się przez dość długie okres czasu mimo wszystko.
+ Tak, bo wiesz, oni budują, oni budują właśnie ten core, budują te podstawy i dopiero wtedy
+ ten backlog zaczyna rosnąć razem, razem z wiesz, z kolejnymi sprintami, wpadają nowe
+ pomysły, no i w pewnym momencie potrzebujemy przyśpieszyć tak naprawdę te nasze prace.
+ Tak, bardzo często jak już wiemy mniej więcej co chcemy zrobić, to pojawia się cel, nie?
+ Cel w postaci, że nie wiem, chcemy wystąpić, pokazać jakieś demko na tej i tej konferencji
+ inwestorom. I wtedy automatycznie najczęściej pojawia się ta sytuacja, okej, potrzebujemy
+ więcej rąk do pracy, nie? Bo wiemy już do czego te ręce będą potrzebne, wiemy jaki jest cel.
+ Tak, jak już zatrudnimy tych ludzi, to oni będą mieli co robić na pewno, wiemy jak nimi zarządzać,
+ tak? I wiemy jak ich wdrożyć też w ten nasz projekt.
+ I teraz to też jest taki ciekawy okres, bo to jest zazwyczaj okres, którego wielu
+ deweloperów nie lubi, wielu deweloperów uwielbia. To w zależności od tego, jeżeli jesteście
+ osobami, które lubią jak się dużo dzieje i że bardzo szybko się dzieje, nie? Że trzeba szybko
+ podejmować decyzje, szybko wdrażać pewne rzeczy, to to będzie wasz najlepszy okres w życiu.
+ Oczywiście to będzie bardzo wymęczający okres w życiu, nie?
+ To jest za coś.
+ Bo to jest moment, kiedy macie bardzo konkretny deadline, bardzo dużo do zrobienia zazwyczaj
+ i po prostu trzeba się poświęcić. Z drugiej strony, jeżeli jesteście osobami, które bardzo
+ lubią taki mieć porządek, mieć, powiedziałbym, bardzo odpicowany kod, wszystko super,
+ refaktoryzacje, to totalnie nie jest ten moment. Zazwyczaj moment tuż przed prezentacją
+ czegoś na inwestorom, to nie jest moment, kiedy myślimy o... To jest moment, kiedy podejmujemy
+ właśnie, że bierzemy, decyzję, że bierzemy dług technologiczny na klatę i go notujemy,
+ a nie, że moment, kiedy go próbujemy spalać.
+ Tak, no właśnie tutaj nie oczekujesz od projektu tego, że będzie, wiesz, właśnie miło,
+ przyjemnie, myczą czas na wszystko. Nie, tu masz czas, żeby po prostu dowieźć.
+ Tak, na pewno tak nie będzie. I bardzo często po tym etapie następuje taki, bo to jest najczęściej
+ to, co my często robimy, to jest pewna... pewna umowa jest formowana, że my to dowieziemy,
+ w zamian za to po tym okresie będziemy potrzebować tyle i tyle czasu, żeby to dopieścić do takiej
+ rozwijalności.
+ No i wtedy mamy właśnie ten czas takiej stabilizacji, więc refaktoryzujemy to, co żeśmy tam
+ nawydziwiali w tym szybkim okresie, nie chciałbym go nazwać ciężkim okresem, ale szybkim okresem.
+ I potem mamy tą stabilizację, gdzie staramy się to naprawić. Oczywiście, przeważnie też
+ w tym samym czasie powstają też nowe feature'y, ale jest to jakoś tam na tyle podzielone,
+ żeby można było pracować równolegle.
+ I teraz tutaj bardzo często są dwie drogi, nie? Bo z jednej strony może się okazać, że już na tym
+ etapie startup okazuje się sukcesem, dalej coraz mocniej w niego inwestujemy. Z drugiej strony
+ często pojawia się etap, kiedy ok, teraz następuje weryfikacja biznesowa. I następuje taki moment,
+ nazwijmy to wyciszenia. Nie ma aż tyle nowych feature'ów, raczej jest stabilizacja, utrzymanie.
+ I to jest coś, co wydaje mi się bardzo często... to jest ten pierwszy moment, kiedy deweloperzy
+ czują się, że chyba coś poszło nie tak. Bo bardzo często wtedy pojawia się temat,
+ ok, dobra, ten zespół, który przed chwilą wyskalowaliśmy do ogromnych ilości, mówimy,
+ ok, skalujemy go w dół.
+ Musimy go zredukować na dzień dzisiejszy.
+ Tak, że na przykład to już nie będzie 10 osób, tylko powiedzmy, to będą 4 osoby, nie?
+ I często widać po prostu taki niepewność, ale czemu, nie? Co się stało?
+ I teraz dla osób, które nie do końca ten proces rozumieją, to może być taka oznaka,
+ ej, oni zwijają żagle. To właśnie tak nie jest. Tak naprawdę to, co się dzieje, to w tym etapie
+ nie potrzebujemy aż tylu deweloperów, bo będziemy wiedzieli, że naszym głównym celem
+ będzie utrzymywanie aplikacji, reagowanie na aktualne potrzeby klientów, sprawienie,
+ żeby to, co już mamy było jak najbardziej efektywne i przynosiło jak największe zyski.
+ To jest taka, my to trochę porównujemy zawsze do sinusoidy, nie? Że typowy projekt to jest
+ taka sinusoida. Raz idzie skalowanie w górę, innym razem idzie skalowanie w dół.
+ I to tak naprawdę ten cykl życia będzie bardzo powtarzalny. To widać, kiedy jest coś istotnego,
+ wtedy potrzebujemy więcej rąk do pracy. Kiedy coś mniej istotnego, wtedy potrzebujemy mniej.
+ No tak. I właśnie po tym etapie stabilizacji zawsze już się rodzą pomysły, wiesz, na MVP2.
+ Dokładnie.
+ I już okej, dobra, mamy już jakieś dane, już sobie przeanalizowaliśmy, ludzie chcą tego,
+ tego i tego, nie? I wtedy potrzebujemy za chwilę znowu zwiększyć ten zespół.
+ Tak. I teraz to, co jest ciekawe, to, że ważne jest, żeby już na tym etapie, na tej etapie stabilizacji
+ spojrzeć na swoją aplikację trochę z innej perspektywy niż na początku, nie?
+ Bo na pierwszym etapie, na tym etapie startupowym, nazwijmy to, greenfieldowym, to patrzyliśmy,
+ okej, potrzebujemy postawić coś, co zobaczą inwestorzy, będzie działać. Teraz, tak naprawdę,
+ powinniśmy już patrzeć na to, okej, potrzebujemy zbudować coś, co będzie skalowalne.
+ Tak. I za co ludzie będą chcieli płacić.
+ Za co ludzie będą chcieli płacić. I tych ludzi może być bardzo dużo, nie? Więc to najczęściej
+ jest etap, kiedy też zaczynamy myśleć, okej, może jakaś dekompozycja na jakieś mikroserwisy.
+ To też jest moment, kiedy zaczynamy myśleć o architekturze o takim stopniu, okej, jak sprawić,
+ że jak będzie nas 10 osób na developmencie, to nie będziemy sobie wzajemnie przeszkadzać.
+ Że nie powtórzy się sytuacja, którą wcześniej przeżyliśmy na etapie tego ciągnięcia do pieszczania,
+ do pokazania inwestorom, bo wtedy to było zamierzone, że tak ma być. Teraz chodzi o to,
+ żeby, okej, następnym razem, żeby już tak nie było. I też żebyśmy byli w stanie te systemy
+ budować właśnie tak trochę, nazwijmy to rozproszenie, nie? Niezależnie.
+ Tak, no bo to jest zupełnie inna praca, jak zarządzasz zespołem, który ma 10, 20, 30, 50 osób,
+ a inaczej jak masz 2, 3, 4 osoby, ta równoległość tych prac musi być też bardzo dobrze zarządzana
+ i przemyślana.
+ Kiedyś pamiętam, była taka nazwa, że typowy zespół projektowy powinien mieć chyba wielkość,
+ ileś tam kawałków pizzy.
+ O, idealnie.
+ I to było, ta nazwa tak naprawdę wynikała z tego, że powinieneś być w stanie wyżywić ten zespół
+ tyloma i tyloma kawałkami pizzy, to tam było jakoś wyliczone, że chyba typowa osoba je jeden
+ albo dwa kawałki i że taki zespół chyba powinien być do wyżywienia dwoma pizzami dużymi, nie?
+ Wiesz, na rekrutacji tak naprawdę iloma kawałkami pizzy jesteś w stanie się najeść, bo mam miejsce
+ na jednego dewelopera, ale jakbyś za tylko jeden byłbyś najedzony, to mógłbyś zatrudnić dwóch.
+ Tak, dlatego prawdopodobnie to nie do końca tak działa, dlatego w końcu powstała ta wizja,
+ jakiej wielkości powinien być typowy zespół scramowy, coś w tym stylu, bo prawdopodobnie
+ było kombinowane.
+ No raczej tak.
+ No dobra, może zamówimy gdzieś jakąś większą pizzę.
+ Tak, właśnie zamiast tam czterdziestki, to wyczaiłem pizzerię, gdzie jest osiemdziesiątka, nie?
+ To brzmi jak, wiesz, historia z życia.
+ Ja myślę, że to spokojnie w Polsce na pewno się działo, nie? Jeżeli miałeś inwestorów z zewnątrz,
+ wiesz, przyjechał pan z Ameryki i powiedział "Hey guys, wasz zespół musi się najeść jedną pizzą
+ i za taki zespół zapłacę".
+ A ty tak patrzysz, mówisz "Eee, to jedna z Herkulesów, która ma sto centymetrów, to jest tak zespół
+ dwudziestuluda, panie, tu dawać kasę, bo taki zespół, to my bez problemu wyżywimy jedną pizzą, nie?"
+ Także no, może te pizze też powinny być jakieś właśnie określone, wtedy by nam to...
+ Standaryzacja wielkości pizzy. Tu teraz wszystkie, wiesz, wszystkie pizzerie nas słuchają i uuu, będzie ciężko.
+ No.
+ No ale właśnie, wiesz, w którymś momencie wchodzimy w ten etap skalowania, tak zwany scale up już, nie?
+ I to też jest ciekawy moment. Tutaj zazwyczaj wszystko jest o wiele bardziej uporządkowane.
+ Dalej oczywiście pojawiają się jakieś mniejsze, większe deadline. No ale to też jest moment, kiedy po raz
+ kolejny warto wiedzieć, nie, że zazwyczaj, jak na road mapie pojawia się jakiś bardzo istotny temat,
+ to znowu będziemy ten, nazwijmy to, dodawać trochę do pieca, nie?
+ No tak, wiadomo.
+ To są też momenty, kiedy bardzo często, i to jest też ciekawy myk, wydaje mi się, że bardzo często
+ deweloperzy nie mają tej świadomości, że to oni często będą tym katalizatorem do tego, żeby powiększyć zespół.
+ Że jeżeli sami otwarcie nie powiedzą, czy to swojemu PO, czy jakimś PM-owi, że widzą taką potrzebę,
+ że bez tego mogą nie dowieźć. Jasne, mamy sprinty, mamy planingi, to widać, nie?
+ Natomiast najczęściej myślimy tam, okej, jak ściąć scope, a nie myślimy nad tym, czy, hej, czy jeżeli uda nam się
+ znaleźć kogoś, dołożyć jakąś osobę, to czy nam to pomoże, bo może możemy akurat wyciągnąć kogoś z innego,
+ z innej części tego samego projektu, z tego zespołu, jakiegoś innego zespołu, który nam pomoże,
+ albo możemy odelegować jakieś część zadań komuś innemu, nie?
+ I to są też takie momenty, które mogą, myślę, że początkujących deweloperów w szczególności zaskoczyć.
+ Jak pojawia się pytanie, hej, a czy jak wam dodamy kogoś, to czy to będzie dla was wartościowe?
+ I wtedy trzeba odpowiedzieć tak lub nie.
+ Tak, wiesz, tutaj zawsze, w takim, wiesz, pierwsza myśl, no tak, bo że nas będzie więcej,
+ no to wiadomo, że dowiedzimy więcej, no ale jednak nie zawsze.
+ Właśnie, trzeba, to jest moment, kiedy trzeba naprawdę sobie szczerze powiedzieć,
+ czy w tym momencie, jeżeli dorzucimy kolejnego deva, to po pierwsze,
+ czy jego wdrożenie nie będzie na tyle kosztowne, że tak naprawdę ten deadline zamiast się przesunąć, to się oddali, nie?
+ Po drugie, czy nasz kod, czy nasza sposób, jaki to budujemy, nie jest zrobiony w taki,
+ w taki sposób, że i tak wszyscy będziemy grzebać w jednym miejscu.
+ Wiecie, grzebanie w tym samym miejscu, dokładnie w tym samym miejscu, to są konflikty.
+ Rozwiązywanie tych konfliktów przy dużej ilości osób, to jest masakra.
+ Tak, to może tragedia, bo to jest szkoda czasu i nerwów tak naprawdę.
+ Więc czasami lepiej tak naprawdę zrobić to mniejszym zespołem, trochę się poświęcić,
+ ale tak naprawdę mieć tą bardziej przyjazną, albo przyjemną trasę niż kombinować z naprawdę ze skalowaniem ogromnym,
+ ogromnym skalowaniem zespołu.
+ I co? I taki Scala w którymś momencie dochodzi do tego pięknego momentu, kiedy, no, urósł.
+ I co wtedy?
+ No i wtedy mamy kolejne problemy.
+ Same problemy.
+ A kiedy jest fajnie?
+ Znaczy fajnie jest cały czas, tylko trzeba sobie odpowiedzieć na pytanie co znaczy fajnie.
+ Bo wydaje mi się, że największym problemem każdego, albo najbardziej zaskakującą rzeczą,
+ która pojawia się praktycznie w większości projektów na jakimś etapie,
+ w szczególności tych długotrwałych żyjących z dużą, ogromną bazą użytkowników,
+ i to już nad tym etapie, od etapu startupu, ale najbardziej widoczne to jest jednak w scale-upach,
+ to jest ok, a co się stanie, jeżeli nasza appka przestanie działać w jakimś mega istotnym momencie?
+ Kto się zajmie tym, żeby ją uratować?
+ No jak to, kto? Team supportowy i team, który, wiesz, jest odpowiedzialny za otrzymanie aplikacji.
+ Dokładnie, bo każdy startup ma team supportowy, 24 na 7.
+ To są ci sami developerzy, którymi pracują radę przecież.
+ Ale tak trochę jest. To trzeba też mieć taką świadomość, że najczęściej im mniejsze jest zespół,
+ tym większe jest prawdopodobieństwo, że w przypadku jakiejś krytycznej problemu będzie prośba, żeby spojrzeć na to.
+ Praca w startupie to jest jednym okiem patrzenie, czy przypadkiem coś się nie wywala,
+ a drugim ok jest robienie innych rzeczy. Mamy jakieś systemy monitoringu, mamy jakieś systemy wspomagania.
+ Bardzo często jest tak, że nie musimy nic robić, bardzo często jest tak, że np. nie wiem,
+ jeżeli robimy aplikację do organizowania jakichś wydarzeń, to tylko jak te wydarzenia mają miejsce,
+ to raczej jest prośba, żeby ktoś przynajmniej to oglądał i w razie czego był w stanie zareagować.
+ Tak, zawsze. Wiesz, to też jest trochę taka odpowiedzialność za projekt, który tworzymy.
+ Tak.
+ To jednak, taką mamy pracę. Powiedzmy sobie szczerze, budujemy coś, co będzie oglądało cały świat,
+ albo wiesz, ludzie z branży, to musimy wziąć też taką odpowiedzialność, że zapewnimy, że to jednak będzie działać.
+ Natomiast warto tutaj powiedzieć, że im bardziej rozbudowany jest projekt, tym więcej tych linii supportów chodzi.
+ Tak.
+ I bardzo rzadko jest tak, że developerzy są pierwszą linią.
+ Najczęściej ta pierwsza linia to jest właśnie customer service, osoby, które rozumieją, jak ta aplikacja działa,
+ jak użytkownik dzwoni i mówi, nie działa mi update, to jest to słynne pytanie, jak dzwonię na UPC.
+ A próbował pan załączyć i wyłączyć modem, zresetować go tak, już próbowałem, więc teraz już się nauczyłem
+ pewnej formułki, że od razu mówiłem, zrobiłem to, to, to, to, to. To nie działa.
+ To samo, nie? Ale zawsze, ale na pewno pan wyłączył, wyłączył, tak, wyłączył, wyłączył, okej, no to już się połączymy i sprawdzimy.
+ Tak, dlatego potrzebujemy technika i to jest druga linia supportu.
+ Tak.
+ W dewelopmencie zazwyczaj druga linia supportu oznacza, że leci ticket w bardziej rozbudowanych organizacjach,
+ to mogą być jakieś specjalne aplikacje typu PagerDuty, ObsGini, coś w tym stylu, nie?
+ W mniej rozbudowanych to może być po prostu, nie wiem, ticket lecący tam przez dźira service desk, czy gdzieś do nas,
+ albo jakiś alert na slaku, cokolwiek, nie?
+ Ważne, żeby, żeby była osoba, która się tym zajmie, nie została o tym poinformowana.
+ No ale tak, tak to działa w aplikacjach, że jednak ten support będzie zawsze nam towarzyszył i jako, wiesz,
+ że my stworzyliśmy to oprogramowanie, to my je znamy najlepiej, tak?
+ Żeby było śmieszniej, bo tutaj mówimy o użytkownikach zewnętrznych, bo jak budujemy system wewnętrzny,
+ to zapewniam was, że jeżeli ktoś wie, który team to zbudował, to wszyscy jego, wszystkie jego, wszyscy jego członkowie
+ na 100% na privach będą dostawać wiadomości od osób, którym coś nie działa.
+ Dokładnie, tak będzie. "Ej, słuchaj, wiesz co, bo tu mi to nie działa".
+ Tak, więc wtedy jesteście 100% supportem.
+ Tak, no ale to ticket. No nie, nie, no weź to szybko życiokiem.
+ Weź, weź, wiecie, to trzeba tylko tam wejść, vlogi zobaczyć.
+ Romek mi to ostatnio naprawił.
+ I Romkowi to zajęło 5 minut, a ja jestem pewien, że tobie zajmie mniej.
+ No dobra, to sprawdzimy. Czas start.
+ Tak, i wtedy odpalamy tego, clockify, tak? Clockify, czas start, stoperek, okej, wiesz co, Romek już by to skończył.
+ No, bo to nie jest ten sam błąd.
+ No, ale właśnie to pokazuje, że, wiecie, że cykl życia takiego typowego projektu jest trochę bardziej rozbudowany, nie?
+ I w zależności od tego, w którym momencie do niego wchodzicie, czy to już jest ten moment, kiedy ten, na przykład, support jest bardzo rozbudowany,
+ kiedy już się wyskalowaliśmy, obsługujemy setki tysięcy, czy tam nawet milionów użytkowników, czy to jest ten moment, kiedy dopiero zaczynamy,
+ to ten zespół może być kilkuosobowy, kilkunastoosobowy, bądź kilkuset nawet osobowy, nie?
+ I zadania i rzeczy, które będziemy robić w tym projekcie i co to będzie od nas oczekiwane jest kompletnie różne.
+ My, wydaje mi się Andrzej, już kilkadziesiąt projektów mieliśmy okazję startować na różnych etapach.
+ Myślę, że tak.
+ I jednak z naszego doświadczenia widzimy takie pewne niezrozumienie, co kiedy tak naprawdę się wydarzy, jakiej rzeczy możemy się spodziewać
+ i widać to zaskoczenie wśród ludzi.
+ Tak, ale powiem ci, że jakiego projektu byś nie wziął, czy to będzie startup, czy to będzie zwykły projekt, zawsze się pojawia jakiś deadline,
+ zawsze wiesz, że są to okresy, gdzie trzeba pracować więcej, szybciej wydajnie i tak dalej i są to okresy, gdzie jest trochę luźnie.
+ I to naprawdę nie tylko w startupach, w projektach Enterprise jest dokładnie to samo.
+ Natomiast ja bym chciał zdementować to, co często się powtarza, że nigdy nie ma czasu na refactor.
+ Nigdy nie ma czasu na refactor, jeżeli się tego nie planuje.
+ Tak.
+ I jeżeli się po prostu mówi nagle, no teraz musimy to zrefaktorować, to na pewno to się nie wydarzy.
+ Natomiast jeżeli mówimy, że będzie taka potrzeba i że to będzie trzeba zrobić po tym i po tym, to jeszcze nie spotkałem się z PO,
+ który nie wziął tego pod uwagę.
+ I to zawsze jest wykonalne, pod warunkiem, że o tym myślimy.
+ Tak jak mówimy, długiem technicznym się zarządza, a nie walczy się z nim.
+ Więc dobre zarządzanie będzie powodować, że będą z tego benefit dla was.
+ Tak jest. Możecie sobie posłuchać ten odcinek o długu technicznym, który nagraliśmy z Adamem, tam to wyjaśniamy dokładnie.
+ Ja widzę, że i tobie i mnie się myli, czy mamy mówić dług technologiczny czy techniczny.
+ Tak, wie, wie.
+ Musicie nam wybaczyć. I jedno i drugie będzie poprawne. Mówimy o tym samym odcinku. Nie da się tego ominąć.
+ Ponoć w tym odcinku też raz mówimy tak, raz tak.
+ Na sto procent tak jest. Dobra, Andrzej. Myślę, że to przechodzi przez taki, nazwijmy to główny, najbardziej popularny cykl życia projektów,
+ w których pracowaliśmy. Mam nadzieję, że to naszym słuchaczom trochę wyjaśniło albo naświetliło,
+ jak tak naprawdę to wszystko funkcjonuje. Też zachęcam wszystkich, żeby podzielili się swoimi doświadczeniami,
+ jak tak naprawdę u was wyglądał taki cykl życia projektu. Na jakim etapie wchodziliście do projektu?
+ Na jakim etapie z niego wychodziliście? Bo takie sytuacje też się zdarzają.
+ Jestem też ciekawy, czy właśnie było to dla was zaskoczeniem, że nagle w połowie projektu zespół jest redukowany,
+ gdzie za kilka miesięcy znowu jest skalowany w górę. To jest też bardzo, bardzo ciekawe, czy spotkaliście się z czymś takim
+ i jak wy do tego podeszliście.
+ Dokładnie. Zostawcie nam info w komentarzach, zostawcie nam info w mailu podcast@tsh.io lub na naszym Discordzie.
+ TSH.io przez programowanko.
+ Dobrze, w końcu.
+ Yes.
+ Musimy sobie przygotować jakąś kartkę.
+ Ale wiesz co, po prostu łatwiej będzie dorobić tam alias, uszanowanko też będzie działać.
+ Natomiast wydaje mi się, że chyba alias uszanowanko jest już zajęty, wydaje mi się, że przez Meetup, ale to trzeba sprawdzić.
+ Natomiast tak jak mówimy, standardowo, spokojnie możecie nas złapać tymi kanałami też na LinkedInie.
+ Z chęcią odpowiemy, z chęcią usłyszymy właśnie jak to u was wyglądało.
+ Jeżeli podoba wam się ten odcinek, to zostawcie łapkę w górę, kliknijcie suba, jak najbardziej jest to dla nas fajne podziękowanie.
+ I co, myślę, że możemy powoli zamykać ten odcinek.
+ Dzięki wielkie za wysłuchanie po raz kolejny i do usłyszenia.
+ Cześć.
+ Napisy stworzone przez społeczność Amara.org

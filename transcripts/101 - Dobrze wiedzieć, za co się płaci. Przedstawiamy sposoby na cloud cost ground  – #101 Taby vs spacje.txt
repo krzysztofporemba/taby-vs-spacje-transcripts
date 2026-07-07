@@ -1,0 +1,657 @@
+ [muzyka]
+ Witam wszystkich w kolejnym odcinku Tab wersus Spacie. Adam Polak, Andrzej Wysoczański.
+ Na co dzień w TSH, gdzie budujemy fajne appki mobilne i webowe, a po godzinach całą tą wiedzę, którą zdobywaliśmy z różnych projektów i ciekawe historie dzielimy się z tym właśnie w tym podcastie.
+ Tak jest. No ale właśnie, powiedziałaś, że budujemy appki, ale appki to nie tylko samo stworzenie tej aplikacji, ale potem jeszcze trzeba gdzieś te aplikacje umieścić, żeby były dostępne dla...
+ Tak, dlatego mamy też piwnicę z takim fajnym data storage'em, cloud storage'em i ogólnie rakami, gdzie tak naprawdę hostujemy.
+ Chciałem, że powiesz z klatkami. W sumie prawie wygląda to jak klatki, nie? Tam, wiesz, masz takie fajne maszynki, które ostatecznie pozwalają Ci te appki przechowywać.
+ Jedni wrzucają appki w chmurę, my w piwnice. Tak jest. Prosto pod ziemię. Da się, da się. Widzisz, to nie będzie cloud, tylko basement. Albo ground. Albo ground, dobre.
+ Mamy to. Tak, to będzie przyszłość. AWS ground, patrz jak to pięknie brzmi. AWS ground. No ale właśnie, wiesz, raki rakami, serwery serwerami, jest pewna rzecz, która potrafi bardzo podnieść ciśnienie,
+ jeżeli właśnie mówimy o hostowaniu aplikacji i w szczególności, jeżeli mówimy o chmurze. I to nie jest wydajność. Ale też na wy i bym chyba strzelał w wydatki. Wydatki, dokładnie.
+ Wszystko się zgadza tak, wu wu. No jest tak, nie? Że jeżeli myślisz o chmurze i taki, powiedziałbym, top 5 tematów, które się pojawiają, to jest w jaki sposób optymalizować koszty chmurowe.
+ No i to jest taka rzecz, o której myślę, że warto pogadać po prostu. Wiem, że kiedyś o tym rozmawialiśmy już. Natomiast teraz myślę, że możemy dać o wiele więcej ciekawych sposobów,
+ co tak naprawdę można zrobić, żeby te koszty bardzo fajnie ściąć. I co najważniejsze, poparte właśnie naszymi doświadczeniami i przykładami z życia wziętymi.
+ Dokładnie. Że są to rzeczy, które naprawdę się wydarzyły. To nie są jakieś tam historie teoretyczne, tylko coś, co realnie można zrobić. I naprawdę fajnie uciąć te koszta,
+ w szczególności jeżeli pewnych rzeczy po prostu nie robimy.
+ No a ja jestem też ciekawy, bo tu na pewno nasi młodzi słuchacze, albo może z mniejszym doświadczeniem, mogą być bardzo zdziwieni, ile może kosztować, wiesz,
+ utrzymanie aplikacji na jakimś AWS, albo czymkolwiek innym.
+ Może być, nie? Powiedzcie, na przykład mieliśmy takiego klienta, branża e-commerce. I to w ogóle jest ciekawe, bo bardzo często właśnie te systemy e-commerceowe,
+ takie wiesz, sklepy. W szczególności jeżeli mają więcej lokalizacji niż jedna, nie tylko w Polsce, tylko w Niemczech.
+ W Wielka Brytania i Blandach, cokolwiek.
+ Wszelkie, różne kraje. Także masz taką, powiedziałbym, osobną widoczność branding per kraj.
+ To prawdopodobnie też będziesz chciał mieć pewne serwery blisko użytkowników, żeby wydajność była lepsza, żeby ten user experience był fajniejszy.
+ No i to generuje kosmiczne koszta. No i mieliśmy takiego klienta, który w którymś momencie miał wydatki rzędu 30 paru tysięcy dolarów.
+ Będziemy tutaj mówili w dolarach i miesięcznie.
+ Ja wam mogę przeliczać. 32 tysiące, 35 tysięcy dolarów. To jest tak w okolicach 120 tysięcy złotych.
+ Tak, co miesiąc po prostu wydajecie taki hajs na infrared. I to wcale nie jest dużo, bo mamy też klientów, którzy wydają o wiele, wiele więcej.
+ Na przykład 10 razy więcej. Natomiast te 32 to już jest coś, co najczęściej jak widzimy taką kwotę, to uruchamia się tryb detektywa.
+ Jest się nad czym pochylić.
+ Bo zazwyczaj wtedy zaczynamy... u nas w TSH, ja zaczynam tak naprawdę tutaj albo nasi devopsi, albo ogólnie po prostu, wiecie, nasi ludzie
+ zaczynają się interesować za co my właściwie tyle płacimy.
+ No bo to wiecie, to w skali gdzieś tam biznesu całego, który nie wiem, generuje tam miliony dolarów obrotu i tak dalej,
+ to faktycznie dla nich w dziale finansowo-księgowym czy jakimkolwiek innym taka kwota 32 tysiące to jest tam...
+ Wiesz, to bardzo często właśnie finansyści działy finansów mówią, że to jest tam promil, że to jest jakiś 1-5% całości kosztów.
+ I to jest pomijalne, a przynajmniej tak na to patrzą, że to jest pomijalne, gdzie dla nas, jak patrzymy po prostu na tę kosztę,
+ mówią "O nie, nie, nie".
+ Tak, a często, wiesz, to też widziałem takie rzeczy, że product ownerzy czy tam biznes ownerzy, ktokolwiek mówi do księgowości,
+ że AWS, GCP albo cokolwiek innego, musimy to mieć, bo na tym stoi cała nasza, nie wiem, cała nasza ta.
+ Więc one, czy tam oni z automatu to po prostu "Ok, AWS to płacimy", nie?
+ Chyba, że będzie jakaś anomalia typu, nie wiem, tu płacimy 30 koła, a nagle zapłacimy, nie wiem, 100 koła, nie?
+ To gdzieś im się coś tam zapala.
+ Tu generalnie jest ciekawy case, bo bardzo często działy finansów patrzą na koszty chmury jak na coś,
+ co po prostu trzeba wliczyć w marrze, nie? Że trzeba po prostu odpowiednio tam poodcinać i tak dalej i że suma sumarum to jest ten element, nie?
+ Mało kto tak automatycznie myśli, że możemy zmniejszyć te koszty znacząco i jednocześnie zwiększyć naszą marżowość, nie?
+ Natomiast w pewnych sytuacjach, w pewnych projektach właśnie coś takiego się robi, nie? I wtedy wchodzimy w taki...
+ Wtedy wchodzimy cali na biało.
+ Nie powiem, że tylko my, ale generalnie jest tak, że zazwyczaj firmy cloudowe zaczynają się tym interesować.
+ No i po prostu wchodzimy i patrzymy, co tak naprawdę się tam dzieje, bo kluczem do zrozumienia tak naprawdę tego, co możemy ściąć,
+ zawsze po raz z takim pierwszym elementem to będzie ustalenie, co tak naprawdę ta nasza aplikacja robi,
+ które elementy infrastruktury są niezbędne i które z tych elementów na przykład muszą działać non stop,
+ które nie muszą działać non stop, które są odpalane co jakiś czas i też fajnie wiedzieć,
+ czy na przykład są rzeczy, które są niezmienne od wielu lat, bo to jest taki najciekawszy punkt, nie?
+ Nawet my jako TSH, jako Software House, my też mamy swoją infrę na AWS, nie? Nie płacimy 32 tysięcy,
+ ale swego czasu kilka tysięcy płaciliśmy dolarów miesięcznie i dopiero niedawno wpadliśmy na taki pomysł,
+ że pora zrobić trochę inwentaryzację, weszliśmy po prostu na naszą infrę z DevOpsami,
+ po prostu element po elemencie, serwer po serwerze, patrzeć po co nam to, co to jest, po co nam to
+ i czy musi być w takiej formie, jakiej jest, nie? Każdy element po prostu analizowaliśmy
+ i wyszło nam tam, że nie wiem, 10 serwerów, to są takie, które mamy od 5 lat i one po prostu muszą być,
+ bo to są jakieś takie nasze kluczowe, strategiczne systemy, to samo nam wyszło u tego klienta, nie?
+ Że patrzymy i mówimy, dobra, ten, ten, ten serwer musi tak być, ta, ta, ta baza, dokładnie tak samo.
+ Taki cache, taki elastic cache tutaj, wszystkie te rzeczy takie sztywne, patrzysz na to i nagle ci wychodzi,
+ że nie wiem, musisz mieć 50 EC2 takiego rozmiaru, 10 takiego, 5 baz takiego i tak dalej i tak dalej.
+ I wiesz, że musisz to mieć, bo przez ostatnie lata się to nie zmieniało i przez następne też się na pewno nie zmieni.
+ Dokładnie, wiesz, że to ma być, to musi być, to się nie zmieni. Jedyna sytuacja, kiedy to by się mogło zmienić,
+ to jak, nie wiem, nagle byśmy spadli albo przestalibyśmy się skalować, albo byśmy się przeskalowali w dół, nie?
+ I to jest mega istotne, żeby to wiedzieć, bo większość providerów chmury, my akurat tutaj najbardziej
+ pewnie czujemy się z AWS-a oczywiście, więc mówimy z punktu widzenia AWS-a, ale ma coś takiego jak
+ specjalne oferty, które są takimi ofertami długoterminowymi, że na przykład z góry, wiecie, podpisujecie kontrakt,
+ że przez rok będziemy opłacać 20 serwerów. Takich konkretnie serwerów tam dokładnie podejmujemy decyzje,
+ jaki serwer, z jakiej grupy, jakie rozmiary i tak dalej i tak dalej. Będziemy to opłacać przez rok.
+ Chyba te programy są pomiędzy rokiem a trzy z opcją, czy chcecie płacić upfront, czy nie chcecie płacić upfrontu.
+ Zazwyczaj jest tak, że jeżeli coś płacimy na starcie więcej z góry, to procentowo taka roboczo godzina tego serwera,
+ tego czegoś jest niższa, nie? Więc tam nie pamiętam, jak wyglądała ta matryca, ona gdzieś jest dostępna
+ na stronkach, czy to AWS-a, Azura, czy gdzieś, ale w dużym uproszczeniu pamiętam, że tam chyba były
+ zniżki od 38% do 61%, coś w tym stylu.
+ To jest całkiem sporo.
+ No tak, i wiecie, to jest kliknięcie. To jest kwestia, wchodzisz w panel, wyklikujesz zamówienie i od tego,
+ od tej godziny zaczynasz płacić mniej. I wiecie, to są kosmiczne koszty, nie? Bo to są na przykład wartości,
+ gdzie w naszym przypadku, w którymś momencie poprzez analizę tej architektury, instancji, serwerów
+ i wprowadzeniu właśnie tych takich saving costs działań, zeszliśmy u tego klienta z 32 tysięcy, mniej więcej,
+ na około 10, 20 tysięcy dolarów co miesiąc.
+ Co miesiąc, właśnie, bo to jest ważne. 20 tysięcy dolarów, 80 tysięcy z was, tak szybko licząc.
+ Po prostu, wiesz, paroma kliknięciami to nie jest mega skomplikowana robota, natomiast jak już wiesz,
+ gdzie to go szukać, to to jest chwila pyrk, pyrk, pyrk zrobione. Jest taniej.
+ No tak, i w tym przypadku, wiesz, to klienci będą wdzięczni, a nawet jak ktoś ma, wiesz, swój produkt czy coś,
+ no to znalezienie takich oszczędności. Ja wiem, że właśnie w skali gdzieś tam firmy to się może wydawać niewiele,
+ ale jednak to jest, nie wiem, jakieś tam etaty ludzi opłacone, cokolwiek innego można opłacić.
+ Wyobraź sobie, 20 tysięcy miesięcznie, to nie wiem jakie teraz są, to akurat nie był klient ze Stanów,
+ ale wydaje mi się, że swego czasu w Stanach jakaś taka średnia zarobków w IT, to tam było, nie wiem,
+ 80-90 tysięcy rocznie, coś w tym stylu, to to jest dwóch devów. Tak naprawdę masz dwóch deweloperów,
+ dobrych deweloperów prawdopodobnie, którzy mogą budować ci feature.
+ Tak, za samo to, że sobie kliknęłeś.
+ Tak, za kliknięcie, najlepsze kliknięcie ever.
+ Best click ever.
+ Wyobraź sobie, jaka konwersja tam poszła momentalnie.
+ To jest dobre.
+ To nie są odseparowane przypadki, bo generalnie takie zrozumienie, co masz, to jest klucz naprawdę do wszystkiego,
+ bo tutaj akurat mieliśmy sytuację, kiedy powiedziałbym większość rzeczy naprawdę była używana.
+ Teraz wyobraź sobie sytuację, że okazuje się, że większość twojej infry to jest w sumie jakaś tam pozostałość po czymś.
+ I tak po prostu za to płacisz, to tam wisi.
+ Zmierzasz do kolejnego klienta.
+ Zmierzam do kolejnego klienta, dokładnie tak jest.
+ Bo mieliśmy też inny ciekawy przypadek, kiedy tak magicznie patrząc na koszty w takim rozłożeniu całorocznym,
+ zaczęło nam wychodzić, że one tak coś zbyt stabilnie rosną.
+ Że patrzycie sobie na wykresy, macie normalne słupki i widzicie, że jest 5, 7, 9, 11, 13.
+ Coś jest nie tak, coś tu nie gra, bo jak jeszcze sobie nałożycie na to, jak szybko rośniecie, ilu userów macie w danym momencie,
+ albo nie wiem, ile rzeczy procesujecie i widzicie, że te liczby się nie zgadzają.
+ Macie metryki.
+ Jedno jest stałe, a drugie rośnie, no to jest coś nie tak.
+ Że coś tu nie gra. Na bieżąco po prostu to widać, że coś tu nie gra, bo jeżeli nie ma jakiegoś tam połączenia,
+ jakiejś korelacji pomiędzy tymi danymi, że da się to przewidzieć, to znaczy, że gdzieś jest problem.
+ Tak samo wiesz, jak potem masz w aplikacji jakieś wycieki danych, dopłynąć itd., to tak samo działa infra.
+ Też musisz sprawdzić, czy tam wszystko jest na pewno okej, czy nie ma tam jakiegoś nadużycia zostawiania
+ właśnie jakichś syfów itd.
+ Wiesz, że czasami te rzeczy, które zostają, to czasami nie jest po prostu nasza zła wola.
+ To bardzo najczęściej nie jest nasza zła wola.
+ Czasami to jest...
+ No wątpię, żeby ktoś sobie, wiesz, świadomie budował rachunek większy na infra.
+ No wiesz, no ja tam sobie czasami lubię wejść na AWSa i kliknąć postaw sobie tam, nie wiem, EC2 za 500 dolarów miesięcznie.
+ Pomogę.
+ Pomogę.
+ Bo mnie stać.
+ Ale tak na serio, tak na serio, to tak, no ludzie nie robią takich rzeczy specjalnie, nie?
+ A okazuje się, że są takie sytuacje, kiedy w ogóle nawet np. robiąc jakiś poziom automatyzacji,
+ nie weźmiemy pod uwagę jakiegoś przypadku i tak zostanie.
+ Mieliśmy dosłownie klienta, którego jedna z głównych części systemu to był taki pipeline workflow renderujący pomieszczenia.
+ Wyobraźcie sobie, nie wiem, macie jakiś tam edytor, projektanta webowego pokoi.
+ Na końcu chcecie mieć ładny render, który można, nie wiem, zaprezentować komuś rodzicom, znajomym.
+ Tak będzie wyglądać moja chata, tak będzie wyglądać, nie wiem, moja kuchnia i tak dalej, nie?
+ No wszystko fajnie, tylko to wymaga mocy obliczeniowej.
+ Zazwyczaj takie rzeczy robi się na GPU.
+ Jeżeli ktoś chce wiedzieć taką najbardziej podstawowa informacja kosztowa, chmurowa,
+ instancje na procesorach są o wiele tańsze niż na GPU.
+ Kto by pomyślał?
+ To jest kosmiczna różnica, to jest, wiecie, najtańsza instancja na CPU to chyba teraz jest, nie wiem,
+ 6 dolców miesięcznie, 7 dolców miesięcznie, coś koło tego.
+ Najtańsza na GPU wydaje mi się, że zaczyna się koło setki dolarów miesięcznie.
+ Mała różnica.
+ No taka.
+ Czyli tych, wiesz, kilkudziesięciu tysiącach.
+ No dokładnie, wiesz.
+ Kto by tam liczył?
+ Dokładnie, wiesz, ile to mocy kosztuje, jest warte swojej ceny, nie?
+ Natomiast to ma pewien problem, nie?
+ Że wyobraź sobie, że zaczynają ci się takie serwerki zbierać po prostu.
+ Jeden, drugi, trzeci, czwarty, piąty, nieaktywne, one po prostu...
+ Są.
+ Są.
+ Jak wejdziesz w panel, to będzie ci pokazane, że jest available, czyli...
+ Jest dostępny dla ciebie.
+ Jest dostępny.
+ Jak wejdziesz dopiero w metryki tego, w monitoring, to zobaczysz, że w sumie to od dwóch miesięcy
+ albo dziesięciu miesięcy to jest płasko.
+ Nic. Tam co jakiś czas jest taki spike.
+ Ten spike oznacza, że wtedy był automatyczny update systemu.
+ Sterowników do karty graficznej.
+ Na przykład.
+ Koniec, nie?
+ I, wiesz, wyobraź sobie, że to ci się zaczyna pojawiać tego coraz więcej, coraz więcej, ale nie masz w ogóle...
+ Nie wiesz o tym.
+ Nie wiesz o tym, nie?
+ I wiesz, my tak naprawdę w którymś momencie zaczęliśmy się interesować.
+ Czemu nam ta ilość tych instancji rośnie, albo w jakimś stopniu widzimy, że jest ich więcej,
+ a jednocześnie liczyliśmy sobie takie roboczo godziny procesowania, nie?
+ Ile mamy takich jobów, które naprawdę odpaliliśmy do przeprocesowania?
+ Ile one zajmowały?
+ I czy to jest realne, że mając tam, nie wiem, 600 serwerów powinniśmy mieć...
+ Że mając tyle godzin powinniśmy mieć 600 serwerów, nie?
+ No i wyszło, że nie.
+ Bardzo szybko wyszło, że nie.
+ Wiesz, zaawansowana matematyka, dodawanie i mnożenie.
+ I to pewnie w głowie.
+ I to w głowie.
+ Jezu.
+ Wiem, trudne zadanie.
+ Wiesz, teraz wszyscy się śmieją, że wiesz, jak ja chodziłem do podstawówki, Ty też,
+ bo Ty też jesteś stary, żeby nie było, to nauczyciele nie pozwalali korzystać z kalkulatorów,
+ bo "Yy, co? Całe życie będziesz wnosił kalkulator w kieszeni?"
+ No i jednak nosimy kalkulatory w kieszeni.
+ Teraz to normalne osoby to nie mają kalkulatora, tylko bierze się iPada.
+ No tak.
+ Daje się te...
+ Przepraszam, przepraszam.
+ iPada to dopiero od tej wersji, bo poprzednia wersja nawet nie miała zwykłego kalkulatora,
+ dlatego mówię, że teraz to się pisze tam, wiesz, całkę i dostajesz wynik.
+ I dostajesz wynik, no dokładnie, dokładnie.
+ To jest przyszłość.
+ No, a nie tam jakieś w głowie liczenie.
+ Ale widzisz, my tu tylko matematyka prosta, dodawanie i mnożenie.
+ I tak jestem rozdumny.
+ Dziękuję.
+ Nie potrzebowaliśmy kalkulatora, aczkolwiek dla pewności odpalaliśmy kalkulator AWSA.
+ On tam jeszcze te znaczki do Lara dodaje.
+ Tak, żeby się upewnić, że na pewno dobrze policzyliśmy.
+ Wiesz, dwa plus dwa, że naprawdę to jest cztery.
+ Tak, i naprawdę to kosztuje 11 tysięcy dolarów.
+ No tak.
+ No i żeby było śmieszniej, wiesz, wyszło nam w którymś momencie, że te naprawdę mamy bardzo dużo takich śmieciowych instancji
+ i one wynikały z konkretnego problemu, nie?
+ Że była pewna sytuacja, był taki, nazwijmy to, case w tej aplikacji,
+ że jeżeli w trakcie tego pipeline'u wystąpił bardzo specyficzny błąd,
+ to pipeline się zatrzymywał, kończył się, instancja zostawała.
+ Bo wiesz, sama zabawa, samo jak to działało, to było bardzo proste.
+ Odpala się proces, setupuje instancje, wrzuca dane, żeby przeprocesowało.
+ Jak kończy się pozytywnie, to się wyłącza.
+ Pozytywnie.
+ Chyba, że nie skończy się pozytywnie, to wtedy...
+ Ale jak może się nie skończyć pozytywnie? To jest nierealne przecież.
+ No i tak se leży.
+ No więc tak, tak sobie leżało.
+ Ale to nie my robiliśmy, to nie my robiliśmy.
+ Nie, nie, nie, to nie był nasz twór, my to znaleźliśmy, żeby nie było.
+ Tak, wiem.
+ My odkryliśmy, że coś jest nie tak i dlaczego to się wywala, nie?
+ Na pewno coś Hindusi.
+ Nie wiem kto to robił, ale wyglądało to ciekawie.
+ No i wiecie, to jest w zależności od skali takie właśnie zrozumienie,
+ trochę korelacja metryki do aktualnych kosztów infry.
+ Jeżeli to nie idzie w parze, to naprawdę można dużo zaoszczędzić.
+ Bo tutaj mówimy o przypadku, gdzie sama ta zmiana spowodowała,
+ że za ten pipeline sumarycznie płaciliśmy w którymś momencie około 70 tysięcy,
+ a skończyliśmy tak na około 30 tysiącach dolarów miesięcznie.
+ Miesięcznie, właśnie, to jest dość istotna informacja.
+ Więc w przeliczeniu na deweloperów czterech.
+ I to dobrych.
+ I to dobrych.
+ Więc wiesz, niby prosta rzecz, trochę nam to zajęło, żeby być szczerym,
+ to już nie jest takie kliknięcie batona.
+ No tak, to trzeba zrobić całą analizę wszystkiego, sprawdzić.
+ Tak, tak, tak.
+ I podpiąć metryki na przykład, jeżeli ich nie masz, to jest właśnie dość kluczowe,
+ że jeżeli nie macie o metrykowanego systemu, to prawdopodobnie będzie...
+ Ciężko będzie to wyłapać.
+ To jest prawdopodobnie niemożliwe do wyłapania.
+ To wtedy serio, to wtedy na etapie gdzieś tam księgowym albo jakimś tam innym,
+ gdzie faktycznie ktoś zauważy, że ta kwota rośnie i zada jedno pytanie.
+ Hej, a czemu te serwery co miesiąc kosztują więcej?
+ To jest jedyna opcja.
+ I wtedy, o, kosztują więcej co miesiąc? Jak to?
+ Serio?
+ No już sprawdzam.
+ Nie, wydaje się Pani.
+ Pewno tak nie jest.
+ One na pewno kosztują tyle samo.
+ Przecież my tam nic nie robimy.
+ I wiesz, ale to dało naprawdę do myślenia momentalnie całemu zespołowi,
+ że może jest więcej takich miejsc, może więcej jest takich obszarów, gdzie coś tutaj nie gra,
+ może warto po prostu spojrzeć.
+ I generalnie w którymś momencie wchodzisz też w taki tryb rozkminy,
+ czy nasza architektura, którą obecnie mamy, czy nie da się tego zrobić lepiej i taniej, nie?
+ Zawsze da się zrobić lepiej. Czasami da się zrobić drożej.
+ Czasami lepiej równa się drożej.
+ No ale akurat w kosztach infry bardzo często takim, powiedziałbym, trudniejszym już przykładem
+ i też wymagającym dość ciekawej wiedzy to jest
+ zmodernizować istniejący system w taki sposób,
+ żeby jednocześnie skalował się lepiej i był tańszy.
+ I my umiemy robić takie rzeczy.
+ Czasami nam wychodzi.
+ Tak.
+ Czasami nam wychodzi, nie? Ale, ale na prawdę.
+ Tratko, ale jedno.
+ Ale naprawdę jest taki case, gdzie i wiecie to są, to moim zdaniem procentowo są największe zyski.
+ Praktycznie zawsze to będzie największy zysk, taka zmiana architektoniczna.
+ To będzie kosztowne jednorazowo, bo trzeba to zdewolopować bardzo często,
+ zrobić jakieś podejście architektoniczne, zrobić jakiś plan, rozkminić całą tą modernizację,
+ ale najczęściej to ostatecznie, jeżeli to będzie celem, to to ostatecznie tak naprawdę obniży te koszty bardzo znacząco.
+ No i da się to policzyć, nie? Tutaj właśnie w tym przykładzie, co gdzieś tutaj mamy teraz,
+ to da się ewidentnie policzyć, wiesz, ile zaoszczędzisz, wiesz, ile ci to będzie kosztować.
+ Inwestycja, nie wiem, zwrot 3 lata, 4 lata, 5 lat już, nie?
+ Ale tak, dokładnie. Mówimy na przykład o case, gdzie około 30 tysięcy schodzimy na dwa, nie?
+ 28 tysięcy miesięcznie do przodu, liczysz, ile taki projekt będzie trwał, nie wiem,
+ potrzebujesz 5, 6, 7 miesięcy, żeby go wykonać, taki będzie koszt,
+ czyli po tym okresie tak naprawdę, ile, tylko i wyłącznie za rok.
+ Też prosta matematyka, powiem sobie szczerze, bardzo.
+ Tak, też prosta.
+ Dodawania, odejmowania i mamy to.
+ My tu generalnie tylko używamy dodawania i odejmowania.
+ No raczej.
+ Tak, na tym polega optymalizacja kosztów w chmurze.
+ Jeszcze sobie dodajemy, a innym odejmujemy.
+ Jeszcze odejmowanie się przydaje, dokładnie.
+ Tak.
+ Odejmowanie i procenty, to jest taki poziom matematyki potrzebujemy.
+ Po procentach się trudniej liczy, ale...
+ Nie takie procenty, ale generalnie tamte też się mogą przydać czasami.
+ To już potem, jak się uda dobrze policzyć, to wtedy można...
+ Tak, dokładnie, dokładnie.
+ No ale wiecie, zmiana architektury, to jest moim zdaniem super ciekawy temat
+ i takie dwa ciekawe przypadki, które sobie rozważaliśmy swego czasu.
+ Jeden, to jest właśnie ten, o którym wcześniej wspomniałem, z około 30 do 2 tysięcy.
+ Wyobraźcie sobie, że macie system, który za każdym razem, za każdym razem,
+ jak onboardujecie nowego klienta, to setupuje osobną instancję, np. WordPressa.
+ Marzenie każdego dewelopera.
+ Marzenie każdego. Jestem pewien, że każdy deweloper marzy o tym, żeby mieć własną,
+ setupowalną instancję WordPressa, tylko dla jednego klienta.
+ I potem, jak ten klient oczywiście przechodzi i mówi, że chciałby jakieś aspekty
+ kastomizacji może.
+ O tak, idealnie.
+ Nie ma lepszego projektu.
+ No ale wiesz, projekt może fajny, ale koszty chmury już nie.
+ [śmiech]
+ Ile, tyle kosztuje szczęście po prostu.
+ Rozumiem, że developer experience jest bardzo ważne i dużo się za to płaci.
+ Natomiast tutaj ten koszt, to jest około 30 tysięcy i stopniowo rośnie.
+ [śmiech]
+ Żałujesz mi po tylu latach?
+ Andrzej, Tobie bym nigdy nie żałował.
+ Tobie bym nigdy nie żałował.
+ Natomiast wiesz, było mi przykro, było mi żal wszystkich devopsów, które musiały te setki
+ czy tam tysiące instancji WordPressowych pilnować, nadzorować, zarządzać nimi.
+ To była trudna robota.
+ A rzeczywiście po prostu, wiecie, często najprostsze rozwiązanie,
+ bo to teraz, żeby dobrze zrozumieć, nie?
+ To nie chodzi o to, że to rozwiązanie było złe, to rozwiązanie moim zdaniem było bardzo dobre.
+ W momencie, kiedy zostało tworzone, kiedy liczył się Time to Market na przykład,
+ żeby szybko coś takiego zrobić, to to jest super pomysł.
+ Za każdym razem pojawia się nowy klient, setupujemy, budujemy pipeline,
+ który setupuje nową instancję WordPressa i tam się dzieją...
+ Jest tak, zarabiamy na tym kase, stać nas na to i tyle.
+ Kiedyś w momencie dochodzi do takiego wniosku, że może to nie jest najbardziej efektywny sposób
+ i że long term, na przykład jak będziemy mieli 10 tysięcy klientów,
+ to pojawi się albo problem kosztów, aczkolwiek to jest akurat znikomy problem,
+ bo wrzucasz to w cenę i w marżę i super.
+ Ale na przykład może się okazać, że będziesz miał problemy z...
+ Utrzymaniem tego.
+ Utrzymaniem to jedno, ale w którymś momencie wchodzi się...
+ Życzę wszystkim osobom, które tu słuchają, żeby miały kiedyś projekt,
+ gdzie firma, gdzie właściciel chmury publicznej jakiejś tam AWS, Azure bądź GCEP
+ mówi wam, ale my już nie mamy takiej ilości serwerów, bo mieliśmy taki case.
+ Wtedy odkrywacie, że musicie mieć coś postawionego nie tylko na AWS,
+ tylko gdzieś indziej na przykład.
+ Takim casem bardzo często do niedawna były instancje GPU,
+ to tak w kontekście poprzedniego klienta.
+ I rzeczywiście był taki trochę deficyt.
+ No i teraz wyobraź sobie, że w którymś momencie to jest twój hard limit,
+ nie możesz iść dalej.
+ I koniec, no.
+ Nie skalujesz się już, nie ma opcji.
+ Masz tutaj klienta, który mówi, no ja potrzebuję 100 tysięcy, a ty mówisz panie.
+ Z czego?
+ Nie ma opcji.
+ Koniec.
+ No nie, no.
+ Halo, GCEP?
+ Tak, 100 tysięcy prosimy.
+ O nie, ma iść do AWS-a.
+ To wiesz, i tak właśnie potem powstają przetargi, że trzech głównych właścicieli chmury
+ ze sobą się zgaduje, żeby zapewnić te 100 tysięcy.
+ 33 tysiące tu, 33 tysiące tu, 33 tysiące tu.
+ Ale w ogóle może architekci, którzy wymyślają tą infrastrukturę,
+ właśnie tak, że ona tak rośnie, albo że te koszty tak rosną, to są tajne agenci.
+ Na przykład AWS-a, wiesz co chodzi.
+ Wiesz, taki, tak jak masz tajemniczy klient, nie, który przychodzi,
+ to masz taki tajemniczy deweloper, który wiesz, pompuje to tak.
+ Dobra, stary, wypompowałem tam 50 tysięcy dolarów miesięcznie.
+ Mogę się już zwolnić?
+ Tak, tak, możesz się zwolnić.
+ Na to nie wpadłem, ale właśnie teraz mi dałeś do zrozumienia,
+ że w sumie właśnie architekci Cloudowi to mogą być tacy konsultanci Avonu.
+ No, dokładnie, dokładnie.
+ To jest, to jest, ej, to jest kompletnie nowy sposób patrzenia na tą rolę.
+ Kolejny biznes stary.
+ Jezu, tyle, tyle lat się, tyle lat zrobiłem to źle.
+ No, nie w tą stronę, nie stąd bierzesz pieniądze.
+ Jeżeli ktoś z AWS-a to słucha, to...
+ Wiemy, jak to robić lepiej.
+ Śmiało, śmiało można wysłać do mnie maila.
+ Andrzej też czeka.
+ No, natomiast rzeczywiście, po prostu mieliśmy taki moment,
+ kiedy nawet ten klient zaczął się zastanawiać, czy to naprawdę musi tyle kosztować, nie?
+ Czy naprawdę musimy mieć tyle tych WordPressów?
+ W ogóle mieliśmy każdego z nich, wiesz, o metrykowanego i widzieliśmy,
+ że tak naprawdę realna ilość wejść na te systemy,
+ bo to były takie dość specyficzne systemy,
+ które raczej były stworzone dla konkretnych grup odbiorców,
+ to byli chyba studenci, uniwersytetów, uczelni itd.
+ Więc, wiecie, na takie systemy to się wchodzi przed sesją, po sesji i tyle, nie?
+ Nie wchodzimy, kurde, sprawdzać sobie ocen codziennie, nie?
+ A nawet jak już na pewno nie jesteśmy tam załączeni non stop
+ i, nie wiem, to nie potrzebuje takiej mocy obliczeniowej tak naprawdę, nie?
+ No i wtedy pojawił się magiczny pomysł. Może to przepiszemy.
+ To jest...
+ Potrzymaj mi piwo.
+ To jest pierwszy raz, kiedy jak usłyszałem to, to stwierdziłem, to jest dobry pomysł.
+ [śmiech]
+ To jest naprawdę dobry pomysł, żeby spróbować to przypisać, nie?
+ I wiecie, zamiast 30 tysięcy WordPressów zmieniacie architekturę w taki sposób,
+ żeby się skalowała horyzontalnie, jedna aplikacja, wielu klientów, każdy podpięty pod swoją domenę,
+ która tak naprawdę określa, do czego, kto ma dostęp itd., itd.
+ Budujecie taką apkę na jakimś, zamiast WordPressa, na jakimś server-side renderingu, nie wiem,
+ na Nexcie, na Nukecie, na SvelteKicie, deployujecie to na jednej instancji,
+ podpinacie jedną bazę danych, odpowiednio to skalujecie, żeby były repliki, żeby były multi-azety,
+ żeby w razie czego, jak jest większy ruch, to automatycznie dochodziły nowe serwerki.
+ I okazuje się, że koszty tego, tak, żeby to było efektywnie, to będzie coś, koło, nie wiem,
+ maksymalnie 2 tysięcy przy takiej skali, nie?
+ No i da się zaoszczędzić prawie 30 kola dolarów na miesiąc?
+ No da się, nie? Tylko oczywiście, jak koszt tej inwestycji jest o wiele większy,
+ to kompletnie nie jest coś, gdybym miał startować nowy projekt, to to jest ostatnia rzecz,
+ o którą bym się martwił, czyli jak zoptimalizować koszty, jak jeszcze nie mam klientów.
+ No, dokładnie.
+ Zacznijmy od optymalizacji ilości klientów.
+ W górę.
+ Aaaa.
+ Tu popełniłeś błąd, Andrzej.
+ O, to chodziło.
+ To idzie w górę, a nie w dół.
+ A ja optymalizowałem koszty po prostu.
+ Nie, naprawdę. Nie ma sensu myśleć o kosztach na samym początku, kiedy...
+ Znaczy, jak to będzie twój problem, że cię nie stać na inf,
+ w sensie to nie powinno cię być nie stać, ale że ta infra jest po prostu droga,
+ to znaczy, że twój biznes całkiem dobrze idzie, że masz tyle klientów,
+ że są w stanie cię wygenerować te koszty, nie?
+ O ile ktoś naprawdę nie popełnił jakiegoś głupiego błędu, typu, nie wiem,
+ dał komuś dostęp do publicznego S3 i wszystko pchał przez to i data transfer
+ będzie kosztować tonę albo, nie wiem, zbudowałeś appkę do trackowania Pokemonów.
+ Właśnie to samo chciałem powiedzieć, że znam takich ludzi.
+ Ja też znam. Nie wiem, jak można popełnić taki błąd,
+ żeby sobie wystawić po prostu bazę danych publicznie i sobie do niej strzelać
+ SQL-em z kompa z domu, nie?
+ Kto Boga temu zabronił?
+ Najdroższe Pokemony ever.
+ Ale o ile nie zrobicie takich głupich rzeczy,
+ to naprawdę koszty w większości przypadków nie będą problemem.
+ No chyba, że, wiesz, ktoś wam przyjdzie i wpadnie na genialny pomysł,
+ żeby na appkę, która, nie wiem, ma sterować landing page,
+ postawimy wam cały klaster Kubernetes-owy, nie?
+ Kiedyś się rozwinie.
+ Kiedyś się rozwinie, tak. Robienie rzeczy na przyszłość to jest takie.
+ Kiedyś się przyda.
+ Ale właśnie to jest dobre, co powiedziałaś.
+ Robimy tu i teraz, nie patrzymy w przyszłość, tak, w sensie patrzymy, ale...
+ Grunt to robić tak, żeby się nie zablokować w którymś momencie.
+ Po prostu to jest jedyna rzecz, którą trzeba wiedzieć, nie?
+ A taka najbardziej, może zaskakująca
+ odpowiedź i stwierdzenie dzisiaj,
+ w obecnych czasach naprawdę ciężko jest zrobić appkę, która się totalnie nie skaluje.
+ To trzeba mieć talent. Po prostu trzeba mieć talent,
+ bo, tak brzydko mówiąc,
+ dodać dodatkowy serwer to zawsze można, nie?
+ Jeżeli jesteśmy, zakładamy, że jesteśmy w chmurze publicznej,
+ AWE, z jakimś coś w tym stylu, nie?
+ Nawet jeżeli zrobimy najgorszej skalujący się system ever, nie?
+ O tak, to zawsze to można powiększyć.
+ To po prostu dodajemy dodatkowy serwer i już obsługuje więcej.
+ Jedyny case, kiedy to nie będzie działać, to jeżeli zrobimy appkę
+ w taki sposób, że jest 100% stateful, nie?
+ Ale nawet wtedy da się zeskalować. Są do tego techniki, nie?
+ Więc to jest naprawdę trudne, żeby w ogóle nie zrobić systemu, który się nie skaluje.
+ Natomiast w większości przypadków, nawet jeżeli, nie wiem,
+ cokolwiek zbudujemy, to prawdopodobnie w jakimś tam stopniu skalowalne jest.
+ Pytanie, czy nas na to stać.
+ Albo czy nasi klienci chcą za to zapłacić.
+ No to jest właśnie drugi temat, nie?
+ Że czasami po prostu można to przerzucić na klientów, jest spoko, nie?
+ Tak, ale to jest też dobry aspekt, nie?
+ Żeby właśnie, znaczy ja wiem, że to może nie ta część deweloperska,
+ ale właśnie patrzenie na te koszty i przerzucanie to do marży, to jest jak najbardziej słuszne podejście.
+ I wiesz, to jest też ciekawy case z punktu widzenia innego projektu, który mieliśmy.
+ Kolejnego, nie? Gdzie właśnie ta różnica kosztów, w zależności od zastosowanych rozwiązań,
+ będzie, przy konkretnej skali, będzie ogromna, nie?
+ Bo budowaliśmy taki system do przetwarzania, robienia analityki artykułów.
+ Czy to na blogach, czy na stronach z newsami, wiecie, przykładowo analityka serwisów
+ typu, nie wiem, ONET, WP i tak dalej, i tak dalej.
+ Nie po prostu każdy artykuł, który masz, badasz pod kątem miliona różnych metryk, nie?
+ No i wiecie, procesowanie tego to jest tak naprawdę taki jeden ogromny data pipeline,
+ że bierzesz po prostu, wyobraź sobie, że bierzesz sitemap z jakiejś stronki, masz tonę linków
+ i teraz każdy z nich po kolei powiesz, przeanalizuj, przeprocesuj milionem różnych rzeczy.
+ Jeżeli analizujesz jeszcze jakieś, nie wiem, obrazki, co tam się znajduje, no to sentyment,
+ to zajmuje czasu, nie?
+ Bierzesz takich, nie wiem, 10 tysięcy podstron, przeanalizowałeś i teraz ile to będzie kosztować, nie?
+ I jak to zrobić, nie? My zaczynaliśmy architekturą taką bardzo serverlessową.
+ Serverless jest tani, tak wszyscy mówią, to nie do końca jest prawda.
+ Do pewnego momentu będzie tani.
+ Do pewnego momentu jest tani, nie? To jest fajna rzecz, żeby budować na starcie szybko
+ i to jest fajna rzecz, że jeżeli nie masz dużego ruchu na starcie, to jest super tani.
+ Jeżeli ten ruch zacznie ci rosnąć i nie przeniesiesz tych kosztów na użytkowników,
+ to już przestaje być tak fajnie, ale generalnie, wiesz, serverless przy takich systemach bardzo dużego obciążenia,
+ o ile nie zależy ci na obsłudze takiej ogromnej ilości spikeów, peaków, które są nagłe,
+ to będzie drogi, nie?
+ I różnica pomiędzy zbudowaniem tego systemu na serverlessie kontra w innych rozwiązaniach,
+ na przykład zamiast używać serverlessa do procesowania takiej ilości artykułów,
+ żeby tu właśnie wszystko zrównoleglić, to wiesz, moglibyśmy postawić sobie system oparty,
+ nie wiem, o jakiejś kontenery, kolejki, jakieś message-brokery.
+ Setupowalibyśmy tą infre sami, zarządzalibyśmy ją, ona by nie była per artykuł,
+ który jest procesowany tak naprawdę, tylko wiesz, jeden serwer, który procesuje ileś tam,
+ jak widzimy, że jest za dużo tego, to dodajemy kolejny i tak dalej.
+ Kontra, architektura oparta o tak zwane spot instances, to jest ciekawy myk.
+ To jest architektura, która mówi ci, że ty chcesz zapłacić za jeden serwer maksymalnie za godzinę tyle.
+ To ty mówisz, że ja nie wiem, chcę zapłacić.
+ Tak, daję po prostu bid i mówię, chcę zapłacić 10 centów za godzinę.
+ Jeżeli w danym momencie, w zależności dynamiczny, wiecie, cennik AWS-owy czy tam chmurowy,
+ jeżeli w danym momencie jest na to możliwość, jest, nie wiem, na tyle dużo,
+ to jest w ogóle ciekawy case, bo AWS właśnie w taki sposób minimalizuje sobie koszty tych nie...
+ Tak, ibleowych.
+ Nieużywanych instancji, po prostu mówią, "Ej, dobra, one są nieużywane, to je wystawmy na aukcje".
+ No, pójdźmy je tyle, żeby się za prąd pokryło i tyle.
+ Jeżeli widzą, że mają dużo takich instancji, to ta cena idzie w dół.
+ Wystawiają je 10 centów do starych.
+ Jak ktoś chce zeptymalizować 10 tysięcy WordPressów nagle, no to trochę im zostało.
+ Niestety, sorry. Sorry, czasami optymalizujemy w dół, nie w tym kierunku.
+ No właśnie.
+ Ale, wiesz, wyobraź sobie po prostu, że możesz coś takiego zrobić.
+ I jedyna wada tego rozwiązania jest taka, że jak ta cena średnia pójdzie wyżej
+ i wypadnieś z tej, nazwijmy sobie, z tych ram, w których mogą ci to sprzedać,
+ to mówią ci "za 15 minut zabieramy ci serwer".
+ No, więc na pewno nie jest to fajna rzecz do trzymania swojej najbardziej krytycznej infrastruktury i strony.
+ No.
+ Ale jest totalnie fajna, jeżeli masz procesować coś, co na przykład wiesz,
+ że w ciągu 15 minut od momentu dostania tego sygnału się zakończy, nie?
+ Czyli takie joby, które wiesz, że są, nie wiem, 5, 10, 15 minut max, nie?
+ I różnica tutaj jest kosmiczna, nie?
+ W którymś momencie wyszło nam, że do przeprocesowania tam chyba miliona artykułów
+ na lambdach byśmy płacili coś koło 20 tysi w dolarach miesięcznie.
+ Na serwerach wyszłoby nas tak koło 10 tysięcy dolarów miesięcznie,
+ ale gdybyśmy zeszli na spoty, to prawdopodobnie koło tysiaka.
+ No, to jest mega różnica, nie? To jest mega różnica, ale tu jest też fajna rzecz,
+ że nie musisz całości przynosić na spoty, nie?
+ Możesz sobie to pomiksować, trochę na EC2, trochę na spotach.
+ Najbardziej skalowalne i wrażliwe systemy buduje się i zoptymalizowane kosztowo
+ buduje się w tym takim sposobie hybrydowym, nie?
+ Patrzysz, ile masz takiego ruchu stabilnego, który jest niezbędny, nie?
+ I to jest, to jest ten, powiedziałbym, taka średnia average, znowu metryki,
+ trzeba mieć po prostu miary, monitoring, dobre, dobre tak naprawdę informacje o tym,
+ jak wygląda wykorzystanie waszego systemu w kontekście tam jakiegoś okresu czasu,
+ na przykład miesiąca, dwóch, trzech, czterech.
+ Bierzecie pewną bazę, to jest ten podstawowa ilość instancji, które potrzebujemy.
+ Na to wrzucamy sobie reserve to instances, kontrakt na 5 lat, 61% zniżki.
+ Następnie na wszystko ponad budujemy tak architekturę, tak system,
+ że skaluje się to przez spot instances, że cała ta dodatkowa rzecz,
+ czy jakieś procesowanie, które przychodzi ponad to, to już jest obsługiwane przez spoty,
+ czyli dajemy bida na 10 centów, czy tam 15, zostawiamy go i jesteśmy na etapie,
+ że okej, jeżeli przyjdzie dodatkowy ruch, to nie muszę kupować nowego serwera,
+ tak długo, jeżeli to nie będzie nasz baseline, tylko będzie obsługiwany przez spoty,
+ wyskaluje się, nie? A jeżeli bym miał mieć piki, naprawdę kosmiczne piki,
+ bo wiecie, postawienie spota, skonfigurowanie go, pomimo, że to jest automat,
+ to zazwyczaj, jak jest ten pik, to to już jest dawno po tym, jak to się może wydarzyć.
+ To już jest po piku, no.
+ Już dawno ludzie są na tym, na customer support.
+ Albo na stronie konkurencji.
+ Albo na stronie konkurencji, tak. Więc potencjalnie, jak wiemy, że możemy mieć takie piki,
+ to albo przygotowujemy się wcześniej, o ile wiemy, albo jeżeli przewidujemy,
+ że może być taka sytuacja, ale nie mamy 100% pewności na przykład,
+ to możemy sobie tę część workloadu zoffsetować na lambdy, na serverless, nie?
+ I w tym momencie mamy zapewnione wszystko i na 100% jest to w danym momencie
+ najbardziej zoptymalizowane kosztowo, jak się da, nie?
+ No, ma to sens. Kupa zaoszczędzonych pieniędzy.
+ Jest to skomplikowane? To standardowo znowu, nie jest to coś...
+ No, ale wiesz, no to jakby to nie było skomplikowane, to by nie było tak efektywne, kosztowo.
+ Tak, natomiast mówię, long term to jest bardzo opłacalne, short term no to jednak trzeba coś wydać
+ na starcie, to jest kosztowne. Na początku to jest inwestycja, która trochę kosztuje.
+ To nie jest inwestycja, którą proponuję każdemu na robić od day zero swojego projektu,
+ to jest to jest wydanie kasy w błoto, bo większość aplikacji to przez pierwsze pół roku,
+ rok to nawet nie wie, jaki ma realnie ruch i ilu będzie użytkowników, a dokładnie wiedzą,
+ ilu chcieliby mieć userów, ale nie wiedzą, jaki oni generalnie ruch generują, nie?
+ Bo najczęstszym takim dla mnie popełnianym błędem przy optymalizacji kosztów,
+ jak my się na przykład pytamy, to jaki macie tam wykorzystanie, nie? Ruch, nie?
+ I w jaką miarę dostajemy?
+ - Średnią miesięczną? - Monthly active users.
+ To jest bardzo fajna miara. Wiem, że Netflix ma bardzo dużo użytkowników aktywnych w miesiącu,
+ ja też jestem aktywny, raz w tygodniu oglądam jakiś jeden odcinek.
+ Ale niech teraz wszyscy ci użytkownicy w jeden dzień w miesiącu pooglądają jakiś jeden odcinek.
+ Pytanie ile jest takich sytuacji, nie? No właśnie, nie? Wiesz, jak my patrzymy na koszty,
+ to tak naprawdę dostaje miarę 10 tysięcy monthly active users,
+ to zakładam, no co co, wszyscy będą w tym przez cały czas non stop na tym samym poziomie, nie?
+ - No, dokładnie. - Super optymalizacja.
+ Więc potrzebujemy kluster Kubernetesowy na 10 serwerów, żeby to obsłużyć.
+ A potem się okazuje, że te 9 serwerów to po prostu stoi bezczynnie.
+ - Da się? - Da się, da się.
+ - A staćmy, ja to sobie kupię 10. - Były takie przypadki.
+ No dobra, ale wiesz co, tutaj też chyba dochodzimy do takiego punktu, że firmy powinny
+ i ludzie powinni pracować właśnie nad tą kulturą patrzenia na tę kasę, nie?
+ To jest w ogóle moim zdaniem kluczowe, że to, co niestety widzę, to, że zazwyczaj za ten hajs,
+ tym hajsem chmurowym to interesują się czasami działy finansów, ale rzadko, żeby było śmieszniejsze.
+ Rzadko, tak. Często interesują się DevOpsi w którymś momencie, jak są w projekcie,
+ ale widać, że rzadko, kiedy ktoś z developmentu na to patrzy, pomimo, że mają dostęp
+ i powinni mieć dostęp, bo tak naprawdę oni są główną przyczyną tego, że te koszty
+ albo idą w górę, albo idą w dół, nie?
+ No ale właśnie też wydaje mi się, że często jest taka, mimo wszystko, jeszcze nieufność
+ do tych deweloperów i nie zawsze mają ten dostęp, nie? A powinni mieć, chociażby do odczytu
+ powinni na to patrzeć, mieć tą świadomość, hej chłopaki, ta appka, którą zrobiliście,
+ utrzymanie jej miesięcznie kosztuje tyle.
+ Znaczy powinni mieć i nawet jak nie rozumieją, co tam się dzieje, to zawsze mogą zapytać, nie?
+ Tak, dokładnie, dokładnie.
+ To akurat jest ciekawe pytanie, nie? A dlaczego tyle płacimy, nie? Nie ktoś ci, kto to rozumie,
+ spróbuje wyjaśnić dlaczego tyle płacimy.
+ Przecież myśmy tego mieli tu nie obrabiać.
+ Tak, ale wiesz, my właśnie patrząc na rachunek, w którymś momencie zauważyliśmy,
+ że na przykład obrabiamy tekst nie tą metodą, głównie nie tą metodą, którą zakładaliśmy.
+ I wiesz, na przykład wykorzystywaliśmy serwis typu Textract z AWS, czyli wyciąganie taki OCR,
+ wyciąganie po prostu tekstu z dokumentów i wyszło nam, że zamiast, tam są dwa modele rozliczenia.
+ Za tekst i za strony. W którymś momencie wyszło nam, teraz nie pamiętam, który, który,
+ ale że jeden z nich zakładaliśmy, że będzie tańszy, a skończyło się na tym, że on jest droższy.
+ I to wiele. Nagle 10 razy mniej płacimy, tylko z tego, że zmieniliśmy tą jedną rzecz.
+ Efekt, rezultat, quality, jakość jest dokładnie to samo, nie?
+ Ale sposób rozliczenia i model kompletnie inny i nagle się to opłaca.
+ Ale nie wyciągnęlibyśmy tego, gdybyśmy nie spojrzeli dosłownie w rachunki, nie?
+ Zaczęliśmy rozwijać punkt po punkcie. Ty, a czemu my tu tyle płacimy, nie?
+ No, ta analiza to jest to coś, żeśmy się śmiali przed odcinkiem, a powiedziałem,
+ że w każdym projekcie powinna być księgowa, ale ty to dobrze podsumowałeś,
+ że każdy powinien być księgową w projekcie, nie?
+ Tak jest najlepiej, nie? Jeżeli każdy po prostu ma trochę takie...
+ Ja wiem, zrzućmy to na PM-ów.
+ Dlatego mówię, że każdy powinien być księgową. Dlatego naprawdę mówię,
+ że każdy powinien być księgową w projekcie, żeby rozumieć, na co tak naprawdę idzie kasa, nie?
+ I to nie ważne, czy ktoś jest frontem, back-endem, QA-em, nie?
+ Spojrzenie sobie raz na jakiś czas na ten rachunek, to przynajmniej daje wam taki...
+ Mnie daje pewien taki poziom spokoju albo może właśnie przestrzeń do przemyśleń, nie?
+ Dlaczego my tyle płacimy za infry, nie?
+ Ale wiesz, to jest jedna rzecz, ale nawet...
+ Dobra, powiedzmy, że płacimy strzelą tam, żeby się łatwo liczyło, 10 tysięcy dolarów miesięcznie,
+ ale zrobiliśmy analizę, okej, nie da się tam już nic ściąć, no po prostu tyle trzeba płacić,
+ bo aplikacja jest na tyle duża.
+ Ale taki deweloper ma w głowie po prostu te 10 tysięcy dolarów i za pół roku nawet
+ spojrzy tam jeszcze raz i zobaczysz, że tam jest 15 tysięcy dolarów albo 20 tysięcy dolarów,
+ to wtedy powinna mu się zapalić lampka.
+ Hej, przecież my przez pół roku, nie za wiele, żeśmy tu zmieniali.
+ Aplikacja tak nie urosła, liczba urzutkowników tak nie urosła, coś tu jest nie tak, nie?
+ Więc to monitorowanie jest mega istotne, nie?
+ To też jest ciekawy case, bo teraz właśnie sobie przypomniałem, co może być przyczyną czegoś takiego.
+ Bardzo często zapomina się o tym, że popełniamy bardzo głupi błąd.
+ Zostawiamy sobie przechowywanie logów w nieskończoność.
+ To jest domyślna konfiguracja, w nieskończoność, nie?
+ I jeżeli ktoś nie spojrzy w odpowiednim momencie w billing, tam jest taka pozycja cloud watch.
+ I nie zobaczy, że to rośnie i to rośnie, wiecie, im więcej logów odkładacie...
+ No to tym więcej rośnie.
+ Tak, tym bardziej to rośnie i w którymś momencie jesteście na etapie, na którym nagle okazuje się,
+ że cloud watch przestał być najniższą pozycją w billingu.
+ One są posortowane zawsze według zużycia i według kosztów, a jest na przykład w top 5.
+ Jeżeli macie cloud watcha w top 5 i nie robicie czegoś z metrykami, procesowaniem logów i tak dalej,
+ to prawdopodobnie jest coś nie tak.
+ O, czyli co? Zadanie domowe? Sprawdźcie sobie cloud watcha na błęzie.
+ I prawdopodobnie musicie wejść i poustawiać sobie wszędzie retention, żeby było, nie wiem, na miesiąc i tak dalej.
+ Wtedy powinniście mieć tak naprawdę bazowe koszty cloud watcha zawsze na takim samym poziomie.
+ O ile nie dodaliście nowych logów lub nie dodaliście, lub nie zwiększyła wam się ilość użytkowników ruchu bądź...
+ Błędów.
+ Nowe serwery bądź po prostu błędów.
+ To też generuje wpisy w cloud watch.
+ Ja mam różne przykłady. Na przykład obsługa błędów działa tak, że wrzuca do cloud watcha każdy błąd i się przypadkiem zapętli.
+ Pętle też są ciekawym przykładem jak nabić koszty chmury.
+ Potrzeba tylko dwóch tygodni, żeby dobić do siedmiu tysięcy.
+ Da się. Ale pamiętajcie, nie ma rzeczy takich strasznych. Z AWS też się da dogadać. Rozłożą wam to na raty albo część anulują.
+ Często jest tak, że jeżeli to jest z głupiego błędu zrobione, to bardzo często da się dogadać po prostu.
+ Jest taka magiczna karta, którą można zagrać, że raz, jeden, jak zrobisz coś głupiego z AWS, czy nawet z inną chmurą, to najczęściej to zniwelują.
+ Powiedzą, że ten jeden raz pozwolimy ci nie zapłacić. Następnym razem jak zrobisz to samo bądź coś podobnego, to już sorry.
+ Ale ten jeden raz ci wybaczymy. Nie wiedziałem o tym, jak robiłem Pokemony.
+ Ale to dobrze, może zostawiłeś się na coś gorszego. Tak, tak. Dlatego dalej trzymam te dwie razy. Stwierdzam, że do końca.
+ Do końca. Aż będzie 10 tysięcy dolarów. Albo i więcej. Albo i więcej.
+ Teraz tak stwierdzam, że jak patrzę czasami na infrę naszych klientów, to stwierdzam, że lepiej by być przygotowany na gorsze.
+ Pytanie, do jakiej kwoty karta działa. Tak, tak, tak. To też jest problematyczne. Racja.
+ Gdybym mówił, że zbierałem całą życzliwość i mi anulowali te 50 tysięcy dolarów. O nie, nie. Karta działa tylko do pięciu.
+ Kurde. Ale nie, powiem ci chyba, kojarzę historię, gdzie komuś rachunek, tylko to chyba nie był AWS, to chyba był GCEP.
+ Chyba rachunek firebase'owy. Coś koło 60 paru tysięcy. Więc ta karta działa na bardzo duże wartości.
+ Ewentualnie w którymś momencie działa jak karta z niszki 75%.
+ Więc można ją wymieniać. I 20% robatu na następne zakupy. Tak, tylko jeżeli będą podobnej wielkości.
+ Myślę, że tym akcentem możemy zakończyć ten dzisiejszy odcinek. Tak jest. Monitorujcie wasze chmury, koszty.
+ Nie róbcie głupich błędów. Tak i pamiętajcie, żeby wiedzieć, co właściwie wasza app robi i co potrzebujecie na tej infrastrukturze.
+ Żeby nagle nie okazało się, że trzy czwarte rzeczy, które tam macie, to w sumie można było wywalić od roku.
+ No i dobrze wiedzieć, za co płacicie po prostu. Nie, bo to jest chyba takie dość istotna rzecz.
+ Dobrze wiedzieć. Interesować się tym, za co płacicie. Więc dzięki wielkie i do usłyszenia. Cześć.

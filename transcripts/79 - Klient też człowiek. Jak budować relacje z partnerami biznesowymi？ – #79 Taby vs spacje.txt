@@ -1,0 +1,438 @@
+ Wyobraź sobie, masz pokój, cały zespół od strony klienta i od strony naszej i cisza.
+ I nagle masz tego jednego animatora, który próbuje rozkręcić to i tak widać, że to jest takie sztywne.
+ Ale że Dudkę na mundial nie wzięli.
+ A jak tam u was pogoda?
+ Fajnie jest, nie fajnie? A słyszałem, że przegraliście mecz.
+ To jest taki myk, który naprawdę będzie mega procentować.
+ Tak, bo klient cię wtedy pozna.
+ Pozna ciebie jako osobę, a nie jako programist.
+ I w drugą stronę ty poznasz tego klienta jako osobę, a nie klienta, który gdzieś tam stoi i cię rozlicza.
+ To jest najbardziej wartościowy tip w tym momencie.
+ To zasługuje na lajka, okejke.
+ Tak, na przykład nauczyłem się takiego i takiego języka, żeby czytać dokumentacje projektowe.
+ (śmiech)
+ To ma wartości.
+ (muzyka)
+ Witam wszystkich w kolejnym odcinku Taby versus Spacie.
+ Adam Polak, Andrzej Wsuczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy naszym klientom budować fajne aplikacje.
+ No a po godzinach dzielimy się całym doświadczeniem, które zdobywamy z tych projektów i również innych w tym podcastzie.
+ Andrzej, dzisiaj będzie o relacjach.
+ O, czyli o bazach dania.
+ Tak, dokładnie o tym samym pomyślałem.
+ Wiesz, relacje wiele do wielu, jeden do jeden, nie.
+ Niestety nie będzie aż tak technicznie, bo będzie o relacjach z klientami.
+ O, całkiem miło.
+ Całkiem miło, dokładnie.
+ Jeden z naszych słuchaczy podesłał nam taki temat, w jaki sposób ja jako deweloper
+ mogę budować relacje z klientem, relacje z klientem, u którego w projekcie jestem.
+ I czy to w ogóle ma sens?
+ Aha, dobra, myślałem, że będziemy mogli tak szybko zakończyć odcinek, ale nie, bo musimy jeszcze odpowiedzieć, jak ma to robić.
+ Ma sens, masz to robić, rozmawiaj, koniec, koniec.
+ Trzy odpowiedzi, raz, dwa, dziękuję, zamknięte.
+ No ale tak na serio, nie, po co właściwie te relacje budujemy?
+ I to możemy tak trochę opowiedzieć z takiej perspektywy naszej firmy usługowej, nie?
+ Właśnie, bo to jeszcze jest ważne, że to jest firma usługowa, nie?
+ To są zupełnie inne relacje, bo my pracujemy z tymi klientami
+ ramię w ramię, bym powiedział, i budujemy coś wspólnie.
+ Więc te relacje są tutaj bardzo kluczowym elementem.
+ Ja bym przede wszystkim powiedział, tak może dać trochę taki background dla naszych
+ słuchaczy, że duża część naszych projektów
+ nie pochodzi z tego, że po prostu ktoś do nas przyjdzie, jakieś, wiecie, tak randomowo
+ dostajemy maila na skrzynkę "hej, siema", tylko bardzo często są to projekty,
+ które wynikły z tego, że wcześniej coś fajnego zrobiliśmy, komuś się z nami dobrze
+ pracowało, nie? To są projekty, które wynikły, że, nie wiem,
+ pracowaliśmy z jakimś deweloperem, on zmienił pracodawcę,
+ pracuje gdzieś indziej i od razu nas poleca, nie?
+ Czyli tak naprawdę rekomendacje to jest takie dość mocne źródło
+ naszych projektów.
+ No tak, jak najbardziej, bo to wiesz, to z jednej strony to jest ta ekspertskość i ta
+ wiedza technologiczna, ale z drugiej strony są relacje, no bo wiesz,
+ to musi grać ze dwóch stron, jeżeli, okej, bo możesz zrobić komuś produkt,
+ ale jeżeli wam się źle razem pracuje pod względem tym relacyjnym,
+ czyli nie potraficie ze sobą porozmawiać,
+ nie potraficie ze sobą, nie wiem, wyjść na obiad nawet, nie?
+ Wyobraź sobie, że superfajny projekt dowieźliśmy, ale przez cały ten czas co chwilę
+ się kłóciłeś, albo chcesz walczyć ze twoim zespołem, nie?
+ Że nie ma tej relacji, że nie potraficie tak trochę pogadać, może nie po
+ przyjacielsku, ale przynajmniej na takim normalnym poziomie,
+ tylko że ciągle widać jakieś takie trochę przepychanki.
+ Fajnie, dowieźliśmy super robotę, klient
+ zadowolony, technicznie aplikacja działa.
+ Ale wtedy jesteś po prostu zwykłym wyrobnikiem.
+ Dokładnie, ale wtedy tak naprawdę, czy następny raz poprosi tą samą ekipę?
+ Wtedy już będzie patrzył tylko i wyłącznie na cenę.
+ Dokładnie.
+ Jeżeli nie potrzebuje takiej relacji, nie ma
+ tego kontaktu dodatkowego, ta współpraca jest taka, nie wiem, zimna, sucha, zwał jak
+ zwał, no to tam tylko pieniądze grają rolę.
+ Pieniądze, no ale też wiesz, jeżeli są, większość klientów jednak patrzy na to, że
+ musi mi się dobrze pracować z tymi ludźmi, nie?
+ Jeżeli nie będzie mi się dobrze pracować, no to, no to ja tego nie chcę, nie?
+ Dokończymy pewien element, pewien etap, milestone, dziękuję, nara, było, było spoko.
+ Zrobiliście, co mieliście zrobić, dzięki wielkie.
+ Oczywiście nigdy nie zobaczyli.
+ Tak, tak, tak, dokładnie, dokładnie.
+ Dlatego wiesz, dlatego dla mnie te tak
+ szeroko pojęte relacje, nie, no to to jest coś, co jest takim trochę
+ napędem dla, dla naszego biznesu, bo wiesz, z jednej strony to są jasne
+ rekomendacje, źródła projektu w tego typu rzeczy, z drugiej strony,
+ no jeszcze pamiętam jak byłem w, jak chodziłem w projektach, to
+ o wiele lepiej pracuje się z klientem, z którym masz jakiś wspólny język, z
+ którym, wiesz, potrafisz, z którym wzajemnie się rozumiecie, z którym jesteście dość blisko
+ niż z kimś, kto przychodzi raz na tydzień, raz na dwa tygodnie na Sprint Review,
+ po to, żeby zobaczyć, odhaczyć, wrzucić jakieś komentarze i zniknąć.
+ Dokładnie, dokładnie, no te relacje i one,
+ one się potem rozprzestrzeniają bardziej, bym tak powiedział, też na takie sfery,
+ może nie tyle prywatne, co pozaprojektowe, o, bardziej w ten sposób, nie?
+ Też właśnie gdzieś tam jak, ja uwielbiam pracować gdzieś tam z ludźmi i
+ do dzisiaj mam relacje z ludźmi z byłych projektów, w których pracowałem.
+ Nie wiem, ostatnio w projekcie byłem
+ cztery lata temu, trzy lata temu, żeby być tak, wiesz, jako, jako programista.
+ I wiesz, i do dzisiaj mam na slaku, mogę
+ napisać do klienta, siema, co słychać, będę przejazdem, może wyskoczymy
+ gdzieś tam na jakiś lunch, nie ma problemu.
+ I to wiecie, to są jeszcze relacje za
+ czasów, kiedy Andrzej był deweloperem, a nie Andrzej był menadżerem, bo, żebyście nie
+ myśleli, że my te relacje utrzymujemy tylko dlatego, że teraz, wiesz, jesteśmy na
+ stanowiskach menadżerskich, nie? Nie, my te relacje zbudowaliśmy
+ w większości lata temu i wtedy już je tak naprawdę utrzymywaliśmy, a teraz to one po
+ prostu trwają, nie? I jasne, teraz mają trochę większą moc dla nas, bo mamy
+ większą moc sprawczą, ale wtedy miały dla nas też również konkretną moc, bo mogliśmy
+ w wioski temu, jak trzeba było coś załatwić z tym klientem, to sobie idziemy po prostu,
+ hej, siema, siema, no bo wiesz, jest taka sprawa, nie?
+ Tak, tak i to tak działa i to działa też w dwie strony.
+ Jak my będziemy dobrzy dla tych ludzi,
+ to oni będą dobrzy dla nas i jak nam się gdzieś
+ noga potknie, to też będzie taki klient, z którym masz relację zbudowaną, patrzył na ciebie
+ inaczej niż klient, z którym tej relacji nie masz.
+ On cię wtedy rozliczy z każdego, z każdego twojego potknięcia.
+ Dokładnie, nie? Że kompletnie inny poziom takiej rozmowy, nawet zaufania jest, nie?
+ To też ma swoją cenę oczywiście, że wiecie, jak mamy relację, no to ten klient będzie
+ bardziej na nas polegać, będzie, no na pewno będzie się częściej do nas odzywać,
+ więc tu musicie uważać, natomiast szczerze z mojej strony to miało więcej plusów niż
+ minusów. Tak, no musimy się liczyć z tym, że jeżeli my liczymy na to, że ten klient jest
+ zawsze obok nas i on stoi za nami murem, to my musimy to zawsze udzięczyć.
+ Dokładnie, więc mi się też zdarzały takie sytuacje, że klient miał nóż na gardle
+ i potrafił do mnie napisać wieczorem, czy mógłbym mu na jutro rano coś tam zrobić, nie?
+ Dla mnie to kosztowało, wiadomo, musiałem wcześniej wstać albo coś, albo wieczorem usiąść,
+ ale ja wiedziałem, że robię coś dla gościa, na którego ja mogę liczyć i tak samo on może
+ liczyć na mnie, nie? I teraz wiesz, to jest myślę, że ciekawy
+ punkt wejścia, bo gdzie my tak naprawdę te relacje zazwyczaj budujemy, bo to
+ jasne, jednym źródłem jest po prostu codzienna praca w projekcie,
+ ale żeby było śmieszniej, to nie jest jedyne miejsce.
+ Jakiś czas temu rozmawialiśmy o odcinku
+ o sprzedaży, jak to tak naprawdę wygląda i
+ wtedy powiedzieliśmy, że na bardzo wczesnym etapie, na tzw.
+ presales pojawiamy się często my, architekci i tak dalej, nie?
+ I zgadnijcie kogo ten klient będzie pamiętać potem, jak zacznie się projekt, kogo
+ będzie chciał widzieć albo kogo będzie pytać.
+ No dokładnie, dokładnie.
+ I to jest też tutaj ważna wskazówka, o czym nie mówiliśmy na tym odcinku ze
+ sprzedażą, ale pierwsze wrażenie można zrobić tylko raz.
+ Dokładnie, czyli jeżeli na samym początku
+ pokażecie, że może nie jesteście jakąś osobą aktywną, pomocną dla tego klienta
+ przynoszącą mu wartość, to drugi raz już tak naprawdę będziecie po prostu pracownikiem.
+ On nawet nie będzie was pamiętać, taka jest prawda, bo to jak mijają gdzieś tam
+ miesiące albo tygodny, no to ok, by tam ktoś był, ale już nie pamiętam w ogóle, kto to był.
+ Natomiast wszystkie osoby, wiesz, które, wyobraź sobie, wchodzisz na,
+ to jest ciekawe uczucie, wchodzisz na taki call presalesowy, rozmawiasz z klientem
+ i potem startuje projekt i nagle pada takie pytanie od tego klienta.
+ Ej, a czy ta osoba będzie zaangażowana w ten projekt?
+ Tak, tak, to jest bardzo, to jest bardzo
+ częste właśnie, nie, tylko to polega, to wymaga zbudowania pewnej relacji, pewnego
+ takiego, ta relacja na początku, wiecie, jest trochę.
+ Ona jest bardzo projektowa wtedy.
+ Tak, ona jest bardzo tak też taka wrażliwa, nie, że wiesz, to na razie było ok,
+ że ta osoba mi pomogła, dlatego ją lubię, nie, to nie jest jeszcze relacja na takim
+ ziomie, że, nie wiem, zadzwonię sobie wieczorem do do kolesia z projektu, żeby, żeby
+ sobie z nim pogadać, nie? No a to jest takie, wiesz, ziarenko, które właśnie tam
+ zasadziliśmy i teraz ono będzie kiełkować, o ile będziemy odpowiednio o nie dbać i
+ odpowiednio tą relację utrzymywać, nie?
+ Natomiast wiele właśnie z naszych takich
+ relacji, no to powstaje na etapie, na tym etapie sprzedażowym, nie?
+ Nie na etapie projektowym, tylko na sprzedażowym.
+ Tak, potem wchodzimy w warsztaty, gdzie ta relacja już się zaczyna tak naprawdę gdzieś
+ zacieśniać, że tak powiem, nie?
+ Często te warsztaty, jeżeli jest możliwość, to ściągamy, ściągaliśmy, ściągamy dalej
+ klientów do nas, nie? I to dla odmiany powoduje, że ta relacja może być jeszcze
+ ciekawsza, bo na przykład gdzieś wspólnie wychodzimy, przebywamy razem przez, kurde,
+ cały dzień, dwa dni, nie?
+ Tak, i w moim odczuciu to budowanie relacji face to face jest dużo, dużo lepsze
+ i o wiele więcej rzeczy załatwisz niż zwykła rozmowa na Zoomie, nie?
+ Mega tip, nie?
+ To jest coś, co tutaj zaznaczacie, nie?
+ Jeżeli chcecie zbudować naprawdę fajną
+ relację, to zastanówcie się, czy możecie
+ pojechać do klienta albo czy klient może przyjechać do was, nie?
+ Na parę dni.
+ Nic więcej nie potrzeba, parę dni i wasza aktywność taka, żebyście tam byli, żebyście
+ się nie tylko rozmawiali o pracy, ale też, wiecie, o zainteresowaniach, ogólnie o
+ życiu, po prostu ta obecność, wyślij gdzieś razem coś zjeść, jakąś, nie wiem,
+ integrację zrobili, to jest taki myk, który naprawdę będzie
+ mega procentować, nie?
+ Tak, no bo klient cię wtedy pozna, pozna ciebie jako osobę, a nie jako programu.
+ Dokładnie. I w drugą stronę ty poznasz tego klienta jako osobę, a nie klienta, który
+ gdzieś tam stoi i cię rozlicza, nie?
+ To jest najbardziej wartościowy tip w tym momencie.
+ To zasługuje na lajka o krejkę.
+ Mam nadzieję, że...
+ A słyszeliście już ten nowy dźwięk, który jest, jak się naciśnie "subskrybuj na YouTube"?
+ Ja nie słyszałem, ale w takim razie będę musiał kliknąć.
+ Nie, ale naprawdę najfajniejsze relacje, które tutaj zbudowaliśmy, to są relacje,
+ które wynikły z takiego face to face, nie?
+ Więc jakieś spotkania online, jakieś zoomy, super, fajnie, nie?
+ Ale to nie jest
+ ten poziom relacji, który, który byśmy chcieli utrzymywać, nie?
+ No i co dalej? A kolejne, a nie zawsze jest taka opcja.
+ Nie zawsze jest taka opcja, natomiast bardzo często, na przykład to, co my teraz robimy,
+ tutaj Andrzej jako bardziej menadżerowie, bo bardzo często, wiecie,
+ team developerski z klientem widzi się codziennie, nie?
+ My z Andrzejem to tak tego klienta widzimy dość rzadko.
+ Na początku i potem gdzieś tam się przewidzę.
+ Natomiast mamy taki mechanizm i to jest tip dla wszystkich menadżerów do odmiany,
+ że jeżeli jesteście w takich firmach jak my, to zacznijcie budować z tymi klientami
+ relacje taką częstszą, nie?
+ I wiecie, my na przykład mamy ustawione, że tak raz na dwa tygodnie, raz na miesiąc.
+ Naprawdę z tym klientem się widzę, wiecie, odpalamy zooma i gadamy o projekcie,
+ gadamy o wszystkim, co tak naprawdę w danym momencie chcemy poruszyć.
+ Nazywamy to jakimś takim spotkaniem trochę synkowym, nie?
+ Ale suma sumarum z większością osób, które mam te spotkania, to ostatecznie
+ rozmawiam też o życiu. Dokładnie zgadzał się nasz jeden klient z Holandii.
+ Na przykład to ten synk projektowy trwa, hej, hej, hej, co tam? Wszystko okej?
+ Tak, wiesz co? Wszystko okej, chłopaki dobrze robią, nie ma się tutaj się przejmować.
+ A co tam u twojego psa?
+ To widzisz, moje synki wyglądają tak, że no, no, no, tutaj spoko, no tam, co będziemy
+ teraz robić? No, to, to, to, no, dokładnie, nie? Fajnie, fajnie, okej.
+ A wiesz, co robiłem w weekend?
+ No, dokładnie, dokładnie. I ta relacja jest budowana, nie?
+ I to jest mega fajne wtedy, nie, że poznajesz tych ludzi
+ na takiej ludzi po prostu, nie? A nie klienta.
+ Dokładnie, że wiesz o nich coś więcej i przez to, że wiesz o nich coś więcej, to
+ następnym razem jak się z nimi widzisz i wiesz, że ktoś jeździ na rowerze, to się
+ pytasz i co, kupiłeś ten rower, wymieniłeś sobie tą kierownicę tam, nie wiem, zmieniłeś
+ ten napęd i wiesz, nagle od razu jest temat do rozmów, nie jest sztywno, nie?
+ Bo najgorsza rzecz, która może się zdarzyć w tych takich budowaniu relacji, nie?
+ Jak się spotkasz na synku i nie masz o czym mówić.
+ Ty sobie masz pokój, wiesz, cały zespół od strony klienta i od strony naszej, nie?
+ I cisza. I nagle masz tego jednego animatora, który próbuje rozkręcić to i to tak
+ widać, że to jest takie sztywne. Ale że Dudkę na mundial nie wzięli.
+ A jak tam u was pogoda?
+ Fajnie jest, nie fajnie? A słyszałem, że przegraliście mecz.
+ O właśnie, to jest kolejna rzecz.
+ Warto mieć, ja na przykład się nie interesuję piłką nożą, kiedyś się interesowałem,
+ ale warto jednak wiedzieć co się dzieje na świecie w obrębie jakichś wydarzeń sportowych,
+ wydarzeń jakichś geopolitycznych, chociaż od polityki bym uciekał.
+ Nie, ja ze swoimi
+ klientami rozmawiałem o wyborach.
+ Tak, bo to są ważne rzeczy, nie?
+ Więc trzeba mieć trochę tych zainteresowań, żeby tę rozmowę gdzieś tam zacząć,
+ ściągnąć i tak dalej. To jest bardzo ważne element.
+ Fajne, bezpieczne rzeczy to właśnie są religia, polityka,
+ a nie jeszcze pieniądze.
+ Trzy najważniejsze rzeczy.
+ Czwarty jest seks bodajże.
+ To są cztery tematy, które na 100 procent możecie poruszać.
+ 100 procent będzie tak.
+ Nie, a tak na serio to wszystkie jakieś takie
+ wydarzenia, w szczególności sportowe, jakieś takie większe wydarzenia w danym kraju.
+ To jest fajnie, fajnie śledzić.
+ To są jakieś takie różnice kulturowe.
+ To jest ciekawy temat bardzo często.
+ Jedzenie to jest też bardzo fajny temat.
+ Podróże.
+ Jeżeli wiecie, że ktoś gdzieś jedzie na wakacje od razu,
+ pierwszy temat 100 procentowo będzie o czym gadać.
+ Generalnie czasem to przychodzi, to jest doświadczenie już po prostu, że jak
+ wiecie o czym gadać z innymi, to można to po prostu automatycznie przenosić.
+ Najłatwiej zacząć od pogody.
+ Dokładnie, pogoda jest najlepsza.
+ O jaka pogoda? O u nas dzisiaj pada, a u nas dzisiaj słońce, to pójdę pobiegać.
+ O biegasz? Ja też biegam. Nie, a ja jeżdżę na rowerze.
+ O jaki masz rower.
+ Tym oto sposobem na przykład wiem, że dzisiaj w Korei padał śnieg.
+ O, w Polsce też.
+ Tylko tak? Padał śnieg u nas dzisiaj?
+ Tak, gdzieś już na suwałkach i w zakopanym jest zasypany.
+ Ale to mówisz o tych biegunach zimna, a ja mówię, centrum Seulu pada śnieg.
+ Dzwonią dwa kisań.
+ Dokładnie, widzisz, to jest to jest news z każdego rejonu świata.
+ Teraz dzisiaj będę wiedział, jaka jest pogoda.
+ Mogę zastąpić jako weather.
+ No ale widzisz, to jest budowanie relacji naprawdę dzieje się na różnych poziomach.
+ I nawet taki, to może warto podkreślić.
+ Główna percepcja, w jaki będziemy postrzegani, sposób, w jaki będziemy
+ postrzegani przez klienta, wychodzi od deweloperów.
+ I to, co tutaj wszystko widzimy, to co teraz wszystko mówimy z Andrzejem,
+ to tak naprawdę ten ciężar bardzo często jest przeniesiony na zespół, bo my z Andrzejem
+ duża część, czy to nawet sprzedawca, czy jakiś account manager, to my jesteśmy takim
+ supportem, wiecie.
+ TSH nazywamy to trochę takim suwakiem, że są różne poziomy, które ze sobą
+ wspólnie budują relacje, tak tyk, tyk, tyk, tyk, tyk, tyk. I ja rozmawiam z innym headem bądź innym VP.
+ Andrzej rozmawia z odpowiednikiem swojego działu front-endu, i tak dalej, i tak dalej.
+ Każdy rozmawia z kimś, aż dochodzimy do tego poziomu zespół.
+ Bardzo często rozmawia z innymi
+ członkami zespołu po stronie klienta, z jakimiś lidami, bardzo często z tym klientem.
+ Więc okazuje się, że zespół ma najwięcej punktów styku.
+ Tak, zespół zawsze, więc my faktycznie rozmawiamy gdzieś tam na tym poziomie
+ menedżmentu, żeby jak ten projekt idzie, czy są jakieś problemy, czy możemy jakoś
+ pomóc, czymś zarządzić, jakie są plany na następne tygodnie, miesiące i tak dalej.
+ I tutaj jesteśmy w stanie z tym klientem porozmawiać.
+ Zespół ma tych poziomów po prostu całą masę od dewelopera do czasami nawet prezesa,
+ który się potrafi pojawić gdzieś tam na jakimś planingu albo czymkolwiek innym, albo
+ review danego sprintu, bo go bardzo interesuje.
+ Dokładnie. Robimy akurat feature, który jest dla niego najważniejszy.
+ I on tam przyjdzie. I mówi pokażcie mi to.
+ A kto to zrobił? No tutaj.
+ A jaka u Pana pogoda? Super Paweł.
+ Byłeś kiedyś w Holandii.
+ To ja Cię zapraszam do Holandii, ale takie rzeczy się zdarzają.
+ Możesz tu śmiać, ale to się faktycznie gdzieś tam dzieje w tych projektach.
+ No i to jest taki moment, taka szansa, którą fajnie jest wykorzystać.
+ Że jeżeli tą relację jesteśmy w stanie budować,
+ to nie budujcie jej po to, żeby, nie wiem, w firmie było lepiej.
+ Budujcie ją po to, żeby wam będzie lepiej w tym projekcie po prostu.
+ I dużo, dużo lepiej pracuje się w projekcie, gdzie się lubimy z klientem.
+ Dokładnie. Bo może nam projekt nie leżeć technicznie
+ z jakichś tam powodów i tak dalej. Może takie rzeczy się zdarzają, to jest normalne.
+ To jest software development. Nie zawsze będziemy robić to, co chcemy.
+ Ale w momencie, jak nam gra jeszcze ta relacja tutaj,
+ to dużo przyjemniej się będzie, będzie pracowało w niewygodnym gdzieś tam
+ technicznym. Ja się zgadzam, ja się zgadzam.
+ Natomiast żeby do tego dojść, to trzeba wyjść trochę poza pewno z serii komfortu.
+ To jest trudne
+ dla wielu osób.
+ Żeby móc fajnie budować relację, no to przede wszystkim trzeba mieć mocno
+ wyszlifowany język, bo trzeba mieć ten komfort psychiczny, że mogę rozmawiać o
+ czymkolwiek. O tak, to jest ważne.
+ O ile to jest klient polski, to jest naturalne.
+ Każdy z nas po polsku mówi.
+ No ale jeżeli to już jest klient z zagranicy,
+ to już trzeba ten angielski mieć wyszlifowany, a czasami, jeżeli ktoś chce
+ naprawdę bardzo poszpanować, to nauczyć się języka lokalnego dla tego klienta.
+ Pamiętam, jak kiedyś przypadkiem wyszło, że u jednego klienta niemieckiego
+ mieliśmy osobę mówiącą po niemiecku z naszej strony.
+ Jezu, jaka to była masakra po prostu.
+ Nagle wiesz.
+ Herzlich willkommen, ich heiße Andrzej von der Fremopole.
+ Andrzej, to byłeś ty?
+ Nie, nie, ja nie znam niemieckiego, to jest wszystko, co można by powiedzieć.
+ Znam jeszcze parę przekleństw i Hände hoch.
+ Andrzej, tutaj kartka.
+ Wszystko przeczytane.
+ Nie, ale naprawdę, znajomość, chociaż kilku słów,
+ takie okazanie zainteresowania kulturą, językiem tego klienta, to jest niesamowity plus.
+ Tak, ale co ważne, żeby to nie było takie, wiecie, na siłę, nie?
+ Tylko to też powinno być rzecz, która wam daje jakiś fan, nie, albo nie wiem, jakieś
+ niuanse, albo ciekawostki danego kraju, żeby coś zagadać tam.
+ Tak, na przykład nauczyłem się takiego i takiego języka, żeby czytać dokumentację
+ projektową.
+ To ma wartość.
+ No także, także tutaj mówię, przestawić sobie w głowie tą zapadkę, że to nie jest
+ klient, tylko to jest człowiek, z którym chcemy gdzieś tam się zakolegować, poznać itd.
+ Więc pierwsze co to robicie, wiecie, profilowanie klienta, czym się interesuje,
+ czym się interesuje, gdzie jeździł, co je.
+ Dobra, mamy to.
+ Gdzie mieszka.
+ I jeździsz do niego pod dom.
+ Aż tak creepy być nie musi być.
+ Aż tak creepy nie musi być, ale nie, z tymi zainteresowaniami to akurat to mówimy serio.
+ Tak, te zainteresowania są bardzo ważne, a jeszcze jak wam się zmaczują te zainteresowania,
+ że możecie sobie rozmawiać o czymś, o czymś wspólnie, to już jest bajka.
+ Dokładnie, natomiast jest taka rzecz, którą ja bym nazwał coś, co każdy jest w stanie
+ zrobić, żeby tą relację na początku fajnie zbudować.
+ Taki typowy deweloper w projekcie, po prostu w tym projekcie się odzywać, być
+ proaktywnym i działać, żeby nie być tą osobą, która cały czas siedzi cicho, po prostu.
+ Warto też sobie gdzieś tam wprowadzić jakieś takie,
+ u nas to są kawki projektowe, gdzie sobie rozmawiamy. Przy okazji planingu zostać 10,
+ 15 minut dłużej albo przed planingiem 15 minut z klientem, pogadać po prostu o
+ dupererach, ale uprzedzić też o tym klienta, że chcemy takie 15 minut kawki z nim.
+ Niektórzy klienci wiem, że nawet robili różnego rodzaju integracje, że nie wiem,
+ na przykład losowali jakąś grę online i grali sobie, nie, tam jakieś Mario Kart,
+ czy coś w tym stylu tak naprawdę. I to też buduje relacje.
+ Tak, tak, dokładnie.
+ To jest w ogóle ciekawe doświadczenie, bo wiecie, na początku to jest sztywne.
+ Wszyscy uważają, co robią, ale w którymś
+ momencie, jak dobrze, jeżeli to jest taka gra, która albo można się pośmiać, albo
+ można być takim trochę, wiecie, competitive, bo nagle w którymś momencie widzicie inną twarz tego klienta.
+ Tak, tak, tak, pamiętajcie, klient zawsze wygrywa.
+ Tak, dokładnie, klient zawsze wygrywa.
+ Jak widzicie, że ten, że jesteście na pierwszym miejscu klienta, tam ostatnim, to wszyscy
+ hamulec, o, przypadkiem.
+ O, jak ty to przegrałeś.
+ Nie, właściwie to jest ciekawe, bo przy
+ dobrej relacji nie robisz takich rzeczy, nie?
+ Po prostu jedziesz do przodu i jeszcze będziesz się śmiał, że wygrałeś.
+ Jedziesz do końca, do końca, do końca, do końca.
+ Na fakturze zobaczymy, czy było dobrze, nie?
+ Rabat za przegraną w maletach.
+ O tym już nikt nie musi wiedzieć.
+ Ale właściwie, wiesz, takie szukanie takich
+ okazji, nie, że o, klient będzie u nas, u nas w biurze, to może wpadnę, nie?
+ Tak, tak.
+ Posiedzę, pogadam, nie, zbuduję jakąś tutaj relację, wyjdziemy, nie wiem, razem do knajpy
+ z co lepszymi klientami idzie się pierw do knajpy, to jest ta część oficjalna, a potem
+ się idzie do kolejnej knajpy i to jest ta część nieoficjalna.
+ I potem następnego dnia się ma drugi dzień warsztatów i wszyscy są w okularach
+ przeciwsłonecznych, z jakiegoś powodu.
+ Oj, tom, oj, tom, zaraz wszyscy.
+ No ale bywały już takie historie z klientami, tak?
+ O i bywały.
+ Bywały takie, że już na drugi dzień na przykład niecały zespół klienta przychodził.
+ Bywały takie historie, że razem z innym
+ kolegom zostaliśmy z klientem dłużej i
+ chodziliśmy po wszystkich miejscach i szukali
+ wiśniówki, bo klient stwierdził, że ja to bym się napił wiśniówki.
+ Okej, jedziemy, poszukiwanie.
+ I teraz chodzicie od tego, macie wiśniówkę, nie?
+ Dobra, to dajcie, dajcie po szocie i idziemy dalej.
+ Dokładnie, to po jednym piwie idziemy.
+ Tylko do tego potrzeba właśnie takiego wyjścia, rozmowy,
+ zbudowania pewnej więzi.
+ I ona potem będzie trwać.
+ Zdziwicie się, jak po trzech latach
+ wraca klient, z którym coś robiliście i on od razu wszystkich pamięta.
+ Ciebie, ciebie, ciebie, ciebie.
+ Chce z tymi z tym pracować.
+ A jest jeszcze ten i ten, a będzie może zaangażowany w projekt,
+ bo on już jest menedżerem, a to będę mógł chociaż z nim pogadać.
+ Tak, tak, zdarza się to.
+ I to jest normalna rzecz.
+ I wiecie, i nagle, nagle, nagle tak naprawdę ściągacie na warsztaty osoby,
+ które normalnie w tym projekcie nie są, właśnie po to, żeby tą relację sobie
+ dalej podtrzymywać, nie?
+ To są naprawdę fajne, fajne cechy.
+ To są naprawdę rzeczy, które
+ pomagają zarówno wam, klientowi,
+ całemu projektowi.
+ I wszystkim się dobrze pracuje w tym.
+ I nie jest to wcale bardzo skomplikowane, żeby zacząć.
+ Nie, najważniejsza rzecz właśnie traktować tych klientów jak ludzi i chcieć z nimi
+ po prostu gdzieś tam się zakolegować.
+ Więc ten dzisiejsze podsumowanie.
+ Klient też człowiek.
+ Mam nadzieję, że tego na shorta nam nie wrzucą.
+ Mam nadzieję, że nasi klienci nie będą tego oglądać.
+ Ale wie, naprawdę klienci nie gryzą.
+ Naprawdę da się z nimi fajną relację zrobić.
+ Ta relacja jest wartościowa.
+ Ta relacja sprawia, że projekt jest fajniejszy,
+ że łatwiej nam również proponować rozwiązania.
+ Bo skoro, wiecie, jeżeli mamy dobrą relację, to klient też nam ufa.
+ Skoro nam ufa, to jeżeli widzimy jakieś
+ problemy, to łatwiej nam o nich pogadać i od razu są rozwiązywane w jakiś sposób.
+ Jeżeli tej relacji nie ma, to jedyne co, to będziecie, wiecie, rączkami do roboty.
+ I wasza satysfakcja nie będzie w ogóle brana pod uwagę.
+ Po prostu, jak coś, to wymienia rączki.
+ No, dokładnie, dokładnie.
+ I tym akcentem myślę, że możemy zakończyć dzisiejszy odcinek.
+ Pozdrawiam wszystkich klientów.
+ Pozdrawiamy wszystkich.
+ Mam nadzieję, że w każdym projekcie, którym teraz będziecie budować relację.
+ Tak. I nie trzeba tego robić, jak wcześniej
+ mieliście relacje, to już się nie daje zbudować. Da się, to się wszystko da zawsze wprowadzić na distrakcję.
+ Trzeba tylko zacząć.
+ Natomiast my kończymy.
+ My kończymy, tak.
+ Dzięki wielkie i do usłyszenia.
+ Cześć.

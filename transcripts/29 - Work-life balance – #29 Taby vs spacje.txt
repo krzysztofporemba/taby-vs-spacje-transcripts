@@ -1,0 +1,408 @@
+ Witam Cię w podcaście "Tabby vs. Spacie",
+ miejscu, gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim.
+ Dzielimy się wiedzą i rozmawiamy o tym, bez czego nie ruszysz dalej.
+ Podziel się z nami swoją opinią i daj nam znać, co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wizoczeński, szef działu frontend w The Software House.
+ Andrzej, kojarzysz takie stwierdzenie jak "work-life balance"?
+ Tak, kojarzę.
+ To jest to, czego nie mamy, co nie?
+ Ja mam, jak najbardziej.
+ Wydaje mi się, że ja też mam, ale może...
+ Ostatnio widzę, że to jest dość taki popularny temat właśnie w całej branży.
+ Jak w IT tak naprawdę można zachować, jak w ogóle można wprowadzić "work-life balance"
+ w swoim trybie pracy, w takim swoim standardowym życiu?
+ I czym właściwie to jest dla Ciebie? Co to dla Ciebie oznacza?
+ O, wiesz co, dla mnie to jest właśnie pogodzenie tej pracy z życiem prywatnym.
+ I nie odnosimy się tutaj, wiesz, do jakichś szczegółów,
+ tylko do tego, żebym sam umiał sobie ułożyć to wszystko tak,
+ żebym był, jak to określić, zadowolony, spełniony na każdej z płaszczyzn,
+ czyli no i w sferze prywatnej, i w sferze zawodowej.
+ No, czyli żebym miał odpowiedni czas na pracę, miał czas na skupienie,
+ miał czas też dla rodziny, dla swoich rzeczy i tak dalej.
+ I żeby to wszystko ze sobą na tyle grało, żeby jedno nie zaburzało drugiego.
+ Czyli takie trochę, bo to można rozumieć na kilka sposobów,
+ czy to jest taka stricte separacja, że wiesz, jest okienko, które jest sztywne na to,
+ okienko, które jest sztywne na to, okienko, które jest sztywne na to,
+ czy bardziej chodzi o to, żeby ogólnie, sumarycznie ten czas po prostu na to był?
+ Wiesz co, ja myślę, że to jest chyba, dla każdego to może być inaczej, nie?
+ Ja kiedyś miałem z tym bardzo duży problem i bardzo dużo na przykład pracowałem,
+ i nie miałem czasu dla siebie w ogóle.
+ I wydaje mi się, że to trzeba sobie w głowie poukładać gdzieś tam, żebyś ty był szczęśliwy, nie?
+ Czyli to nie jest tak, że ty musisz pracować od 8 do 16 czy tam 9 do 17,
+ bo może być tak, że tobie się lepiej pracuje, nie wiem, od 6 do 10,
+ zrobić sobie przerwę na siłownię i potem pracować gdzieś tam dalej, kolejne godziny zrobić.
+ Wydaje mi się, że tu chodzi o ten balans, żeby samemu sobie to jakoś poukładać.
+ Właśnie wydaje mi się, że to słówko balans tutaj jest dość kluczowe.
+ Wiesz, bo dla mnie balans to jest równowaga, nie?
+ I równowaga, czyli, że wszystko jest tak wyśrodkowane.
+ Tylko teraz, żeby spojrzeć na to z takiej innej perspektywy,
+ to miałeś kiedyś w ręku taki wysokiej jakości nóż kuchenny?
+ Nie.
+ Ale wyobrażał sobie, tak, tak.
+ Generalnie noże kuchenne, te wysokiej jakości, one są zbalansowane.
+ W sensie, że możesz je na jednym palcu trzymać, nie?
+ Tylko to wcale nie jest tak, jak często wszyscy myślą, że ten balans jest gdzieś, wiecie,
+ ten środek ciężkości jest na środku, nie?
+ Bardzo często on jest przesunięty w którąś stronę w zależności od tego, jakie są nasze potrzeby,
+ co tak naprawdę chcemy.
+ Na przykład w przypadku noży kuchennych,
+ tak naprawdę ten środek ciężkości jest gdzieś w okolicach rączki, nie?
+ Że tak naprawdę całe ostrze, to jest jedna część, tutaj jest ta druga część, nie?
+ I teraz to, jak ja sobie wyobrażam taki work-life balance w przypadku naszym,
+ czyli tak naprawdę praca i takie życie prywatne,
+ to jest właśnie zrozumienie, co zrobić, żeby mieć odpowiednio dużo czasu
+ na każdy z tych elementów, ale w takim rozumieniu,
+ że po prostu mam czas na wszystko, co chcę robić, nie?
+ Że nie ma czegoś takiego, że muszę z czegoś jawnie rezygnować,
+ tylko dlatego, że nie wiem, brakuje mi czasu na to, nie?
+ Albo że jedna rzecz bardzo mocno będzie wpływać na drugą,
+ co powoduje, że muszę tak naprawdę wchodzić tutaj na ogromne kompromisy.
+ I to jest dla mnie tak naprawdę work-life balance, nie?
+ I teraz wchodzimy w IT, która jest jednak takim, nazwijmy to, no branżą,
+ gdzie wydaje mi się, że pracuje się dużo i jest dużo takich elementów,
+ które mogą powodować albo mogą zakładać, że rozmawiając o work-life balance,
+ że jest ono nieosiągalne, nie?
+ Bo wiesz, mamy różnego rodzaju supporty, mamy różnego rodzaju on-call,
+ mamy różnego rodzaju deadlines, nie?
+ Mamy też sytuacje, wiecie, nieoczekiwane, aplikacje się wywalają, nie?
+ I teraz to, co mnie ciekawi, to jakie są w ogóle elementy,
+ co nam może pomóc w osiągnięciu work-life balance, a co może być takim,
+ nazwijmy to, elementem, który, wiesz, na co uważać, żeby przypadkiem sobie go nie zaburzyć, nie?
+ Wiesz co, ja bym chyba do tego podszedł tak, że ten czas trzeba spędzać odpowiednio.
+ Czyli jeżeli przyjmijmy standardowo, pracujemy 8 godzin, 8 godzin mamy dla siebie
+ i 8 godzin śpimy, tak, tyle trwa doba,
+ to jeżeli te 8 godzin, które mamy dla siebie, spędzimy w sposób taki,
+ że będziemy z tego zadowoleni, nie wiem, będziemy realizować swoje pasje,
+ będziemy, nie wiem, uprawiać jakiś sport, spędzać czas z rodziną, cokolwiek,
+ a nie wiem, nie siedzieć cały czas na Facebooku albo czymś innym,
+ bo to jest tak naprawdę kradzież tego czasu.
+ Ja rozumiem, że ktoś może dawać jakiś tam fun, nie?
+ Ale powiedzmy spędzanie 4 godzin po pracy na Facebooku, OK, dla kogoś może być spoko,
+ ale na przykład potem zaczyna ci brakować czasu na te inne rzeczy też, nie?
+ Nie no, wiesz, na Facebooku też są te całe rolki i teraz się nie spędza czasu na Facebooku,
+ tylko na rolkach.
+ Tak, prawie jak sport.
+ Prawie jak sport.
+ No, także wydaje mi się, że ten czas swój też powinniśmy mieć w jakiś sposób zorganizowany,
+ tak jak powinniśmy to robić w pracy, żeby ta praca nie była męcząca,
+ tylko jeżeli ona jest jakoś w dobry sposób zorganizowana i wiemy, co my chcemy tam robić,
+ unikamy też tych rzeczy bardziej stresującej albo staramy sobie z nimi jakoś radzić.
+ Kiedyś nagrywaliśmy o tym odcinek tak naprawdę.
+ To w pewnym momencie to wszystko zaczyna się układać.
+ Nie kończysz pracy, że jesteś, wiesz, styrany nie wiadomo jak,
+ bo nie wyszedłeś z kopalni, tak, nie pracowałeś fizycznie,
+ że zauważyłem, że praca umysłowa też jest męcząca,
+ ale im lepiej ją poukładamy, tym lepiej będzie nam się tą pracę kończyło
+ i przechodziło w ten tryb takiego właśnie czasu prywatnego.
+ Tylko właśnie chciałbym mówić ciekawą rzecz, nie, o tym, o poukładaniu sobie pracy, nie.
+ Ja jakiś czas temu zauważyłem, że coraz więcej osób korzysta z takiej rady
+ budowania sobie po prostu listy rzeczy, które chce zrobić danego dnia
+ i chce to po prostu po odhaczać. To fajniej działa w pracy, nie.
+ I to jest trochę takie poukładanie sobie tego magicznego dnia, nie.
+ Natomiast sobie właśnie wspomniałem, że to musi być takie, no, nazwijmy to
+ wartościowe wykorzystanie tego dnia pracy, nie.
+ I znowu wchodzimy w IT, w IT, które słynie z tego, że mimo wszystko
+ duże mamy różnych spotkań.
+ - No tak. Niektóre są zbędne, niektóre są potrzebne.
+ - No ale właśnie. I teraz, czy twoim zdaniem work-life balance może być
+ zamurzone, właśnie ta część, nazwijmy to pracy, może być zamurzona
+ i może przechodzić potem nam na tę część life właśnie ze względu na te, nie wiem,
+ nieefektywne spotkania, które posiadamy?
+ - Oczywiście, jeżeli wiesz, jeżeli tutaj sobie zaburzisz jedno, to to zawsze
+ będzie wpływało na drugie i to samo jest w życiu prywatnym.
+ Jeżeli będziesz miał, wiesz, porozwalane życie gdzieś tam po pracy, tak,
+ to to tak samo będzie wpływało na twoją pracę i ja uważam, że to, to musi
+ razem ze sobą działać i to nie jest tak, że każdy będzie miał tak samo, nie.
+ Ja kiedyś pracowałem po 12-13 godzin dziennie i byłem zadowolony.
+ W pewnym momencie zaczęło mnie to gdzieś tam męczyć i stwierdziłem, dobra,
+ potrzebuję więcej czasu dla siebie, dla rodziny i tak dalej.
+ I sobie to po prostu poprzestawiałem w inny sposób, tak.
+ Dalej się realizuję zawodowo, dalej wykonuję swoją pracę, robię dokładnie
+ to samo co wcześniej, ale w inny, w inny sposób, tak.
+ I ten wymiar dla mnie jest teraz taki, że ja faktycznie mam 8 na to, 8 na to, tak.
+ - Teraz znowu, znowu poruszyłeś ciekawy temat, wydaje mi się dość kontrowersyjny,
+ nie, bo z jednej strony właśnie mówisz, że trzeba sobie zorganizować ten czas,
+ nie, uporządkować go sobie odpowiednio, wiedzieć na co, gdzie przeznaczamy,
+ wyeliminować te takie rozpraszacze, te zabieracze czasu typu Facebook i tak dalej.
+ Z drugiej strony mówisz, że nawet jeżeli, że to jest dość personalne, dość, dość
+ tak naprawdę subiektywne tutaj i teraz nawet jeżeli będziesz miał technicznie więcej czasu,
+ to może się okazać, że dalej tego balansu nie masz, nie.
+ A bo właśnie przesuwasz ten balans bliżej tej rączki noża albo odsuwasz go trochę dalej, nie.
+ Dlatego mówię, to jest bardzo, bardzo indywidualne, nie.
+ Ja mam takie wrażenie i wiem, że zdaję sobie sprawę, że mogło być ludzie,
+ którzy na przykład nie są w stanie pracować więcej niż 4 godziny, bo twierdzą,
+ że zaburza to ich, wiesz, work-life balance, nie.
+ Ale wydaje mi się, że trzeba to, trzeba to sobie wypracować tym samym.
+ Wydaje mi się, że jak tak spojrzymy na nasz rynek, nie, to prawdopodobnie najbardziej,
+ jedną z bardziej wartościowych, bo są dwie szkoły teraz, nie.
+ Z jednej strony mówimy, że work-life balance to jest właśnie ta możliwość,
+ że mamy na tyle, że na tyle możemy zarządzać swoim czasem, żeby móc go efektywnie
+ wykorzystywać i dostosować do siebie.
+ To jest właśnie ta szkoła, gdzie, nie wiem, mogę popracować parę godzin rano,
+ zrobić przerwę, popracować parę godzin później.
+ To jest tak naprawdę nic innego, jak ten słynny, elastyczny czas pracy, co nie.
+ Że jeżeli potrzebujesz wyjść na 2 godziny do urzędu, to po prostu wychodzisz na 2 godziny
+ do urzędu i tyle, a nie, że musisz tam błagać, prosić, żeby cię ktoś puścił, nie.
+ Natomiast to jednocześnie oznacza właśnie planowanie, nie.
+ Bo jeżeli wychodzę na 2 godziny do urzędu, no to prawdopodobnie przesuwam sobie ten czas
+ pracy gdzieś tam albo w innego dnia, albo tego samego dnia w inne miejsce, nie.
+ To jest znowu balans zachowany, bo dalej te godziny pozostają tak naprawdę stałe, nie.
+ Wszystko pracuje w taki sam sposób, nie.
+ Ale z drugiej strony jest cały szereg rozwiązań.
+ Ciekawi mnie jak do tego ty się odnosisz, całych rozwiązań, które mogą być narzucone,
+ że tak musi być. Przykładowo jest takie prawo, które obecnie jest wprowadzane.
+ To jest prawo chyba do bycia odciętym, albo prawo do bycia offline, coś w tym stylu.
+ To jest generalnie prawo, które zakłada, że nikt nie ma prawa się z tobą skontaktować
+ w trakcie urlopu w tematach związanych z pracą, nie.
+ I to też są właśnie rzeczy, które są łączone bardzo często z work-life balance, nie.
+ Ok, no to tutaj pojawia się coś takiego jak odpowiedzialność.
+ Można się napić, nie. Trzeba rano spać.
+ Więc wydaje mi się, że tu wchodzimy w odpowiedzialność.
+ Ok, jesteśmy w stanie to ograć na zasadzie takiej "słuchaj, idę na urlop,
+ nie będziemy przez dwa tygodnie macie pod żadnym pozorem do mnie nie dzwonić,
+ bo zastępuje mnie ta i ta osoba i ona przyjmuje moje obowiązki", tak?
+ Jeżeli mamy taką osobę, która jest w stanie nas zastąpić, która może wykonywać naszą pracę
+ podczas naszej nieobecności, no to nie widzę tutaj jakiegoś większego problemu, nie.
+ Aczkolwiek wydaje mi się, że właśnie w IT rzadko kiedy mamy tak,
+ że są osoby bardzo mocno niezastępowalne, nie.
+ Chyba, że ktoś jest jakimś, wiesz, one man army albo coś takiego w projekcie,
+ no to robi się problematyczne wtedy.
+ Ale jeżeli mamy projekt ludzi złożonych, wiesz, z iluś tam deweloperów,
+ no to te zastępstwa raczej nie powinny być jakieś trudne.
+ I wtedy jak najbardziej jestem za tym, jeżeli ktoś chce z czegoś takiego skorzystać, spoko.
+ Chce się odciąć na dwa tygodnie, odpocząć sobie, leżeć na piasku i w ogóle nie mieć wspólnego z pracą,
+ bo są ludzie, którzy po prostu ich to totalnie wtedy muszą się odciąć.
+ Ale są też ludzie, którzy na przykład lubią sobie na tego slaka czy maila spojrzeć,
+ nawet będąc na urlopie, żeby być ciągle, wiesz, in the loop, nie.
+ Wiesz, ja jestem wielkim fanem wyborów po prostu, nie.
+ I że to jest tak naprawdę indywidualny wybór tego, czy ktoś się na coś takiego decyduje czy nie.
+ - Powiem szczerze, mi się nie podoba po prostu narzucanie pewnych reguł.
+ Chyba, że to są reguły związane z kulturą firmy.
+ To wtedy, wiesz, odpowiednio wcześnie, nie, że idziesz do firmy, gdzie takie są reguły
+ i wiesz na co się piszesz, nie.
+ I to widać, są firmy, które bardzo to promują.
+ I to jest ciekawe, to jest dokładnie ten sam efekt, że są firmy, gdzie masz ten czterodniowy tydzień pracy,
+ są firmy, gdzie masz pięciodniowy, są firmy, gdzie czterodniowy oznacza dziesięć godzin w ciągu dnia,
+ są firmy, gdzie czterodniowy oznacza osiem, nie.
+ - Tak.
+ - Kombinacje są różne. - My miss money.
+ - Kombinacje są różne.
+ Natomiast wszystko to jest znowu pod płaszczykiem tego, że niby, żeby był balans, nie.
+ - Ja wiem. Adam, nie ukrywajmy, że ty jesteś osobą, która potrafi napisać w sobotę o pierwszym nocy
+ albo o dwudziestej trzeciej na slaku coś do mnie, albo do kogoś innego.
+ - Tak, dokładnie, dokładnie. Ja jestem tym złym, to znaczy, dobra, nie chcę mówić, że złym.
+ Ja jestem tym przykładem osoby, która lubi sobie siąść późno wieczorem i po prostu popracować
+ i jednocześnie nie oczekuje totalnie, że ktoś mi odpisze.
+ - Właśnie. I ja nie mam z tym problemu tak długo, jak nie oczekujesz ode mnie odpowiedzi
+ w tym czasie, jak ty do mnie piszesz, nie.
+ - Gdybym chciał od ciebie odpowiedzi, to bym dzwonił.
+ - Dokładnie. Dlatego masz taką potrzebę, sprawia ci to fan, jest to dla ciebie potrzebne
+ i ja to w stu procentach rozumiem, bo ja też siedzę wieczorami przy kąpie
+ i sobie jakieś tam rzeczy robię. Spoko.
+ O ile nie oczekujesz ode mnie, że ja po pracy będę, wiesz, przełącząc swój fokus
+ teraz na "O kurda, Adam" i napisał, może zobaczę, co on tam chce.
+ Tylko spokojnie poczekasz na przykład do poniedziałku, albo nie wiem, jak ja będę w niedzielę
+ się nudził i coś będę miał, wiesz, kompa przy sobie, no to mogę ci wtedy odpisać.
+ I dopóki, mówię, zachowanie drugiej osoby nie wymusza na mnie pracy w niekomfortowych
+ na przykład dla mnie godzinach, spoko, jest to dla mnie żaden problem, nie.
+ - To co wydaje mi się, że jest tutaj istotne do zrozumienia, to z jednej strony każdy z nas
+ ma swój, tak jak powiedzieliśmy, swoje podejście do work-life balance, nie.
+ Ja mam czas na wszystko, co chcę, na podróże, na oglądanie filmów,
+ na czytanie książek, na gotowanie.
+ - Adam, ty przeszedłeś "God of War" od razu po premierze i to wbiłeś platynę.
+ - Tak, znalazłem na to czas.
+ (śmiech)
+ Dokładnie. Jestem z tego dumny. Wtedy byłem w tych 0,2%.
+ Teraz chyba są 3, więc już trochę słabo, ale mam screena, że jestem na 0,2, to mi wystarczy, nie.
+ Ale wiesz, właśnie na tym polega zabawa, nie, że to jest z jednej strony
+ zrozumienie swojego work-life balance, że ono może być kompletnie inne od innych,
+ a drugie to właśnie nienarzucanie swojego podejścia innym.
+ Bo ja na przykład jestem świadomy tego, że to, jak ja mam zbalansowane życie
+ i jak sobie dzielę pracę i życie prywatne, totalnie nie będzie działać tak, nie wiem,
+ 80% osobom, nie. I teraz myk jest taki, po prostu żeby tutaj tego nie narzucać.
+ Natomiast są elementy, które wydaje mi się, że mamy wspólne pomiędzy różnymi podejściami, nie.
+ To są właśnie pewne organizowanie sobie tego czasu, planowanie pewnych rzeczy,
+ żeby mieć na nie konkretny czas, nie. Przykładowo, ja mam mega mocno zorganizowany ostatnio kalendarz,
+ że dosłownie na wszystko, co chcę znajdę czas, jestem w stanie tak poprzekładać rzeczy,
+ że będzie, będzie okej, nie. - Ja to samo pracuję z kalendarzem,
+ to nawet mamy wspólny, rodzinny kalendarz jeszcze w domu z żoną i z dziećmi,
+ więc jakieś, wiesz, tu treningi dziecka, tu coś, tu jakieś korepetycje, tu jakieś wyjście.
+ Mi to bardzo pomaga, bo ja przynajmniej wiem, co się dzieje i niczego gdzieś tam nie zapominamy
+ też w tym życiu prywatnym, a dla mnie coś wpisane w kalendarz to jest zwolnienie głowy po prostu, nie.
+ Ja nie muszę o tym pamiętać, nie. Jeżeli mam pamiętać o tym dzień wcześniej,
+ to sobie dodam przypomnienie dzień wcześniej, że mam coś tam przygotować na ten następny dzień
+ i mi to, mi to bardzo pomaga. No i mówię, ja w tym życiu prywatnym mówię też bardzo dużo rzeczy.
+ Na zasadzie właśnie, wiesz, tu treningi z dzieckiem, tu jakieś mecze, tu jakieś zawieźć gdzieś tam
+ na jakieś zajęcia dodatkowe. Tutaj zawsze gdzieś tam staramy się wyjść jeszcze na miasto,
+ na jakiś obiad, tu coś, tu coś, tu coś. Także ten czas staram się spędzać aktywnie,
+ bo mi to daje fun, tak.
+ - Teraz wchodzimy w IT i w tą, nazwijmy to ciemną stronę IT, jedziesz z dziećmi na trening
+ i nagle ktoś do ciebie dzwoni, bo rzeczywiście się coś stało, nie.
+ - Może się tak zdarzyć. - Nie wiem, jakiś w trakcie, nie wiem,
+ jakiegoś supportu czy po prostu jakiegoś relisu coś się wywaliło kompletnie, nie.
+ Dzwoni do ciebie i "Hej, Andrzej, bo mamy pożar", nie. I jak sobie z tym radzisz?
+ - Wiesz co, no to w takim momencie, jeżeli nie mam, jeżeli to muszę być ja, tak,
+ nie mam nikogo, kto mnie zastąpi, to teraz pytanie, czy ktoś jest mi w stanie
+ zastąpić na tym treningu typu, nie wiem, żona, szwagierka, szwagier, babcia,
+ czy ktoś inny, żeby to ogarnąć, no i pytanie, jak szybko muszę zareagować,
+ czy mam na to pół godziny, godzinę czy 15 minut, nie, więc dostosowuję to po prostu
+ do sytuacji i jeżeli wiem coś takiego też, to jest w dalszym ciągu to planowanie,
+ jeżeli wiem, że będzie jakiś możliwy backup w pracy, to zawsze staram się mieć
+ backup w domu, nie, na tej zasadzie. Ja jestem z tych osób, że, wiesz, dzielimy ludzi
+ na tych, co robią backupy i tych, co będą robić, tak. Także miałem kiedyś parę razy
+ takie sytuacje, że musiałem właśnie, wiesz, odwoływać coś, bo coś się po prostu
+ wydarzyło i to mnie też nauczyło tej odpowiedzialności w drugą stronę,
+ że "Hej, w domu też może być taka sytuacja, że ktoś mnie będzie musiał zastąpić,
+ to nie tylko w pracy", nie, więc raczej staram się to zawsze gdzieś tam poukładać.
+ No, a druga sprawa jeszcze jest taka, no, jednak ta praca to jest coś, co nas gdzieś tam
+ utrzymuje i to nam przynosi pieniądze, dzięki czemu musimy, dzięki czemu możemy
+ spędzać czas na jakiś tam aktywność. Ja myślę, że my w IT, ja myślę, że w IT
+ jesteśmy coś trochę spatrzeni, bo bardzo często ta praca jednak jest powiązana
+ z pewnym rodzajem hobby, nie? Tak. I to trochę nas psuje mimo wszystko.
+ Może tak być, może faktycznie, jak coś by się na produkcji gdzieś na jakieś taśmy wysypało
+ i kierownik by do mnie zadzwonił, bym powiedział "Fajnie, nie chce mi się,
+ niech ktoś inny przyjedzie", nie? U nas jednak często to jest powiązane
+ z pasją, nie? I teraz przez coś, przynajmniej na razie jeszcze, dopóki to jest powiązane
+ z pasją, to wszyscy trochę inaczej na to patrzymy, na pewien poziom takiej odpowiedzialności
+ i tak dalej, nie? Natomiast ciekawi mnie, okej, powiedzmy, że wiesz, wszystko już ucichło,
+ nie? Jest uporządkowane, nie? Spędziłeś 3 godziny pomagając zratować produkcję.
+ I co robisz potem? W sensie, bo te 3 godziny musiałaś tak naprawdę wyciągnąć
+ z życia prywatnego. Nie, no to one są już stracone i albo wiesz, to już w zależności od tego
+ jak to wygląda, patrzę w kalendarz tak naprawdę, co mam dalej do roboty,
+ czy to już jest wiesz, wieczór i po prostu wpada jakiś Netflix albo coś innego
+ z popcornem, czy jednak to było, nie wiem, na przykład o 16 i jeszcze, nie wiem,
+ o 20 mam jakiś tam basen. - Natomiast wiesz, mnie bardziej interesuje potem w sensie,
+ jak odzyskujesz ten balans, nie? Bo na przykład wiem, że u nas często polityka
+ jest taka, że okej, jeżeli poświęciłeś trochę czasu na pomoc klientowi...
+ - To masz za to wolne po prostu. - Do następnego dnia sobie wchodzić wcześniej,
+ przechodzisz później, co tam wolisz, nie? - Dokładnie. No to ja bym zrobił raczej tak,
+ że skończyłbym pracę wcześniej, nie? Jeżeli miałabym taką możliwość,
+ to skończyłbym sobie ją wcześniej i na przykład te aktywności, które mógłbym wykonać
+ w nim następnym, to bym sobie je zrobił, nie? - Bo wydaje mi się, że to jest często
+ pomijany temat, nie? Że balans to też nie oznacza, że to musi się balansować
+ tego konkretnego dnia, tylko w ogólnym rozrachunku, nie? Więc jeżeli poświęciliśmy,
+ i ja na przykład jestem wielkim fanem tego, jeżeli poświęciłem więcej czasu,
+ nie wiem, tam po godzinach, bo musiałem coś przygotować, to następnego dnia
+ albo sobie wyjdę wcześniej, albo w środku dnia sobie wyjdę, albo coś,
+ że znajdę po prostu sposób, żeby sobie... - Zregenerować to.
+ - Tak, tak. Żeby ten balan odzyskać, nie? - Albo na przykład zrobić sobie w piąteczek
+ krótszy dzień pracy i większy wieczór w weekendie. - Na przykład, nie? Na przykład.
+ Natomiast to właśnie oznacza, że trzeba pierw zrozumieć, jak ten balans po prostu
+ powinien funkcjonować, nie? I że nawet takie tematy typu, nie wiem, konieczność
+ zareagowania na jakimś supportzie, na on-calling, jakieś pożary, deadline, nie?
+ Że to wszystko tak naprawdę da się nawet w IT zbalansować, nie? Tylko trzeba...
+ chyba, pomimo że to są takie akcje nieoczekiwane bardzo często, nie?
+ Że to nagle znikąc się, oglądasz sobie mecz Polski z Francją, nie?
+ - O, to tylko czekasz na ten telefon.
+ [śmiech]
+ - Oglądasz sobie mecz Polski z Francją i nagle telefon, nie?
+ I tylko mówisz "Jest, uratowaliście mnie".
+ [śmiech]
+ - Koniec żelady.
+ - Znaczy tak, wydaje mi się, że to naprawdę ten work-life balance bardzo, bardzo mocno
+ zależy od personalnych gdzieś tam, wiesz, upodobań, że tak powiem.
+ I też jestem w stanie zrozumieć, że są ludzie, którzy ósma szesnasta i po tej szesnastej "off", nie?
+ - To jest dobry, to też jest dobry punkt, bo kiedyś uznawało się, że wiesz,
+ najlepszym miejscem pracy to są tak zwane nine to five, tak?
+ - Tak.
+ - Od dziewiątej do siedemnastej, nie?
+ Teraz idziemy w kierunku ósma szesnasta, pewnie niedługo zaraz siódma, piętnasta.
+ - Ale to tak, i czasami są ludzie, którzy...
+ I zezwalamy na to nawet czasami, którzy pracują sobie od szóstej godziny, nie?
+ Jeżeli, wiesz, jesteśmy w stanie tam poukładać projekt, tak, że tam jesteś na wszystkich spotkaniach,
+ masz czas, żeby to zrobić, to są ludzie, którzy pracują szóste, czternasta.
+ Tylko wiesz, oni muszą wstać o piątej, nie?
+ To jest ta różnica, nie?
+ - Znam takich, co notorycznie wstają o piątej.
+ - Tak, ja też.
+ - Znam też takich, którzy do mnie pisali na slaku o piątej.
+ - To jest zemsta za to pisanie.
+ - To jest zemsta, tak, to jest zemsta za to, że ja piszę o pierwszej.
+ Dlatego mam wyłączone dźwięki.
+ - No, tak, ty, ale wiesz, to jest właśnie idealny przykład, nie? I jeden lubi wstać o piątej, a drugi lubi wstać o dziewiątej.
+ I tak samo ten workplace balance dla każdego będzie zupełnie inny, nie?
+ Że ktoś woli popracować sobie po południu więcej, trochę mniej rano.
+ - Dla mnie z punktu widzenia IT, takiego zespołu projektowego, to chyba to jest najważniejsze, co powiedziałeś,
+ że tak długo, jeżeli jest odpowiedni jakiś taki overlap pomiędzy tym zespołem,
+ żeby oni się mogli dogadywać i żeby zespół był na wszystkich tych istotnych spotkaniach.
+ I teraz co to znaczy na wszystkich spotkaniach, bo wiesz, nie każdy projekt jest taki sam, nie?
+ Jedne projekty mają spotkania o dziewiątej, dziesiątej, jedenastej, a są takie, które mają te spotkania o czternastej, piętnastej.
+ - O, dokładnie, dokładnie.
+ - I teraz dla mnie tak długo, jeżeli jesteśmy na tych najważniejszych spotkaniach, to tak naprawdę to, co się dzieje pomiędzy, to praktycznie nie ma znaczenia, nie?
+ Bo najważniejsze...
+ - To znaczy ważne, żeby chodzili wtedy.
+ - No tak, ważne, żeby się synchronizować i ważne, żeby w razie czego mieć ten umiejętność odpowiadania sobie na wszystkie niezbędne pytania, nie?
+ I to potem, jak sobie zorganizujemy czas, to w większości przypadków totalnie nie ma znaczenia.
+ - Tak, wiesz, jak zespół wie, że na przykład Adama nie ma od dwunastej do czternastej, bo chodzi na siłkę na przykład, nie?
+ Ale za to jest potem od czternastej do osiemnastej w pracy, nie?
+ Jak każdy to będzie wiedział, po prostu jak będzie miało jakiś temat do ciebie, to zaraz i to przed dwunastą, albo od czternastej, nie?
+ Także to mi się wydaje, że to jest do ułożenia w każdym, w każdym zespole i nie powinno być z tym najmniejszego problemu.
+ Jeżeli to komuś daje właśnie ten work-life balance taki, że jest wszystko super, no to ekstra, nie?
+ - To myślę, że najważniejsze pytanie, nie? Do ciebie. Czy ty uważasz, że masz w tym momencie zachowany work-life balance?
+ - Mam, mam. Parę, parę razy miałem gdzieś tam z tym problemy w swoim życiu i ja to, ja to już, ja się po prostu tego nauczyłem, nie?
+ I jestem w stanie się, jak potrzebuję się odciąć, to się odetnę, jak potrzebuję gdzieś tam popracować wieczorem, to popracuję.
+ Umiem sobie to gdzieś tam poukładać. To bardzo mocno mi też przyszło z dziećmi, wiesz, bo to musiałem zaplanować nad dwoma, dwoma życiami, że tak powiem.
+ Jednym właśnie tym życiem zawodowym, a drugim tym życiem rodzinnym, bo dopóki tych dzieci nie ma i możesz sobie gdzieś tam, wiesz, układać to pod siebie jak chcesz, to spoko, nie?
+ To tu nie, to jest mniejszy problem, żeby ten work-life balance sobie ułożyć, ale w momencie, jak już się pojawiają właśnie odpowiedzialności takie dodatkowe, no to było dla mnie to takie, wiesz, jak w sobotę nie będę pracował,
+ jak w sobotę nie będę pracował, jak w sobotę nie będę się w sobotę przykąpiał, kurde, trochę dziwne, nie? No, ale tak, umiałem sobie to jakoś poukładać i ja jestem szczęśliwy, wypoczęty i, wiesz, zorganizowany i do pracy i do życia w domu, nie?
+ Dokładnie, jedyne co to te nagrywanie podcastu co dwa tygodnie.
+ To jest męczące, nie? To jest męczące. Jeszcze, wiesz, za każdym razem chodzę i myślę o tym odcinku, chodzę i myślę, robię jakiś research, później trzeba to jeszcze wszystko spisać
+ i tak, tak, to są zawsze te weekendy przed nagrywkami, to są takie, że ciągle mam to w głowie, nie?
+ Coś o tym wiem, coś o tym wiem, ale, wiesz, jak ja spojrzę na siebie, to pomimo, że wiele osób chyba w TSH myśli, że jednak nie mam tego work-life balance, to ja mam work-life balance, nie?
+ I naprawdę mam czas na wszystko, na co chcę mieć ten czas, nie? I nie ma rzeczy, których na przykład muszę sobie odmawiać. Jeżeli chcę iść na rower, pójdę na rower, nie?
+ Jeżeli chcę coś gotować, będę gotować, nie? I dla mnie to jest bardziej umiejętność takiego żonglowania, bo to, czego tak naprawdę nie widać, to, wiesz, z mojej perspektywy, jak ja na przykład z tobą pracuję,
+ mam wrażenie, że, wiesz, pracujesz tam od 8 do 16, na przykład, nie? A prawda jest taka, że ja nie widzę wszystkich przerw, które sobie robisz, które potem odrabiasz, nie?
+ To jest dokładnie to samo, co myślę, że jak spojrzymy na pracę dowolnej osoby u nas w firmie, to nam się wydaje, że moment, kiedy ta osoba pierwszy raz napisała na czacie…
+ To jest start jej pracy.
+ To jest start jej pracy, a koniec to jest za 8 godzin, nie?
+ Tak, tak.
+ A wcale tak nie musi być, nie?
+ Nie, ja na przykład też już się tak nauczyłem, że z rana od razu slaka nie włączam, bo wtedy mogę chociaż Porsche sprawdzić, coś porobić.
+ Dokładnie.
+ Nie? Bo tak to od razu cię zaatakują, nie?
+ Dokładnie, nie? Że tak na pewno, wiesz, jak ja wstaję teraz, to jasne, odpalam kompa, przeglądam, co tam jest, patrzę, co jakieś takie, nie wiem, szybkie rzeczy, które chciałbym zrobić, zrobię.
+ Tak.
+ Potem dopiero przeglądam na slaka, okej, dobra, jest, co się dzieje, nie?
+ Dokładnie, dokładnie.
+ No i co? Mamy ten Work Life Balance. Ty go masz, ja go mam.
+ Teraz pytanie, czy nasi słuchacze mają. Jeżeli chcecie się podzielić swoimi, nie wiem, osobistym podejściem do waszego Work Life Balance, to z chęcią wysłuchamy i przeczytamy.
+ Można to zrobić oczywiście na naszym Discordzie, tsch.io/programowanko.
+ W komentarzach.
+ Można też w komentarzach, można pod każdym odcinkiem podrzucić jakiegoś posta, ale można również wysłać nam maila na podcast@tshio.
+ Zróbcie to w pracy.
+ Tak, zróbcie to w ramach tego Work, a nie Life.
+ Wszystko do nas koszt.
+ Tak, faktury na Andrzeja.
+ Halo, halo wierzą w tunelu.
+ Ale jak najbardziej zachęcamy i generalnie zachęcamy was do znalezienia tego właśnie swojego balansu, nie?
+ Czyli jak do tego podejść. Stosujcie wszystkie te mechaniki, o których mówiłem, właśnie planowanie, organizowanie sobie dnia.
+ To bardzo pomaga.
+ Korzystanie z tych elementów związanych z elastycznym czasem pracy. Jeżeli go nie macie, no to może to jest moment, żeby poszukać, nie?
+ Bo to akurat też jest dość przydatny element, tak bym powiedział, nie?
+ Który pozwala nam dużo rzeczy tak naprawdę zaplanować.
+ No i też pamiętajcie, że jeżeli gdzieś ten element pracy wejdzie na życie, to zawsze tak naprawdę można spróbować sobie potem ten czas odzyskać, nie?
+ Są na to przeróżne sposoby w zależności od tego, jak to działa w waszych firmach, nie?
+ Tak, najważniejsze, żebyście się realizowali i prywatnie, i zawodowo, i nie byli przemęczeni, to wtedy będziecie szczęśliwi.
+ Dokładnie, dokładnie. Więc to było wydaje mi się tyle w tym odcinku.
+ Już wcześniej wspominaliśmy o tym, żeby według czego jakieś tam lajki, suby bądź gwiazdki nam zostawiać, czy to na Spotifyu, czy Apple Podcast, czy innych platformach.
+ Więc standardowo tak naprawdę do tego was zachęcamy.
+ Ja mam jeszcze jedną komunikat, ale to bardziej związane z tym, że to jest chyba pierwszy odcinek w tym roku i w sumie ostatnio mieliśmy już ostatni.
+ Nie wiem, czy zdajecie sobie sprawę, prócz mnie i Andrzeja, tutaj na tym podcastie jest jeszcze jedna osoba, która niezwykle nam pomaga.
+ To jest nasz producent, osoba, która każdy z tych odcinków skleja i potem łączy w całość.
+ I jako, że to jest początek nowego roku, to chcemy tutaj Tomkowi Kuligowi bardzo podziękować za...
+ Brawo Tomek, świetna robota.
+ Dokładnie, za zrobienie ponad 30 odcinków ostatnimi czasy, za wyprodukowanie, za opublikowanie i tak naprawdę organizowanie całego tego tematu.
+ Bardzo się cieszymy, że z nami wytrzymujesz Tomeczku, mimo tego, że zawsze sobie żartujemy przed nagrywkami i ty musisz to potem wycinać.
+ Dokładnie, a jednak Tomek ciągle z nami ciągnie ten podcast i myślę, że w tym roku uda się zrobić jeszcze wiele fajnych tematów, które mogą być właśnie od Was.
+ Dokładnie.
+ Standardowo podcast@tsh.io można wysyłać w propozycję.
+ Dobra, Tomku, jeszcze raz wielkie dzięki Wam drodzy słuchacze, bardzo dziękujemy za wysłuchanie nas aż do samego końca.
+ I tak naprawdę to jest nasz noworoczny odcinek, więc wszystkiego dobrego w nowym roku.
+ Dokładnie.
+ No i do usłyszenia.
+ Do usłyszenia.
+ Cześć.

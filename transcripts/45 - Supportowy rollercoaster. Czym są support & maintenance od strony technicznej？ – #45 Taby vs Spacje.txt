@@ -1,0 +1,326 @@
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef dział Frontend w The Software House.
+ Ze wszystkich tematów, którymi tak naprawdę deweloperzy się zajmują,
+ jest taki jeden, który, można powiedzieć, spędza sens, powiek,
+ dosłownie czasami, w większości z nas.
+ A mianowicie support i maintenance projektu,
+ ale nie taki maintenance, wiesz, utrzymanie jakości kodu,
+ tylko naprawdę co, jeżeli coś się wywala.
+ Myślę, że to jest fajny temat, żeby dzisiaj o tym pogadać.
+ To zawsze jest fajny temat, żeby o nim pogadać.
+ Szczególnie jak nie ma z nami deweloperów.
+ Dokładnie, to jesteśmy najlepszymi osobami, żeby o tym rozmawiać.
+ Tak, to porozmawiamy tak po cichu.
+ Tak bardzo po cichu.
+ Tak, żeby nie słyszeli.
+ Wiesz, to jest temat, który uważam, że naprawdę warto powiedzieć,
+ pokazać różne perspektywy, jak to tak naprawdę może działać,
+ na co zwracać uwagę, ale też, żeby osoby, które będą wchodziły teraz do IT,
+ które będą zaczynały swoją przygodę, rozumiały tak naprawdę,
+ co to znaczy utrzymywać system, tak ostatecznie.
+ Co to znaczy stworzyć i być tak naprawdę tym autorem jakiegoś rozwiązania,
+ jakie tak naprawdę odpowiedzialności to również będzie w sobie zawierać.
+ Bo czym tak naprawdę jest maintenance?
+ Czym tak naprawdę jest support w naszym rozumieniu?
+ W naszym rozumieniu to będzie utrzymanie aplikacji, która już jest na produkcji.
+ I teraz tak, musimy zapewnić, że ta aplikacja działa nieprzerwanie,
+ a w razie wystąpienia jakiegoś problemu musimy po prostu zareagować
+ i ten problem jak najszybciej usunąć.
+ W sensie, oczywiście te problemy powinny być gdzieś tam z priorytet.
+ Wiesz, o czym mówię.
+ To jedne słowo, tak.
+ Tak, powinny mieć swój priorytet.
+ Czyli w zależności od tego, czy jest jakiś bloker, czy jakieś tam małe ISU,
+ to w tym momencie decydujemy, czy musi to być naprawione, nie wiem, o 1.00 nad ranem,
+ czy jednak może poczekać do 7.00 dnia następnego.
+ No właśnie, wiesz, dla mnie to jest taki proces,
+ który zespół musi być świadom, nie?
+ Że skoro, wiesz, przykładowo, jeżeli jesteś twórcą jakiejś, nie wiem, maszyny,
+ jakiegoś robota, czegoś, nie?
+ To moment, kiedy się to popsuje, albo, o, przykładowo, jak nie działa mi internet,
+ to pierwsze co, to dzwonię do firmy, która mi ten internet położyła,
+ hej, nie działa, co jest, nie?
+ I zakładam, że ta firma weźmie za to odpowiedzialność.
+ Więc na tej samej zasadzie, jeżeli na przykład robimy produkt
+ i jest jakiś serwis, za który odpowiada jakaś grupa deweloperów,
+ to naturalnym z mojej strony będzie, że jeżeli tam coś nie działa,
+ to przyjdę do tej grupy i powiem, ej, chłopaki, nie działa.
+ Tak.
+ I zakładam, że ten zespół coś z tym zrobi, nie?
+ No powinien.
+ (śmiech)
+ Ale, wiesz, tutaj wchodzimy chyba troszeczkę,
+ mi się wydaje, że zahaczamy o kulturę DevOps.
+ I podejrzcie do tej odpowiedzialności za projekt,
+ o zrównoważenie tej odpowiedzialności tak naprawdę,
+ żebyśmy też nie zrzucali tego gdzieś tam na kogoś innego,
+ bo każdy z członków zespołu powinien brać odpowiedzialność za to,
+ co zostało zrobione.
+ Dla mnie to jest dokładnie ta,
+ bo kulturę DevOps często się obrazuje przez taką wstążkę,
+ że to jest taka ósemka, taki znak nieskończoności,
+ że masz te konkretne etapy i jednym z tych etapów jest jasne,
+ na początku tam budowanie, projektowanie, wdrażanie, deployment,
+ ale potem tak naprawdę w którymś momencie pojawia się ta druga część,
+ utrzymanie, monitorowanie, obserwowanie i przygotowanie nowych feature'ów.
+ W takiej kolejności.
+ Teraz to jest taki istotny punkt całego tego procesu developmentu,
+ że to nie jest tylko dodawanie nowych rzeczy,
+ ale też dbanie o to, co tak naprawdę już mamy.
+ Jakbyś sobie na przykład spojrzał na firmę produktową,
+ to jedyny sposób, żeby mieć więcej klientów,
+ to bardzo często nie jest dodawanie kolejnych nowych feature'ów,
+ tylko tak naprawdę dopieszczanie tego,
+ że ci, którzy są, czują się zaopiekowani, żeby nie odchodzili,
+ żeby wszystko działał idealnie,
+ a jednocześnie dodawanie tak naprawdę kolejnych nowych rzeczy.
+ - No to właśnie firmy produktowe, dodawanie nowych rzeczy,
+ to zawsze jest poparte gdzieś tam jakimiś analizami biznesowymi
+ i tak dalej, badaniem rynku,
+ ale utrzymanie tych klientów, powodowanie, że ci, którzy już przyszli,
+ na pewno mają aplikację, która działa, która im się nie wysypuje,
+ a my ich wspieramy w każdym momencie, kiedy jest to potrzebne,
+ to to buduje tak naprawdę ten produkt.
+ A nie to, że będziesz miał dodatkowe funkcje w swojej aplikacji.
+ - Jaki ma sens dodatkowa funkcjonalność,
+ jeżeli te oryginalne nie działają poprawnie?
+ - Tak, można zrobić.
+ Ta funkcja działa od 9 do 17, bo wtedy mamy samochód.
+ - Ewentualnie wpisujemy ten, że to jest wersja alfa albo wersja beta.
+ Przez cały czas na tym się trzymamy.
+ Wtedy klienci będą bardziej wyrozumiali.
+ - OK, no testują, jeszcze testują.
+ - No ale właśnie, to wiedząc już tak naprawdę,
+ o czym tutaj mówimy, o jakim procesie,
+ to co tak na pewno na ten proces się składa?
+ Bo dla mnie takim pierwszym punktem wejścia do efektywnego supportu maintenance'u
+ jest monitoring.
+ Monitorowanie tego, co aktualnie dzieje się na produkcji.
+ - OK, dobra, no i żeby to monitorować,
+ to oczywiście potrzebujemy do tego jakieś narzędzia.
+ I teraz tak, o ile na froncie przeważnie używamy sentry
+ do monitorowania takich rzeczy,
+ no to na wakędzie, na tych wszystkich magicznych AWS'owych rzeczach,
+ bazach danych i tak dalej,
+ no tam już jest raczej tych narzędzi trochę więcej do wyboru.
+ - Ja bym w ogóle to rozdzielił,
+ bo monitoring moim zdaniem jest bardzo szerokim tematem,
+ bo z jednej strony monitoring to są logi,
+ czyli właśnie między innymi sentry,
+ ale z drugiej strony są to też wszelkiego rodzaju metryki,
+ czyli na przykład można mieć podpiętego Prometeusza,
+ który pozwala nam pewne rzeczy mierzyć, obserwować.
+ Można mieć podpięte customowe metryki z CloudWatcha,
+ można mieć Datadoga.
+ W ogóle obecnie jest cały wysyp takich narzędzi AI-owych, devopsowych,
+ które pozwalają nam na podstawie tego,
+ co się aktualnie dzieje w systemie wręcz przewidzieć,
+ że hej, za 5 minut, za 10 minut twój system padnie.
+ - Tak, i właśnie to było moje kolejne pytanie.
+ Wiesz, oprócz automatycznych odpowiedzi na maile przez AI w supportie,
+ czy poszliśmy o krok dalej i AI cały czas monitoruje nasze systemy,
+ żeby przewidywać pewne zachowania i co się może wydarzyć faktycznie za chwilę?
+ - Właśnie powoli widać, że to idzie w tym kierunku, nie?
+ Natomiast wiesz, to są takie rzeczy, powiedziałbym, bardzo zaawansowane.
+ Podstawa, taki fundament, to jest po prostu jakiś system do zbierania logów,
+ cloudwatch, kibane, grafane, nie wiem, gray loga, logiego.
+ Coś, co potem pozwala nam też przeglądać te logi najlepiej, nie?
+ Czyli właśnie większość tych rozwiązań zazwyczaj ma też wersję wizualną,
+ która pozwala zobaczyć, co się dzieje.
+ Mieć też system, gdzie możemy wizualizować metryki, nie?
+ Na przykład, wiesz, taką ciekawą metryką może być obciążenie procesora, nie?
+ Obciążenie, wykorzystanie dostępnej pamięci.
+ Ilość połączeń do bazy w tym samym momencie.
+ To są liczby, które warto sobie mierzyć od takiej strony,
+ po prostu aktualnie wydajności aplikacji, żeby wiedzieć,
+ że jeżeli zbliża nam się ilość dostępnej pamięci do maksymalnej, którą posiadamy,
+ to jeżeli nie mamy jakichś systemów autoskalowania,
+ to chyba to jest moment, żeby wejść i coś zrobić.
+ Innym takim fajnym przykładem metryki, który nie jest związany bezpośrednio
+ z jakimiś problemami, jakimś incydentem, supportem,
+ jest monitorowanie kosztów chmury.
+ Wiesz, my pamiętamy sytuacje, gdzie tylko przez to, że mieliśmy monitoring
+ i mogliśmy zauważyć, że względem poprzedniego miesiąca koszty
+ w tym samym okresie czasu wzrosły nam tam o 20%,
+ byliśmy w stanie tak szybko zareagować, że ostateczny wzrost to był tam 3%,
+ bo rzeczywiście mieliśmy błąd w kodzie.
+ I tego się nie da wyłapać, jeżeli nie obserwujesz tych rzeczy.
+ - No bo właśnie chciałem tutaj zapytać o to autoskalowanie,
+ o którym przed chwilą powiedziałeś.
+ Jak to się ma w przypadku, jak nagle faktycznie masz jakiś błąd
+ i cię tak wyskaluje, że razem z tą skalą do góry poleci twój portfel.
+ - I właśnie widzisz, to jest znowu kolejna metryka, którą fajnie obserwować,
+ że hej, nagle weszliśmy z poziomu jednej instancji do 10 w ciągu 5 minut.
+ Coś nie gra. I teraz żeby móc wysłać te alerty, o których mówiliśmy,
+ bo pierwszy punkt to metryki, logi metryki.
+ - Tak, musimy wiedzieć, co się dzieje, a drugi to jest informacja.
+ - Drugi to jest informacja, że teraz wyślijmy, poinformujmy kogoś na slaku,
+ zróbmy jakiś kanał. My bardzo często w projektach mamy osobne kanały
+ do informowania o tym, że w projekcie coś się dzieje,
+ że taki i taki błąd wystąpił, coś takiego się wysypało.
+ Konkretne informacje, gdzie jest log dokładniejszy, żeby wejść i sprawdzić,
+ który serwis, kiedy to się stało, jaki błąd poleciał, mniej więcej podane.
+ Możemy wysyłać maila, Sentry i wszystkie te narzędzia
+ automatycznie mają to pokonfigurowane. W ogóle skonfigurowanie, wiecie,
+ Sentry w projekcie to jest tak, nie wiem, pół dnia roboty.
+ - A na froncie to nawet godzina.
+ - No właśnie, a ratuje tak naprawdę bardzo mocno całą aplikację,
+ bo od razu macie pełne informacje, wszystko, dosłownie.
+ I wiesz, czy to poleci mail, czy poleci Slack, czy poleci w ogóle jakaś aplikacja.
+ Są specjalne appki, które możemy sobie wgrać, które spinamy właśnie z Sentry,
+ spinamy z odpowiednimi systemami i one nas mogą informować,
+ że hej, właśnie coś się wywaliło i to coś wygląda na mega poważne.
+ - Dokładnie, dokładnie. No, ja tutaj zgadzam się jak najbardziej właśnie.
+ Ten SMS w środku nocy może być bardzo kluczowy dla całego biznesu tak naprawdę.
+ - No to właśnie tu wchodzimy już w ten temat właśnie, że SMS w środku nocy.
+ Bo support, dla mnie maintenance, tak szeroko pojęty dzieli się na takie,
+ nazwijmy to, dwie grupy. Jest support w trakcie normalnego takiego dnia pracy.
+ No i jest support po godzinach, który się dzieje po takim standardowym naszym dniu pracy.
+ - No właśnie, to jest dobry temat, bo to też warto zawsze rozdzielić.
+ Ale jak wygląda ten support w ciągu dnia pracy, albo jak powinien wyglądać?
+ Bo to jest wiesz, kurczę, no, dewelopujemy aplikację, a tu mamy jakieś zgłoszenia z supportu,
+ tu coś się wysypuje, tu jakiś maintenance, tu coś, tu coś.
+ Jak to pogodzić, żeby to miało ręce i nogi?
+ - Wiesz co, ja spotkałem się z trzema podejściami i wszystkie zakładały,
+ że w trakcie sprintu jest brany jakaś forma, że ten maintenance będzie miał miejsce.
+ Widziałem podejście, gdzie jedna osoba, na przykład, wiesz,
+ że co sprint, jeżeli to jest aplikacja złożona na przykład z kilku serwisów i tak dalej,
+ co sprint jest formowany pewien zespół, który odpowiada za support w aplikacjach,
+ to ten zespół, wiesz, odpowiada normalnie, że na przykład, nie wiem,
+ jeżeli mam zespół pięcioosobowy, sześcioosobowy, który ma obsługiwać 10 aplikacji,
+ załóżmy, to jest dużo, bardzo dużo, ale załóżmy, że aż tyle jest,
+ no to z tego zespołu jest pobrana na przykład jedna osoba na backendzie, jedna na frontendzie,
+ które przez cały ten sprint będą zajmować się tym maintenanceem.
+ Zazwyczaj robione w tych projektach, gdzie tego maintenanceu widać, że będzie dużo.
+ Jeżeli masz świadomość, że będzie dużo z różnych powodów,
+ no to raczej lepiej mieć po prostu dedykowane osoby do tego.
+ Oczywiście jak te osoby w danym momencie nie mają co robić,
+ to ich zadaniem taka prawda może być zrobienie czegoś, żeby ten maintenance...
+ - Zrobić błąd. - Nie, nie, nie.
+ - Gdybyśmy mieli płacone za ilość błędów, to tak pewnie by było.
+ Ale właśnie chodzi o to, żeby...
+ Powiedzcie, celem maintenanceu jest sprawić, żeby go nie było tak naprawdę.
+ Naszym głównym celem jest sprawić, żebyśmy tych wszystkich narzędzi, które tu posiadamy,
+ żeby te metryki pomagały nam eliminować rzeczy, które za chwilę mogą się wywalić.
+ Więc jeżeli jesteś na maintenanceie, to twoim celem nie jest tylko naprawienie tego błędu,
+ ale też sprawienie, żeby w przyszłości takich błędów było mniej.
+ - No i to jest też jeden z elementów, moim zdaniem, tej kultury DevOps właśnie,
+ gdzie zespół za ten maintenance też jest odpowiedzialny i powinniśmy właśnie zapobiegać.
+ Musimy przeznaczyć ten czas na analizowanie tych raportów, tego wszystkiego
+ i wprowadzać te rozwiązania, które nas uchronią przed tym, żebyśmy musieli po nocach odbierać telefony.
+ - Ale dokładnie tak jest, że w celem kultury DevOps jest sprawienie,
+ że to nie ja przychodzę do zespołu, że coś nie działa, tylko zespół mi odpowiednio wcześniej mówi,
+ "Ej, to nie będzie działać za chwilę, musimy zrobić to i to, to się wywali na 100%,
+ bo to i to". Taką mamy metrykę. Obserwowanie, dewelopowanie, usprawianie.
+ No ale wracając do tego tematu, wiesz, jakie są jeszcze opcje z maintenanceem.
+ Jedna to jest rzeczywiście, mamy zespół, który ogarnia to w danym sprintie.
+ Inna opcja, którą kojarzę, to jest w aplikacjach, gdzie wiemy,
+ że ten maintenance nie będzie zajmować aż tak długo, że to często prowadzi się,
+ że 20% czasu sprintu, czyli technicznie, jak wiesz, sprint trwa 2 tygodnie, 10 dni,
+ 20% to jest 2 dni, że zakładamy, że nasze velocity tak realnie,
+ velocity na nowe feature oczywiście, jest o 20% niższe.
+ Bo musimy mieć bufor na te zadania maintenanceowe.
+ Jak one wpadają, to mają priorytet, bo bardziej są klasyfikowane, nie?
+ Czy to jest, tak jak powiedziałaś na początku, mega istotne, czy coś, co może poczekać?
+ Jeżeli to jest coś, co może poczekać, planujemy to w następnym sprintie.
+ Jeżeli to jest coś, co nie może poczekać, to wchodzi w te 20% czasu, który mamy zamrożony.
+ Jest konkretna osoba, która się tym zajmuje, rzucamy wszystko, naprawiamy, nie?
+ To generalnie, wiesz, z założenia jest tak, że maintenance zawsze będzie,
+ albo powinien być, dobrze prowadzony maintenance powinien być częścią sprintu.
+ W szczególności, jeżeli mówimy o kulturze DevOps, nie?
+ Bo są firmy, gdzie maintenance jest prowadzony przez konkretnie odseparowany zespół.
+ Tak, o to, że chciałem zapytać, nie?
+ Czy może lepiej jest po prostu zrobić taki zespół właśnie maintenanceowo-supportowy, który będzie tam działał i robił tylko to?
+ Ciężko powiedzieć, czy to jest lepiej, czy gorzej, bo pamiętaj, że wtedy te osoby też będą wbijać się w kod zespołu, który tworzy nowe feature.
+ To znaczy, tak jakbyś miał, wiesz, nagle, nie wiem, budujesz aplikację, budujesz produkt i nagle wchodzę ja i w sumie wam tam zmieniam coś w kodzie, nie?
+ Tylko po to, żeby coś działało.
+ Mogę przechodzić wasze code review, ekstra, no ale summa summarum to tak naprawdę będę wchodzić w 10 różnych apek i próbował coś tam pozmieniać, coś pofiksować.
+ Moim zdaniem to nie jest fajne rozwiązanie, moim zdaniem idealnie to zespół powinien czuć to poczucie, że to jest jego twór i że on za to odpowiada.
+ Bo dzięki temu też przez to, że jest bliżej błędów, to rozumie co klienci czują, nie?
+ I rozumie, ok, czyli takie sytuacje mogą się zdarzać, czyli trzeba się na przyszłość, jak będziemy projektować kolejny feature, trzeba się przygotować, że tak może być, czyli od razu to naprawmy, nie?
+ Zgadzam się. A właśnie, a czy element szkolenia użytkowników końcowych, powiedzmy, że to jest, wiesz, aplikacja, szkolenie szeroko tam nazwane, bo to może być, wiesz, jakiś tutorial, cokolwiek, dobra dokumentacja i tak dalej,
+ czy to nie powinno być też gdzieś tam elementem, jeżeli mamy trudną aplikację do obsługi, w sensie jakaś tam wewnętrzna aplikacja, jakiś panel albo coś,
+ czy te szkolenia też nie uchroniłyby nas przed zgłaszaniem błędów, którzy tak de facto nie są błędami, tylko nieznajomością aplikacji?
+ Znaczy tak, jak najbardziej, ale właśnie przez to support w bardziej skomplikowanych systemach to nie jest jedna linia, nie? Bo to nie jest tak, że jeżeli w projekcie wszystkie błędy trafiają od razu do was, do developerów, to albo jesteście na bardzo wczesnym etapie tego projektu,
+ czyli jeszcze przed wydaniem na produkcję, albo że tych użytkowników jest bardzo mało, albo po prostu macie bardzo zaburzony sposób realizacji supportu.
+ Po którymś momencie rzeczywiście pojawia się, wiecie, linia pierwsza, linia druga, linia trzecia, różnie to wygląda per firma, no ale przykład, mój ulubiony przykład,
+ info, linia firm, które zajmują się dostarczaniem Internetu do nas, do domów.
+ Jak coś nie działa, to pierwsza linia supportu obecnie to w ogóle jest chatbot bądź AI, z którym sobie rozmawiasz i mówisz co jest nie tak i albo cię odeśle do frequent asked questions,
+ albo ci powie co dokładnie jest nie tak, ewentualnie dostaniesz odpowiedź proszę spróbować włączyć i wyłączyć.
+ - Dokładnie.
+ - Więc to jest, powiedziałbym, ta linia zero, która została dodana niedawno, no ale potem jest pierwsza linia, to jest konsultant.
+ I z takim software developmencie bardzo często tą pierwszą linią może być jakiś QA, może być ktoś z product, managementu, coś w tym stylu.
+ Osoby, które rozumieją jak ta aplikacja działa na 100% od strony biznesowej, co jest możliwe i patrzą na to, co ten użytkownik zrobił, czy to jest realne do wykonania.
+ - I klasyfikują właśnie czy to jest błąd, czy nie błąd i oni mają wtedy za zadanie poinformować odpowiednią osobę do naprawienia tego błędu. Tak to u nas też działa.
+ - Tak to u nas działa, natomiast ta część prawdopodobnie wcześniej czy później zostanie zautomatyzowana przez AI.
+ Jeżeli mamy AI, która wie jak nasza aplikacja powinna działać, to AI będzie z automatu przekierowywać czy to jest błąd, czy to nie jest błąd.
+ I on tak naprawdę będzie klasyfikować, OK, to idzie do developmentu. I zazwyczaj development jest albo drugą, albo trzecią linią w tym procesie.
+ Albo dostają od razu tą informację i teraz tutaj właśnie wchodzimy w ten aspekt, że to może być mail, to może być informacja na slaku, to może być apka.
+ Jeżeli to nie są nasze normalne godziny pracy, to prawdopodobnie będziemy zaznajomieni z takimi aplikacjami jak PagerDuty, jak OBS Genie.
+ Aplikacjami, które instalujesz i wręcz mamy taki grafik, kto kiedy odpowiada za dany system z pełną hierarchią komunikacji.
+ Jeżeli ktoś jest w danym momencie przypisany i nie odpowie, albo nie oznaczy, że widział tą wiadomość, ten message w ciągu tam 10 minut, to następna osoba w hierarchii dostaje.
+ I w końcu dojdzie do CTO albo do prezesa i... i rano będzie problem.
+ Dokładnie tak to działa. Pamiętam, kilka razy byłem w tym chain. Dzięki Bogu nie doszło do mnie nigdy.
+ No ale tak jest, że w którymś momencie tak naprawdę w tym procesie jest wciągnięty już CTO, są wciągnięci architekci, są wciągnięci hedzi działów, lidzi.
+ I tak naprawdę, wiecie, ten proces działa tak a nie inaczej głównie po to, żeby po prostu na pewno ktoś odebrał.
+ To nie chodzi o to, żeby kogoś ścigać, chodzi o to, żeby mieć tyle fallbacków, że na którymś etapie na pewno ktoś odbierze.
+ Tak, dokładnie. Bo to musimy powiedzieć jasno, to nie jest tak, że ktoś nie odbiera nazwoś.
+ Wierzę, że tak się nie dzieje, ale może być tak, że po prostu faktycznie ktoś mocno śpi albo cokolwiek innego, zapomniał, pochorował się.
+ A ta reakcja musi być czasami natychmiastowa, bo to, że u nas jest noc, to nie znaczy, że na całym świecie jest noc.
+ To jest właśnie ten standard, bo w ogóle wiesz, potem wchodzimy jeszcze bardziej zaawansowany support. Często systemy, które mają klientów z całego świata, bo wiele systemów, które budujemy, to ma jakąś konkretną grupę klientów w swoim obszarze, w swoim regionie.
+ Ale są systemy, które mają klientów 24/7, dosłownie. Im bardziej SaaSową usługę budujecie, tym większe prawdopodobieństwo, że w sumie wasi klienci nigdy nie śpią.
+ I teraz jeżeli wasi klienci nigdy nie śpią, to popularne jest, że się dosłownie buduje zespoły supportowe na konkretne strefy czasowe. Wiesz, na przykład od 8 do 16, od 16 do 24, od 24 do 8.
+ W naszej strefie czasowej tak to wygląda, ale w ich strefie czasowej to wygląda od 8 do 16, od 8 do 16, od 8 do 16.
+ Tak, tak, ja się z tym zgadzam w stu procentach. Dobra, a tu chciałem jeszcze poruszyć taką rzecz, jak obsługa błędów i poprawne komunikowanie tego użytkownikom.
+ Wydaje mi się, że patrząc na to, teraz jeżeli jesteśmy teamiem deweloperskim i nie wyświetlimy odpowiedniego błędu, tylko na przykład napiszemy "hej, sorry, kurczę, coś się zadziało i to nie działa", czy wyświetlanie właśnie kodów błędów do użytkowników końcowych, którzy się zgłaszają na support, czy to nie jest też bardzo dobra praktyka w takim przypadku?
+ Ja to w ogóle poszedłbym dalej, że generalnie jak projektujecie swoje aplikacje, to róbcie je z myślą, czy będę miał wystarczająco dużo informacji, żeby potem móc powiedzieć, co się dokładnie wywaliło i dlaczego.
+ Bo taki przykład, mieliśmy jakąś operację tworzenia użytkownika albo dodawania czegoś przez użytkownika do naszego systemu. Jedyne co wiedziałem, to log na back-endzie o nazwie "operacja nie powiodła się".
+ O tym dokładnie mówię, o tym mówię. Super log, wiem, że się nie powiodło. Próbuj wyłączyć i włączyć.
+ Przychodzi taki Andrzej i pyta, no dobra, się nie powiodło, tyle to wiem. Chłopaki, powiedzcie mi, co dokładnie. I jest takie, no nie wiem. Operacja. No operacja, więc pierwsze co, to spójrzcie w wasze systemy, czy logi, które zbieracie są wartościowe.
+ Przez wartościowy log, to musi być log, który mówi, dlaczego coś się wywaliło, co dokładnie się wywaliło, kto był sprawcą tej operacji, czy to na przykład był ten user, czy ten user.
+ To mogą być głupie idiki. Jeżeli się wywaliła operacja na jakimś obiekcie, idik tego obiektu. Najlepiej też parametry, które zostały, jeżeli macie komendy, to najlepiej, żeby wiedzieć, jaka komenda została wykonana.
+ Żebyście wiedzieli, mieli jak najwięcej parametrów, żeby ten błąd odtworzyć. To, że do użytkownika pójdzie informacja "Hej, mamy chwilowy problem, spróbuj za chwilę", to nie jest problem, to jest OK.
+ Użytkownik nie powinien wiedzieć o wszystkich błędach technicznych, co się wywaliło dokładnie. Użytkownik powinien dostać informację, która jest na niego zrozumiała.
+ Natomiast wy dalej musicie wiedzieć, co dokładnie poszło pod spodem nie tak. Nie wyświetlacie na froncie błędów Reacta, że ten komponent się nie wyświetlił, tutaj się wywaliło słynne już "cannot"
+ Jak to było? "Property ID is undefined" albo "cannot find property ID on undefined". Więc tego nie wyświetlacie, ale dobrze by było wiedzieć, w którym miejscu to się wywaliło i w centrum mieć tą informację jednak.
+ Tak, tak, ja się zgadzam jak najbardziej. I to jest też krok po tym do łatwiejszej automatyzacji tego wszystkiego.
+ Dokładnie. Bo potem na podstawie tego można fajnie kategoryzować. OK, to są prawdopodobnie błędy związane z tym. W ogóle możecie też zauważyć, Sentry ma ten fajny feature, że grupuje te same błędy.
+ Więc w którymś momencie widzicie, że jeżeli coś występuje sto razy, to znaczy, że to nie jest przypadek.
+ Oj tam, oj tam.
+ To najczęstszym problemem takiej weryfikacji błędów jest to, że nie mamy wystarczająco dużej ilości danych o tych błędach.
+ Ja to widzę w środku praktycznie każdego teamu deweloperskiego, wcześniej czy później.
+ Pojawia się pierwszy poważny błąd i okazuje się, że nikt nie wie jak ten błąd rozwiązać, bo nie ma logów, nie ma odpowiedniej ilości danych.
+ Logi są, tylko właśnie z krótką lekoniczną informacją.
+ Natomiast taki od razu piękny tip, nie opłaca się logować wszystkiego.
+ Informowanie po kroku co robicie w danym momencie prawdopodobnie nie do końca jest wartościowe, więc o ile nie możecie odfiltrować tych danych,
+ na przykład dlatego są poziomy logowania, jest poziom info, debug, error i tak dalej i tak dalej.
+ Jeżeli nie wykorzystujecie tych poziomów, no to prawdopodobnie dobrze, żebyście zaczęli je wykorzystywać,
+ bo właśnie to jest po to, żeby mieć te logi przydatne dla was, a jednocześnie mieć też potencjalnie jakieś informacje pozwalające nam zdebugować pewne rzeczy.
+ Teraz ja sobie w logach zazwyczaj zostawię błędy, tylko żeby wyświetlać, ale moment kiedy się pojawia jakiś konkretny błąd i mnie już coś bardziej interesuje, to sobie odpalę te logi.
+ Jest jeszcze jedna informacja, którą często w logach zapominamy i narzędzia, które często fajnie wykorzystywać, w szczególności jeżeli mamy mikroserwisy.
+ Jest takie coś, co się nazywa tracing, tracing ID, request ID. To jest tak naprawdę system, który co, jego głównym aspektem ma być sprawienie, pokazanie jak wygląda ścieżka requestu.
+ Więc takie systemy też fajnie wgrać, na przykład Jager, na przykład X-Ray na AWS-ie, warto korzystać z tych narzędzi. Więc tego jest o wiele więcej niż się wydaje i naprawdę zachęcam wszystkich do zweryfikowania,
+ czy wasze systemy są po prostu gotowe na taki fajny support, na taki fajny maintenance, właśnie po to, który jest zgodny z kulturą DevOps, bo to jest prawdopodobnie taki cel.
+ No właśnie napiszcie tak naprawdę, czego wy używacie do monitorowania swoich aplikacji. To jest naprawdę ciekawe. My wiemy z czego korzystamy, tutaj już dość dużo rzeczy wymieniliśmy.
+ No i chyba się obydwoje zgadzamy, że jest to bardzo ważny element codziennej pracy tak naprawdę i patrzenia takiego długofalowego, że to, co robimy będzie użytkowane przez userów i to musi działać po prostu.
+ Tak, dokładnie, więc tak jak mówię, tak jak Andrzej też powiedział, dajcie nam znać, jak to u was w ogóle wygląda, jak wygląda taki proces w waszych firmach. Standardowo mail, standardowo Discord, LinkedIn, komentarze, wszystko to tak naprawdę jest dla was.
+ Ja mam nadzieję, że w każdym z systemów, w których pracujecie, ten maintenance, ten support jest naprawdę na wyższym poziomie, a jeżeli nie, to z chęcią wam też pomożemy, jeżeli macie po prostu jakieś pytania, śmiało do nas piszcie i pokażemy wam tak naprawdę, jak taki proces może fajnie wyglądać.
+ Dokładnie, czyli pamiętajcie, tak naprawdę monitorowanie zespół, który jest odpowiedzialny albo dedykowany do tego supportu narzędzia. Tu bym do tych narzędzi jeszcze dodał właśnie te procedury reagowania w odpowiedni sposób.
+ Co jeszcze możemy dodać? Nie wiem, właśnie może faktycznie, jak macie jakieś bardzo skomplikowane aplikacje, to jakieś przeszkolenie użytkowników końcowych, żeby oni też wiedzieli, jak ta aplikacja działa.
+ No i wartościowe logi na sam koniec. Jeżeli macie spełnione wszystkie te punkty, to maintenance aplikacji nie powinien być skomplikowany, nie powinien być wyczerpujący, trudny.
+ Jak możecie robić dobre aplikacje, które nie mają błędów, to w ogóle nie musicie o tym myśleć.
+ Może powinniśmy zrobić taki badge "Andrzej i Adam approved".
+ Bags free.
+ No maintenance needed.
+ Certified support pipeline.
+ Nie, tak żartujemy, ale naprawdę to jest temat, który wiele osób zapomina i wiele osób nie bierze pod uwagę na samym początku projektu, a warto to już na samym początku sobie przemyśleć i wtedy to będzie fajne i przyjemne.
+ I będzie działać. To co Andrzej, myślę, że mamy temat zamknięty. Dzięki wielkie za kolejny odcinek, za bycie tutaj, wysłuchanie nas po raz kolejny.
+ Standardowo dawajcie łapki w górę, subskrybujcie nas, bardzo nam to pomoga, wysyłajcie pomysły na podcast@tshio, komentarze tak samo.
+ Ewentualnie spotkacie się z nami na Discordzie, tshio/programowanko i co?
+ Na Linkedinie jeszcze możecie nas atakować.
+ Tak, ja też na Linkedinie zapomniałem.
+ Tam dość sporo wiadomości dostajemy i naprawdę na nie odpisujemy zawsze i wielkie dzięki dla tych, którzy się już z nami kontaktowali.
+ Dokładnie, wielkie dzięki. To co, to do usłyszenia.
+ Cześć.
+ [dźwięk odgłosu]

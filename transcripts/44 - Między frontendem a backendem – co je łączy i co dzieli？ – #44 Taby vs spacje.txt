@@ -1,0 +1,149 @@
+ Witam Cię w podcaście Taby vs Spacie. Miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT. Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą i rozmawiamy o tym bez czego nie ruszysz dalej. Podziel się z nami swoją opinią i daj nam znać co Ci się podobało. Dzięki.
+ Witam wszystkich w kolejnym odcinku Taby vs Spacie. Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef dział frontend w The Software House.
+ Jak dobrze wiemy, w każdym projekcie co najważniejsza jest komunikacja, co nie?
+ Oczywiście, bez komunikacji nie ma projektu.
+ Dokładnie, dlatego dzisiaj porozmawiamy o komunikacji, ale troszkę innej niż ta, którą możemy mieć na myśli, bo nie chodzi o komunikację pomiędzy zespołem.
+ A szkoda.
+ Nie, nie, nie, nie będziemy rozmawiali o tym jak rozmawiać ze sobą, o tym możemy porozmawiać innym razem.
+ Natomiast będziemy rozmawiać o tej ważniejszej komunikacji, czyli połączenie frontendu z wekendem od strony technicznej.
+ Uuu, ale to też w końcu komunikacja w zespole.
+ W sumie tak, w sumie tak.
+ Tyle, że techniczna.
+ Dokładnie, wydaje mi się, że troszkę łatwiejsza, chociaż może się okazać, że nie do końca.
+ To zależy od zespołu.
+ I zależy od zespołu i zależy od protokołu, który przyjmiemy do komunikacji, bo okazuje się, że co, że tych wyborów, tych opcji troszkę jednak jest.
+ No, na pewno jest parę. Co jest najpopularniejsze ostatnio? Chyba gra w QL.
+ Ja bym tutaj się spierał moim zdaniem, wiesz, klasyka, nie? Klasyka pozostaje dalej w modzie i wiesz, HTTP, reścig.
+ Ok, zgadzam się jak najbardziej, całym sercem za restem, ale wydaje mi się, że popularność gra w QL, a tutaj gra pierwsze skrzypce i teraz każdy chce robić w gra w QL.
+ I właśnie to jest to magiczne pytanie, każdy chce robić, ale czy naprawdę ostatecznie robi?
+ A to już jest zupełnie inna strona wydalów.
+ Wydaje mi się, że to jest ciekawy punkt, że tak, gra w QL staje się bardzo popularny, rośnie, natomiast ostatecznie jak wchodzimy w projekty, to ja widzę troszkę inne rozłożenie.
+ Że jednak 90% naszych projektów, projektów klientów to jednak jest typowe API oparte o takie standardowe end pointy.
+ To nie musi być rest, to może być jakaś tam wersja, nie wiem, JSON, RPC, coś w tym stylu, albo po prostu jakieś API oparte, jakieś web API oparte o HTTP.
+ Natomiast wydaje się, że to jest takie najbardziej popularne, albo najbardziej powszechne rozwiązanie.
+ No ale dobra, bo co? Jednak to, co wykorzystamy, każdy z tych rozwiązań w sumie ma pewne wady i pewne zalety.
+ Gdybyśmy mieli tak po prostu szczerze pogadać o restie, to co tak naprawdę rest tak realnie daje? Jakie są największe zalety tych rozwiązań?
+ Wiesz co, przy restie, no to na pewno mamy to w pewien sposób uporządkowane i ustandaryzowane podejście do tej komunikacji.
+ Mamy pobieranie danych, wysyłanie danych, usuwanie, update itd.
+ Dla mnie to jest taki core w ogóle komunikacji, z którego wywodzą się kolejne elementy.
+ Co nam to daje? No, nie wiem, od strony frontowej łatwo jest mi tym zarządzać, aczkolwiek GraphQL.
+ Znaczy podejrzewam, że akurat na froncie to wy raczej wolicie GraphQL, nie?
+ Dokładnie, znaczy ok, są ludzie, którzy wolą GraphQL.
+ Dobrze powiedziale, dobrze powiedziale. Ale serio, realnie patrząc na resta, fakt, że jest ustandaryzowany to jest duży benefit.
+ Wiesz, masz wszystkie te metody, post do tworzenia, get do pobierania, technicznie powinny być konkretnie nazwane endpoints, konkretny format tych endpoints, więc mniej więcej wiesz czego się spodziewać.
+ No i wydaje mi się, że to co najważniejsze, rest ma też ustandaryzowaną obsługę błędów.
+ Wiesz, jak czegoś nie ma, to zwracasz 404, jak jest błąd jakiejś walidacji, to zwracasz albo 422, albo 400, w zależności od konkretnej sytuacji wysyłasz odpowiedni błąd i Wy na front-endzie co, możecie sobie ten błąd przechwycić i zastosować odpowiednią manipulację i jakiś konkretny błąd wyświetlić, nie?
+ Tak, ja jestem przyzwyczajony do takiej pracy, to nie będę ukrywał i bardzo to lubię, ale ja jestem w starej daty, tak że dla mnie ta standaryzacja tego i wiem czego się spodziewać, ładnie opisane endpoints, właśnie ta obsługa błędów, super.
+ Natomiast też bym powiedział, że rest, ogólnie endpointy HTTP mają super niski prog wejścia, no nie ukrywajmy. Nie bez powodu każdy tutorial, który widzisz, który mamy praktycznie zaczyna się od tego zrób sobie endpoint /todus albo /tasks, nie? Każda to-do lista to jest w sumie najpopularniejszy przykład takiego restowego projektu, który się buduje, nie?
+ No tak, dobra. No a jak się ma do tego GraphQL? Czy muszę znać resta, żeby korzystać z tego z GraphQL?
+ Znaczy na pewno nie musisz, nie? Tutaj nie powiem, że jest taki wymóg. Technicznie można się nauczyć GraphQLa bez znajomości resta i podejrzewam, że za niedługo dojdziemy do takiej sytuacji, gdzie to będzie po prostu naturalne, bo im nowszy tutorial tym bardziej widzę, że jest pchanie właśnie pewnej kombinacji narzędzi, bardzo często tutaj widać te połączenie, jakiś framework back-endowy, GraphQL i do tego jeszcze Prisma, nie?
+ Żeby taka kolejność była. Abstrachując od tego, czy to jest najlepsze połączenie, czy to jest, wiesz, rzeczywiście będzie potem wykorzystywane na produkcji i w projektach, to widać, że jest to popularne, nie?
+ Tak i jest na to hype na pewno i każdy młody deweloper od razu GraphQL, GraphQL, GraphQL, nie?
+ Natomiast dla mnie na przykład GraphQL ma wyższy punkt wejścia, próg wejścia, nie? O wiele wyższy, bo zrobienie tej skimy na back-end'ie, wysłanie jej do front-end'u, to jest ta prosta część, natomiast obsługa błędów.
+ W GraphQLu, nieważne co jest źle, to dostajesz 400, nie? Więc, a nie, sorry, nawet nie 400, dostaje się 200 OK chyba i błędy są zwracane w obiekcie.
+ Generalnie pamiętam, że w GraphQL ta obsługa błędów nie jest aż tak spoko, jak wreszcie. Jeżeli coś jest niezgodne ze skimą, to dostaniemy normalny błąd, to jest OK, nie?
+ Natomiast jeżeli mamy już błędy takie na poziomie logiki biznesowej, to okazuje się, że już jest to troszkę bardziej skomplikowane, gdzie w przypadku typowego resta, typowej komunikacji HTTP, raczej byśmy sobie nie pozwolili na to, żeby zwrócić 200 OK, tu masz błąd.
+ Żebyś się nie zdziwił. Polecam wszystkim nie pracować z Andrzejem robiącym back-end, dostaniecie 200.
+ Ja broń ma, że nie mówię o sobie.
+ To jest powód, dlaczego nigdy nie robiłem z Tobą aplikacji. A nie, sorry, robiliśmy. Ale to ja byłem na back-endzie, więc było OK.
+ Dobra, Adam, ale OK. Mamy tego GraphQL, mamy tego resta. Zaraz przejdziemy jeszcze do GRPC/TRPC, który jest teraz też bardzo hajpowany, przynajmniej na froncie.
+ Ale jednak te podstawy, zasady komunikacji powinniśmy sobie przyswoić i zanim zaczniemy budować jakąś aplikację, czyli powinniśmy znać trochę tych metod, tych postów, putów, patchów, delete'ów itd.
+ I czy jednak to nie jest dobra droga, żeby młodzi adepci programowania najpierw nauczyli się, że jest, tak jak już powiedziałeś, dość prosty.
+ Jest bardzo mocno wspierany też przez różne biblioteki, czy to na froncie, czy to na back-endzie, żeby sobie to gdzieś tam poogarnąć wszystko.
+ I czy potem nie będzie im łatwiej nauczyć się tego GraphQL'a?
+ Ja się jestem pewien, że będzie im łatwiej, bo pewne rzeczy są, albo inaczej, będzie im łatwiej wejść w GraphQL'a i rozumieć na co zwracać uwagę, chociażby ta obsługa błędów.
+ Gdybym zaczął stricte od GraphQL'a, to podejrzewałem, że o pewnych rzeczach w ogóle bym nie wiedział jak obsługiwać pewne sytuacje.
+ Więc tak, ja się zgadzam, że jednak ta ścieżka, żeby zacząć od typowego podejścia opartego endpointu, HTTP, REST-y i potem stopniowo migrować w te bardziej zaawansowane,
+ bo GraphQL nie jest zaawansowany, nie jest na pewno na samej górze.
+ Ja bym powiedział, że są jeszcze dwa inne protokoły potem komunikacji, podejścia do komunikacji, które są o wiele bardziej skomplikowane pod wieloma względami niż GraphQL.
+ Co, w GraphQL'u wiesz, jedyne główne problemy, które zazwyczaj będziemy mieli, to jest obsługa błędów, no i ewentualnie problem N+1, który nam załatwia data loader.
+ Więc tak długo jak znasz te dwa problemy i znasz na nie rozwiązania, to prawdopodobnie rozumiesz jak działa GraphQL, albo przynajmniej jesteś w stanie go efektywnie wykorzystywać w różnych projektach.
+ Oczywiście są potem różne inne utrudnienia, jeżeli chodzi o GraphQL, nie, na przykład jeżeli chcesz robić lambdy komunikację serwer lesową i robić GraphQL, no to albo będziesz na monolambdzie,
+ czyli musisz wszystko wepchać do jednej lambdy, co jest potencjalnie złą praktyką, albo musisz odkryć upsynka, nie, i wtedy odkrywasz dla odmiany, że w upsynku niedawno wiem, że wprowadzono ten feature,
+ że można w końcu pisać resolvery przez Typescripta, bo do niedawna to można było tylko używać VTL, więc trochę to było problematyczne, nie.
+ No ale generalnie GraphQL jako rozwiązanie na pewno jest fajne, ja jednak patrzę na niego jako na rozwiązanie, które rozwiązuje bardzo konkretny problem, problem overfechingu, nie.
+ No więc jeżeli na przykład budujesz aplikację dla wielu urządzeń, wiesz, desktop, mobilka, lodówka, nie, to potrzebujesz też jakiś inny zestaw danych na każdym z tych front-endów, nie, no więc wtedy wiesz,
+ wtedy tak naprawdę GraphQL jest idealny, bo front-end sobie powybiera to, co potrzebuje, nie będzie pobierać tony danych z back-endu, nie.
+ Tak i to jest, zgadzam się, że to jest stóp rozwiązania, to jest niepopularniejsze rozwiązanie, jeśli właśnie mamy multiplatformowość taką, no to my decydujemy, co chcemy.
+ Kolejne miejsce, gdzie widzę zawsze zastosowanie tego, to są jakieś headless CMS, gdzie te dane też są potem pobierane w różnych miejscach i tak dalej, nie potrzebujesz wielu end-uponów, tylko dobra, tu mi daj to, tu mi daj to, tu mi daj to i jedziemy dalej, nie.
+ Znaczy dokładnie, wiesz, to chodzi o to, że GraphQL w praktyce zwiększa wydajność developmentu w pewnych sytuacjach, nie, w szczególności w tych sytuacjach, gdzie dane wystawiane mogą się szybko zmieniać, nie, że mogą dochodzić w nowe pola i, wiesz, obecnie, żeby to zrobić na back-endzie, takim typowym end-pointowym, no to back-end musi wejść, musi wystawić te informacje.
+ W przypadku GraphQL-a, w szczególności, jeżeli używamy takie narzędzia jak, nie wiem, na przykład Hasura, nie, która z automatu tworzy nam GraphQL-a w oparciu o schema bazodanową, no to okazuje się, że moment, kiedy dodajemy pole, to to już jest wystawione, więc front-end może się z tym integrować, nie ma tego problemu, że front-end musi się, back-end musi się zmerdżować pierw, żeby front-end mógł działać przykładowo.
+ No jasne, możemy pracować równolegle, no ale dalej jest ta kolejność wdrożeń, która będzie istotna w tym momencie, nie.
+ Ok, czyli ten GraphQL super w odpowiednich miejscach, przy odpowiednim zastosowaniu, jak najbardziej możemy propsować, ale wcześniej wspominałem o hajpie na GraphQL-a i tak dalej, ale nie jest to już tak duży hajp, bo jednak środowisko przyswoiło sobie tego GraphQL-a, wiemy, kiedy z niego korzystać, jak z niego korzystać, ale pojawia się kolejna rzecz, która teraz jest dość mocna, na przykład TRPC,
+ które się wzięło od gRPC i tak dalej, nie.
+ Ja nie jestem pewien, czy TRPC się przyjmie na front-endzie tak szczerze, rozumiem sens, nie ukrywam, wiesz, rozwiązanie, które zamiast bazować na takiej stricte skimie tworzonej w oparciu o jakieś narzędzie CLI, tak jak w GraphQL-u, że musimy sobie wytworzyć ten magiczny plik skimy,
+ tylko bardziej oparte bezpośrednio o kod, o stricte walidacje, to co powiem, to największą wartością dla mnie TRPC jest to, że wypromowało Zoda, więc za to mogę podziękować, a cała reszta to nie jestem pewien, bo nie rozumiem trochę, jaki problem rozwiązuje tak szczerze, bo moim zdaniem ten sam problem rozwiązuje GraphQL w tym momencie, nie.
+ Tak, zgadzam się, to znaczy w sensie, powiem Ci tak, ja na razie podchodzę do tego z bardzo dużym dystansem, jest teraz cały hype na jakieś tam te trzy framework na przykład i tak dalej, wszyscy na to patrzą, gdzie ten TRPC jest bardzo mocno gdzieś tam promowany.
+ No jednak ja nie jestem jeszcze do końca kupiony, może jak zacznie się to pojawiać w większej ilości projektów, znajdziemy zastosowanie do tego, gdzie to faktycznie pokazuje swoje mocne strony, to wtedy ok, na dzień dzisiejszy bardziej, bardziej hype i chęć robienia czegoś nowego, bo już mi się znudziło, nie wiem, pisanie projektów wreszcie w GraphQL-u.
+ Tak i dla mnie, wiesz, dla mnie niestety, ale TRPC ma tą samą wadę, którą ma GraphQL, to znaczy, że jeżeli będziemy chcieli to setupować w takiej jej konfiguracji cloud native, czyli dodawać, właśnie wykorzystywać na przykład też serverlessowe rozwiązania, no to okaże się, że musimy znowu mieć monolambdę, bo sposób, w jaki to działa, jest taki, że to technicznie powinno być praktycznie to samo repozytorium, nie, czyli ten kod musi być połączony, żeby to miało sens, czyli wszystkie te resolvery muszą być w kontakcie.
+ W jednym repozytorium magicznym, a to znaczy, że to musi być po prostu, to będzie musiała być niestety monolambda i to dla mnie jest duży problem, nie, natomiast, wiesz, ta nazwa jest troszkę, fajnie to brzmi, TRPC, wiele osób właśnie kojarzy to z GRPC, natomiast, dokładnie, natomiast właśnie GRPC rozwiązuje konkretny problem, nie, rozwiązuje problem wydajności komunikacji pomiędzy mikroserwisami, nie, w aplikacji.
+ w takim rozproszonym, w systemie rozproszonym, gdzie ta, chodzi o to, żeby narzut na tej komunikacji był jak najmniejszy, żeby tak naprawdę ta ilość danych, która była przesyłana pomiędzy dwoma serwisami była jak największa.
+ I GRPC to świetnie rozwiązuje. Jest skomplikowane, jasne, ma duży próg wejścia, trzeba się przyzwyczaić do sposobu wersjonowania. Np. w GRPC jest takie coś, że z kontraktu nie powinno się nigdy usuwać rzeczy, zawsze powinno się je dodawać.
+ I to jest, i indeksy kolejnych rzeczy powinny być zawsze numerowane w górę, 1, 2, 3, 4, 5, bo tam kontrakt to jest tak naprawdę, wiesz, taki swego rodzaju ramka z danymi, gdzie dosłownie mówisz, że od tej przestrzeni pamięci do tej zawiera się taka informacja, więc jak nagle zmienisz, wiesz, zamienisz sobie, że zamieniasz miejscami dwie te przestrzenie i nagle się okazuje, że coś tu nie gra.
+ I nagle Google się wysypuje.
+ No na przykład, ale co by nie mówić GRPC naprawdę świetny problem rozwiązuje i działa świetnie tam, gdzie jest to potrzebne, w systemach. My budowaliśmy przecież system, gdzie można powiedzieć taki silnik do obsługi giełdy.
+ I tam to, to, to był tak naprawdę komunikacyjny, nie, pomiędzy tymi serwisami GRPC właśnie po to, żeby mieć.
+ Dane jak najszybciej.
+ Dane jak najszybciej, typowanie, czyli kontrakt, żeby tak naprawdę był, był zawarty i no wymaga to konkretnych, konkretnego zaawansowania jednak, bo skalowanie takiego GRPC jest bardziej problematyczne,
+ bo to jest narzędzie, które tak naprawdę, no w pewnym stopniu łączy się jeden do jeden, nie? To znaczy, że jeżeli chcesz się skalować, to musisz wejść w te tematy związane z sticky sessions, tematy związane z broadcastingu,
+ żeby tak naprawdę rozpropagować tą wiedzę do wszystkich instancji. Coś, co znamy też z Websocketów, więc bym powiedział tak naprawdę, że GRPC to są takie trudniejsze Websockety, nie?
+ Właśnie, Websockety.
+ No właśnie, nie? Generalnie komunikacja czasu rzeczywistego to jest jeszcze inny problem, nie?
+ I wiesz, o ile GRPC w tej podstawowej formie komunikacji jeden do jeden, w sumie nie bardzo, niezbyt bardzo różni się pomiędzy, od resta, nie? Tak bym to nazwał.
+ To jeżeli załączyć właśnie tą komunikację bardziej zaawansowaną, wiesz, czas rzeczywisty, czyli że klient-serwer, streamowanie pomiędzy nimi w dwukierunkowe,
+ bo GRPC to potrafi. Tak samo potrafi to robić Websocket. No to okazuje się, że wchodzimy właśnie na ten wyższy poziom skalowania i takiej wiedzy infrastrukturalnej,
+ która jest potrzebna, żeby to efektywnie skalować, nie? I to samo zresztą jest z GraphQL, bo GraphQL też ma subskrypcje, które pod spodem są tak naprawdę Websocketami, nie?
+ Ok, dobra, no to teraz pójdźmy trochę do tych Websocketów, bo to jest GRPC, mamy właśnie gdzieś tam serwerowo, ok, ale te Websockety bardzo często się to pojawia
+ gdzieś tam w jakichś ogłoszeniach, nieogłoszeniach. Ludzie raczej znają tę technologię, w sensie wiedzą o jej istnieniu.
+ Dobrze powiedziane, wiedzą o jej istnieniu.
+ Tak, no bo powiedzmy sobie szczerze, nie jest to aż tak popularne rozwiązanie, w sensie jest popularne w miejscach, gdzie potrzebujemy tą komunikację live.
+ To nie ma, nie ma dwóch zdań, nie? Jakieś czaty, nieczaty, powiadomienia użytkowników, jakieś takie rzeczy, ale nie zdarza się to często.
+ To nie jest tak, że 8 projektów na 10 ma w sobie Websockety, prawda?
+ Wiesz, powiedzmy sobie wprost, nie? Coraz częściej budowanie jakichś czatów opiera się o gotowe rozwiązania.
+ I te gotowe rozwiązania z założenia mają już Websockety, czasami nawet o tym nie wiemy, czasami nawet na to nie patrzymy, nie?
+ Część tych rozwiązań też nie działa tak naprawdę na Websocketach, tylko działa na polingu, czyli wiesz, co jakiś czas odpytujesz serwer, jest coś, jest coś, jest coś, jest coś, nie ma?
+ Ok, dobra, więc nie robię. Wiesz, wiesz.
+ I to powoduje, że Websockety dla nas raczej nie są takim stricte naturalnym rozwiązaniem, że znamy je tak dobrze jak właśnie Resta czy nawet GraphQL.
+ Ilość takich tutoriali, jak zrobić apkę opartą dobrą, apkę opartą o Websockety, czyli wiesz, obsługa błędów znowu tutaj też będzie problematyczna.
+ Skalowanie na back-endzie, nie? Jak to tak naprawdę zrobić? Bo ta część front-endowa, sorry, ale ona jest prosta, nie? To jest wyślij, odbierz, nie?
+ I obsługić potencjalnie błędy, błędy wtedy obsługujemy jakimś tym, jakąś konkretnym skimom, którą sobie definiujemy wspólnie, że na przykład jak dostaniesz taką, nie wiem, taką kopertę z takim polem, to to znaczy, że wystąpił błąd i tak dalej, nie?
+ Ale całe skalowanie na back-endzie, obsługa tej komunikacji, publikowanie do wszystkich użytkowników, to jest troszkę inny poziom, nie? Więc na back-endzie Websockety to jest wysoki poziom wejścia. Na front-endzie powiedziałbym, że jest o wiele łatwiejszy.
+ Na front-endzie to jest po prostu do ogarnięcia, to nie jest jakiś tam rocket science, powiedzmy sobie szczerze, trzeba tylko zrozumieć koncept i używasz jak to działa, nie?
+ Natomiast też są narzędzia, które te Websockety wspomagają nam coraz łatwiej używać, nie? Są frameworki, które żyją na Websocketach.
+ Jest Feders, nie? Feders, który jest praktycznie full-stackowym frameworkiem i na back-endzie, i na front-endzie posiada swoją implementację swojego klienta, swój serwer, także to się 1 do 1 tak naprawdę komunikuje.
+ Mamy socket.io, które może nie jest najlepszym rozwiązaniem, ale na pewno jest sprawdzone. Na back-endzie, jeżeli ktoś by chciał skalować, to mamy socket cluster.
+ Więc, wiesz, ja bym tak powiedział, że ekosystem, ten Websocketowy, ono akurat jest dość dobrze zbudowane, w sensie są narzędzia, które rozwiązują wszystkie problemy, coś czego przez lata brakowało jednak w GraphQL-u.
+ Dopiero teraz bym powiedział, że ten ekosystem jest na tyle dojrzały, są fajne biblioteki, które pozwalają zarówno robić schema first, jak i code first approach, nie?
+ Z gąstą, z gąstą od tego, jak chcemy do tego tak naprawdę podchodzić. Są fajne biblioteki, które pozwalają nam postawiać serwery, mamy Apollo Server, mamy też Apollo Federation, tak?
+ Czyli tak naprawdę możliwość łączenia ze sobą wielu z kim w jedno i wystawienie, taki trochę BFF. Coś czego przez długi czas nie było, teraz jest, więc w końcu tak naprawdę zakładam, że to rozwiązanie też będzie rosło.
+ Natomiast w Websocketach te rozwiązania też były wcześniej, no ale tak jak wiemy, zbudowanie całej appki na Websokecie prawdopodobnie mija się z celem, nie?
+ Tak, ale warto chyba znaczną technologię, nie?
+ Wiesz, ja patrzę na te protokoły komunikacyjne, które teraz, te podejścia komunikacyjne, o których teraz mówimy, trochę jak standardowo, jak pas Batman'a, nie? Że, wiesz, masz taki utility belt, nie? Tam masz te shurikeny, który mi rzuca, masz jakiś ten bajerek do wciągania się, nie?
+ Masz tam jakiś milion innych rzeczy łącznie z tymi kulkami, które tak dymią i znikasz nagle, nie?
+ Ważne, żeby znać wszystkie narzędzia, które masz w pasie, bo potem możesz rzucać shurikenem, żeby zniknąć, nie?
+ Dokładnie, więc to jest dość istotne, trzeba pamiętać gdzie co jest i co jest do czego, więc ten pas im bardziej rozbudowany, tym więcej rzeczy masz do wyboru do konkretnych sytuacji, nie?
+ I nie zawsze musisz po prostu, nie wiem, ratować się młotkiem, nie? Tylko możesz sobie po prostu wybierać pewne rozwiązanie do konkretnego problemu, nie?
+ I to dla mnie tak naprawdę jest takie, wiesz, najbardziej wartościowa rzecz, nie? Żeby budować sobie tą znajomość wszystkich tych narzędzi.
+ Nie musimy być mistrzami, ale przynajmniej żebyśmy wiedzieli, ok, jest coś takiego i potencjalnie to się nadaje do tego.
+ Tak, to jest bardzo ważna wiedza, nie? Że mamy takie, takie, takie narzędzia, które służą do tego, tego, tego, tego i wiedzieć kiedy je zastosować, nie?
+ No i tak, dobra, no to co? Podsumowując, ja bym powiedział tak, dla mnie must have to jest rest.
+ Dalszym, dalszym krokiem to jest GraphQL, podstawowa wiedza na temat WebSocketów i tak bym polecił naszym słuchaczom korzystać z tego i tak się tego, tak się tego uczyć.
+ A ciekawy jestem jeszcze jednej rzeczy, której tutaj nie poruszyliśmy, bo rozmawialiśmy na temat tego GraphQLa, wiem, że ciągle do niego wracam, ale czy zastanawiałeś się jak to jest wykorzystywane w technologiach, w których my nie pracujemy, typu .NET, typu Java?
+ To jest właśnie ciekawe pytanie, nie? Bo wiesz, ja wiem jak GraphQL działa w PHP, wiem jak jest wykorzystywany w Node, wiem jakie ma wsparcie od strony takich bibliotek, rozwiązań.
+ I to jest właśnie interesujące, bo podejrzewam na podstawie dostępnych feature'ów, na podstawie dostępnych bibliotek, że w Java, w .NET o wiele łatwiej jest na przykład z gRPC, bo znam szereg po prostu świetnych klientów, które...
+ My mieliśmy problem, żeby znaleźć klienta w Node, ale wiedzieliśmy, że istnieje klient w Java i istnieje klient w .NET. Z drugiej strony my na pewno nie mamy problemu ze znalezieniem rozwiązania pod GraphQL.
+ Jeżeli mówimy GraphQL, to ja od razu wiem, co będę używać. I pytanie, czy tak samo wygląda to w Java czy w .NET? My na to pytanie nie odpowiemy, więc jeżeli macie doświadczenie, to z chęcią usłyszymy, czy to na mailu podkaz@tshio, czy to na naszym dyskordzie uszanowanko/programowanko.
+ Tak, znowu musiałem się pomówić. Nie uszanowanko.pl, tylko tshio/programowanko. Te nazwy takie podobne. Natomiast możecie też oczywiście pisać w komentarzach, też sobie to znajdziemy, bo to jest dobre pytanie.
+ Czy we wszystkich tych, nazwijmy to, wiodących technologiach, to pokrycie tych protokołów od strony backendowej w szczególności jest takie same?
+ No, to jest bardzo interesujące. Wiesz, my jesteśmy z tego świata bardzo takiego web-developmentu, ale ciekawe, jak to tam gdzieś w jakich rozwiązań, jak bardziej takich enterprise'owych. Czy idą w coś takiego, czy jednak nie do końca?
+ Mam nadzieję, że się dowiemy w najbliższym czasie. Na co? Myślę, że na tym możemy zakończyć, tym ciekawym pytaniem. Mejle do komunikacji i wszystkie te sposoby do porozumiewania się z nami już podaliśmy.
+ Został jeszcze jeden, oczywiście standardowo, jeżeli macie jakieś pytania, to śmiało uderzajcie do nas na LinkedInie. Tam również jesteśmy aktywni. Natomiast, jak zwykle, prosimy Was o zostawianie wszelkiego rodzaju komentarzy, lajków, subów.
+ Wszystko, co nam chcecie.
+ Wszystko, co nam pomaga, podbija nam statystyki. Dzięki temu nasz producent jest jeszcze bardziej szczęśliwy.
+ Tak, a nam tak naprawdę daje to mocnego powera do robienia kolejnych odcinków, bo to tak naprawdę robimy dla Was, wiadomo, że mamy przy tym niezły fan, ale jednak te lajki, te suby, te komentarze to jest taka zapłata dla nas, że faktycznie robimy coś fajnego.
+ Tak, jest to fajna motywacja, w szczególności jak dostaje się komentarz. Myślę, że o tym, czy warto w ogóle budować taki brand, taką markę osobistą, też możemy zrobić ciekawy odcinek właśnie na bazie naszych doświadczeń, co warto robić, na co warto się skupiać, jakie to daje efekty i czy to w ogóle daje jakieś efekty.
+ Natomiast, tak jak mówimy, zachęcamy też do zostawiania komentarzy, ale również do proponowania tematów. To jest coś, co nam pomaga, chociażby jakieś pojedyncze kierunki, słówka, obszary. My sobie już z tego temat zbudujemy.
+ To co? Do usłyszenia chyba, co?
+ Do usłyszenia. Dzięki wielkie za wysłuchanie. Cześć.
+ [MUZYKA]

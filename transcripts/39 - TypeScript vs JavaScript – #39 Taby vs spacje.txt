@@ -1,0 +1,583 @@
+ Witam Cię w podcaście "Tabby vs. Spacie".
+ Miejscu, gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef działu frontend w The Software House.
+ Andrzej, jaki jest język, którym najczęściej programujemy obecnie?
+ JavaScript.
+ Ha, i Cię zaskoczę, bo jednak nie.
+ Jest coś lepszego, coś na co przeszliśmy jakiś czas temu.
+ Też ma w sobie nazwę "script".
+ No to na pewno będzie Typescript.
+ Albo CoffeeScript. Myślałem, że polecisz jednak tym kierunkiem.
+ Ale nie, tak? Jest to Typescript.
+ I myślę, że dzisiaj jest w końcu ten moment, kiedy dojrzeliśmy do tej chwili,
+ żeby porozmawiać tak szczerze o Typescriptie, co o nim sądzimy,
+ co nam tak naprawdę daje i czy w ogóle warto go dalej wykorzystywać w projektach.
+ No dobra, ale czy my jesteśmy na pewno odpowiednimi osobami,
+ które będą mogły o tym rozmawiać?
+ Zapewne nie.
+ Zapewne nie.
+ Żeby nie było i ja, i Ty prawdopodobnie w teresie kodzimy,
+ ale np. ja nie czuję się na siłach, żeby wchodzić w bardzo takie, wiesz,
+ głębokie szczegóły związane, czy to z historią, czy wykorzystaniem,
+ czy chociażby zaawansowanym typowaniem.
+ Dlaczego? Co? Potrzebujemy się wesprzeć kimś specjalistom w danym temacie.
+ Tak to nazwijmy.
+ Jej, czyli dzisiaj z nami mamy eksperta.
+ Dokładnie. I co?
+ Razem z nami jest dzisiaj Wiktor Toporek, jeden z naszych Senior Developerów,
+ który można powiedzieć, że u nas w firmie jest pewnego rodzaju specjalistą
+ właśnie z tej technologii, z tego języka.
+ Wiktor, miło nam Cię gościć.
+ Cześć, cześć. Miło bardzo.
+ Wiktor, jakiś czas temu w ogóle, tak mam wrażenie, że nawet na rynku
+ budujesz sobie pewną taką branżę, albo raczej rozpoznawalność związanej z TSM.
+ Kilka razy wystąpiłeś na Four Developers, na kilku innych konferencjach.
+ Właśnie związanych z tym tematem.
+ Tak się złożyło, że to jest taki mój konik obecnie i bardzo lubię o tym temacie mówić.
+ Ogólnie o tajskrypcie i o językach statycznie typowanych.
+ Czyli to nie jest przypadek, czyli wybraliśmy dobrą osobę.
+ Tak jest.
+ Maszyna losująca, nie? Jak wlot to...
+ Tak, jak komuś będzie mało, to Wiktor też był na uszanowanku,
+ który jest też dostępny na naszym kanale, na YouTubie.
+ Dokładnie. To jest ten moment, teraz wszyscy wchodzą na YouTube, nie?
+ Tak jest.
+ Wiktor to Porek, Typescript i cała lista różnych prezentacji.
+ Ewentualnie na blogu też jakieś rzeczy się znajdą.
+ Wiktor jest po prostu wszędzie z tym Typescriptem, jest takim Typescriptowym omnibusem.
+ Ewangelistą, to tak się ładnie nazywa.
+ Wiesz, tutaj z jednej strony księga, idziesz i edukujesz.
+ No ale właśnie, co tutaj edukować?
+ Jak właściwie, po co tak naprawdę z Typescript nam jest?
+ Dlaczego to się wszystko zaczęło?
+ No ja myślę, że warto jest zacząć w ogóle od jego poprzednika JavaScriptu,
+ bo on ma dosyć ciekawą historię.
+ Może nie każdy też zna tą historię, bo też nieraz jest tak,
+ że zaczynamy gdzieś tą przygodę z web developmentem na troszkę późniejszym poziomie.
+ Nie znamy całej tej historii, jak ten web wyglądał kiedyś,
+ jakie były te początki, jak jeszcze mieliśmy do dyspozycji takie rzeczy jak jQuery,
+ chociażby.
+ Oj, jQuery pamiętam, ciągle jest w moim serduszku.
+ JQuery to już było, wiesz, to już był krok naprzód, tak naprawdę.
+ Można tak powiedzieć.
+ No tak jest ogólnie ciekawa, bo sam JavaScript został zaprojektowany przez Brendana Eicha
+ i on tak naprawdę miał niewiele czasu, żeby go zaprojektować.
+ Miał praktycznie, z tego co pamiętam, 11 dni.
+ Dwa sprinty, typowy projekt, zgadza się.
+ Ja myślę, że miał 10 dni, ale jeden dzień mu zabrakło.
+ Pytanie ile z tych 10 dni, to były właśnie czas na spotkania.
+ A, pewnie tak, to przez planik.
+ Buffor, buffor, buffor.
+ W każdym razie mówił, że mało ponoć spał wtedy.
+ No i też miał, zapewne domyślam się, że miał jakieś trudne architektoniczne decyzje wtedy do podjęcia.
+ A musimy też pamiętać, że to były takie czasy, że jeszcze komputery były słabe.
+ I JavaScript, że tak powiem, był bardziej takim, wydaje mi się, że jego celem było,
+ żeby ten web generalnie był taki bardziej statyczny.
+ Wtedy te strony, to były tak naprawdę takie dokumenty.
+ I JavaScript miał po prostu gdzieś tam te dokumenty, ja bym to tak powiedział, bardziej udekorować.
+ Nie miał jak przejąć całkowitą kontrolę nad tym, tak jak to teraz mamy.
+ Tylko gdzieś tam, jeśli brakowało jakiejś drobnej funkcjonalności, która mogłaby tam użytkownikom trochę pomóc,
+ chociażby jakiś przykładowo, jeśli mieliśmy jakieś formularze i tego typu rzeczy,
+ no to JavaScript nam tutaj mógł pomóc z tym.
+ Tylko, że wtedy jeszcze komputer nie były zbyt mocne,
+ więc tam Brendan podjął już na takie ciekawe decyzje.
+ Nie był na przykład nastawiony, tak jak to w Java mieliśmy takie typowe programowanie obiektowe.
+ No tutaj musiał troszeczkę ten model, wybrał troszeczkę inne podejście i inaczej do tej obiektowości tam podszedł.
+ W ogóle nie było w początku tej obiektowości tak naprawdę w JavaScriptie.
+ No ale tam na przestrzeni, jak się ten język rozwijał,
+ to no tutaj musiał, no pewne feature, był pewne, była pewne jakby zapotrzebowanie na pewne feature.
+ No i chociażby ta obiektowość też tam jakoś musiała zostać wdrożona.
+ No i tutaj taki ciekawy, ciekawe podejście było, nie wiem czy jeszcze pamiętacie,
+ było coś takiego jak, w ogóle jak zrobić jakąś coś, coś co wygląda jak klasa tam w Java,
+ żeby to w JavaScriptzie zrobić, to z początku to używaliśmy do tego tak naprawdę zwykłej funkcji
+ i gdzieś tam się doklejało przez tak zwane prototypy, doklejało się kolejne metody.
+ Nie mieliśmy takiego typowego podejścia, że piszemy sobie te słówko kluczowe class i sobie tam...
+ Było tak, ja pamiętam, że w ogóle to był jeden z bardziej popularnych pytań na rozmowach rekrutacyjnych,
+ jak takie coś zrobić, jak stworzyć klasę w JSie.
+ Potem, znaczy teraz to raczej już chyba odchodzi się od tego.
+ Nie pamiętam, kiedy ostatni raz pytaliśmy o jakieś rzeczy związane z prototypem tak naprawdę.
+ No to już jest bardzo rzadko, to jest tak, wszyscy już piszą funkcyjnie.
+ Nie no teraz to byś się zapytał, chat GPT.
+ O tak.
+ Co to jest prototype?
+ Co to jest klasa?
+ No ale właśnie, musiał podjąć pewne decyzje i te decyzje można powiedzieć,
+ że do teraz skutkują, mają efekt na to, jak tak naprawdę obecnie developujemy.
+ Bo w którymś momencie nastąpił ten przeskok.
+ Ja też pamiętam czasy, kiedy JavaScript, to tam może jakieś tam okienko wyskakiwało, coś się wpisywało.
+ Pamiętam, że w gazetkach z grami to była nauka JS-a dla początkujących, to właśnie najczęściej kalkulator się robiło czy coś.
+ Ale nawet teraz, ten kalkulator, co teraz robimy w reakcie zazwyczaj, czy w trakcie poznawania tak naprawdę tego języka,
+ to jest powiedziałbym poziom 10 razy wyżej niż to, co było wtedy.
+ No tak.
+ To był dodatek, powiedzmy sobie szczerze, to był dodatek.
+ No ale obecnie, w którymś momencie powiedziałbym, że jQuery to trochę zapoczątkowało,
+ ale tak naprawdę prawdziwa rewolucja to rozpoczęła się w momencie, kiedy wszedł Angular JS.
+ To tak naprawdę, ja bym to nazwał, że to był swego rodzaju protoplasta,
+ albo bardziej upublicznienie, albo upopularizowanie tej idei SPI-aki.
+ Wydaje mi się, że wtedy tak naprawdę rozpoczął się ten prawdziwy szał.
+ Potem pojawił się, chwilę później, Node.
+ Tak naprawdę obecność JS-a nie tylko na front-endzie, ale i na back-endzie.
+ Jeszcze później pojawił się Electron, czyli Node już był na desktopach.
+ Obecnie prawdopodobnie Node też jest w lodówkach.
+ W sensie JavaScript jest w lodówkach.
+ JavaScript jest wszędzie.
+ Jest wszędzie, to jest po prostu, to rządzi światem.
+ Jak jakieś roboty kiedyś nas przejmą, to po prostu na pewno będą miały w sobie JavaScript, nie?
+ [śmiech]
+ Tylko właśnie to jest ciekawe, że te decyzje właśnie Brendana tak daleko zaszły, nie?
+ Że teraz nawet to, jak piszemy tę aplikację na lodówce,
+ to właśnie przez tę jego decyzję piszemy w odpowiedni sposób.
+ Tak, i potem idzie taki robot i nagle się zacina, a tam pod spodem wyświetla się
+ "cannot find property of undefined".
+ [śmiech]
+ No ale właśnie, nie? Ta większa złożoność, powiedzmy, też większa odpowiedzialność, nie?
+ Bo wiesz, strony internetowe kontra teraz mówimy o robotach i lodówkach.
+ Jednak szczerze trochę mniej mnie wkurza, jak mi strona przestaje działać,
+ a jak jednak lodówka przestanie mi działać.
+ Więc pokazuje to, że, no, ten, może, powiedziałbym, że ten język nie nadążał nad tym,
+ jak szybko tak naprawdę został wdrażany w bardziej zaawansowane,
+ czy to programy, czy aplikacje, czy ogólnie rozwiązania, nie?
+ I było jednak potrzebne, i w którymś momencie pojawił się, nazwijmy to, ratunek,
+ albo przynajmniej coś, co ma sprawić, żeby to jednak nie był taki problem, nie?
+ Żeby żyło się lepiej.
+ Żeby żyło się lepiej, dokładnie. I pojawił się tajskie, dokładnie.
+ Znaczy, w ogóle, dlaczego pojawił się tajskie, to jest ciekawe,
+ bo trzeba też sobie powiedzieć o tym, że, no, jakim jest językiem JavaScript?
+ Jest językiem, które jest dynamicznie typowane.
+ To wynika też z tego, że Brendan też chciał, z tego, co czytałem go, jego przemyślenia,
+ to też uważał, że typy, to jest jednak jakiś próg wejścia.
+ Żeby ten użytkownik, czyli developer, który będzie używał tego języka programowania,
+ żeby nie musiał się zastanawiać nad tym, czy coś jest z liczbą, czy coś jest tam tekstem.
+ Więc chciał to troszeczkę uprościć, no, ale, no, jakby, że tak powiem, nie przewidział tego,
+ że będziemy budować właśnie skomplikowane aplikacje, jakieś SPI, jak tutaj powiedzieliście,
+ które już może być z nimi problem, jeśli gdzieś tam nad tymi typami nie zapanujemy,
+ bo możemy gdzieś tam daleko w kodzie, gdzieś głęboko wymagać na przykład chociażby jakieś liczby,
+ a tutaj JavaScript, tutaj jako język dynamicznie typowany może mieć praktycznie, tam może być wszystko,
+ tam może być string, tam może być jakiś booling, tam może coś z back-endu przyjść, jakiś nietypowy JSON.
+ Więc troszkę zapragnęliśmy tak, żeby nad tym zapanować.
+ Też zanim jeszcze TypeScript nam tutaj wszedł, to jak to w każdym języku programowania,
+ też potrzebowaliśmy jakiejś dokumentacji, więc na przykład mieliśmy coś takiego jak JSDoc.
+ Musieliśmy jakoś dokumentować, co, no, bo jeśli na przykład chcieliśmy jakąś funkcję,
+ gdzieś tam innym deweloperom udostępnić, no to warto było też właśnie jakiś komentarz zostawić,
+ co ona na przykład na wejściu tam bierze, nie?
+ No a tutaj TypeScript bardziej nam to tak sformalizował jeszcze bardziej.
+ Ja bym powiedział, że TypeScript dał jeszcze coś innego, nie?
+ Bo JSDoc jest super fajna sprawa, tylko trzeba ją utrzymywać i jest takie powiedzenie,
+ że lepszy jest brak dokumentacji niż dokumentacja, która tak naprawdę jest błędna.
+ Tak, absolutnie się z tym zgadzam.
+ Właśnie co jest fajne w TypeScriptie to jest to, że on, będąc językiem programowania,
+ no to będziemy musieli, on będzie się tutaj synchronizował z tym JavaScriptem, który będzie wynikowy,
+ więc nie możemy go tutaj za bardzo też tak za mocno kłamać, tak JSDoca możemy skłamać, nie?
+ No bo to jest tylko zwykły komentarz tak naprawdę.
+ A na TypeScript tutaj, jeśli na przykład tam powiemy mu, że funkcja na przykład przyjmuje tam jakiś parametr typu string,
+ a my tam gdzieś będziemy przekazywać number, no to właśnie wchodzi nam tutaj ten TypeChecker,
+ który nam będzie tego pilnował, nie? Że rzeczywiście tak jest, rzeczywiście tak tego używamy.
+ No i to jest też fajne, bo to jest taka, ja bym to nazwał taka dokumentacja, która jest może nawet,
+ ja bym to nazwał, że to jest taka interaktywna dokumentacja,
+ bo developer tutaj też od razu na przykład dostaje taki feature, jak na przykład ID mu zaczyna podpowiadać, nie?
+ Co, co, co może zrobić i gdzie może się na przykład to tam gdzieś ten nasz program wywali się, czy tak powiem.
+ Natomiast sam TypeScript co, też musiał podjąć pewne...
+ Powiedziałbym, że mimo wszystko jest trochę ograniczony, bo przez to, że JavaScript dalej jest głównym językiem na webie,
+ no to tak naprawdę to musi być zachowana pełna kompatybilność.
+ Nie wiem, czy widziałeś, jak wygląda sprawienie, żeby Async/Await działał na chyba ES3 czy coś w tym stylu,
+ że jest taki fajny artykuł, który dosłownie pokazuje, jak z każdą kolejną wersją,
+ cofnięciem się przez wszystkie ES-y do trójki jest dodawany kolejny kod.
+ [śmiech]
+ Tak i ten, że jest później straszny jest. No i jest straszny, ale właściwie to jest ta,
+ to nazwijmy to niesamowita część TS-a, która na przykład zawsze mnie naprawdę interesuje,
+ albo więc zdumiewa bym powiedział, nie?
+ Że funkcjonalność, którą wymyśliliśmy ho, ho, ho dawno, która obecnie wymaga tam jednego
+ keywordsa dodania, w sumie dwóch, bo Async/Await, nie? Nagle pod spodem okazuje się, że żeby działała z tymi
+ przeszłymi wersjami, to to jest tak naprawdę dodanie ze 100-120 linii napisanych w jakiś sposób,
+ takim sposobem, że w życiu bym wtedy na to nie wpadł, że tak można.
+ No też właśnie TypeScript też bardzo dużo z początku transpilował, nie?
+ No bo jednak te wszystkie przeglądarki, one miały taki długi zastój.
+ Mieliśmy właśnie ten standard ECMAScript, bodajże 5.1 czy 5, jakoś tak to było.
+ I zanim ta szóstka wyszła, to bardzo długo, bardzo długo, no długo to trwało, zanim jakiekolwiek,
+ cokolwiek się w tym JS się zmieniło. No a musimy też pamiętać właśnie, że JS musi być
+ kompatbilny wstecznie, no bo nie chcemy zepsuć praktycznie całego internetu.
+ Spokojnie, od tego jest MPM, od psucia całego internetu jest MPM.
+ I hakerzy.
+ Nie, nie, hakerzy są niepotrzebni, wystarczy MPM.
+ No i wracając do tematu tutaj, TypeScript tutaj właśnie też zmniejszył trochę te tacie, nie?
+ Bo mogliśmy jakby takie różne feature używać, które prędzej czy później i tak się pojawiły
+ później w tym JSie, tylko to troszeczkę oczywiście trwało. No ale mogliśmy je mieć już wcześniej
+ i nie musieliśmy się obawiać, bo mogliśmy ustawić ten target w TypeScriptie, żeby to był
+ na przykład ten ES3, nie?
+ Teraz wydaje mi się, właśnie ten nowy feature i też ta ewolucja JS-a trochę jest problemem
+ dla TS-a, bo taki przykład, TypeScript dawno, dawno temu razem praktycznie na samym początku
+ wprowadził modyfikatorów dostępu do zmiennych, nie?
+ Czyli private, protected, public. Super rzecz.
+ Parę lat później JavaScript sprowadza typ private, prawdziwe private.
+ Nie takie, że se tam dodasz keywordsa i to TypeScript tak se pod spodem to, że niby jest private,
+ ale jak bardzo chcesz, to i tak to zhackujesz, nie?
+ No tak, tak, bo trzeba pamiętać o tym, że TypeScript tak naprawdę, no on nie funkcjonuje w runtimeie,
+ on tylko funkcjonuje przed jeszcze kompilacją, nie? Piszemy i jednak to gdzieś tam idzie do,
+ później kompiluje się do JS-a, który już tych typów nie będzie pilnował i nie będzie pilnował.
+ No i jak zaimplementować coś takiego jak właśnie ten private na przykład w klasie, no tak naprawdę
+ no nie możemy zapewnić, znaczy możemy na poziomie TS-a właśnie zapewnić, że jeśli coś jest private,
+ no to nie mamy do tego dostępu spoza tego scopa tej klasy, na przykład.
+ No ale w JS-ie już jakby nie musimy nad tym tutaj panować, no bo my sobie programujemy na poziomie TS-a,
+ a już nas nie obchodzi jak to tam w runtimeie działa, nie? Nie będziemy pilnować tego,
+ żeby JS tam nie daj Boże się odwołał do tej prywatnej metody.
+ Tak, natomiast wiesz, właśnie to jest taki przykład, gdzie jakiś czas później wchodzi pewne rozwiązanie,
+ które ma być standardem i okazuje się, że technicznie w TS-ie obecnie mamy dwa private.
+ Jest private private i jest takie private TS-owe, gdzie private TS-owe w sumie nie jest private,
+ a private private jest, ale nie działa ze słówkiem private.
+ No niestety to jest też tak właśnie, TypeScript też obrał sobie taką drogę,
+ bo mieliśmy też inne języki kompilowane do JS-a, chociażby właśnie wspomniany przez was CoffeeScript,
+ tylko trzeba nie zapominać o tym, że to jednak całkiem inna składnia była,
+ a TypeScript bardziej za cel obrał sobie coś takiego, że on będzie taką nadbudówką do JS-a,
+ żeby też nie za bardzo odchodzić od tej składni, którą mamy w JS-ie, no ale to właśnie niestety komplikuje,
+ przez to, że on chce być tak blisko tego JS-a, to komplikuje, jeśli JS prowadzi coś takiego,
+ co będzie z nim tam kolidowało, chociażby właśnie ten private.
+ No właśnie, tu się pojawia takie pytanie, czy jakby JS w końcu wprowadził typowanie?
+ Natywnie. To czy TypeScript miałby szansę jeszcze wtedy się utrzymać?
+ No to jest ciekawe pytanie, szczerze nie wiem, bo to...
+ Wiesz, co chodzi, to jest główna zaleta, nie? I tak jak Adam też wspomniał,
+ JavaScript co chwilę dodaje jakieś nowe funkcjonalności, które już też są w TypeScript-cie wprowadzone wcześniej.
+ I co by się zadziało jakby w pewnym momencie w JavaScript-cie?
+ Wiesz co, może zróbmy to. Wydaje mi się, że to trochę inaczej będzie działać,
+ bo ja też się kiedyś nad tym zastanawiałem, właśnie czy TypeScript będzie miał sens,
+ jeżeli JS wprowadzi pewne rzeczy. I za każdym razem, jak to o tym mówię,
+ to okazuje się, że potem JS wprowadza nowe rzeczy, których nie ma JS i JS znowu nadgania.
+ Prawda jest taka, że cykl rozwoju JS-a jest dość powolny.
+ Powolny, nie? Że jak tak patrzeć na te rzeczy, to one tam twoim tempem, spokojnie...
+ Ale poczekaj może, wiesz, Elon zaraz już przejął Twittera, zaraz przejmie JS-a.
+ Tak, wszystko przed nami, spokojnie, nie? Natomiast to widać po prostu,
+ że w wielu aspektach TS jest takim powiedziałbym taką wersją beta-alfa dla JS-a,
+ że patrzymy, które rzeczy się sprawdzają, które się mniej sprawdzają, które lubimy, które nie.
+ I potem te, które zazwyczaj lubimy, trafiają do głównego brancza JS-a
+ i potem musi, TS musi tam to dodawać, ten feature, tak żeby się tam odpowiednio
+ współgrał z najnowszą wersją, nie? I generalnie to tak wydaje mi się właśnie,
+ że Typescript jako, nazwijmy to nadbudówka jednak będzie cały czas,
+ bo ta nadbudówka będzie po prostu, co najwyżej zmieni trochę kierunek, nie?
+ Że trochę inne rzeczy będzie nadbudowywać, bo nie będzie potrzeby, nie wiem,
+ nadbudowywać dekoratorów za chwilę, nie będzie potrzeby nadbudowywać tam, nie wiem,
+ private'ów i tak dalej, i tak dalej. No, natomiast dalej prawdopodobnie,
+ no to będzie w taki, a nie inny sposób funkcjonować. W sumie to by było ciekawe,
+ gdyby JS wprowadził rzeczywiście typy. Widziałem, że gdzieś tam był jakiś taki pomysł,
+ ale wydaje mi się, że to jest za gruby temat, patrząc na to, jak różne feature wchodzą,
+ jak długo przechodzą te wszystkie stage'e, to temat statycznego typowania w języku,
+ którym od początku go nie było. Byłby, ale jest ciekawy taki plan,
+ nie wiem w jakim to jest stage'u, ale jest taki plan, żeby umożliwić adnotację
+ w JavaScriptie właśnie typów i to by było dosyć ciekawe, bo to nie ma praktycznie
+ wpływu na kod, ale troszkę obniżyłoby ten taki próg wejścia, no bo teraz,
+ jeśli chcemy np. pisać w tej skrypcie, to mamy jednak taki troszeczkę blokert,
+ bo musimy gdzieś tam mieć jakiś właśnie transpilator, żeby on nawet nie musi
+ kompilować, ale żeby chociaż usunął te wszystkie adnotacje odnośnie typów,
+ no bo JavaScript, składni JavaScript nie ma czegoś takiego. No i fajnie by było,
+ jakby to było w tej składni JavaScriptu, żeby chociażby jeśli otworzy sobie właśnie
+ takie DevTools'y, żebyś mógł sobie po prostu pisać w tej skrypcie, mimo że on nie będzie
+ respektowany, ale żeby to było traktowane tak jakby to był zwykły kod,
+ który, no nie musisz usuwać tych wszystkich sygnatów, funkcji, jak to tam wygląda.
+ - Ja też myślę, że nawet z punktu widzenia takiego debuggingu potem,
+ żeby spojrzeć już w ten czysty JS, fajnie by było jakby te, chociażby niektóre rzeczy
+ jednak zostawały, nie? Bo teraz jak wiesz, wiem minifikacja, tam ofuskacja,
+ wszystkie te rzeczy, no ale jednak np. na backendzie to aż tak często nie musimy tego
+ wykorzystywać, nie? I jednak łatwiej jest spojrzeć w kod, gdzie jednak widzisz te typy
+ tak po prostu... - No w stack tresie, jak chcesz zobaczyć, tak.
+ - A nie, że widzisz, że tam jest coś i się zastanawiasz, hmm, co to jest.
+ No ale właśnie wiesz, dochodzimy teraz do takiego momentu, kiedy TypeScript jest praktycznie
+ wszędzie, nie? Według, aczkolwiek jak spojrzymy na te wszystkie ankiety,
+ które są prowadzone, to widać, że myślę, że my jako TSH jednak nie jesteśmy taką
+ najbardziej obrazową, najlepszą firmą do ustalania, co jest wykorzystywane, co nie.
+ Bo o ile u nas ten TypeScript jest praktycznie w każdym projekcie, to statystycznie
+ procentowo gdzieś tam było, że w okolicach 60% czy tam 70 to jest taka wartość,
+ że nie jest to tam, nie wiem, blisko 90 tak naprawdę. I teraz właśnie moje pytanie,
+ nie? Z takiego stricte technicznego punktu widzenia, kiedy twoim zdaniem warto,
+ a kiedy nie warto wykorzystywać TSI, czy w ogóle są takie sytuacje, kiedy byś naprawdę,
+ wiesz, raczej go nie wykorzystywał? - Daje mi się, że to zależy od...
+ Można to w różnych kategoriach rozpatrywać. Można to rozpatrywać w kategorii,
+ na przykład jak dużą aplikację mamy. Jeśli piszemy, chociażby jakieś proste skrypty,
+ bo nieraz tak się zdarza, że piszemy jakiś skrypt na przykład do node'a,
+ który ma gdzieś tam nam pomysł w dewelopmencie, to mi się wydaje, że jeśli to jest taki skrypt,
+ który będzie miał tam do 50 linii kodu, to ten TypeScript nam tutaj może przeszkadzać,
+ tak naprawdę, bo my chcemy coś na szybko zaprojektować, co będzie nam tutaj jakieś proste zadanie
+ wykonywało. Generalnie tak, jak się wykorzystuje skrypty. Nawet jak piszemy jakieś skrypty
+ bashowe, pythonowe, to tak samo jest to podejście, że te typy są tam niewskazane,
+ bo my tutaj na szybko chcemy coś po prostu zrobić. No i też mi się wydaje, że bez sensu jest,
+ jeśli będziemy robić jakąś stronę, gdzieś tam ten kod tak naprawdę nie będzie za wiele robił,
+ na przykład będzie tylko tam lekko dekorował tą stronę, tak jak to zgodnie, tak jak jest generalnie
+ był zaprojektowany pod to, żeby tam gdzieś jakieś, powiedzmy, jakieś dekoracje ewentualnie,
+ jakieś efekty bajery dorobić, no to mi się wydaje, że wtedy niekoniecznie ten TypeScript
+ będzie tutaj nam tak wskazany. No i też druga sprawa to czynnik ludzki, wydaje mi się,
+ bo my też teraz generalnie, jeśli wchodzi się w ten świat webdevelopmentu, ja miałem to szczęście,
+ że wchodziłem w niego już dekadę temu i wszystkie te technologie przeszedłem i wiem, po co one są.
+ Znam historię niektórych też upadłych projektów, ale generalnie jakieś tam pojęcie mam,
+ co do czego służyło i dlaczego coś jest. No a teraz, jeśli weźmiemy takiego junior developera,
+ który wchodzi i instaluje ten cały nasz stak, gdzie tam mamy bardzo dużo tych różnych narzędzi
+ i on może tak naprawdę nie wiedzieć, po co w ogóle, czemu my kompilujemy coś,
+ skoro to i tak do JS-a na przykład wędruje i po co to wszystko, po co ten cały proces.
+ I tutaj, moim zdaniem, warto, jeśli się zaczyna w ogóle przygodę, to my byśmy chcieli programować
+ od razu super idealnie, ale wydaje mi się, że najlepiej człowiek się uczy na błędach
+ i warto zacząć od tego właśnie JS-a, napisać właśnie jakąś, czy to prosty program,
+ potem coraz bardziej skomplikowany. Jeśli zrobimy jakąś, będziemy chcieli utrzymać jakąś bardziej
+ skomplikowaną SPI-kę w tym JS-ie, no to prędkość później natrafimy na pewne problemy
+ i będziemy mieli problem z utrzymywaniem tego i wtedy, moim zdaniem, właśnie to jest dobry moment
+ dla takiego właśnie juniora, żeby zobaczyć, że jednak ten statyczny typowanie jest coś takiego
+ jak TypeScript i to się właśnie w takich momentach przydaje, żeby troszeczkę tego chaosu,
+ troszkę ten chaos tak bardziej zamodelować właśnie w kontekście tych typów, jakie tutaj mamy,
+ co jest możliwe, co nie jest możliwe, żeby sobie ułatwić się, że tak powiem, pracę.
+ - Kolejny temat poruszyłeś właśnie z tym, że teraz, obecnie, coraz częściej nowi deweloperzy webowi,
+ to raczej od razu siedzą na TS-ie, to widać w wszystkich bootcampach, w jakichś kursach,
+ że TypeScript praktycznie od razu jest wrzucony.
+ - Tak, ale to też, wiesz co, to jest też problem tego, że to dyktuje rynek, nie?
+ Jak widzą później oferty pracy, że TypeScript jest po prostu modny.
+ - Jasne, wiem, że wszędzie musi być teraz TypeScript, do niedawna był Tailwind,
+ teraz nie wiem, czy dalej jest. - Dalej jest.
+ - Okej, czyli jeszcze jestem up to date, fajnie, jest React, ewentualnie Vue,
+ ostatnio pojawia się Svelte, tak, coraz częściej i to jest spoko, nie?
+ Natomiast projekty się zmieniają i jednak ja zawsze byłem fanem tego,
+ że trzeba mieć pewien fundament zbudowany, nie?
+ - Tak, ja nie mówię, że nie powinno być tego fundamentu,
+ tylko chodzi mi o to, że rynek tak to przedstawia właśnie tym młodym programistom,
+ tym wszystkim juniorom, że hej, słuchaj, chcesz u nas pracować,
+ musisz znaleźć TypeScripta, nie?
+ I wtedy, wiesz, masz, kurczę, nie wiem, 20 lat, okej,
+ to ja się będę uczył tego TypeScripta, nie?
+ - I tak, to jest okej, natomiast my po prostu teraz, tak mi się wydaje,
+ że jesteśmy w takim trochę kijowym momencie, bo jest taki, powiedziałbym,
+ okres trochę przejścia, bym to tak nazwał, kiedy, wiesz, jednocześnie wchodzimy w...
+ nowe aplikacje są praktycznie startowane od razu w teresie, nie?
+ Ale jednocześnie mamy całą grupę aplikacji, które po prostu są ciągle
+ dewelopowane, utrzymywane, które są dalej w czystym JS, nie?
+ I tak naprawdę są obie te rzeczy, trzeba w pewnym stopniu znać.
+ To jest dokładnie ta sama sytuacja, w której pecha był parę lat temu,
+ jak przechodził po raz pierwszy na wersję z typami,
+ kiedy jednocześnie była wersja nowa, super fajna, wszystkie typy i tak dalej,
+ typowanie nominalne, ekstra, nie?
+ I jednocześnie była ta stara wersja, wersja tam 5 z kawałkiem, nie?
+ Które niby miały jakieś typowanie, ale nie miało tych typów prostych.
+ I podejrzewam, że obecnie, jeżeli ktoś zaczyna się uczyć PHPa,
+ to w ogóle nawet nie myśli o tej wersji 5 już, bo ona praktycznie nie istnieje.
+ Jeżeli istnieje, to jest naprawdę gdzieś tam w czeluściach ukryta bardzo głęboko,
+ a praktycznie wszyscy uczą się siódemki, nie?
+ I dla nas, tak naprawdę dla deweloperów, ten okres przejściowy jest zawsze najgorszy,
+ bo technicznie to nie masz gwarancji, że trafisz do projektu z TS-em.
+ Nie masz.
+ A jednocześnie jest dość duże, patrząc postatystycznie po tym, co jest w ankietach,
+ jest duże prawdopodobieństwo, że dostaniesz projekt przez tym JS-ie.
+ Dzięki Bogu to nie będzie prawdopodobnie jakieś ES-3.
+ Obstawiam, że to będzie jakieś tam ES-2019-2020 w najgorszym wypadku.
+ O, widzę, że Wiktor tak robi miny, więc...
+ Różne są projekty.
+ Możesz też zatem jakiś projekt z backbone-em. Są takie rzeczy.
+ Są takie rzeczy.
+ Albo możesz być jednym z kilku programistów, Embera.
+ O, możesz.
+ To też jest możliwe.
+ Nie wiem, których programistów jest teraz więcej, Embera czy Elma?
+ Elma jest chyba dwóch, nie? Wiktor i twórca Elma.
+ To nie jest to zbyt popularnie za programowania, chociaż dosyć ciekawy.
+ No ale właśnie, to pokazuje, tak właśnie jak powiedziałeś, ja się zgadzam z tym, co powiedziałeś,
+ że w takich prostych aplikacjach prawdopodobnie ja bym się zastanowił, czy wykorzystać TS-a,
+ bo po prostu wiem, że są wszystkie jakieś gotowe startery i tak dalej,
+ ale to zawsze trzeba skonfigurować, coś tam pododawać, coś poustawiać,
+ podczas gdy, nie wiem, musząc stworzyć jakąś lambdę,
+ która po prostu ma wyciągnąć mi dane z jakiegoś miejsca gdzieś, opakować je i przesłać dalej,
+ to stworzenie jej w czystym JS-ie zajmie mi parę minut,
+ postawienie całego środowiska, skonfigurowanie go z TS-em,
+ to na pewno mi nie zajmie parę minut w tym momencie.
+ Musimy pamiętać, że to jest tylko narzędzie, narzędzie ma nam pomóc,
+ jak nam zaczyna przeszkadzać, no to mija się z celem.
+ No ale też warto moim zdaniem też wspomnieć o tym, że
+ TyScript, mimo że jest językiem statycznie typowanym, to on nie jest,
+ z angielskiego mówią na to sound type system,
+ nie jest takim solidnym, językiem solidnie typowanym
+ i też zauważyłem coś takiego, że czasami też jest, od czasu do czasu zdarza się jakiś hate na TyScript,
+ że on mi tu w ogóle nie pomaga tak naprawdę, bo nie wychwytuje pewnych rzeczy.
+ No i niestety właśnie musimy o tym pamiętać, że on ma pewne ograniczenia,
+ przez to, że on chce być jak najbliżej tego JS-a, tej charakterystyki, jak JS działa,
+ to niestety on jakby pozwala na pewne rzeczy,
+ ale potem nie może być taktowane jako taki solidny język
+ i tutaj bardzo dobrym przykładem jest to, że tak naprawdę te nasze aplikacje muszą
+ z reguły gdzieś tam jakieś dostawać jakieś dane z zewnątrz
+ i nigdy nie mamy gwarancji, że te dane rzeczywiście będą w takiej formie,
+ jak my sobie właśnie tam otypujemy, jak sobie założymy.
+ No ale jak to? Przecież Beckend powiedział, że to będzie integer.
+ Ej, właśnie, to jest to. To jest to właśnie.
+ Fajnie, że Andrzej przytoczyłeś ten "n", bo przypomniałam się takie właśnie anegdotka.
+ Dla przypomnienia "n" to jest taki język programowania, który jest właśnie sound type system,
+ czyli taki solidnie statycznie typowany,
+ czyli on tam zakłada nie tak właśnie jak TypeScript, że gdzieś tam możemy sobie go oszukać,
+ tylko naprawdę musimy zapewnić, że coś, jeśli na przykład właśnie z Buckendu coś przyjdzie,
+ to musimy już na przykład obsłużyć błąd przykładowo,
+ jakby jeśli by się okazało, że tam nie przyjdzie to, co sobie oczekujemy.
+ I to jest właśnie dobry taki przykład, bo jeden z programistów, Elma, kiedyś powiedział,
+ że zaczęli właśnie używać tego języka właśnie w ten sposób,
+ to zaczęli wykrywać, mimo, na front-endzie tam zaczęli przepisywać ten front-end
+ i okazało się, że bardzo dużo błędów na Buckendzie wykryli takich,
+ że gdzieś tam Buckend niby zapewniał, że tak to będzie, a w praktyce wyszło,
+ że jednak te dane przychodziły gdzieś tam, tu jakiś nul przyszedł, tu jakiś coś
+ i wykrywali te takie błędy różne.
+ Wiadomo, zawsze wina Buckendu.
+ Ale właśnie warto o tym pamiętać, że tajskrit, on jest taki bardziej elastyczny,
+ ale przez to, że jest elastyczny, no to niestety nie może nam zapewnić takiego pełnego bezpieczeństwa.
+ Właśnie musimy uważać, jeśli mamy jakieś komunikacje.
+ W przypadku na przykład Buckendu, no to w przypadku komunikacji z bazą danych, nie?
+ Też nie możemy mieć pewności, że tam ktoś w tej bazie danych nie namiesza
+ i tamte dane będą w innej formie na przykład przychodzić do nas, nie?
+ Więc warto pamiętać, że to jest tylko narzędzie, które nam pomóc, ale
+ też zależy od nas, jak będziemy go używać, nie?
+ I musimy pamiętać o tych ograniczeniach, że on nie w każdym momencie nas zabezpieczy.
+ Prada jest taka, że co, że wystarczy gdzieś na całym tym łańcuchu
+ typowania wrzucić gdzieś jedno eny i tak naprawdę wszystko się rozwala.
+ Albo można powiedzieć, eny to jest taki reset i tak naprawdę potem już w sumie nie wiesz, co się dzieje.
+ Ja widzę eny jako po prostu takie, taki escape hatch, nie?
+ Dla tej skrypta, że chcę w tym momencie tutaj używać tak naprawdę JavaScriptu, nie?
+ Bo wtedy on zaczyna działać tak jak JavaScript, nie?
+ On na wszystko pozwala, tam wszystko może być.
+ To jest też, można ciekawie spojrzeć na takie języki właśnie dynamicznie typowane,
+ że one tak naprawdę są statycznie typowane, tylko po prostu mają jeden typ.
+ I ten typ to jest eny właśnie.
+ Natomiast wiesz, co by tak nie mówić tylko o tym typowaniu właśnie w pozytywnym mimo wszystko opisie.
+ Wiesz, języki, które są typowane statycznie, języki z typowaniem nominalnym Java,
+ obecna wersja PHPa, C#, mimo wszystko powiedziałbym, że mają pewną zaletę względem TSa.
+ No te typowanie tam jasne, ono jest dość takie wymagające,
+ ale na przykład raczej jest zawsze, praktycznie zawsze jest czytelne, nie?
+ Podczas gdy, nawet jeżeli używamy jakieś typy genericzne,
+ to to dalej jest powiedziałbym dość proste do zrozumienia.
+ Gdzie dla mnie na przykład TypeScript, taki zaawansowany TypeScript,
+ to czasami potrafi po prostu wręcz powiedziałbym zniszczyć projekt,
+ bo pewne typy, nie wiem, jak ktoś już naprawdę na siłę próbuje otypować wszystko tak,
+ żeby nie wiem, jakieś property z obiektu mu wyłapywało i tak dalej i tak dalej,
+ nagle okazuje się, że dostajemy typ, który ma 10 tam linii,
+ wykorzystując przeróżne możliwości TSa, jakieś łączenia, wyciąganie nazw propsów i tak dalej i tak dalej.
+ Patrzysz na to, chwytasz się za głowę i zastanawiasz się, kto właściwie to potem będzie utrzymywać za jakiś czas.
+ - Wiktor. - Dokładnie, Wiktor.
+ Tylko, że w projekcie nie ma tylko Wiktora.
+ - A to nie jest właśnie tak, że w większości projektów właśnie staramy się te typowania robić takie w miarę proste
+ i ten TypeScript jest tak wykorzystywany tylko po to, żeby to bardziej dokumentować,
+ żeby to IDE nam pomagało w codziennej pracy,
+ a nie, deweloperzy raczej nie korzystają z tych zaawansowanych technik,
+ bo a) albo ich nie znają, b) albo właśnie są trudne później w utrzymaniu.
+ - Natomiast ja widzę, że coraz częściej jednak zaczynamy z tego korzystać.
+ To widać, że ta, nazwijmy ten próg, coraz bardziej się przesuwa w kierunku większej świadomości typowania.
+ I teraz uważam, że jesteśmy w miejscu, gdzie jeszcze nie mamy pełnego doświadczenia,
+ jak to robić dobrze, efektywnie, albo może nie mamy narzędzi, które pozwalają to robić nam w sposób,
+ bo część prawdopodobnie tych rzeczy, które teraz deweloperzy próbują typować,
+ zapewne w jakimś tam okresie czasu wejdzie do TS-a jako natywne i w ogóle nie będzie to potrzebne.
+ Natomiast przez to, że to teraz robimy, albo że próbujemy właśnie mieć taką bardzo porystyczne podejście,
+ w wielu projektach widziałem po prostu, że wiesz, każda rzecz musi być mega mocno typowana,
+ nawet jakieś takie podpowiadanie, po czym wchodzisz w ten projekt, wchodzi taki junior,
+ bo to, właśnie ja bym patrzył najważniej na juniorów, wchodzi taki junior, patrzy na to i mówi,
+ że "O kurde, ja totalnie nie wiem, co tu zrobić".
+ Ja uważam, że trzeba właśnie uważać, żeby nie przesadzić właśnie z tą czytelnością,
+ bo nadgorliwość jest gorsza.
+ Ja bym to podzielił bardziej tak… Wydaje mi się, że jeśli mamy właśnie jakiś projekt,
+ to ja bym starał się, żeby ten team nas bardziej zrozumiał ten kod,
+ więc co nam po jakiejś typie, który robi skomplikowane rzeczy, jeśli nikt nie będzie mógł tego używać,
+ ale sprawa ma się już inaczej, jeśli patrzymy na jakieś biblioteki czy frameworki
+ i wydaje mi się, że tam możemy właśnie sobie z tym TypeScriptem szaleć,
+ bo rzadko się tak zdarza, że jeśli ktoś używa już jakiegoś gotowego,
+ instaluje przez NPM-a właśnie jakieś gotowe rozwiązanie,
+ to rzadko się zdarza, żebyśmy tam zaglądali w ten kod, jak on wygląda pod spodem.
+ - No jest tak, no traktujemy to jako taki black box, nie?
+ - Tak, tak, jest to pewna warstwa abstrakcji, ufamy jej i tutaj moim zdaniem fajnie właśnie korzystać,
+ jeśli właśnie jesteśmy takim twórcą jakiejś wyśni biblioteki, to fajnie wykorzystywać te wszystkie smaczki TypeScripta,
+ które pomogą właśnie temu developerowi, który będzie użytkownikiem tej naszej biblioteki.
+ Natomiast w projekcie wydaje mi się, że no warto, żeby team rozumiał, nie?
+ Żeby team był na tym samym poziomie jednak, nie?
+ - Dla mnie wiesz, najgorsza rzecz w projekcie, jaka może być, to właśnie mieć taki silos wiedzy,
+ że tylko jedna osoba może coś zrobić, bo tylko ona to rozumie.
+ I teraz często się mówi, no to niech ta osoba nauczy innych.
+ No problem w tym, że jeżeli to jest coś naprawdę skomplikowanego,
+ to nie jest takie proste, żeby kogoś po prostu nauczyć czegoś, nie?
+ Wymaga to czasami miesięcy pracy tylko po to, żeby przejść przez jakieś zaawansowane koncepty.
+ - Poza tym nie każdy ma też dar też do przekazywania swojej wiedzy.
+ - Poza tym nie każdy ma też dar, nie? I teraz to powoduje problemy.
+ Natomiast ja się jak najbardziej zgadzam z tymi bibliotekami, to wydaje mi się, że właśnie wszyscy…
+ W projekcie też jest takie miejsce, gdzie to ma sens.
+ Przykładowo, jeżeli nasz projekt to jest API, które wystawiamy na świat i potem budujemy do niego klienta,
+ to prawdopodobnie ten klient powinien być najbardziej, najlepiej otypowany na świecie, nie?
+ Natomiast w samym takim, nie wiem, aplikacjach webowych, no prawdopodobnie jednak
+ bardziej istotne chociażby dla naszego PO będzie, żeby to nie przeszkadzało po prostu,
+ żeby to wspomagało i tak naprawdę, wiesz, wzbogacało naszą pracę, zwiększało wydajność,
+ a nie powodowało, że za każdym razem jak ktoś wejdzie w ten fragment kodu
+ z naszym super fancy typowaniem, to cały zespół gra w kości, kto zostanie skazany na to, żeby tam dodać coś.
+ To jest ważne właśnie ten developer experience, czyli jak bardzo je cenimy, nie?
+ I właśnie jeśli jesteśmy twórcami bibliotek, no to wydaje mi się, że to jest teraz już bardzo istotny czynnik w tej chwili, nie?
+ Wracam na to uwagę. Fajny przykład to jest też na przykład, jak można ten targ daleko pociągnąć,
+ to chociażby mamy, niejednokrotnie mamy takie biblioteki, które gdzieś tam na przykład komunikują się z bazą danych,
+ no i teraz powstają na przykład takie biblioteki, które potrafią nawet już, tak korzystając z tego tajskrypta,
+ że na przykład możemy tam całego SQL-a w stringu wrzucić i on potrafi go sparsować na poziomie typów
+ i na przykład będzie wiedział, co mniej więcej zwróci na przykład ten targ.
+ Teraz też popularne się stało budowanie typowania parametrów SQL-ek na podstawie wygenerowanych typów z bazy danych.
+ Wiem, że są query-buildery, które to pozwalają, technicznie to działa bardzo podobnie do tego, jak działa na przykład GraphQL,
+ który też tak naprawdę generuje pewną schema, na tej samej zasadzie działa obecnie TRPC, jeżeli dobrze kojarzę, że tam również,
+ tylko tam schema jest bardziej, bazuje na walidacji, tam chyba ZOT pod spodem jest wykorzystywane też do tego,
+ czyli w sumie bardziej parsowanie, nie walidacja, ale widać po prostu, że ten kierunek taki, żeby jak najwcześniej mieć to podpowiadanie,
+ ale to właśnie akurat, to jest ciekawe i to jest fajne, bo to jest biblioteka, która pewnie pod spodem ma tony typowania zrobionego,
+ ja o tym nie wiem, ale odpalę sobie jakąś magiczną linię, jakąś magiczne polecenie w linii comment, to mi przeskanuje całą bazę,
+ dodam mi odpowiednie typy, kolumny, jedyne co to muszę pamiętać, że za każdym razem jak puśczę migrację, to żeby znowu to odpalić, tyle.
+ - Możesz korzystać z tej magii, nie musisz zaglądać co jest pod spodem. - Dokładnie, to jest fajne, to rzeczywiście polecam właśnie, żeby sobie wykorzystywać,
+ to widać, że ten trend budowania takich kontraktów opartych, czy to o TS-a, czy o inne rozwiązania, żeby właśnie wzmocnić te luki,
+ które posiadamy, właśnie komunikacja z weekendem, komunikacja z bazą, widać, że to coraz mocniej wchodzi w całą branżę, w cały rynek,
+ co wydaje się ciekawą przyszłością po prostu dla wykorzystania, dla całej branży. Mam nadzieję, że się zgadzamy.
+ - Tak widzę taką niepewność. No ale właśnie, przyszłość. Co uważamy, jak to będzie wyglądać za parę lat? Co z TS-em?
+ - Nie mam kryształowej kuli. Natomiast widzę, że przyjął się, także będzie, że tak powiem, mi się wydaje, że nie będzie jednym z tych projektów,
+ które zostanie na pewnym etapie porzucone, przynajmniej tak szybko, tylko ciekawi mnie też, jakie feature'y tam będą, bo to jest strasznie nieprzewidywalne,
+ jak sobie patrzę na te road mapy nie raz TyScriptu, to strasznie jest nieprzewidywalne, co tam wchodzi, bo nie raz są feature'y,
+ które czekają 7 lat na to, żeby wejść i tam gdzieś jakiś issue się, jest dyskusja do dzisiaj, przychodzi, zasugerowałem się,
+ bo mnie ten temat tam interesował akurat, no ale jakoś nie kwapią się ludzie, żeby tam wdrożyć ten temat na przykład.
+ Chociażby na przykład taki temat jak właśnie nominalne typowanie w TyScriptie, a nie raz, nic gruchy, nic pietruchy, nagle wejdzie jakiś feature,
+ który zupełnie nie wiadomo skąd nagle, ktoś tam gdzieś zrobił pull i quest'a i to wchodzi praktycznie bardzo szybko i do użytku.
+ Ostatnimi czasy to widzę, że bardzo mocno, bardzo dużą wagę przykładają do poprawy wydajności i szybkości transpilacji tak naprawdę.
+ I wydaje mi się, że to też będzie kolejny krok, bo dalej to będzie dość istotny element, bo to widać, że ilość kodu w większości projektów będzie tylko rosnąć.
+ No to na pewno.
+ I w szczególności jeżeli to są aplikacje, które są rozwijane i to znaczy, że ta wydajność, ten narzut tej transpilacji będzie coraz wyższy,
+ więc to prawdopodobnie będzie taki główny punkt. Co zrobić, żeby to jednak było szybsze?
+ Jasne, są jakieś techniki architektoniczne, możemy tą aplikację rozbijać na mniejsze i tak dalej, ale to nie jest takie rozwiązanie powiedziałbym długofalowe.
+ Nie każdym aplikacjom można rozbijać, nie każda aplikacja z monolitu stanie się nagle z super mikroserwisami.
+ Trochę tak jak wyewoluował ten silnik V8 od Google'a.
+ Z początku JavaScript tak naprawdę był tylko interpretowanym językiem, a teraz developer nawet nie zdaje sobie sprawy, jakie tam mocne optymalizacje są pod spodem robione.
+ I TypeScript właśnie też fajnie właśnie, że idzie w tę stronę, że praktycznie Dev nie musi jakby tego śledzić,
+ a mimo wszystko z każdą wersją tam te czasy kompilacji mogą się zmniejszać czy też transpilacji.
+ Też jeszcze jedną ciekawą rzeczą, co tak zauważyłem, że od czasu do czasu wdrażają konsekwentnie, to że coraz więcej tych flag stricte jest też w TypeScript'cie,
+ jednak starają się, próbują, mimo że nie będą mogli nigdy do końca ten język doprowadzić do tego, że on będzie taki właśnie sound, taki solidny,
+ to mimo wszystko gdzieś tam próbują powoli te luki w niektórych miejscach zaklejać, żeby dało się, tylko że to jest takie właśnie fajne, że to jest dalej w formie flagi,
+ więc dalej możemy sobie z kompatybilnością streszną pisać ten kod, który gdzieś tam był bardziej taki dynamiczny,
+ ale jeśli zdecydujemy, możemy się zdecydować, żeby jednak bardziej ten TypeScript był dla nas w wersji taki strict,
+ żeby rzeczywiście nas pilnował w pewnych momentach, w pewnych miejscach, w których wcześniej były luki.
+ - To jest ciekawe, generalnie dla mnie przyszłość TS-a, to tak jak powiedziałaś, to jest jedna wielka niewiadoma,
+ natomiast jednak myślę, że możemy być pewni, że w najbliższym czasie TS raczej nie zniknie.
+ - Raczej nie, patrząc na wszystkie statystyki, jakieś raporty i tak dalej, jednak ludzie idą w tego TS-a cały czas i jeżeli jeszcze z niego nie korzystają, to chcą z niego korzystać.
+ - Albo prawdopodobnie będą w najbliższym czasie, no to widać, że kierunek, w którym to idzie jest bardzo konkretny.
+ No i myślę, że jednak tak trzeba wprost powiedzieć, że mimo wszystko warto się uczyć TS-a,
+ znaczy mimo wszystko po prostu warto się uczyć TS-a, natomiast nie zapominajmy też o pewnych fundamentach,
+ bo moment, w którym teraz jesteśmy, TS jednak nie jest głównym językiem webowym, jest nim dalej JavaScript.
+ I niezależnie od tego, jak będziemy na to patrzeć, to zawsze tym fundamentem będzie JS
+ i wcześniej czy później może się okazać, że potrzebujemy jednak tą niskopyzjomową wiedzę w pewnym stopniu posiadać.
+ - Tak mi się wydaje, że jeszcze co mogło namieszać w tym świecie webowym, to chociażby ten WebAssembly,
+ tylko że i tak, jeśli sobie na to spojrzymy, to ten WebAssembly, bo tam były takie projekty, żeby można było inne języki też kompilować
+ i sobie w przeglądacji odpalać, ale dalej jednak mimo wszystko tamtego JS-a potrzebujemy do komunikacji,
+ chociażby właśnie z samym Document Object Model, nie?
+ - I wydaje mi się, że WebAssembly jest świetnym tematem na przyszłość.
+ - Na pewno. - Nie odbierajmy sobie tego w tej przyjemności, żeby przejechać się po WebAssembly.
+ To będzie ciekawy temat, jestem na 100% pewien.
+ Natomiast myślę, że tu, w świecie TS-a, tak jak mówiliśmy, uczcie się go, ale nie zapominajcie o JS-ie.
+ I myślę, że to jest takie dobre podsumowanie tego odcinka.
+ - Wiktor, jeszcze raz wielkie dzięki za dołączenie do nas i podzielenie się wiedzą TS-ową.
+ Myślę, że bez ciebie byśmy tu nie byli w stanie tylu informacji wyciągnąć właśnie związanych z tym tematem.
+ - Dzięki bardzo. - Natomiast już widzę, że jesteś chętny na WebAssembly, zapisujemy.
+ - I oczywiście kiedyś specjalnie leciemy na jakieś twoje urodziny, nagramy odcinek o Elmie.
+ - O kurczę, muszę zapamiętać. - Patrz, nazwiemy go "egzotyczne framework'i na froncie". Damy jednocześnie Elma i jeszcze kilka innych.
+ - Najwyżej go nie opublikujemy.
+ - Więc my standardowo co, Andrzej? - Nie, ja jeszcze bym chciał poprosić, żeby nam ludzie napisali, czy używają TS-a, czy nie, w komentarzach,
+ bo to jest bardzo ważna rzecz do naszych statystyk, które ciągle zbieramy z Adamem.
+ Także napiszcie, czy w projektach macie jednak TS-a, czy jeszcze króluje tam JavaScript.
+ - Ja widzę, że to rzeczywiście będzie rok zbierania danych. - Tak jest.
+ - Pod koniec roku sami wydamy ten zbiór statystyk, będzie ten taby versus spacje 2023, state of development.
+ - State of podcast. - State of podcast, dokładnie.
+ Ale tak jak Andrzej mówi, napiszcie do nas, możecie to robić na Discordzie, tsh.io/programowanko, możecie to robić na mailu podcast@tsh.io.
+ Możecie też do nas pisać, czy to na LinkedInie, czy pisać w komentarzach pod każdym odcinkiem standardowo.
+ - Łapki w górę i tak dalej. - Tak, tak, jak najbardziej dalej. To jest metryka, która nas najbardziej interesuje ze wszystkich, jakby na to nie patrzeć.
+ - No a co? Dzięki wielkie za wysłuchanie nas do samego końca i do usłyszenia następnym razem. - Cześć.
+ [Napisy stworzone przez społeczność Amara.org]

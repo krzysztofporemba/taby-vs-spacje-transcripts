@@ -1,0 +1,395 @@
+ [muzyka]
+ Witam wszystkich w kolejnym odcinku Tab vs Spacie. Adam Polak, Andrzej Soczeński.
+ Na co dzień w TSH, The Software House pomagamy budować fajne aplikacje i fajną architekturę,
+ a po godzinach dzielimy się wiedzą w tym podcastie. Andrzej, o czym dzisiaj będzie?
+ Dzisiaj zrobimy "Back to the Future". To jest idealna nazwa tego.
+ Dokładnie, nazwa odcinka "Perfect", "Powrót do przeszłości", bo moi drodzy,
+ wpadliśmy na bardzo ciekawy artykuł parę miesięcy temu, a niedawno na podstawie tego artykułu
+ była mega ciekawa preska. Chodzi tutaj o Pragmatic Engineer i cały wywód o tym,
+ jak zmieni się development w tym roku albo dokładniej w przyszłości, co tak naprawdę będzie mega istotne.
+ Kawał dobrego materiału, który w dużym uproszczeniu, w dużym skrócie mówi, że czeka nas rewolucja.
+ No tak, ale rewolucja w czym? W samym dewelopmencie? W podejściu do dewelopmentu?
+ Właśnie to o tym powinniśmy gdzieś tutaj porozmawiać.
+ Ja bym powiedział, że rewolucja we wszystkim.
+ Tak, ale nie chodzi tutaj o to, że wywalimy Reacta, wywalimy Node'a.
+ Nie, nie, nie, broń Boże, Node zostanie, React zostanie, PH, Java,
+ Wszystko zostanie.
+ Tak naprawdę będzie wszystko, ale sposób, w jaki będziemy do tego podchodzić jest diametralnie różny.
+ Bo wiesz, recepta na sukces w 2.22, 2.23, mikroserwisy, mikrofronty, pewnie Golang.
+ Wszystko to pakujesz, 10 różnych języków programowania, w sensie...
+ Jeszcze o Pythonie zapomniałeś, bo to już były czasy AI.
+ Czasy AI, czasy data, racja, to tutaj data engineering, Python, więc TypeScript, jakiś język backendowy,
+ czyli Golang na przykład, do tego Python, do tego oczywiście mobilka w dwóch wersjach.
+ Oczywiście.
+ Osobno Android, osobno iOS, top notch, musi być wszystko na wysokim poziomie.
+ Wiesz, mamy pieniądze od inwestorów, trzeba je dobrze spożytkować, nie możemy ich zostawić,
+ musimy je wydać, więc idziemy po prostu pełną parą.
+ Tak, dlatego robimy wszystko cloud-native, ale jednocześnie on-premise, czyli na Kubernetesie.
+ Wiesz, osobny rozbudowany team DevOps, który będzie zarządzać całym tym klastrem.
+ Wszystko musi być naprawdę pierwsza, pierwsza jakość nie może być niżej.
+ I to jest ten moment, kiedy pierwszy raz możemy powiedzieć chyba, że skończyło się El Dorado.
+ Myślę, że w tym sezonie będziemy mogli to liczyć, ile razy Andrzej powie "koniec El Dorado".
+ Uwielbiam to stwierdzenie po prostu w odniesieniu do IT, ale budzimy się w trochę nowej rzeczywistości.
+ Tak jest, nie ma co ukrywać, jest trochę inna rzeczywistość, w szczególności my jako firma usługowa też.
+ To widzimy kompletnie inny punkt widzenia, czy to klientów, czy generalnie podejścia do tego,
+ co będziemy dewelopować i jak będziemy dewelopować.
+ Bo wiesz, przez lata fajnie było tworzyć takie skomplikowane systemy.
+ Czasami bym powiedział nawet przekombinowane.
+ Wiesz, mieliśmy sposobność do tego, że mogliśmy zasypywać te projekty masą ludzi.
+ Bo tak jak mówię, inwestorzy chcieli tego, mieli na to fundusze, mieli na to pieniądze
+ i nie wymuszało to na firmach czy na startupach kombinowania tego,
+ jak zrobić to w najbardziej optymalny sposób, tylko po prostu mieliśmy wiatro pieniędzy i "róbcie co chcecie".
+ I tak było, wiesz, tak było dodatkowo, wiesz, skoro mamy ogromne fundusze,
+ no to wykorzystajmy je w taki sposób, żeby to było z góry przygotowane na ogromną skalę,
+ na ogromną wydajność, żeby używać najlepiej.
+ Ja pamiętam kiedyś, wiesz, był taki cały wywód o tym, dlaczego mikroserwiste są fajne.
+ I ten wywód mniej więcej sprowadza się do tego, że po pierwsze możesz sobie wydzielić,
+ skalować niezależnie jakieś małe części, a po drugie możesz dobrać do tych konkretnych części
+ najlepsze możliwe technologie, które rozwiązują ten problem w najlepszy sposób.
+ Więc wiesz, jak potrzebujesz jakiś, nie wiem, silnik streamingowy, to użyjesz jakiś niskopoziomowy język.
+ Jak potrzebujesz wyświetlić jakieś webówkę, to, nie wiem, użyjesz tam node'a, TypeScript,
+ a gdzieś indziej wrzucić sobie jeszcze Python'a i coś innego, nie? I Java, żeby było ładnie.
+ Nie mieliśmy żadnych łańcuchów, żadnych granic i uważam, że to trochę rozbeztwiło nas.
+ Tak, chciałem użyć to słowo.
+ Ale też trochę zablokowało tą taką pomysłowość i możliwości optymalizacji.
+ W ogóle nie braliśmy optymalizacji.
+ Bądźmy szczerze, nikt o tym nie myślał.
+ Generalnie, jak potrzebowałeś skalować zespół, no to dobra, tutaj mam team golangowy,
+ szukam golangowca, tutaj mam team pythonowy, pythonowca, tutaj mam frontend,
+ to kogoś najlepiej znającego ten konkretny framework, nie?
+ Jeszcze najlepiej w tej wersji, żeby było optymalnie, nie?
+ Bo po co uczyć?
+ Po co? No dokładnie. On ma wejść i ma robić, nie?
+ Dokładnie tak było, nie? I teraz, wiesz, okazuje się, że z czasem to przynosi dość duże trudności
+ w utrzymaniu tego zespołu. To jest spoko, kiedy, wiesz, pula dostępnych ludzi jest duża,
+ kiedy fundusze na rynku są ogromne, a teraz nagle okazuje się, że mamy o wiele mniej osób
+ i mamy dostarczać dokładnie to samo, tyle samo, w tym samym czasie.
+ I robi się problem.
+ Mamy 50 mikroserwisów do zarządzania w 15 różnych technologiach.
+ Tak, no i to jest ten przykład, który gdzieś tam podawaliśmy sobie wcześniej,
+ że potrzebuje dodać jeden mały feature i muszą nad tym pracować trzy zespoły, tak?
+ I robią to przez półtorej miesiąca, żeby, nie wiem, wyświetlić jakąś notyfikację na aplikacji,
+ bo muszą się skomunikować z trzema mikroserwisami i zarządzić nie wiadomo jaką ilością dany.
+ Wiesz, bo okazuje się, że my możemy zacząć dopiero jak wyskończycie.
+ Deploy to w ogóle musimy zrobić jakoś tam po kolei.
+ Jasne, ktoś powie feature flagi, no okej, no to robimy równoległe, odpalamy feature flagi,
+ ale ostatecznie to i tak musimy się połączyć i ostatecznie cały deploy,
+ ten końcowy deploy funkcjonalności, odbywa się dopiero jak wszyscy skończą, nie?
+ I teraz inne harmonogramy urlopów, inne coś tam, nieobecności.
+ Nagle okazuje się, że feature, które jedna osoba prawdopodobnie,
+ ma dostęp do pełnego codebase'u wszystkich możliwych rzeczy naraz,
+ mogłaby zrobić, nie wiem, jeden sprint, to robimy w sprintów 5, 6, 7, nie?
+ Bo tak to jest po prostu rozmyte na road mapie.
+ Ale wiesz, bo to jest też osoba, która musiałaby to umieć zrobić w tych innych częściach systemu.
+ Tak, albo, bo właśnie to jest ciekawy temat, nie?
+ Że to wcale nie musi być ktoś, kto musi potrafić to zrobić,
+ tylko ktoś, kto czuje, że w razie czego będzie w stanie to zrobić,
+ że będzie mógł wejść w te inne obszary.
+ Problem nasz, taki powiedziałbym inżynierów, software developerów,
+ jest taki albo był taki, że jednak zamykaliśmy się bardzo wąsko na konkretną działkę, nie?
+ Że jeżeli ja robię node'a i ktoś przyjdzie do mnie wejść tutaj,
+ stwórzę jakiś mały komponent w reakcie, to powiem nie, ja robię node'a, nie?
+ Ja robię Python'a, robię Python'a, nie?
+ Jeżeli jestem na froncie, to nie, nie, nie, back-end, co to jest?
+ To jakieś tam średniowiecze, tam nie ma kolorów.
+ Nie chce to ktoś inny zrobić, ja tego nie będę dotykać, nie?
+ I wiesz, i nagle budzimy się w rzeczywistości, gdzie teraz mówią,
+ "Ej, ale jesteś jedynym developerem tej części".
+ To nie ma, że możesz tego nie zrobić, to trzeba to zrobić.
+ Zajmie ci to dłużej, ja to rozumie, musisz się czegoś nowego nauczyć, też to rozumie,
+ no ale summa summarum dojdziemy do sytuacji, gdzie tak naprawdę jesteś w stanie
+ w pełni zrobić ten konkretny feature od A do Z, nie?
+ Tak, i jesteś w stanie wziąć całą odpowiedzialność za niego,
+ czyli zrobisz go na froncie, na back-endzie,
+ do tego jeszcze go sam przetestujesz i sprawdzisz, czy działa.
+ I jeszcze zdeployujesz.
+ I na końcu go zdeployujesz.
+ Więc, moi drodzy, shift left w nowym rozumieniu wchodzi...
+ Na pełnej.
+ Na pełnej. To jest ten pociąg, który nie chce się zatrzymać, nie?
+ Tak, i to może się wydawać, o, tam se gadają, gadają.
+ Nie, to widzimy to po prostu, co się dzieje na rynku.
+ Przychodząc, nowi klienci, którzy do nas przychodzą,
+ oczekują właśnie takich rozwiązań.
+ Tak.
+ I wiecie, osoby, które będą w stanie zrobić coś od A do Z,
+ a nie, że on potrzebuje nie wiadomo jak bardzo rozmuchany zespół,
+ żeby dowieźć jakąś tam małą rzecz.
+ Tu widać ciekawy mindset kompozycji teamu.
+ Jaki był kiedyś i jaki jest teraz.
+ Kiedyś dwa front-endy, dwa back-endy QA.
+ Obecnie coraz częściej ta kompozycja zmienia się trzech full-stacków.
+ Tak.
+ Natomiast jest tu taki pewien haczyk.
+ To nie jest tak, że bierzemy trzech dowolnych full-stacków.
+ Nie, nie, nie, broń Boże, nie?
+ Bierzemy full-stacka, który jest full-stackiem, ale specjalizuje się w back-endzie.
+ To znaczy, że ma ten słynny T-shape, nie?
+ Nagrywaliśmy kiedyś o tym odcinek, tak że możecie iść tam poszukać.
+ Jego główna specka, to w czym jest ekspertem, to jest back-end,
+ ale potrafi robić też wszystko inne, nie?
+ Następnie bierzemy full-stacka front-end.
+ Jego główna specka to front-end, ale w razie czego...
+ Ale end point doda na back-endzie, tak?
+ Dokładnie, nie? Jak wiesz, jakbyś ma gotowy fundament całego back-endu...
+ Nie zrobi jakiś, nie wiadomo, jakiej tam wiesz, architektury na tym back-endzie i tak dalej.
+ Umie to przeczytać, umie dodać jakąś funkcjonalność i to jest wystarczające.
+ Architektura jest już gotowa, już jest przygotowana, standardy są ustalone.
+ To zrobił ten full-stack back-endowy, nie? Ok, wszystko spoko.
+ No i teraz pojawia się temat, trzeba zrobić end point, który tam zwraca z baski te konkretne dane.
+ No to nie woła tego back-endowca i nie mówi mu "Ej, wystaw mi ten end point",
+ tylko mówi "Dobra, ja to zrobię sam".
+ Tu mam pokazane, jak to zrobić, mam przykłady, wchodzę w kod, patrzę, ok,
+ daję do code review mojego full-stack back-endowca, on mówi "Spoko".
+ Albo popraw to i to i na przyszłość pamiętaj.
+ I wystarczy, już masz wiesz, od razu naukę przy tym, nie?
+ I lecisz dalej, kolejny feature, nie? I w drugą stronę to działa tak samo, nie?
+ Ten back-endowy, nie wiem, dostaje taska, że na tabelce ma wyświetlić dodatkową kolumnę, nie?
+ No to nie woła teraz front-endowca, żeby tam wszedł i tam dodał kolumnę w reakcję do komponentu tabelki.
+ No tak, dodaje sobie kolumnę, dodaje sobie dane na back-endzie i ma ogranę.
+ No dokładnie, daje tutaj odpowiedni proces code review, testy, ok, śmiga, nie?
+ No i właśnie, wiesz, taki zestaw, zespół full-stacków okazuje się, że pomimo jest mniejszy,
+ że jest mniejszy, to jest efektywniejszy.
+ I to bardzo często jesteśmy w stanie po prostu obecnie potwierdzić w projektach,
+ że efektywność zespołu, który pozwala, który tak naprawdę, wiecie, to jest ten słynny cross-funkcyjny zespół, nie?
+ Ale wiesz, zobacz, jak to problemów ci załatwia, jakieś urlopy, choroby i tak dalej.
+ W momencie, jak masz mały zespół, jeden plus jeden albo dwa plus dwa i niech się back-endzi pochorują,
+ pójdą na urlop albo cokolwiek innego, no co tam, no to praca stoi.
+ To wtedy front-end będzie do przodu, przed back-endem, jeżeli nie potrafią nic tam ruszyć.
+ Ok, nie ma tych back-endów, zrobimy to wolniej, ale ta praca dalej będzie szła równolegle,
+ dalej będziemy dostarczać wartość dla klienta.
+ Teraz wiesz, dla mnie piękną częścią tej układanki jest to, co się teraz dzieje w narzędziach AI,
+ bo dawniej to byłbym w stanie dyskutować o tym, czy każdy jest w stanie w miarę efektywnie szybko wejść w nowe tematy
+ z obszarów, których do tej pory nie tykał, nie?
+ Obecnie, patrząc na różne artykuły, ankiety, które zostaje przeprowadzone,
+ np. w jaki sposób różne firmy wykorzystują AI, to dwa najpopularniejsze tematy,
+ w sumie trzy najpopularniejsze tematy, to są bezpośrednio powiązane z tym, że z pomocą AI,
+ z pomocą czy to chat, GPT, najpopularniejszy z tego, co tam wyczaiłem jest copilot chat.
+ Większość osób używa copilota nie dlatego, żeby dostawać niezłe tam podpowiedzi,
+ tylko żeby gadać z czatem.
+ I obecnie jest też wersja dla JetBrainsa, oczywiście JetBrains też chyba tam wystawił swoje AI deweloperskie,
+ więc ta konkurencja tutaj ewidentnie rośnie, ale summa summarum używają je po to,
+ żeby właśnie wchodzić w te nowe technologie, nie?
+ Albo żeby zastępować, może nie zastępować, ale żeby uzupełniać braki, które mają.
+ Przykładowo masz wystawić coś, masz postawić klaster Kubernetesowy.
+ Jesteś backendowcem, prawdopodobnie w życiu nie widziałeś na oczy jak wygląda Kubernetes.
+ Nazwę to kojarzy, że to jest to coś trudnego, czym zajmują się devopsi, nie?
+ No i nagle mówią ci, no to musisz wejść tam, postawić, bla, bla, bla i mówisz, o kurde, niewykonalne, nie?
+ Chyba, że.
+ Chyba, że wejdziesz sobie w copilot chat i zaczniesz z nim pisać.
+ Hej, jak postawić klaster?
+ Podaj mi tutaj, jak przykład, jak można zacząć, nie? A potem jak dodać to, jak dodać to?
+ Sprawdź, czy to jest okej.
+ Okazuje się, że pomimo te rzeczy mogą być błędne, bo halucynacje to jest fakt, nie?
+ To mimo wszystko, jeżeli są walidowane potem przez doświadczone osoby,
+ lub po prostu jesteś w stanie metodą prób i błędów tak naprawdę zobaczyć, że to działa, to to przyspiesza.
+ Tak, dokładnie, ale to jest wiesz, nawet to już też o tym rozmawialiśmy kiedyś.
+ Nawet przesyłanie tych błędów z powrotem do tego copilot chata,
+ że hej, słuchaj, dostałem taki błąd, o, dostałeś taki błąd, no to zmień to i to.
+ A teraz dostałem taki błąd, a taki, no to teraz jeszcze zmień to i to.
+ Ok, teraz już wszystko na zielono, no to sprawa załatwiona, nie?
+ Więc wiesz, to nie jest też tak, że dostajesz jakieś tam rozwiązanie i ono będzie działać od razu.
+ Trochę wiedzy, trochę gdzieś tam przeczytać i wesprzeć się tym czatem, jak najbardziej do ogarnięcia, nie?
+ I wiesz, i to dla mnie pokazuje, wiesz, taki ciekawy kierunek, nie? Że z pomocą właśnie tych dodatkowych narzędzi
+ obecnie ten trend shift left naprawdę nabiera mocno na sile, nie?
+ Bo po prostu mamy możliwości, mamy kompletnie nowe narzędzia, których dawniej nie mieliśmy.
+ Wiesz, ja przez długi czas byłem totalnym, pomimo że robiłem frontend, to byłem totalnym hejterem,
+ że za każdym razem, jak musiałem teraz wrócić i tam, nie wiem, porobić jakieś rzeczy na frontie, wystawić sobie jakiś komponent,
+ to po prostu mnie to tak wkurzało, nie? Ale znalazłem sobie rozwiązanie.
+ Piszę z czatem, żeby on to za mnie robił.
+ Musiałem, że zatrudnileś Hindusa.
+ Nie, nie, nie, nie, nie, rozwiązanie.
+ On mógł chcieć więcej niż 20 dolarów miesięcznie.
+ Dokładnie, 20 dolarów miesięcznie, tyle potrzebuję.
+ W sumie to ten, w sumie to Copilot jest tańszy.
+ Chyba nawet 15 teraz.
+ Piątka dostaje na każdy.
+ A wiesz, że i tak z tyłu w końcu siedzi Hindus, nie?
+ Nie ma znaczenia dla mnie, ostatecznie widzę, że to działa.
+ Ostatecznie widzę, że dostaję tutaj po prostu konkretne komponenty, konkretne informacje, konkretne dane.
+ Czy są perfect pewnie, nie?
+ Pewnie nie, ale masz efekt, masz efekt. Masz zrobiony, wartość dostarczona, jest, jest.
+ Dokładnie, nie? I wiesz, i teraz to ten trend cały, on nie tylko wpływa na to, wiesz, jak będą budowane zespoły.
+ Na początku powiedzieliśmy takie piękne słowo, mikroserwisy.
+ Pamiętam po prostu czasy, kiedy przychodzili do nas klienci, jeszcze w sumie nic nie mieli postawione, nie wiedzieli co zrobić i już zaczynali stwierdzenie, no my chcemy to na mikroserwisach, nie?
+ Najlepiej z blockchainem.
+ Tak, najlepiej z blockchainem i jeszcze żeby tam obowiązkowo na 100% potrzebujemy off-service, bo najczęściej to ludzie się tam uwierzytelniają, więc potrzebujemy...
+ To musi być.
+ To musi być osobno, nie ma opcji, nie? No i jeszcze własne te SSO, nie? Bo najważniejsze, nie? SSO, takie słowo klucz, nie?
+ Jak mówisz, że masz w systemie SSO, to...
+ O, już jesteś gość.
+ To wszyscy mówią, a, bezpieczne, bezpieczne, nie? No i co ciekawe, teraz nagle wszyscy są zakochani,
+ wszyscy są zakochani w monolitach.
+ O, popatrz.
+ Ja nie wiem, co się wydarzyło, wiesz, że monolity takie złe dawniej, a teraz nagle, o, zacznijmy monolitem.
+ No...
+ Co się stało? To jest wiesz, jakbym przespał z zeszły rok, to nagle bym się obudził tutaj, wiesz, tak wchodzę, budzę się i...
+ Gdzie ja jestem?
+ No.
+ Dziesięć lat temu? Co jest?
+ No właśnie to jest to tytuł naszego odcinka, "Ten powrót do przeszłości".
+ Pokazuje, że jednak te stare rozwiązania nie były takie złe. W sensie, może nie całkowicie rozwiązania.
+ Podejście do tego programowania, ale ja i tak uważam, że głównym czynnikiem jest to, że musimy to optymalizować.
+ I tutaj, mając narzucone te właśnie łańcuchy, granice, cokolwiek, zmusza nas to do wymyślania rozwiązań,
+ które będą jak najbardziej optymalne i kosztowo, i optymalne do doboru zespołu i zarządzaniem tą całą aplikacją.
+ I myślę, że to jest wiesz, taka kwintesencja tego dobór rozwiązań, nie?
+ Bo jeszcze parę lat temu praktycznie wszystko było robione custom, nie?
+ Za każdym razem, jak ktoś do nas przyszedł, to no, że to musi być custom, bo my jesteśmy wyjątkowi, nie?
+ Tak. To nie możemy mieć jak jak inni.
+ Nie może być coś, co tam ktoś używa, musi być custom, albo nie będziemy wiesz, płacić miesięcznie za coś, nie?
+ Okazuje się, że obecnie idziemy coraz mocniej właśnie w może, tak żeby to dobrze wytłumaczyć.
+ To nie są takie typowe monolity, że wszystko tam upchamy.
+ To są monolity, które są dobre, zbudowane, wiesz, takie modularne monolity, wszystko przygotowane na to,
+ że moment, kiedy pojawi się ta konieczność większej skali... To możemy to wydzielić.
+ To wydzielamy, nie? To jest wszystko brane pod uwagę, nie?
+ Ale następnie jest kolejny punkt, gdzie wchodzimy w jakiś tam, nie wiem, mamy...
+ Jest takie w ogóle ciekawe stwierdzenie, że dobre startupy są w stanie wejść na produkcję z MVP w 100 dni.
+ I wiesz, w 100 dni, żeby coś dowieźć, jak sobie tak realnie na to spojrzyć...
+ Stary, jak będziesz z Kubernetesem, mikroserwisami, mikrofrątami, to za 100 dni możesz być w architekturę postawioną.
+ Dobre. Ale tym jest dużo prawdy. Jeżeli masz coś postawić w 100 dni, albo z niskim budżetem,
+ to musisz używać rzeczy, które już istnieją na rynku, są sprawdzone, nie?
+ I wiesz, zamiast budować custom rekomendera, użyj rekombi, nie?
+ Zamiast budować CMS-a, używasz jakiegoś storyblocka, contentfula, cokolwiek, nie?
+ Składasz po prostu rzeczy z klocków, budujesz coś, znając po prostu różne rozwiązania.
+ Zamiast budować kolejnego alpha, użyj AlphaZero, FusionAlpha, KeyClocka, cokolwiek.
+ W zależności od wymagań, które masz, czy to, wiesz, ma być self-hosted, czy to może być w cloudzie, może być subskrypcyjne,
+ czy ma być open-source'owe, czy nie ma być open-source'owe.
+ I daję sobie, nie wiem, paznokcia obciąć, że koszty zakupu tych wszystkich usług będą dużo, dużo tańsze,
+ niż opłacenie zespołu, który ci to napisze przez najbliższe, wiesz, te subskrypcje przez najbliższe 2 lata,
+ spokojnie masz opłacone kosztem tego zespołu.
+ Prawdopodobnie tak, do momentu, do którego nie znajdziesz jakiegoś feature'a, który jest ci niezbędny tylko tobie.
+ Tak, tylko wiesz, jesteśmy na początku projektu. Wystartujmy, zacznijmy zarabiać pieniądze. Mamy kasę, OK, przepisujemy to, przepisujemy to, przepisujemy tamto.
+ Dokładnie. I to jest, wiesz, to jest znowu coś, co można nazwać, wiesz, takim modernization roadmap, wiesz, wizja.
+ Jesteśmy tu, na początku robimy tak, po takim okresie będziemy robić tak i tak.
+ Nie budujmy od razu, nie wiem, skomplikowanych mikroserowisów, tylko zaplanujmy, że pierw zrobimy wersję taką, będzie obsługiwać taką ilość użytkowników.
+ To nie jest tak, że monolithu się nie da skalować, jasne, że się da, nie? Tylko masz pewien koszt, że jak skalujesz monolith, to skalujesz całą aplikację, a nie tylko tam wybrane punkty, nie?
+ To jest ta największa różnica, nie? No ale jakim cudem na starcie będziesz wiedział, które punkty naprawdę są najczęściej oblegane, pomijając off-service?
+ No, ale właśnie to jest to, to też widać po tym, jak klienci do nas przychodzą. Tacy klienci, którzy już mają swoją aplikację przez 5-7 lat i przychodzą, i mieliśmy już takie przypadki,
+ nie pokażemy wam nawet tego kodu, żebyście się czasami czymś nie zainspirowali, macie nam to napisać od zera, nie? Pokażemy wam, jak ta aplikacja działa i tak dalej, sobie robimy warsztaty,
+ wszystko pięknie, ładnie, planujemy całą tą aplikację od nowa, ale oni mówią "nie, nie, nie, to jest tak napisane, to jest tak rozległe, tu mamy 4 bazy danych, 50 mikroserwisów,
+ my nie potrafimy tym zarządzać". Przez ostatnie lata ta aplikacja się tak rozrosła, że klient nam, nie wiem, potrzebował chyba 40-60 osób, żeby w ogóle zarządzać tą aplikacją i dodawać tam jakieś featureli.
+ To jest masakra. I oni przychodzą teraz "okej, zarobiliśmy na tym kupę kasy". I to jest moment, gdzie chcemy to napisać od nowa, żebyśmy mogli zmniejszyć koszty utrzymania tej aplikacji.
+ I to, wiecie, to jest właśnie moim zdaniem dość istotny punkt, nie, że klienci naprawdę przychodzą po to, nie po to, żeby dodać kolejne moduły do tego, do tej ogromnej kobyły,
+ po to, żeby rozszerzyć zespół, tylko właśnie głównym celem, to może jest smutne, ale jest "my chcemy ten zespół zmniejszyć".
+ Tak, my chcemy zarobiać kasę i wiemy, już się tyle nauczyliśmy, że wiemy, że da się to zrobić prościej, nie? Nie potrzebujemy 40 osób, 15 nam wystarczy, nie?
+ Powiedzcie nam, jak dobrać te 15 osób, jakie mają mieć kompetencje, jakie technologie mamy używać, co powinniśmy przepisać, co powinniśmy w ogóle kupić,
+ co powinno być, nie wiem, hostowane on-premise, co powinno być SAS-em. Dajcie nam, wiesz, pełny wgląd na taki experience, jak to zrobić, jednocześnie zachowując wszystkie feature.
+ No dokładnie.
+ I na tej podstawie po prostu pokażcie nam krok po kroku, jak do tego dojdziecie, nie? To jest to, co obecnie ma miejsce, nie?
+ Tak, i to się dzieje non stop, non stop. Jest bardzo mało klientów, którzy przychodzą "hej, dostałem mega finansowanie, robimy startup, róbcie, co chcecie".
+ Są inni klienci, którzy przychodzą do nas, pomóżcie mi zdobyć to finansowanie.
+ Tak, i ja muszę zrobić to na tyle optymalnie, żeby oni chcieli mi dać na to pieniądze.
+ Tak, i jednocześnie, wiesz, mamy pokazać coś działającego, jakiś POC, MVP, zwał, jak zwał, ale niskim kosztem po to, żeby dostać...
+ To jest te twoje 100 dni.
+ To jest te moje 100 dni, nie? Że po to, żeby dostać hajs i potem dopiero myśleć o czymś innym, nie?
+ Najczęściej to nie będzie inne, najczęściej to będzie po prostu rozwój tego istniejącego według konkretnej roadmapy, gdzie dochodzimy do jakiegoś konkretnego punktu.
+ Po drodze pewnie jest trzy razy zawracamy, bo okazuje się, że coś nie do końca jest tym, co chcemy.
+ Obecnie ten ekosystem, ten świat gotowych rozwiązań jest tak rozbudowany, że jak rzucimy dowolną frazę tłumaczenia, to znajdę bardzo szybko 50 różnych rozwiązań, które będą się różnić minimalnie.
+ Ale to oznacza, że prawdopodobnie znajdę rozwiązanie, które rozwiązuje mój problem tam, nie wiem, w 90%. To samo rekomendacje, to samo jakieś systemy wyszukiwania.
+ Multum naprawdę możliwości w zależności od use case'a, którego potrzebujemy, czy ma być hostowane u klienta, czy ma być tylko online, czy musi się znajdować w Europie, w Stanach, w dowolnym miejscu na świecie.
+ Wszystko po prostu da się załatwić, da się znaleźć takie rozwiązanie, które nie będzie wymagało, żeby klepać cały ten system od zera, w pełni custom.
+ Tak, bo to jest niepotrzebne, to jest naprawdę niepotrzebne.
+ Musimy sobie powiedzieć wprost, nie? Od zawsze architektura miała rozwiązać problemy biznesowe i miała być tak naprawdę wartością dla biznesu. To znaczy, że miała być elastyczna, żeby się dało łatwo dodawać feature'y, miała być skalowalna,
+ żebyśmy nagle w którymś momencie, jak nie wiem, opublikujemy najnowszy film na naszym portalu streamingowym, to nam po prostu nie padnie cała app'ka, bo ludzie chcą oglądać, a nie mogą, nie?
+ I miała być tak naprawdę optymalna kosztowo, żebyśmy nagle nie zbudowali po prostu potworoka, który pochłania nam 80% marży tylko dlatego, że mamy po prostu takie, a nie inne rozwiązania.
+ Słowo kluczowe - lean, nie? Że ma być chude, ma być wydajne, ma być nie przekombinowane, nie? Po to, żeby ta architektura tak naprawdę dała bardzo konkretną wartość, nie?
+ To znaczy, że wiesz, nie jest przekombinowana, nie? Jest stworzona po to, żeby była elastyczna, nie? Żebyśmy łatwo mogli dodawać szybko nowe feature'y. Jest optymalna kosztowo, nie? Żeby nagle nie wydawać połowy marży tylko na tą jedną głupią rzecz, nie?
+ Tutaj wiesz, dodajmy jedną rzecz, że to też nie chodzi o to, bo to też można zrobić źle, właśnie skorzystanie z wielu serwisów zewnętrznych w jakiś nieodpowiedni sposób, źle to pointegrować itd.
+ Będziemy uwięzieni do tych serwisów i nagle nam rachunki będą wiesz, rosły do kilku, kilkunastu tysięcy dolarów miesięcznie, bo to też zawsze trzeba zrobić z głową, żebyśmy zawsze mieli tą furtkę wyjścia z tego serwisu, nie wiem, zmienienia go na inny albo napisania właśnie czegoś customowego, nie?
+ Więc to też nie jest tak, że wstawiamy tę aplikację i o mamy 50 zewnętrznych SAS'owych usług i wszystko nam tu działa. No nie, nie, ta architektura właśnie to co powiedziałaś, ona musi przewidywać te wszystkie rzeczy, które się będą działy w przyszłości z tą aplikacją, nie?
+ Czyli musimy mieć opcję wyjścia z tych serwisów dodatkowych, nie?
+ Generalnie widać, że idziemy trochę w takim kierunku wiesz, one man army, nie? Żeby ludzie, żeby były osoby, które są w stanie tak naprawdę, jak dostaną zadanie, to je dowiozą.
+ Tak i zrobimy od A do Z. Od wytworzenia kodu poprzez przetestowanie do deploymentu mamy całą wartość.
+ I teraz wiesz, to jest ten ważny punkt, nie? Bo co znaczy testowanie, nie? To nie chodzi o to, żeby, nie wiem, napisać testy, unity, nie? To chodzi o to, żeby się upewnić, że to działa, nie?
+ Że naprawdę wiesz, bierzesz, odpalasz tą mapkę, klikasz i patrzysz, działa, nie? Jeden use case, drugi use case, trzeci use case, nie? OK, wszystko fajnie, nie? Śmiga potwierdzone, daje pieczątkę verified by me.
+ Tak i wiesz, mamy potwierdzone to w paru projektach, że narzucenie tego obowiązku na developerów na początku może nie byli szczęśliwi, ale później, gdy oni mają w głowie, że nie mogą zrzucić tej odpowiedzialności na osobę trzecią tak naprawdę,
+ która to sprawdzi za nich, będą zwrotki, wydłuża się czas produkcji tego feature'a, to jest po prostu masakra. A jak oni wiedzą, że oni są za to odpowiedzialni, to jednak tych zwrotek jest dużo mniej. Biorą sobie to do serca, że to OK, to…
+ No jest tak, wiesz, generalnie jest takie poczucie, że jeżeli wiesz, że nie będzie nikogo innego, kto może się tym zająć, zamiast ciebie i to ty musisz to zrobić, to weźmiesz tą odpowiedzialność, nie? Generalnie wiesz, to jest to samo, dlaczego, to jest ten sam problem generalnie z wieloma rolami w jednym zespole.
+ Są sytuacje, kiedy to ma sens, kiedy masz coś bardzo wyspecjalizowanego, nie wiem, jakiś element związany z przetwarzaniem obrazów computer vision, nie? Wątpię, żeby wiesz, nagle każdy w zespole był w stanie tutaj coś zmienić, coś zmodyfikować, nie?
+ Natomiast, no, mamy bardzo dużo takich sytuacji, kiedy przez to, że mamy taki, a nie inny podział, to tak naprawdę wchodzimy w taki tryb, ja zrobiłem swoje… Teraz to jest odpowiedzialne.
+ Dokładnie, ale wiesz, tutaj podaliśmy przykład tego QA, nie? Ale to jest właśnie to samo, co mówiliśmy wcześniej, że te back-endowe rzeczy robi front-end, front-endowe robi back-end, a wszyscy robią jeszcze to quality, nie?
+ Tak, tak. Jesteśmy za to odpowiedzialni, musimy to zrobić. Ja nie mówię, że my mamy wyrzucać QA'ów z projektu. Oni powinni mieć zupełnie inną rolę, nie? Oni powinni być odpowiedzialni za całościową jakość danej aplikacji, nie?
+ Wiesz, ja się totalnie zgadzam, bo bardzo często doszedliśmy do takiej sytuacji, gdzie tak naprawdę Dev to mógłby w ogóle nie testować.
+ Tak, dokładnie. Bo ostatecznie to i tak to QA będzie testować. Przecież jak ja słyszę, że na przykład ktoś nawet nie odpalił swojego feature'a, który zrobił, bo mu się wydaje, że jest ok, no to jest, wiesz, to jest masakra, nie?
+ Nie odpalić feature'a, opie. Ja na jednej konferencji słyszałem, jak, wiesz, back-endowcy to tylko w sumie API mieli postawione, bo po co potem? Po co front-end? Po co to klikać tam, patrzeć, czy to działa? Nie ma sensu.
+ To front-endowiec mi powie, że nie działa. Miałem kiedyś taki przypadek, jak poprosiłem właśnie back-endowcy, żebym coś sprawdził po iluś tam długiej czasie projektu, on mówi, a jak ja ci mam to sprawdzić? Nie wiem, no, odpal tą apkę, zaloguj się.
+ Ale jak to zrobić? Ale stary, to nie mam frontu postawionego, jak ja ci mam to zrobić? Man! Wiesz, na tej samej zasadzie też kojarzę opowieści, jak, wiesz, jak od strony frontu cała apka była testowana na jakiejś mock-serwerze, nie?
+ No tak, dokładnie. Ale to, wiesz, tych rzeczy można mnożyć, ale to się właśnie bierze z tego, że nie mamy tej odpowiedzialności wtedy za projekt, bo możemy zrzucić na back-enda, możemy zrzucić na QA, możemy zrzucić na kogokolwiek innego i właśnie to jest problematyczne.
+ Tego już nie ma tak, nie? Powiedzmy sobie szczerze, że to było kiedyś faktycznie, takie rzeczy się działy. Teraz jest bardzo mocno ten trend brania tej odpowiedzialności. My też dużo czasu, moim zdaniem, poświęciliśmy w firmie, żeby ludzi do tego przyzwyczaić, że ta odpowiedzialność jest turboważna, nie?
+ Klienci patrzą zawsze na ręce ludziom, nie? I mówię - Elda, rado się skończyło - te czasy naprawdę już minęły, że zasypujemy te projekty nieskończoną ilością deweloperów i każdy sobie robi co chce. Nie, to tak już nie wygląda, nie?
+ Tu też widać takie, wiesz, oczekiwanie klientów. Ja wspomniałem o tym przypadku, że all-in TypeScript, nie? To jest naprawdę prawdziwy przypadek. Podlinkujemy tą preskę, o której tutaj tak naprawdę mocno mówimy.
+ Tam ten case jest bardzo dobrze opisany. Jak gościu po prostu wprost mówi, że najlepszą decyzją w ich firmie to było jeden język, jedna technologia, robimy wszystko. On do tego momentu się nie przejmuje kto co zrobi, nie?
+ W ogóle wydaje mi się, że nawet zamiast używać jakiegoś Terraforma, to używają tam Pulumi, który jest w TypeScriptie.
+ - Da się. - Da się. Wszystko się da, nie? Tak jak wiesz, pełny cykl, tak naprawdę jeszcze testy oczywiście, wiesz, jakiś Playwright czy coś, TypeScript, nie? Wszystko się zgadza, jedna technologia, jedna rzecz.
+ Tylko to potem idzie troszkę dalej nawet, nie? To idzie w ogóle w kierunku, gdzie używamy rzeczy, które jednym kliknięciem pozwalają nam zdeployować coś na wiele różnych platform, nie chociażby te aplikacje mobilne, nie?
+ Trend, czy to React Native, czy .NET MAUI bardzo mocno wpływa na to, że przestajemy myśleć, że na 100% potrzebujemy mieć osobną apkę mobilną na iOS, a osobną apkę na Android, nie?
+ Ten taki one-person framework, nie? Wiesz, wchodzi jedna osoba, pyk, pyk, pyk, na obu platformach w tym samym momencie, nie?
+ Tak, to jest mega, mega ważne, popularne. Rozumiem, że są aplikacje, które wymagają naprawdę tych natywnych rozwiązań, to jest oczywiste, nie? Ale jak tylko coś się da zrobić raz, a nie trzeba robić tego dwa razy, no to...
+ Wiesz, nawet z punktu widzenia takiego ludzkiego, nie? Zamiast osobno mieć ludzi znających Swifta i osoby znające Kotlina, bo wydaje mi się, że teraz w Kotlina się chodzi, tam w Androidzie, to bierzesz po prostu jednego React Native'owca albo po prostu osobę znającą najlepiej Reacta i React Native'a, to wtedy masz w sumie software inżyniera, jednego dewa, mówisz...
+ A jeszcze, jak ten React Native ma background z mobilek, to star, jesteś ustawiony, wszystko ogarnięte.
+ Masz wszystko, dosłownie wiesz, nie? Jak to zrobić. A jeszcze, jeszcze, jeżeli przed tym czasem robił backhendy, to jezu, właśnie to jest, to jest ten gość.
+ Tak, to tego potrzebujemy, dokładnie, dokładnie.
+ To jest ten gość, zrobi ci po prostu wszystko, tutaj mu mówisz, musisz sobie wystawić endpointy, tu musisz zrobić to, tu musisz zrobić to, nie? Jeżeli trzeba wystawić jakąś inferę, to to zrobi i na końcu jeszcze przeklika tą mapę, nie?
+ Nie na jakimś emulatorku, tylko dosłownie podepniesz telefon, wrzuci i ty, pyk, pyk, pyk, działa, nie?
+ Mmm, się rozmażyłem teraz.
+ Tak, a Andrzej teraz tak myśli, nie? Mmm, takich, takich ludzi, to ja bym chciał mieć więcej.
+ No, ale tak, no wszystko się do tego sprowadza, tak naprawdę, do tego one man army, to jest bardzo dobre określenie.
+ No, wiecie, to nie jest tak, że teraz każdy...
+ Do webmasterów.
+ Do webmasterów.
+ Tak był kiedyś i tak będzie znowu.
+ Dokładnie to jest, to jest moja myśl przewodnia, nie?
+ Że wracamy tak naprawdę do czasów, kiedy wszyscy nazywaliśmy się po prostu webmasterami, jak trzeba było zrobić stronkę, to nieważne, co tam trzeba było zrobić, to się robiło tą stronkę, nie?
+ No, dokładnie.
+ Wracamy do czasów, kiedy monolity to nie będzie największe zło, tylko sensowne monolity zaczną się pojawiać, tak żeby to po prostu było efektywne.
+ Wracamy do czasów, gdzie to całe przekombinowanie wcale nie będzie już aż tak istotne i moim zdaniem wracamy do czasów, gdzie przez to, że budżety będą mniejsze, to rzeczy, które będziemy musieli wykonać będą o wiele bardziej zafiksowane, nie?
+ Tak, to już teraz widać, to już Adam, to jest po prostu ilość fixed price'ów, które przychodzi z rynku, to się robi standard powoli.
+ To się może wydawać śmieszne, ale to wpływa w pewnym stopniu na nasze podejście do estymowania, bo teraz tak sobie mówimy, że to będzie tyle do tylu dni i tak dalej.
+ Idziemy w kierunku, gdzie jeżeli powiemy, że coś zajmie tyle i tyle dni, to…
+ Za tyle i tyle dni będziemy mieli zapłacone.
+ Jasne, możemy się pomylić, to nie jest tak, że to nie chodzi o to, że nie wiem, że jak się pomylimy, że ma być na dzisiaj, a będzie na jutro, to jest koniec świata.
+ Natomiast odchodzimy od tego, gdzie nie miało być na dzisiaj, ale wyszło, że będzie za tydzień, bo wyszły nam jakieś magiczne problemy.
+ Właśnie po to idziemy w kierunku, trochę bym powiedział, nudnych technologii, nudnych rozwiązań, czyli tak naprawdę sprawdzonych rozwiązań, które znamy, które wiemy, że mogą nam ten czas developmentu znacząco ukrócić, żeby ta pewność, że to będzie jutro, była o wiele większa.
+ Już tyle tych aplikacji napisali ludzie, że ta wiedza, świadomość, ile czasu coś zajmie, powinna być po prostu bardzo duża.
+ Tak, i teraz wiesz, jak przechodzą nowe projekty, nowi klienci, to nie jest tak, powiedzcie mi w jakimś tam zakresie, że to może zająć, bo w takim zakresie, to ja wiesz, jestem w stanie powiedzieć od ręki X do 2X.
+ Tak, no dokładnie. Jeżeli to, to tamto, a jeżeli tamto, to to.
+ No, tu chodzi o to, żeby być naprawdę teraz bardzo precyzyjnym, z konkretnymi przykładami, jak coś wykonamy, my z konkretnymi wiesz, takimi odnośnikami, że to możemy, jeżeli to wykonamy w taki sposób, to zajmie tyle dni, jeżeli w taki sposób, to może zająć tyle.
+ I na tej podstawie tak naprawdę operowanie i na tej podstawie też proponowanie rozwiązań. I teraz przenosząc to z takiej rozmowy wiesz, naszej z klientem na typowy zespół produktowy, który dalej pracuje w scramie, dalej jest agile, nie?
+ Tak, to wiesz, to fix nie wywala ci w ogóle tej metodologii, nie?
+ To estymuje, nie? Dalej martem pełny wgląd. Różnica jest taka, że teraz tak naprawdę trzeba brać pod uwagę też trochę inne możliwości, że to nie musi być zakodzone od zera.
+ Jeżeli znamy jakieś rozwiązanie, które może to rozwiązać, mówmy o tym i zamiast estymować coś na trzynaście story pointów, to mówimy jeden.
+ Tak, bo użyjemy Auth0.
+ No, dokładnie, nie? Bo od razu to zadziała, nie? Wbudowane wszystkie te feature, które chcecie, nie?
+ To też jest ważne, żeby klient o tym wiedział, że będziemy korzystać z zewnętrznych serwisów i też żebyśmy mieli na to jakiś budżet, nie? Bo to też zawsze się do tego potem sprowadza.
+ To trzeba dobrze zakomunikować, nie? Bo to jest właśnie ten rachunek zysków i strat, nie?
+ Że powiedzieć, że hej, to będzie kosztować od teraz co miesiąc, nie wiem, 90 dolców, ale jednocześnie będzie kosztować czterech tygodni pracy dwóch developerów.
+ No i to już właśnie powinno być przedstawione na tych estymacjach, nie? Jeżeli robimy custom, to x dolarów, jeżeli używamy Auth0, to 90 dolarów miesięcznie.
+ Tak, i potem pokazujecie to, że ile to jest tak naprawdę rocznie i wychodzi wam, że za development tego feature'a to tak na 5 lat to mamy, nie?
+ Tak, tak. A okej, weźcie to Auth0, jak to będzie stać, to napiszemy to po swojemu.
+ Dokładnie. Więc powiem ci, ja jestem bardzo podekscytowany tą zmianą, która w sumie wchodzi, która już jest.
+ Tak, to już się dzieje. To nie można powiedzieć, że to się będzie działo. To się dzieje już i to widać po prostu na każdym kroku.
+ Wiesz, dla nas to jest powrót do przeszłości, dla wielu to jest tak naprawdę nowa rzeczywistość, nie ma co ukrywać, nie? To jest taki ciekawy sinusoidalnie, jak to wygląda.
+ Jeszcze musimy zarobki obniżyć, żeby były takie jak kiedyś i…
+ No myślę, że tego by ludzie nie chcieli, więc do tego nie namawiajmy, ale fakt, że tak naprawdę wrócimy troszkę wcześniej po to, żeby właśnie dostarczać wydajniej, szybciej i bardziej odpowiedzialnie,
+ dla mnie to jest naprawdę ciekawa rzeczywistość, nie? Kompletnie zmieniająca podejście i jednocześnie dająca naprawdę, jeżeli komuś zależy na rozwoju, to to jest właśnie ten super moment,
+ bo to jest moment, kiedy naprawdę musisz wchodzić o wiele inne tematy niż do tej pory. Na pewno taka bardzo wąska specjalizacja w tym momencie to nie jest najlepsza droga.
+ Nie, nie. Musisz mieć otwarty umysł na wszystko, co się dzieje dookoła w tym całym świecie webowym tak naprawdę, nie?
+ Dokładnie.
+ Bo wytwarzą nam się teraz takie dwa światy. Albo będziesz robił AI, albo będziesz robił weba, nie? A w webie nie możesz być już teraz tylko front-assiem, back-endem czy…
+ Bakusiem.
+ Bakusiem, o właśnie, do tego słowa. A testuj też, jest taki ten?
+ Nie wiem, ale możemy wprowadzić.
+ Czy testuj się. Nie, musisz być naprawdę tym one and army i ogarniać to wszystko bardzo ładnie. Ok, wyspecjalizuj się w jednej rzeczy, ale naucz się tych dodatkowych, nie?
+ Dokładnie, nie? Że zacznij od czegoś jednego, specjalizacja, potem lecimy do wszystko obok. Nie bój się tego, że nie wiem, nie będziesz perfekcyjny.
+ Fakt, że będziesz w stanie wziąć po prostu cały feature na siebie, dowieść go wysokiej jakości tak, żeby po prostu działał, przynosił wartość, będzie o wiele bardziej wartościowe niż to, czy znasz wszystkie możliwe key wordy w reakcie, jakie istnieją.
+ No, dokładnie.
+ Nie musisz być mistrzem, wystarczy, że jest jedna rzecz, w której naprawdę wymasterowałeś.
+ Pamiętaj, biznes kodu nie ogląda.
+ To jest najlepsze podsumowanie dzisiejszego odcinka. Biznes ani nie ogląda kodu, ani nie ogląda architektury. Biznes patrzy na to, czy słupki się zgadzają i czy aplikacja jest wydajna i czy feature są dostarczane odpowiednio szybko.
+ A o tym też musimy kiedyś nagrać odcinek, na co tak naprawdę patrzy biznes przy już działających aplikacjach.
+ Myślę, że to już jest pomysł na kolejny odcinek, a tym gest, tym miłym akcentem myślę, że możemy zakończyć dzisiejszy. Tutaj wszystkich zachęcam standardowo do lajkowania, komentowania.
+ Jeżeli są w ogóle jakieś tematy, jakieś newsy, które chcielibyście, żebyśmy skomentowali, śmiało wysyłać maila na podcast@tsh.io.
+ Można też rzucać w komentarzach, tam nasi ludzie śledzą, więc jak najbardziej to wszystko do nas dochodzi i jesteśmy w stanie nawet odpowiadać.
+ Wow! I to beze jaja.
+ Chociaż tego mogłeś nie mówić.
+ W takim razie, myślę, że tym akcentem możemy kończyć. Dzięki wielkie i do usłyszenia.

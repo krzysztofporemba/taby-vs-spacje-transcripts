@@ -1,0 +1,950 @@
+ W sumie dwie kostki musisz wziąć. Musisz mieć ośmiu i dwunastościenną.
+ Rzucasz jedną to będzie wysokość podwyżki i czy w ogóle będzie, a druga to od którego miesiąca.
+ Rozwiązałem problem, możemy się rozejść.
+ To co my powtarzamy za każdym razem,
+ że dla tego projektu klientem jest TSH i że to nie jest tak, że to jest tam jakiś tam
+ projekt wewnętrzny, nie, nie, nie. My jesteśmy klientem.
+ Mój klient jest bardzo wymagający. Chciałem zauważyć.
+ Nawet podobnie ten klient jest najgorszym klientem.
+ To jest bardzo dobre pytanie.
+ Powiedziałbym, że to zależy.
+ Witam wszystkich w kolejnym odcinku Taby vs Spacie.
+ Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy budować fajne appki,
+ a po godzinach dzielimy się wiedzą, którą zdobywamy w projektach, właśnie w tym podcastie.
+ Andrzej, dzisiaj poruszymy temat, który będzie prawdziwą bombą.
+ Wiem, sprawdziłem, o czym będziemy rozmawiać.
+ Boję się tego, jaki będzie miało to efekt później w naszej codziennej pracy.
+ O nie, no ja uważam, że to będzie miało bardzo dobry efekt w naszej codziennej pracy.
+ Znaczy wiesz, w sumie opcje są dwie, albo nam to pomoże, albo nie.
+ No tak, no 50/50.
+ Mam nadzieję, że jednak, że jednak pomoże.
+ Tak, tak, mam nadzieję, że jednak pomoże.
+ Myślę, że to często ludzie mnie o to pytają.
+ Oj, ja znam taką jedną osobę, którą o to pytaliśmy i czekaliśmy na pewną definicję.
+ Prezentacja ciągle nie jest gotowa, więc liczę, że w końcu rozwiążemy ten problem tym podcastem.
+ Miejmy taką nadzieję.
+ No ale właśnie, o czym właściwie dzisiaj będziemy gadać, bo to, tak jak mówimy, temat jest, powiedziałbym, ponadczasowy.
+ Intrygujący na pewno po wstępie.
+ Ponadczasowy, coś, co na pewno interesuje każdego w branży w IT.
+ Bo będziemy rozmawiać o tym, kim tak naprawdę jest senior, kim jest taki prawdziwy
+ profesjonalista związany z wytwarzaniem oprogramowania.
+ I odpowiemy sobie tak naprawdę na pytanie, czy to ten senior, czy to jest ten prawdziwy
+ ninja, o którym wszyscy słyszeli prawdopodobnie.
+ A nikt nie widział.
+ Prawdziwy ninja.
+ No ale właśnie, my mamy naszą perspektywę.
+ Potrzebujemy tutaj jeszcze jednego punktu widzenia i z tego powodu zaprosiliśmy
+ człowieka, który naprawdę specjalizuje się w tym temacie.
+ Spokojnie możecie wejść na jego LinkedIn i zobaczyć po prostu mega fajne wartościowe
+ treści, właśnie powiązane z tym, o czym dzisiaj będziemy gadać.
+ Bo jest dzisiaj z nami Wojtek Zawistowski, VP of Engineering w Contract Book.
+ Witam. Cześć Wojtek.
+ Wojtek, super, że do nas tutaj dołączyłeś.
+ Śledziłem twoje treści już od jakiegoś czasu właśnie po to, żeby zobaczyć, czy ten
+ temat będzie nam pasować i mam wrażenie, że po prostu to będzie mega fajny wkład
+ dzisiaj. Odpowiednia osoba na odpowiednim miejscu.
+ Jak zawsze. Oczywiście.
+ Wiemy kogo zapraszać do jakiego tematu.
+ Dokładnie, dobry research to podstawowe.
+ No ale właśnie, wiesz, tak zanim wyjdziemy po
+ prostu w sam temat, to troszkę o tobie, troszkę o Contract Book, czym się zajmujecie,
+ co ty się zajmujesz tak naprawdę w tej firmie.
+ No ja w tej branży ogólnie, jeszcze przed
+ Contract Bookiem, już siedzę 22-23 lata, także troszkę miałem okazję spotkać
+ różnego rodzaju programistów na różnym poziomie seniority.
+ W Contract Booku pracuję jako VP of Engineering, czyli w zasadzie prowadzę cały
+ zespół programistyczny, do czego może nawiążemy też potem.
+ My nawet nie traktujemy tego Stricta jako zespół programistyczny, tylko zespół
+ produktowy, bo my jesteśmy firmą produktową.
+ Contract Book rozwija narzędzia do
+ zarządzania cyfrowymi kontraktami, do centralizacji i automatyzacji kontraktów.
+ I ponieważ jesteśmy bardzo mocno skupieni na klientach, na użytkowniku,
+ mamy bardzo cross funkcyjny zespół, więc my nawet tego nie rozróżniamy, że to
+ jest zespół engineering czy programistyczny, tylko u nas tak naprawdę zespół produktowy,
+ który ma grafików, product managerów i tak dalej.
+ I jeden wspólny cel. I jeden wspólny cel.
+ No i właśnie, wiesz, jestem pewien, że w firmie macie wielu developerów na różnym
+ poziomie i pewnie wcześniej czy później pojawia się to magiczne pytanie od każdego
+ z nich, hej, co ja muszę zrobić, żeby być tym magicznym seniorem?
+ Ja mam 10 razy więcej linii kodu dostarczać, 10 razy więcej feature'ów,
+ czy może po prostu liczymy komity?
+ Były takie techniki w przeszłości, bywały.
+ Liczenie linii kodu, nawet książki na ten temat były pisane.
+ No ale nie, nie, nie.
+ Nawiązując do tego magicznego ninja, o którym mówiłeś, właśnie
+ pokutuje takie pojęcie
+ dewelopera 10 razy, magiczny termin, którego nikt nie rozumie, bo ten termin mówi,
+ że ktoś jest 10 razy lepszy niż przeciętny deweloper, a tak naprawdę nikt nigdy nie
+ zdefiniował przeciętnego dewelopera, co to w ogóle znaczy być przeciętnym, średnim
+ deweloperem.
+ Natomiast, no nie o to chodzi.
+ My mówimy o programowaniu
+ po prostu w setupie komercyjnym, profesjonalnym.
+ I to jest bardzo ważne rozróżnienie tak naprawdę, jeżeli mówimy o seniority,
+ bo ten magiczny 10 razy ninja, rockstar, czarodziej i tak dalej,
+ jeżeli sobie pogoglujemy za tym terminem, bardzo dużo znajdziemy takich informacji,
+ że to jest ktoś, kto tworzy 10 razy więcej kodu albo szybciej koduje, albo pisze lepszy
+ kod, wszystko kręci się wokół kodu, a tak naprawdę
+ w przypadku hobbysty, okej, pisanie kodu to jest tak naprawdę większa część tego,
+ co robisz, ale w przypadku profesjonalisty, który programuje komercyjnie,
+ pisanie kodu to jest tak naprawdę bardzo mały kawałeczek tego, co programista robi
+ i tutaj jest taki, może analogię sobie zróbmy.
+ Każdy z nas na pewno ma w rodzinie kogoś, kto świetnie gotuje.
+ To ja, no i ja też w domu gotuję.
+ I tak dalej.
+ I na pewno wielu osobom w waszej rodzinie wasza kuchnia bardziej smakuje nawet niż
+ z jakiejś dobrej restauracji, bo gotujecie świetnie.
+ Ale czy taka osoba może zostać szefem w dużej restauracji?
+ Bo dochodzą umiejętności takie, jak jak przygotować efektywnie posiłek.
+ Jak rzucić garnkiem, jak okrzyczeć innego kucharza.
+ Jak organizować kuchnię, jak to zrobić na 120 osób, żeby wszystko było podane na
+ czas, jak zamówić te towary, ile ich zamówić, żeby były świeże i tak dalej i tak dalej.
+ To, że ktoś jest
+ hobbystą, świetnym kucharzem, świetnie gotuje, nie znaczy, że będzie
+ profesjonalnym szefem kuchni i tak samo ktoś, kto jest artystą, może mieć
+ samowite umiejętności, ktoś, kto jest artystą, malarzem, niekoniecznie będzie
+ dobrym projektantem np. okładek do książek, bo tam dochodzi wiedza o typografii, jak
+ rozmawiać z klientem, jak na przykład na tym obrazku zostawić miejsce na tytuł
+ autora i tak dalej i tak dalej.
+ Więc profesjonalista to jest osoba, która
+ ma zupełnie inny, szerszy zestaw umiejętności,
+ bo tak naprawdę
+ nie jedynie programuje, ale musi ogarnąć cały szeroki temat.
+ To też jest pytanie, czy musi, bo to jest kolejne ciekawe pytanie, bo można
+ powiedzieć, od czego mamy tak naprawdę leadów, product managerów i tak dalej.
+ Programista niech
+ siądzie, efektywnie koduje, a tak naprawdę co on ma kodować, co klienci chcą i tak
+ dalej, ktoś mu może powiedzieć, ale to też nie jest do końca prawda, bo
+ ja tutaj rozróżniam takie trzy powiedzmy pojęcia, jak
+ pasywny, aktywny i proaktywny mindset
+ i tu może wróćmy, bo akurat kuchnia to jest taki wdzięczny temat,
+ gdzie się dobrze daje różne przykłady.
+ Wyobraź sobie, że ktoś jest bardzo efektywnym kucharzem technicznie, potrafi tą marchewkę
+ po prostu posiekać super szybko, perfekcyjnie, równe plasterki i tak dalej,
+ ale ty mu musisz wszystko powiedzieć, teraz posiekaj marchewkę, a teraz ją włóż do
+ ganka, a teraz ja muszę pokosztować, czy on to dobrze przyprawił.
+ Taka osoba nie uznasz jej za szefa kuchni, taka
+ osoba może być co najwyżej pomocnikiem kucharza.
+ Szef kuchni to jest taka osoba, której ty powiesz, ja bym chciał takie a takie danie
+ średnio wypieczone, trochę pikantne i on ci je całe od początku do końca zrobi tak jak ty
+ chcesz i to jest zgodnie ze sztuką, zgodnie ze sztuką i to jest mindset aktywny.
+ Aktywnie po prostu rozwiążę twój problem jako klienta.
+ A ja jeszcze rozróżnię poziom wyżej, mindset proaktywny,
+ bo w przypadku tego szefa kuchni on jakby za ciebie
+ wykona cały ten proces, bardzo profesjonalnie, ale mimo wszystko ty
+ przychodzisz do restauracji, wiesz jakie danie chcesz, zamawiasz konkretne danie,
+ wiesz czy chcesz mocno wypieczone i tak dalej.
+ A wyobraź sobie taką sytuację, gdzie chcesz na przykład zaplanować wesele,
+ gdzie będziesz miał kilkanaście posiłków dla iluś tam osób albo nie wiem dla dzieci
+ w szkole catering. Przychodzisz, mówisz po prostu chciałbym taki catering dla dzieci
+ szkolnych, żeby przez miesiąc było codziennie inne danie i ta dieta była
+ zbalansowana, zdrowa i tak dalej.
+ To jest jeszcze inny poziom, nie tylko
+ profesjonalnie dobrze zrobić to jedno danie, ale tak naprawdę zaplanować wszystkie
+ dania przez cały miesiąc z regułami zdrowego żywienia i tak dalej i tak dalej.
+ I tak naprawdę mówiąc o profesjonaliście,
+ ja jako klient, a też tak naprawdę ja jako VP of Engineering,
+ ja bym chciał pracować z takimi
+ profesjonalistami, którzy operują na tym proaktywnym poziomie.
+ Tak naprawdę z mojego punktu widzenia jako VP dlaczego?
+ Ja jestem jeden i
+ programistów mamy w firmie dużo, istnieją pewne granice tego jak to się skaluje.
+ Ja nie wyobrażam sobie jakbyś teraz miał do każdego z nich podchodzić i mówić
+ teraz zrób to, teraz zrób to, teraz tamto.
+ No nie, żeby tak naprawdę wyskalować biznes, to to musi być jakiś poziom
+ proaktywności, samodzielności, takie poczucie, że mogę wnieść
+ pewną wartość do firmy, do biznesu, które tak naprawdę robimy.
+ To są takie cechy, które powiedziałbym mocno odróżniają.
+ Jeżeli to jest, ja się totalnie zgadzam z tym, co właśnie powiedziałaś wcześniej,
+ że jeżeli to jest osoba, która tak naprawdę bardziej mi asystuje niż odciąża
+ w takim rozumieniu, że zdejmuje ze mnie pełną pewien zestaw odpowiedzialności,
+ pewien jakiś taki proces, który muszę rozmyślać, na przykład zaplanowanie tego
+ całego wesela albo wręcz, że jest w stanie mi nawet doradzić,
+ że, nie wiem, w tym wypadku prawdopodobnie lepsze by było zamiast, nie wiem, DJ-a to
+ zamówienie zespołu, bo nie wiem, bo to i to i to, tego typu rzeczy.
+ Dla mnie na przykład to już jest taki aspekt, który...
+ Wiele osób może tego nie brać pod uwagę, myśląc o programowaniu, bo jednak
+ patrzymy w monitor, jesteśmy zamknięci w pokoju, w piwnicy czy gdzieś i sobie klepiemy
+ tak naprawdę kod. Takie jest wyobrażenie w większości wypadków.
+ Tak, ale właśnie przekładając jeszcze te
+ trzy rzeczy, o których mówiłeś, te pasywne, aktywne, proaktywne, nawet na te
+ nasze codzienne projekty w IT, no to też masz pasywnie, wiesz, czekasz na te zadania,
+ które się pojawią w dzirze, żeby je zrobić, drugi ten aktywny to będzie po prostu szukał
+ sobie sam tych zadań, a trzeci to będzie, wiesz, wiedział, jak te zadania wytworzyć
+ i zapobiec jakimś tam ewentualnym problemom, które mogą się pojawić, nie?
+ Albo wymyśleć jakąś strategię na działanie.
+ Tak, strategia to jest bardzo dobre słowo, bo to jest też właśnie kwestia takiego
+ bardziej strategicznego, samodzielnego myślenia, bo mówimy tak naprawdę o dwóch
+ rzeczach. Adam, to o czym ty wspomniałeś, wiedza i ekspertyza, to jest bardzo ważna rzecz.
+ Ja na przykład jako VP mam do czynienia z
+ wieloma różnymi specjalizacjami front-endowcami, back-endowcami,
+ specjalistami od DevOps, od bezpieczeństwa.
+ Ja nie mogę być ekspertem od wszystkiego
+ i jakby każdemu mówić, co on ma robić.
+ Naprawdę?
+ O nie, dobra, dobra. Jeszcze raz.
+ Nie wypada się przyznawać, no tak.
+ Ok, nie chcę.
+ Nie chcę oficjalnie być ekspertem od wszystkiego.
+ Natomiast tak jak powiedziałaś, ja bym chciał, żeby specjalista nasz od
+ bezpieczeństwa mi powiedział, co powinniśmy zrobić, żeby być bezpieczni, a nie ja jemu.
+ To jest jedna rzecz, czyli jakby wiedza.
+ A to co ty wspomniałeś,
+ też kwestia właśnie takiej autonomii.
+ Jeżeli chcę na przykład poprawić wydajność pracy naszych developerów
+ poprzez developer experience, ułatwiając im pracę, mogę komuś powiedzieć,
+ nasz CI/CD tutaj działa wolno, popraw to w tym miejscu.
+ Mogę powiedzieć ogólnie,
+ zobacz, jak działa nasz proces CI/CD, sam zidentyfikuj, co z nim zrobić,
+ a mogę komuś powiedzieć, ja bym chciał, żeby developer experience w naszej firmie
+ był dobry i to jest twoje zadanie opracować strategię do tego, jak to powinno działać.
+ I to jest też zupełnie inna jakość pracy, jeżeli ja nie muszę sterować wszystkim
+ na niskim poziomie, tylko mogę zlecić komuś cały szeroki,
+ ważny dla firmy problem i spać spokojnie, że ta osoba strategicznie ten problem
+ przeanalizuje, przemyśli i rozwiąże go w najlepszy możliwy sposób.
+ Tak i finalnie po prostu musisz na koniec tylko rzucić okiem i powiedzieć, super robota.
+ Czyli taka komunikacja trochę high level, gdzie ty tak naprawdę ostatecznie widzisz pewien
+ wpływ działania tych osób w formie lepszego developer experience,
+ jakiś metryk, które nagle się poprawiły, coś w tym stylu, a nie, że takie wprost
+ komunikowanie i że tak naprawdę cała ta strategia obowiązkowo musi być na tobie
+ całe te rozkminy, co tak naprawdę powinniśmy rozwiązać.
+ No i co by nie mówić, tutaj cały czas gadamy, że to ma ogromny wpływ na
+ skalowalność całej tak naprawdę firmy, bo jedyny sposób, żeby robić
+ albo poruszyć więcej tematów równolegle, to jest tak naprawdę być w stanie
+ przekazać te tematy nisko, poziomowo albo od pewnego poziomu tak naprawdę
+ na inne osoby. Tak jest.
+ Zwłaszcza, że obecne współczesne projekty
+ informatyczne są ogromne. Tak naprawdę jedna osoba nie ma szans
+ ogarnąć projektu, w którym pracuje kilkadziesiąt czy kilkaset osób.
+ To jest właśnie moim zdaniem ciekawy aspekt, że właśnie ja bym tak trochę na to
+ spojrzał, że taki ninja to jest fajna osoba, jeżeli to jest naprawdę projekt na jedną
+ stronę, to obywa się coś hobbystycznego, co sobie robimy.
+ Ja wtedy mogę być super mega wydajny, ale takie wytwarzanie softu
+ na wysoką skalę, takiego naprawdę już
+ profesjonalne i komercyjne wytwarzanie, to w obecnej sytuacji no to jest
+ gra zespołowa i to taka, która wymaga bardzo dużej koordynacji działań, a nie tylko
+ takiej spojrzenia indywidualnego, że ja robię tylko to, przeskakuję do
+ świetnego zadania i tak dalej i tak dalej.
+ Jest takie trochę postrzeżenie, że
+ najlepszy zespół to będą tak naprawdę same super full staki.
+ Natomiast ile takich super full staków też jest na świecie.
+ I czy oni będą chcieli robić te najprostsze zadania po pewnym czasie.
+ Ja też jestem dużym entuzjastą tego, żeby te zespoły były bardzo zrównoważone,
+ bo jednak zadania w każdym projekcie wymagają innych umiejętności albo są
+ przystosowane dla różnego poziomu osób.
+ No taki full stak, który jest już super hiper, ma już x tam lat doświadczenia
+ i jakby miał siedzieć przez trzy sprinty i zmieniać kolory na stronie, to przecież by
+ sobie strzelił w łeb.
+ Ale to akurat może być ciekawy punkt wejścia do innego tematu, bo my tu właśnie
+ są firmy, gdzie zmiana tych kolorów może się okazać najbardziej istotną
+ częścią ich biznesu.
+ Tak, może tak być.
+ I teraz
+ wydaje mi się, że jedno to zrozumieć kim jest profesjonalista, a drugie to też
+ zrozumieć czym tak naprawdę kieruje się biznes.
+ Jak my tak naprawdę działamy, co jest istotne dla firm, co jest istotne trochę z
+ punktu widzenia, powiedziałbym takiego naszego, menedżerskiego.
+ Wydaje mi się, że wiele osób może nie do końca mieć tą perspektywę, na co my tak
+ naprawdę patrzymy mówiąc, że no to jest ważne dla biznesu, to jest ważne dla nas,
+ to jest ważne dla naszej firmy.
+ Tak, to też nawiązuje do tego, o czym ty, Adam, powiedziałaś przed chwilą, bo użyłeś
+ takiego fajnego sformułowania, że tak naprawdę ważne są rezultaty tej pracy.
+ Po angielsku jest takie pojęcie outcomes, a nie output, czyli wyniki, a nie
+ ilość wykonanej pracy.
+ I tu znowu wracamy do tego, że jesteśmy w tym setupie profesjonalnym.
+ Tak naprawdę programista nie programuje po to, żeby sobie zrobić jakąś fajną
+ aplikację, która mu się będzie podobać, tylko żeby firma komercyjna tak naprawdę
+ odniosła sukces na rynku.
+ I to tak naprawdę jest cel, do którego ta firma dąży.
+ Dla tego celu ta firma zatrudnia tego
+ programistę, firma nie zatrudnia sobie programistów dla sportu, żeby po prostu
+ stworzyli jakieś fajne apki, którymi się będzie można pochwalić.
+ Firma zarabia programistów, żeby rozwijali biznes i zarabiali pieniądze.
+ Powiedzmy sobie brutalnie.
+ Wiesz, ja zawsze myślałem, że to działa troszkę inaczej, że jest taki kluster,
+ że sobie tak, słuchaj, klaser taki, że sobie
+ kluster też jest, ale że jest taki klaser i sobie zbierasz po prostu zdjęcia, że mam
+ tutaj w końcu seniora, juniora i potem jak masz już wszystkie, to dostajesz jakąś
+ tam nagrodę, tak jak dawniej się tam piłkarzy zbierało.
+ Wszystkie masz, to o to chodzi, tak?
+ Tego nie chciałem powiedzieć.
+ Właśnie niestety, niestety nagród nikt nie
+ przyznaje, nagrodę sobie trzeba samemu wypracować, nagrodę rynkową.
+ No i tu właśnie wchodzimy w ten temat, który też gdzieś tam poruszaliśmy na początku,
+ że programista tak naprawdę nie jest tylko wykonawcą, ale jest też ekspertem,
+ który tak naprawdę klientowi, który go wynajmuje.
+ Klient to jest takie pojęcie, które nam się kojarzy, tak jak, nie wiem, ja prywatnie
+ wynajmuję elektryka, żeby mi coś zrobił w domu, ale tak naprawdę olbrzymia firma,
+ która zatrudnia setki programistów w kontekście biznesowym, też tak naprawdę
+ jest ich klientem. Ona zatrudnia ekspertów,
+ profesjonalistów, żeby pomogły jej osiągnąć cel biznesowy.
+ To jest mega ciekawy punkt odniesienia, bo wiesz, często jest takie postrzeżenie,
+ my jako Software House często jesteśmy brani, że ok, nie jesteśmy firmą produktową.
+ I to we wszystkich zaskoczę, bo nawet taki Software House jak my, albo
+ powiedziałbym właśnie taki Software House jak my, ma szereg narzędzi, które zbudował
+ dla siebie wewnętrznie, które my rozwijamy jako nasze produkty wewnętrzne, które po
+ prostu musimy tak naprawdę, one muszą działać, bo one są, tak powiedziałbym,
+ wręcz fundamentem sprawnej organizacji działania całej tej firmy.
+ I to, co my powtarzamy za każdym razem, że dla tego projektu klientem jest TSH
+ i że to nie jest tak, że to jest tam jakiś tam projekt wewnętrzny.
+ Nie, nie, nie. My jesteśmy klientem.
+ Mój klient jest bardzo wymagający, chciałem
+ uważać. Prawdopodobnie ten klient jest najgorszym klientem. Prawdopodobnie tak jest.
+ No ale właśnie wiesz, to pokazuje troszkę, że nawet jak odejdziemy po prostu od tego
+ firmy produktowe, firmy, które są Software House, nie wiem, kuchnia, nie kuchnia, to
+ praktycznie wszędzie to, co teraz mówisz, ma bardzo, ma praktycznie to samo znaczenie,
+ żeby rozumieć po prostu, że to nie jest tak, że my budujemy rzeczy dla ludzi,
+ osób na zewnątrz. My tak naprawdę budujemy też cały szereg
+ narzędzi. My jesteśmy tak naprawdę tym klientem i to, jak ten programista, który
+ pracuje dla nas, jaki będzie miał wpływ na to, jaki będzie miał tak naprawdę
+ outcome ostatecznie, nie, ma ogromne znaczenie.
+ Tak, w ogóle my mówimy bardzo dużo o narzędziach i budowaniu i to jest takie
+ naturalne w kontekście programisty, ale musimy sobie uświadomić, że w kontekście
+ komercyjnym, komercyjnego sukcesu firmy, budowanie to tak naprawdę nie jest wszystko.
+ I dobrze, nawet jeżeli się jest po prostu
+ programistą, nie dyrektorem, menedżerem, CEO, zrozumieć, jak ten proces działa i on tak
+ naprawdę jest bardzo podobny we wszystkich firmach.
+ Firmy mogą mieć różne produkty, mogą być na różnym etapie rozwoju, ale można to
+ sprowadzić do takiego bardzo prostego procesu, żeby firma była,
+ odniosła sukces na rynku.
+ Po pierwsze, musi się czymś wyróżnić.
+ Musi mieć jakiś differentiator, musi odnieść czymś sukces komercyjny, czyli
+ albo musi zbudować bardzo dobry produkt, lepszy niż jakakolwiek inna firma,
+ albo musi mieć bardzo dobry proces, czyli budować podobny produkt jak inne firmy,
+ np. taniej, szybciej, efektywniej i wygrać tym.
+ Może mieć jakąś przewagę technologiczną.
+ OpenAI był bardzo dobrym przykładem, gdzie
+ produkt produktowo nie był rewelacyjny, jeżeli chodzi o interfejs.
+ W początkach tak naprawdę istnienia
+ CharGPT, interfejs był tragiczny, niewygodny itd., ale oni zrobili technologicznie coś
+ tak niesamowitego, że tak naprawdę nikt inny tego nie potrafił zrobić.
+ Plus ewentualnie przewaga operacyjna, czyli też znowu
+ produkty takie, które np. wymagają dużo obsługi, mają call center albo magazyny itd.
+ też mogą wygrać tym, że po prostu cały ten proces obsługowy jest bardziej efektywny.
+ Czyli w jakiś tam sposób firma zyskuje przewagę konkurencyjną.
+ I to się kojarzy bezpośrednio zbudowaniem i to tak właśnie
+ dla programisty wdzięcznie brzmi zbudujmy lepszy produkt niż inni albo lepszy
+ technologicznie, ale co potem? Jak firma zbuduje produkt,
+ tak naprawdę zaczyna zarabiać, zaczyna mieć klientów, dochodzi do etapu skalowalności.
+ Skalowalność nie jest tylko taka skalowalność, którą programiści lubią, żeby pisać
+ wydajniejszy kod, mikroserwisy itd., ale też skalowalność, jeżeli chodzi o zespół.
+ Dochodzi nam wtedy rekrutacja, dochodzi nam więcej zespołów, jak dochodzi więcej
+ zespołów, to wchodzą problemy z tym, jak nimi zarządzać, jak je podzielić,
+ jak ta duża ilość zespołów ma pracować nad jedną bazą kodu, tak żeby się tam nie
+ ptali itd., itd. - No i w drugą stronę też procesowość
+ całego tego produktu, bo jeżeli produkt rośnie, to rośnie liczba klientów, więc wiesz,
+ też się pojawiają problemy od drugiej strony, które trzeba zagospodarować.
+ - I to też w ogóle nawiązuje z powrotem do kodu,
+ bo inaczej się pisze kod tworząc szybko MVP jakiegoś innego produktu,
+ a inaczej się pisze kod w taki sposób, żeby był np.
+ czytelny dla 30 zespołów i umożliwiał wygodną pracę, albo jeżeli rekrutujemy,
+ bo firma zaczyna, odniosła sukces, zaczyna gwałtownie rosnąć, rekrutujemy bardzo
+ intensywnie, jak ten kod ma być napisany, żeby nowa osoba, która dopiero przyszła,
+ robi onboarding, mogła szybko wskoczyć w ten kod i go zrozumieć.
+ Także też to jest taki balans, jak pisać kod na początku szybko, żeby szybko odnieść
+ sukces konkurencyjny, ale nie napisać go tak byle jak, żeby za rok czy dwa tego
+ sukcesu nie stracić przez to, że uderzymy w ścianę i przestaniemy się rozwijać.
+ Potem dochodzą kolejne rzeczy, takie jak, jak już firma odniosła ten sukces,
+ zaczęła się skalować, właśnie to nie zablokowanie sobie rozwoju,
+ ale też adaptacja, bo firma nie buduje produktu po to, żeby go w ciągu roku sprzedać,
+ zamknąć firmę, znaczy też istnieją takie firmy, które budują mały produkt,
+ sprzedają go komuś, nie tylko ktoś inny się martwi i kasuje jakąś tam niewielką kwotę,
+ ale największe firmy, które wniosły największy sukces, takie jak Apple, Google itd.,
+ to są firmy, które jednak mają horyzont czasowy rzędu 30-50 lat, one nie chcą
+ tego Googla zamknąć, skończyć i zbudować następnego albo go sprzedać, tylko chcą
+ jednak go coraz bardziej rozbudowywać, rozwijać, więc tu znowu wchodzą problemy takie,
+ jak dogania dzielnek. Google istnieje na przykład 25 lat, w ciągu 25 lat na rynku się
+ zmieniła masa rzeczy, jeżeli chodzi o dostępne technologie, o gusta klientów,
+ o przeróżne rzeczy, więc chociażby przykład z Open AI'em i generalnie nagle pojawiły się
+ AI'a w wyszukiwarkach i nagle sytuacja, kiedy Google korzysta jeszcze
+ ze starszego typu podejścia, nagle pojawia się
+ Microsoft'owy Bing połączony z Open AI'em, może to nie był, może to dalej nie jest
+ taki ogromny sukces, ale pamiętam, jak bardzo po prostu jakiś szum się pojawił
+ przy tej okazji. Jest to zawsze jakieś ryzyko. Microsoft na przykład
+ przespał smartfony i o mało nie wyleciał z rynku, naprawdę wisiało to na włosku.
+ Teraz z kolei Microsoft jest jedną z pierwszych film, które weszło w sztuczną inteligencję.
+ Oni wiedzieli po prostu, zaoszczędzili pieniądze.
+ Niedawno tak naprawdę gdzieś tam przeskoczyli Apple'a, jeżeli chodzi o najdroższą filmę na
+ świecie, ale naprawdę byli na krawędzi
+ upadku tak naprawdę i spadku z tej czołówki film.
+ Było widać, że tak naprawdę Microsoft jest jedyną firmą, która
+ w tym wyścigu smartfonowym, w tym wyścigu takim urządzeń, to była praktycznie na dnie.
+ Ale jednak udało im się odbić. Właśnie
+ taki ciekawy przykład adaptowalności, że ok, znaleźliśmy inne miejsce.
+ Tutaj trampolina, dziękuję, jesteśmy wysoko.
+ Ta adaptowalność to fajnie powiedziałaś, bo to jest i biznesowo, ale jak już biznes
+ się musi adaptować do jakiejś nowej rzeczywistości, to tak samo musimy to
+ przenieść na naszych programistów. To nie tylko adaptowalność tak naprawdę, bo
+ powiedzieliśmy sobie o szeregu rzeczy, o skalowalności, adaptowalności,
+ o takiej odporności też na ten rozwój i na zmiany.
+ No i bardzo łatwo jest wpaść w taki tok
+ myślenia, no od adaptowalności, to mamy agile coachów, od zrozumienia nowych
+ zmieniających się potrzeb klientów, to mamy product managerów, od skalowalności to
+ są tam rekruterzy i team leadi i tak dalej i tak dalej.
+ No ale to nie jest prawda, bo
+ na przykład skalujemy się, budujemy nowe zespoły, przychodzą nowi, ludzie się
+ onboardują, no to nie jest tak, że to tylko team lead onboarduje.
+ Przychodzi człowiek do zespołu i to programiści, którzy są w tym zespole
+ taką osobę gdzieś tam wprowadzają w temat, muszą napisać kod tak, żeby był
+ zrozumiały, muszą zbudować w zespole taką atmosferę, żeby tej osobie się dobrze
+ pracowało. Jeżeli mówimy o adaptacji do nowych warunków rynkowych, to też nie jest
+ tylko tak, że to product manager rozezna powie programistom, co mają zrobić, tylko
+ oni też muszą jakoś tam śledzić te trendy, muszą śledzić trendy technologiczne, żeby
+ w ogóle umieli to zaimplementować, jeżeli technologia się zmienia.
+ Powiedzieliście o AI, nowa gałąź rozwijająca się, to nie jest tak, że jak
+ wchodzi AI i firmy się do tego adaptują, bo muszą się adaptować, bo klienci tego
+ oczekują i po prostu firma, która się nie zaadaptuje, wyleci z rynku.
+ To nie jest tak, że za każdym razem, jak ci coś takiego pojawia, to my nagle
+ zwalniamy pół zespołu i zatrudniamy teraz specjalistów od sztucznej inteligencji.
+ Takich specjalistów nawet nie ma dużo.
+ Z contract booku na przykład też wprowadzaliśmy funkcjonalność
+ związaną z importem kontraktów przy pomocy sztucznej inteligencji.
+ No i zrobił to istniejący zespół.
+ To są ludzie, którzy nie mają specjalizacji
+ w machine learning, nie są ekspertami od sztucznej inteligencji.
+ Na odpowiednio wczesnym etapie złapaliśmy, że jest taki trend, zaczęliśmy się nim
+ interesować, zrobiliśmy hackathon, zrobiliśmy
+ coś, co nazywamy AI lab, czyli taką grupę zainteresowanych ludzi, którzy się tym w
+ cyfremie na co dzień bawią i byliśmy w stanie, jako jedna z pierwszych firm w naszej
+ niszy tematycznej, wypuścić udany produkt oparty o AI.
+ Z tymi ludźmi, którzy u nas pracują
+ cały czas, nie zatrudniając jakiegoś nowego specjalizowanego zespołu od AI.
+ Bez żadnych tam prompt inżynierów, bez żadnych osób wyspecjalizowanych, nie wiem,
+ w Open AI'u czy w innych bibliotekach.
+ Po prostu myśmy się w tym wyspecjalizowali na pewnym etapie sukcesywnie.
+ Ja na przykład to rozumiem, bo tych ludzi teraz, obecnie na rynku, to
+ prawdopodobnie nawet jeszcze nie ma, to jest tak młody temat, że jednocześnie chcesz
+ wejść szybko, ale to wymaga tak naprawdę właśnie nastawienia całego zespołu,
+ nastawienia całej organizacji na to, że wchodzimy w to, to znaczy, że to będzie
+ wymagało konkretnego zaangażowania z każdej strony, nie tylko takiej
+ operacyjnej, że kupimy licencję, albo że tam będziemy opłacać fakturki,
+ to też, że wchodzimy w temat, który tak naprawdę jest nierozeznany.
+ To znaczy, że będzie trzeba prawdopodobnie kopać mocno w jakichś dokumentacjach,
+ w miejscach, gdzie tak naprawdę, które nawet są nieznane, może czytać nawet jakieś.
+ Dopiero teraz przecież niedawno w temacie czy to Open AI, czy w ogóle budowania takich
+ aplikacji wykorzystujących AI zaczęło pojawiać się bardzo dużo
+ publikacji naukowych, no ale na początku to przecież to była tak naprawdę lipka,
+ która miała tam trochę opisaną dokumentację i miała ten playground, na
+ którym możesz się pobawić i tyle, nie? I teraz zbuduj coś.
+ Tak jest, do przodu.
+ No i wtedy potrzebujesz właśnie ludzi, którzy mają do tego predyspodycję, potrafią to
+ rozkwinić, potrafią się nauczyć, potrafią się właśnie adaptować do takich nowych wyzwan.
+ Tak i bardzo ważne jest, że to są ludzie tak naprawdę na każdym poziomie.
+ Jeszcze raz to powiedzieliśmy to, ale to naprawdę chciałbym jeszcze raz podkreślić,
+ że to nie jest tak, że mamy rzeszę programistów, którzy tylko klepią kod i teraz
+ jak przechodzimy ten cały cykl od
+ skalowania, przez adaptację i tak dalej, to mamy specjalistów od skalowania,
+ specjalistów od adaptacji, specjalistów od zrozumienia nowych technologii i
+ nauczenia ludzi, tylko tak naprawdę na każdym etapie łącznie
+ w cudzysłowiu z szeregowym programistą, nie lubię pojęcia szeregowy, ale po prostu
+ z programistą, który teoretycznie ma fokus techniczny. Każdy powinien tak naprawdę
+ się dobrze poruszać w całym tym obszarze, powinien się dobrze czuć, jeżeli będą
+ pojawiać się w firmie nowe zespoły, powinien się dobrze czuć, jeżeli będą
+ w firmie się pojawiać nowe technologie i tak dalej. Znowu
+ wchodzimy w te kwestie skalowalności. Firma nie ma szans się skalować, jeżeli
+ będzie za każdym razem musiała mieć rzeszę ekspertów, którzy tych ludzi
+ będą sterować, robić micromanagement. Po prostu nie ma szans.
+ Wiesz, to jakbyśmy za każdym razem mieli robić taki trochę piwot i robić tak naprawdę
+ kompletnie wymianę, czasami nawet pokoleniową, programistów, ludzi
+ po prostu, nawet co nie programistów, ludzi pracujących w firmie, to nie ma sensu.
+ To nagle tracisz całą wiedzę organizacyjną w ciągu, nie wiem, miesiąca, dwóch, trzech.
+ Więc jednak celem tak naprawdę jest, że to ludzie, z którymi pracujemy, żeby
+ również rozumieli po prostu, co te najbardziej istotne elementy, cały ten
+ proces, jak tak naprawdę wygląda sprawienie, żeby ten biznes, który robimy był
+ przynosił wartość, żeby był dochodowy, żeby działał stabilnie, żeby tak naprawdę
+ nie powaliło go nagle jakaś tam jedna zmiana związana, nie wiem, z technologią albo
+ z czym, z jakimś procesem, nie?
+ I to jest tak naprawdę dla mnie, wiesz, takie
+ nastawienie, taki mindset, ok, bycia mocno profesjonalnym.
+ Tak, i w ogóle poruszyłeś też ciekawy temat
+ przy okazji tej wiedzy domenowej, bo znowu wiedza domenowa kojarzy się tak
+ naprawdę ze znajomością kodu, jak jest kod architektura zbudowana.
+ Ale jeżeli mówimy o tym, że profesjonalista to jest osoba, która też rozumie nie tylko
+ kod, ale stronę biznesową, bo rozumie produkt, rozumie potrzeby użytkowników,
+ rozumie procesy w firmie, tą część skalowania, optymalizacji procesów,
+ to tak naprawdę tej wiedzy domenowej robi się jeszcze znacznie, znacznie więcej
+ niż tylko wiedza o kodzie i tracąc takiego programisty tak naprawdę tracimy nie tylko
+ znajomość kawałka kodu, ale znajomość też procesów, produktu, rynku, użytkowników i
+ innych rzeczy. Wiesz i to akurat są rzeczy, bo mówiliśmy o on-bordingu.
+ Właśnie dlatego dla mnie o wiele
+ bardziej istotnym tym ogniwem on-bordingu jest zespół, są osoby, które będą
+ wdrażać, bo to bardzo często one tą wiedzę po prostu będą na bieżąco non stop
+ przekazywać. I teraz jeżeli mamy kogoś, kto tylko
+ patrzy na kod, taki wąskotorowo, że cała nasza firma tak naprawdę
+ z punktu widzenia takiej osoby
+ tylko bazuje na kodzie, nic, nie ma nic obok, no to okazuje się, że tak naprawdę każda
+ ta nowa osoba będzie miała tylko ten mały wycinek, co tak naprawdę powoduje, że nie
+ wiem, nie będzie rozumiała dlaczego ten kod wygląda tak, a nie inaczej, będzie
+ wiedziała, że kod piszemy w taki sposób, koniec. A czemu? A bo tak.
+ Bo tak sobie wymyśliliśmy. Tak sobie wymyśliliśmy w zespole.
+ Będzie tak.
+ No ale właśnie, wiecie, jedno to biznes, jedno to
+ bycie profesjonalistą, no ale ostatecznie wiele osób, wielu programistów będzie to
+ sprowadzać sobie, że jest ta magiczna ścieżka kariery.
+ Nie jesteś juniorem, jesteś devem, jesteś
+ seniorem, potem tam zostajesz lidem albo jakimś engineering managerem,
+ ewentualnie jakimś architektem, potem idziesz w górę, w górę, dochodzisz do końca,
+ zmieniasz firmę.
+ Oj. Oj.
+ Andrzej.
+ Bywa.
+ No ale właśnie, nie.
+ Jak właściwie wygląda taka ścieżka kariery albo bardziej
+ co tak naprawdę, bo myślę, że większość
+ osób jednak to ostrzega w inny sposób, od czego będzie zależeć to, czy zostanę
+ seniorem, od czego będzie zależeć to, ile tak naprawdę będę zarabiać.
+ Tak, tak, bo mówimy
+ o tym, co to znaczy być seniorem, ale dokładnie tak jak powiedziałeś.
+ To nie jest tak, że programiści pracują tylko dla
+ prywatnej satysfakcji, chwały i tak dalej, że ja mogę sobie powiedzieć, odhaczę sobie tak.
+ Ja teraz się czuję prawdziwym profesjonalistą, prawdziwym seniorem.
+ Zaliczyłem, mam, mam tą wiedzę.
+ Podpalać sobie apkę, tam jest check lista, nie odhaczone, pyk, pyk, pyk, pyk.
+ Te
+ wielkie
+ konfetti, tak dokładnie, tu zostałeś
+ profesjonalistą, achievement unlocked.
+ Tak, tak, że wchodzimy też w temat formalnej ścieżki kariery.
+ Te ścieżki kariery w zależności od firmy mogą być super skomplikowane.
+ Duże firmy, takie jak Google, Facebook, to potrafią mieć kilkanaście pięter z bardzo
+ dokładną specyfikację, o tam jest wyszczególnione,
+ jakie są w ogóle wymagania, oczekiwania na każdym z tych poziomów.
+ W małych firmach czasami w ogóle nie ma oficjalnej ścieżki kariery, to jest
+ całkowicie intuicyjnie, uznaniowo.
+ Znaczy nigdy nie ma tak, że nie ma żadnej ścieżki kariery, bo nawet jeżeli nie ma
+ formalnie, no to jednak jakieś wynagrodzenie dostajemy i tą wysokość tego wynagrodzenia
+ ktoś, jakiś właściciel firmy, dyrektor w mniej lub bardziej świadomy sposób, ale od
+ czegoś uzależnie.
+ Dokładnie, wiesz, ja bym to raczej porównał do tego, że w jednych firmach jest to
+ naprawdę mocno formalizowane, w innych jeszcze nie prawdopodobnie, albo może
+ nigdy nie będzie. Może nigdy nie być, to może być zupełnie intuicyjne.
+ Znaczy jakieś stanowiska przeważnie są, nigdy nie ma tak, że są tylko programiści.
+ Znaczy w bardzo małej firmie, która zatrudnia pięć osób, to może być zupełnie płaska
+ struktura, ale na pewnym etapie zawsze się pojawia jakiś team lead chociażby, albo
+ lead developer, więc ktoś już otrzymuje jakieś stanowisko, albo ktoś przychodzi,
+ to nawet nie musi być sterowane świadomie przez firmę, ale ludzie też nie chcą
+ pracować przez 10 lat za to samo wynagrodzenie, więc ktoś do Ciebie przychodzi
+ jako do WP z prośbą o podwyżkę i na bazie czego masz zdecydować, czy tak, czy nie
+ i w jakiej wysokości.
+ To jest bardzo proste, bierzesz kostkę ośmiościenną,
+ w sumie dwie kostki musisz wziąć, musisz mieć ośmiu i dwunastościenną,
+ rzucasz jedną, to będzie wysokość podwyżki i czy w ogóle będzie, a druga to od którego miesiąca?
+ Rozwiązałem problem, może mi się rozejść.
+ Ja powiem, bo mówisz, oj sorry, dzisiaj nie wziąłem kostek, to przyjdź jutro.
+ A tu ktoś, wiesz, ma bank, a tu ja mam kostki.
+ A tu nie, nie, nie, bo pewnie są ważone.
+ No właśnie.
+ Czy w dużych korporacjach, gdzie
+ tak naprawdę ta odpowiedzialność się rozmywa i te pieniądze tak naprawdę też się
+ gdzieś tam rozpływają, to nawet czasami tak jest podobnie.
+ Czasami ludzie, ludzie potrafią siedzieć w takiej firmie po 10 lat i gdzieś tam
+ po prostu to ich wynagrodzenie rośnie w zależności od stażu
+ i niczego więcej i nie zawsze nawet wiadomo, co oni tam robią w tej firmie.
+ Ale w firmie, która się liczy z pieniędzmi, znowu wracamy do tego pojęcia, że pomiędzy
+ programistą a firmą istnieje relacja expert-klient.
+ Klient ekspertowi płaci za co?
+ To jest dobre pytanie, za co klient płaci ekspertowi i dlaczego różną, różną kwotę?
+ To nie jest tak, że wszyscy eksperci
+ hydraulicy na rynku zawsze biorą taką samą sumę, tak, czy wszystkie samochody
+ kosztują tyle samo i tak dalej.
+ Od czego zależy tak naprawdę, że
+ ktoś za daną usługę bierze więcej pieniędzy niż ktoś inny?
+ Wszystko się sprowadza do wartości, którą przynosisz klientowi.
+ To jest bardzo, bardzo prosta rzecz.
+ Jeżeli, tak jak mówię, w dużej korporacji to
+ się może gdzieś tam rozmyć z racji iluś tych pięter managementu.
+ Ale jeżeli ty jako osoba prywatna coś kupujesz, to jest bardzo proste przełożenie,
+ jaką ci to daje wartość, na to, ile ty jesteś skłonny za to zapłacić.
+ W firmie tak naprawdę to działa tak samo.
+ Gdyby to główny właściciel czy CEO firmy podejmował wszystkie decyzje,
+ też tak naprawdę myślałby o tym w ten sam sposób.
+ No i teraz od czego
+ tak naprawdę zależy ta wartość w przypadku programisty?
+ Dlaczego jeden programista jest bardziej wartościowy niż inny?
+ I tutaj takie pojęcie, które bardzo fajnie uśrednia te wszystkie drabinki kariery,
+ które w różnych firmach są przeróżne, to jest pojęcie impactu.
+ I wiele firm, tych największych, tak jak
+ np. Google, nawet używa tego pojęcia bezpośrednio.
+ Oni nawet jawnie w swojej drabinie kariery mówią, że jest coś takiego jak impact i ten
+ impact rośnie. Jeżeli tylko tworzysz kod w jakimś małym zakresie,
+ najmniej na to firma ma 100 programistów.
+ Jeżeli ty jesteś jednym ze 100 programistów, który tworzy kod, no to jakby jedną setną
+ powiedzmy w bardzo
+ dużym uproszczeniu tego produktu gdzieś tam tworzysz.
+ Jeżeli jesteś tym magicznym 10 razy ninja, ok, umówmy się, tworzysz 10 razy więcej kodu,
+ jesteś 10 razy bardziej wartościowy, to jest bardzo naciągane, bo tak jak powiedzieliśmy,
+ twoja efektywność jako tego ninja, jeżeli nie współpracujesz dobrze z zespołem,
+ nie rozumiesz biznesu i tak dalej, tak naprawdę może być zredukowana do zera albo
+ nawet ujemna. Dajmy taki przykład, że jakimś cudem ten ninja naprawdę może
+ wykorzystać 100 procent swoich możliwości, nie jest blokowany, naprawdę przyniósł 10
+ razy więcej po prostu kodu. Tak naprawdę można powiedzieć, że jest 10 razy bardziej
+ wartościowe dla firmy, ale czy jest coś jeszcze powyżej?
+ No tak naprawdę jest, bo jeżeli teraz jesteś tą osobą, o której żeśmy mówili, która
+ wyjaśni strategicznie i nie musi być sterowana, tylko na przykład ja daję ci
+ zadanie zwiększenia produktywności całego 100-osobowego zespołu i ty zrobisz takie
+ narzędzia deweloperskie, które rzeczywiście,
+ niekoniecznie o 10 razy, ale o 2 razy podniosą efektywność pracy wszystkich,
+ no to jeżeli o 2 razy podniosą się efektywność pracy 100 ludzi, to można
+ powiedzieć, że to jest odpowiednik bycia programistą 100 razy, a nie 10 razy tak
+ naprawdę. I wbrew pozorom,
+ to się bardzo często kojarzy z menedżerami, tak naprawdę dyrektor, menedżer to jest
+ ktoś, czyim zadaniem jest zwiększanie produktywności i optymalizacja pracy
+ ludzi, ale to jest nieprawda, bo w tak skomplikowanej dziedzinie jak rozwój
+ produktu jest naprawdę bardzo, bardzo dużo takich rzeczy.
+ Rozwój narzędzi, jakaś wpływ na motywację zespołu, że jesteś tą osobą, która
+ wprowadza świetną atmosferę w zespole, że zespół jest zgrany i dobrze pracuje.
+ Jeżeli wnosisz niesamowitą wiedzę technologiczną do firmy, osoba, która tak
+ naprawdę wytrenowała tego Charge GPT, tak naprawdę no to dla firmy jest
+ wartla praktycznie dowolne pieniądze, tak.
+ Takich rzeczy można wymyśleć bardzo, bardzo dużo.
+ Prowadzenie projektów, ktoś kto
+ strategicznie ogarnie jakąś kluczową funkcjonalność w firmie,
+ przejmie nad tym fragmentem architektury piecze i będzie pilnował, że ona
+ skalowalna, że się dobrze rozwija, że nie ma bugów.
+ To niekoniecznie jest menedżer, bo to nie jest osoba, która jest
+ people menedżerem, która dba o ludzi, to jest osoba, która na przykład zarządza
+ projektem albo zarządza fragmentem architektury.
+ Także jest bardzo dużo takich elementów, gdzie każdy deweloper, który niekoniecznie
+ chce, bo nie wszyscy chcą, praca, praca menedżerska, praca z ludźmi jest zupełnie
+ lepsza niż praca technologiczna.
+ To był taki mit czasami w niektórych
+ firmach, że menedżer to jest taka ścieżka kariery, która gdzieś tam ma wyższe
+ stanowiska i jest lepiej płatna, ale to jest nieprawda.
+ W dużych firmach takich jak Apple, Google oni to świetnie rozumieją i tam ścieżka
+ kariery wygląda tak, że są dwie równoległe ścieżki, możesz awansować jako
+ menedżer, możesz awansować jako coraz lepszy ekspert, ale tak naprawdę
+ nieważne, czym ta ścieżka kariery jest kierowana, co to znaczy, że jesteś coraz
+ lepszym ekspertem, czy tworzysz coraz trudniejsze, ważniejsze rzeczy
+ technologicznie, czy przejmujesz pieczę nad coraz większymi fragmentami
+ architektury albo projektów, czy na przykład jesteś odpowiedzialny
+ za szkolenie ludzi i przejmujesz mentoring i też
+ twój impact rośnie, bo najpierw mentorujesz juniorów w swoim zespole, a potem na
+ prowadzisz mentoring dla całej 1000-osobowej firmy i sterujesz całym tym procesem aktywnie.
+ Akurat te szkolenie to wydaje mi się, że to w ogóle świetny przykład, bo
+ wiesz, jako firma macie strategiczny obszar, że chcecie zostać ekspertami w
+ jakiejś dziedzinie, macie jedną osobę, która potrafi to robić i teraz jej impact,
+ szansa na to, żeby zrobić niesamowity impact w tym temacie, że wiesz, przeszkolić,
+ zwiększyć ilość tych osób z jednej do, nie wiem, stu prostym zaangażowaniem takim,
+ że tak naprawdę przeszkalam tych ludzi, uczę ich, przekazuję tą wiedzę, jest
+ ogromny, ta szansa jest ogromna, bo jasne możemy zrekrutować takich ludzi, ale czy to
+ jest najbardziej wartościowe, najbardziej tak naprawdę wydajne i czy to jest
+ rzeczywiście to, co powinniśmy zrobić i myślę, że o wiele więcej jest właśnie
+ takich tematów prostych, które nie wiążą się z tym, że nie wiem, że musisz być
+ menedżerem albo masz być menedżerem, żeby w ogóle coś takiego zrobić.
+ I przekazanie tej wiedzy jest też kluczowe, bo nawet wracając do tego open aya, co z tego,
+ że ty wyszkoliłeś ten model, jak ty jesteś jedyną osobą, która go rozumie,
+ jeszcze za chwilę odejdziesz z tej firmy.
+ Dokładnie.
+ Jeżeli to się nie przekłada na to, że teraz cała reszta firmy jakby zyskuje na tej
+ twojej wiedzy, potrafi też z tym modelem pracować i tak dalej i tak dalej,
+ no to nie ma takiej wartości.
+ I tak naprawdę
+ tą drabinkę tej kariery można uprościć do
+ kilku takich kluczowych etapów.
+ Pierwszy to jest taki etap juniorski, gdzie ty tak naprawdę się uczysz, ktoś się
+ z tobą opiekować, można powiedzieć, że masz czasami impact zerowy albo nawet
+ ujęły, jesteś pewnego rodzaju inwestycją, no bo tak naprawdę jeszcze zabierasz czas
+ innym ludziom, którzy cię muszą prowadzić.
+ Potem stajesz się samodzielnym specjalistą,
+ który potrafi efektywnie w swoim zespole wykonywać swoją pracę.
+ Potem, i to jest pozycja taka
+ typowo seniorzka, jesteś już osobą, która zaczyna mieć impact.
+ Do etapu tego mida tak naprawdę
+ ty jedynie wkładasz jakiś pewien wycinek do tej bazy kodu.
+ Jako senior, nawet jeszcze nie na jakiejś oficjalnej
+ liderskiej pozycji, już zaczynasz on-boardować nowych ludzi, mentorować juniorów,
+ komunikować się z innymi zespołami, w zależności od struktury firmy bierzesz udział
+ w jakiejś gildii na przykład front-endowej, back-endowej i tak dalej, więc już
+ twoja wiedza i twój wkład, nawet poprzez dawanie przykładu, jak pisać dobry kod, już
+ zaczyna mieć impact na więcej niż tylko twoją pracę, na pracę innych ludzi.
+ I w tym momencie ścieżka kariery przeważnie się rozdziela
+ i zaczynasz mieć impact albo menadżerski, będąc oficjalnie najpierw liderem zespołu,
+ a potem jakimś tam dyrektorem, VP CTO, albo mieć dalej impact techniczny,
+ czyli pozycje typu staff developer, principal developer, ale dalej,
+ nawet jeżeli jesteś tym staff albo principal developerem
+ i nie zarządzasz stricte ludźmi, no to już jest oczekiwanie, że twój impact
+ musi wpływać na więcej niż jedną osobę, więcej niż twój zespół.
+ Taki typowy principal developer to jest osoba, która podejmuje strategiczne,
+ techniczne decyzje, które wpływają często na całą firmę, czy przynajmniej na jakiś
+ duży dział, na wiele zespołów.
+ I tak naprawdę od tego zależy ten twój wkład.
+ Senior to jest takie stanowisko, gdzie w większości firm każdy programista może
+ wyjść, bo to jest bardziej kwestia twoich umiejętności. Na początku jako junior
+ się uczysz, jako mid jesteś autonomiczny, jako senior już jesteś takim, powiedzmy,
+ ekspertem ze swojej dziedziny, przy odpowiednim wkładzie pracy, nauki,
+ możesz dojść do tego poziomu eksperta.
+ Poziomy już potem wyższe, menadżerskie albo
+ staff principal to już bardzo zależy od firmy. Znowu, firmy mają bardzo różne te
+ struktury, czasami to nie jest tylko staff principal, tylko jest jakiś tam associate
+ principal, senior principal i tych poziomów jest co niemiara.
+ Czasami są po prostu cyferki podkładane, czasami są cyferki, jakiś tam developer
+ level 7, 8, 9 i tak dalej, ale tak naprawdę
+ dalej się to przekłada na impact, ale też zależy to już od firmy, bo mówimy o tym,
+ że powyżej tego seniora, który gdzieś w swoim najbliższym otoczeniu ten impact
+ wywiera, te wyższe stanowiska wywierają impact już na cały zespół, na wiele
+ zespołów, na całą firmę. I w zależności teraz od tego, czy firma tak naprawdę ma
+ sześć osób i jest jednym zespołem, czy firma ma dwadzieścia tysięcy osób i jest
+ Google, no to ta skala tego impactu, który możesz wywrzeć jest zupełnie inna i też
+ jest zupełnie inna ilość tych stanowisk w firmie, która jest olbrzymia i robi dużo rzeczy.
+ Istnieje bardzo wiele specjalizacji.
+ Możesz ten impact wywrzeć właśnie budując
+ narzędzia, dając dobry przykład, ucząc ludzi, biorąc odpowiedzialność za jakieś
+ momenty bazy kodu i tak dalej i tak dalej, więc to już jest bardziej rozmyte.
+ Ja bym powiedział, że wiesz, że
+ opcji to jest multum, tylko teraz właśnie chodzi o to, żeby niektóre z tych opcji
+ chwycić, żeby zrozumieć, że to jest tak naprawdę core,
+ że fajny przykład tym
+ zwiększeniem produktywności takiego zespołu.
+ Spotkałem mega dużo fajnych super
+ deweloperów, którzy mieli ogromną wydajność, używali swoje jakieś tam
+ rozkminione snippety, mieli jakąś bazę rzeczy i teraz, gdyby przekazali tą bazę
+ całemu zespołowi, nauczyli zespół, jak to wykorzystywać, to tak naprawdę to nie
+ byłaby tylko wydajność tego jednego dewelopera, tylko wiesz, tam 5, 10 osób.
+ Ale wtedy już by nie był najlepszym wiązcą.
+ Prawdopodobnie nie byłby najlepszym, bo wszyscy inni zaczęliby podnosić swój
+ poziom, ale to jest właśnie ta różnica.
+ Ale tu jest też balans, jeżeli chodzi o
+ management. Czy jako manager zauważysz tylko ten
+ fakt, że on nie jest lepszy od innych, bo inni piszą tak samo szybko?
+ Czy zauważysz ten fakt, że inni piszą szybko dzięki niemu?
+ Tak, właśnie to też miałem właśnie na myśli, że z jednej strony
+ teraz właśnie chodzi o to, żeby albo
+ podbić cały zespół do góry dzięki tobie,
+ albo że no dobra, będziesz się wyróżniać na te całego zespołu, no ale
+ w sumie jako firma zyskalibyśmy o wiele więcej, jeżeli tak naprawdę
+ podzielimy się tą wiedzą i takich, wiesz, analogicznie to takich narzędzi może być o
+ wiele więcej, nie wiem, ktoś wyczaił jakąś prostą plugin do jakiegoś
+ edytora, który przyspiesza dewelopment znacznie.
+ Sam tutaj potajemnie używa, warto się dzielić.
+ Kto ogarnął jakiegoś chatbota i tak dalej.
+ Albo znalazł, no tak, albo znalazł jakiś ciekawy
+ obszar, gdzie my jako firma tak naprawdę moglibyśmy wejść, podzielić się tym,
+ powiedzieć, zobaczyć jaki to będzie miało impact.
+ To są takie rzeczy, na które my jako menadżerowie, jako
+ osoby, które tak naprawdę tą firmą staramy się mocno
+ zarządzać, to jednak patrzymy, nie tylko na taki powiedziałbym indywidualny wkład,
+ co, ile kodu pisałeś, ile lat jesteś w firmie, bo to czasami potrafi być zgubne,
+ że wiele osób, było takie przeświadczenie, pamiętam kiedyś, ileś lat temu, w sumie chyba
+ dalej jest, pięć lat senior.
+ Tak, jakieś widełki takie jeżeli chodzi o staż.
+ O staż, liczbę linii kodu i tak dalej.
+ A tak naprawdę
+ z mojego doświadczenia, gdzie przez ponad osiem lat się zajmowałem rekrutacją w paru
+ innych firmach i potem też rozwijaniem zespołów przez jeszcze więcej lat.
+ Tak naprawdę rozród jest ogromny.
+ Widziałem programistów, którzy w ciągu trzech lat osiągnęli naprawdę poziom
+ seniorzki taki, że byli kluczową osobą w zespole i po prostu ciągnęli za sobą ten
+ zespół w bardzo wielu różnych aspektach, a byli programiści, którzy teoretycznie
+ byli, jeżeli chodzi o kod ekspertami, mieli po 10-12 lat doświadczenia,
+ ale praktycznie poza ramy tego kodu nie wychodzili.
+ Zupełnie byli taką osobą, która wręcz budziła irytację w zespole, bo tylko
+ grali mentora w takim negatywnym znaczeniu, że no a wy nie wiecie jak ten kod
+ pisać, ja wiem lepiej i tak dalej, a bez żadnego wkładu, bez żadnego
+ przełożenia tak naprawdę na użycie tej swojej ekspertyzy i wiedzy do
+ podciągnięcia całego zespołu na wyższy poziom.
+ To ja bym tu użycił taką rzecz.
+ Senior w jednej firmie może być uniorem w innej firmie?
+ To jest bardzo dobre pytanie.
+ Powiedziałbym, że to zależy od kultury firmy, bo teraz tak, jeżeli patrzymy
+ stricte przez pryzmat techniczny, to tak, na przykład firma używa innej
+ technologii, ma inną architekturę, jesteś na przykład full stackiem,
+ w tamtej firmie był większy nacisk na back-end, tu jest na front-end, możesz z tego front-endu
+ być słabszą osobą.
+ Ale jeżeli tak naprawdę mówimy o seniorze
+ w taki sposób, przez taki pryzmat, o jakim myśmy tu dzisiaj dyskutowali,
+ że jesteś osobą, która ma pewne umiejętności jeszcze poza technologiczne,
+ ma pozytywny wpływ na zespół, no to ja nie wierzę, żeby ktoś nagle przechodząc
+ do innej firmy te wszystkie miękkie, procesowe umiejętności zgubił.
+ Także dla mnie senior pozostaje seniorem.
+ Ja na przykład jak rekrutowałem w contract booku,
+ bardzo często nie patrzyliśmy na technologię, że contract book ma dość specyficzną
+ technologię, bo my używamy Elixira, który jest dość niszowym językiem programowania.
+ I dlatego nie patrzycie na technologię.
+ I dlatego często mamy bardzo dobrych ludzi, którzy po prostu
+ ten filtr rekrutacyjny patrzy na to, tak naprawdę jak ta osoba się komunikuje,
+ jak podejmuje decyzje, jaki ma wpływ na zespół, a nie czy zna jakieś tam
+ komendelni Elixira, ale wrzuca taki ciekawy przykład, jak my otwieraliśmy
+ nouda tam 5 lat temu, to w ogóle nie mogliśmy znaleźć noudowców, więc tak
+ naprawdę patrzyliśmy na to, czy to są ludzie, którzy naprawdę są doświadczeni, są
+ w stanie zrobić coś innego niż tylko po prostu patrzeć, że to nie wiem, musi być
+ taki i taki framework, taka i taka, taka i taka biblioteka.
+ I to jest kompletnie inny mindset, jak
+ patrzysz na osoby przez pryzmat tego, właśnie tych cech, o których dzisiaj
+ powiedzieliśmy właśnie, jaki tak naprawdę będzie miało wpływ na cały zespół, na
+ całą, nie wiem, dział, organizację, na firmę, nie?
+ Kontra, jak patrzysz po prostu, odhaczasz sobie "okej, gita zna, doker jest, tutaj 3
+ lata w noudzie, 5 lat na reakcie, okej, senior".
+ I właśnie, i to może być problem w drugą stronę, bo może być firma, która nie patrzy
+ w ogóle na te miękkie skille, bo są typowo gdzieś tam, nie wiem,
+ wyrobnikami kodu, tylko nic nie interesują się rzeczami dookoła i ktoś
+ bez takiego mindsetu, takiego seniora, o którym tutaj dzisiaj rozmawialiśmy, może
+ być seniorem w takiej firmie, gdzie tylko siedzi i jego zadaniem jest wyklepać kod i
+ nic więcej go nie interesować. I tu się może zdarzyć z rzeczywistością,
+ jeżeli trafia do innej firmy, która patrzy na te skille miękkie.
+ I w tym momencie on będzie seniorem w tamtej firmie, ale tu już niekoniecznie.
+ W tą stronę zdecydowanie, czy w drugą stronę też, bo jeżeli tamta firma patrzy
+ wyłącznie na te techniczne skille, to ona takiej osoby może tak naprawdę nie
+ docenić takiego prawdziwego seniora.
+ Dokładnie, natomiast ja tak rzucę takie info do naszych słuchaczy.
+ Starajcie się być tymi osobami, które właśnie
+ wnoszą wartość, mają duży impact, a nie tylko osobami
+ tam stricte aspektem technicznym, mocno rozbudowanym.
+ Bo statystycznie, jak np. patrzymy na taką firmę jak my, ale również na firmy z
+ którymi współpracujemy, to o wiele łatwiej mają osoby, które wnoszą impact, niż taki
+ czysty aspekt techniczny. I wydaje mi się, że to jest taka
+ wiedza, którą tutaj mega musimy podziękować.
+ Te info, które trzeba podziękować Wojtkowi za to, że tak naprawdę wniósł.
+ Więc jeżeli macie coś teraz robić, to łapka w górę.
+ I atakujcie Wojtka na ich linie.
+ Dokładnie.
+ Dokładnie, bo wiecie, bo to są takie, powiedziałbym, cechy, które
+ o tym się nie mówi dużo.
+ To wcale nie jest tak, że nie wiem, otworzysz Internet, wejdziesz na jakąś stronkę,
+ wpiszesz w Google, co znaczy senior, to jednak bardzo często dalej przejawia się ten
+ taki aspekt stricte techniczny, a nie ten aspekt jaką wartość wnosisz, w jaki sposób
+ możesz tą wartość wnieść w inny sposób niż stricte, nie wiem,
+ poznawać kolejne biblioteki, uczyć się pisać coraz czyściej kod.
+ W którymś momencie to osiągniesz ten maks, nie da się już wyczyścić.
+ Ja tu nawet dorzucę jeszcze jedną rzecz, bo
+ to jest bardzo często taka bariera, że ja nie mogę tego impaktu wywrzeć, bo nie lubię
+ pracy menedżerskiej, nie jestem menedżerem.
+ Myśmy sobie tu powiedzieli dzisiaj, że istnieje kilka innych możliwości.
+ Tak naprawdę wymieniliśmy ich może ze 3-4 dzisiaj, uczenie, opieka nad jakimś kodem.
+ Ja gdzieś tam pisałem jakiś czas temu artykuł, gdzie wymieniłem 16 co najmniej
+ przykładów i to jest o tyle fajne, że tych możliwości jest tak naprawdę dużo.
+ Tam z kolei była taka ciekawa reakcja
+ przy tym moim artykule, ktoś kiedyś napisał w komentarzach,
+ czy ja rzeczywiście muszę umieć to wszystko?
+ To jest częste pytanie.
+ I właśnie nie, to jest ciekawe, że nie, bo przy tym takim
+ początkowym awansie junior, mid senior
+ tak naprawdę rozwija się te podstawowe
+ skille samodzielności, autonomii i tak dalej i tam raczej, żeby dojść do tego
+ podstawowego seniora trzeba umieć powiedzmy pełen pakiet.
+ Natomiast potem, jeżeli są te wyższe poziomy typu staff principal,
+ to nie jest tak, że ty równocześnie musisz
+ opiekować jakimś fragmentem kodu i uczyć ludzi
+ i
+ zbudować coś unikalnego technologicznie i tak dalej i tak dalej.
+ Przeważnie tam wystarczy z tych kilkunastu,
+ nie będę tych wszystkich wymieniał, bo tego jest dużo, ale z tych kilkunastu
+ różnych obszarów, w których możesz mieć duży impakt, tak naprawdę wystarczy, że
+ jesteś bardzo dobry w jednym i tak to już będzie miało przełożenie
+ na efekty bardzo, bardzo wielu ludzi.
+ Więc to jest też fajne, że tu nie ma takiego limitu.
+ Ja na przykład jestem introwertykiem, nie czuję się dobrze na stanowisku
+ Madżelski, no to ja nie mogę awansować, że nie mogę mieć tego impaktu.
+ To nieprawda, możesz.
+ Jest tyle różnych kategorii, w których się można odnaleźć i mieć
+ bardzo duży wpływ na pracę nawet całej firmy, tak naprawdę jest z czego wybierać.
+ Ja sobie tak to wyobrażam, ktoś patrzy na tą, bo to jest,
+ wydaje mi się, że tak często w taki sposób postrzegane, że jak wypunktujemy 16, 20, 100
+ różnych rzeczy, to wszyscy sobie wyobrażają, że to jest checklista.
+ Tak, i wszyscy potem przychodzą, to zrobimy, to zrobimy, to.
+ To tak nie jest, nie?
+ Naprawdę można wybrać jeden z obszarów, który czujemy się silnik, który rzeczywiście
+ pozwoli nam ten impact wywrzeć, nie?
+ Pokazać, że hej,
+ robiąc to i to, tak naprawdę, nie wiem, staliśmy się,
+ mamy super przewagę konkurencyjną w tym obszarze, w którym się zajmujemy, nie?
+ I to tyle, nic więcej, tyle.
+ To jest proste, znaczy to się wydaje proste, nie jest zawsze takie proste,
+ ale wydaje się, że to tak jest, że niby tak naprawdę trzeba po prostu
+ znaleźć tylko sobie tą jakąś tam, jakiś obszar, w którym czujemy się silni.
+ Ja totalnie się zgadzam z tym mindsetem, gdzie
+ wiele osób myśli, że musi zostać tam, nie wiem, menedżerem, albo że musi
+ zrobić, nie wiem, zacząć zajmować się ludźmi i tak dalej, żeby iść dalej w swojej
+ karierze, no nie, znam szereg super fajnych dewów, którzy są niby
+ specjalnie dalej na stanowisku tam senior software developer.
+ Ale w praktyce to wszyscy wiedzą, że
+ wpływ na firmę, które wybierają i
+ poprzez właśnie swoje działania na różnych poziomach, nie takich menedżerskich, że nie
+ wiem, ja tutaj siedzę i rozpisuję jakąś strategiczną wizję, gdzie będziemy za pięć
+ lat, tylko na takim poziomie, powiedziałbym właśnie
+ technicznym, usprawniania mi, że, nie wiem, development experience, który wspomniałeś
+ o wiele wydajniejszy, to znaczy, że szybciej on-boardujemy ludzi, to znaczy, że szybciej
+ startujemy projekty, to znaczy, że o wiele szybciej potrafimy pewne rzeczy zbudować.
+ Osoby, które, nie wiem, wywarły, no w naszym wypadku, wiesz, bardzo istotną
+ częścią naszego developmentu jest, żeby wydevelopować wydajnie, nie?
+ Więc tak naprawdę każda osoba, która u mnie sprawi, u nas, nie, Andrzej, sprawi, że,
+ nie wiem, jakieś moduły, jak kiedyś, nie wiem,
+ zmawialiśmy, że zajmą tydzień, dwa, nagle, tam, nie wiem, zawsze zajmą tydzień albo
+ pięć, albo tam, nie wiem, trzy, cztery dni, coś w tym stylu, to to jest ogromny wzrost,
+ nie? I teraz, wiesz, taki mindset dla nas, na przykład, że ktoś potrafi nam
+ zoptymalizować, że coś budowaliśmy zawsze mega długo, a teraz budujemy mega krótko,
+ to jest ogromna wartość, nie?
+ I to przynosi po prostu, to jest przewaga konkurencyjna ogromna.
+ Natomiast teraz chodzi o to, żeby ludzie, żeby, wiesz, kluczem jest, żeby my jako
+ pancerowie, żebyśmy też pokazali, tak naprawdę,
+ naszym pracownikom, co jest istotne, co jest tą przewagę, na co my tak naprawdę
+ patrzymy. Żebyście nie byli tą firmą, o której Andrzej wspomniał,
+ która tylko patrzy, tak naprawdę, na nas umiejętności techniczne.
+ Dokładnie, dokładnie.
+ Chłopaki, mega dzięki za całą tą rozmowę.
+ Myślę, że to był jeden z najbardziej wartościowych odcinków, które do tej pory
+ mieliśmy, natomiast musi być tutaj jeszcze ta nasza, wiecie,
+ wisienka, najważniejsze pytanie.
+ Senior to tutaj nie ma znaczenia.
+ Taby czy spacje, bo prawdziwy senior też musi w końcu podjąć tą decyzję,
+ musi się ustawić po którejś... - Ustawić całą firmę.
+ - To jest najtrudniejsza zmiana, to może mieć impact na ogromny.
+ - Ja tu odpowiem trochę podwójnie.
+ Z jednej strony odpowiem, z drugiej strony się trochę wymigam od tej odpowiedzi.
+ Historycznie spacje.
+ Ja jestem na tyle programistą z siwą brodą, że tak powiem, taby były problematyczne.
+ Ide były prymitywne i w zależności jak to miał to skonfigurowane, to się potrafiło
+ w przedziwny sposób zmieniać, więc ja się przyzwyczaiłem do spacji gdzieś tam już
+ w jakichś dawnych latach i tak mi to zostało.
+ W dzisiejszych czasach to nie ma takiego znaczenia, bo w nowoczesne narzędzia
+ tak naprawdę są tak dobre.
+ Także ja spacje, ale od jakiegoś czasu tak naprawdę
+ uważam, że coś takiego jak estetyka kodu i święte wojny czy dawać klamerę tu czy tam
+ albo czy Ruby jest lepszy niż Python, tak naprawdę nie ma to dużego znaczenia.
+ Ważne jest, co w danej technologii można osiągnąć.
+ Dla mnie takim największym motywatorem
+ front-end się rozwinął na pewnym etapie.
+ Aplikacje webowe stały się bardzo fajne, ciekawe, popularne.
+ Warto było zainwestować w JavaScript.
+ Teraz wchodzi sztuczna inteligencja.
+ Tam jest duża baza kodów w Pythonie, nie mam problemu, żeby zacząć pisać w Pythonie.
+ Natomiast trochę osobiście nie rozumiem takich ciągod, jakie niektórzy ludzie mają,
+ że ja jestem strasznym miłośnikiem, nie wiem, czego Pascala prologa i tak dalej.
+ To ja teraz wszystkie frameworki do sztucznej inteligencji przepiszę na Pascala albo
+ koniecznie muszę zrobić system, który mi przeglądarkę i aplikacje webowe pozwoli
+ pisać w C-Sharpie i tak dalej, nie. Także
+ tak naprawdę spacje, taby, wszystko jedno, całkowicie wszystko jedno.
+ Jeżeli chcesz być dobrze postrzeganym
+ seniorem, przede wszystkim nigdy nie wchodzisz do nowego zespołu,
+ od razu krytykując jego konwencje, więc to, czego zespół już używa i do czego jest
+ przyzwyczajony, to jest kluczowa sprawa.
+ Natomiast tak prywatnie odruch gdzieś tam
+ wyrobiony w przeszłości, jakbym sam swój hobbystyczny projekt startował to spacje.
+ Potem wchodzi do tego projektu senior i mówi "Nie, nie, nie, nie, taby".
+ I od razu spaloby.
+ Wojtek, jeszcze raz dzięki wielkie za nagranie z nami tego odcinka.
+ Bardzo fajnie nam się rozmawiało.
+ Dziękuję również.
+ Andrzej, myślę, że my tym odcinkiem spokojnie możemy tak naprawdę,
+ tym momentem możemy zakończyć dzisiejszy odcinek.
+ Dzięki wielkie wszystkim za wysłuchanie nas.
+ Sądardowo zapraszamy do komentowania na YouTube'ie, na wszystkich tak naprawdę
+ Spotify'ach, Apple Podcast, gdzie się tylko da.
+ Tak, jeżeli są jakieś pytania, to śmiało myślę, że możecie atakować Wojtka.
+ Tutaj teraz horda seniorów.
+ Wspominałeś też o tym artykule Wojtek, więc
+ jeżeli on jest gdzieś dostępny online jeszcze, to możemy go też podlinkować na
+ pewno w opisie. Tak, ostatnio udało mi się wreszcie wszystkie moje jakieś
+ pisemne twórczości zunifikować wreszcie na jednym blogu pod jednym adresem.
+ To możesz podać się na adres teraz, a my go i tak podlinkujemy.
+ From the trenches.dev.
+ Polecam, polecamy, że tam jest i szerszy podręcznik, bo pisze content na kilku
+ różnych poziomach, także są i krótsze atykuły,
+ gdzie można jakiś jeden aspekt poznać w bardziej szybki sposób i pisze też takiego
+ guida/ książkę, która porusza ten temat bardzo obszernie, ale też jest na tym blogu
+ wszystko dostępne, także. Super, zapraszamy.
+ Dlatego zapraszamy wszystkich słuchaczy po to na bloga od Wojtka,
+ żeby zapoznać się jeszcze bardziej, jeszcze głębiej z tym contentem, który dzisiaj tak
+ naprawdę przegadywaliśmy.
+ Tym miłym akcentem kończymy i co, do usłyszenia.
+ Cześć. Dzięki.

@@ -1,0 +1,318 @@
+ Witam wszystkich w kolejnym odcinku Tabby vs. Spacie. Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański szef dział Frontend w The Software House.
+ Jakiś czas temu zaczęliśmy mocno dyskutować tematy związane z AI. Nie wiem czy pamiętasz Andrzej, tam parę tygodni temu mieliśmy taki odcinek, gdzie opowiadaliśmy o tym jak programiści tak naprawdę walczą z czatem GPT i możliwościami, które nam tak naprawdę daje.
+ Oczywiście, że pamiętam, bardzo się też w to wkręciłem, kupiłem sobie płatną wersję, testuję z każdej strony tego czata teraz.
+ Nie musisz mi dziękować, wiem, że to moja wina.
+ Tak jest, dokładnie.
+ Natomiast tam było kilka takich otwartych kwestii, których my nie potrafiliśmy pociągnąć dalej. Nie mieliśmy odpowiedniego poziomu wiedzy, nie mieliśmy odpowiedniego doświadczenia, w szczególności chodziło o kwestie prawne.
+ Z tego powodu dzisiaj zaprosiliśmy gościa specjalnego. Razem z nami jest prof. Michał Jackowski z kancelarii DSK i projektu NLoyer. Michał, bardzo miło nam Cię powitać.
+ Mnie również tu bardzo miło być z Wami, super. Cieszę się, że mnie zaprosiliście. To zawsze jest fajne połączenie prawa i technologii, fajnie porozmawiać w fajnym programie. Słucham Was bardzo.
+ To ja się cieszę. Mam nadzieję, że po tym odcinku jeszcze częściej będziesz nas słuchać. Natomiast powiedziałaś właśnie coś takiego, prawo i technologia.
+ Większość naszych słuchaczy na pewno Ciebie nie kojarzy, dlatego ja proponuję, żebyśmy na starcie zrobili takie przedstawienie.
+ Trochę o sobie, ale też opowiedzieć o kancelarii DSK, opowiedzieć o NLoyer. Bo to są projekty takie bardzo specyficzne, powiązane mocno z właśnie technologią. To jest taka nisza, w której się fajnie zajmujecie. Więc gdybyś tak mógł, trochę o sobie.
+ W 20 lat działam jako adwokat i doradca podatkowy, a wspólnikiem w DSK jestem od 5 lat. To jest dość duża firma, bo mamy 80 osób na pokładzie.
+ I jedną z naszych core'owych specjalizacji jest praca z firmami technologicznymi. Pracujemy z firmami, myślę, że z połową rynku piszącego software dzisiaj w Polsce. Dlaczego pracujemy z technologią?
+ To jest fajne takie miejsce, gdzie można z ludźmi mówić nie prawniczą, ale ludzkim głosem. A jak się technologia u mnie zaczęła? Zupełnie przez przypadek.
+ Ja pod koniec lat osiemdziesiątych, już tak, niestety tak dawno, byłem dość dobrym matematykiem, byłem laureatem Olimpiat Matematycznych i programowałem wtedy. Później przyszła do mojego życia humanistyka, zainteresowałem się historią, a skoro historia to prawo, skończyłem to prawo, zrobiłem aplikację, zostałem adwokatem, zrobiłem doktorat, habilitację i działałem sobie w tej bańce prawniczej.
+ Ale cały czas gdzieś ta technologia obok mnie była. Jako młody dwudziestoletni prawnik pracowałem z pierwszymi agencjami interaktywnymi, pierwszymi serwerowniami w Polsce z facetem, który założył jedną z pierwszych polskich stron internetowych.
+ I ta technologia cały czas gdzieś była, nasza klasa w szczycie tego takiego powodzenia największego, kiedy były przyrosty, nie wiem, paru milionów userów dziennie, była moim klientem. No i później praca właśnie z firmami technologicznymi, piszącymi software, robiącymi e-commerce i to tak działa.
+ Mamy bardzo fajny zespół ludzi, którzy oczywiście pracują ze mną i ten fokus na technologię.
+ Jak się urodził Any Lawyer? Any Lawyer to już jest osobna spółka, to jest spółka, która działa w Stanach Zjednoczonych.
+ To jest spółka, która przede wszystkim jest targetowana na rynek amerykański, bo on jest najbardziej innowacyjny i najdalej regulacyjnie, zawsze pierwszy regulacyjnie, zawsze pierwszy w czymś, co się zmienia.
+ To jest, jakby pracując jako prawnik, ja mam problemy, pewnie podobne do problemów programistów czy branży IT, czyli nie lubię pracy powtarzalnej, nie lubię męczących zadań, nie lubię tracić fokusu, kiedy mam pomyśleć o czymś strategicznym, a tu wpada NDA do sprawdzenia na za 15 minut, no bo to jest przecież takie proste, a jest pilne, no bo bez tego NDA nie ruszymy dalej z klientem,
+ bo nam nie prześle jakiegoś skopu, jakiegoś zadania, więc zrób, zrób, proszę zrób. I sobie pomyślałem najpierw o stworzeniu czegoś wewnętrznie, co nam pozwoli nie tracić tego fokusu, pomyśleć, ja będę myślał o strategii, będę myślał o dużych case'ach, a proste sprawy zrobi AI.
+ Zaczęliśmy nad tym pracować jakiś czas temu, a kiedy wybuchło Generative AI, no to już nie było odwrotu z bardzo fajnym teamem ludzi, bardzo doświadczonych, bo ktoś pracuje, ma doświadczenie z Google'a, ktoś ma doświadczenie z NASA w naszym teamie,
+ więc super doświadczony team działa, pracuje nad tym, no i liczymy na to, że zawojujemy, zawojujemy świat, nie zastąpimy prawników, ale myślę, że damy im takich nigdy nie zmęczonych, ciągle gotowych do pracy 24h na dobę asystentów i będziemy zasuwać 10 razy efektywnie.
+ - To tego wam też życzę, w ogóle otworzyłeś tyle różnych tematów, że teraz nie wiem za co się zabrać na sam początek, a teraz jest jeden, który mnie zaskoczyłeś i myślę, że nasi słuchacze chcą, żebyś o tym powiedział, albo przynajmniej powiedział jedno zdanie.
+ Powiedziałeś, że programowałeś, w czym programowałeś? - Kurcze, nie pamiętam już co to było, ale to były komputery jeszcze z doby przed Commodore'y i przed Atari, więc to był kurcze Amstrad może, albo coś takiego bardzo pierwotne, to były jeszcze czasy przed DOS-em.
+ - Powiem ci, że ja myślałem, że dużo pamiętam, bo ja tak naprawdę zaczynałem od Commodore'ki, od Atari, a teraz ok, to pokłony tylko i wyłącznie, inny poziom.
+ - Niestety nie pociągnąłem tego i bardzo żałuję, bo myślę, że tak przechodząc na poważniejszy ton, myślę, że taka podstawowa wiedza o programowaniu każdemu, kto ma wiedzę domenową na pewno się przyda.
+ Łączenie takiej wiedzy, choćby podstawowej o programowaniu, choćby o tym jak się poruszać w softcie low-code albo no-code i połączenie z wiedzą domenową, prawniczą, czy budowlaną, czy medyczną będzie przyszłością i wielkim sukcesem dla kogoś.
+ - No, ale widzisz, ty miałeś to programowanie i jednak ciągle to programowanie jest z tobą. Ja wiem, że sam własnymi rękami nie programujesz, ale tworzysz soft, który opiera się bardzo mocno na nowoczesnej technologii.
+ W końcu opieracie AnyLawyer o AI, wspieracie firmy technologiczne, także super po prostu. Wielkie brawa, naprawdę.
+ - Dzięki. Ja się zgadzam. Ale też powiedziałeś coś innego. Jak ja sobie właśnie w kontekście takim polskim typowo myślę prawo, to raczej prawo zmienia się powoli.
+ Jak myślę o technologii, to my mamy taki standardowy żart, że wczoraj używaliśmy jednego frameworka i on już jest przestarzały, już go trzeba zmieniać. Wchodziło jakieś rozwiązanie, następnego dnia okazuje się, że już jest coś kompletnie innego.
+ Ta dynamika zmiany w IT jest ogromna. I teraz, jak te dwa światy się łączą? W szczególności w tych aspektach takich prawnych. Teraz w momencie kiedy weszło OpenAI, kiedy chart GPT zaczął się popularyzować, to wydaje mi się, że mamy jeszcze więcej takich obszarów, gdzie to prawo z technologią się przenika,
+ ale nie tylko od takiej strony, że możemy wykorzystywać narzędzia, prawnicy mogą wykorzystywać narzędzia, ale też my potrzebujemy mieć taką świadomość, my programiści, że w ogóle możemy wykorzystywać to, co utworzyło nam np. AI.
+ Mamy Copilota, mamy tab nine'a, teraz chart GPT słynny, mid journey, jest takie coś co się nazywa Jasper, którego używają copywriterzy i wszystko to generuje treści. Czy prawo nad tym nadąża w tym momencie?
+ Prawo nad tym oczywiście nie nadąża, ale prawo, to jest takie bardziej filozoficzne pytanie, czy prawo musi nadążać, czy prawo zawsze nadąża i prawo moim zdaniem nie powinno wręcz nadążać.
+ Podam wam przykład taki z mojej przeszłości, bo ja kończąc studia mój promotor powiedział zajmij się ochroną danych osobowych. Ja mówię, kurcze co to jest w ogóle wtedy problemy związane z danymi osobowymi, to były problemy książek telefonicznych, nie wiem czy pamiętacie, czy spisów lokatorów na klatkach w blokach.
+ Dla tych co nie pamiętają książka telefoniczna to taka żółta księga, taka dość gruba, którą miało się w każdym domu i trzeba było jak się szukało numeru telefonu do kolegi to się otwierało tę księgę i tak jest.
+ Tak, tak, może adresy były nawet do tych osób, także, no ale mówię zajmę się tym i zająłem się, napisałem książkę o ochronie danych medycznych, wyspecjalizowałem się w tym zakresie, a dopiero w międzyczasie wybuchł Facebook, wybuchła nasza klasa właśnie,
+ serwisy społecznościowe zbierające dane, jacyś providerzy usług skrapujące te serwisy i Arodo dopiero zostało uchwalone w 2016 roku, wchodzi w życie, także to pokazuje jak późno przepisy zareagowały na te zmiany,
+ ale tak naprawdę jeśli uchwalamy te przepisy zanim zobaczymy jakie są skutki tego co robimy, no to często to są pewne wyobrażenia o skutkach, często przeregulowujemy te dziedziny, więc AI też jest dobrym przykładem.
+ Wiecie jak długo są prowadzone w Unii Europejskiej prace nad takim aktem prawnym, który ma uregulować AI w Europie, od 2017 roku, wtedy po raz pierwszy podniesiono potrzebę uchwalenia tych przepisów,
+ bo później się pojawiły pierwszy, drugi projekt, dyskusje, spotkania, grupy robocze, ja jestem uczestnikiem takiej grupy roboczej przy polskim rządzie i tam dyskutowaliśmy na różne tematy, no i nikt się nie spodziewał tego, że wybuchnie generative AI,
+ że te wszystkie nasze dyskusje, które prowadziliśmy przez kilka lat w ogóle są jakby obok i jeśli by został uchwalony jakiś akt rok, dwa lata temu myślę, że w ogóle by nie przystawał do rzeczywistości.
+ I wracając do twojego pytania, czy prawo w zakresie AI'a nadąża, no to oczywiście ono nie nadąża, jesteśmy w bardzo ciekawej sytuacji, że z jednej strony opieramy się badając te różne rzeczy o stare przepisy, czyli coś próbujemy wnioskować w ogóle z nieprzystających regulacji,
+ a z drugiej strony takimi najważniejszymi aktami prawnymi, na których się musimy opierać są regulaminy, czy to OpenAI'a, czy Copilot'a, czy MidJourney'a i na podstawie tych regulaminów my sobie badamy, czy coś jest nasze, czy nie nasze, czy cudze, czy w ogóle niczyje.
+ Więc jesteśmy naprawdę w takim bardzo przełomowym momencie styku prawa i technologii.
+ - No tak jak o tym mówisz, to moje pierwsze skojarzenie było takie, czyli prawo musi być zwinne, czyli musimy stosować takie agile.
+ - Właśnie, ale czy prawo jest na tyle elastyczne, żeby się tak dostosowywać do bieżącej sytuacji, czy mamy jakieś takie możliwości w prawie w ogóle?
+ - No to o tym możemy sobie powiedzieć, jak będziemy przechodzić sobie do szczegółów i sobie na przykład będziemy dyskutować na ten temat, czy coś wygenerowane przez AI jest nasze, cudze, czy niczyje,
+ problem z takimi próżniami prawnymi jest taki, że my możemy sobie interpretować to nawet z pewną dozą pewności powiedzieć, że jest tak albo inaczej,
+ a za 3 lata sąd jakiś najwyższy ożeknie, że jednak jest zupełnie inaczej, bo ci sędziowie często bardzo doświadczeni, a często również wiekowi do końca rozumiejący technologię mogą coś zinterpretować zupełnie inaczej.
+ Więc to są takie, prawo jest zwinne i daje możliwość lepienia trochę jak plastelina, ale na końcu jest ktoś, jakiś autorytet, który rozstrzyga spór i on może tą plastelinę wyrzucić do kosza.
+ - Tak, coś sobie tak wyobrażam, budujesz sobie takiego fajnego ludzika, tutaj rzeźbisz wszystko i nagle ktoś przychodzi i tak ręką uderza w stół, nie przechodzi, spłaszczone, od nowa.
+ Ale fajnie, że zacząłeś ten temat właśnie generowania rzeczy. NLoyer, Generative AI, Copilot tak jak wspomniałeś, Mid Journey, Jasper, Top 9, multum narzędzi coraz więcej tak naprawdę widać.
+ Niedawno Microsoft przecież wspomniał, że będzie chciał podpiąć w sumie OpenAI do swoich narzędzi Office, do całego pakietu i to wszystko pokazuje, że to generowanie będzie istotne.
+ My widzimy w naszej pracy, ludzie z którymi my pracujemy, nasi programiści, nasi pracownicy wprost się pytają, mogę wykorzystać ChartGPT do wygenerowania testów, mogę wykorzystać ChartGPT do wygenerowania jakiejś tam infrastruktury,
+ mogę korzystać z Copilota, żeby tak naprawdę wydajniej pracować i szczerze czasami ja i Andrzej tak siedzimy i w sumie to nie wiemy, nie wiemy czy możemy.
+ Ale tu są jeszcze dwa aspekty, bo jeden to jest generowanie tego kodu, że poprosimy ChartGPT żeby on coś wygenerował, a drugi aspekt jest wklejanie tam naszego kodu, który tak naprawdę tworzymy dla klienta,
+ bo to jest ten szkod komercyjny, który sprzedajemy dalej. No i jak te dwie rzeczy tutaj działają tak naprawdę.
+ Dotykacie bardzo ciekawych i takich kwestii, które nie są takie oczywiste z jednej strony, ale parę problemów poruszyliście.
+ Pierwszy taki problem z AI jest taki, czyje to jest, jeśli zostanie coś wygenerowane przez AI. Jest taka śmieszna, ciekawa sprawa, śmieszna i ciekawa.
+ Sprzed wielu lat małpy, którym fotograf dał selfie sticky, porobiły sobie zdjęcia, selfie i później ten fotograf rościł sobie prawa do tych zdjęć,
+ które były szeroko wykorzystywane, chciał pieniądze za te zdjęcia i sądy uznały, że on nie jest autorem tych zdjęć, mimo że wyposażył te małpy w oprzyrządowanie.
+ I podobnie jest chyba sprawa sprzed kilku miesięcy chyba z jesieni 2022 roku, gdzie dziewczyna zgłosiła, próbowała uzyskać IP,
+ patentowalny IP na coś tworzonego częściowo przez nią i częściowo przez midjourney i urząd patentowy amerykański przyznał jej ograniczone prawa uznając,
+ że to co stworzyło midjourney nie jest jej, jest niczyje, jest cudze. Inaczej, jest niczyje właśnie, nie cudze.
+ Wszystkie przepisy do tej pory, na których się opieramy mówią, że to człowiek musi być kreatorem, twórcą, żeby powstał utwór, żeby powstało coś,
+ co wynalazek, znak towarowy, logotyp, jeśli coś jest stworzone nie przez człowieka, to nie ma, oczywiście istnieje sobie, jest obrazkiem, jest tekstem, jest programem, ale nie ma autora w rozumieniu takim prawnym.
+ I teraz wchodzimy w takie już duże szczegóły i zawiłości, gdzie jest ta granica? Czy jeśli poproszę chat GPT dam mu bardzo szeroki input, prompta, napisze bardzo szczegółowo
+ i proszę właściwie tylko o sprawdzenie go, no to niemal każdy z nas powie, to jest twoje, dostałe, to był jakiś rodzaj proofreadingu, korekty, czegoś,
+ ale jeśli ten chat dopisze nam właściwie, stworzy nam coś nowego, albo nie wiem, journey w oparciu o nasz tekst stworzy obrazek, albo copilot w oparciu o komendę tekstową stworzy kod,
+ no to już jest stworzone przez sztuczną inteligencję. I oczywiście wszystkie regulaminy tych serwisów mówią o tym, że przenoszą na ciebie prawa do outputu,
+ do tego co wychodzi, wyskakuje czy z czata GPT, czy z copilota, ale to ty masz prawa do tego obrazka, czy do tego tekstu kodu jako takiego,
+ czyli tego tekstu kodu, ale nie masz praw autorskich do samego rozwiązania. Na przykład GPT wymaga transparentzji, regulamin GPT mówi, musisz transparentnie pokazywać
+ części, które są wygenerowane przez czata. Oczywiście tego nie robimy, oczywiście niemal nikt tego nie robi, śmiejemy się wręcz z takich komend, to zostało napisane przez chat GPT,
+ to nie zostało napisane przez chat GPT, ale regulamin wymaga transparentzji, więc pewnie przyszłość pokaże, wyobrażam sobie takie sytuacje, gdzie nie tylko będziemy pokazywać nasze utwory
+ na przykład i utwory open source, z których korzystaliśmy, tak jak to dzisiaj się dzieje przy naszych badaniach, jakiś due diligence, ale będziemy pokazywać nasze utwory
+ open source'owe, licencje, z których korzystamy części kodu open source'owego, który zaimplementowaliśmy i kod, który został napisany przez AI'a. Czy to źle? Nie, myślę, że to dobrze i myślę, że to będzie przyszłość.
+ - Ale w sumie ciekawą rzecz właśnie powiedziałaś, bo to znaczy, że technicznie, załóżmy, że my programiści lubimy pisać testy, raczej w sumie nie lubimy ich pisać, bo to jest praca, która nas często wkurza, ale mamy kod, musimy do niego stworzyć testy,
+ więc pierwszym takim podstawowym pomysłem, który ma każdy, wrzucam mój kod do czatu GPT, on mi wygeneruje testy. Więc tego, co tak teraz powiedziałaś, to ja wywnioskowałem, że gdzieś tam na samej górze tego pliku, który potem powstanie,
+ to technicznie powinienem wpisać tam w komentarzu wygenerowane przez czat GPT, żeby było wiadomo, że to tak naprawdę zrobił czat, a nie do końca ja, bo to jest w sumie, prawda, jest taka, że w większości przypadków
+ naszym celem, przynajmniej programistów, jest zrobić coś takiego, że my w sumie to tam mało co będziemy musieli zmieniać, że my tam, nie wiem, pojedyncze linie dostosujemy, ale jednak cała ta główna robota to rzeczywiście zostanie wykonana przez AI, nie, przez generative AI, tak żeby aż tak bardzo się nie napracować.
+ Ale wiecie sam efekt. - Myślę, że tak może być, znaczy to jest taka dyskusja, którą już toczyliśmy, czy tester jest współautorem rozwiązania. Na tle podatków na przykład, to była bardzo ciekawa i polskiego ładu wchodzącego, to była bardzo ciekawa dyskusja, czy tester jest współautorem programu, albo przy stosowaniu ulg podatkowych.
+ Wiem, że mój zespół podatkowy się głowił i uzasadniał niektóre stanowiska, ale jeśli OpenAI tylko testuje, nie dopisuje, no to myślę, że nie jest współautorem, a jeśli daje ten kod i dużą część, no to zastanawiałbym się, czy nie jest tym współautorem.
+ Co samo złe w sobie nie jest, przecież są już artykuły naukowe, gdzie chat GPT był wymieniany jako współautor. Problem jest jedynie w prawach, w IP do tego, więc jeśli, myślę, że parę lat temu mieliśmy problem z przekonaniem klientów firm software'owych do tego, żeby akceptowali zapisy o tym, że część kodu nie jest własnością, nie będzie ich własnością, bo jest, bo software house korzysta z licencją open source'ową.
+ Klei swój kod z rozwiązaniem open source'owym. Dzisiaj to jest powszechnie akceptowalne, czasami klient chce tego, żeby mu wymienić, albo żeby zapewnić, że korzystasz z licencji takich permissive, a nie jakichś tam wirusowych i to wystarcza.
+ Myślę, że za może rok, a może trzy lata takim zwyczajnym zapisem w umowach będzie pokaż część kodu, którą ty napisałeś, pokaż część kodu, która jest open source'em, permissive open source, a co jest napisane przez AI.
+ Powstają takie, wiecie, zagadnienia bardzo szczegółowe, czy piszą coś za pomocą open AI'a, ja mogę nadać temu licencję open source'ową na przykład, no bo skoro to nie jest, to jest niczyje, no to czy można open source'ować coś i upoważnić innych do korzystania.
+ No to są takie dyskusje myślę, które dzisiaj się toczą i pewnie gdzieś tam zostaną, za jakiś czas ktoś gdzieś mądry właśnie rozstrzygnie to w jakimś sądzie amerykańskim.
+ Ok, a właśnie jakie to może nieść jeszcze za sobą konsekwencje, powiedzmy, że wygenerowaliśmy pół aplikacji w czacie GPT, po czym tą aplikację sprzedaliśmy do klienta, czy jakoś długofalowo to może nieść za sobą jakieś konsekwencje, że nagle hej słuchaj nie możesz tego sprzedawać albo pół twojej aplikacji, która teraz przynosi miliardy dolarów rocznie jest po prostu własnością open AI albo kogokolwiek innego.
+ Bardziej bałbym się tego, że pół aplikacji będzie niczyje, bo nie ma do niego IP, a skoro ty nie miałeś IP nie mogłeś przenieść na klienta tego IP i klient nie ma IP, więc nie może teoretycznie zakazać korzystaniu innych z tej części kodu.
+ Więc to są takie, to są problemy, które dzisiaj prawnicy, nad którymi dzisiaj prawnicy dyskutują i to jest ta próżnia, którą dzisiaj kleimy, doklejamy do niej stare przepisy, które nie przewidywały tych rozwiązań, ale na razie konsekwentnie przyjmuje się, że AI nie może przenosić IP, nie może wytwarzać własności intelektualnej jako takiej, może tworzyć oczywiście obrazki,
+ kody, softy i tak dalej, ale nie ma do tego IP, ale poruszyłeś Andrzej jeszcze jedną rzecz, wrzucam swój kod i co się z nim dzieje i AI go przerabia.
+ W jaki sposób ten kod też wykorzystuje i oczywiście regulamin na przykład czata GPT mówi o tym, że ty zachowujesz swoje pełne prawa do inputu, oni to tak nazywają inputem, czyli tego co wrzucasz, oczywiście może być tak, że ty nie masz tych praw i wrzucasz cudzy input, no ale to wtedy łamiesz te regulaminy do przesługiwania, których się zobowiązujesz.
+ - Ale w IT tak nikt nie robi przecież.
+ - No pewnie, że tak, ale ta czarna owca jedna może dzisiaj nas słucha i przestanie to robić, wrzucasz swój kod, no i co się z nim dzieje, w jaki sposób jest wykorzystywany.
+ Dziś regulaminy, które obowiązują OpenAI'owe mówią o tym, że rozróżniają kod wrzucany, czy kod, czy treść input wrzucany przez API i non API, GPT mówi czy OpenAI mówi o tym, że treści nie wrzucane przez API mogą wykorzystywać dla celów poprawy własnych usług.
+ Co ciekawe, treści wrzucane przez API, oni mówią nie będziemy wykorzystywać dla poprawy własnych usług, trenowania, są przy innych Large Language Models wielkie dyskusje w internecie, jakie dane są wykorzystywane do tego, aby trenować te modele.
+ Copilot chyba został pozwany w końcówce 2022 roku przez twórców, którzy powiedzieli korzystacie z naszych utworów dla własnych celów komercyjnych, jakimi jest korzystanie z trenowania i korzystanie.
+ Dokładnie tak było. Tam w sumie były dwa aspekty. Jedno to było właśnie trenowanie, ale drugie to było, że Copilot w ogóle nie patrzył na licencje i tak naprawdę technicznie to mogłeś przypadkiem skończyć z kodem, który albo był jeden do jeden, albo był podobnym z jakiegoś utworu, który miał licencje wirusowe.
+ I tak mogło się skończyć i właśnie o to, z jednej strony twórcy się tak naprawdę walczą o to, że ktoś bez mojej wiedzy zaczął wykorzystywać mój kod, a z drugiej strony o to, że potencjalnie ja w sumie nie wiem czy kod, który tam trafia, czy to czasem nie jest czyjś kod, a co za tym idzie, że w sumie łamie jego licencję.
+ Tu dotykamy dwóch kwestii. Po pierwsze łamania licencji, czyli działania niezgodnie z upoważnieniem. Co ciekawe tak jak powiedziałaś, wirusowa licencja, GPL zawirusowuje później każdy rodzaj, wszystko co z czym się łączy.
+ Czyli ty coś piszesz bazując na tym kodzie, sprzedajesz to w cudzysłowie swojemu klientowi, a ten klient nie wie, że ma rozwiązanie zawirusowane i teoretycznie powinien każdemu dostępnić swój kod, kto zażąda i nie może, nie powinien komercyjnie z niego korzystać.
+ Na przykład to może prowadzić do takich sytuacji, ale druga rzecz jest taka, że wrzucając taki input często działamy będąc klientem, czy my na przykład w oparciu o tajemnicę adwokacką, czy wy często na podstawie NDA-ki jakieś wrzucacie input i nagle OpenAI korzysta z niego dla trenowania swojego modelu.
+ Google korzysta, żeby trenować swój model i tak dalej i tak dalej. Oczywiście mówimy teoretycznie o samym zjawisku. No i co wtedy, łamiemy NDA naszego, łamiemy naszą tajemnicę adwokacką?
+ Znowu długa dyskusja i są tacy, którzy mówią tak, łamiecie, nie powinniście tego wykorzystywać, powinno, jedynym dopuszczalnym rozwiązaniem są rozwiązania jakieś on-premises, zamykające dostępy do takich bibliotek, albo są tacy, którzy mówią nie, w żaden sposób, no bo następuje jakaś anonimizacja w toku, w blocie i nie naruszane są te tajemnice.
+ Ciekawe rzeczy jest takie, znowu ta próżnia, znowu łapanie, doklejanie do nowych technologii, starych przepisów.
+ No ale to jest tak jak mówisz, w sumie to daje do myślenia, bo wiesz, z jednej strony jasne, możemy sobie postawić lokalnie, spróbować zbudować taki model swój, ale ten model nie będzie aż tak dobrze wytrenowany, nie będzie aż tak efektywny, jak jest przed GPT, albo OpenAI.
+ Prawda jest taka, że przed tym modelem było wielu, którzy próbowali i jednak nie mamy aż takiego sukcesu.
+ Co by nie mówić, przed GPT w ciągu chwili zdobyło taką popularność, że z dnia na dzień tam przecież te słupki urosły kosmicznie.
+ Nagle wszyscy zaczęli się interesować i wszyscy stwierdzili, ja to chcę, ja to chcę, ja to chcę, ja to chcę.
+ Chcę tak to wykorzystać, chcę tak to wykorzystać.
+ Fakt, że nawet powiedziałbym, świat prawniczy się tym zainteresował, właśnie, kurczę, any lawyer, dla mnie to jest świetny przykład tego, jak AI, co tak naprawdę się, tego co się wydarzyło,
+ że nagle wszystkie branże stwierdzają, ok, to jest rzeczywiście coś, w co warto zainwestować, na co warto spojrzeć.
+ Natomiast jak mówisz, to generuje po prostu szereg różnych takich otwartych pytań teraz, które najwyraźniej, to nie jest tak, że dostaniemy jednoznaczne odpowiedzi,
+ że jednak będzie trzeba troszkę tutaj w tej takiej strefie, nazwijmy to szarej, niczyjej, trochę się poruszać i różne rzeczy konsultować, przynajmniej tak to widzę w tym momencie.
+ W Stanach odpowiedzią na to jest taka koncepcja fair use, czyli możesz używać czegoś cudzego tak długo dopóki to jest fair use, to jest taka furtka bardzo szeroka, bardzo otwarta i którą można elastycznie dostosowywać.
+ Amerykanie są mistrzami świata w tym, bo przecież mają konstytucję, która obowiązuje przez 220 ponad lat i gdzie nie było wielu rzeczy,
+ a oni w konstytucji znajdują dzisiaj odpowiedzi na to, czy można podsłuch założyć, czy policja może założyć podsłuch w cudzym samochodzie w akcie prawnym z końcówki XVIII wieku,
+ więc myślę, że to fair use, każdy z nas zgodzi się, że używanie AI, które poprawia usługę, polepsza sytuację człowieka, działa etycznie, byłoby fair.
+ I teraz pytanie, czy biznes podąży w stronę tego fair czy unfair? No my dlaczego założyliśmy tego nlojera? Po to, żeby po pierwsze obniżyć koszty dla ludzi, dla klientów, moim takim celem podstawowym,
+ którymi przyświeca jest udostępnienie prawa możliwie szeroko ludziom, no bo to jest nie fair, że prawnicy są takimi magami, którzy opowiadają, tłumaczą mądrymi maksymami przepisy,
+ tak nie powinno być, fajnie jakby był program, który by każdemu wyjaśnił, w jaki sposób może te przepisy aplikować, zwłaszcza, że od każdego wymaga się tego, żeby znał prawo, są takie maksymy, nie znajomość prawa szkodzi.
+ Jak masz spór, to później przyjdzie do Ciebie policjant czy prokurator, ale nie wiedziałeś, no przecież są przepisy, więc to jest taki cel, który nam przyświeca budując tego nlojera.
+ Ale druga rzecz, no to jest takie chęć zadbania o własną wygodę i jako prawnika, czyli właśnie tego, o czym już na początku mówiłem wam, niechęć pracy z powtarzalnymi, nie wiem, 27 umową taką samą,
+ z 30 NDA, z 50 umową SLA podobno, z dostosowaniem warningów w jakimś prostym dokumencie do czegoś, więc my chcemy przywrócić radość pracy prawnikom, to jest nasz cel.
+ Ok, Michał, a to ja miałbym tutaj pytanie, bo teraz tak, pojawił się czad GPT i wszyscy nagle, o la Boga, programiści zaraz nie będą potrzebni, nie, w ogóle wszystko będziemy generować w czacie, programiści nie będą potrzebni.
+ A jak to się odbija właśnie na branży prawniczej? Czy też są takie, wiesz, zagrożenia, że skoro możemy połowę rzeczy zrobić w AI, to może tych prawników będzie potrzeba mniej niż obecnie ich, wiesz, zatrudniamy, żeby sprawdzać te wszystkie umowy itd.
+ Jest takie zagrożenie, jest jakaś taka, wiesz, postrzeże obawa w środowisku prawniczym?
+ To środowisko dzieli się na dwie grupy. Pierwsza grupa, która w ogóle nie wie, że coś takiego istnieje i nie spodziewa się nadchodzącego kataklizmu.
+ I parę tygodni temu wrzuciłem filmik, który gdzieś tam nagrałem i napisałem, że w ciągu kilku lat prawnicy nieznający się na technologii utracą swoje miejsca pracy, przestaną być potrzebni, zostałem przez tę grupę trochę zwyzywany, trochę nazwany osobą, która chyba jest oderwana, żyje w swojej bańce.
+ I jest druga grupa, która dyskutuje na ten temat dość żywo. Ja uważam, że tak nie będzie, że nie zastąpi prawników AI, ale zastąpi, oczywiście, jeśli ktoś jest prawnikiem, który tylko pisze pozwy i robi to na maszynie, na papierze, no to zostanie zastąpiony.
+ Ale czy to on zostanie zastąpiony? Nie, jego praca, on jak jest bystry, mądry, fajny i chce podążać zgodnie z trendem, to się przebranżowi trochę, bo to nie wymaga przebranżowienia całkowitego.
+ I dzisiaj nasza praca, moja praca polega na i wykonywaniu prostych, codziennych, powtarzalnych czynności i polega na tym, że opracowujemy strategiczne przekształcenia, opracowujemy jakieś koncepcje, planowania dla spółek.
+ Praca nowoczesnego prawnika, nowoczesny prawnik powinien nie myśleć o tym, że robi prawo, nowoczesny prawnik uczestniczy w robieniu tego produktu na końcu, trochę jak software house, on nie pisze kodun, tylko on uczestniczy w wyprodukowaniu produktu dla swojego klienta.
+ Jeśli to zrozumie, to się idealnie wpasowuje, więc ja jakby mi odeszło te 50% powtarzalnych czynności, to ja te 50% mojego czasu jestem w stanie poświęcić naprawdę na jeszcze większe, głębsze, czy efektywniejsze zbadanie tych rzeczy strategicznych i ci, którzy się tego nie boją, to jest właśnie ta grupa, która myśli o tym, że łatwo te czynności powtarzalne wywali do kosza,
+ i zajmie się naprawdę ciekawymi rzeczami. Ci, którzy się boją, to są tacy ludzie, którzy pewnie boją się różnych innych zmian. Myślę, że to jest taka normalna dyskusja o obawach dotyczących przyszłości.
+ Ale ja się zgadzam. Sorry Andrzej, że ci wchodzę. Ja myślę, że nawet u nas w IT jest tak samo. Są dwie grupy. Jedni to postrzegają jako szanse, że w końcu nie będę musiał robić tego powtarzalnej, tych rzeczy, które po raz kolejny setupować projekt, po raz kolejny napisać to i to.
+ Te osoby tak naprawdę przeniosą ten czas, który poświęcają na te rzeczy. My jesteśmy takimi fanami automatyzacji. Wszystko, co się da zautomatyzować, powinno być zautomatyzowane. AI to jest kolejny poziom automatyzacji pod tym względem.
+ Te osoby po prostu przeniosą ten czas, który poświęcały na robienie tych rzeczy, które do tej pory nie były zautomatyzowane, przeniosą go na coś innego.
+ Natomiast cała grupa osób, które do tej pory robiły głównie te rzeczy, które da się teraz zautomatyzować, to one będą cały czas przerażone tym pojawieniem się takich rzeczy.
+ Ok, bo to jest rzeczywiście moja praca. Natomiast ja jednak jestem tutaj optymistą. Myślę, że fakt pojawienia się właśnie takiego asystenta, ja sobie to zawsze porównuję do code review, tego naszego procesu oceny czy dane rozwiązanie jest ok.
+ Ja je zrobię z mojego doświadczenia. Spojrzę na rzeczy, które ja znam, z którymi miałem do czynienia. Andrzej, jak ze mną razem robi code review, to ma trochę inne doświadczenia, więc wspólnie trochę się będziemy przenikać, damy inne punkty widzenia.
+ Ja i tych punktów widzenia ma nie dwa, nie trzy, nie dziesięć, nie sto, tylko prawdopodobnie zostało nauczone takim milionami czasami przypadków. Więc to jest tak, jakby współpracować z milionem innych osób, które robią Ci w tym momencie code review na pewnych zasadach.
+ I wybierają te najlepsze najbardziej zgodne z jakimiś dobrymi praktykami uwagi.
+ Dokładnie. I teraz ja sobie wyobrażam, że właśnie każdy asystent, czy to NLoyer, czy Copilot, czy nawet Grammarly, wszystkie te narzędzia tak na pewno na bazie swoich doświadczeń, doświadczeń innych ludzi, ale też wniosków, które same wyciągają, to one w sumie powodują coś fajnego, że ja nie muszę kontaktować się z milionem osób, żeby każdy mi zrobił recenzję czegoś,
+ tylko to ejaj za mnie to robi, agreguje i mówi, wiesz co, na podstawie 900 tysięcy zapisów to raczej powinieneś zrobić tak i tak w tej sytuacji.
+ No to my tworząc tego NLoyera to co zauważyliśmy po wielu rozmowach z prawnikami polskimi, amerykańskimi zauważyliśmy, że brakuje nam takich wingmanów często, nie wiem, osób, do których właśnie możemy odbić myśl. Ja na przykład mam tak, żeby dojść do jakiegoś pomysłu niekoniecznie muszę nawet radę mieć czyjąś, ale wypowiedzieć czasami rzeczy głośno.
+ I te programy, ci asystenci oparci na AI, oni dają właśnie, mogą być takimi wingmanami naszymi, kimś z kim zbijemy naszą myśl taką i czasami ją potwierdzimy i to jest świetne rozwiązanie.
+ Ale z takich ciekawych dyskusji, no to u nas, u was i u nas w branży toczy się dyskusja czy to nie zabije juniorów na przykład, czy junior będzie dalej potrzebny, czy ten czad, czy NLoyer nie będzie asystentem, który zabije asystenta prawnego, paraligala, czy juniora programistę.
+ I to jako anegdotę wam powiem, że najlepszymi w obsłudze tego naszego softu są właśnie najmłodsi ludzie u nas w firmie.
+ Oni się tak znakomicie adaptują do AI, do promptowania, do tworzenia coraz lepszych promptów, to jest niesamowite i dlatego myślę, ja jestem optymistą, nie zabijemy ani asystentów, ani paraligali, ani juniorów programistów,
+ tylko, tylko zmienimy ich sposób działania.
+ - Ja kiedyś wypowiedziałem to takie słowa, że najlepszym programistom no code będzie moja siostrzenica i dalej to powtarzam.
+ - Tak było, potwierdzam.
+ - Że jednak te młodsze osoby, które będą z tym dorastać, one odkryją sposoby wykorzystania takie, o których my nawet nie mamy pojęcia, żeby tak się dało zrobić.
+ Ja dopiero niedawno dowiedziałem się, że w czacie GPT można zrobić te Act S i że tak naprawdę to zmienia kontekst.
+ I jestem pewien, że osoby, które właśnie młodsze, które od razu się tym zainteresowały, na to spojrzały, to one pewnie już to wiedziały od dawien dawna i tak patrzą na mnie, stary dziadek.
+ - To jest normalne.
+ - Jak ty chcesz bez tego pracować stary.
+ - Tak, czyli tak krótko patrząc po naszych branżach, to chyba wszędzie staramy się tego AI wykorzystywać jako wsparcie, a nie zastępowanie nas.
+ I u prawników, i u deweloperów wygląda to bardzo podobnie.
+ - Myślę, że tak. Dostajemy asystentów, którzy są szybcy, nie męczą się, ale nie możemy popaść w łapkę komfortu.
+ Czyli musimy zawsze pamiętać, że to jest ten asystent, którego na końcu trzeba zweryfikować.
+ Jeszcze dzisiaj pytanie, czy za rok nas jednak nie zaskoczą i nie będą nieomylni, ale czuję, że nie.
+ Dobrym przykładem są licencje w IT, gdzie nie jest w stanie na dzisiaj sztuczna inteligencja rozpoznać oparcia o jaką licencję,
+ czyli powiązać tego legala z IT i podobnie u nas nie zna AI całego kontekstu, dlaczego dana umowa jest pisana w taki sposób.
+ Przecież umowę na napisanie softu można stworzyć bardzo bezpieczną dla software house, gdzie wyłącza się odpowiedzialność,
+ gdzie te prawa są przenoszone po zapłacie, albo bezpieczną dla kontrahenta, który mówi od razu chce przeniesienia pełni praw.
+ Jedna firma chce nie wiem zasuwać szybko do przodu, tylko przychodu, jak najkrótsze umowy, jak najprostsze,
+ inna jest już w innym stadium i chce bezpieczeństwa, rozbudowanych regulacji i to człowiek na dzisiaj zrozumie tego klienta
+ i dopiero przekaże AI-owi co ma napisać i myślę, że to dzisiaj jesteśmy na tym etapie.
+ Nie sądzę, że to się zmieni, ale już rzeczywistość mnie tyle razy zaskakiwała, że może za parę lat będzie klient mówił do softu
+ i on będzie wypluwał mu jednak coś.
+ - Mamy Siri przecież, nie? - No mamy.
+ - Powiem tak, patrząc na to, co pokazało GPT-4, to nie zdziwię się, jak za parę lat rzeczywiście tak będzie,
+ skoro już teraz eksperymentujemy, że narysujemy sobie na kartce papieru stronę i dostaniemy HTML-a,
+ to myślę, że kolejnym punktem to będzie chat GPT w wersji mówionej.
+ Ja mówię, on analizuje i dostajesz takie lepsze Siri, lepszego tak naprawdę, albo lepszą Alexę,
+ że to nie jest tylko jakiś tam zestaw podstawowych koment, tylko wręcz dosłownie taki praktycznie naturalny organizm
+ mówiący praktycznie językiem naturalnym, analizujący to, co powiemy pod szerszym kątem.
+ To by było w ogóle ciekawe. Jestem bardzo podekscytowany tym, w którym kierunku to pójdzie.
+ Ja w ogóle kiedyś widziałem taki post, jak ktoś właśnie z branży IT, tak mi się wydaje, wrzucił taką wiadomość,
+ że za 10 lat AI nas zastąpi, po czym ktoś powiedział, że tak, że to nieprawda, na pewno to nie będzie za 10 lat.
+ I potem była odpowiedź, tak, już zgadzam się, to jest nieprawda, to nastąpi za 5.
+ Tak, więc wszystko przed nabij.
+ Dobra, to tak podsumowując, wydaje mi się, że tak jak właśnie powiedzieliśmy,
+ to nie do końca jest tak, że od strony takiej zagrożenia AI coś nam grozi,
+ przynajmniej w naszych branżach, to raczej będzie szansa.
+ Powiedzieliśmy o tych juniorach, jednocześnie myślę, że nie zmieni się do końca,
+ to nie jest tak, że juniorzy znikną, po prostu zmienią się rzeczy, które oni będą robić, sposób ich pracy.
+ Natomiast do wszystkich osób, które nas słuchają w kontekście prawnym,
+ dalej warto weryfikować, co nam wypluwa OpenAI, dalej warto uważać na to, co robimy.
+ Jak tutaj wspomnieliśmy, jest to troszkę taka strefa szara, niesprecyzowana,
+ więc trzeba tutaj od takiego dość bezpiecznej strony podejść.
+ Ciekawym przykładem było to Fair Use.
+ To jest tak, w sumie o tym nie wiedziałem, że jest to taki wartościowy punkt,
+ że potencjalnie w Stanach właśnie w taki sposób można tutaj rozwiązywać.
+ Myślę, że w IT raczej kierunek będzie taki, żeby coraz mocniej iść właśnie w tym kierunku.
+ Ja widzę po prostu, jak wszyscy deweloperzy są nastawieni, że więcej rzeczy generujmy,
+ więcej rzeczy zastąpmy, zautomatyzujmy, tak żeby nie spędzać tutaj niepotrzebnych godzin.
+ Zresztą to też widać po naszych klientach, po biznesie.
+ Klienci chcą, to jest w sumie jedna z powodów, o których Ty powiedziałaś,
+ żeby np. w przypadku Enelojera, żeby te usługi prawne były bardziej wydajne,
+ żeby to też obniżyć koszty.
+ To jest w sumie to, co nasi klienci mówią, że celem jest obniżenie kosztów.
+ Jeżeli jesteś w stanie coś zrobić szybciej, to czemu tego nie używać?
+ - Chociaż ten medal ma drugą stronę.
+ Jeden z prawników amerykańskich z Wielkiej Kancelarii, z którym rozmawiałem,
+ on mówi, że u nas w firmie poświęca się na NDA, a średnio 15 do 30 minut czasu.
+ I przychodzi klient i mówi, dlaczego tak mało się fokusujesz na mnie?
+ Dlaczego tylko 15 do 30 minut poświęcasz?
+ Więc on mówi, to będzie doskonałe narzędzie,
+ abym mógł powiedzieć, poświęcam 15 do 30 minut,
+ bo mam znakomity soft, który nieomylnie daje mi,
+ czy daje mi 99% pewność, że ta umowa jest OK, a prawnik to jedynie waliduje.
+ Więc o tym nie pomyślałem przed tą rozmową,
+ że to może być również uzasadnienie dla tego, aby człowieka aż tak mocno nie obciążał.
+ - Ale to jest racja, w sumie teraz tak...
+ Bo w sumie wiesz, raczej jesteśmy przyzwyczajeni do tego jako klienci,
+ że dobra obsługa to znaczy, że ktoś poświęca nam dużo czasu.
+ A my tu jednocześnie teraz odwracamy to i mówimy,
+ że jeżeli poświęcam tylko, nie wiem, 15 minut,
+ ale jednocześnie angażuję w to cały świat w postaci AI,
+ to w sumie poświęcam więcej tego czasu tak realnie,
+ ale numerycznie na papierze, no to panie, 15 minut,
+ to jak ty mnie traktujesz?
+ Ja jestem tym VIP, najważniejszym klientem, bez jaj.
+ Pytanie, czy to się później będzie przekładało na wysokość faktury,
+ wiesz, czy dalej będzie poleczony za godzinę, nie?
+ - Wiecie, to jest wielka dyskusja w świecie prawnym,
+ szukanie takiego złotego, tak jak w branży IT
+ szuka się złotego grala w postaci produktu zamiast usługi,
+ tak w branży prawniczej szuka się tego innego sposobu rozliczania,
+ aby nie godzinowego, nie stawki, razy czas, faktura i tak dalej,
+ tylko takiego fair dla obu stron, tak, żeby każdy był zadowolony,
+ a oderwać się od tego świata, czas, time and material.
+ I myślę, że to AI również będzie takim wyjściem na świat.
+ Będziesz super promptował, dostawał fajne odpowiedzi,
+ szybko zwalidujesz, więc będziesz mógł, a jednocześnie masz dobre know-how,
+ takie pozwalające tobie na rzetelne ocenienie,
+ czy to rozwiązanie pasuje klientowi
+ i nie będziesz musiał charge'ować za te 15 minut,
+ tylko za twoje, twój know-how, wiedzę
+ i trochę inaczej się od tego oderwać.
+ - Ewentualnie będziemy mogli charge'ować za ilość kilobajtów
+ bądź gigabajtów przetworzonych przez chat GPT.
+ To będzie nowa betryka.
+ Musimy to Andrzej opatentować, nazwiemy to jeden tab versus spacje.
+ Będziemy sławni.
+ - Zapamiętajcie, że współautorem jest.
+ - Wiedziałem, wiedziałem, że to... - Będziemy pamiętać.
+ - Ja myślę, że jak to opatentujemy, to jeszcze OpenAI się do nas zgłosi,
+ bo w końcu w tym odcinku rozmawialiśmy o OpenAI też.
+ Wszyscy, o których wspomnieliśmy, nagle się zgłoszą
+ i powiedzą, tak, my tu pomagaliśmy.
+ Gdyby nie my, to nie wpadlibyśmy się na to.
+ - Nie wpadlibyśmy się na to, tylko wszystko dzięki nam.
+ - Dzięki wielkie chłopaki za tę rozmowę.
+ Tutaj ja standardowo życzę takie pytanie dla naszych słuchaczy.
+ Jeżeli korzystacie czy do czatu GPT, czy z OpenAI w dowolnej postaci,
+ dajcie nam znać.
+ Jest kilka opcji, żeby to zrobić.
+ Możecie to zrobić na naszym mailu, podcast@tsh.io.
+ Możecie też wejść na naszego Discorda,
+ tsh.io/programowanko
+ i tam porozmawiać bezpośrednio ze mną, z Andrzejem
+ właśnie o tym, w jaki sposób wykorzystujecie AI,
+ bo to akurat nas bardzo interesuje.
+ Widzimy, że coraz szersza gama, tak naprawdę, narzędzi tutaj się pojawia.
+ Nie tylko w IT, ale również w branży prawniczej.
+ Wiemy o branży medycznej, wiemy o branży związanej z chatbotami, z copyrightingiem.
+ Widać, że to się coraz bardziej podoba
+ i coraz bardziej jest tak naprawdę otwarte i wykorzystywane.
+ Michał, ja bardzo dziękuję Ci za dołączenie do nas naprawdę kawał mocnej wiedzy.
+ Mam nadzieję, że na naszych słuchaczy to będzie coś, co też otworzy troszkę postrzeganie tego,
+ jak tak naprawdę patrzeć na AI,
+ ale też jak to jest powiązane z prawem, na jakie aspekty uważać,
+ na jakie aspekty tak naprawdę na jakich aspektach się skupiać.
+ Więc jeszcze raz bardzo dziękuję.
+ Adam, Andrzej, bardzo Wam dziękuję za dyskusję,
+ a słuchaczom bym powiedział, śledźcie tę dyskusję,
+ jesteśmy w takim przełomowym momencie, gdzie to się będzie zmieniać.
+ Śledźcie, bądźcie czujni,
+ żebyście za moment korzystali z tych wszystkich asystentów zgodnie z prawem i tyle.
+ - Ja myślę, że to będzie jeden z punktów, który my sobie z Andrzejem dodamy,
+ że od teraz, jeżeli potrzebny nam jest newsletter,
+ które takie rzeczy albo jakieś źródło, które takie rzeczy zbiera.
+ To jest kolejna rzecz, którą musimy stworzyć po tym odcinku.
+ Bo tak, żeby taki RSS-ik,
+ żeby wchodzimy na bieżącą informację,
+ że dzisiaj w prawie związanym z generative AI zmieniło się to.
+ - No to zaraz po odcinku z Michałem się dogadamy,
+ zrobimy jakąś wspólną platformę.
+ - Może jak ta sztuczna inteligencja przejmie kontrolę nad tą platformą i nie będzie dawać.
+ - Wygenerujemy tą platformę w czacie GPT, nie będziemy tego pisać przez Michał.
+ - Albo po prostu musimy wrócić do podstaw
+ i po prostu ten newsletter będzie wysyłany w formie takich prawdziwych listów,
+ a będzie odcięty od internetu.
+ Andrzej, jak tam, masz jakieś kontakty w Poczcie Polskiej,
+ bo musimy kogoś załatwić, kto nam będzie wysyłać.
+ - Film pościem kogoś znalazł, ale to...
+ - Dostawa do paczkomatu, to też jest...
+ Dobra chłopaki, dzięki wielkie jeszcze raz za ten odcinek.
+ Słuchaczom bardzo dziękuję za to, że zostali z nami do samego końca.
+ Standardowo zachęcamy do zostawiania komentarzy.
+ Jeżeli macie jakieś pytania w ogóle związane z prawem,
+ to zostawiajcie komentarze, piszcie na maile.
+ My będziemy prawdopodobnie wykorzystywać Michała po to,
+ żeby nam pomógł odpowiedzieć, jeżeli będzie coś bardziej skomplikowanego.
+ Zostawiajcie lajki, suby, wszystko to tak naprawdę to są rzeczy,
+ które nas motywują do tego, żeby jeszcze więcej nagrywać,
+ żeby też widzieć, jakiego typu kontent wam się podoba.
+ No i co, do usłyszenia w takim razie.
+ - Cześć. - Trzymajcie się, hej.

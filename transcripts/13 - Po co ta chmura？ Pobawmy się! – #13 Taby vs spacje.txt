@@ -1,0 +1,257 @@
+ Witam Cię w podcaście "Tabby vs. Spacie",
+ miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef dział Frontend w The Software House.
+ Andrzej, gdzie hostujesz swoje aplikacje?
+ Na Amazonie.
+ Czyli jesteś chmurowy.
+ Można tak powiedzieć, nie wiem czy mnie nie obrażasz.
+ Nie, to nie jest, jak najbardziej to nie było moim celem Cię obrazić.
+ Natomiast chciałbym, tak myślę, że fajnie by było dzisiaj pogadać właśnie o tym,
+ dlaczego warto w ogóle myśleć o chmurze,
+ albo jakie też tak naprawdę są ryzyka, które się z nią wiążą.
+ W szczególności w kontekście różnych, niedawnych wydarzeń,
+ które miały miejsce, o których myślę, że do których też dojdziemy.
+ Tak jest.
+ No dobra, to Andrzej, czemu w ogóle przeszedłeś na AWS-a?
+ Bo podejrzewałem, że wcześniej miałeś jakiś, nie wiem, podbiórkiem ukryty serwerek.
+ No tak, już nawet chyba kiedyś w jakimś odcinku opowiadałem.
+ Tak, kiedyś właśnie miałem podbiórkiem, później miałem jakiś wykupiony, wiesz, hosting online,
+ w sensie wykupiony serwer online.
+ No ale wiesz co, wygoda chmury i może nawet nie z samego AWS-a,
+ ale też rzeczy typu Versel, nie Versel, które pod spodem gdzieś tam korzystają z AWS-a
+ i z wszystkich dobrociwstw, jakie tam to daje.
+ Czyli ta wygoda, możliwość skalowalności,
+ nie muszę się przejmować żadnymi update'ami tych maszyn pod spodem, żadnym security itd.
+ Mam to po prostu out of the box.
+ No to jest po prostu dla mnie must have w dzisiejszych czasach.
+ Czy masz to bardziej na EC2-kach czy wręcz poziom wyżej?
+ Wręcz poziom wyżej i bardziej bym tu właśnie, jeśli chodzi o aplikacje frontowe,
+ to na pewno, wiesz, przy małych aplikacjach jakiś Versel, tego typu rzeczy,
+ które wiem, że pod spodem i tak działają na EC2-kach,
+ ale mnie to już wtedy nie dotyczy, tak?
+ Płacę za to trochę więcej, ale mam komfort i wygody działania.
+ Bo właśnie to mnie zastanawia, nie?
+ Bo chmura, tak żeby to tak szerzej tutaj trochę pójść,
+ chmura może być rozumiana na wiele różnych sposobów, nie?
+ On-premise ma tylko jedną definicję, nie?
+ To jest albo coś, co znajduje się w twoim data center,
+ gdzie sam masz jakiegoś administratora, bądź sam, po prostu chodzisz tam,
+ przepinasz kabelki, ewentualnie twoim data center jest twoja piwnica, nie?
+ I tam masz ukryte swoje serwery, po, nie wiem, jakiś stary komputer wpięty z zainstalowanym,
+ jak to się nazywało, Krasnal, tak?
+ - Ojej. - Ten serwer www.
+ I hostujesz swoje, czekaj, PHP BB by Przemo, tak?
+ - O, tak. - Dokładnie, nie?
+ Że kiedyś to wyglądało tak.
+ Potem tak naprawdę, co, pojawiły się VPS-y, o ile pamiętam, nie?
+ No, czyli możliwość wykupienia sobie tego komputera już w prawdziwej serwerowni, nazwijmy to tak, nie?
+ Jednak dalej tak naprawdę dużo rzeczy zależało od ciebie, nie?
+ Musiałeś aktualizować system operacyjny, musiałeś dbać o jakieś kwestie bezpieczeństwa.
+ Jeżeli coś było nie tak, to cię odcinali.
+ Tak, tak. No, jeżeli zużywałeś za dużo zasobów, to też cię odcinali.
+ - Dokładnie. - Także no tak, to było tak naprawdę wykupienie zasobów u jakiegoś dostawcy, nie?
+ No i potem pojawiła się tak naprawdę realnie chmura.
+ I tutaj w pierwszej kolejności co?
+ Pojawiły się trochę inne rozwiązania niż te, które znamy obecnie, nie?
+ Bo jeden z pierwszych systemów, serwisów, który tak naprawdę wszedł generalnie w chmurę,
+ no to były właśnie serwerki, nie?
+ Z tą różnicą, przykładowo, jeżeli ktoś ma Digital Ocean, to Digital Ocean,
+ tak zwane droplety, również nie wymagają od nas, że sami musimy dbać obowiązkowo
+ o każdy poziom systemu operacyjnego, nie?
+ Bo to też jest pewny poziom wirtualizacji.
+ Tam też dużo rzeczy jednak robią obecnie już za nas, nie?
+ A i to jest taka odpowiedź troszkę na EC2, nie?
+ Czyli, że OK, mamy nasz serwerek, natomiast...
+ No i stawiasz to też, to jest najważniejsze dla mnie,
+ że tam i tu i tu ustawiasz wszystko jednym klikiem, nie?
+ Proszę, taki system z takimi ustawieniami, proszę mi to ustawić, nie?
+ Tak, natomiast to jest bardziej takie podejście infrastructure as a service, nie?
+ Że wszystko spoko, ale jednak dalej musisz tym zarządzać.
+ Sam musisz kliknąć ten serwerek, musisz na niego wejść,
+ powiedzieć mu, co tam ma być wgrane i tak dalej.
+ Widzisz to, nie? Widzisz to i musisz mieć pewne, co?
+ Kompetencje, żeby móc tym tak naprawdę zarządzać, nie?
+ Dokładnie.
+ Natomiast to, co ty powiedziałeś, to idziesz jeszcze poziom wyżej, nie?
+ Idziesz tak naprawdę wręcz w kierunku platform as a service, nie?
+ Że nie interesuje cię, gdzie i w jaki sposób to będzie hostowane,
+ tylko mówisz, chcę zdeployować apkę nextową, nie?
+ Tak, dokładnie. I nie muszę płacić DevOpsowi albo sam się tego uczyć,
+ jeśli chodzi o te wszystkie elementy związane z serwerem.
+ Dokładnie, że nie potrzebujesz tak naprawdę mieć właśnie tutaj,
+ nie musisz sobie samemu tworzyć jakiejś własnej sieci,
+ tak naprawdę zakładaj, że wszystko to się dzieje pod spodem,
+ ty tylko mówisz, że chcesz to wrzucić, nie?
+ I takim rozwiązaniem też ciekawym, na przykład takim pasem jest znane przez wszystkich,
+ które też teraz zmieniło trochę politykę, Heroku.
+ O, tak, właśnie też o tym słyszałem, no.
+ No, że Heroku, Heroku było właśnie najsłynniejszym pasem,
+ bo to był dosłownie system, gdzie mówiło się, że dobra, mam apkę PHPową, zdeployuj, nie?
+ Ona tak już będzie miała bazę połącz, nie?
+ Tak.
+ No, do niedawna część rzeczy była darmowa, teraz z tego, co wiem, to...
+ Zdanych wywalili z darmowego tipa, więc to będzie bolączką dla niektórych ludzi na pewno.
+ No, prawdopodobnie nadszedł ten moment, żeby zastanowić się,
+ czy nie ma jakichś innych rozwiązań już teraz.
+ Ja ci powiem, ja sam mam tam jedną jakąś apkę, jak jesteś klon, Confluenza czy coś takiego,
+ gdzieś do czegoś to testowałem i faktycznie, no, muszę gdzieś to przenieść teraz,
+ bo z tego nie korzystam, ktoś tam czasami gdzieś na to spojrzy
+ i robi się to problematyczne.
+ Ale dzięki Bogu masz multum możliwości, bo chmura tak mocno wyewoluowała, nie?
+ Azure, GCP, AWS, ale też czereg innych systemów, wspomniałeś na przykład Versel, nie?
+ To jest dla mnie ewenement, bo bardzo dużo tych mniejszych providerów, takich usług,
+ oferuje właśnie jakieś Cloud Functions i tak dalej, i tak dalej.
+ Po czym jak wejdziemy głębiej, to okaże się, że gdzie to hostują?
+ Na AWS-ie.
+ Albo na jakimś GCP, albo na jakimś Azure. Tak naprawdę to wszystko są nakładki.
+ I teraz tak naprawdę wchodzimy w kolejny poziom chmury, nie?
+ Kiedy okazuje się, że jeżeli nie chcesz się bawić z tą, taką nazwijmy to trochę ko-byłą, nie?
+ Tych wszystkich rozwiązań, bo jednak AWS to jest pewnie z 200 ponad serwisów obecnie.
+ Podejrzewam, że GCP i Azure dokładnie tak samo, nie?
+ Zamiast próbować zrozumieć je wszystkie, to stwierdzasz, OK.
+ Tak, potrzebuję takiego, takiego rozwiązania, ktoś to już zrobił, przetestował, poustawiał
+ i nie musisz się ja tym przejmować, nie?
+ To jest w ogóle ciekawe, bo zauważysz, że większość tych takich dostawców swoich rozwiązań,
+ jak na przykład Versel i Next, jak na przykład jest taki framework Blitz.js.
+ I ostatnio się zorientowałem, że oni również postawili swoją usługę do deploymentu.
+ O, nawet powiedziałem.
+ Tak, jest normalny serwis, tam chyba nazywa się Flight Control, albo coś w tym stylu.
+ I generalnie on jest zrobiony z myślą o tym, żeby łatwiej deployować aplikacje oparte o Blica.
+ Po prostu wchodzisz, klikasz, chce Blica, OK, dobra, pyk, dziękuję, deployment, nie?
+ Działa, już dostępna dla Ciebie.
+ Tak, żeby to w kilka sekund, w kilka sekund tak naprawdę ogarnie.
+ No, to fajne.
+ Natomiast wszystkie te systemy, no...
+ Tracisz kontrolę nad infrastrukturą, zyskujesz tak naprawdę czas, nie?
+ Tak, ale no na pewno niesie to za sobą pewne ryzyka, bo musisz postawić na dobrego gracza też.
+ Musisz postawić na dobrego gracza, no i też jeżeli będziesz potrzebował coś mocniej wejść głębiej, zmodyfikować,
+ to będziesz mimo wszystko ograniczony przez tą wyższą warstwę abstrakcji, nie?
+ Więc tutaj trzeba znaleźć taki balans.
+ Ale fajnie, że poruszyłeś o tym, że musisz postawić na dobrego gracza, bo...
+ Zrobiłem to specjalnie.
+ Tak myślałem, bo co, przez lata jednak myśleliśmy, że chmura będzie taka w sumie stabilna, bezpieczna,
+ nic złego się nie stanie.
+ Nie było takich bardzo głośnych zamknięć konkretnych serwisów, usług, nie?
+ U providerów, aż nagle, ostatnio w sumie usłyszeliśmy o jednym dużym i jednym mniejszym, nie?
+ GCP Google kończy ze wsparciem usługi IoT Core.
+ Całego, tak naprawdę całego wachlarza tych usług, które według Googla jest wykorzystywane
+ tylko przez 72 osoby, 72 firmy.
+ Zamknijmy dużo.
+ Nie wiem, czy to jest prawdziwa liczba, bo tak nie wydaje mi się.
+ Musielibyśmy poznać definicję Googla, kto jest dla nich klientem na przykład.
+ Dokładnie. To wcale może nie...
+ Jak dla mnie to raczej będzie oznaczać 72 dużych graczy, takich naprawdę dużych,
+ a reszta to nazwijmy to takie płotki, które...
+ Nie warto ich nawet wymieniać w tych statystykach.
+ Tak, dokładnie. Natomiast jest to swego rodzaju szok mimo wszystko.
+ Szok, który prawdopodobnie właśnie takie dyskusje, czy warto jednak pchać,
+ czy warto jednak iść w chmurę, biorąc pod uwagę, że nagle coś ci wyłączą i musisz się przepinać?
+ No wiesz co, no jest to gdzieś te ryzyko.
+ Znaczy według mnie na pewno warto, bo dalej ta chmura ma więcej plusów niż minusów.
+ No właśnie, bo co, na pewno mamy o wiele większą skalowalność, nie?
+ Nie wyobrażam sobie teraz, pamiętam ileś lat temu jeszcze.
+ Za każdym razem, jak trzeba było coś zeskalować, to trzeba było kupić serwer, poskładać ten serwer.
+ Za każdym razem, jak się jakieś części, nie wiem, psuły, to trzeba było znowu zamawiać.
+ Tak naprawdę cała ta logistyka była problematyczna.
+ Potem tak naprawdę przeszliśmy spoko na jakieś dedyki i tak dalej, że ktoś inny tą infre za nas składał.
+ No ale w sumie to my musieliśmy dalej nią zarządzać.
+ Nie wyobrażam sobie po prostu wrócić do czegoś takiego, że mamy całe pomieszczenie wypełnione sprzętem tylko po to, żeby postawić aplikacje.
+ Szczególności, jeżeli te aplikacje skalują się jednak tak dynamicznie, jak to jest obecnie, że jednego dnia coś ma ruch kilka tysięcy,
+ a w ciągu tygodnia okazuje się, że przy dobrym marketingu już jest kilkaset tysięcy, nie?
+ I wtedy robi ci się bardzo, bardzo duży problem, nie?
+ No dokładnie. On-premise'y jednak tutaj są problematyczne.
+ Ale dobra, bo trochę dodajmy tutaj inną rzecz, bo to, że Google wyłączyło tę usługę, to nie jest tak, że oni przyszli turn off i martwcie się, nie?
+ Tak, dokładnie.
+ Oni dali ilość czasu na to, żebyś ty mógł się przenieść gdzieś indziej.
+ Natomiast właśnie pytanie, jak bardzo, to jest proste, bo z jednej strony możesz się przenieść gdzieś indziej,
+ z drugiej strony możesz próbować postawić właśnie usługi, którymi sam będziesz musiał zarządzać, nie?
+ Przykładowo, jeżeli potrzebujesz budować jakieś narzędzia IoT, to wiesz, zamiast stawiać sobie na serwis GCP-owy, Azure-owy albo Amazon-owy,
+ po prostu możesz sobie, nie wiem, postawić Cluster, Kubernetesa, wrzucić na niego jakiś system, który tak naprawdę będzie ci robić za to połączenie z IoT.
+ Ostatnio analizowaliśmy taki system, który nazywa się Scrumjet.
+ Też ciekawe rozwiązanie właśnie, które można postawić właśnie w sposób taki w pełni agnostyczny, służący do budowania takich data pipeline'ów.
+ Ciekawy temat, nie?
+ Natomiast to będzie wymagać od siebie mimo wszystko to, to już będzie wymagać posiadania pewnego zespołu, który będzie tą infią już zarządzać, nie?
+ Tu tak naprawdę wchodzimy w te tematy takie bardziej DevOpsowe, nie?
+ No właśnie, czasami może to nie być gra warta świeczki, a nie możemy poszukać takiej usługi u innego dostawcy.
+ No i właśnie tu znowu wchodzimy w temat multi-clouda, nie?
+ Coś, o czym wielu mówi, osobiście jeszcze się jakoś bardzo często, w większą skalę z multi-cloudem nie spotkałem.
+ Natomiast widziałem operacje, gdzie pewne serwisy są wykorzystywane do konkretnych rozwiązań, nie?
+ Że przykładowo, wiesz, Google ma BigQuery, jedną z fajniejszych baz do big data, nie?
+ I częste jest tak naprawdę mieszanie troszkę sobie tutaj, że tu mamy BigQuery, przetwarzanie pewne robimy tu i do tego BigQuery wysyłamy dane.
+ Natomiast sposób rozliczenia chmury i sposób jej działania jest troszkę tutaj bardziej skomplikowany wtedy, nie?
+ No tak, no musisz przekazywać swoje dane między dwoma dostawcami, co na pewno nie będzie tanie?
+ No na pewno nie będzie tanie i też pytanie, jak zapewnić tutaj bezpieczeństwo, nie? Trzeba sobie konfigurować tunele, połączenia pomiędzy tymi dwoma mimo wszystko różnymi sieciami, nie?
+ Tak, żeby te dane po prostu nie latały w taki bezwładny sposób, nie?
+ Ok, dobra, ale no bo tu mamy multi-cloud, nie? Czyli postawienie już tam rzeczy u różnych providerów.
+ No a co z migracjami? Jeśli chciałbym na przykład teraz zmigrować z tego IoT GCP-owego, to mamy alternatywę na AWS albo na Azure.
+ Tak, jasne, że mamy alternatywę, nie? Tylko pomimo, że ta alternatywa jest, to to wchodzi mimo wszystko w ten temat multi-cloud i wysyłania informacji pomiędzy, nie?
+ Bo wyobraź sobie...
+ Ach, no tak, bo przecież reszta aplikacji może mi zostać w GCP, nie?
+ No tak, dokładnie, bo co innego, gdybyśmy zdecydowali się na zmigrowanie w całości.
+ Przykład Google'a, mamy rok czasu, nie? Jeżeli to jest mała aplikacja, to rok czasu ją zmigruje, nie? Natomiast to jest niezłe przedsięwzięcie, nie?
+ Bo nie ma tak, że pomiędzy dwoma providerami, gdyby te... gdyby dwóch providerów miały dokładnie te same usługi, robiące dokładnie to samo, to wszyscy by wybierali portfelem, nie?
+ I wtedy doszłoby do takiej wojny cenowej. A jednak z tego, co tak zauważamy, to ludzie nie wybierają portfelem, tylko jednak...
+ Kompleksowością usług.
+ Tak, tak. Tym jak tak naprawdę możliwościami, nie? Które dana chmura daje, nie? I to oznacza tak naprawdę, że te usługi, no niestety się różnią.
+ Taki przykład. AWS ma usługę Step Functions, nie? Do budowania tych procesów biznesowych, to się tak naprawdę kłodzi takim jemlem.
+ Od niedawna Google też tą usługę ma. Nie nazywa się Step Functions, nazywa się troszkę inaczej. O ile pamiętam, to jest Cloud Workflow, coś w tym stylu.
+ I to jest ciekawy przykład, bo technicznie, jak wejdziemy na stronkę dokumentacje tego serwisu, to wręcz jest opisane, jak zmigrować ze Step Functions.
+ Bo wiedzą co robić.
+ Bo wiedzą, że większość tych... popularność Step Functions jest na tyle duża, że większość osób, które potencjalnie będzie chciało przejść, to będą właśnie z tego serwisu, a nie innego.
+ I to też można było, wystarczy wejść na Stack Overflow, najpopularniejsze pytanie, alternatywa dla Step Functions na GCP. Jest są piękne wątki, dawniej, jak to można było jakoś tam hackować, a teraz, że można przejść już na to.
+ Ale to jest jeden z lepszych przykładów, po prostu takich przyjemniejszych, bo większość usług, summa summarum, nie ma takich odpowiedników, a nawet jeżeli mają, nawet jeżeli nam się wydaje, na przykład, że nie wiem, kolejki na...
+ O, Pub/Sub na GCP działa tak samo jak na... jak Event Bridge na przykład na AWS. Tak nam się... tak może nam się wydawać, bo kurde, Pub/Sub i Pub/Sub, nie? To jest to samo, pattern ten sam, bez jaj, nie?
+ Myślę się, że od strony implementacji i funkcjonalności wygląda to kompletnie inaczej. U jednego coś zrobimy, u drugiego tego nie zrobimy. Jeżeli nasz system bardzo mocno jest... bazuje właśnie na tych takich smaczkach, nie? Danego Providera, to zastąpić je u drugiego jest mega ciężko.
+ I temu często tacy mocni cloud-architekci bardziej mówią, żeby projektować aplikacje do jakichś wzorców projektowych podejść, takich genericznych, a traktować te usługi jako klocki, które wypełniają nam implementacje, zamiast myśleć pierwo o usługach, a potem...
+ A potem aplikacji.
+ A potem aplikacje, nie?
+ Ok, dobra, czyli no to robi się to faktycznie problematyczne. No i teraz pytanie, czy jakbyśmy byli w tych 72 firmach, które żyją z tej usługi Google'a, czy nasze zaufanie do tej platformy będzie na takim samym poziomie jak wcześniej, czy jednak zdecydujemy się na migrację do konkurencji?
+ I pytanie, wiesz, kolejne, czy zaraz nie pojawią się jakieś rzeczy, że rynek będzie wymagał na dostawcach typu AWS czy Google, jakiejś gwarancji dostępności usługi przez x czasu, nie?
+ Czy to nie będzie jakaś tam kolejna rzecz, żebyśmy my mogli planować nasz biznes i wiedzieć, że ok, na tyle to będzie działać, mamy czas, albo nie, żeby budować aplikacje inaczej, żeby się ustrzec przed tym?
+ No to jest już bardzo, bardzo tutaj ciekawe zagadnienie. No i kolejna rzecz, czy takie rzeczy też się będą jeszcze dziać? Czy na przykład Google na tym coś straci, czy nie?
+ Ja jestem pewien, że Google może trochę stracić. I Azure i AWS od razu to naprawdę ruszyły. Działy marketingu od nich są jednak dość aktywne i już wiedzą, działy sprzedaży całej kampanie, które mają na celu pomóc właśnie zmigrować klientów z IoT Core'a Google'owskiego na dowolny inny.
+ No to już się pojawiło, nie? To bardziej pytanie właśnie, czy klienci stracą zaufanie do tej firmy, z którą na starcie to naprawdę rozpoczęli współpracę.
+ Ja raczej bym nie stracił zaufania. No my większość naszych usług mamy jednak na AWS'ie, nie? Więc raczej bym nie stracił zaufania do AWS'a tak długo, jeżeli nie wyłączyliby którejś z takich, nazwijmy to core'owych usług, nie? Gdybym któregoś dnia się obudził i by mi powiedzieli, że wyłączamy za rok EC2, wszyscy mają zmigrować na Fargate'a, to myślę, że bym się zastanowił, nie?
+ Bo mimo, że wiesz, technicznie wiem, że Fargate w sumie będzie dla mnie lepszy, bo będę musiał mniej rzeczy ogarniać, nie? Ale prawdopodobnie bym się zastanowił, bo to jest taki, wiesz, sygnał, że…
+ A czy wiesz co, ja bym na przykład to przyjął bardziej, jakby było na zasadzie przez najbliższy rok, nie można już dodawać w ogóle nowych EC2, nie? A potem macie dwa albo trzy lata na migrację na Fargate'ach, spoko.
+ Technicznie tak to działa, żeby tutaj dać więcej światła, technicznie tak to działa w przypadku Google'a, po prostu nie możesz stawiać nowych serwisów w oparciu o IoT Core, nie?
+ Bo ten, każdy z tych providerów ma mega dobrze przygotowany proces tej przekazywania zmiany, nie? Od momentu, kiedy to jest ogłoszone, nie możesz tworzyć tych usług już, nie?
+ Następnie przez konkretny okres czasu masz… te usługi będą działać, ale potem masz… musisz z nich uciec. Inny przykład. Bo nie musimy iść daleko mimo wszystko, to nie musimy odchodzić od… do sytuacji, że zmieniamy serwisy, nie?
+ Wystarczy nam tak naprawdę sytuacja, kiedy w trosce o dobro klientów podbijamy wersje środowisk, które mogą być uruchamiane, nie? Przykładowo teraz rozpoczęła się cała kampania mająca na celu spowodowanie,
+ że wszyscy użytkownicy Lambd na AWS-ie podbiją wersję runtime'u node'owego do co najmniej chyba wersji 14, nie? Albo 12, teraz nie jestem pewien, nie pamiętam, którą wyłączę, ale generalnie jedną wyłączają, a przestają ją wspierać, trzeba iść w górę, nie?
+ I teraz, proces wygląda dość prosto. Te Lambdy nigdy nie przestaną działać, one będą działać. Natomiast jeżeli nie zrobisz aktualizacji, to nie będziesz do wyższego runtime'u, to nie będziesz mógł zmienić ich kodu od któregoś momentu, nie?
+ Więc masz teraz czas na to, żeby zrobić, jeżeli używasz serverless framework'a, zmienić cyferkę z 10 na 12 albo z 12 na 14, koniec, nie? To raczej jest tak bezproblemowe w większości przypadków, nie? I w tym okresie do grudnia na spokojnie możesz to robić.
+ Jednocześnie nie można już setupować nowych Lambd w oparciu o stary runtime, ten, który nie będzie wspierany, więc automatycznie musisz nowe rzeczy budować nowsze, nie?
+ I dokładnie tak samo jest z IoT Core, nie? Nie zrobisz nowych usług, nie setupujesz IoT Core'a, ale jednocześnie nie jest powiedziane, że, nie wiem, że dostaniesz jakąś alternatywę.
+ Po prostu masz ten, niestety, ten deadline, że po tym deadline'ie ta usługa przestaje działać. Jeżeli zostawisz sobie coś tam...
+ - Ale to jest tylko 72 klientów, nie przejmujmy się. - No tak, tylko 72 klientów, dokładnie. Gorzej, jeżeli się okaże, że...
+ - Że zabrakło im jakiś zer. - Nie, no gorzej, jeżeli się okaże, że jeden z tych klientów jest twój bank, który przetwarza twoje płatności z aplikacji mobilnej.
+ - Oj. - Niestety tego nie wiemy.
+ - No, to by było problematyczne.
+ No ale właśnie, no, co by nie mówić. Chmura pokazuje nam teraz, teraz w szczególności, kiedy stara się tak popularna, że ma pewna ryzyka, nie?
+ I ciekaw jestem, czy to będzie miało wpływ na zwiększenie zainteresowania właśnie rozwiązaniami typu Cloud Agnostic, czyli właśnie Kubernetes, nie? Czy raczej po prostu to w ogóle nie drognie, nie?
+ Czy to jest jeszcze za mały sygnał, żeby właśnie zastanawiać się nad tym, czy, że, bo wiesz, każdy z tych, każdy z tych providerów ma swoje, swoje rozwiązanie na Kubernetesa, nie? Czyli tak długo, jeżeli masz kluster postawiony gdzieś, nie?
+ To jeżeli masz całą aplikację opartą właśnie o to rozwiązanie, to w sumie możesz sobie ją przenosić pomiędzy chmurami, nie? I będzie ci działać, nie?
+ - O, właśnie. Może to jest przyszłość. - Natomiast to jest ta przyszłość, która jest o wiele bardziej kosztowna.
+ - No właśnie, no i jak zawsze rozchodzi się o pieniądze. - No właśnie, nie? Powiem tak, ja bym prawdopodobnie, znaczy prawdopodobnie jestem pewien, że ta, w moim przypadku ta informacja na temat Googla jakoś bardzo mnie nie przeraziła,
+ bo raczej czuję się bezpieczny w kontekście tych najbardziej korowych usług, czyli właśnie LAMP, Fargate'ów, EC2, ECS-ów, w przypadku AWS oczywiście mówię, że czuję się po prostu bezpiecznie, nie?
+ I podejrzewam, że Google też nie będzie dotykać swoich głównych, tych najbardziej popularnych usług, nie? Typu Cloud Functions, Cloud Run, App Engine, tak?
+ Wszystko to tak naprawdę, analogicznie będzie za żurem, nie? Więc pod tym względem tak naprawdę raczej uważam, że wszyscy powinniśmy się czuć bezpieczni, a jednocześnie pamiętać o tym, że no, wiele więcej bonusów, które to daje, ta chmura daje, nie?
+ Zarządzanie swoimi serwerami w przypadku, no było kilka historii, na przykład VH, kiedy datacenter spłonęło, nie? I ludzie tracili dane, bo pomimo, że niby mieli je w chmurze, nie?
+ - No, znaczy teraz już na pewno mają je w chmurze. - Teraz tak, teraz te dane poleciały w chmurze, no.
+ Więc to też pokazuje troszkę taki, no co, inny punkt, nie? Inny punkt widzenia tego, jak tak naprawdę to wszystko tutaj wygląda i fakt, że Google jednak daje nam pewien poziom tego tzw. disaster recovery, nie?
+ Że nawet jeżeli coś się posypie, to jednak te dane będziemy mieli dostępne dalej, nie? Więc no, uważam, że nie jestem przerażony tym.
+ No, mi się też tak wydaje, że ta cała sytuacja nie wpłynie aż tak mocno na rynek chmurowy, że tego nazwę. Może gdzieś tam, wiesz, lekką czekawką się odbije to na Googlu, że jednak coś tam wyłączyli.
+ Ale to już pewnie nie pierwszy raz coś wyłączają, także. Może ludzie będą na to trochę inaczej patrzeć, nie? Bardziej, bardziej się będą za jakimś planie B, gdyby taka sytuacja miała miejsce, a nie, że oni mieliby rezygnować z tego i wiesz, i nagle stawiać swoje serwery gdzieś, nie?
+ Dokładnie. To co? Czyli chmura. Chmura. Dobra, to na tym kończymy dzisiejszy odcinek. Standardowo zachęcamy do subskrybowania, do pisania komentarzy, wysyłania propozycji na podcast@tsh.io.
+ Zachęcamy też do dołączenia do naszego Discorda, tsh.io/programowanko, gdzie tak naprawdę na co dzień jesteśmy i można, no, podrzucać różne tematy, prowadzić dyskusje.
+ Tak, zawsze możemy porozmawiać, jak wam się coś podobało albo nie podobało w tym, co żeśmy tutaj wam przekazywali, to zawsze możecie nas tam przeatakować.
+ I też w razie czego dopytać o zgłębienie jakiegoś tematu, jest to dla nas jak najbardziej na fel. To co? W takim razie dzięki wielkie i do usłyszenia.
+ Dzięki, cześć.
+ [MUZYKA]

@@ -1,0 +1,446 @@
+ Witam Cię w podcaście "Tabby vs. Spacie",
+ miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, WPF Technology w The Software House.
+ Andrzej Wysoczański, szef dział frontend The Software House.
+ Andrzej, dzisiaj odchodzimy od naszej standardowej koncepcji.
+ Tak, dzisiaj luźna gadka.
+ Dokładnie, bardzo luźna, bo dostaliśmy propozycję tematu, na który mamy opowiedzieć.
+ Propozycję od Oskara. Oskar, pozdrawiamy.
+ Pozdrowienia dla Oskara.
+ Ten odcinek jest specjalnie dla Ciebie.
+ Tak, z dedykacją.
+ Mianowicie, Oskar jest ciekawy, jak generalnie wyglądała nasza kariera
+ i jak ona się różni względem tego, jak obecnie tak naprawdę prowadzi się karierę
+ wśród młodych developerów versus jak wyglądała kariera za naszych czasów,
+ czyli tam dość dawno temu.
+ Dobra, no to spoko.
+ Adam, to powiedz mi teraz tak, jakie były Twoje początki,
+ jeśli chodzi o karierę programisty?
+ No, więc dawno, dawno temu.
+ Za górami, za lasami.
+ Tak, za siedmioma górami, za siedmioma lasami.
+ No, a tak na serio.
+ Wydaje mi się, że tutaj jest ogromna różnica względem tego, jak widzę,
+ jak, nie wiem, nowe osoby zaczynają swoją karierę u nas w TSH
+ względem temu, jak ja to robiłem.
+ Bo ja przede wszystkim nigdy nie byłem juniorem.
+ I to nie dlatego, że nie byłem juniorem.
+ Tylko nie było takiego stanowiska.
+ Tylko nie było takiego stanowiska.
+ Tak jest.
+ Praktycznie od razu w tamtych, w moich czasach głównie albo szło się na jakiś staż
+ i to tak 2-3 miesiące i potem ta firma często Cię po prostu dalej miała,
+ ale to już nie byłeś stażystą, tylko po prostu byłeś deweloperem.
+ Albo po prostu już byłeś od razu tam, nie wiem, programistą coś tam, nie?
+ No, dokładnie.
+ Ach, dawne czasy.
+ I mi znowu taka, wiesz, nostalgia dopada.
+ No, u mnie było, wiesz co, śmieszne na pewno.
+ Znaczy ja kochałem komputery, wiesz, od dziecka.
+ Pamiętam, jak miałem, nie wiem, czwarta czy piąta klasa podstawówki,
+ to większość z naszych słuchaczy czy nie było pewnie na świecie wtedy.
+ Pisałem pierwsze wirusy na komputere.
+ Ale wirusy wyglądały tak, że był to po prostu plik, bat wykonywany.
+ Wrzucany, wiesz, do autostart i się uruchamiał przed połączeniem komputera,
+ który jeszcze miał DOS-a i Norton Commandera, nic więcej.
+ Tak, no to to były takie, wiesz, cały czas zabawa.
+ No, jeśli chodzi o takie już zawodowe rzeczy, to najpierw, wiesz,
+ u mnie to było proste, jak już się pojawił internet, no to poszło.
+ Wiadomo, wcześniej tam Pascal jeszcze i tak dalej.
+ Potem bardzo mnie interesowały, wiesz, zarządzanie serwerami.
+ Gdzieś tam nawet takie rzeczy lubiłem.
+ W Linuxach trochę siedziałem.
+ Powiem ci, tak jak cię słucham, to myślę, że jednak ja mam trochę inne fundamenty niż ty.
+ Znacząco inne.
+ No, i potem się pojawiło właśnie gdzieś tam już takie programowanie stricte biznesowe, że tak powiem.
+ Powiem ci, dlaczego mam wrażenie, że mam inne.
+ Bo ja przez większość czasu, odkąd zacząłem codzić, to siedziałem w C++.
+ Budowałem apki desktopowe.
+ Jak każdy sensowny programista chciałem stworzyć grę.
+ Tak jest, no.
+ Pierwsze uruchomienie czegokolwiek, że w ogóle pojawia się okno i możesz tam coś kliknąć.
+ Ale właściwie myk polega na tym, że nawet kiedy pojawił się internet,
+ to zanim on tak naprawdę wyrewoluował do takiego poziomu, żeby robić jakiekolwiek apki,
+ to na przykład u mnie to minęło dość dużo czasu.
+ To był, dla mnie na przykład to był czas mojego, dopiero liceum, nie?
+ Że więc dopiero wtedy tak naprawdę pojawiły się tematy typu jakieś tam, nie wiem, phy, javascripty i tak dalej.
+ No to tak.
+ Natomiast głównym źródłem wiedzy, i to jest może taka różnica,
+ obecnie jest słabość, że wejść na Googla, znaleźć coś, nie?
+ I to jest.
+ Masz, tak.
+ Za naszych czasów jednak ta wiedza albo pochodziła z książek, albo trzeba było samemu.
+ Tak, dokładnie.
+ Albo potencjalnie w wielu czasopismach były jakieś tam podstawy.
+ Ja miałem takie szczęście, że jeszcze poznałem takiego, nie będę mówił nazwiska,
+ Andrzeja, innego, gościa, który był dużo starszy ode mnie gdzieś tam,
+ ale był administratorem gdzieś w jakichś, wiesz, elektrowniach i tak dalej.
+ I właśnie on mnie gdzieś tam wprowadził w ten świat PHPa wtedy, pamiętam.
+ Jak zobaczył, że próbuje gdzieś tam na jakiejś stronie internetowej prostej zrobić pętlę,
+ to mówię, chłopie, dawaj, ci to pokażę, jak to zrobić w PHPie, nie?
+ No i tak się gdzieś tam to zaczęło.
+ Natomiast to, co może być też ciekawe, to pracowałeś na studiach?
+ Tak, ja szybko pracowałem.
+ W zawodzie?
+ I tak, i nie.
+ Ale w sensie...
+ Wiesz co, tak, pracowałem nawet jako informatyk webmaster za 1000 zł miesięcznie.
+ Ok, no ja w tamtych czasach więcej robiłem freelancingu.
+ A to tak.
+ Była taka stronka freelancer.com, bodajże, pamiętam, że więcej tam tak naprawdę robiłem jakieś takie proste zlecenia,
+ ale na przykład bardzo późno zacząłem pracę, tak?
+ No, to ja ci powiem, ja byłem gdzieś tam, stawiałem na przedsiębiorczość
+ i też otworzyłem swoją firmę i robiłem jakieś tam, wiesz, proste aplikacje dla firm, nie wiem,
+ typu zarządzanie jakimś tam naczepami w firmie transportowej i tak dalej.
+ Potem miałem też firmę informatyczną, właśnie zajmowałem się też trochę serwerami w przychodniach i tak dalej.
+ Także ja ciągle gdzieś tam przy tych serwerach, plus to oprogramowanie, nie?
+ Wydaje mi się, że to jest też taka pewna znacząca różnica, nie?
+ Że oczywiście to pozbieramy dokupy troszkę później, nie?
+ Natomiast obecnie zaczyna się trochę od innego poziomu niż my musieliśmy zaczynać, nie?
+ Bo my, żeby schostować tą aplikację, to musieliśmy się nauczyć, jak działają serwery.
+ No, dokładnie, dokładnie.
+ Natomiast więc tę wiedzę taką administracyjną musieliśmy mieć bardzo wcześnie.
+ My musieliśmy być tym takim ninżą po prostu. Nie byliśmy tymi typowymi informatykami, nie?
+ I potrafi naprawić drukarkę i potrafi zdeploiować aplikację i jeszcze ją napisać, nie?
+ Wtedy, no, ileś lat temu, to jest tak mniej więcej, nie wiem, z '15, '17, jak nie wcześniej,
+ no nie było takiego twardego podziału front-end, back-end, DevOps, nie?
+ O, nie było.
+ Po prostu był programista i ewentualnie...
+ Ale powiedzmy sobie szczerze, wtedy to się nazywało informatyw, nie?
+ No, wtedy tak, wtedy wszyscy mieliśmy informatyw.
+ Tak.
+ Dokładnie.
+ No, ale dobra, właśnie, no i tak patrząc teraz na to wszystko, na te wszystkie twoje doświadczenia, twoje,
+ jak byś patrzył na to w perspektywie właśnie technologii?
+ Czy żałujesz na przykład albo coś byś zmienił?
+ To ja powiem tak, nie, że to jest inny sposób uczenia się kiedyś i teraz, nie?
+ Bo to, co teraz często widzę, to, że uczymy się narzędzia, a nie programowania, nie?
+ Dokładnie.
+ I to jest ta różnica, którą myśmy mieli, bo ja jednak pierw uczyłem się programować,
+ dosłownie uczyłem się programować, w C+ nie interesowało mnie narzędzie,
+ tylko po prostu chodziłem w tym języku.
+ Bo nie miałeś wyboru, nie?
+ Bo nie miałem wyboru, tak. Nie było frameworków.
+ Pierwszy framework, który tak naprawdę spotkałem się z nim, to była Kochana bodajże ileś lat po tym,
+ jak już naprawdę umiałem programować, nie?
+ Dokładnie.
+ Pierwsze takie IDE, prawdziwe IDE, z którym się spotkałem.
+ Bojączek.
+ A nie, to pomijam, ale tak, ale kiedyś pamiętam, bo w ogóle wiecie, teraz wchodzimy sobie na neta,
+ ściągamy sobie Visual Studio Code albo Visual Studio, albo JetBrainsy i voila, wszystko działa, nie?
+ Ja pamiętam, że wtedy, żeby dostać C++ Buildera, to pisałem specjalnie do Borlanda, żeby mi wysłali płytkę z trialem, nie?
+ Mejlem pisałem i wysłali mi naprawdę pocztą płytkę.
+ Super to ewoluowało, nie? To jest po prostu...
+ No, natomiast to jest właśnie ta różnica, że mam wrażenie, że teraz mniej uwagi przykładamy fundamentom,
+ takim podstawom dobrego programowania, a więcej na to, żeby jak najszybciej nauczyć się narzędzia
+ i na tym narzędzie się skupić, nie? Dlatego wszyscy wchodzą bardzo szybko we framework'i
+ i znają te framework'i, a nie wszystko dookoła.
+ Ostatnio przeczytałem, tak migło mi na LinkedInie moim, że architekturę opartą o kontrolery, serwisy,
+ wiesz, taką, no, stan narodową architekturę, ponoć wiele osób nazywa architekturą nest.js'a.
+ Tylko dlatego, że po prostu spotkały się w neście z tą architekturą.
+ OK, no to...
+ I to pokazuje...
+ To faktycznie pokazuje, no.
+ To pokazuje pewien kierunek, gdzie to wszystko zmierza, nie?
+ No fajne, fajne. Dobra, no a powiedz mi właśnie, no, patrząc tak z perspektywy teraz,
+ chciałbyś zaczynać w dzisiejszych czasach i ja nie mówię, że ludzie nie mają dzisiaj możliwości,
+ ale jednak ten trend i to oparcie jest takie, że uczysz się tego framework'a i tak dalej i zapominasz o tych podstawach.
+ Myślisz, że to jest łatwiejsze dla tych ludzi, co teraz zaczynają?
+ Znaczy... Powiedziałbym, że jest łatwiejsze zacząć, nie?
+ Bo po pierwsze, możesz być juniorem, nie?
+ No tak. I to jest super. Junior, starzysta...
+ I ktoś cię teraz nauczy, nie?
+ Jak ja zaczynałem, to tak naprawdę szedłem do firmy, gdzie prócz mnie był jeszcze tylko jeden deweloper, nie?
+ Dokładnie.
+ Więc ten...
+ Albo byłeś jedynym.
+ Albo byłem jedynym, tak. I to tak naprawdę o wiele większy ciężar na uce jest na tobie,
+ żeby samemu tak naprawdę pewne rzeczy mimo wszystko wyczalić, a nie na kimś innym, nie?
+ Teraz z jednej strony mamy szereg meet-upów, jakieś spotkania online, ta wymiana wiedzy jest ogromna.
+ No, dostęp do wiedzy w dzisiejszych czasach to jest po prostu, no, tylko z tego korzystać, nie?
+ Z drugiej strony praktycznie co druga firma teraz, jak się patrzy, to albo ma jakiś swój bootcamp, albo jakiś program mentoringowy.
+ Przychodzisz, nie jesteś tak naprawdę sam, masz całą ekipę wokół siebie, która pomaga ci i wskazuje ci,
+ nawet code review, nie?
+ Ok, dobra, czyli, no, ale właśnie patrząc tak na to, jesteś w stanie zacząć szybciej po prostu.
+ Jesteś w stanie zacząć szybciej, natomiast...
+ My dość do takiego poziomu, jak teraz mają dzisiejsi juniorzy po, nie wiem, dwumiesięcznym bootcampie,
+ my poczuliwaliśmy na to pół roku, niektórzy rok dalej, nie?
+ Myślę, że nawet dłużej czasami, nie?
+ Że po prostu teraz ta wiedza jest bardziej ustrukturyzowana i nie trzeba szukać czego się...
+ Znaczy, nie w każdej firmie tak jest, nie? Po prostu jeżeli trafisz do dobrej firmy,
+ to wiedza jest na tyle mocno ustrukturyzowana, że jak wejdziesz, to tak naprawdę pokażą ci wszystko,
+ co jest niezbędne do pracy, wszystkie warstwy i zamiast uczyć cię frameworka,
+ to bardziej będą cię uczyć inżynierii i oprogramowania, nie?
+ I to jest taka, no, ogromna różnica w tej branży, nie? Która zaszła w którymś momencie.
+ Dobra. No a teraz Adam patrzy, bo na przykład mi...
+ O, mi to dawało mega, mega fajnie, dalej daję.
+ To, że mogłem robić w czym chciałem tak naprawdę, nie?
+ Dzisiejszy rynek też trochę tak wygląda, że ludzie może czasami patrzą przez pryzmat pieniędzy,
+ jakie można zarobić w danej technologii albo w danym, nie wiem, frameworku czy coś takiego, nie?
+ I skupiają się tylko na tej jednej części, pomijając te gdzieś tam dodatkowe aspekty, nie?
+ Jak na to byś patrzył? Czy to się zmieniło właśnie, czy za twoich czasów też tak właśnie było,
+ że o, kurczę, nie wiem, ten język programowania jest najbardziej opłacalny?
+ Na pewno tak nie było, bo wtedy raczej się, no, patrzyło, że jeżeli chcę robić gry, to muszę się nauczyć tego,
+ jeżeli chcę robić stronki, muszę się nauczyć tego, nie?
+ No, nie wiem, czy teraz dalej ktoś patrzy w taki sposób.
+ Bo wiecie, jedno to jest stawki za daną technologię.
+ Ura to jest jej popularność, nie?
+ Bardzo często wraz ze spadkiem ilości deweloperów danej technologii stawki rosną.
+ Tak, dokładnie.
+ I dlatego w pewnym momencie programiści Action Script byli bardzo wysoko opłacani, nie?
+ Bo byli po prostu, ich liczba była bardzo niska, nie?
+ Okej, to jest jedna rzecz, nie?
+ Ale teraz druga rzecz. Tuż patrzałeś, powiedzmy, w tą stronę tych wymierających technologii i tak dalej, nie?
+ Ale powiedzmy, nie, zastanawiasz się, kurczę, chciałbym robić gry, nie wiem, nie wiem,
+ ile się zarabia w dewelopmencie gier. Powiedzmy, że kiepsko, tak? Strzelam.
+ A, nie wiem, a przy robieniu, nie wiem, jakiejś aplikacji innych, zarabia się kupę kasy.
+ Ale prawdziwy funda dawałoby ci to drugie, nie?
+ I, no, myślę, że ja nie jestem dobrą osobą do tego, do gadania o tym.
+ Bo ja generalnie wychodzę z założenia, że jeżeli miałbym robić coś, co mi nie sprawia przyjemności...
+ To byś tego nie robił.
+ To bym tego nie robił, nie?
+ Okej.
+ Wiesz, gdyby nie sprawiało nam przyjemności nagrywanie podcastu, to byśmy tego nie robili, nie?
+ Zgadza się.
+ [śmiech]
+ Pamiętaj, może to jest taki tip bardziej doświadczonej osoby, nie?
+ Pamiętajcie, że ta decyzja, wyboru danej technologii, bardzo często to jest decyzja,
+ która jest z wami potem na ileś lat, nie?
+ Dokładnie.
+ I teraz, jeżeli chcecie się męczyć ileś lat z czymś...
+ Tylko dla kasy?
+ Tylko dla kasy, co was wkurza, to lepiej wymyślić sobie ścieżkę,
+ która sprawi, że w tym, czym jesteście dobrzy, będziecie zarabiać więcej, nie?
+ Jak tak naprawdę tutaj do tego podejść i skupić się na tym, niż...
+ Ta droga jasna, jest szybka, prosta, nie?
+ Wystarczy zmienić technologię, nie?
+ Albo wybrać język, który...
+ I będziemy robić, nie wiem, apki mobilne.
+ Pomimo, że nienawidzę apek mobilnych, robimy apki mobilne, nie?
+ Ekstra, nie?
+ Tylko z każdym dniem, w którym będziecie musieli otwierać IDE,
+ będzie was rosła frustracja i w końcu będziecie wkurzeni, nie?
+ Nie, to się zgadzam z tobą w 100%.
+ I jakbyś siedział bliżej, to zbiłbym z tobą piątkę,
+ niż na końcu stołu, więc...
+ [śmiech]
+ Nie, naprawdę, to akurat ta decyzja o technologii,
+ to raczej nie powinno być uzależnione od kasy bardziej.
+ Róbcie to, co chcecie.
+ Dokładnie.
+ Róbcie to, co jest dla was istotne, a macie niesamowite możliwości teraz, nie?
+ Bo mówię, tak naprawdę obecna sytuacja rynkowa jest taka,
+ że wystarczy wybrać firmę, która da wam możliwości rozwoju na starcie,
+ ale nie takie możliwości rozwoju, że was nauczy framework'a,
+ tylko, że naprawdę nauczy was inżynierii oprogramowania.
+ I potem już jest łatwo.
+ No, a poza tym, jak będziecie robić to, co lubicie,
+ to też łatwiej można uniknąć takiego gdzieś tam tego wypalenia i tak dalej, nie?
+ Znaczy, nie, niestety nie mamy punktu odniesienia...
+ Może żeśmy się nie wypalili.
+ Nie mamy punktu odniesienia do wypalenia właśnie w naszych czasach, nie?
+ Bo ten temat nigdy nie był poruszany, nie?
+ Tak.
+ Natomiast mogę powiedzieć po prostu, że ja ze swojej perspektywy nigdy nie miałem takiego odczucia,
+ że, nie wiem, chciałbym to rzucić, bo coś mi się nie podobało, nie?
+ Albo, że coś mnie męczyło, że, nie wiem, wstawałem rano i...
+ Ale właśnie to jest chyba ten poziom fanu, który robimy
+ patrząc właśnie głównie przez pryzmat fanu, nie?
+ Jest nam dobrze, podoba nam się nasza praca i tak dalej?
+ To po prostu ją robię, nie?
+ No, właściwie, no tak.
+ To jest właśnie taki, powiedziałbym, bardzo kluczowy element, nie?
+ Że jasne, ta praca musi też zapewniać tam pewien nasz poziom zarobków,
+ żebyśmy się dobrze z tym czuli, nie?
+ Musi wypełniać też tą przestrzeń.
+ No, ale jednocześnie naprawdę chcecie robić to, co naprawdę lubicie, nie?
+ No, to jest bardzo ważne.
+ Dobra, no okej, no już trochę poruszyliśmy ten temat,
+ jeszcze chciałem porozmawiać właśnie o możliwościach
+ i ścieżce rozwoju programisty w dzisiejszych czasach.
+ No, tak już wspomnieliśmy, wiesz, no możesz zacząć,
+ iść do jakiejś firmy, które nauczycie gdzieś tam, inżynierii oprogramowania.
+ No, ale patrząc jeszcze z perspektywy takiej, jestem totalnie zielony,
+ nie wiem, podejmuję swoją życiową decyzję, że chcę być programistą.
+ Jak myślisz, dokąd może taki programista dojść?
+ W sensie, jak mógłby sobie poukładać tą swoją ścieżkę?
+ Nie, najpierw będzie juniorem, jakimś midem, seniorem, co dalej?
+ Znaczy, ja generalnie zacząłbym od tego,
+ że trzeba dokonać dobrego wyboru na początku, nie?
+ To wcale nie jest takie proste po prostu iść do dowolnej firmy.
+ Naprawdę, to jest jedna rzecz, z którą pewnie ja bym zmienił,
+ że gdybym mógł się cofnąć, to pewnie zacząłbym karierę w innej firmie, nie?
+ I to nie dlatego, że tam nie urosłem odpowiednio,
+ nie wiem, moje umiejętności nie wzrosły,
+ tylko właśnie wybierałbym firmy, gdzie po prostu wiem,
+ że wiedzą z większą ilością deweloperowo, tak to się nazywa.
+ Ok, no ma to sens, żeby czerpać wiedzę.
+ Tak, daje to większe, szybsze możliwości czerpania wiedzy,
+ porównywania też swojego poziomu.
+ I idąc dalej, w którymś momencie, tak naprawdę, dobra, wchodzimy na ten poziom deva,
+ nie, na przykład, nie? Jesteśmy już devem.
+ Wykorzystanie wszystkich takich, wiecie, możliwości,
+ które, na przykład, jak ja startowałem, to nie było czegoś takiego,
+ że wyślemy cię na konfę albo obracimy cię jakiś kurs, nie?
+ No nie, wszystko było, trzeba było samemu, nie?
+ Teraz, na przykład, dziwię się, że po prostu wśród młodych ludzi
+ nie widać takiej chęci, żeby właśnie korzystać z tych możliwości,
+ że raczej trzeba samemu popychać.
+ Nie widzą tej szansy, którą mogą wykorzystać, tak naprawdę.
+ A to jest ogromny bonus, więc znaleźć firmę, która to też tak naprawdę ci da,
+ znaleźć firmę, która da ci pewien plan, no, powiedziałbym wręcz taki właśnie rozwojowy, nie?
+ I teraz jest taki moment, ja to w którymś momencie ominąłem, nie?
+ W którymś momencie zobaczycie, że chodzicie na konfy i one was nudzą.
+ No, czasami tak jest.
+ I one was nudzą dlatego, że powiecie, że tam po prostu nie było nic ciekawego, nie?
+ I teraz to jest ciekawy moment, bo to jest moment, kiedy wiele osób albo sobie to uzmysłowi, albo nie.
+ Jeżeli ktoś sobie uzmysłowi, że właśnie wszedł na etap, kiedy prawdopodobnie go nudzi,
+ to dlatego, że on to wie i że to prawdopodobnie on teraz powinien być po drugiej stronie,
+ to to daje od mega duży boost do umiejętności, nie?
+ Generalnie to jest taka druga rzecz, którą prawdopodobnie bym zmienił.
+ Po prostu wcześniej zacząłbym się dzielić wiedzą, nie?
+ Tak, to jest bardzo ważne.
+ Uwielbiam właśnie to też przy dzieleniu wiedzy.
+ Zawsze też musisz sobie jakieś tam tematy odświeżyć i tak dalej
+ i ciągle jesteś na bieżąco, ciągle jesteś w stanie to przekazać właśnie młodszym kolegom, nie?
+ To jest super.
+ Wiecie, to ma dwa aspekty, nie?
+ Bo jeden aspekt to jest taki, że gdzieś się wiedzą i sam musisz się nauczyć,
+ ale drugi aspekt okazuje się, że musisz trudne tematy przekazywać w prosty sposób,
+ żeby zrozumieli to wszyscy.
+ Tak, jeżeli nie jesteś w stanie przekazać czegoś w prosty sposób, to znaczy, że tego nie rozumiesz.
+ Tak, i teraz to też powoduje, że potem jak pracujecie z klientami,
+ bo moim zdaniem takim dla większości programistów tą ścieżką, w którą zmierzają,
+ to jest zostać takim konsultantem, który wchodzi do firmy i mówi do projektu, do firmy
+ i mówi, że dobra, podajcie mi co chcecie osiągnąć, a ja wam pomogę to zbudować, nie?
+ No, to jest super, nie?
+ Tylko żeby to dojść do tego poziomu, to trzeba też się nauczyć z jednej strony słuchać,
+ a z drugiej strony potem tym ludziom, którzy nie zawsze są techniczni, przekazywać,
+ jak zbudujemy aplikacje opartą o SCS-y, 15 mikroservisów, hostowalne Kubernetes-em,
+ do tego połączone rozwiązaniami hybrodowymi w server lesie, wykorzystamy Athinę do klerowania.
+ I jakbyś tak zaczął być klientowi, to my się zastanawiam, czy pan mnie właśnie nie obraża?
+ Tak, dokładnie, nie? I to jest właśnie ta różnica, nie? Że jeżeli się...
+ Właśnie po to tak naprawdę warto ten warsztat ćwiczyć odpowiednio wcześnie,
+ żeby potem ładnie móc wytłumaczyć, co tak naprawdę będziemy budowali, nie?
+ I żeby ktoś to zrozumiał. I inny poziom szczegółowości dajemy wtedy deweloperom, innym biznesowi, nie?
+ No, ja nie uważam, że wszyscy deweloperzy muszą iść w stronę konsultanta, architekta, nie?
+ Taka jest prawda, nie wszyscy muszą w to iść. I to widać po ścieżkach, w ogóle ostatnio się skapułem,
+ że jest takie stanowisko, które nazywa się Staff Inżynier.
+ O, nice.
+ No i byłem zaskoczony, to jest generalnie... no, to jest osoba, która z jednej strony jest w projekcie,
+ odpowiada za jakieś projekty, ale z drugiej strony też odpowiada za zespoły, nie?
+ Nie taki typowy teamleader, tylko ktoś, kto też te zespoły w pewnym stopniu rekrutuje, dbał o ich kompetencje i tak dalej.
+ Ten podział jest różny, w zależności od firmy, to może być 30 na 50, 50 na 50 i tak dalej, nie?
+ Ale to też jest ciekawy kierunek, nie?
+ No, także powiedzmy sobie szczerze, że w tym IT można iść w każdą stronę, można zostać superninją technologicznym,
+ można być architektem, menadżerem, właśnie jakimś Staff Inżynierem, no, ścieżek jest cała, cała masa tak naprawdę, nie?
+ Natomiast, wiecie, wszystko sprowadza się do tego, że trzeba mieć mocny fundament, nie?
+ Mocny fundament i potem też się rozwijać w takim kierunku bardziej, powiedziałbym, szerokim, nie?
+ Mówiliśmy o technologiach, nie? Że wybór technologii, nie?
+ W tym momencie kodzę w JS-ie, przez lata kodziłem w PHP-ie, wcześniej kodziłem w C+.
+ W międzyczasie miałem dość niezły epizod, kiedy wrzucałem gry na kongregate flashowe w Action Skrypcie
+ i nawet niezły był na tym interes.
+ Natomiast, wiecie, takie przeskakiwanie pomiędzy różnymi językami, to nie jest problem, nie?
+ Kodziłem w .net-cie, kodziłem w Java-ie też, jeżeli się ma dobry fundament,
+ bo różnice pomiędzy językami wcale nie są takie duże, nie?
+ To jest tak naprawdę składnia, nie?
+ Trzeba się uczyć programować, a nie uczyć rynku.
+ Książki, które były wydane lata temu, na przykład książka Fowlera o architekturze, enterprise, ona dalej jest aktualna.
+ Ta książka chyba ma ze 30 lat.
+ Ale działa.
+ Ale działa, nie?
+ Te tematyki związane ze słynnym DDD, Domain Driven Design.
+ Te książki są stare, dalej działają, nie?
+ I takich aspektów, takich rzeczy, które są ponadczasowe, jest o wiele więcej.
+ Natomiast mogę wam powiedzieć, że na pewno to nie jest ponadczasowe, nie?
+ Na pewno ponadczasowy nie jest Angular, React, NestJS i Express, nie?
+ Czyli nie frameworki, a języki i programowanie, nie?
+ Tak.
+ To jest ważne.
+ Dobre praktyki, wzorce projektowe, wzorce architektoniczne.
+ To są tematy, na których warto się skupić.
+ Tak, no bo jesteście w stanie to wykorzystać tak naprawdę zawsze potem.
+ A dopiero potem zastanawiać się, co wykorzystamy, jakie narzędzie wykorzystamy do wgrania, wykonania danej operacji, nie?
+ Jeżeli też chcecie być na bieżąco, to w ogóle wam wrzucę taki tip.
+ Ja przez lata i dalej to robię, największą wiedzę na temat tego, co warto się uczyć, czerpałem z ofert pracy.
+ O tak, to jest spoko opcja.
+ Przeglądanie ofert pracy, patrzymy co tam jest, o jakaś nieznana mi nazwa, patrzę, patrzę co to jest, czy to jest fajne i tak dalej, i tak dalej, nie?
+ Tym sposobem dowiedziałem się, że w którymś momencie muszę się nauczyć symfony, takiego frameworka hubowego, nie?
+ Dokładnie w taki sposób.
+ Tak, ale to jest super, nie? To jest bardzo fajna opcja, nie?
+ Rynek, to pokazuje, czego wymaga teraz rynek od programistów, nie?
+ I to się będzie, tylko właśnie, to się zmienia, nie chcę mówić z miesiąca na miesiąc, ale z roku na rok, to będą zupełnie inne technologie, nie?
+ Natomiast bądźmy szczerzy, ostatnią technologią, która umarła, to był action script, tylko dlatego, że ją ubili.
+ PHP umiera od 10 lat.
+ I nie może umrzeć.
+ I nie może umrzeć i prawdopodobnie nigdy nie umrze.
+ Ale powiedzcie sobie szczerze, że pół świata stoi na PHP.
+ No tak, ale to pokazuje, gdzieś widziałem ostatnio listę języków, które prawdopodobnie umrą, nie?
+ Tam na tej liście standardowo, bo na TOP jest Kobol.
+ Gdzieś tam był Haskell, ale ogólnie tych języków wcale nie było dużo i większość tych języków to były naprawdę takie, które są niszowe, nie?
+ No, ale właśnie to jest chyba to lekarstwo na ten problem, żeby się uczyć programować i zmiana technologii potem już jest tak naprawdę formalnością, nie?
+ To tak naprawdę składnia, tak jak mówię, i wzorce, i podejścia.
+ W większości systemów, w większości języków są technologii, są takie same.
+ I jeżeli w to zainwestujecie i na tym się skupicie, to będzie wam o wiele łatwiej.
+ I to jest m.in. to jest coś, na czym my się skupialiśmy na początkach, na naszych początkach, nie?
+ Skupialiśmy się albo byliśmy nawet zmuszani do tego, żeby się tego uczyć.
+ Tak, dokładnie, myśmy byli zmuszani.
+ Nie mieliśmy alternatywy.
+ No, po prostu ma się tego nauczyć i tak dalej, i tak dalej.
+ Też różnica jest taka, że myśmy nie mieli dostępu do Star Overflow, żeby skopiować jakiś kod, nie?
+ Więc jedynie skąd mogłem ten kod skopiować, to była książka.
+ Książka, która w 90% przypadków była napisana przez kogoś, kto tę wzorcę stosował, więc automatycznie tak naprawdę to wchodzi do głowy, nie?
+ I teraz wchodzę na Star Overflow albo Copilot mi w ogóle podpowiada.
+ I tak sobie nie patrzę.
+ To powinno być zakazane po prostu, zakazane.
+ Nie, żartuję, nie? To bardzo...
+ Jest to fajne, to jest super, super rzecz, nie?
+ Natomiast dobrze też wiedzieć, co się za tym kryje.
+ No, czyli powinniście sobie robić po prostu tydzień bez Copilota, nie?
+ I bez Star Overflow, raz w miesiącu i wtedy będzie łatwiej się nauczyć.
+ Bez Star Overflow.
+ Dobrze, to sobie teraz patrz.
+ Wiesz apkę i masz zakaz po prostu przez tydzień, w miesiącu, nie?
+ Nie możesz używać neta do pomocy.
+ Dobra, dokumentacje tylko i wyłącznie?
+ Nie, nie, nie. Powiedziałeś tylko bez Star Overflow.
+ Możesz używać dokumentacje, nie? Możesz używać dokumentacje i tyle, nie?
+ Wow.
+ No i wracamy do czasów naszych tak naprawdę, nie?
+ Nie, to by się nie udało, nie?
+ Więc korzystajmy z dobrodzień, które mamy.
+ No to co, tak podsumowując, dziewczęta i chłopcy,
+ uczcie się programować, nie uczcie się pojedynczych frameworków, bo to jest zgubna droga.
+ Kariera w IT może być bardzo ciekawa i może być bardzo techniczna,
+ można iść też w ścieżkę menadżerską, w tematy bardziej miękkie, jakieś dzielenie się wiedzą i tak dalej.
+ Także wam może rzucić taki fajny myk.
+ Wybranie dobrego miejsca pracy sprawi i w ogóle takiej kariery,
+ która sprawi, że będziecie się po prostu codziennie czuli, że to jest to, co chcecie robić,
+ to doprowadzi was do sytuacji, że będziecie nagrywać podcast i jeszcze wam będą za to płacić.
+ Tak, to jest dobre podsumowanie.
+ No to co, dziękujemy bardzo. Mamy jeszcze jakieś tam ogłoszenia, Adam, na pewno.
+ Przypominamy o naszym community.
+ Tak, standardowo community na Discordzie.
+ Właśnie wydaje mi się, że to jest świetne miejsce, żeby o takie rzeczy podpytywać,
+ o tego typu tematy, dlatego zapraszamy wszystkich, którzy zaczynają swoją karierę,
+ albo chcieliby, żeby, nie wiem, pomóc im w ukierunkowaniu jej też z chęcią.
+ Jesteśmy tam dostępni cały czas, odpowiadamy na pytania, nie ma problemów.
+ TSHIO/programowanko.
+ Tak jest.
+ No, zapraszamy też na, na, do pozostawiania komentarzy standardowo, tak jak widzicie.
+ O, tak.
+ Bierzemy tematy, które sami tu oponujecie.
+ O, oczywiście to dokładnie tak jak dzisiaj, Oskar, jeszcze raz pozdrawiamy.
+ Dokładnie. I z chęcią z nich korzystamy, więc jak najbardziej zachęcamy po prostu do wysyłania.
+ Podcast@tshio.
+ No i co? I zostawiajcie też.
+ Lajki, komentarze, recenzje.
+ Dokładnie. Wszystko to dla nas jest wartościowe, pokazuje nam, czy idziemy w dobrym kierunku.
+ Super. Dzięki. Cześć.
+ Cześć.
+ [MUZYKA]

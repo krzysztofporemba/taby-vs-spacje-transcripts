@@ -1,0 +1,284 @@
+ Witam Cię w podcaście "Tabby vs. Spacie",
+ miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wistoczański, szef dział Frontend w The Software House.
+ Andrzej, ostatnio mam wrażenie, że w końcu nadchodzi ten okres terminatorowy, nazwijmy to.
+ O tak, tak.
+ Wiesz, AI wszędzie, Skynet.
+ Cały Internet jest przepełniony czatem GPT i teraz już widziałem takie porównania.
+ Jaki poz dzisiaj wrócić? O czacie GPT czy o tym co się działo w moim życiu?
+ Dokładnie, więc w końcu nastąpił ten moment, kiedy i my musimy tak naprawdę
+ z naszej perspektywy coś o tym powiedzieć.
+ A myślę, że ta perspektywa jest dość znacząca, bo bardzo często widzę właśnie takie dyskusje, pytania.
+ Nawet u nas w firmie, na naszym slaku, gdzie tak naprawdę to wszystko zmierza?
+ W jaki sposób czat, GPT, ale też generalnie AI można powiedzieć wpłynie na pracę naszą,
+ pracę programistów, ale też w sumie nie programistów,
+ bo ciekawe jest też jak wpłynie na pracę moją i twoją, czyli menedżerów.
+ Gdzie tak naprawdę jest ta granica, że dalej będziemy mieli co robić?
+ Tak, do którego momentu AI jest nas w stanie zastąpić?
+ To jest chyba główne pytanie.
+ Myślę, że to, ale też w sumie można się zastanowić nad tym, w jaki sposób w ogóle to AI my możemy wykorzystywać,
+ a może już wykorzystujemy, bo to też są tak naprawdę, jest to dopiero świeży temat.
+ Wszyscy troszkę eksperymentujemy i może jest tutaj ciekawe pole manewrow.
+ No dobra, ale o czym właściwie mówimy, o jakich rozwiązaniach?
+ Padło już czat, GPT?
+ Tak, do tego mamy też kilka rozwiązań do generowania tekstów na przykład.
+ Ostatnio słyszałem o czymś takim jak Jasper AI bodajże.
+ Jest to narzędzie dosłownie dla copywriterów, które generuje content.
+ Tak, ostatnio też właśnie widziałem jak się tam chyba copy AI, jakieś takie rzeczy.
+ Gdzie w ogóle wybierasz sobie już do jakiej platformy social mediowej chcesz teksty?
+ Możesz tam też generować od razu jakieś grafiki promocyjne, bo to pamiętaj nie tylko teksty,
+ ale też całą kampanię marketingową możesz sobie już wygenerować w czacie.
+ Do tego możesz sobie napisać, wygenerować całe artykuły jakieś na bloga itd.
+ Już teraz coraz modniejsze się robi dodawanie wpisów, że ten tekst nie został wygenerowany przez sztuczną inteligencję.
+ Już się parę razy z tym spotkałem.
+ Czyli idziemy w drugim kierunku.
+ Ja do tej pory widziałem, że ten artykuł został wygenerowany przez sztuczną inteligencję.
+ Czyli teraz można powiedzieć, że gramy na tym strachu, że to coś jednak nie wiesz jakie jest źródło.
+ Dokładnie, dokładnie.
+ Ale wydaje mi się, że większość obecnie takich trendów, obecnie tych narzędzi, które powstają to właśnie jest tak zwane Generative AI.
+ I ty podałeś fajny przykład z contentem, z Jasperem na przykład.
+ ChatGPT to też technicznie jest właśnie takie API generujące, ale ono ma jeszcze jedną fajną zaletę.
+ Ono jest też takim API, które robi za pewnego rodzaju asystenta.
+ I w zeszłym roku, na samym początku zeszłego roku właśnie mieliśmy prawdziwe boom asystentów programistycznych.
+ Tak, rozmawialiśmy nawet za parę razy o tym, jakieś tawnajny, copiloty itd.
+ Tak, dokładnie. Fajne narzędzia, które już można powiedzieć wyszły z tej takiej strefy, nie wiem, świeżo po narodzeniu, już zostały sprawdzone w boju, już są wykorzystywane.
+ Można powiedzieć, że już weszły w teraz tą fazę dorastania i wprowadzania nowych problemów, o których na pewno dzisiaj porozmawiamy.
+ Natomiast fakt, że są też takie narzędzia, w którym w dużym uproszczeniu zamiast klapać za każdym razem ten sam kod, to już można powiedzieć wręcz troszkę nasz wyprzedzają i mówią nam "Ej, to i to będzie Ci za chwilę potrzebne, weź sobie" zamiast klapać to kliknij Enter.
+ Tak, dokładnie. Potem dochodzi Ci jeszcze jakieś właśnie podłączanie tego jakiegoś automatycznego code review, żeby Ci dały już uwagi do istniejącego kodu.
+ To jest, to w ogóle jest ciekawe, bo ten tool, te narzędzia, właśnie narzędzia robiące code review, proponujące pewne zmiany, one istniały jeszcze zanim w ogóle powstała idea Copilot'a.
+ Ale prawdopodobnie mało kto o tym wie, bo były tylko dostępne na pewien wycinek technologii, chyba głównie początkowo na Java. Teraz wydaje mi się, że już wchodzą właśnie w Python'a, w JavaScript itd.
+ I to jest między innymi Amazon Code Guru. To jest też fajne narzędzie, które w praktyce można powiedzieć znowu odbiera nam pracę w postaci code review.
+ Ale wiesz, przez to ja to odbieram bardziej na zasadzie takiej, jeżeli będziemy dostawać te code review na bieżąco, wiesz, nie musisz na to czekać.
+ Dostajesz je raz, dwa. Jest to też fajnym aspektem gdzieś tam edukacyjnym tak naprawdę, bo od razu możesz się z tego nauczyć.
+ Jak Ci piąty raz już ten bot powie "Hej, słuchaj, nie pisz tego w ten sposób, zrób to zupełnie inaczej", to w końcu, wiesz, program jest w stanie tego nauczyć i pisać lepszy kod.
+ Natomiast patrz, tu jest świetne połączenie. Bierzesz AI, które specjalizuje się w code review i mówi "Ej, to trzeba zmienić najlepiej w taki sposób" itd.
+ I z drugiej strony masz generative AI, które bierze to i mówi "Okej, tutaj zrobiłem ci komita, weź go tylko zaakceptuj. To jest poprawka do tego, co zgłosiło moje inne AI".
+ - I testy też już Ci poprawili. - Tak, i testy już się generują. I nagle siedzisz i tak "Co się właśnie odwaliło?".
+ - Jesteśmy coraz bliżej tego, wiesz. "Hej, napisz mi tutaj aplikacje do tego i tego". A Ty, czacie drugi, weź to sprawdź, czy ten napisał dobrze.
+ - "Hej, Siri, potrzebuję Facebooka na jutro". "Okej, generuję Facebooka". Facebook już dostępny na Twoim repozytorium.
+ - Doliczyłem 20 dolarów do Twojego rachunku. - Przerażające. Trochę przerażające. No i najświeższa informacja, najświeższa w sumie system, które niedawno tak naprawdę powychodziły,
+ to tak naprawdę na popularności czatu GPT widzimy, że firmy zajmujące się wyszukiwarkami zaczęły już działać.
+ - Znaczy, ja osobiście ten czat GPT traktuję jak takie, wiesz, Google na sterydach.
+ - No i właśnie dla mnie to jest fajny punkt, żeby wejść do takich plusów i minusów tych rozwiązań. Bo ja mam zawsze, uwielbiam Google'a, żeby nie było.
+ Odpowiednie wpisanie fraz, znajdziesz dosłownie wszystko. Trzeba je wpisywać w konkretny sposób, tego da się nauczyć. Trafisz na jakiś stack overflow, musisz przeskanować tą stronę,
+ sprawdzić co tam było napisane, zweryfikować to w głowie, czy to jest poprawne i wykorzystać przykładowo. I to jest okej. Natomiast to jest czasochłonne.
+ Jak musisz, żeby to znaleźć, to musisz kilka razy to wiedzieć czego szukać, musisz to przestudiować i tak dalej i tak dalej. Jeżeli na przykład, nie wiem, szukam w jaki sposób
+ przekazać parametry takie i takie do takiej i takiej metody, to albo A mogę to znaleźć właśnie na stack overflow, albo szukać po dokumentacji, no ale to zajmuje czas.
+ Albo napisać do czata. Albo napisać do czata GPT, nie? Który po prostu zrobi to za Ciebie. Przeszuka Google'a, znajdzie odpowiednie materiały,
+ skompresuje Ci tą treść i wrzuci w odpowiedzi. No właśnie, nie? I to jest ciekawy właśnie sposób wykorzystania tych platform, które właśnie wydaje mi się,
+ że zarówno Google, jak i Microsoft, tam w Google'u i w Bing'u, ewidentnie widać, że będą chcieli wykorzystać, a dodatkowo widać, że większość, dużo osób,
+ może nie większość, ale dużo osób właśnie w taki sposób próbuje wykorzystywać czat GPT, że hej, mamy jakiś problem do rozwiązania, albo nie wiem,
+ jaką metodę sortowania najlepiej wykorzystać do takiego i takiego przypadku, nie? I nagle dostajesz odpowiedź. Natomiast ja mam pewien problem
+ z tym rozwiązaniem obecnie, że w Bing'u to jest rozwiązane trochę inaczej. Widziałem, że Bing podpina źródła już, więc wydaje mi się,
+ że ten problem, który ja mam, starają się rozwiązać właśnie w taki sposób, bo dla mnie głównym problemem jest, w jaki sposób zweryfikować,
+ czy ta odpowiedź, z jakiegoś źródła ona została wzięta, bo ja nie mam jeszcze takiego progu, wiesz, zaufania do AI, że jestem w stanie uwierzyć.
+ I to wynika bardziej z tego, że zapytałem niedawno czat GPT o kilka rzeczy, o których ja wiem. Ja wiem, że one nie są publiczne.
+ - I on też wie. - A czat GPT o tym wiedział. I teraz, przez to, że nie wiem, skąd dokładnie wziął te informacje i nie jestem w stanie ich zweryfikować,
+ bo po prostu nie są dostępne tak na stronie, to zastanawiam się, skąd te informacje rzeczywiście są brane, nie? Idealnie to właśnie chciałbym wiedzieć źródło,
+ po to, żeby chociaż móc kliknąć w to źródło i zobaczyć, czy wiesz, czy kontekst, który tam jest, jest poprawny.
+ Tak, jedyne, jakie miałbym podejrzenia, jedyne to czytanie jakichś mało popularnych forów internetowych, takich rzeczy gdzieś, gdzie, wiesz, ludzie się wymieniają,
+ wiedzą, które nie jest na tematy, które nie są właśnie gdzieś opisane w taki, wiesz, otwarty sposób. To jest chyba jedyne jakieś wytłumaczenie.
+ No, wiesz, nie podejrzewałbym tych czatów, bo jakieś tam czytanie, wiesz, maili, konwersacji na... Tak, wszystkie teorie spiskowe. Tak naprawdę,
+ chat GPT od lat pracuje w waszych firmach i nawet o tym nie wiecie. Tak, nie macie prezesów tak naprawdę. No, także, wiesz, no, te źródło informacji,
+ no jest niejawne i jest to pewnego rodzaju problem, nie? Wiesz, tak naprawdę dla mnie taką najbardziej istotną kwestią to jest,
+ które elementy odpowiedzi czatu GPT są tak naprawdę, wiesz, wyciągnięte z jakiegoś innego źródła, ale jednocześnie, które elementy są, można powiedzieć, to są wnioski na podstawie różnych właśnie, różnych elementów, nie?
+ Która z tej części, tej odpowiedzi, to są takie rzeczy, do których sam doszedł czat, ten model, a które to są po prostu fakty takie, które zostały znalezione, czy fakty.
+ No, treści, które naprawdę są jeden do jeden wyciągnięte, nie? Bo może gdybym to miał oznaczone w pewnym stopniu, to nawet bym nie musiał chodzić i weryfikować,
+ tylko wtedy bym po prostu uwierzył, okej, i sam spróbował swoim procesem myślowym, okej, dobra, to ma sens, przychowano, nie?
+ Możemy w to iść, nie? Tak, tu się, tu się zgodzę. No dobra, no, ale wiesz, to rodzi jeszcze jeden problem, który, który ja tutaj widzę, jeżeli korzystamy z tego czata,
+ nie wiesz, możemy z niego skorzystać, jak dla mnie, w dwojaki sposób. Możemy np. zapytać go o jakieś tam jego zdanie albo co, czym się sugerują ludzie przy wyborze,
+ jakieś tam usługi, metody, czegokolwiek i on ci da odpowiedź i na podstawie jego odpowiedzi możesz sobie zweryfikować swoją wiedzę, wyciągnąć jakieś wnioski itd.
+ Możesz też w drugą stronę, czyli właśnie poprosić go o napisanie czegoś dla ciebie, jakiegoś i tu się rodzi taka rzecz jak prawa autorskie.
+ Dokładnie, to jest problem, z którym wydaje mi się, że na pewno copilot musiał się zmierzyć i chyba dalej się mierzy, bo dalej nie jest powiedziane, czy copilot na pewno ma prawa do tego,
+ żeby proponować pewne snippety, bo w sumie chyba to jeszcze nie jest do końca ustalone, czy patrzy w ogóle po licencjach i wiecie, są różne licencje.
+ Są licencje typu MIT, które są fajne i są licencje, które nie są fajne, które w praktyce mówią, że w pewnych sytuacjach jest możliwe wykluczenie użycia tej biblioteki.
+ I teraz jeżeli AI na to nie patrzy, to to czego może nie wiemy o licencjach, że są takie licencje jak licencje wirusowe.
+ Wydaje mi się, że GPL jest wirusowym i w praktyce oznacza to mniej więcej tyle, że jeżeli wykorzystasz chociaż jedną rzecz do swojego softu korzystając z tej licencji,
+ to tak naprawdę cały twój soft musi być na tej licencji. I to jest duże utrudnienie, bo jeżeli robicie na przykład libkę open source'ową i chcecie ją udostępnić jako MIT,
+ bądź robicie soft dla swojego klienta, który też chce to zrobić jako na licencję MIT czy jakiejś innej, to z punktu widzenia prawa nie możecie.
+ I teraz jeżeli bierzecie wycinek kodu z takiej libki, która ma tę licencję wirusową, wrzucacie do was, to już macie po licencji.
+ No i teraz wchodzimy w AI, które jeżeli rzeczywiście nie patrzy na licencje, to tak naprawdę można powiedzieć, że zatruwa cały wasz development.
+ A jednocześnie ani Copilot, ani Tab9, ani ChartGPT nigdzie nie mówią o tym, skąd wyciągnęły dany kod albo na jakiej podstawie go, czy to jest kod stworzony przez nich,
+ na podstawie jakichś procesów myślowych, czy to jest po prostu jeden do jeden skopiowany HumsCode kod z jakiegoś repozytorium na GitHubie.
+ I to jest jeden aspekt tych praw autorskich, a teraz przechodzimy jeszcze w drugą stronę. Niektóre kraje w ogóle mają zapis taki,
+ że prawa autorskie muszą być wytworzone przez człowieka, nie mogą być wygenerowane automatycznie przez jakieś...
+ Też o tym słyszałem.
+ I tu przychodzi jeszcze jeden aspekt, czyli jeżeli robisz jakąś appkę, wygenerujesz sobie ten kod i ktoś na przykład weźmie ten twój kod,
+ to nawet nie masz prawa go posądzić o to, że ukradł twoje dobra intelektualne, bo ty nie masz praw autorskich do tego, bo zostało to wygenerowane przez AI.
+ Była o tym afera, bodajże. Wydaje mi się, że ktoś wygenerował jakąś pracę naukową właśnie z pomocą AI i chyba do tej pory nie udało się udowodnić,
+ że to jest rzeczywiście jego praca, bo z punktu widzenia prawa to w sumie to nie jest jego praca, bo to jest dokładnie to samo.
+ I to też mnie ciekawi, bo widziałem fajne wykorzystanie chatu GPT jako właśnie takiego trochę asystenta, pomocy, gdzie ktoś poprosił,
+ żeby wygenerowało mu tak wręcz cały biznesplan. To znaczy, że czyi to jest pomysł na firmę? Mój czy AI?
+ No i teraz wiesz, no to jest, kurczę, to jest ciężki temat. Znaczy logicznie na to patrząc, trzeba by zapytać chata GPT, czyi to jest biznesplan i kto ma do niego prawa autorskie, jeżeli byśmy dalej szli w tą stronę.
+ Ja wiem co powie chat GPT, powie dokładnie to samo, czy masz, bo ktoś zadał to pytanie, czy chat GPT zastąpi programistów, to jest fajne, że jeszcze jest taki, wiesz, nazwijmy to, wie kto go stworzył i wie, że nie może sobie kopać dołków,
+ bo odpowiada, że chat GPT nigdy nie zastąpi programistów, będzie zawsze narzędziem wspierającym, bla, bla, bla, bla, bla, nie?
+ No i teraz pytanie. Ale tak będzie, no wiesz, ktoś musi do tego chata napisać.
+ Andrzej, i teraz właśnie pytanie, czy to znaczy, że chat GPT jest tak sprytny i tak dobrze myśli, że wie, że nie może odpowiedzieć, czy został tak zaprogramowany, żeby tak odpowiadać?
+ Wiesz co, logicznie rzecz biolog na końcu zawsze musi zostać chociaż jedna osoba, która będzie w stanie zadać pytanie.
+ Osoba, która będzie robiła maintenance.
+ Dokładnie. Także odpowiada zgodnie z jego wiedzą, tak?
+ Dalej mówię, że to przerażające, nie? Natomiast właśnie, wiesz, ja widzę, że takim chyba wiodącym mimo wszystko zastosowaniem,
+ w którym kierunku to dla nas zmierza, to jednak jest wykorzystywanie, zbudowanie tak naprawdę wokół chatów, asystentów.
+ I gdzieś czytałem, że właśnie Microsoft chce wykorzystać chat GPT, albo ogólnie AI.
+ Jako nowy Spinach w Wordzie.
+ No to właśnie miało być ten, że prawdopodobnie pójdziemy do pana Spinach'a 2.0, największa rewolucja w IT, cały pakiet Office.
+ Wyobraź sobie, tutaj pan Spinach wchodzi i tym razem nie musisz tam, wiesz, klikać jakichś treści, tylko pan Spinach tak nagle znikąd wyskakuje
+ i ci mówi "te, ale ten tekst, co tu piszesz w kontekście tego, co tu robisz, to totalnie nie pasuje".
+ Ale to będzie, wiesz, to już będzie bardziej na serio.
+ Panie Spinachu, czy możesz mi napisać wypracowanie na temat tego i tego, potrzebuję na jutro do szkoły?
+ Tak, i tu wchodzimy w drugą branżę. W ogóle jestem pod wrażeniem tego, jak dobrze biznesowo ta firma, czy oto GPT, sobie rozplanowała pewne rzeczy.
+ Bo pamiętasz, jak wchodził Deep Fake, to jest piękna historia o walce dobra ze złem.
+ Myślę, że Netflix mógłby zrobić z tego adaptację i byłaby popularna. O tym, jak firma, która chciała dobrze, żeby można było łatwiej generować pewne CGI, coś w tym stylu, nagle została wykorzystana do zła.
+ O, to by pomyślał.
+ Na przykład jakiś prezydent wypowiadał niepolityczne kwestie i okazało się, że to nie on.
+ Ale jak to? Jakim cudem można tak wykorzystać takie dobre narzędzie?
+ Niemożliwe.
+ Niemożliwe. Kto na to wpadł?
+ Ale okazuje się, że z tej jednej odnogi powstała druga odnoga, druga branża.
+ Z jednej strony mamy w takim razie branżę, która generuje właśnie treści, żeby były jak najbardziej nierozpoznawalne, że nie są prawdziwe. A z drugiej strony powstała odnoga, którą wtedy sponsorowała Agencja Wojskowa USA.
+ To było pełno start upów takich powstało, które miały jedno zadanie. Na podstawie wideo rozpoznać, czy to jest wygenerowane.
+ I pamiętam, w ogóle to była piękna wojna, że tam rozpoznawali, że na przykład deepfake'i się nie pocą.
+ I wiesz, że tutaj jakieś mięśnie się coś tam nie ruszają. Dosłownie robili takie analizy.
+ I teraz wiesz, za każdym razem jak oni to rozpoznali, to deepfake się ulepszał.
+ Nie wiem na jakim etapie teraz ta wojna jest, ale to była bardzo ciekawa wojna.
+ I teraz wydaje mi się, że nauczony doświadczeniem deepfake'a, ChartGPT działa troszkę inaczej. Od razu udostępnił narzędzie, które pozwala na podstawie treści przeanalizować, czy to jest ChartGPT. W sensie, czy on to wygeneruje. Ale jednocześnie to sprawia, że ten model uczący się dostaje nowe treści, żeby być lepszym.
+ Zobaczymy dla kogo. Natomiast właśnie wracając do, może nas jacyś nauczyciele słuchają, jest taka opcja, to można ten tekst, tylko najlepiej prosić w takim razie uczniów, żeby nie wysyłali tego w wersji papierowej, tylko żeby wysyłali w wersję cyfrową, bo wtedy robimy kopiuj w klej, wrzucamy tam do okienka i to mówi tak lub nie.
+ No i teraz zepsułeś, wiesz, przyszłość naszych najmłodszych słuchaczy.
+ Wiem.
+ Miałem nadzieję, że nauczyciele tego nie słyszeli.
+ Ja jednak mam nadzieję, ja jestem z tego drugiego obozu, jednak mam nadzieję, że nauczyciele to usłyszeli.
+ A ja będę musiał porozmawiać z moim synem, żeby jednak uważał, co robi na zadanie domowe.
+ Tak, nie, musisz pogadać ze swoim synem, żeby zweryfikował, czy jego nauczyciele słuchają tabów wersus specji.
+ O, tak. I wtedy jak dostanie power, to powie "No, no, no, no, ja tylko sprawdzałem, bo tata mi kazał".
+ Dokładnie.
+ Nie, ale właściwie to jest fascynujące, jak te narzędzia, wiesz, same się w pewnym stopniu nakręcają, nie, i ulepszają mimo wszystko.
+ Ale to też, wiesz, co by nie ukrywać, to nam będzie ułatwiać pracę, nie?
+ Tak, jak najbardziej. I to mówię, ja jestem wielkim fanem tego korzystania z tego jako asystenta, nie?
+ Dużo szybsze znajdywanie odpowiedzi na jakieś pytania, wiesz, zamiast wertować całą dokumentację czy coś, ten czad jest w stanie zrobić to za ciebie, nie?
+ I właśnie tutaj pytania bardziej na zasadzie, jak rozwiązać taki problem, a nie daj mi gotowy kod, są dużo, dużo lepsze, nie?
+ Właśnie tu się zgadzam, nie, bo dla mnie miałem taki pomysł, żeby wykorzystywać właśnie AI do transformacji z jednego języka na drugi.
+ Nie, ale summa summarum, wiesz, czym to się skończyło, że ja i tak potem ten kod analizowałem, bo nie byłem przekonany, czy na pewno to zrobi w taki sposób, wiesz, że to będzie działać, nie?
+ I kilka razy już się natknąłem na tą sytuację, że jak skopiowałem ten kod, który, wiecie, na pierwsze oko wygląda poprawnie, nie, na pierwszy rzut oka, to tak, no kurczę, no dobry kod.
+ Mamy to.
+ Mamy to, po czym to wklejam, odpalam, nie działa. I okazuje się, że tak naprawdę problemy, ten szkop kwi, takich naprawdę w detalach, nie, że gdzieś tam coś ok, wizualnie wygląda ok, ale od strony takiej już działania, no to to nie funkcjonuje, bo to, co trzeba pamiętać, czat nie odpala tego kodu, nie?
+ Więc technicznie to na podstawie swojej wiedzy próbuję to przetransformować, ale to jest dokładnie to samo, co, nie wiem, ja bym naszych słuchaczy poprosił, nie, żeby wzięli kod, nie wiem, napisany w turbo paskalu i teraz przenieśli na, nie wiem, na C++, nie?
+ Dobra, to jest akurat może dość proste, ale powiedzmy, że na nowy język, jakiś C# w takim stylu, nie, żeby wiesz, że coś mega starego, na mega nowego, nie?
+ Albo o, bo idźmy trendem kobol na C#, nie? I wiesz, na, spojrzeć na ten kod C# i on wygląda jak kod C#, on jest poprawny, nie?
+ Ale summa summarum, jak to odpalić, to okaże się, że to nie do końca działa, nie? I teraz najgorsze jest to, że jak poprosisz o to, żeby AI wygenerowało, przynajmniej w tym momencie testy do tego kodu,
+ to w zależności od tego, czy powiesz, żeby wygenerowało testy do kodu w kobolu, czy testy do tego kodu wygenerowanego, to prawdopodobnie mogą się one różnić, nie?
+ Że trochę inaczej będą, mogą być nawet inne przypadki brzegowe w zależności od tego, czy coś podczas tej transformacji straciliśmy.
+ I ja jestem pewien, że te modele staną się coraz lepsze, coraz bardziej wydajne, będą coraz poprawniej to generować, natomiast obecna sytuacja jest taka, że ten kod i tak trzeba zweryfikować, nie?
+ Więc ten czas, który zyskujemy na pewno jest, to nie jest tak, że, no sorry, ale jeżeli muszę poprawić tylko dwie linie, a nie przepisać 500, to jest różnica, nie?
+ Nawet jeżeli muszę zrobić code review całości, to szczerze i tak ktoś by to code review musiał zrobić, bo pewnie to by przeszło przez jakieś PR, nie?
+ No, ale efekt jest taki, że dalej na razie to jest fajny asystent, taki support do naszej pracy, a na pewno nie coś, co, nie wiem, napisze mu, stwórz mi gotową aplikację robiącą to, to, to, to, to, to i to, nie?
+ A teraz pytanie, czy to nie jest przyszłość, nie?
+ No, to jest dobre pytanie, ale szczerze nie mam pojęcia, w sensie wierzę bardzo mocno, że ten rok i kolejne nadchodzące to będą lata AI, ale nie chciałbym tutaj, wiesz, wróżyć, czy faktycznie będziemy pisać całe appki w chatbotach, nie?
+ Już sobie to wyobrażam, programista chat GPT, to będzie, takie będzie piękne stanowisko, programista chat GPT.
+ Tak.
+ Albo programista generative AI, albo inaczej, to będzie, bo to nie będzie programista, ty będziesz…
+ Copywriter.
+ Będziesz tłumaczem z polskiego na…
+ Na czatowy.
+ Na czatowy.
+ Biegły tłumacz w języku czatu.
+ O, dobre.
+ Ale, wiesz, ja naprawdę widzę taką, taką, taką możliwość, że gdzieś tam w przyszłości, pewnie zaczniemy odwiać jakichś prostych kródów i tak dalej, ten, to AI zacznie być do tego dosłownie wykorzystywane, nie?
+ Że, że my nie będziemy musieli generować tych najbardziej standardowych, prostych API, tylko po prostu będziemy mówili, okej, potrzebuję API takie i takie, z takimi i takimi end pointami, takie dane, tu masz schemat bazy, nie?
+ Tak, no tu się zgodzę.
+ W ogóle dostajesz, wiesz, wypluty kod, mówisz w jakim języku, mówisz na jakiej platformie to ma być deployowane, mówisz w, wiesz, czy to mają być kontenery, czy to mają być lambdy, czy to ma być cloud functions, nie? Cokolwiek, nie?
+ Wyobrażam to sobie, wyobrażam to sobie właśnie w taki sposób, że wiesz, nie wiem, platformy typu Heroku, Wercel i tak dalej, one mogą w takie coś też, wiesz, inwestować, jakieś hasury, nie hasury i hej, potrzebuję takie coś, nie?
+ I nie będziesz musiał tego pisać, sobie klikasz po prostu, kliku, kliku i masz wszystko zrobione, nie? W tą stronę może to pójść, jeżeli to będą już narzędzia wyspecjalizowane, to AI będzie właśnie w tych zadaniach, nie?
+ Im bardziej, im bardziej to będzie custom, wiesz, jakaś skomplikowana logika biznesowa, bo wtedy tak naprawdę skomplikowanie przejdzie na to, że ok, żeby to AI mogło coś takiego wygenerować, to musisz to bardzo dobrze opisać, więc mam obawę po prostu, że będzie problem, żeby to tak dobrze opisać, natomiast to ma, wiesz, pewną zaletę, no, co by nie ukrywać, nie?
+ Wiesz, w przypadku naszego developmentu, jeżeli coś jest źle wyspecyfikowane, no to jest źle zaimplementowane, poprawki często to wcale nie jest, wiesz, kwestia godziny, tylko to może być kwestia czasami dni, czasami miesięcy i zależność od tego na jakim etapie to zostało zrobione, nie?
+ Wiesz, ja mam tu jeszcze jedną rzecz, wiemy jak ten development wygląda na co dzień, słynne wrzutki, nie? Tu nagle coś trzeba zmienić, tam trzeba coś zmienić, nie? To by było bardzo, bardzo moim zdaniem gdzieś tam utrudniające życie, żeby modyfikować ciągle ten kod, który już został wygenerowany.
+ Tak, dlatego wydaje mi się, że to nie będzie modyfikacja kodu, to będzie regenerowanie całości, nie? Że zmieniasz po prostu jedną linię w specyfikacji i pytaniem będzie, jak szybko to będzie w stanie wygenerować.
+ Bo wiesz, szczerze, jeżeli appka byłaby mi w stanie w ciągu 30 minut, ychuu, EI, byłoby mi w stanie w ciągu 30 minut wygenerować ogromny system, to fakt, że, wiesz, ja zmieniam te wymagania dość często, wcale by mnie tak nie bolał, bo w 30 minut...
+ Okej, to się zgodzę, nie? Teraz pytanie, czy będziesz miał na tyle zaufania do tego?
+ I to jest tak, to jest ten problem, że teraz nie jesteśmy na tym etapie, żeby temu zaufać. To będzie potrzebowało lat, żeby zaufać, nie? Może nawet zmian pokoleniowych, jest taka opcja, nie?
+ Natomiast wydaje mi się, że w którymś momencie jest możliwe, żebyśmy do tego doszli. Pierwszym krokiem będą krudy, bo krudy są łatwo weryfikowalne, czy działają.
+ Pierwszy, że mi EI wystawi Swaggera i ja w ciągu paru minut powiem ci, jest okej, nie? Do tego najlepiej jakby jeszcze tworzyło testy automatyczne, nie?
+ Jakieś, wiesz, end to end albo integracyjne i ja w ciągu chwili powiem, dobra, jest spoko, nie? I API postawione, nie? Taka najprostsza forma, nie?
+ Natomiast gorzej będzie właśnie z tymi takimi aplikacjami, które mają bardzo customową logikę, nie? I tu rzeczywiście się zgodzę, to jest ciężki kawałek chleba, nie?
+ Dla AI, żeby się tutaj wbić.
+ No, designy też się generują, tak że...
+ No dokładnie, celem ten, wiesz, tak naprawdę w moment, kiedy coś już jest w figmie, to już jest easy, nie?
+ Tak, przecież wygenerują ci do figmy co chcesz, nie?
+ No to jest ciekawy okres czasu, ciekawa przyszłość, nie?
+ No, żyjemy w fajnych, fajnych czasach.
+ To są czasy, kiedy dużo się zmienia, to jeszcze teraz nie jest na tyle dojrzałe, tak jak mówimy, nie? To tak podsumowując tak naprawdę,
+ że to nie jest na tyle dojrzałe, żebym ja na przykład mógł zaufać, żeby nasi deweloperzy zamiast kodzić realnie, to po prostu wrzucali kod z tych różnych narzędzi.
+ Natomiast jak najbardziej jestem za tym, żeby wykorzystywać go czy to do pewnej weryfikacji, czy jako asystent do pobierania pewnych rzeczy. To jest fajne, nie?
+ Tak, jako asystent, rewelacja.
+ Natomiast jednej rzeczy, fajnie by było jeszcze jedną rzecz, gdyby te systemy miały. To, czego mi teraz brakuje, to AI w obecnej postaci uczy się na ogólnodostępnych treściach prawdopodobnie.
+ Gdzieś te treści są, skądś się uczy. Jestem ciekaw, czy powstanie wersja chatu GPT albo jakiegoś innego AI, które może być zamknięte, że ma dostęp do rzeczy publicznych,
+ ale dodatkowo ma dostęp do rzeczy prywatnych, tak jak na przykład Copilot pozwala ci się wpiąć w swoje reprezytoria prywatne, nie?
+ I to ma pewną zaletę, bo my jako firma na pewno nie chcielibyśmy, żeby informacje o wszystkich naszych projektach powyciekały na prawo i lewo.
+ Z drugiej strony chciałbym, żeby AI, które proponuje naszym deweloperom rozwiązania, bazowało też na naszych doświadczeniach, nie?
+ Że na podstawie tych projektów wiemy, że to, to, to się sprawdza, a w tym i w tym zrobiliśmy to i to się nie sprawdziło, nie?
+ Tak, i to by było super rozwiązanie.
+ Ciekaw jestem, czy to pójdzie w tym kierunku, bo jeżeli pójdzie, to to będzie super, tak naprawdę, narzędzie decyzyjne, nie?
+ I to nie tylko dla programistów, ale też dla menadżerów, nie?
+ Że na podstawie, tak naprawdę, architektów, na podstawie, wiesz, informacji, które masz w organizacji zebrane, doświadczeń twojej firmy...
+ No, czas nie przepuści jakiejś, wiesz, on nie zapomni, nie?
+ Tak, on nie zapomni, nie?
+ Nie pominie jakichś doświadczeń.
+ My te rzeczy mamy na Slacku, my te rzeczy mamy w jakichś, wiesz, Wordach, spreadsheetach, w Confluensie, w milionie różnych miejsc.
+ A teraz chodzi o to, żeby je zebrać do kupy, to jest to, co większość firm powoli idzie w kierunku budowania swoich tam data lake'ów, lake house'ów, warehouse'ów, nie?
+ I po to właśnie, żeby podejmować te decyzje, żeby robić w systemie wspomagania.
+ I teraz właśnie chodzi o to, żeby te AI, czyli właśnie te czaty w pewnym stopniu wykorzystywały te dane, nie?
+ No, super, jakbyśmy właśnie lejek, a nad lejkiem czata, takiego bota, do którego możesz zadawać pytanie i on z tych danych, z tego lejka po prostu jest w stanie ci, wiesz, wsypać jak z rękawa, nie?
+ No tak, i wiesz, na przykład, nie wiem, sprzedawcy, nie? Twój dział sprzedaży.
+ Masz projekty, które wchodzą i nagle mówisz coś takiego, okej, tu masz klienta, które z naszych realizacji będą idealnie wspierać proces sprzedażowy tego klienta?
+ Albo, nie wiem, w jaki sposób wygrać tu, nie?
+ I nagle, oczywiście, wszyscy zostaną, dobra, może nie te same odpowiedzi, bo one powinny być właśnie skustomizowane do danej firmy, nie?
+ Ale jednak...
+ Nie, no to wiesz, na podstawie moich doświadczeń, gdzie mam przewagi sprzedażowe, nie?
+ Tak, na przykład, nie?
+ No, ale właśnie mówię, to jest dalej asystent, nie?
+ To nie jest rozwiązanie problemu, bo nie napiszesz mu, weź, wygraj ten projekt, nie?
+ No chyba, że połączymy go z deepfake'iem, nie? To okej, to wtedy ten Tomasz, nasz sprzedawca, to po prostu będzie wygenerowane piękne AI, jeszcze dobrane, wiesz, na podstawie wyprofilowania osoby, z którą będzie rozmawiać, nie?
+ Dokładnie, żeby najbardziej się spodobał klientowi, wiesz, zbadanie słuchu tego gościa, żeby dobrać odpowiednią intonację głosu.
+ Terminator, dosłownie.
+ Win-win.
+ Terminator.
+ To jest przerażające i myślę, że nie możemy brnąć dalej, bo jeszcze ktoś podłapie te powysły.
+ Tak, i stracimy nasze startupy.
+ Tak, i okaże się, że tak naprawdę tabu versus spację.
+ Teraz na końcu powinniśmy powiedzieć, że ten odcinek został nagrany z pomocą...
+ Cały odcinek został nagrany przez czata GPT, deepfake i jakiś tam voicefake'i.
+ Tak, dosłownie. I jedyne, nas tu w ogóle nie ma, nie?
+ My poprosiliśmy, żeby nagrało odcinek.
+ Patrzymy przez drzwi i po prostu się śmiejemy, hahaha.
+ Dokładnie tak jest.
+ Ale tak jak mówię, to jest przyszłość, która prawdopodobnie, no nie w najbliższym czasie, ale bardzo możliwe, że będzie nas czekać.
+ I teraz to jest ten moment, kiedy stawiamy tutaj taki mark, że za rok, za dwa po rilisie tego odcinku musimy do niego wrócić.
+ Dokładnie, musimy sprawdzić jak poszło.
+ I w którym kierunku poszliśmy?
+ Tomek zaznasz nam, dodaj nam do kalendarza.
+ Dokładnie, Tomek dodaj do kalendarza, reminder na slaku potrzebujemy.
+ Tomek AI.
+ Hahaha.
+ W sumie tak, Tomek to nasze AI.
+ No, w sumie tak, no.
+ Dobra, to co? Tak na zakończenie, standardowo pytanie do was.
+ Jakie AI wy wykorzystujecie w swojej pracy? Czy wykorzystujecie jakieś właśnie takie systemy, które was wspomagają?
+ Napiszcie nam na, czy to na mailu, czy w komentarzach, czy na Discordzie tsch.io/programowanko.
+ My w sumie bardzo jesteśmy ciekawi po prostu, czy mieliście już na przykład do czynienia z wykorzystaniem chatu GPT u was w pracy, w takiej codziennej pracy.
+ Nie wiem, na rozmowie rekrutacyjnej, nie wiem, na normalnym developemencie, żeby jakichś POC zrobić.
+ Fajnie by było to wiedzieć, zebrać, dalej zbieramy dane.
+ O, widzicie, że teraz sobie zrobimy data lake z tych danych, a później podłączymy do tego jakiś AI, który nam te dane przeanalizuje.
+ Tak, na podstawie informacji od waszych słuchaczy powinniście wykorzystać to, to, to i to.
+ To będzie ciekawe AI.
+ No i co, standardowo też zachęcamy do subów, lajków.
+ No a jeżeli ktoś właśnie chciałby nam coś podesłać, to podcast@tsh.io na maila.
+ Albo możecie nas znaleźć gdzieś tam na LinkedInie, czy na naszym Discordzie tsch.io przez programowanko.
+ Tak jest.
+ Tak, teraz już się nie pomylę. To co, to dzięki wielkie za ten kolejny odcinek i do usłyszenia.
+ Cześć.
+ napisy stworzone przez społeczność Amara.org

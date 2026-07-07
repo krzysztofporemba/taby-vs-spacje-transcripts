@@ -1,0 +1,305 @@
+ Witam Cię w podcaście TABY vs SPACJE.
+ Miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą i rozmawiamy o tym bez czego nie ruszysz dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki!
+ Witam wszystkich w kolejnym odcinku TABY vs SPACJE. Adam Polak, WP of Technology w The Software House.
+ Andrzej Wistoczański, szef dział frontend w The Software House.
+ Jakiś czas temu wspomnieliśmy o takich naszych przewidywaniach na 2023, nie? Pamiętasz?
+ Pamiętam.
+ I tam padło takie stwierdzenie, że ten rok to prawdopodobnie będzie rok, kiedy będziemy chcieli wykorzystać dane.
+ Tak, które zbieraliśmy przez ostatnie lata, bo były bardzo szalone.
+ My tych danych jeszcze z TABY vs SPACJE aż tyle nie mamy, ale kiedyś będziemy mieli i na pewno będziemy wtedy chcieli z nimi coś zrobić.
+ No tak, wrzucić do Excela.
+ Tak, wrzucić do Excela, zrobić tabelkę. Ewentualnie co bardziej zaawansowany wykresik.
+ O, kołowy.
+ Kołowy, kołowy. Kołowy istnieje. Nie, nie. Bardziej zaawansowany to nie będzie, bo kołowy to, wiesz, to jest takie początkujące.
+ My będziemy robić ten taki, co się, wiesz, tak składa.
+ O, fajnie.
+ Takie bar charty zaawansowane.
+ To już będzie prawdziwy poziom.
+ Myślę, że analitycy biznesowi, jak nas słuchają teraz, to są w siódmym niebie.
+ Nie wiem, co tam wrzucimy, ale ważne, żeby było wiele kolorów i ważne, żeby to tak było pokazane, że tutaj się coś zmienia i to będzie wystarczająco.
+ Z tym pójdziemy po podwyżkę.
+ Dokładnie. No ale właśnie, wiesz, tu tak śmiechy, hichy, no ale rzeczywiście taka sytuacja może być.
+ Nie? I wejdziemy właśnie w ten temat data, że jednak będziemy chcieli być bardziej tak zwane data driven.
+ Nie? I to jest dzisiejszy temat.
+ Nie? Pogadajmy właśnie o tym, jak w ogóle wygląda cały ten świat związany z danymi.
+ Tutaj różne nazwy już padały, ale może fajnie by było tak wejść w głębie i z czym tak naprawdę to się je i jak to się ma do takiego obecnego świata developmentu.
+ Fajnie.
+ Jak w ogóle rozumiesz pojęcie data driven?
+ Dobra, dla mnie to data driven to jest dostosowywanie albo budowanie biznesu w oparciu o dane, które mamy, czyli zbieramy sobie dane, nie wiem, naszych użytkowników, czy kakolwiek, no dane na naszego biznesu i analizując te dane dostosowujemy nasz biznes, żeby to zarabiało pieniądze.
+ No to jest takie słynne słówko Agile, nie, trochę, że w zależności od tego, w którym kierunku idą dane, no to my dostosowujemy, robimy tutaj jakiś mały tuning, ok, troszkę w lewo, troszkę w prawo, nie, i na tej podstawie trzymamy się jakiegoś tam wytyczonego kursu, nie, i wiesz, przykładowo, nie wiem, dla nas jeżeli tą wytyczną by było, że chcemy mieć osoby z takiej i takiej branży jako słuchaczy z takich, takich obszarów, no to tak byśmy prawdopodobnie na podstawie danych,
+ dostosowywali tematykę, nie, żeby te osoby, żeby te osoby się rzeczywiście znalazły w grupie naszych odbiorców, nie, nie mamy takich danych, więc jesteście bezpieczni, tak, jesteście bezpieczni, nie mamy, nie mamy takich danych, tak, wszystko co tutaj mówimy teraz to będzie warstwa sfera marzeń hipotetyczna, jedyne dane, które wiemy to kto, ile osób w ciągu jakiegoś tam ostatniego okresu,
+ obejrzało, zasubskrybowało nasz podcast z tego, co wiemy.
+ Tak. I kto napisał komentarz?
+ Tak, dokładnie. I kto napisał... Ewentualnie wysłał maila.
+ Tak, albo napisał do nas na LinkedInie.
+ Lub na Discordzie. To są jedyne rzeczy, które wiemy.
+ Natomiast są firmy, które tych danych mają o wiele więcej.
+ Praktycznie każda firma, którą znamy mimo wszystko te dane jakieś tam zbiera.
+ Tak, no wiesz, im większa liczba użytkowników, działamy w świecie online, gdzie naprawdę tych danych zbieramy masę od wieku użytkownika,
+ przez, nie wiem, płeć, kolor włosów, rozmiar buta i tak dalej, w zależności od biznesu.
+ Czy jakiś tam, nie wiem, upodobań smakowych, jeśli chodzi o jedzenie.
+ Więc tych danych są ogromne, ogromne ilości.
+ No i właśnie dużo film tych danych po prostu je miało, one gdzieś się tam rozpoływały w różnych miejscach,
+ ale w którymś momencie pojawił się właśnie temat, okej, zacznijmy to zbierać.
+ I ja powiem ci, przez długi, długi czas żyłem taką pewną nieświadomością,
+ jak tak naprawdę operuje ten obszar, który my nazywamy najczęściej data, nie?
+ Bo dla mnie to był, wiesz, takie... Tak jak mamy backendowca, frontendowca, devopsa, to mamy...
+ - To tak samo był gość od data. - Był gość od data, nie?
+ - Dokładnie. - Tak to rozumiałem, tak to widziałem, nie?
+ A obecnie bym raczej powiedział, że to nie jest gość od data,
+ tylko że data to jest tak naprawdę, tak jak mamy web development, to jest data development.
+ I tak jak my mamy pewne osoby, na przykład jakiegoś frontendowca, tak oni mają swojego frontendowca.
+ I to tak naprawdę rozbija się o te takie trzy dość znane role, nie?
+ - Bo jestem pewien, że miałeś okazję usłyszeć... - Data scientist.
+ Data scientist, data engineer, data analyst, nie?
+ - I wiesz, czym oni się zajmują? - Nie, nie, znaczy, trochę już wiem,
+ ale przed tym odcinkiem w ogóle nie zgłębiałem tego tematu, jeśli mam być szczery.
+ W sensie byłem w tym miejscu, o którym przed chwilą powiedziałeś.
+ Totalnie było to dla mnie, okej, to są gości od data.
+ - No i wiesz... - Jeden pewnie robi w Excelu, drugi pisze w Pythonie, ale...
+ - A co robi ten trzeci właściwie? - Ale co robi ten trzeci?
+ - I teraz najśmieszniejsze jest to, że technicznie to wszyscy mogą pisać w Pythonie.
+ - O, okej. - To jest jeszcze wyższy poziom, nie?
+ - A tam chyba oni się chyba nie lubią, nie?
+ Jak ktoś pisze, jak ktoś coś robi w Excelu, to nie lubi tych Pythonowców.
+ - Właśnie nie do końca. - Aha, bo tam jest jakaś wojna między innymi.
+ - Nie, to nie jest jak front-end i back-end. - Jakiegoś mema ostatnio widziałem, że ty piszesz w czymś tam...
+ - A ja bym właśnie powiedział, że tutaj jest trochę bardziej problematycznie, nie?
+ Bo to jest... te rzeczy zaczynają się coraz bardziej przenikać, nie?
+ Bo spójrzmy na to, jak w ogóle wygląda taki schemat, wiesz, budowania systemu,
+ który pozwoli nam te dane zbierać, zarządzać, nie?
+ W pierwszej kolejności musimy zaprojektować w ogóle, jak te dane będą przechowywane, nie?
+ I teraz na back-endzie normalnie, jak my jesteśmy back-endowcami,
+ no to sobie wybieramy rodzaj bazki, nie?
+ - Dokładnie. - Czy to będzie SQL, czy jakiś NoSQL,
+ czy to będzie jakiś Postgres, Mongo, DynamoDB, może jakiś Elastic, nie?
+ - No ale jest to po prostu baza danych. - Tak, jakaś baza danych, albo kilka baz danych.
+ Wybieramy sobie, nie? To nam narzuca często jakąś architekturę i tak dalej.
+ Robimy jakieś endpointy albo coś w tym stylu, potem wchodzi front-end, dodaję kolorki.
+ - Przepraszam, co? - To bez kolorków.
+ Gdzieś tam pomiędzy też wchodzi design, który projektuje, żeby ten UI/UX był fajny, nie?
+ No i summa summarum, jeszcze mamy DevOpsów, nie?
+ Którzy pomagają nam tą automatyzację infrastruktury zrobić.
+ Mamy wszystko, stawiamy aplikacje, działa, są tam, wiesz, ładna aplikacja webowa, okienka, jakieś logowania.
+ - Wszyscy z tego korzystają, są zadowoleni. - Wszyscy korzystają, super, nie?
+ A teraz musimy zrobić, wybrać sobie, że dokładnie to samo, naprawdę dokładnie to samo, trzeba zrobić na data.
+ Na tej warstwie związanej z data development, bo musisz wybrać bazę, musisz wybrać architekturę.
+ - Tak. - Musisz wybrać pewne narzędzia.
+ Ktoś musi zakodzić ten kod, który będzie służył do wzbierania tych danych i ich wyrzucania do bazy.
+ Musi być pewna warstwa wizualizacji tego, nie?
+ Czyli coś, co nam pozwoli pokazać, jak te rzeczy będą wyglądać.
+ Musimy postawić infre, nie?
+ Bo to będzie gdzieś stało.
+ Dla mnie, czego nie musimy robić zazwyczaj, to nie potrzebujemy zaprojektować designu itd.
+ Ale o tym za chwilę powiem dlaczego.
+ Bo to jest dość specyficzne, związane właśnie z tym obszarem, nie?
+ I teraz, jak sobie te odpowiedzialności rozbijesz, nie?
+ To oczywiście DevOps pozostaje DevOpsem, nie?
+ Jest odpowiedzialny za tę architekturę serwerową.
+ Tak, to pozostaje bez zmian.
+ Ale już na przykład wszystkie inne odpowiedzialności są trochę rozmyte i trochę rozbite na różne osoby.
+ Okej, no to powiedz mi, co robi ten front w tym data?
+ Front w data? To nie będzie do końca front, nie?
+ To najbardziej frontowy z całej tej grupy jest data analyst.
+ Czemu?
+ Bo to jest zazwyczaj osoba, która będzie wykorzystywać narzędzia typu Metabase, narzędzia typu Looker,
+ narzędzia typu, na przykład niedawno my zaczęliśmy korzystać z takiego narzędzia, które nazywa się Hex, nie?
+ To mogą być też Quick Sites.
+ Generalnie to są rzeczy, które w oparciu o dane, które mamy, po pierwsze budują pewne przewidywania,
+ ale też pozwalają je zwizualizować.
+ W jakiejś formie. Ta forma może być różna.
+ I teraz ty powiedziałaś właśnie, że nie trzeba kodić w Pythonie.
+ Tak i nie. Dużo rzeczy właśnie takich związanych z wizualizacją, o wiele łatwiej jest robić albo SQL, taka jest prawda.
+ Bardzo często te narzędzia wiążą się z tym, że musisz podpiąć je do swojej bazy danych, żeby miały te dane dostępne,
+ a potem w oparciu o pewne systemy, buduje się po prostu pełne dashboardy.
+ I teraz te dashboardy, jasne, można klepać z SQL, jeżeli to jest coś prostego, ale czasami lepiej napisać sobie kod.
+ I na przykład Hex, takie narzędzie, wspiera Pythona.
+ I dużo narzędzi, które znam, właśnie budujące, pozwalające budować takie dashboardy, wspiera pisanie też kodu Pythonowego.
+ Kiedyś eksperymentowaliśmy z takim narzędziem, które nazywa się Dash, Dash Plotly.
+ To jest technicznie framework, który pod spodem, o ile dobrze myślę, ma Reacta.
+ No idealnie, widzisz.
+ Ale tego Reacta praktycznie nie widzisz, bo to, co ty tak naprawdę robisz, to wybierasz gotowe komponenty i składasz sobie z nich dashboard pod ciebie skrojony.
+ Tak samo zresztą działa Hex, tak samo działa QuickSight.
+ No bo powiedzmy sobie szczerze, te dane nie muszą być przedstawione w nie wiadomo jaki fancy sposób.
+ One mają być czytelne i użyteczne dla osoby, która je analizuje i czyta później.
+ Tak, wiesz, to z punktu widzenia naszego headów, to to jest tak, że ja bym chciał mieć dashboardy, który mi pokazuje na przykład jak wygląda przyrost pracowników,
+ jak wygląda retencja, jak listę osób, którzy na przykład nigdzie nie są przydzielone do żadnego projektu.
+ Coś w tym stylu, nie?
+ I naprawdę, czy to będzie, wiesz, tabelka jak w Excelu, czy coś fancy, super z wodotryskami?
+ Totalnie nie ma znaczenia, nie?
+ Natomiast są to, co bardzo często właśnie analitycy o wiele lepiej rozumieją, to jak wyciągnąć te dane, które my potrzebujemy, żeby coś zaprezentować, nie?
+ Natomiast, żeby te dane wyciągnąć, to te dane pierwsze muszą się znaleźć i one muszą w jakiś sposób być dostępne, nie?
+ I to sobie możesz wyobrazić do tego, jak wygląda komunikacja back-end front-end, nie? Żeby front-end mógł coś wyświetlić, to back-end musi to wystawić, nie?
+ Tak, my musimy to pobrać, przetrawić, wyświetlić.
+ I dokładnie to samo, tak samo to wygląda właśnie w tej obszarze data, tylko tym back-endem bardzo często będzie może nie jedna osoba, nie jedna rola, tylko to jest troszkę rozbite na dwie.
+ Kiedyś, za naszych czasów dinozaurów, to też było takie podejście, nie? Była osoba, która stricte zajmowała się strukturą bazy danych, jej optymalizacją, projektowaniem, nie?
+ I obecnie bym powiedział, że najbliżej tej osoby jest data scientist.
+ Ok, czyli on nam planuje architekturę tych danych?
+ Tak, albo bardziej planuje, jak te dane mniej więcej powinny być poukładane. Oczywiście analitek też tutaj ma dużo do powiedzenia, bo chodzi o to, jeden mówi, co ja chcę uzyskać, a drugi, ok, co będziemy zbierać, dlaczego, jak będziemy to wykorzystywać, nie?
+ A pośrodku mamy tą rolę, która teraz mówi, ok, ja biorę od ciebie to, biorę od ciebie to, od ciebie stówkę, od ciebie stówkę i rozpoczynamy licytację, kto da więcej, nie?
+ Tak.
+ No ale musi być ktoś pomiędzy, kto obie te warstwy złączy. I najczęściej to jest właśnie osoba typu data engineer, ktoś, kto na o wiele wyższym, raczej niższym poziomie jest w stanie te dane przeprocesować, nie?
+ Często są też spotykane role typu architekt, czyli osoba, która ma na tyle doświadczenia tak szeroko pojętego w tej warstwie, że wie, kiedy, które podejście zastosować, dlaczego, po co, jak to zrobić optymalnie, nie?
+ Natomiast ostatecznie to data engineer można powiedzieć implementuje cały proces przetwarzania tych danych, zapisu w różny sposób, nie?
+ Ok, czyli dobra, teraz mówiąc, mamy jakiś magazyn danych, wchodzi sobie do niego gość, bierze odpowiednie dane i daje go, zawozi je do gościa, który je opakowuje.
+ To jest jeszcze inaczej.
+ Ok.
+ Magazyn danych, to dopiero powstaje. Ty jako, ty jesteś gościem, który bierze dane skądś, z różnych źródeł, buduje ten magazyn.
+ Ok, ale teraz mówię o tym łączniku między, między już magazynem, a wyświetlanym.
+ Ja mówię właśnie o data inżynierze. Jego odpowiedzialnością jest zbudowanie tego magazynu, uzupełnienie go danymi. To może być magazyn, to może być data lake, to może być lake house, nie?
+ To może być milion różnych architektur, a analityk ostatecznie tak naprawdę wykorzystuje już, można powiedzieć, bardzo często przeprocesowane modele.
+ Takie, które są gotowe, takie bardziej, powiedziałbym, zmaterializowane widoki. Tak bym to troszkę nazwał.
+ Ok. Dobra, to to mamy jasne. Ale tu sobie poruszyłeś właśnie fajną rzecz o tej architekturze, czyli o tym data warehouse, data lake i data lake house.
+ Tak, lake house to jest prawdopodobnie najnowsze połączenie obu.
+ No to jak sama nazwa wskazuje.
+ Tak, dość świeży koncept. Natomiast wszystko zaczynało się od data warehouse'u.
+ Tak, wszystkie big data i tak dalej.
+ To jest po prostu, można sobie wyobrazić, bazę kolumnową, która, to może być jakiś redshift, to może być jakiś big table, nie?
+ Bazy, które dosłownie...
+ Zbierały wszystko jak leci.
+ Tak, zbierały różne dane, ale już przez to, że takie bazy mają strukturę, to te dane musiały być w pewnym stopniu ustrukturyzowane.
+ Bardzo często to powodowało, że wiecie, spójrzmy na IoT, nie?
+ W IoT bardzo często, jak dostajesz informacje, to ta koperta, która do nas przyjdzie, jest ogromna.
+ Ona ma setki różnych informacji, ale my potrzebujemy stamtąd dwie.
+ Ja niedawno implementowałem sobie taki system, który, wiesz, ze strawy tego narzędzia, które zbiera aktywności sportowe.
+ Tak naprawdę jedyne, co to ma zrobić, to poprzeliczać na podstawie długości czasu jakieś tam punktacje, coś w tym stylu, nie?
+ To są 5-6 informacji, natomiast ten JSON, który dostaję...
+ Jest olbrzymi.
+ Jest olbrzymi i tam są dosłownie takie rzeczy, których w tym momencie nie potrzebuje.
+ I to jest największa różnica pomiędzy data warehouse'em, a data lake'em.
+ Bo w data warehouse'ie, jeżeli ja tego nie potrzebuję, to tego nie używam.
+ Czyli tak naprawdę mamy REST API i GraphQL?
+ Coś w tym stylu, bardziej bym powiedział, mamy event sourcing kontra normalne takie podleście bazodanowe.
+ Bo jak ja tego nie potrzebuję, to ja tego nie zapisuję do bazy i nigdy tego nie będę mógł użyć, jak będę chciał za jakiś czas użyć.
+ Natomiast data lake służy do zapisywania danych nieustrukturyzowanych.
+ Czyli po prostu można powiedzieć, że mam zawsze dane w postaci surowej.
+ Oczywiście te dane w postaci surowej, podobnie jak w event sourcingu, są totalnie nieużywalne w takiej formie przez nikogo.
+ Bo co, masz szereg miliony JSON-ów i ktoś ci teraz mówi, to weź, porównaj z nich to, to, tamto i tamto.
+ A ty tak mówisz, no ale jak? Muszę mieć jakiś model do tego.
+ Bardzo często data lake działa tak, że masz osobno data lake, który przechowywuje pewne dane.
+ Na podstawie tego data lake'u możesz wykorzystywać data engineer.
+ Ubuduje pewne systemy, które, pierw zasila ten data lake danymi oczywiście.
+ Potem wyciąga z tego data lake'u na zawołanie, albo jeżeli jest potrzeba, to przebudowywuje.
+ W oparciu o jakieś narzędzia, to mogą być przeróżne narzędzia.
+ To może być Presto, Spark, no to jakieś skrypty procesujące.
+ Naprawdę na AWS-ie to może być szereg różnych mechanizmów, które biorą, wyciągają dane, jakiś zestaw danych
+ i na przykład wrzucają do data warehouse'u.
+ Data warehouse będzie moją bazą, którą potem analitycy wykorzystują po to, żeby konkretne tabele, modele tak naprawdę
+ wykorzystywać do swoich połączeń, do swoich zapytań.
+ Ok, bo właśnie tutaj chciałem zapytać o wydajność tego rozwiązania i w którym momencie to się przeprocesowuje
+ i czy możemy do tego jakoś wykorzystać cloud'a, żeby sobie gdzieś tam to uprosić?
+ Właśnie obecnie najbardziej wydajne systemy, chcąc nie chcąc, są cloudowe.
+ Mało kiedy stawia się taką infrastrukturę samodzielną.
+ Nie chyba, że jest się ogromną korporacją, która chce, żeby te dane były po prostu przechowywane na ich własnych serwerach.
+ Natomiast jeżeli tak nie ma, jeżeli jesteśmy taką normalną firmą, nie wiem, jak TSH,
+ no to raczej będziemy się wspierać rozwiązaniami, które albo są wyspecjalizowanymi serwisami do tego, na przykład Snowflake,
+ albo są po prostu, pozwalają nam zbudować to z klocków, na przykład narzędzia AWS'owe.
+ Jakichś QuickSight, Redshift, Lake Formation, tego typu rozwiązania, glue do procesowania, jakieś step functions, coś w tym stylu.
+ Więc w zależności od tego, gdzie jesteśmy, na jakim etapie, to albo bierzemy A, albo bierzemy B.
+ Natomiast mało kiedy po prostu staramy, rzadko kiedy spotykałem się z rozwiązaniami, gdzie realnie po prostu cała ta infa jest stawiana gdzieś tam u klienta,
+ no bo to jednak jest dość ciężkie i to wymaga odpowiedniej mocy, gdzie chmura jednak poprzez swoje skalowanie i możliwości ma po prostu o wiele szersze.
+ Natomiast jest połączenie obu rozwiązań obecnie i to właśnie najczęściej wspierają te gotowe serwisy.
+ Bo tutaj pokazuje, że jeżeli chcesz mieć Data Lake, to na pewno będziesz miał też jakiś warehouse, albo coś symulującego warehouse, co będzie pozwalało te dane w bardziej ustrukturyzowany sposób wyciągać.
+ I wtedy powstało takie pojęcie jak Lakehouse. W dużym uproszczeniu to jest Data Lake, który automatycznie pozwala nam budować pewne modele do wyciągania.
+ Bo są narzędzia, które pozwalają bezpośrednio na tych JSON-ach operować, że traktują je tak jakby bazę danych.
+ W AWS-ie to będzie np. AWS Athena, pod spodem to jest, o ile dobrze pamiętam, silnik Presto. W praktyce to pozwala ci tak jakby przekonwertować dowolne dane ze strójki, w przypadku Athena,
+ na pewne tabele, które potem można odpytywać. Bez konieczności stawiania osobno właśnie jakiejś bazy danych, coś w tym stylu.
+ Super. No dobra, a wiemy mniej więcej jakich ludzi potrzebujemy, wiemy jak ta architektura wygląda. A masz jakieś takie ciekawe przypadki użycia, z którymi mógłbyś się z nimi podzielić?
+ I powiedzieć po co, dlaczego. To tak przykładowo. Duża część, praktycznie każdy e-commerce pod spodem albo używa, albo będzie używał. Tak, albo używa, albo będzie używał.
+ Jakichś systemów rekomendacji. Wiecie, wchodzicie na Allegro, nie? Prawdopodobnie macie spersonalizowane, że przez to, że kupiłeś kiedyś, nie wiem, to i to, to prawdopodobnie to ci się przyda.
+ Tak, dokładnie. Albo że ludzie, którzy kupili to i to, brali też to i to do zestawu. Tak jest na Amazonie na przykład, nie?
+ Że, jak nie wiem, niedawno kupowałem książkę do koreańskiego, to chwilę później miałem, że ci ludzie do tej książki dokładali jeszcze to, to, to i to. I bilet na samolot. I bilet na samolot, tak?
+ To jest przyszłość, żeby połączyć to w ogóle w taki mega-app, nie? Ale to jest taki pierwszy przypadek, nie? Że jeżeli na przykład jesteście sklepem, to do niedawna takie rozwiązania pewnie budowałbym, nie wiem, jakoś samodzielnie.
+ Próbował to jakoś tam robić. Obecnie można to mocno zautomatyzować. A druga sprawa, można pod to podpiąć też właśnie jakieś systemy uczące się, nie? Bo w większości przypadków budujemy właśnie nasz data lake, data warehouse, nasz zbiór danych po to, żeby docelowo wykorzystywać go do pewnych aspektów AI, nie? Czyli właśnie, żeby podpowiadać pewne rozwiązania.
+ I to przykładowo jest taka usługa, nazywa się AWS Personalize, która w praktyce ma gotowcę właśnie do tego. To nie wykorzystuje jakoś, wiesz, bardzo mocno tej rozwiązań data, bo Personalize jest bardziej skierowane do osób, które chciałyby mieć to zrobione szybko i nie do końca szyte pod siebie, tylko bardziej uniwersalne, nie? Natomiast, oczywiście da się to kastomizować, żeby nie było, nie? Natomiast jeżeli ktoś naprawdę chciałby coś powtórzyć, to jest bardzo ważne.
+ No to wtedy właśnie wchodzi cały zespół, OK, data, musimy pierw zebrać te dane, musimy pierw zacząć je agregować, potem je przeanalizować i na tej podstawie zbudować model, właśnie jakieś endpoints, coś w tym stylu, które wyciągając te dane będą mówiły, OK, dla Ciebie to, to, to i to, a dla Ciebie to, nie?
+ OK. Inny ciekawy przykład, to, to jest generalnie procesowanie różnych tekstów, różnych rzeczy po to, żeby, można powiedzieć, nakierować Twój biznes. To, co powiedziałem na samym początku, nie? Żeby, że na podstawie, nie wiem, gdybyśmy mieli dane naszych słuchaczy, to byśmy mogli kierować, OK, jakie tematy, jakie tematy powinny być.
+ I to jest o wiele łatwiej zrobić w przypadku, nie wiem, dużych portali typu Onet, jakiejś, wiesz, gazety, coś w tym stylu, nie? Że wyobraź sobie, że masz artykuł, nie? Masz też dane dotyczące wejść na Twoją stronę.
+ Wiesz, jaka grupa demograficzna, jak się rozkłada wiek i tak dalej, nie? I na tej podstawie możesz próbować targetować, albo próbować ocenić, czy artykuły, które piszesz w danej przestrzeni czasu są odpowiednie dla Twojej grupy docelowej, albo czy one targetują grupę, którą chcesz przyciągnąć, nie?
+ Tak. I to jest między innymi właśnie dział operowania na danych. Da się zbudować systemy i coś takiego. Mieliśmy przyjemność robić, nie? Że zbieraliśmy, właśnie agregowaliśmy dane z różnych artykułów, tam musieliśmy przeanalizować treści, sentymenty, tematykę autora, nie?
+ Wyłapywać, wiesz, wykorzystaniem na przykład AWS Rekognition, kim jest autor, nie? I na tej podstawie potem koralować te dane z innymi informacjami, z innych systemów, których dostawaliśmy, żeby podjąć takie pewne, w formie numerycznej, podać, okej, ten artykuł jest w 80% pasujący do Twojej grupy docelowej.
+ Tak. No i możesz tam umieścić takie i takie reklamy, to będzie się tak sprzedawać, tak sprzedawać, tak sprzedawać.
+ Na przykład, nie? Wykorzystanie tego jest bardzo elastyczne, nie? My, osobiście jako firma, z pomocą właśnie tych danych, jesteśmy w stanie, wiecie, robić dość proste rzeczy, nie? Na przykład wyznaczyć mniej więcej nasz przychód, nie, przewidywania, jak będzie wyglądać sytuacja projektowa u nas, tego typu informacje.
+ Tak naprawdę wszystko to po prostu mamy zebrane i wiemy, okej, jak te słupki się zmieniają. I na tej podstawie, wiesz, jedna prosta zmiana może być przełożona na, że, okej, jeżeli zrobimy to, to kredyn wzrośnie o tyle, a jeżeli zrobimy to, to spadnie o tyle, a jeżeli to, to zostanie w miejscu, nie?
+ I to jest tak naprawdę... Możemy analizować te dane. Tak, możesz sobie wyobrazić to jako takiego bardziej zaawansowanego pana spinacza z Worda, nie? No tak, tak naprawdę, wiesz, to się potwierdza tylko to, że ta informacja to jest najcenniejsza rzecz dzisiaj, więc zbieranie tych danych to jest must have w dzisiejszym świecie.
+ I obróbka tego, jak widać, no, pokazuje, że to jest zupełnie inny świat nowych jakichś, wiesz, miejsc do eksplorowania dla dewelopera. No i właśnie pytanie, czy dla dewelopera, czy niekoniecznie?
+ I tu właśnie moim zdaniem zależy mocno od tego, do której warstwy idziemy, nie? Bo jeżeli byś mi powiedział, że deweloper będzie analitykiem albo scientistem, to prawdopodobnie bym cię wyśmiał.
+ Oczywiście to jest mocna generalizacja, nie? Bo tam po prostu są konkretne skille. Natomiast w większości przypadków deweloper będzie lepszym data inżynierem, czyli tą osobą implementującą te procesy niż analizującą.
+ A jakie skille powinien mieć taki dobry analityk?
+ Dla mnie to będzie śmieszne. Generalnie analityk będzie miał coś z dewelopera, nie? Bo na początku powiedziałem, że fajnie, żeby znał Pythona, fajnie, żeby znał SQL, nie?
+ Natomiast przede wszystkim to musi być osoba, która potrafi wyciągać efektywnie informacje, wyobrazić sobie jak wyciągnąć pewne informacje, jak je ustrukturyzować, nie?
+ W wielu przypadkach bym powiedział, że to nie są skille typowych deweloperów, nie? Że tak wyobrazić sobie, OK, że chcę wyciągnąć taki zestaw danych, to teraz potrzebuję zbudować to, to, to, dostać to, to, to, to, to, tutaj przemnożę, tu przedzielę, nie?
+ To mimo wszystko to są bardzo matematyczne moim zdaniem aspekty, a coraz mniej deweloperów to są typowi matematycy, nie?
+ Generalnie z tej trójki obszarów to tak naprawdę data scientist i analityk są takimi dla mnie bardzo matematycznymi aspektami, nie?
+ Że warto mieć tę bardziej zaawansowaną matmę w głowie właśnie, żeby pewne…
+ Niż to programowanie.
+ Tak, niż to programowanie, nie? Bo programowania to ty nie potrzebujesz zaawansowanego.
+ No właśnie chciałem zapytać, czy oni faktycznie potrzebują, wiesz, mogą się nauczyć jakichś podstawowych rzeczy, które pewnie będą powtarzane i musisz zapikować swoje.
+ Ja chciałem ci podać przykład. Niedawno dla jednej firmy, jak robiliśmy analizy, to woleli do nas przyjść po data engineering, bo wiedzą, że my jesteśmy firmą, która potrafi mocno kodzić, a zostawić właśnie te dwa aspekty u siebie, bo mają osoby, które tam znają podstawy Pythona, żeby, nie wiem, przez SQL Alchemy ich niego ORM-a wyciągnąć jakieś dane albo przez Pandas coś tam wyciągnąć, ale żeby zaprojektować system, który ma…
+ Wysoko skalowalnie przeprocesować setki tysięcy, wiesz, gigabajtów danych, no to już nie, nie? I wiesz, i teraz chodzi o to, żeby dobrać odpowiednie osoby do odpowiednich oczekiwań, wymagań, nie?
+ Ok, super. A powiedz mi, jakbyś miał tak na to popatrzeć, czy to jest przyszłość?
+ Ja nie wiem, czy to jest przyszłość, bo wiesz, jednocześnie bez… Wydaje mi się, że to są dwa aspekty, które będą teraz żyć równolegle, bo możesz mieć wszystkie dane, ale potem musisz je jakoś sprzedać, jakoś smonetyzować.
+ Najczęściej ta monetyzacja opiera się na tym, że robimy coś na naszym serwisie, ten serwis będzie trzeba developować.
+ Jasne, może kiedyś w przyszłości dojdziemy do etapu, kiedy jak będą te dane i to jest przygotowane, to napiszemy, wiesz, na chard, GPT, co ma.
+ Dodaj mi feature'y odpowiednie do zarządzania tymi danymi.
+ Dokładnie, może coś takiego kiedyś będzie, nie? Natomiast to jest jeszcze, wydaje mi się, dość odległa perspektywa w obecnej sytuacji.
+ W tym momencie to można powiedzieć, że z jednej strony obszar data generuje nam pracę, nam, deweloperom, ale z drugiej strony my możemy wejść w ten obszar właśnie jako data inżynierzy, data inżynierowie.
+ I tak naprawdę, wiesz, zacząć budować takie systemy samodzielnie i zauważyłem, że to coraz częściej się dzieje.
+ Właśnie tutaj chciałem jeszcze doprecyzować trochę. Może źle zadałem trochę to pytanie, ale czy wydaje ci się, że świadomość firm będzie rosła i czy te zarządzanie tymi danymi będzie coraz bardziej popularne i będą to stosować nawet mniejsi gracze?
+ Tak, a moim zdaniem tak będzie, bo chodzi o to, że koszt wdrożenia tych rozwiązań jest już coraz niższy, nie? Właśnie przez to, że pojawiają się rozwiązania typu AWS Personalize i, wiesz, różnego typu systemy, nawet no-codeowe, które pozwalają ci połączyć pewne rzeczy w klocki i coś otrzymać.
+ A postawienie, nie wiem, właśnie jakiegoś Lookera, Hexa, to jest chwila, klikasz, pyk, dziękuję, jest ten, klikasz sobie Dashboard i to bardzo często osoby, nawet nie biznesowe, po prostu są w stanie stworzyć.
+ Tak, bo wiesz, właśnie tutaj rozmawialiśmy o firmach typu Allegro, Google zarządza danymi...
+ Tak, wiem, że mówimy o dużych firmach.
+ Mówimy o dużych firmach. Tylko teraz pytanie, czy Pani Krysia, która ma jakiś mały sklep internetowy, też by mogła w stanie z tego skorzystać?
+ Prawdopodobnie tak, bo większość ciekawych narzędzi... Chodzi o to, że są różne, wiesz, powiedziałbym, grupy docelowe, nie?
+ I data engineering w tej najbardziej wypasionej formie, no to oczywiście to jest właśnie dla większych graczy, nie?
+ Natomiast jest ta wersja mniejsza, która ma pewne gotowce, pewne building blocki, które sobie składasz i bardzo często są zintegrowane.
+ Na przykład Pani Krysia, jeżeli ma sklep, to prawdopodobnie ma go postawionym na jakimś Magento albo na czymś, na jakimś gotowcu, nie?
+ I prawdopodobnie ten gotowiec ma gotową integrację z konkretnym rozwiązaniem właśnie pod zbieranie danych, pod ich analizę, nie?
+ I to pokazuje, że wiesz, jednym kliknięciem Pani Krysia mówi "OK, dobra, mam postawiony dashboard, mogę robić to i to", nie?
+ OK, czyli jak najbardziej dla wszystkich.
+ Coraz bardziej tak, to jest coś, co moim zdaniem na przestrzeni ostatnich lat się mocno zmieniło, nie?
+ Bo kiedyś, jak ktoś słyszał data warehouse, to się łapał za głowę, że oh my god, to jest niewykonalne do zrobienia, nie?
+ Dokładnie, wiesz, ja słysząc cokolwiek data, to od razu mam w głowie big data, nie?
+ Teraz, obecnie, to wygląda trochę inaczej, nie? Ja słysząc, że OK, ktoś chce coś zrobić z danymi, to analizuję OK, jaki to jest poziom, co będziemy potrzebowali zaangażować.
+ W ogóle w którymś momencie okazuje się, że to wcale nie są aż takie duże koszta, nie?
+ Że spokojnie i tutaj tak zaskoczem, pewnie wiele osób, ale taki bardzo podstawowy data warehouse z analityką, to można sobie na AWS postawić nawet za jakieś 50 dolców miesięcznie, nie?
+ No to to nie są żadne koszty.
+ To naprawdę nie muszą być kosmiczne koszty. Oczywiście z czasem im więcej będziemy dodawać jakieś MLA i tak dalej, to będzie rosło, nie?
+ Ale taki najbardziej, wiecie, toporna wersja tego naprawdę da się zamknąć w takich kosztach, nie?
+ To nie jest nic, powiedziałbym, niesamowitego. To samo zrobimy na GCP, to samo zrobimy na Azure, nie?
+ Te ewolucja, która nastąpiła w tym obszarze jest ogromna. Myślę, że jest o wiele większa niż to, co przez ostatnie lata działo się na back-endzie, front-endzie, generalnie na web-developmencie razem wziętym, nie?
+ Bo my raczej jesteśmy stabilni, tak?
+ Tak.
+ Od dłuższego czasu, co najwyżej zmieniają się frameworki.
+ Już nawet te osi aż tak często nie dzieje, nie?
+ Więc generalnie u nas mało kiedy pojawia się coś bardzo świeżego, gdzie tutaj jesteśmy na tym etapie takiego, wiesz, ciągłego wzrostu.
+ Fajnie. To co? Możemy to podsumować.
+ Myślę, że możemy podsumować. Jeżeli nikt z was jeszcze nie miał okazji pobawić się właśnie jakimiś takimi tematami związanymi z data, z obszarem data, no to ja zachęcam do tego, żeby sobie odpalić, spróbować.
+ Pobawić się tymi narzędziami, które wspomnieliśmy, Hex, Looker, Dash.
+ Często to będzie wymagało wyjść trochę ze strefy komfortu niestety, bo na przykład część tych narzędzi jest mocno Pythonowa.
+ Natomiast to też daje potem inną perspektywę. Tak mi się wydaje, że daje na tyle fajną perspektywę, że warto po prostu zobaczyć, spróbować, żeby to zrozumieć.
+ Bo to są, ja to powiem z punktu widzenia back-endowca, to są kompletnie inne projekty niż to, do czego wielu z nas jest przyzwyczajony, czyli jakieś resty, end-pointy, API i tak dalej.
+ Nagle nie masz end-pointów, nagle nie masz czegoś takiego, nagle musisz zbudować system, który wydajnie, skalowalnie i w sposób bezpieczny, pewny przetwarza dane.
+ I to też są inne problemy związane z obsługą błędów na przykład. Bo co jeżeli, albo prosty przykład, masz data lake i potrzebujesz przebudować cały model widoku, albo stworzyć nowy model widoku.
+ Ilu z was na co dzień dobiło do tej sytuacji, kiedy mając zmaterializowane widoki, potrzebujecie naprawdę całą historię, wiecie, bazy danych wziąć, przeorać i z tego wypluć tam, nie wiem, jedną cyferkę na podstawie wszystkich danych, które macie w bazie.
+ Ile? Data inżynierzy robią to na co dzień. Bardzo ciekawa praca. Ja bym tutaj jeszcze dodał, że faktycznie nie bójmy się tego data i próbujmy z tego korzystać gdzie się da.
+ Nawet jak mamy jakiś mały biznes, niekoniecznie jesteśmy wielką korporacją, to faktycznie z tych danych możemy wyciągnąć ciekawe informacje i możemy przekierować nasz biznes w zupełnie innym kierunku, który przyniesie nam więcej pieniędzy.
+ Ja bym to powiedział troszkę inaczej, że nawet mały biznes warto, żeby na wczesnym etapie o tym pomyśleć, bo im wcześniej zaczniemy zbierać dane, tym więcej tych danych mamy, tym lepsze wnioski możemy wyciągać.
+ Dokładnie. Bardzo często firmy, które zaczynają, robią to na tyle późno, że jak wchodzimy i mówimy, no dobra i teraz musicie zebrać te dane, bo ich w ogóle nie przechowywaliście, w ogóle ich nie macie, nie ma czym zasilić tego systemu, to jest takie, ale jak to?
+ No przecież my tu mamy listy użytkowników.
+ No dokładnie, przecież to powinno być wystarczające, a okazuje się, że nie jest.
+ Także zbieramy, przetwarzamy i zarabiamy.
+ Dokładnie. A jeżeli chcemy więcej takich tematów, to piszemy na podcast@tsh.io lub na tsh.io/programowanko.
+ Tak jest. I im więcej będziemy mieli danych, tym lepiej będziemy nimi zarządzać i będziemy je przetwarzać. Jakoś.
+ Tylko pierwszy musimy wyklilić, co w ogóle możemy tam zrobić.
+ Super.
+ Tak. Natomiast wszystko się spina kupy, nie mamy data scientista, więc ciężko nam przetwarzać danych.
+ Tak jest. Ale możemy policzyć, ile było łapek w górę pod tym odcinkiem i pod następnym i poprzednim i wyciągnąć średnio.
+ I zrobić wykresik kołowy.
+ Tak. I będziemy wiedzieć, jakie tematy są fajne, a jakie nie.
+ Dokładnie. Dzięki wielkie i do usłyszenia.
+ Cześć.

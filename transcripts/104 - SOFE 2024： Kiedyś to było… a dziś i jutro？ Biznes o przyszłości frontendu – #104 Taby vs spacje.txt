@@ -1,0 +1,374 @@
+ [muzyka]
+ [muzyka]
+ Witam wszystkich w kolejnym odcinku tabu versus spacje. Adam Polak.
+ Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy budować fajne aplikacje,
+ a po godzinach całą tą wiedzę przekazujemy wam w tym podcastie.
+ Tutaj dzisiaj dalej kontynuujemy nasz ulubiony wątek.
+ O, że rozmawiamy o Sofie.
+ Tak, State of Frontend 2024, nasz ulubiony temat i wyciąganie wszystkich możliwych informacji i ich analizowanie.
+ Udało nam się pogadać o deweloperach, teraz będziemy chcieli pójść troszkę dalej i pokażemy drugą stronę medalu.
+ Czyli porozmawiamy o biznesie.
+ Pogadamy o tym, jak tak naprawdę to wygląda od strony biznesowej, bo pamiętajcie, że w Sofie nie pytaliśmy tylko deweloperów o tym,
+ jak wygląda sytuacja na frontendzie, ale również odpytaliśmy około 300 CEO, CTO, team managerów, inżynierni menedżerów,
+ czyli takie pozycje menedżerskie o tym, jakie będą wyzwania, o tym, jak wygląda sytuacja właśnie na frontendzie z tej perspektywy bardziej biznesowej.
+ Zapowiada się ciekawe, bo ja już te wyniki widziałem, ty też, więc...
+ Tak, tutaj są interesujące spostrzeżenia, niektóre z którymi, które przewidywaliśmy, niektóre trochę mogą być zaskakujące.
+ Tak, a to wstępnie też dodam, że jak ktoś słuchał odcinka o deweloperach lub będzie go dopiero słuchał,
+ to na pewno musimy się liczyć z tym, że będzie tu dużo przecięć, bo jednak te pytania były bardzo podobne, więc to się gdzieś tam będzie przecinać.
+ Miejmy nadzieję, że też będziecie mogli z tego wyciągnąć jakieś wnioski dla siebie.
+ Wiesz, to jest tak, że pytania są podobne, perspektywa trochę różna.
+ Dokładnie.
+ To będzie można zauważyć na niektórych pytaniach, jak inaczej biznes postrzega pewne rzeczy i jak my możemy postrzegać chociażby sytuację nawet na rynku.
+ I może właśnie to jest dobry start, żeby zacząć od takiej sytuacji na rynku, temat związany, jak wygląda taki typowy zespół w firmach produktowych,
+ ale też również jak wygląda sytuacja z kompetencjami, zatrudnianiem i tak dalej, bo to jest mega interesujące.
+ Rozumiem, że pytasz teraz o pytanie, czy ci CTO-si mają problem z znajdowaniem i zatrudnianiem ludzi.
+ Dokładnie, bo wiesz, parę lat temu mieliśmy sytuację, gdzie ogólnie znalezienie kogoś, kto trafi do firmy było mega trudne.
+ To była masakra, gdzie teraz w jakiegoś czasu jednak mamy przeróżne zwolnienia, ilość bootcampów znacząco wzrosła, to był cały taki boom przez ostatnie dwa lata.
+ No i wiesz, na pytanie, czy mamy generalnie problem ze znalezieniem albo zatrudnieniem specjalistów, większość CEOs-ów odpowiedziała, że w sumie to nie.
+ To sytuacja teraz się odwróciła trochę, bo kiedyś było tak, że deweloper rzucał CV na chodnik i zaraz jakaś firma podnosiła to CV i go zatrudniała.
+ To teraz jest trochę bardziej w drugą stronę, że to pracodawca rzuca ofertę pracy na chodnik i zaraz się jakiś deweloper znajdzie i ją podniesie.
+ Myślałem, że powiesz, że w końcu możemy się czuć, jak profesorowie podczas sesji i oceniający te eseje bierzesz, rzucasz do góry i te, które trafią na stół...
+ Nie, bo później czego z nimi pracować.
+ Natomiast wiesz, nawet jeżeli jest duża ilość osób na rynku, to trochę inna metryka pokazuje, że wcale to nie jest takie proste, jak według tej ankiety wychodzi.
+ Z jednej strony mamy 57%, w którym mówię "nie no, nie mam problemu", ale z drugiej strony, jak wejdziemy trochę głębiej, to jednym z takich trudności, które były przy rekrutacji to był brak umiejętności, niedopasowanie skilli.
+ I to jest coś, co mi dało do myślenia, bo wiesz, z jednej strony niby nie jest problemem zatrudniać, ale z drugiej najczęściej, jeżeli nie potrafimy zatrudnić kogoś, to jednak przyczyną dalej są umiejętności.
+ A to dla odmiany można przeciąć jeszcze z inną metryką, którą też sobie zebraliśmy, mianowicie co tak naprawdę robi typowy front-endowiec zdaniem CEOs-ów i menedżerów w ich firmie.
+ No i tu można się spodziewać, ciekawej odpowiedzi, 96% CODZ-i.
+ Wow! Kto by się spodziewał? Kto by się spodziewał? Druga pozycja to jest optymalizacja performance'u i to jest 63,5%.
+ No tak, a potem już wchodzimy w takie, powiedziałbym, ciekawe rzeczy, bo 45% zapewnia accessibility, zajmuje się accessibility.
+ I nagrywaliśmy też odcinek o accessibility odnośnie software, więc to też zapraszamy do posłuchania.
+ No a jeszcze idąc dalej, potem schodzimy już coraz niżej, projektowanie architektury, testowanie manualne i ogólnie pojęte QA, pisanie testów end-to-end,
+ projektowanie interfejsów UX/UI designu, ustawianie CI/CD, kodzenie backendu 24%, ustawianie setup infrastruktury 14%, to dalej bym powiedział, że to jest dużo.
+ Znaczy ja bym tu zwrócił jeszcze uwagę, że testy manualne i quality assurance ma prawie 40%, 39,6 punktów. Wow!
+ Jak do tego dodasz QAA, czyli testy tutaj wyrozumienia jako end-to-end, no to sumarycznie to jest prawie 75%. Jeżeli o ile to nie są dokładnie te same osoby,
+ no to można założyć naprawdę ogromna ilość, jest ogromne oczekiwanie, że front-endowcy, ja podejrzewam, że można to przenieść też na inne warstwy,
+ że to nie są tylko front-endowcy, tylko generalnie deweloperzy, istnieje taka opcja, że jest szerokie oczekiwanie, żeby brać odpowiedzialność za testowanie,
+ za jakość w tym momencie. Tak, no musisz brać odpowiedzialność za coś, co robisz. Nie ma tego zrzucania na osobę trzecią, tylko jednak ok, zrobiliśmy to,
+ musimy to sprawdzić, czy to działa. I wiesz, teraz jak zbierzesz to do kupy, wszystkie te, bo wiesz, bo tutaj były totalnie szerokie wymagania,
+ jesteś devopsem, jesteś back-endowcem, jesteś designerem, jesteś testerem i jesteś front-endowcem. Czy to jest definicja fullstaka?
+ No i teraz jak to powiesz i zapytasz CEOs-ów, jaka jest twoja struktura zespołu 63% fullstaki? To jest druga najpopularniejsza odpowiedź zaraz po front-end developerzy.
+ Front-end'i 70%, fullstaki 63%. To jest niesamowite. Trzecie miejsce back-end developers.
+ No bo skoro mamy front-endów, to mamy back-endy, więc tu zawsze w parze. Później są designerzy, QA-e, DevOps, BA-e, czyli business analyst.
+ I tutaj też się pojawiło security engineers, co też było dla mnie ciekawe, bo jednak 16% to nie jest tak mało, nie?
+ No biorąc pod uwagę, że wiesz, ja znam bardzo mało firm, które mają takie stanowisko, to uważam, że to jest duży wynik. 16% to jest ciekawe.
+ W większości firm mam wrażenie, że jednak ta kwestia bezpieczeństwa security to raczej jest często domena DevOps-ów, albo właśnie tych osób bliżej infrastruktury.
+ Tutaj jeżeli mamy osobną rolę pod to, to znaczy, że w ciekawym kierunku się rozwija ten aspekt.
+ Biorąc pod uwagę, że ostatnimi czasy jednak ilość ataków wzrasta, wektory tutaj zaczynają być różne.
+ Jest to taki AI też się upowszechnia, co powoduje, że w inny sposób mogą te dane wyciekać.
+ Więc jestem zaskoczony, ale jednocześnie nie dziwię się, że coś takiego się mogło pojawić.
+ Ja bym wrócił jeszcze do tych odpowiedzialności front-end developerów, bo nawet jak na to popatrzysz, że oni mają na dzień dzisiejszy w oczach biznesu tak dużo odpowiedzialności i tak dużo ról,
+ to teraz, mając tą informację, czytając, czy masz problem ze znalezieniem specjalisty, jeżeli ktoś nie ma problemu i to jest 56,5%, to to jest i tak całkiem niezły wynik,
+ że jesteś w stanie znaleźć ninja tak naprawdę, bo tego firmy szukają i tak co druga osoba, która przyjdzie jest ok.
+ To widać, że musiało na rynku być małe trzęsienie ziemi, że dużo się tutaj musiało podziać, że te takie osoby, powiedziałbym wszechstronne, nagle się pojawiły.
+ Lub może jesteśmy na etapie, kiedy następuje wielkie przekwalifikowanie, doszkolenie obecnych specjalistów właśnie po to, żeby być atrakcyjnym i możliwe, że tutaj rodzą się nam trochę,
+ bo buduje nam się inny świat. Patrząc po tym, jak wygląda ten rozkład zespołowy, to śmiem twierdzić, że dużo się pozmienia, szczególności jak jeszcze zetniemy to z informacją,
+ którą mówiliśmy od strony deweloperów, że full stack frameworks będą szły w górę. To znaczy, że nie dziwię się, że biznes idzie w kierunku tej full stackowości coraz mocniej i bardziej w to ciśnie,
+ bo prawdopodobnie po prostu jest to dla nich łatwiejsze potem do ogarnięcia, do zarządzania. Będziemy tam mieli jeszcze wątek tego na pewno, ale to już pozwolę sobie przytoczyć,
+ bo tam było pytanie, do którego jeszcze dojdziemy, open pointy i właśnie jedna z odpowiedzi była odpowiedź w other. To tak tylko sparafrazuję to i skrócę, bo ta odpowiedź jest naprawdę bardzo długa.
+ Jeden z ankietowanych odpowiedział, że jego boli to, że jest tyle frameworku do front-endu i te frameworki walczą same ze sobą, że to są tak naprawdę dziecięce zabawki,
+ a on by potrzebował narzędzia, które może zrobić i front-end i back-end i żeby to było wydajne i nie będzie się musiał przejmować kto to robi,
+ tylko żeby to było narzędzie dla profesjonalistów, dzięki któremu on będzie w stanie zbudować swoją aplikację, a nie bawić się w ten cały hype, wiesz, przesuwanie.
+ Taka, wiesz, trochę konsolidacja, rozwiązanie. Wiesz, jest taka jedna technologia, która ma wszystko bardzo ładnie skonsolidowane, to jest technologii Microsoftu.
+ - Albo PHP. - Wydaje mi się, że z front-endem będzie tam trochę problem. - Oj tam zaraz problem. Patrz WordPress.
+ - No i front-end też wydaje mi się, że nie jest aż tak skonsolidowany, bo jednak ilość frameworków jest o wiele większa. Wiesz, jest dawny Zend, jest Laravel,
+ jest Symfony, gdzie w przypadku Microsoftu masz .NET Core i w sumie potem nic innego. Do apek mobilnych masz Maui, do front-endu masz Blazora.
+ - Albo Angular. - Albo Angular. No ale generalnie są technologie, gdzie ta konsolidacja jest o wiele wyższa i generalnie bym powiedział, że na back-endzie obecnie ta konsolidacja na pewno jest
+ trochę wyższa niż w przypadku front-endu, gdzie troszkę i tak już jest lepiej niż było, no ale dalej mamy takie duże rozproszenie.
+ No ale właśnie wiesz, to uruchamia nam inny temat, temat wyzwań na ten rok i przyszły rok. I tutaj ta dyskusja jest dokładnie tą, którą prawdopodobnie ma wielu CTOs w swoich zespołach,
+ bo okazuje się, że 36,5% ankietowanych, największe wyzwania widzi w ogólnie tak, powiedzmy szeroko powiem, tej technologii, frameworkach, architekturze,
+ a drugi największy wynik to są procesy developmentu, zarządzanie zespołem i tutaj pomiędzy jednym i drugim to jest tak na pewno 20 ponad procent różnicy, to jest dużo.
+ No całkiem sporo, patrząc, że dopiero strategia i biznes jest na trzecim miejscu, więc z tym sobie jakoś radzą. No ale tak, wracając do tej pierwszej pozycji,
+ czyli te części technologiczne, tutaj też mamy to rozbite na kolejne punkty i tutaj pierwsze miejsce tak naprawdę zajmuje modernizacja. Modernizacja,
+ później jest performance, optymalizacja, mikroserwisy i mikro front-endy, no i zarządzanie frameworkiem. Natomiast wiesz, ja mam pewną teorię,
+ że zarządzanie frameworkami i modernizację, one się mogą trochę łączyć, bo chociażby ta sytuacja niedawno z Vue, kiedy trzeba było tak naprawdę przeskakiwać
+ z jednej wersji na drugą i to wcale nie jest takie proste. Dawniej mieliśmy ten sam case z Angular.js. Angular.js Angular. Na mniejszym stopniu
+ mieliśmy tą opowieść w przypadku przeskakiwania z Reacta, z komponentów klasowych na Hukii.
+ No React wyciągnął lekcje z błędów konkurencji i tak naprawdę robił te wersje pośrednie, gdzie mogłeś sobie tam spokojnie przechodzić wersja po wersji
+ i modernizować tą aplikację tak naprawdę w czasie normalnej pracy.
+ Natomiast nawet React ma pewien problem, bo wiesz, tak długo jeżeli to się dzieje w obrębie Reacta, to jest wszystko spoko, ale co jeżeli twoim problemem jest wydajność?
+ Tak, to wtedy mamy jeszcze jeden wykres, z którym możemy to przeciąć i tak naprawdę jak masz problem z wydajnością w Reactie, to przepisujesz wszystko na Nexta.
+ Dokładnie i tak naprawdę wchodzisz w ten aspekt, że jednak robimy pewną modernizację i to jest w ogóle interesujący punkt. Cała ta modernizacja,
+ bo to co dostaliśmy od CTOsów, to jest moim zdaniem kosmiczna informacja o tym, że ponad 50% z nich w ciągu najbliższych 12 miesięcy planuje albo modernizację,
+ aktualizację bądź kompletne zaoranie i przepisanie w swojego front-endu.
+ I to moim zdaniem też wynika właśnie z tego drugiego punktu, który tam mieliśmy, czyli tych z performansu tak naprawdę, bo okej, mają gdzieś tam 5-letnią aplikację,
+ 10-letnią aplikację i w pewnym momencie taniej jest to po prostu przepisać albo faktycznie zmodernizować, żeby ten performance osiągnąć,
+ niż brnąć cały czas w tym, w czym jesteśmy. Ten maintenance w pewnym momencie jest trudny. A pamiętajmy, że my jesteśmy ile?
+ Trzy lata po boomie, cztery lata po boomie na aplikacje webowe i to rosło, rosło, rosło i po prostu tego już jest tyle. Ten worek aplikacji jest tak duży,
+ że ci co się utrzymali na rynku, to znaczy, że zarabiają pieniądze, a skoro zarabiają pieniądze, to stać ich na to, żeby sobie te aplikacje modernizować, żeby tych pieniędzy zarabiać jeszcze więcej.
+ Wiesz i teraz wyobraź sobie, co słyszą deweloperzy, że w ciągu najbliższych 12 miesięcy połowa z nich będzie musiała przeciorać swój system.
+ Ale wiesz, dla niektórych to jest coś fajnego.
+ Dla niektórych to będzie fajne, przechodzisz z Reacta na Nexta, przechodzisz z Vue na Nuxta, ale 15% to są odpowiedzi, przepisanie na kod bez frameworka.
+ Powodzenia chłopaki i dziewczyny.
+ Wiesz, wyobraź sobie, że budzisz się czegoś dnia i dostajesz informację, że wiecie co, ten React to jest do niczego napiszemy własnego.
+ Tam jest za dużo rzeczy, potrzebujemy tylko to, to i to. No ale tak może być, nie?
+ Tak może być, ja nie mówię, że tak nie będzie. Wiesz, pewną drogę moim zdaniem przetarł Ostfeld, które pokazało, że dużo rzeczy da się wyciąć, zrobić prościej.
+ Wiemy, jak deweloperzy reagują na ten framework i jest to nadwymiar pozytywna reakcja.
+ Podajże to była jedna z najwyższych reakcji pozytywnych, że używałem i lubiłem albo chciałbym używać dalej, albo chciałbym w przyszłości używać.
+ Więc to pokazuje ciekawe możliwości, że te lżejsze frameworki mogą tak naprawdę tutaj zrobić ciekawą burzę.
+ Natomiast problemem obecnie takim, który wcześniej właśnie tutaj jeden z ankietowanych wyciągnął jest to, że tego jest tak dużo, że poruszać się po tym ekosystemie
+ i znaleźć rozwiązania, które będą dla ciebie pasować jest problematyczne, a jak już znajdziesz, to okazuje się, że ktoś inny potem tego nie używa
+ i jak przechodzisz gdzie indziej, to znowu musisz się nauczyć kompletnie czegoś innego. Inną bibliotekę do dat, inną bibliotekę do komunikacji z API, inną bibliotekę, inny framework.
+ Wszystko tak naprawdę niby detale, a jednak okazuje się, że ostatecznie to działa inaczej.
+ No i najpierw wywalą te wszystkie frameworki. Za trzy lata stwierdzą, dobra, wiecie co, to już nam się tak rozrosło, że ciężko się tym zarządza.
+ - Przepiszmy to na jakiś framework. - Tak i nazwijmy go React 2. React 2.1.0. - Lepszy React.
+ - O. - Briakt, better React, patrz stary.
+ - Kiedyś używałem ten sposób na zezwnictwa, trzeba dać nazwę, better i się sprzedaje.
+ - Better React, better Angular. Gorzej, jak potem potrzebujesz nowszą wersję, to już musisz iść tak better better.
+ - The best. - Much better. - No, much better.
+ - Bo jak dasz od razu the best, to już się zamknieczysz. Trzeba uważać, trzeba myśleć o przyszłości, pewnie będzie kolejna edycja, sequel.
+ - Albo po prostu tego better zmieniasz na worse.
+ - Na to bym uważał, natomiast jak już jesteśmy przy czymś gorszym, to wspomniałeś wcześniej właśnie o pain points.
+ To też wydaje mi się, że jest ciekawym właśnie punktem, bo okazuje się, właśnie w tym kontekście, o którym tutaj gadamy,
+ najtrudniejsze w tych obecnych aplikacjach front-endowych to jest ich utrzymanie.
+ I wiesz, tu jak spojrzymy na to troszkę szerzej i pogadamy o tym, co tak naprawdę było trudne w aplikacjach,
+ albo jakie były wyzwania mikroserwisy, mikrofront-endy, tam padały nawet stwierdzenia typu komunikacja z back-endem,
+ utrzymanie rozbudowanych aplikacji mikroserwisowych, to ten maintenance w obszarze ostatnich sytuacji,
+ czyli tak naprawdę zmniejszaniu się zespołów nie jest wcale taki zaskakujący. Myślę, że to można było przewidzieć,
+ że coś takiego będzie miało miejsce.
+ - No tak, bo wiesz, znowu dochodzimy do sytuacji, faktycznie te zespoły się pokurczyły w firmach.
+ Aplikacje są duże, bo są budowane przez ostatnie x lat. Utrzymanie tego jest coraz trudniejsze,
+ a jeszcze faktycznie te wszystkie wyzwania, które są stawiane ciągle przed tymi aplikacjami typu Performance, Accessibility itd.,
+ to ciągle trzeba gdzieś tam modernizować, nie?
+ - No tak, i wyobraź sobie, że masz 10 serwisów, które musisz utrzymać. Tu jedna z odpowiedzi,
+ w sumie to nie jest jedyna odpowiedź, ale dość często przejawia się takie stwierdzenie,
+ zarządzanie, utrzymywanie skomplikowanych staków technologicznych mniejszą ilością osób.
+ Dawnie miałeś 10 serwisów, miałeś po jedną, po dwie osoby do każdego z nich, teraz masz powiedzmy o połowę mniej.
+ Dalej masz 10 serwisów i teraz w każdym z nich masz zająć się wydajnością, nie wiem, wprowadzić jakieś zmiany związane z Accessibility,
+ modernizować framework, zmienić jakąś bibliotekę, uspójnić stak, nie?
+ - To jest masakra.
+ - Ale mniejszą ilością osób, nie? I teraz zrób dokładnie to samo. Ja wiem, że Amazon sobie poradził przy okazji
+ jak mieli aktualizować swoje staki z Java i użyli tam jakiś system AI-owy, który mają upublicznić za niedługo,
+ no ale kurde, typowe firmy nie mają jeszcze dostępu do takich narzędzi.
+ - Nie mają takiego budżetu, żeby sobie takie narzędzie zbudować, wiesz, bo to o to się rozchodzi później, nie?
+ - Więc wiesz, to jest kompletnie inna liga, nie? I teraz nagle ktoś ci mówi, że musisz tę aplikację utrzymywać
+ i jednocześnie dodawać nowe feature, nie? No i tu nie dziwię się, że coraz częściej mówi się o właśnie
+ modernizacji tych staków, tylko to tak, żebyśmy dobrze rozumieli, bardzo często ta modernizacja to nie jest
+ zmodernizować na coś bardziej rozbudowanego, to jest wręcz modernizacja na coś bardziej skonsolidowanego,
+ uproszczonego, nie? Czyli jak zrobić, żeby móc to developować efektywniej, a nie jak jeszcze bardziej
+ to rozbić na milion systemów i potem nie potrafić tym zarządzać.
+ - Dokładnie, żeby musimy to tak suplomalizować, żeby mniejszą liczbą developerów bylibyśmy,
+ żebyśmy byli w stanie to utrzymywać, nie?
+ - Temu też, wiesz, temu w tym kontekście następuje ta, nazwijmy to, modernizacja oczekiwań od teamów
+ developerskich, nie? Że już nie jesteś tylko front-endowcem, nie jesteś tylko back-endowcem,
+ tylko tak naprawdę budujemy takie naprawdę cross-funkcyjne zespoły, których każdy jest w stanie
+ praktycznie wejść w każdy element, bo skoro masz mniej osób, a masz robić dalej wszystko,
+ to nie jesteś w stanie mieć jednego devopsa na 10 serwisów, jednego front-endowca na 10 serwisów,
+ jednego back-enda na 10, jednego QA na 10. Nie da się tak pracować.
+ - Nie da się, dokładnie, dlatego to wydaje mi się, że to też wybrzmiało w tej ankiecie,
+ że jednak jest to jeden, znaczy największy problem tak naprawdę, jeśli chodzi o te pain points.
+ Druga rzecz to jest performance i to jest trochę z tym powiązane, bo rynek wymaga na nas,
+ żebyśmy te aplikacje mieli coraz bardziej wydajne, no i musimy je utrzymywać,
+ do tego musimy zapewnić ten performance, no jest to wtedy problematyczne.
+ - Wiesz, tu widać, że te rzeczy się bardzo ze sobą jednak łączą, nie? Że performance w większości wypadków
+ wiąże się z modernizacją, albo przechodzicie na SSR, SSG w przypadku Reacta, na Nexta,
+ w przypadku Vue, na Nuxta, w przypadku Svelte, na SvelteKit, nie?
+ - Albo po prostu zawsze przechodzicie na Nexta, nie? - No tak, i teraz jak robisz to,
+ jak usprawniasz sobie wydajność, no to prawdopodobnie robisz to, przynajmniej według naszej ankiety,
+ pod okiem takiego magicznego narzędzia, o którym wspominamy ostatnimi czasy bardzo często,
+ Lighthouse, nie? I tak naprawdę posiłkując się metrykami stamtąd,
+ patrząc na Core, Web, Vitals, patrząc na wszystkie inne podpowiedzi,
+ no podbijamy sobie ten score tak bardzo, jak to jest możliwe,
+ albo tak bardzo, jak to go wymagamy, nie? - Dokładnie. Ale tak, Stejan, kiedy też to wyszło,
+ nie? Tutaj przy tej wersji biznesowej też jako pierwsze miejsce ma
+ Lighthouse, jeśli chodzi o sprawdzanie tej wydajności, nie?
+ - Wiesz, to nie jest zaskoczenie, dobrze się sprawdza, nawet sami stosujemy proste narzędzie,
+ wchodzisz, Chrome, odpalasz, działa. - I mamy. - Czekasz tam chwilkę i dostajesz
+ super raport z fajnymi wytycznymi, nie? - Dokładnie, dokładnie.
+ Dobra, jeśli przy tych pain pointsach jeszcze jesteśmy,
+ to tu mnie troszeczkę zaskoczyło, że myślałem, że tego problemu już aż tak bardzo nie mamy,
+ że dalej na trzecim miejscu jest UX/UI, nie? To było takie dla mnie troszeczkę
+ zaskakujące, tylko nie wiem, czy to się nie rozbija o to, że te aplikacje są po prostu
+ już też zrobione kiedyś, ten UX jednak też żyje tak samo jak front-endowe
+ frameworki i ludzie się przyzwyczajają do nowych rozwiązań, które są
+ implementowane w aplikacjach, w stronach i to też by się wiązało z tym maintenancem,
+ tak? Czyli uwsprawnianie tego UX/UI, ale nie wiedziałem, że to będzie aż tak wysoko.
+ No i kolejny punkt, integracja z back-endem, myślałem, że to też już jest za nami,
+ ale jednak potrafimy się gdzieś tam integrować. Nie no, integrować to się potrafimy,
+ ale w trochę innym znaczeniu. A, bo to nie o tą integrację chodzi, no tak.
+ Wiesz co, mam wrażenie, że to tak naprawdę kwestia jest,
+ jak bardzo skomplikowany system mamy, nie? Bo ja potrafię sobie wyobrazić sytuację,
+ gdzie integracja z back-endem to będzie ogromne przejście. Głównie przez to,
+ że jeżeli nie masz architektury, nie wiem, z jakimś BFF-em, która ci agreguje
+ różne back-endy, masz mikroserwisy, komunikujesz się z każdym bezpośrednio,
+ nagle w którymś momencie to może być skomplikowane albo nawet coś innego.
+ Nie masz tej praktyki budowania sobie kontraktów pomiędzy back-endem i front-endem,
+ robisz po prostu wszystko na czuje, a nagle się okazuje, że back-end trochę poszedł w lewo,
+ front-end trochę w prawo, nie? I nagle jesteśmy rozjechani totalnie,
+ nie ma się jak z tym tak na pewno połączyć i tracimy, wiesz, 2-3 tygodnie na to,
+ żeby wszystko w jakimś stopniu wyłognać. Weź sobie te dane po GraphQL-u.
+ No GraphQL, jak wiemy, według naszych danych z Sofę nie ma się najlepiej.
+ Więc nie wiem, czy GraphQL jest najlepszym wyborem. Ostatnio w ogóle coraz częściej widzę
+ TRPC, że pojawia się tutaj jako ciekawy gracz.
+ Jest, ale on jest też bardzo mocno pompowany na front-endzie, jest kilka rozwiązań gdzieś tam,
+ które po prostu od fajnych ludzi, którzy pokazują, jak chce wykorzystać, ale...
+ Zobaczymy, gdzie to dojdzie. Ja uważam, że rest będzie wiecznie żywy.
+ Jest proste i szybkie.
+ Jest proste i szybkie i o ile mamy zdefiniowany kontrakt, to trudno popsuć.
+ Dobra, Adam, a powiedz mi taką rzecz jeszcze, nie? Bo to już chyba rozmawialiśmy
+ z tej deweloperskiej enkezi, ale wrócę do tego wątku jeszcze raz.
+ Bo w tych pain-pointach w jednej z odpowiedzi z sekcji other padło coś takiego,
+ że back-end deweloperzy nie czują się komfortowo robiąc front-end.
+ Ja dalej będę mówił dokładnie to samo, że się nie dziwię, bo moim zdaniem
+ obecnie front-end jest o wiele bardziej skomplikowany nie od strony problemów,
+ które rozwiązujemy, tylko po prostu jest przekombinowany, moim zdaniem,
+ trochę technicznie, że to jest taka sytuacja, jak parę lat temu wszystkie back-endy
+ chciały robić DDD, więc każdy próbował robić tą strukturę DDD.
+ Projekty były tak przekombinowane, że ludzie wręcz zaczęli wkurzać się
+ na całą sytuację, jaka jest i tam parę lat później to się w końcu
+ wypośrodkowało i jest ok. Natomiast uważam, że teraz na front-endzie
+ ciągle jest jednak ta sytuacja, gdzie ja na przykład osoba, która parę lat temu
+ bez problemu robiłaby front-end, teraz jak wchodzę na front-end i widzę po prostu
+ różne frameworki, jak są postrukturyzowane, to ja nie mam problemu
+ z zrobieniem CSS-ów, jakichś tam ładnych rzeczy, tylko jak tak naprawdę
+ wpiąć się w te wszystkie nowe rzeczy, które się pojawiają i to jest po części
+ też coś, co ten jeden z ankietowanych tutaj powiedział, że to nie jest problemem
+ to, że ja nie wiem jak to zrobić, ja wiem jak to zrobić, tylko teraz jak mam milion
+ standardów, milion podejść, sposobów rozwiązania, każdy mi mówi inaczej
+ i nie ma takiego jednego słysznego podejścia, to w sumie, to ja nie wiem jak to zrobić.
+ I stary, i robisz teraz po swojemu jakąś tam wiesz, starą szkołą, że tak to nazwę,
+ która jest sprawdzona, stabilna i działa, ale nie jesteś w fancy i nie wiesz,
+ czy robisz dobrze.
+ Tak, a czyli za chwilę przyjdzie ktoś i mi powie, że teraz się już tak nie robi,
+ za trzy miesiące powiedzą mi, że się już znowu tak nie robi.
+ Wiesz, ja pamiętam, że kiedyś używaliśmy do querowania kompletnie innej biblioteki
+ na froncie niż używamy teraz. Jestem z czasów, kiedy korzystało się z Reduxa.
+ Teraz na miejsce Reduxa jest milion innych state management, bibliotek
+ i za co chwilę tylko słyszę, no my teraz przepinamy się z tego na nie wiem,
+ z ustada czy coś i tak ja sobie tak siedzę i mówię, a co było złego z tą
+ poprzednią biblioteką? No jest stara.
+ Dokładnie i to jest problem, że to się... te framework'i się już uspokoiły.
+ Powiedz sobie szczerze, framework'i się uspokoiły, ale teraz mamy po prostu miliony
+ bibliotek, które robią to samo w troszkę inny sposób tu, troszkę inny sposób tam.
+ Różnica jest subtelna, ale przez to, że przeskakujemy co chwilę z jednej na drugą,
+ to jest trochę problem. Takie przeskakiwanie tak naprawdę tutaj,
+ zmiana tych bibliotek, to tylko powoduje, że maintenance jest o wiele trudniejsze
+ i jeszcze dochodzi nam modernizacja.
+ Dokładnie, właśnie dlatego chciałem wrócić, że sami sobie ten maintenance
+ utrudniamy i teraz nie mam pretensji do developerów, po prostu ten świat front-endu
+ jest tak skonstruowany, że tam jest hype co chwilę na coś innego, tak?
+ Czy to przez... napędzany przez influencerów na Iksie, Twitterze zwał jak zwał, wiesz,
+ to ciągle żyje. Wydaje mi się, że to jest marketingowo fajne, bo można promować
+ sobie nowe rzeczy, ale ja nie widzę, żeby takie rzeczy się działy na back-endzie.
+ Czyli bo back-end, mówię, back-end od lat jest mocno ustabilizowany, nie?
+ Był taki moment, kiedy w Node'ie było milion frameworków, natomiast wszyscy dalej
+ wiedzieli, że główną wytyczną to jest Express, teraz coraz częściej można by
+ powiedzieć, że to jest NestJS, nie? Że pewne rzeczy są stabilne, nie?
+ Jeżeli mówisz o ORM, to większość będzie myślała type ORM, jeżeli powiesz to samo
+ w PHPie, to większość będzie myślała o doktrinie. Jeżeli powiesz framework,
+ to albo w PHP myślisz o Symfony albo Laravelu, nie? Jeżeli powiesz to samo w Node'ie,
+ to na 99% myślisz albo o Expressie albo o NestJSie. Jeżeli to jest coś innego,
+ to jesteś w niszy, bardzo dużej niszy, nie? To jest tak, że mówimy o 95% rynku,
+ to są te dwa framework i cała reszta to jest tam 5%, nie? Gdzie sam podział frameworku
+ na froncie jednak trochę widać, że tam jest 30%, 20%, 60%.
+ Ale to się ustabilizuje, nie? To jest felc, felc, super, szacun, to się...
+ To się zmienia, nie? I dlatego mówię, że ta warstwa zaczyna być spoko,
+ natomiast ta warstwa bibliotek, ona jest jeszcze, jeszcze jest tragedią dla mnie, nie?
+ I teraz moment, kiedy to się ustabilizuje, nie wiem, może któryś z frameworków
+ padnie na to, żeby dodać swoje narzędzie wbudowane, które po prostu jest na sztywno
+ i nikt nie będzie tego używać. Tak jak wiesz, Node na przykład coraz więcej rzeczy
+ wrzuca do siebie, tak samo Symfony, tak samo wszystkie te większe frameworki
+ mówią coś takiego, wiecie co, to my wam damy narzędzie, nie musicie używać zarządczy, nie?
+ No, bym obstawiał tutaj Nexta, jeśli miałbym strzelać, że ktoś to zrobi,
+ żeby to było jeszcze bardziej out of the box, nie?
+ Wiesz, i to ma sens, ja to rozumiem, właśnie chodzi o takie trochę konsolidację,
+ uspolnienie, to ma też bonus, bo jeżeli wszyscy używamy tego samego,
+ to łatwiej rekrutować, nie? Bo wiemy, z założenia wiemy, że wszyscy technicznie
+ powinniśmy wiedzieć, znać te konkretne narzędzia, nie? Nie musimy się pytać o to,
+ czy "Ej, a używałeś kiedyś Luxona?" "Nie, ja używałem Momenta", "Aaa, okej",
+ albo "my na co dzień to Data FNS", nie? To sorry.
+ A to nie za trudni myśl. A jak szybko się uczysz?
+ A jak szybko, dokładnie. A czy jesteś otwarty na to, żeby nauczyć się nowych rzeczy?
+ Powiem ci, mnie w innych, w pain pointach zaciekawiło coś innego.
+ To nie jest nic związanego z frameworkami, to nie jest nic związanego z strukturą teamu,
+ tylko ten punkt, że ewidentnie dużo osób nie lubi programowania funkcyjnego.
+ Ja przeczytam ten komentarz, bo to jest "functional programming sucks".
+ Ale bardzo ładnie to z parafruzowałeś, chciałem zauważyć.
+ Tak, starałem się omijać jak najbardziej, ale to moim zdaniem jest ciekawie w świecie,
+ gdzie jednak większość obecnie rynku to są funkcje i to jest programowanie,
+ powiedzmy, może nie 100% funkcyjne, ale mocno funkcyjne. Reakt praktycznie 100% funkcyjny.
+ Jedyny z tych dużych frameworków, który jest w mniejszym stopniu funkcyjny to jest...
+ No, w dużym stopniu to jest tak naprawdę Angular. Cała reszta mniej lub bardziej.
+ Może to jakiś fan Angular napisał.
+ Może tak być, natomiast z tego co wiem, to te odpowiedzi w inne, w others
+ są raczej tak grupowane i to są najpopularniejsze, więc to nie była na pewno jedna osoba.
+ Dokładnie.
+ Ale to jest interesujący moim zdaniem kierunek i to też może tłumaczyć...
+ Mam teorię, że to może być ktoś, kto jest bardziej full-stackiem back-endowym,
+ bo jednak my mamy pewną niechęć do programowania funkcyjnego,
+ o ile nie wywodzimy się z języków jak Elixir, jak Haskell,
+ jak tego typu języki tak naprawdę, które są z założenia po prostu funkcyjne.
+ Jeżeli to jest ktoś PHP, nawet nowy node i Java, .NET, C#, to tak naprawdę nie dziwię się,
+ jeżeli to jest taka osoba, że może z tym być niekomfortowa.
+ No bo patrząc po tym, jak to jest obecnie uczone, czy to w szkołach, czy ogólnie na bootcampach,
+ to raczej jest większy nacisk na takie programowanie, powiedziałbym, starego typu,
+ ale nie znaczy, że złe, bo ja sam jestem wielkim fanem class, nie ukrywam.
+ Działa? Działa.
+ Działa, działa, da się pisać szybko, da się pisać szybko, da się utrzymywać zazwyczaj.
+ No ale właśnie tylko widzisz, cały świat to jest to, o czym przed chwilą rozmawialiśmy.
+ Jest ciśnienie, żeby ten front-end się zmieniał, żeby nie było nudne, żeby było co robić,
+ blablabla, blablabla, więc to ciągle będzie żyło, nie?
+ Pewnie wrócimy do tych class za jakiś czas, nie?
+ No wiesz, staram się nie zdziwił, nie?
+ Jak już się funkcyjne programowanie znudzi, no ale wymyślmy coś nowego.
+ Boże, chciałbym zobaczyć, jaka byłaby reakcja wszystkich osób, które przeszły na hooki
+ w momencie, kiedy powiedziano by, że teraz musicie je przerobić z funkcji na klasy.
+ Stary, jeśli byś to ubrał w odpowiedni, wiesz, papier prezentowy, dołożył do tego masę marketingu,
+ to z pocałowaniem ręki by to brali, bo nawet by nie wiedzieli, że robią dokładnie to samo,
+ co robili wcześniej, nie? A rynek będzie się kręcił, będzie praca, będzie utrzymanie aplikacji,
+ wszyscy będą zadowoleni.
+ Do tego mam nadzieję, że jednak do tego nie dojdziemy i że takich breaking changes,
+ dużych zmian będzie coraz mniej, że raczej to wszystko się ustabilizuje właśnie po to,
+ żeby, wiesz, moim takim naprawdę trochę marzeniem jest, żeby w najbliższych tam, nie wiem,
+ roku, półtorej, żebyśmy doszli do sytuacji, kiedy mamy jedną osobę, full start developer,
+ który po prostu robi nam front-end i back-end bez problemu i że naprawdę to nie jest taki,
+ że nie ma taki, chciałbym, żeby za dwa lata, jak zrobimy kolejne SOF-e,
+ to żeby nie pojawił się problem, że back-endowcy nie czują się komfortowo
+ z kontribuowaniem do front-endu, żeby analogicznie nie, gdybyśmy robili w drugą stronę
+ tak naprawdę state of back-end, to żeby nie pojawiały się sytuacje, że front-endowcy
+ nie czują się komfortowo z back-endem, nie wiem, z infrastrukturą, z tymi tematami,
+ tylko żebyśmy po prostu w końcu mogli patrzeć po staremu, czyli web-developer.
+ Idealnie. Będziemy to, wiesz, cisnąć teraz. Mamy dwa lata.
+ Tak, dwa lata.
+ Będziemy kreować rynek i programować mózgi naszych słuchaczy.
+ Żeby bycie web-developerem jest fancy.
+ Tak.
+ Zaawansowane programowanie. Programuj mózgi, a nie kod.
+ Nie, ale naprawdę. Chciałbym, żebyśmy wrócili do takich czasów, że rekrutujemy ludzi
+ po takich szerokich skillach, a nie, że potrzebujemy te wąskie umiejętności,
+ bo to pozwala potem nie myśleć o tym, że "a, czy ja mam ludzi, żeby zrobić to? Nie.
+ No to muszę zrekrutować tam pięciu front-endowców. Czy mam back-endy, żeby zrobić to?
+ No nie, muszę pięciu back-endowców". Tylko po prostu pięć osób dziękuję.
+ Tak, potrzebuję zespół. To jest raczej na tyle i tyle. W tym miesiącu robimy trochę więcej tego,
+ w następnym trochę więcej tego, ale każdy ma co robić, nie?
+ Unikamy tych sytuacji. To było zawsze najgorsze, jak jedni wyprzedzali drugich
+ i potem się brało taski na zapas albo coś innego i potem to zsynchronizować.
+ To się zawsze rozwija.
+ Dokładnie. Wiesz, potem z tego mogą wynikać te problemy, że problem integracji back-end front-end, nie?
+ No bo może się okazać, że jedni są do przodu, znacząco do przodu.
+ Właśnie przez to, że mamy pewien brak kompetencji takich ogólnych, całościowych, nie?
+ Natomiast widzę, że to, co jest dla mnie pozytywne, to, że dokładnie te same problemy zauważają
+ właśnie menedżerowie. To samo widać też w tej ankiecie developerów,
+ że też idziemy coraz bardziej w ten kierunek full-stackowy i to daje dużo nadziei.
+ Tak, tak. Bardzo się pokrywają te oczekiwania z jednej i drugiej strony.
+ Tutaj troszeczkę życzeniowa jest ta część o odpowiedzialności front-end developerów
+ w oczach biznesu.
+ Trochę tak.
+ To jest takie trochę życzeniowe, wydaje mi się, że ze strony biznesu.
+ Albo front-endowcy potrafią się biznesowi tak dobrze sprzedać, że mówią, że robią wszystko.
+ Tym uzasadnienia swoje wysokie wynagrodzenia.
+ Może tak być, może tak być. Tu brakuje nam tego pytania od strony developerów.
+ Co sprzedaliście swoim menedżerom?
+ Wiesz, takie pytanie. Co powiedziałeś, że potrafisz, a nie potrafisz?
+ To sobie zostawimy na za dwa lata. Na za dwa lata i myślę, że tym akcentem możemy domknąć
+ dzisiejszy odcinek. W razie gdyby były jakieś pytania, gdybyście chcieli coś więcej
+ zgłębić, albo macie jakąś swoją opinię w ogóle, to śmiało piszcie do nas na podcast@tshio.
+ Zostawiajcie komentarze, czy to na YouTubie, czy na dowolnej innej platformie.
+ Spotify, Apple Music, nie Apple Music, Apple Podcast i tak dalej.
+ Tak, spokojnie. Wszędzie mamy dostęp, więc jesteśmy w stanie tak naprawdę podejrzeć.
+ No ale faktycznie, napiszcie nam w komentarzach. Ja bym chciał, żeby chociaż jedna osoba
+ ci tam napisała, albo nawet nam w wiadomości prywatnej, bo może później to wasz szef czytać.
+ Jak tak naprawdę wasze odpowiedzialności jako fronten deweloperów się rozkładają w codziennej pracy?
+ Dokładnie, dokładnie. To na pewno będzie dla nas wartościowe.
+ Ja myślę, że na tym możemy kończyć dzisiejszy odcinek. Dzięki wielkie i do usłyszenia.
+ Cześć.

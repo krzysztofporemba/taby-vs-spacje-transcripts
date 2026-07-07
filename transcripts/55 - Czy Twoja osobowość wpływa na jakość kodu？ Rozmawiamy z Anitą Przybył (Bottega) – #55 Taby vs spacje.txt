@@ -1,0 +1,914 @@
+ W tym odcinku będzie o skillach miękkich w IT.
+ Na początku porównamy tą branżę z innymi i w końcu odpowiemy na to pytanie
+ jak to jest z umiejętnościami miękkimi programistów.
+ Następnie przejdziemy przez temat rozwoju tychżej umiejętności
+ i w jaki sposób możemy nad nimi pracować oraz czy każdy,
+ niezależnie od cech osobowości, jest w stanie to zrobić.
+ A na samym końcu w końcu przejdziemy do tematu,
+ które umiejętności są istotne dla menadżerów, a które umiejętności będą
+ o wiele bardziej wartościowe dla architektów czy programistów.
+ Zapraszam.
+ Witam wszystkich w kolejnym odcinku Taby vs. Spacie.
+ Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy naszą klientom
+ budować wysoce wydajne aplikacje Cloud Native, no ale również zdobywamy wiedzę.
+ Tą wiedzę następnie przekazujemy wam w tym podcastie,
+ no i między innymi dzisiaj również to zrobimy.
+ Andrzej, pamiętasz jeden z ostatnich odcinków, który mieliśmy z Markiem Będkowskim?
+ Oh, pewnie, że pamiętam. Marek Supergość. Pozdrawiamy.
+ Pozdrawiamy. Marek Supergość. Natomiast to był bardzo ciekawy temat.
+ Temat, w którym wyszedł taki temat, że kompetencje miękkie w wielu przypadkach
+ okazują się o wiele bardziej istotne niż te techniczne, niż te typowo twarde.
+ Ja się z Markiem to jak najbardziej zgadzam. U nas w firmie też bardzo duży nacisk
+ kładziemy na te kompetencje miękkie i zwracamy na to dużą, dużą uwagę
+ przy rekrutacji i przy codziennej pracy.
+ Jest tak, natomiast widzimy też pewien taki, może trud, nie?
+ W jaki sposób tak naprawdę te kompetencje rozwijać, jak do tego podchodzić?
+ W ogóle co takiego jest, co to jest kompetencja miękka?
+ I z tego powodu...
+ No, ja nie jestem w tym ekspertem.
+ Ty to wiem, że na pewno nie jesteś tym ekspertem.
+ Ty również.
+ Ja też, nie? Ale mamy tutaj dzisiaj prawdziwego eksperta.
+ Jest z nami Anita Przybył, trener kompetencji społecznych.
+ Anita, miło nam Cię gościć.
+ Cześć, mi też bardzo miło.
+ Anita, nie znamy się w sumie od teraz, tylko dość dawna mieliśmy okazję razem współpracować.
+ Natomiast nasi słuchacze na 100% tej historii nie znają.
+ Na 100% mogą mnie wszyscy też kojarzyć ciebie, dlatego tak na początek troszkę o sobie,
+ troszkę o tym, czym się zajmujesz.
+ Cześć wszystkim.
+ Zajmuję się rozwijaniem softskini właśnie.
+ Dawno temu skończyłam psychologię.
+ Lubię ludzi, kręcą mnie ludzie gdzieś tam wokół tego tematu.
+ Cały czas pracuję, także jestem trenerem biznesu, tak można powiedzieć, z zawodu,
+ ale sprowadza się do tego, że rozwijam kompetencje miękkie.
+ Od czterech lat to jest przede wszystkim branża IT.
+ Tak wyszło wspaniale, bardzo mnie to cieszy, bardzo lubię w IT pracować.
+ Natomiast od kilkunastu lat to były różne światy.
+ Zawsze powtarzam, że to mi daje taką ciekawą perspektywę,
+ jak to jest gdzieś tam w innych branżach, jak to jest w IT.
+ I tak się też składa, że to są głównie szkolenia dla liderów, menadżerów, kierowników,
+ w zależności od nomenklatury w firmie,
+ ale też dla dewelperów, programistów, także to jest bardzo mi bliskie,
+ żeby właśnie ludzie mieli te softskille na wyższym poziomie,
+ bo po prostu jesteśmy wtedy szczęśliwi, docelowo.
+ - Coś w tym jest, natomiast w sumie na samym początku pojawia się konkretne pytanie.
+ Czym tak naprawdę jest taki softskill? O czym my tak naprawdę rozmawiamy?
+ - W ujęciu psychologicznym to są takie kompetencje, które np.
+ sprowadzają się do tego, że my potrafimy się za auto prezentować,
+ czy odnajduwać sytuację ekspozycji społecznej.
+ Albo że potrafimy sobie poradzić w takich sytuacjach, które wymagają asertywności,
+ czyli mówienia "nie", stawiania gra, nie, w ogóle wyrażania siebie,
+ komunikowania się w taki sposób, który jest zgodny ze mną.
+ Albo też to jest taka umiejętność budowania relacji takich bliższych z ludźmi.
+ To są takie trzy grupy, o których mówimy jeśli chodzi o psychologię.
+ Natomiast ja to traktuję jako takie algorytmy działań, skrypty,
+ konkretne techniki w różnych sytuacjach życiowych po prostu.
+ One są bardzo konkretne, natomiast może nie każdemu się tak wydaje, że są konkretne.
+ - Jak ja słyszę algorytm, to stwierdzam idealnie w IT, nie?
+ - Ale dobra Anita, bo powiedziałaś cztery lata w IT.
+ No to już jakiś taki obraz masz, u nas też przeprowadziłeś bardzo dużo szkoleń,
+ zarówno dla menadżerów, jak i dla deweloperów.
+ Jakbyś miała tak powiedzieć, na jakim poziomie teraz są te skile w IT?
+ - Boję się odpowiedzieć. - I otwieramy prawdziwą bombę.
+ - Jedziemy z tym. - To jest ten moment, który wszyscy...
+ - Alita, jak coś, to na pewno tego nie wytniemy.
+ - Tak zupełnie serio. Ja uważam, że my wszyscy, jeśli chodzi o te softskille,
+ to słabo wypadamy i naprawdę tu nie staram się być miła, nie kukietuję.
+ Ja autentycznie nie widzę różnicy, zupełnie serio.
+ Jeśli chodzi o gdzieś tam szkolenia kierowników, menadżerów,
+ spoza IT w różnych innych branżach, czy właśnie z takich softskill,
+ powiedzmy zwyczajnych pracowników, nie widzę wielkiej różnicy. Przy czym?
+ Może ja jestem w bańce, takiej bańce, że jednak najczęściej spotykam
+ tych kierowników, menadżerów i oni mają już pewne dyspozycje,
+ gdzieś tam te softskille rozwinięte i mój obraz jest zakłomany.
+ Natomiast pracuję też z programistami, z deweloperami.
+ Tutaj naprawdę nie widzę jakichś większych różnic.
+ Ja też starałam się znaleźć jakieś sensowne badania dotyczące tego,
+ czy faktycznie ci problemiści są takimi nieudolnymi społecznie nerdami.
+ No śmiejecie się, ale cały czas ja się spotykam z tym stereotypem,
+ bo ja mam znajomych.
+ - My się bardziej śmiejemy z tego, bo my ten stereotyp znamy.
+ On uderza bezpośrednio w nas.
+ - I wcale nie możemy go opalać, bo przecież to nie ma sensu.
+ - Ja się cały czas spotykam z tym, że gdzieś tam jak mówię,
+ że ja pracuję głównie w branży IT, prowadzę szkolenia
+ i odpalają te skojarzenia, że kraciaste koszule,
+ że w piwnicy, że oni to się pewnie w ogóle nie odzywają ci programiści.
+ Hello, no ja nie mam takich doświadczeń.
+ - Z ręką na sercu powiem, nie mam kraciastych koszul.
+ Wszystkich się pozbyłem.
+ Właśnie po tym.
+ Ale wracając do tego, co powiedziałaś,
+ to nie jest tylko branża IT, tylko tak naprawdę wszędzie to widać.
+ Dwa lata temu, dwa albo trzy lata temu jakoś tak,
+ brałem udział w takich studiach podyplomowych właśnie dla menedżerów
+ i tam spotkałem cały tak naprawdę zestaw ludzi z różnych branż.
+ Z IT to tam chyba byłem tylko ja i może jeszcze 2-3 osoby w grupie 20-osobowej.
+ Cała reszta to były doktorzy, prawnicy, jacyś osoby,
+ które zajmują się jakąś branżą architektoniczną,
+ tutaj jakaś branża nieruchomości.
+ Taki przekrój, że już bardziej się nie da.
+ I okazuje się, że wszyscy tak naprawdę mieliśmy dokładnie te same problemy.
+ Jeżeli chodzi właśnie o te umiejętności komunikacji, umiejętności prezentacji,
+ umiejętności rozmowy, dawania nawet feedbacku drugim osobom.
+ I że to nie jest tylko powiązane z tym, że IT jest takie, a owakie.
+ To jest powiązane z tym, że po prostu ludzie tacy są.
+ I tak to wygląda.
+ Tak, ja to widzę podobnie.
+ Myślę, że to polega na tym, że nikt nas po prostu tego nie uczy.
+ My się uczymy gdzieś tam w toku takich, mówimy o tym,
+ że to jest taki naturalny trening, bo jesteśmy częścią jakiejś społeczności.
+ Skontaktujemy się z ludźmi, to się naturalnie odbywa.
+ Tak, że my ćwiczymy. Jedni ćwiczą w życiu, mniej, inni bardziej.
+ To wynika też z tego, jaki mamy temperament, jaki mamy układ nerwowy, jaką mamy osobowość,
+ na ile my potrzebujemy tych kontaktów z ludźmi.
+ Więc tutaj te różnice są widoczne.
+ Natomiast generalnie mamy trochę braków właśnie, jeśli chodzi o softskille.
+ Moglibyśmy mieć je na wyższym poziomie.
+ Skoro już wiemy, jak to wygląda z tymi wszystkimi kompetencjami,
+ to powiedz mi, jak nad tym pracować, jak rozwijać te kompetencje miękkie?
+ Trzeba wyjść z piwnicy.
+ I ściągnąć kraciastą koszulkę.
+ Najgorzej, ale pierwszy krok zrobiłem, kraciastej koszuli już nie ma.
+ Nie, pierwszy krok to jest wyjście z piwnicy.
+ Możesz nie być kraciastej koszuli, ale wyjdź z piwnicy.
+ Mieszkam na czwartym piętrze, to się liczy, nie?
+ Oczywiście tutaj sobie żartujemy, natomiast sama nazwa brzmi "kompetencje społeczne",
+ więc trudno oderwać te skille od kontaktów z ludźmi.
+ I tak jak już powiedziałam, niestety.
+ Tak jak już powiedziałam, możemy korzystać z takiego treningu naturalnego,
+ czyli po prostu narażać się na różne sytuacje.
+ Na przykład w oparciu o, no nie wiem, weźmy sobie ten feedback.
+ To najprostsza rzecz, powiedzmy.
+ Mamy dużo różnych schematów dawania feedbacku, możemy się takich schematów uczyć
+ i wychodzić do ludzi i patrzeć na zasadzie sprzężenia zwrotnego,
+ jak to działa, jak ludzie reagują na mnie, na moje komunikaty,
+ analizować sobie to, co poszło dobrze, źle.
+ Możemy korzystać tutaj w lokowanie produktu z takich różnych szkoleń,
+ miękkich warsztatów, dlatego że tam są warunki tzw. laboratoryjne,
+ czyli ćwiczymy sobie umiejętności, ćwiczymy sobie te skrypty, algorytmy z innymi ludźmi.
+ Robimy symulację rozmów, dajemy sobie informację zwrotną.
+ Ludzie są obserwowani przez trenera, przez innych
+ i w ten sposób też się uczymy, to jest taki dobry pierwszy krok, nie?
+ Gdzieś tam te koszty błędów nie są takie wysokie.
+ Czyli jednak ta interakcja z innymi ludźmi będzie tutaj konieczna?
+ No tak, no bo wiesz, inaczej się nie da po prostu.
+ Znaczy ja nie mam z tym problemu.
+ Wiesz, ja tak wyczytałem coś innego, że jest dla mnie nadzieja i jest dla ciebie nadzieja,
+ bo to znaczy, że przez to, że prowadzimy ten podcast, to ćwiczymy nasze skilly miękkie.
+ Zdecydowanie.
+ O tak, faktycznie.
+ Zdecydowanie.
+ Ćwiczycie?
+ A dzisiaj to w ogóle na 200%, bo Anita jest ekspertem.
+ Na koniec bierzemy feedback.
+ Tak, podsumuję was.
+ Tak, tylko prosimy delikatnie, bo my jednak jesteśmy z IT, więc ciężko znosimy krytykę.
+ No ale właśnie, warsztaty, szkolenia, takie wyeksponowanie się na te sytuacje, na spotkania,
+ to wszystko tak naprawdę ma takie trochę wyjście ze strefy komfortu, to też jest.
+ Nie tam na boku, tylko spróbowanie.
+ Natomiast pytanie, czy są jakieś, bo ja często słyszę, że IT to raczej introwertycy,
+ to znaczy, że oni raczej nie są otwarci społecznie,
+ to znaczy, że raczej te kompetencje miękkie u nich nie będziemy w stanie ich rozwinąć.
+ To jest w ogóle prawda?
+ Więc tak, to też mnie zaciekawiło i poszperałam sobie w tych tematach.
+ Jest takie jedno badanie polskie, 271 osób zostało objętych tym badaniem, akurat panów.
+ I co tam wyszło?
+ Tam była taka analiza czy osobowości, mamy te pięć wymiarów osobowości,
+ eksowersja, introwersja, neurotyzm, bogotowość, sumienność, otwartość na doświadczenie.
+ I analizowano, czy ta grupa programistów w jakiś sposób różni się osobowością od reszty populacji.
+ Okazało się, że ten introwertyzm jest na podobnym poziomie, czyli tutaj różnic nie było.
+ Natomiast te różnice są w zakresie otwartości na doświadczenie i sumienność.
+ To są takie cechy, które nam się pojawiają u programistów.
+ Na podstawie tego badania, jeszcze takiej jednej ciekawej analizy,
+ na podstawie innej takiej metaanalizy wyszło nam, że na przykład introwertyzm koreluje z jakością wytwarzanego programowania.
+ Nie wiem jak ona tam było mierzone, ta jakość nie znam się, tutaj brakuje mi kontekstu.
+ Natomiast z tego co wiem, to na przykład ilość błędów w kodzie.
+ I im bardziej introwertyczna była osoba, tym na przykład pisała.
+ Tak. Natomiast to badanie z Polski pokazało, że tutaj nie ma różnic, jeśli chodzi o taką cechę jak introwertyzm.
+ Przy czym my chyba potocznie rozumiemy introwertyzm trochę w taki niezbyt właściwy sposób.
+ Tak się tak mi się coś wydaje, bo wiele osób myśli, że osoba introwertyczna to jest osoba,
+ która totalnie stroni od jakichkolwiek interakcji międzyludzkich.
+ I że dosłownie zamknęła się w piwnicy. Tak?
+ To tak, jest stereotyp. Natomiast ten introwertyzm oznacza, że możemy się często czuć przestymulowani.
+ Czyli to będzie osoba, która w ogóle unika silnych wrażeń.
+ Jednym z takich wrażeń może być kontakt z ludźmi, po prostu.
+ Ekstrawertyzm oznacza, że to są osoby takie ciągle niedostymulowane, więc one szukają bodźców, szukają wrażeń,
+ będą łatwiej wchodzić w interakcje społeczne.
+ Mówi się też o tym, że takiego ekstrawertyka ludzie ładują, że on ładuje energię,
+ natomiast introwertyk raczej ją traci w kontaktach z ludźmi. Także to bym zaznaczyła.
+ Więc jeśli chodzi na przykład o przykład tego badania, no to otwartość na doświadczenie jako cecha
+ nam koreluje z kompetencjami społecznymi. Czyli jeżeli ktoś jest otwarty na doświadczenie,
+ to predysponuje to tę osobę do nabywania tych softskilli.
+ Czyli można powiedzieć, że programiści jako grupa mają taki potencjał do tego, żeby softskille rozwijać.
+ Natomiast to nie wszystko, bo tutaj mówimy też na przykład o tym, jak ludzie byli wychowywani,
+ jaki mają temperament, bo osoby, które mają bardzo wrażliwy temperament,
+ taki, mówiąc potocznie, słaby układ nerwowy.
+ - Słabą psychikę. - To ty powiedziałeś.
+ Wiesz, na takie zasadzie, że na przykład jestem na konferencji, spotykam dużo ludzi i mnie to bardzo dużo kosztuje,
+ ponieważ to jest za silny bodziec dla mnie, dlatego że mam dużą wrażliwość emocjonalną.
+ I takie osoby pewnie będą rzadziej wchodziły w interakcje niż osoby, które mają właśnie taki niski prób pobudzenia
+ czy wysoką aktywność na poziomie temperamentu.
+ Będą szukały takich bodźców i one będą więcej w życiu ćwiczyć po prostu, naturalnie.
+ Bo będą częściej wchodzić w interakcje z ludźmi.
+ Z tego mi wychodzi, że generalnie to nie jest tak, że to jest niemożliwe do rozwinięcia.
+ Po prostu część osób będzie miała więcej możliwości, bo będzie częściej tak naprawdę wystawiona na tę sytuację,
+ a część tak naprawdę, jeżeli chce tę kompetencję rozwinąć, to po prostu albo sama będzie musiała jednak wyjść mocniej,
+ sama wygenerować takie konkretne sytuacje, albo spróbować po prostu więcej skupić się na tych szkoleniach i tak dalej.
+ Może będą większe koszty.
+ Może startujemy z innych pułapów.
+ Dokładnie, dokładnie.
+ Bo powiedzmy, na przykład taka ekstrawertywna osoba z silnym układem nerwowym, z takimi dobrymi podstawami.
+ Jestem psychologiem, więc muszę powiedzieć, rodzinnymi, wychowawczymi.
+ Będzie jej po prostu łatwiej.
+ Będzie już na takim etapie, że będzie miała te skile bardziej rozwinięte niż osoba, która tutaj się inaczej wypada.
+ Natomiast teraz wydaje mi się, że my jako przedstawiciele tutaj w sumie managerów IT, to to, co my na przykład widzimy,
+ to jaka potem wartość płynie z tej ekspozycji ostatecznie.
+ Bo w którymś momencie takim, powiedziałbym, endgame'em dla większości programistów,
+ to jest będę architektem/będę konsultantem, będę kimś, kto tak naprawdę te interakcje musi mieć.
+ Bez tego się nie da.
+ Bez tego się nie da.
+ Żeby właśnie dojść do tego poziomu, to trzeba na jakimś etapie, trzeba sobie naprawdę postawić taki cel.
+ Zacznę nad tymi kompetencjami pracować.
+ Bo albo w którymś momencie będę tylko takim, nazwijmy to, wytwórcą.
+ Będę klepać kod i jedyne co to, to będzie moje zadanie.
+ I będę miał ciężko, żeby przekonać innych do moich pomysłów.
+ Będę miał ciężko, żeby pewne pomysły wprowadzać.
+ Zbudować taką pozycję w zespole, w organizacji, być widocznym, budować swój autorytet, dzielić się wiedzą,
+ przekazywać informacje, budować relacje z biznesem, badać potrzeby biznesu.
+ Czy, no właśnie, pójść w stronę bardziej na przykład leadershipu, to jest też taka druga ścieżka, czyli budować relacje z ludźmi, być mentorem.
+ To wszystko wymaga soft skills.
+ Bez tego trudno.
+ Wiesz, właśnie dla mnie to jest szereg fajnych rzeczy teraz powiedziałaś, nie?
+ Że jedni mogą mnie budować poprzez ćwiczenie swojej takiej autoprezentacji, nie wiem, wyjeżdżać na konferencje, prezentować, robić preski, nie?
+ Inni prowadzą podcast.
+ Jeszcze inni robią swój.
+ Dokładnie.
+ Ostatnio widzę, że to jest dość popularne.
+ Ludzie prowadzą kanały na YouTubach, nie?
+ To się nazywa budowanie marki osobistych.
+ Tak jest.
+ Budowanie, dokładnie, taki personal branding.
+ Ale czy to też możemy wiązać z tym, że to może być jako jeden ze sposobów na radzenie sobie na przykład właśnie z tymi skillami?
+ Zdecydowanie, pewnie.
+ No bo tutaj mamy takie kawałki związane z autoprezentacją, z komunikowaniem się, z przekazywaniem wiedzy, z uczeniem innych.
+ Więc jeżeli ja coś takiego robię, to siłą rzeczy rozwijam te umiejętności.
+ Później mogę je wykorzystać na przykład jako lider albo jako mentor, prawda?
+ To są takie umiejętności.
+ No dobra, właśnie Ania, bo tutaj teraz wchodzimy w tak, leader, mentor i obok jest zawsze ten programista.
+ Jak się mają te skille na tych stanowiskach menadżerskich do tych stanowisk, powiedzmy, deweloperskich?
+ Czy te skille będą tożsame, czy jednak taki prawdziwy koder, wiesz, potrzebuje trochę innych tych skilli?
+ Niż menadżer czy nie?
+ Ja się uśmiecham, bo a propos współpracy z waszą firmą, mieliśmy i takie, i takie szkolenia, więc powinieneś wiedzieć, co się pytasz.
+ No ale wiesz, no muszę zapytać, żeby ludzie też wiedzieli.
+ Jasne, jasne.
+ No więc ja powiem z perspektywy tego, jakie szkolenia są zamawiane, nie? Czyli jaka jest potrzeba.
+ No to gdzieś tam taką perspektywę mam, więc ci programiści bardziej się skupiają na budowaniu, mają skupiać na budowaniu relacji, porozumienia w zespole.
+ Z tym mamy w ogóle teraz kupę problemów, no bo jest praca zdalna, kamery nie chcą włączać i tak dalej.
+ Słyszycie, że włączać kamery? Anita powiedziała, że trzeba włączać kamery?
+ Nie.
+ Tak, Anita powiedziała, tak to zmontujemy, że będziesz opowiedziałaś.
+ Więc budowanie relacji, nawiązywanie tych relacji, budowanie zespołu, komunikowanie się, przekazywanie informacji, przekazywanie jakichś informacji o trudnościach,
+ przekonywanie innych do swoich pomysłów, uzasadnianie, ale też i to jest na poziomie zespołu, czy tam cała kultura feedbacku,
+ więc komunikowanie się na taki zasadzie, ten pomysł nie jest najlepszy w taki sposób, żeby...
+ Nawet proste, code review, to też jest feedback.
+ No tak, to też ćwiczymy, nie na szkoleniach właśnie, jak pisać komentarze do code review, żeby one były rozwojowe.
+ Coś ty tu napisał.
+ To tak grzecznie bardzo.
+ Bardzo grzecznie, a Jay pojechał jeszcze.
+ Bardzo grzecznie, tak.
+ Na wizji to grzeczne, a poza nią to już tak nie, ja pamiętam jak mnie robiłeś code review.
+ To ty pisałeś ten skrypt czy tylko małpa skakała ci po klawiaturze?
+ Zapisz.
+ No więc tak, choćby to, tak feedback na temat kodu, czy też feedback na temat zachowań.
+ Czasem trzeba powiedzieć komuś, że nam się coś nie podoba i no i właśnie, no i nie wiemy jak,
+ żeby ktoś później jeszcze chciał z nami pójść na piwo.
+ Kontakt z biznesem.
+ Tu powiedzmy, to nie jest aż tak bardzo moją specjalizacją, natomiast też to przedstawienie rekomendacji biznesowi,
+ wykonywanie do tego, żeby ktoś chciał zapłacić za to, że my jakąś tam, jakieś usprawnienie wprowadzimy
+ i potrzebujemy na to ileś tam godzin pracy.
+ Badanie potrzeb biznesu, czego tak naprawdę od nas chce.
+ W ogóle budowanie tej relacji.
+ Jak ktoś na przykład pracuje w software house to jest to bardzo przydatna kompetencja.
+ Bardzo, bardzo.
+ Bo gdzieś tam w tych wszystkich większych korporacjach mniej, bo gdzieś tam programiści są już dalej od biznesu.
+ I widzę, że nawet niedawno mieliśmy rozmowę z Piotrem Kacałą z Displate i tam właśnie wyszło coś podobnego.
+ Że właśnie bardzo w konkretny sposób trzeba potrafić argumentować biznesowi,
+ dlaczego coś stricte technicznego jest jednak istotne i przyniesie wartość.
+ Językiem biznesu.
+ Językiem biznesu, bo wiesz, no ja mogę przyjść i powiedzieć, musimy napisać testy jednostkowe, bo kod będzie ładniejszy.
+ Albo nam się build skróci o 5 sekund.
+ Bo kod będzie ładniejszy i po prostu tak będzie fajnie.
+ Dlatego musimy to zrobić, a okazuje się, że to nie jest takie proste.
+ No właśnie i teraz trzeba się nauczyć mówić to w taki sposób, żeby biznes chciał to kupić, zrozumiał i widział w tym swoją korzyść.
+ No i tutaj też potrzebne są softskille.
+ Natomiast jeśli chodzi o menadżerów, liderów, to głównie skupiamy się na tym, żeby tworzyć takie środowisko, żeby ludzie byli zmotywowani po prostu.
+ Żeby chcieli z nami pracować, żebyśmy mieli niską rotację, żeby były efekty,
+ żeby byli usatysfakcjonowani.
+ Więc wokół tego, tak że motywowanie tak zwane, ale w tym powiedzmy nowoczesnym ujęciu, nie mówimy o kijach i marchewkach,
+ rozwijanie ludzi, sprawianie, żeby programiści czuli, że się rozwijają.
+ Także tutaj też informacja zwrotna, jakieś rozmowy rozwojowe, rozmowy o motywacji, rozmowy trudne, tak zwane.
+ Czyli jak mamy jakieś takie zachowania, z którymi sobie nie radzimy, to też tutaj gdzieś tam rozwijamy u liderów.
+ Budowanie autorytetu lidera, czy też taka świadomość tego, czego ten zespół potrzebuje, żeby mógł dowozić,
+ co tam w tych relacjach, jak się zachowywać, jak się nie zachowywać.
+ Także tutaj bardziej skupiamy się na takim właśnie środowisku motywacyjnym w kontekście leadershipu.
+ I na to wszystko są pewne gotowe algoritmy, tak?
+ Tak, tak, tak. No bo wiesz, bazujemy na tym, co wiemy na temat ludzi naszych potrzeb.
+ Jest bardzo dużo badań z psychologii, psychologia jest bogactwem tych różnych badań, to jest wszystko evidence based.
+ Tutaj nie opieramy się na jakimś uziemianiu, czy tych, wiecie, przytulaniu drzew.
+ Ja się zawsze nabijam z przytulania drzew, przepraszam wszystkich, którzy przytulają drzewa.
+ I ostatnio się dowiedziałam, że są badania na to, że przytulanie drzew jest korzystne,
+ bo wydzielają się jakieś soki i faktycznie nas to relaksuje, więc tutaj.
+ Myślałem, że drzewa. To ma jakąś swoją nazwę na przykład? Nie wiem, czy ma nazwę.
+ Taki przytulacz drzewa, nie wiem, jest jakiś, jest określony.
+ Nie wiem, nie wiem. Natomiast wiesz, tu chodzi o to, że my się, do czego ja zmierzam,
+ dlaczego o tym mówię, że narosło wiele mitów na temat softskill.
+ Jesteś zwycięzcą Anita.
+ Tak, możesz wszystko, jak sobie wyobrazisz tego Mercedesa, to będziesz go miał.
+ Wstań i uwierz w siebie i tego typu różne wypatrzenia na temat kompetencji miękkich,
+ czy rozwoju osobistego, coachingu i tak dalej.
+ Natomiast można do tego podejść w zupełnie inny sposób, po prostu bazując na wiedzy,
+ na badaniach być evidence-based i budować na tym konkretne narzędzia i właśnie te algorytmy zachowań.
+ Na takiej zasadzie, że nie wiem, o coś się dzieje takiego, jestem liderem, coś się dzieje w zespole.
+ Dobra, to ja teraz pamiętam, że ja mam z tej walizki narzędzi wyjąć sobie to narzędzie.
+ Tak, i w ten sposób.
+ Czyli trochę teraz byś miała, wiesz, talię kart, nie?
+ Coś takiego.
+ I okej, mam taki problem, okej, gram tą kartą, albo mogę zagrać tom, tom, tom, tom i tom, nie?
+ I teraz jak to tak naprawdę tutaj w pewien sposób wykorzystać, jak mi to pomoże?
+ Patrzymy, działa, nie działa, okej, to inna karta, nie?
+ Ale to, jak przedstawiłaś to, to ja się wcale nie dziwię, że ty pracujesz z IT od czterech lat,
+ bo to jest idealne przedstawienie dla programisty i jak to po prostu działa, nie?
+ Ale wiesz, to ja też to, ja też to lubię, jakby ja, ja mam taki sam sposób myślenia.
+ Ja uwielbiam te algorytmy i taką, taką jasność.
+ Ja to trochę też często porównuję do, nie trochę porównuję, tylko w ogóle porównuję,
+ do balkoników.
+ Starsze osoby, żeby się poruszać.
+ To miałbyś...
+ Zawahania.
+ Starsze osoby, żeby się poruszać, często korzystają z balkoników, tak?
+ I ja daję też takie balkoniki ludziom w życiu społecznym.
+ Po prostu jako takie, wiecie, takie wsparcie w jakichś konkretnych sytuacjach, nie?
+ No i wydaje mi się, że to wsparcie, ewidentnie widać, że jest potrzebne.
+ Że to rzeczywiście pomaga.
+ W szczególności właśnie, jeżeli wchodzimy już taki...
+ Mnie mega się podoba ten taki kontekst
+ patrzenia na to, jak właśnie na algorytmy,
+ bo no to jest, dosłownie to jest sposób myślenia programistów, nie?
+ Że jeżeli mam problem traki, to wykorzystam taki wzorzec projektowy, nie?
+ I...
+ Ale też często, to wiem, że też lubią programiści.
+ Odwołujemy się do tego, jak funkcjonuje mózg, prawda?
+ Więc to też gdzieś tam powoduje, że może łatwiej to zrozumieć, czy kupić wskine.
+ A czy, wiesz, zakładając, że znam już siebie, wiem, jakie umiejętności miękkie mam,
+ czy to powinno być dla mnie jakimś wyznacznikiem,
+ w którą stronę powinienem iść z moją, wiesz, taką ścieżką rozwoju karierą?
+ Że, nie wiem, jeżeli widzę, że mam bardziej rozwinięte umiejętności miękkie
+ związane z dawaniem feedbacku, to że powinienem, nie wiem,
+ zastanowić się, czy nie przeskoczyć na menedżera z programisty?
+ Czy to w ogóle nie ma tutaj jakiejś takiej, wiesz, korelacji?
+ Ja myślę, że tutaj, czy takim pytaniem, które mogłoby pomóc,
+ bo rozumiem, że pytanie brzmi czy w stronę menedżera, czy na przykład architektury.
+ Tak, tak.
+ Na ile lubisz ludzi?
+ No i powinieneś być architektem.
+ I wszystko jasne.
+ Jeśli lubisz ludzi, ludzie cię interesują po prostu, ciekawią,
+ lubisz pracować z ludźmi i dla ludzi,
+ to ta ścieżka liderska mogłaby być okej,
+ bo tak naprawdę to jest taka robota dla ludzi.
+ Dużo mówimy, nie, o tym servat leadership'ie i tak dalej.
+ Ta rola lidera jest często niewdzięczna, bo jak jest sukces,
+ no to zespół osiągnął sukces, a jak jest fuck-up,
+ no to ja muszę wyjść przed szereg i gdzieś tam, no,
+ często tę konsekwencję ponieść, więc tak bym to rozstrzygnęła.
+ I ja czasami spotykam ludzi na szkoleniach, którzy mówią,
+ mnie kompletnie ludzie nie interesują.
+ Ja nie, ja w ogóle mam gdzieś ludzi, tak?
+ Ja chcę tutaj w architekturę, w programowanie, w te konkrety.
+ I szacuj, spoko. Przynajmniej wiesz, nie?
+ No spoko.
+ A ja bym poszedł jeszcze krok wcześniej, bo to, co Adam powiedział,
+ że Adam wie, jakie ma skilla miękkie i tak dalej.
+ Ale może nie każdy wie, czy ma jakieś predyspozycje,
+ albo czy ma jakieś skilla miękkie.
+ Czy jest jakiś sposób, jakieś testy, albo cokolwiek,
+ żeby sobie to sprawdzić, żeby ludzie mogli sobie sami gdzieś tam, wiesz,
+ zaczerpnąć informacji gdzieś.
+ Jakie cechy powinni mieć, które na przykład określają dane skilla?
+ Czy to jest jakoś unormowane, czy?
+ Wiesz co, tak, w tym ujęciu psychologicznym,
+ czyli jak myślimy o sobie w skirach, o tych trzech grupach,
+ czyli odnajdywanie się w sytuacjach ekspozycji społecznej,
+ radzenie się w sytuacjach wymagających asertywności,
+ czy nawiązywanie takich bliskich relacji z ludźmi,
+ no to mamy testy, mamy dwa testy, które są dostępne,
+ możemy je ewentualnie podlinkować.
+ Przy czym to są takie testy, które może nam zrobić wyłącznie psycholog.
+ To nie są komercyjne testy.
+ O, czyli ty.
+ No nie, ja się akurat tym nie zajmuję.
+ Natomiast można się zgłosić do jakiejś poradni psychologicznej,
+ czy gdzieś tam do psychologa, który takie testy robi i sprawdzić sobie.
+ Natomiast w takim ujęciu bardziej życiowym to dobrze jest pytać innych,
+ po prostu prosić o feedback gdzieś tam za pomocą tego sprzężenia zwrotnego,
+ pytać swojego menadżera, lidera, jak on kogoś znajduje,
+ jakie widzi mocne, słabe strony.
+ Mamy różne sposoby na zbieranie feedbacku,
+ na przykład takiego na poziomie grupowym, to o tym mówiliśmy,
+ czy nie, na przykład takie spotkania feedback w Sirku,
+ czy w ogóle jeżeli mamy dobrze zbudowaną kulturę feedbacku w zespole,
+ to taka osoba powinna mieć świadomość tego, co jest jej mocną stroną, co nie.
+ Jak ma dobrego lidera również.
+ Warto, żeby miała świadomość tego, co robi dobrze,
+ co jeszcze warto, żeby rozwinęła.
+ Mamy te tak zwane oceny 360, które również uwzględniają ten aspekt softskillowy.
+ Też mogą być informacją.
+ Także to, wiecie, na zasadzie takiego po prostu sprzężenia zwrotnego.
+ Super.
+ To teraz mnie od razu zastanawia, bo jest taka kultura,
+ taki piękny kraj, jakim jest Korea.
+ Musiałeś.
+ Oj, musiałem, musiałem.
+ Nie, no ja teraz wplatam wszędzie.
+ Przez najbliższe parę miesięcy myślę, że w każdym odcinku się coś pojawi.
+ Adam, powiedz coś po koreańsku.
+ Oj, nie. To jeszcze nie ten moment.
+ Ale odcinek po koreańsku kiedyś zrobimy, Andrzej.
+ Na pewno.
+ Odpali sobie translatora i będziesz.
+ Ale nie, właśnie specjalnie, wiesz, tak mówię o tej kulturze,
+ bo oni mają bardzo takie nastawienie, że wszyscy robią pewien test.
+ Nie wiem, czy o tym wiesz, ale oni robią bodajże test MBTI.
+ MBTI.
+ MBTI, tak, tak, tak.
+ I badają po prostu sobie wszyscy, to jest to magiczne 4,
+ chyba tam jeszcze jest jedna dodatkowa literka, 4 albo 5.
+ MBTI, czekaj, to jest te 16...
+ Tak, tak, tak.
+ To jest to, że tam jest potem te i, n, s.
+ Tak, tak, tak, tak.
+ I wychodzi ci właśnie, kim tak naprawdę jesteś,
+ albo przynajmniej powinno.
+ I koreańczycy mają na tym punkcie hopla.
+ Okej.
+ Totalnie.
+ Że jak cię przedstawiają bardzo często,
+ to już ci od razu mówią, że mam to, to, to, to, to.
+ Aha, okej, dobra, dobra, dobra.
+ No to takie jest wygodne dla nas, bo my się tak klasyfikujemy.
+ Tak.
+ No i wiesz, właśnie...
+ I podążamy po tym tym.
+ Ale nie, właśnie ciekawi mnie, czy to w ogóle ma sens,
+ czy to jest tego typu test,
+ czy mówimy w ogóle właśnie o kompletnie innych testach,
+ bo te to, to są...
+ Właśnie dlatego mi to nie jest, to trochę nie gra,
+ bo to są testy, które większość osób to sobie odpala jakąś stronkę
+ i sobie klikuje.
+ Wiesz co, ja byłabym ostrożna z tym testem.
+ Nie mam zaufania do...
+ Bo test, żeby był dobry, musi być rzetelny i trafny,
+ czyli musi mierzyć to, co ma mierzyć
+ i musi dobrze mierzyć to, co ma mierzyć.
+ Z tego, co ja czytałam na temat tego testu,
+ to, no, są pewne zastrzeżenia, więc tutaj to...
+ Natomiast nie chcę się zagłębiać,
+ bo gdzieś tam nie czuję się ekspertem w tym temacie.
+ Test, który ja bym polecała,
+ jeśli ktoś chciałby poznać swoją osobowość,
+ to jest właśnie test Wielkiej Piątki,
+ który jest bardzo dobrze przebadany,
+ od wielu, wielu lat korzystamy z niego
+ i ma taką wersję, którą możemy zrealizować właśnie u psychologa,
+ albo ma też wersję komercyjną.
+ Ta wersja komercyjna nazywa się "Persoin"
+ i tam, no, trzeba zapłacić
+ i wtedy się ma taką właśnie, taki opis osobowości.
+ I teraz wszyscy nasi słuchacze otwierają przeglądarki, tak?
+ To nie było sponsorowane jakby coś.
+ Ja nie mam w ogóle z tym...
+ My też.
+ Nie mam żadnych profilów do tytułu.
+ Natomiast jest to po prostu komercyjna,
+ dostępna wersja takiego testu Wielkiej Piątki.
+ No, najlepiej jest pójść do psychologa
+ i chcę się przebadać z jej tą osobowość,
+ wiesz, w ramach poszerzania samochodowości.
+ Ale, broń Boże, to nie jest tak,
+ że ja teraz, wiesz, uważam, że to jest głupie czy coś.
+ Ja takie testy robiłem.
+ W ogóle pracowałem, implementowałem, w ogóle to jest śmieszne,
+ implementowałem takie testy dla właśnie, dla firmy...
+ Dla Persoin.
+ Akurat nie, ale dla firmy,
+ która profesjonalnie zajmowała się tego typu rzeczami,
+ i naprawdę takie testy implementowałem.
+ I przy okazji musiałem je testować,
+ więc można powiedzieć, że każdy możliwy test,
+ jaki był do zrobienia, to miałem przerobiony.
+ No i co?
+ I jak miałeś refleksje?
+ Refleksje miałem bardzo ciekawe,
+ bo kiedyś wyszło mi coś,
+ czego bym totalnie zaprzeczył na moim tamtym etapie kariery.
+ Bo wyszło mi, że będę osobą,
+ która powinna skupiać się na takich kluczowych klientach,
+ dużo z nimi rozmawiać,
+ tak naprawdę opiekować się z nimi,
+ proponować właśnie takie rozwiązania.
+ Coś takiego mi wyszło.
+ I w tamtym etapie, jak to była, wiecie,
+ moja pierwsza praca,
+ nie wiem, może 3 lata doświadczenia,
+ jak to zrobiłem, to powiedziałem w życiu,
+ że te testy są do niczego.
+ Teraz jestem 8, 9, 10 lat później
+ i zgadnijcie, co robię.
+ To, co ci powiedział test,
+ czyli to było lepsze niż ciastko z wróżbą.
+ Dokładnie.
+ Ale to już jest sukces.
+ Być poza poziom horoskopu.
+ Może był to przypadek.
+ Może to mnie nastawiło na pewne rzeczy.
+ Nie mówię, że tak nie było.
+ Ale summa summarum okazało się,
+ że pewne rzeczy mi po prostu wyszły.
+ I teraz, jak robię te testy parę lat później,
+ to dalej mi wychodzą te same rzeczy po prostu.
+ Tylko tym razem już się z nimi zgadzam,
+ bo tym razem już wiem, że to robię.
+ Po prostu dla mnie na tamtym etapie to naprawdę był szok.
+ Że coś takiego...
+ Wyszło mi coś, co było totalnie niespójne
+ z moimi wyobrażeniem albo przekonaniami w tamtym momencie.
+ No właśnie nie tak to jest, jak ja sobie zrobię taki test.
+ Dobra, nie zrobię, ale ktoś sobie zrobi taki test.
+ Nie ma tego ryzyka, że on będzie się kierował tym testem
+ i będzie podążał tymi wynikami?
+ No właśnie jest takie ryzyko.
+ W przypadku tych wszystkich testów,
+ takich może nie do końca sprawdzonych,
+ nie do końca rzetelnych i trafnych,
+ które są na rynku, bo mamy tego bardzo dużo.
+ Ja bym się bała tego,
+ że ktoś się jakoś tak mocno zakoczniczy na czymś.
+ Czyli powie sobie, ja jestem jakiś
+ i po prostu już inny być nie mogę.
+ Taką bym pułapkę widziała, że raczej...
+ Powiem teraz, jak taki nawiedzony coach.
+ - Czekajmy na to. - Możesz wszystko po prostu.
+ Że wiecie, że wiele rzeczy jest możliwy.
+ Możemy się rozwijać w różnym kierunku.
+ A widzę taką pułapkę,
+ że jeżeli ktoś uwierzy w pewną jakąś swoją cechę,
+ styl myślenia, to może go to ograniczyć o tylko tyle.
+ Ale ja się zgadzam, że technicznie...
+ Nawet my, jak prowadzimy nasze osoby, naszych programistów,
+ to w którymś momencie mówimy,
+ tutaj jest taki piękny moment,
+ kiedy tak naprawdę możesz sobie wybrać którąś ze ścieżek.
+ Ale to nie znaczy, że jak pójdziesz w lewo,
+ że nie możesz zawrócić albo przejść potem na prawo.
+ Tak naprawdę w dowolnym momencie praktycznie z każdej osoby...
+ To będzie wymagać pracy,
+ ale da się przejść na praktycznie dowolnym ze ścieżek.
+ Jedni mają predyspozycje i to predyspozycje to oznacza,
+ że po prostu mają łatwiej.
+ Zaczynają to, co powiedziałaś na samym początku.
+ Zaczynają trochę od innego poziomu.
+ Że ktoś tam już jest na poziomie trzecim,
+ a ktoś jest na poziomie pierwszym.
+ Ale to nie znaczy, że osoby z poziomu pierwszego
+ nie będą osiągnąć tego trzeciego, piątego czy nawet wyżej.
+ Tylko, że będą prawdopodobnie musiały więcej czasu na to poświęcić
+ albo zaangażować się mocniej,
+ żeby dojść do tego punktu.
+ I teraz, jeżeli nieważne w którym kierunku chciałbym iść,
+ to tak długo, jeżeli ja chcę coś zrobić,
+ to prawdopodobnie to zrobię.
+ Prawdopodobnie będę mógł osiągnąć.
+ Nie wiem, będę mógł zostać architektem.
+ Bo to są pewne ścieżki, które da się tak naprawdę zrobić.
+ Natomiast pytanie, czy to będzie coś, co ostatnio będzie mi sprawiało przyjść?
+ No tak, bo jeżeli to będzie gdzieś tam bardzo niezgodne z twoim temperamentem,
+ czyli to byłaby taka robota, która na przykład bardzo mocno cię przeboćcewuje
+ i ty ponosisz bardzo duże koszty tego,
+ no to pytanie, czy to jest dla ciebie czy nie.
+ Owszem, jest też coś takiego jak habituacja,
+ czyli my się przyzwyczajamy do pewnych bodźców.
+ Gdzieś tam się uniewrażliwiamy
+ i to jest też wspaniała gdzieś tam cecha nas.
+ No tak, no nie za wszelką cenę.
+ Ja właśnie dzięki pewnym,
+ to właśnie czy to testom, czy treningom, czy szkoleniom ze skili miękkich
+ nauczyłem się po prostu, że jest taki moment, po którym ja wiem,
+ że tak nie wiem, z tydzień se muszę odpocząć.
+ W sensie mój odpoczynek to znaczy, że nie wiem,
+ w ogóle nie robię spotkań z klientami,
+ w ogóle nie robię spotkań z gośćmi na podcastie.
+ Po prostu totalny reset
+ i potem już jestem naładowany i mogę znowu robić.
+ Tylko to mi właśnie jest pewne treningi
+ i właśnie szkolenia, jakieś studia podyplomowe
+ po prostu uświadomiły, że ok, no tak to będzie,
+ tak to dla mnie wygląda i to dla mnie działa.
+ No i summa summa w tym oto sposobie pewne rzeczy
+ po prostu nie wiem, mogę doradzać klientom,
+ mogę robić wszystko, co on tam potrzebuje,
+ ale w którymś momencie wiem, ok, dobra, resecik.
+ Teraz same papierki, tam nie wiem,
+ robię jakieś rzeczy stypowo-techniczne,
+ ok, dziękuję i odpoczynek.
+ Bo też jesteś w kontakcie ze sobą,
+ to jest też taki kolejny kawałek,
+ że jesteś w stanie czytać może swoje potrzeby.
+ Nauczyłeś się tego, że rozpoznajesz jakieś sygnały zmęczenia,
+ delikatnego wypalenia, przestymulowania,
+ to też jest bardzo ważne
+ i podążasz za tymi potrzebami
+ i tego też trzeba się nauczyć.
+ No właśnie.
+ Wiesz co, tak.
+ Ale teraz możemy się śmiać,
+ ale to jest bardzo potrzebne.
+ Ale tak, odpoczywać.
+ Właśnie w ogóle jestem tutaj też z wami...
+ I odpoczywasz.
+ Tak, oczywiście, relaksuję się.
+ A propos Devoxa i tam też będę mówić
+ właśnie o zdrowiu psychicznym tym razem
+ i właśnie o odpoczynku między innymi,
+ odpoczynku mózgu.
+ I właśnie, bo są takie dwa bardzo popularne tematy.
+ Teraz well-being, jest wypalenie zawodowe.
+ I work-life balance.
+ Work-life balance, dokładnie.
+ Teraz jest life.
+ Już nie ma work-life balance, tylko life.
+ To jest life.
+ No ok, tego nie znałem, czyli coś nowego.
+ Ale zastanawiam się, czy skilla miękkie,
+ czy to jest coś, co pomaga nam w tych obszarach?
+ Myślę, że tak.
+ To jest też taki kawałek z tego tzw. rozwoju osobistego.
+ Też, żeby te skilla miękkie w relacjach z ludźmi rozwijać
+ i żeby była taka satysfakcja z relacji z innymi,
+ to też trzeba trochę nad sobą pracować,
+ nad właśnie samoświadomością,
+ nad świadomością swoich emocji, potrzeb.
+ Więc to, myślę, może wpłynąć pozytywnie
+ na ten tzw. work-life balance.
+ Teraz mam takie pytanie.
+ Załóżmy, że dopiero wchodzę do IT, nie?
+ I czy są jakieś konkretne skillene,
+ z którymi moglibyśmy powiedzieć,
+ że na samym początku polecałbym się skupić każdej osobie,
+ która wchodzi albo która już jest w IT,
+ które powinna rozwinąć i nad którymi powinna popracować?
+ Techniczne.
+ Dlatego powiem, że skille miękkie, techniczne.
+ Na początku tak, na początku się skupiamy pewnie na tych technicznych,
+ a później dopiero wchodzą te takie miękkie, społeczne.
+ Myślę, że trochę odpowiedziałam na to pytanie.
+ To są te kawałki związane z tym, że ja mam budować relacje z ludźmi,
+ ja mam budować porozumienie z ludźmi,
+ ja mam się dobrze komunikować,
+ precyzyjnie przekazywać informacje
+ i pewnie to są też takie umiejętności,
+ co do których wy, jeżeli widzicie ich brak
+ albo są na niższym poziomie,
+ to sobie myślicie, czy ta osoba będzie do nas pasować,
+ czy ona gdzieś tam będzie z nami ok,
+ bo coraz częściej też słyszę,
+ że w rekrutacji się stawia na kompetencje miękkie,
+ na jakiś taki interfejs ludzki tak zwany,
+ bo tych twardych skilli możemy kogoś nauczyć, a...
+ - A miękkich trudniej.
+ - A miękkich może trudniej,
+ jeżeli na przykład ktoś właśnie nie jest zainteresowany
+ budowaniem relacji z ludźmi, nie?
+ Nie jest to dla niego takie ważne.
+ - I to też właśnie, wiesz, to jest bardzo widoczne
+ z naszej perspektywy, mojej Andrzeja,
+ że, wiesz, im bardziej ktoś ma, jest bardziej zaawansowany,
+ nie wiem, bardzo zaawansowany developer, senior i tak dalej,
+ tym bardziej tak naprawdę patrzymy właśnie na te skilly miękkie,
+ bo techniczne to raczej są łatwe
+ na tym etapie już do potwierdzenia, do zdobycia,
+ no ale ostatecznie tego typu osoby właśnie,
+ one muszą rozmawiać.
+ - On musi poprowadzić zespół, on musi dogadać się z klientem,
+ on musi to wszystko tam trzymać na takim poziomie,
+ żeby każdy był w pracy zadowolony.
+ I obecnie na przykład z naszej strony, to już na tym etapie
+ sprawdzamy, czy taka osoba jest w stanie nas przekonać
+ do jakiegoś rozwiązania.
+ Wiesz, tego typu pytania tak naprawdę zadajemy,
+ że, okej, w jaki sposób,
+ jakie rozwiązanie zaproponujesz tu i tu, nie?
+ I on, nie ważne, jak on da odpowiedź, tak naprawdę.
+ Ważne, czy ostatecznie ktoś jest w stanie z nami się dogadać.
+ - W jaki sposób?
+ - Tak, i w jaki sposób to mówi, nie?
+ Czy to jest takie bardzo techniczne,
+ gdzie wiemy, że to może być ostatecznie problem,
+ czy to jest jednak takie pokazanie pewnych wartości,
+ które ostatecznie po prostu będą znaczące
+ czy dla biznesu, czy dla nas.
+ To jest tak naprawdę też, w sumie każde interviu,
+ to jest troszkę umiejętność sprzedania siebie, nie?
+ - Tak, i to też jest soft skill.
+ - Tak, i to też jest soft skill, ewidentny soft skill, nie?
+ Takie umiejętność dawania nawet feedbacku, to jest coś,
+ co dla nas jest mocno znaczące obecnie, nie?
+ - Ale też umiejętność słuchania, umiejętność zadawania właściwych pytań,
+ umiejętność wchodzenia w perspektywę rozmówcy,
+ reagowania na sygnały werbalne i niewerbalne z drugiej strony.
+ To też są takie umiejętności, które możemy rozwijać.
+ - Taki przykład życia, nie?
+ Możemy mieć najlepszego możliwego seniora w zespole.
+ Może być tak super techniczny, że już bardziej się nie da.
+ Każdą rzecz nam rozpyka, nie?
+ - Ale?
+ - Ale my go w którymś momencie bierzemy na warsztat z klientem.
+ I na tym warsztacie jest on, dwóch pozostałych członków zespołu,
+ project manager i tam, wiecie, kilka innych osób.
+ Nie ma tam osoby, która będzie, nawet jakby była,
+ to w jaki sposób to wygląda, kiedy jedna osoba, jakiś tam architekt
+ siedzi i z tym klientem rozmawia, a cały zespół w sumie siedzi tak.
+ I wyjdą z tego spotkania i dopiero zaczną rozmawiać.
+ - Tak, i powiedzą, że tutaj nie było tego, tu nie było tego, nie?
+ - No i na przykład z perspektywy lidera,
+ taki lider powinien od razu mieć świadomość, czego tam zabrakło.
+ - Tak.
+ - I o co zadbać, nie? I to też rozwijać.
+ - Tak, ale to są prawdziwe historie z życia, nie?
+ To nie jest coś, co, wiesz, gdybyśmy to zmyślali teraz z Andrzejem, nie?
+ No to, to, to okej, nie?
+ Ale to są prawdziwe historie, które przeżyliśmy,
+ które naprawdę miały miejsce, nie?
+ I po prostu po tym widać,
+ że jak bardzo te skille są jednak istotne, nie?
+ I jak bardzo po tym, jaki to obraz buduje,
+ jak bardzo warto się zainteresować już,
+ tak jak mówimy, no nie na samym początku, nie?
+ Bo to prawdopodobnie nie są rzeczy,
+ które będą najbardziej istotne na starcie,
+ ale jest taki moment,
+ w którym już na tyle czujemy się pewni technicznie,
+ że warto na przykład, nie wiem,
+ zacząć budować te skille takie mentoringowe, nie?
+ Wiele osób od tego próbuje zaczynać, nie?
+ Zbudować właśnie takie skille, okej, no dobra,
+ to teraz będę próbować proponować rozwiązania
+ podczas Code Review i będę sobie trochę ćwiczyć,
+ w jaki sposób przekonać innych do moich pomysłów, nie?
+ Natomiast wychodzi na to,
+ że tutaj też potrzebny jest wtedy z drugiej strony feedback, nie?
+ Bo to, że ja tam będę, nie wiem, pushować mój super magiczny pomysł,
+ a ktoś tam po prostu powie "nie, koniec, dan".
+ Nie, bo nie.
+ Więc widać tu, że tak naprawdę takie obustronne
+ nie muszą być te skille budowane, szkolone,
+ nie tylko tam, nie wiem, ta jedna osoba,
+ ona może spotkać taki troszkę dla mnie czasami na taki mur
+ i spotkaliśmy się z taką sytuacją,
+ że ktoś z drugiej strony czuł,
+ że w sumie on tutaj stara się miękko wejść tu,
+ ładnie stosować wszystkie techniki,
+ a z drugiej strony jest taki beton, nie?
+ Starza się, to też często o tym słyszę,
+ beton na poziomie gdzieś tam zespołu,
+ w postaci jakiejś osoby,
+ beton, jak mówimy, o klientach.
+ I teraz tutaj to są tak zwane sytuacje trudne
+ i mamy też takie techniki, sposoby radzenia sobie,
+ oczywiście nigdy nie mamy gwarancji, że to zadziała,
+ bo tu mamy dużą złożoność różnych czynników,
+ które wpływają na tą sytuację,
+ natomiast przynajmniej chodzi o to,
+ żebyśmy mieli takie poczucie,
+ że wzięliśmy odpowiedzialność za sytuację.
+ I zrobiliśmy wszystko, co było w naszej mocy.
+ Tak, a jeśli na przykład klient jest betonem,
+ no to cóż więcej ja mogę zrobić?
+ Dokładnie, ale to jest dokładnie to, co ja mam na myśli,
+ że przynajmniej spróbowaliśmy,
+ użyliśmy konkretnych technik, które znamy,
+ zrobiliśmy co w naszej mocy, jeżeli się nie da,
+ no czasami się nie da.
+ Natomiast fakt, że w ogóle spróbowaliśmy
+ i wiedzieliśmy, co wykorzystać,
+ stawia nas w kompletnie innej pozycji,
+ niż taka, w sumie to nie wiem, co zrobić.
+ I to w takim razie nie zrobię nic, bo po co?
+ Anita, jest jeszcze jedno pytanie,
+ które chciałbym zadać.
+ Najważniejsze, a jednym z softskilli,
+ o którym mówiłaś,
+ że umiejętność zadawania właściwych pytań.
+ Proszę, popiszcie się.
+ To jest jedno właściwe pytanie na tym podcastie,
+ które można zadać.
+ Tak, to jest właściwe pytanie.
+ Bardzo właściwe.
+ Taby versus spacje.
+ Robimy takie ogólnopolskie badanie, można powiedzieć.
+ Zbieramy dane.
+ A ty jako rasowy programista...
+ Muszę się popowiedzieć.
+ Dokładnie.
+ Ok, spacje.
+ Dlaczego?
+ Dlaczego?
+ Nie.
+ Tego nie umawialiśmy.
+ Tak jak powiedzieliśmy, jak się umawialiśmy,
+ możemy tutaj robić różny ciekawy off topic.
+ I tym off topiciem jest dlaczego.
+ Dlaczego spacje?
+ Poważnie pytacie.
+ Tutaj wszystko jest poważne w tym podcastie.
+ Nawet nie wiem, tak mi wygodnie po prostu.
+ Po prostu bardziej lubisz trawić spacje.
+ Dokładnie, bardziej lubię ich chyba dlatego,
+ że jestem taka bardziej analogowa to ta spacja.
+ Ma to sens.
+ Najciekawsze do tej pory uzasadnienie to,
+ że tab w mniejszym stopniu zbiera okryszki po chipsach.
+ Ok.
+ Dlatego się częściej zacina.
+ Spacia się częściej zacina.
+ Przepraszam, spacja się częściej...
+ Ciekawe są wypowiedzi.
+ Tak, ale ta podejście analogowe też mi się bardzo podoba.
+ Dokładnie.
+ Po prostu lubisz mieć kontrolę nad tym, co się dzieje wokół ciebie.
+ I mieć 100%...
+ Jaki psycholog, dziwny jesteś, wiesz?
+ Co jeszcze powiesz?
+ Piękne drzewo.
+ Andrzej, ja twoich takich umiejętności w ogóle nie znałem.
+ Ja się przed wami otwieram.
+ Zobacz, jak mnie wyczytam.
+ No niesamowite.
+ Ani to tak na mnie wpłynęło.
+ To po prostu zostanie, wiesz, ze mną.
+ Cieszę się.
+ To będzie tak pracowało.
+ Super.
+ To ja mam nadzieję, że to jak najbardziej tutaj zostanie.
+ Mam też nadzieję, że nasi słuchacze też wyciągną z tych...
+ W razie czego zapraszamy na konsultację do Andrzeja.
+ [śmiech]
+ Kołcze Andrzej.
+ Andrzej odpowiada na podcast@tsh.io
+ oraz swoim LinkedInie.
+ Za tydzień będę ekspertem od przytula nad drzew, zobaczycie.
+ Zawsze możesz wszystko.
+ Wiem, jestem zwycięzcą.
+ Dokładnie.
+ Ja czuję, że z tego będzie kompilacja.
+ [śmiech]
+ Już widzę, to będzie piękna kompilacja.
+ Natomiast nie, tak na serio.
+ Czuję, że bardzo fajny materiał z tego będziemy mieli.
+ Dlatego od razu tak informuję wszystkich,
+ że jeżeli będą mi jakiekolwiek pytania,
+ [śmiech]
+ to śmiało możecie pisać w komentarzach na YouTubie.
+ Możecie pisać do nas podcast@tsh.io.
+ Możecie pisać też do nas na maile, na LinkedIny.
+ Zakładam, że do Anity też.
+ Jeżeli będą jakiekolwiek pytania, śmiało możecie tak naprawdę tutaj uderzać.
+ Jeżeli w ogóle chcielibyście, żebyśmy więcej tego typu treści
+ tak naprawdę tutaj opowiadali,
+ albo nawet jeszcze głębiej weszli w ten temat z Anitą,
+ to śmiało po prostu, jak to jest teraz, łapki w górę, dzwoneczki.
+ Zesuby, lajki, komentarze, dzwoneczki i nie wiem.
+ Nie, wydaje mi się, że tylko tyle.
+ I udostępniajcie to.
+ O, tego.
+ Szerujcie.
+ Przepraszam, jak bumer się zachowuje.
+ Szerujcie to.
+ Będziesz musiał iść na szkolenie do marketingu.
+ Na szerowanie.
+ Idziesz na... Tak, szerujemy tutaj wszystkie treści.
+ Anita, ja ci bardzo dziękuję.
+ I ja bardziej jeszcze.
+ I ja jeszcze bardziej dziękuję.
+ Tyle słodkości dzisiaj.
+ Wielkie dzięki.
+ Mam nadzieję, że to nie będzie nasz ostatni raz tutaj w tym podcastie.
+ Mam nadzieję, że też się dobrze bawiłaś.
+ Bardzo. Bardzo mi było przyjemnie. Bardzo dziękuję za zaproszenie.
+ Super. To co? Mamy to.
+ Mamy to. W takim razie. Dzięki wielkie wszystkim i do usłyszenia.
+ Cześć.
+ Do usłyszenia. Cześć.

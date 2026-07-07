@@ -1,0 +1,274 @@
+ Witam Cię w podcaście "Tabby vs. Spacie",
+ miejscu, gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef dział Frontend w The Software House.
+ Andrzej, słyszałeś kiedyś o czymś takim jak "Convention over Configuration"?
+ Słyszałem o czymś takim i to ma bardzo fajny skrót.
+ Nie, o tym nie mówmy jaki to jest skrót, każdy sobie zmieni.
+ - CoC. - CoC, dokładnie, CoC.
+ To jest ciekawe podejście, które, no, już jakiś czas temu, z którym się spotkałem,
+ w dużym uprześczeniu mówi o tym, że co?
+ Że jeżeli chcesz dewelopować szybciej i wydajniej, na czym nam zależy?
+ Oczywiście, tylko na tym nam zależy.
+ To zamiast budować bardzo takie rozbudowane funkcjonalności,
+ które będą obsługiwać wszystkie miliony przypadków, nie?
+ Zbudujmy coś wysoce wyspecjalizowanego.
+ - Co ma działać w tym danym przypadku. - Tak, dokładnie.
+ I co ma mieć jakiś tam szereg zasad, reguł, które mają to wspierać.
+ I o tym chciałbym dzisiaj pogadać, nie?
+ Czy naszym zdaniem lepsze jest właśnie podejście oparte o takie konwencje?
+ Czy jednak jesteśmy fanami konfiguracji i podejścia właśnie takiego bardziej
+ wychodzącego na przyszłość, nie?
+ Bo to jest tak naprawdę spojrzenie takie, że...
+ - Róbmy rzeczy do przodu, nie? - Róbmy do przodu, bo może kiedyś tego tam użyjemy.
+ - Dokładnie. - No będzie ciekawie.
+ No będzie ciekawie, bo to wszystko łączy się też z szeregiem
+ ciekawych zasad związanych z inżynierią oprogramowania.
+ - Uwielbiam te określenia po prostu. - Tak, dokładnie.
+ Wszystkie te czteroliterowe, trzyliterowe skróty, które teraz będziemy tutaj rzucać, nie?
+ Bo to nie będzie proste, bo co, ja kojarzę ich kilka.
+ Jest coś takiego jak jagni.
+ - I potem będzie... - Potem jest kiss, nie?
+ Ale one, żeby było śmieszniej, obie te zasady, co, łączą się z tym, o czym mówimy, nie?
+ Bo jagni mówi, co, nie?
+ You ain't gonna need it, nie?
+ Czyli nie dodawajmy rzeczy, które nie będą nam potrzebne
+ albo które teraz nie są potrzebne, nie?
+ - No bo po co? - No bo po co, dokładnie.
+ Czemu mamy myśleć aż tak w przód i zabezpieczać się przed wszystkim
+ i tracić czas na niepotrzebne rzeczy?
+ Słyszałem ciekawą teorię, że właśnie takie myślenie do przodu powoduje,
+ że potem tworzymy kod spaghetti, że tworzymy od razu aplikację League AC,
+ bo tworzymy kod, który po pierwsze jest dead codem, nie jest utrzymywany,
+ ale prawdopodobnie i tak będziemy go chcieli, ktoś nas zmusi, żebyśmy go utrzymali,
+ bo co, jest kod, to trzeba go czyścić.
+ To tak jak wiesz, w mieszkaniu jak masz szafki, to nawet jeżeli tam nic nie dajesz,
+ to musisz te kurze co jakiś czas ścierać, nie?
+ No tak, ja się tutaj zgadzam, że czasami nadwyrost może być bez sensu, nie?
+ I co, z drugiej strony mamy słynne już keep it simple, stupid.
+ Tak.
+ Tak, dla odmiany podejście, które często jest wykorzystywane po to, żeby przemycić jakiś...
+ Nie wiem, jak to zrobić.
+ Tak, dokładnie.
+ Nie, nie, ja się tutaj sugerowałem, wiesz, keep it simple, stupid, ale wiesz, to mi tylko stupid.
+ Tak, bo tu nie ma co komplikować, to ma być proste.
+ Ej, dobra, ale czasami mamy tak, że przekomplikowujemy po prostu banalne rzeczy, nie?
+ No tak, i właśnie powiedziałbym, że convention over configuration właśnie jest odpowiedzią na to,
+ żeby nie robić takiego przekombinowania tego słynnego over engineeringu,
+ że zamiast budować coś, co potem ma szereg plików konfiguracyjnych,
+ gdzie każdą ścieżkę możesz sobie przepiąć, każdy katalog możesz podpiąć,
+ każdą, nie wiem, klasę możesz wskazać
+ i tak naprawdę jesteś tym słynnym programistą Yamla, ewentualnie Jasona, ewentualnie XMLa,
+ to zamiast się bawić w tym, zamiast się w tym kierunku, to lepiej zbudować coś,
+ co opiera się o jakieś reguły, zasady, nie?
+ Tak, i działa.
+ I działa.
+ I każdy jest w stanie to zrozumieć i nie potrzebuje czytać całej encyklopedii,
+ żeby zrozumieć, co miałeś na myśli.
+ I to jest właśnie ciekawe znowu, bo to jest interesujące,
+ jak te konwencje mają się tak naprawdę do czasów wdrożenia nowych osób,
+ bo wbrew temu, co się wydaje, to dopóki używamy konwencji,
+ które są znane tak na całym świecie, przyjęte jako standard deweloperski
+ w danej technologii, to nie ma problemu.
+ A co, jeżeli wprowadzamy własne konwencje w obrębie danej firmy, organizacji projektu?
+ No, to wtedy musimy te osoby przeszkolić z tych naszych konwencji.
+ Dokładnie, co kosztuje nas co czas i powoduje, że ten onboarding jednak jest trochę bardziej...
+ Wiedziałem, że będziesz do tego zmierzał.
+ Tak, szkolimy ludzi z naszych konwencji podczas onboardingu.
+ No, ale mamy to już wypracowane przez lata tak naprawdę, to co robimy i to się sprawdza.
+ Tak, i to mówi każda firma.
+ Ale dobra, te nasze konwencje to nie jest...
+ Nasze są lepsze.
+ Nie, nie, nie, nie, nie, dobra, niedawno mamy przecież jakiegoś rocket science, tak?
+ To chcemy tylko, żebyś w każdym projekcie czuł się jak u siebie, to jest raz,
+ a ten onboarding to też jest przecież nauka pracy w projekcie, a nie tylko samego kodowania.
+ Dokładnie, dokładnie tak jest, natomiast to by nie mówić, nie?
+ Konwencje to jest pewien próg wejścia, zawsze.
+ Tak.
+ Z drugiej strony konfiguracje mają inną wadę.
+ Ile razy przeszedłeś przez takiego, nie wiem, jak robisz code review, nie?
+ No.
+ Dostałeś taki pliczek, gdzie jest konfiguracja jakiejś, weź, jsony, jamle albo coś
+ i ile razy to przejrzałeś tak naprawdę od deski do deski, czy te wartości,
+ które zostały wpisane, czy one mają sens?
+ Nie wiem.
+ Ja też nie wiem, bo chyba nigdy tego do końca nie zrobiłem, z ręką na sercu się przyznaję.
+ Zazwyczaj konfiguracje sprawdzam.
+ Jak jest dłuższe niż 5 linii, jak to na pewno 0.
+ Zazwyczaj konfiguracje sprawdzam sposobem empirycznym, czyli odpalamy i zobaczymy,
+ czy zadziała, jak nie, to wtedy będziemy kminili, to jest nie tak.
+ Natomiast okazuje się, że to jest dość powszechne, że w którymś momencie
+ zaczynamy zlewać rzeczy, które są konfiguracyjne.
+ Tak jak olewamy, co się dzieje w packet jsonie, że większość osób już widzę,
+ że z automatu, jak widzi packet json, to klika z win, nie?
+ No, ale to jest akurat też problematyczne.
+ Akurat ten packet json sprawdzam, czy tam nie ma żadnych rzeczy.
+ Jasne.
+ Natomiast większość, tak jak mówię, widzę po prostu, że pyk, kliknij z win, co tam się może stać, nie?
+ I samo widzę właśnie z konfiguracjami typu, nie wiem, nawet Docker Compose,
+ jakieś pliki konfiguracyjne, jakieś ramle, które mają coś tam powystawiać, nie?
+ Bardzo często...
+ Działa, działa.
+ Działa, działa.
+ Ewentualnie...
+ Po co drążyć temat?
+ Ewentualnie potem na środowisku powie się, że no, tu trzeba zmienić plik konfiguracyjny, nie?
+ Przecież devopsi to zrobią.
+ Devopsi to zrobią, dokładnie, nie?
+ Dokładnie tak to działa.
+ Moje nazwy kiedyś zabiję, jak tego posłuchają.
+ Pewnie tak będzie.
+ Pewnie tak będzie, natomiast bardzo często tak jest.
+ Wiesz, w razie czego możemy to jeszcze wyciąć.
+ Spoko, Adam, bierę to na klatę.
+ Spoko, załatwimy ci ochronę.
+ Wezmę jakiegoś największego fronta u mnie.
+ Będzie ze mną wszędzie chodził.
+ No, ale wiesz, wracając do tego głównego tematu, nie?
+ Okazuje się, że to, o czym my tu mówimy, to wcale nie jest nic niepopularnego, nie?
+ Bo jak spojrzysz na największe framework'i, które powstały,
+ te najczęściej używane i najpopularniejsze okazuje się, że one wszystkie wprowadzają pewne konwencje.
+ Tak, i musisz się ich nauczyć, żeby efektywnie pracować z tymi framework'ami.
+ Tak, więc to jest ten koszt, który trzeba tak naprawdę ponieść, bo musisz się nauczyć framework'a, nie?
+ Różnica jest tutaj taka, że jeżeli przychodzisz do firmy i firma ma swoje konwencje, to najprawdopodobniej wcześniej się z nimi nie spotkałeś.
+ Spotkałeś się w jakiejś innej formie, ale musisz się ich nauczyć.
+ Jeżeli uczysz się framework'a, to możesz się go nauczyć sam z dokumentacji danego framework'a,
+ idąc do firmy, która z tego framework'a korzysta, już nie musisz się uczyć tych konwencji.
+ No tak, zazwyczaj jeżeli firma korzysta z danego framework'a, np. Ruby on Rails albo Spring Boot, albo Symfony, Laravel, Angular,
+ to zazwyczaj nie spotkają się z tym, żeby te firmy napisywały te konwencje, które są w tym framework'u,
+ bo bardzo często to jest wręcz niemożliwe, żeby je napisać.
+ Tak, i raczej one są już na tyle przemyślane i to jest duży plus w tym przypadku, że zatrudniając ludzi,
+ deweloperów danego, którzy znają dany framework, już wiesz, że oni tę konwencję będą znali.
+ Więc korzystam z framework'a, bo ma już konwencje, to ja teraz zmienię te konwencje,
+ bo zatrudniając ludzi będę musiał uczynić nowych konwencji, totalny best jest, nie?
+ Myślę, że z punktu widzenia zatrudniania to jest jak najbardziej dla nas wartościowe, nie?
+ No ale nie byłbym sobą, gdybym teraz nie wrzucił pewnej bomby, bo wiesz, wymieniliśmy.
+ Angulara, Vue też w dużej mierze jest oparte o konwencje, nie?
+ Ale w tej wielkiej trójce framework'ów i na back-endzie i na node'zie są dwa framework'i, albo przynajmniej tak zwane,
+ które totalnie nie mają konwencji. React.
+ React nie jest framework'em.
+ Aha, wszyscy mówią, że jest. Więc React i Express.
+ I jednak są najbardziej popularnymi rozwiązaniami na rynku.
+ Bo pozwalają się dostosować do twoich potrzeb. Nie narzucają ci swoich konwencji.
+ Tak, dokładnie. Są bardziej konfigurowalne w tym momencie, nie?
+ Ale jednocześnie, jak potem spojrzymy głębiej, to okazuje się, że praktycznie wszystkie firmy,
+ które używają i Expressa, i Reacta...
+ Dostosowują go pod siebie.
+ Mają swoje startery, boilerplate, framework'i, jak zwał, tak zwał, nie?
+ No ale wiesz, o co chodzi, bo w tym momencie, okej, patrząc z perspektywy frontu,
+ biorę Angulara, już mam tą konwencję narzuconą. Ona niekoniecznie musi mi się podobać.
+ Zmiana tej konwencji, trochę bez sens, nie? Mijamy się z celem tutaj.
+ No to okej, weźmy coś, co możemy dostosować pod siebie i zrobić to tak, żeby było fajnie.
+ No tak, tylko potem jak patrzymy właśnie na firmy, które tworzą szereg różnych systemów,
+ to okazuje się, że ostatecznie i tak robią wszystkie te systemy według jednej konwencji, nie?
+ No może.
+ Wiesz, jednym z punktów...
+ Ale dobra, dobra, dobra, dlaczego nie używacie Nesta?
+ My?
+ [śmiech]
+ A nieprawda, w niektórych projektach używamy.
+ [śmiech]
+ Natomiast, znaczy, my mamy bardzo dobry powód, dla którego Nesta używamy.
+ Po prostu Nest nie nadaje się pod serverless'a, więc i tak potrzebujemy mieć serverless framework'a,
+ który nie narzuca konwencji, jest konfiguracją znowu, nie?
+ Tak.
+ I to powoduje na nas, do odmiany nakłada narzut, że musimy sami wymyśleć pewne konwencje,
+ bo prawda jest taka, że gdybym pozwolił wszystkim back-endowcom kodzić w każdym projekcie w inny sposób,
+ to to jest nieefektywne, nie?
+ Bo wdrażanie nowych osób do danego projektu byłoby jeszcze bardziej skomplikowane, jeszcze bardziej utrudnione.
+ Tak, musiałbyś się uczyć za każdym razem konwencji dla danego projektu Zmieniajmy Sprawiedli.
+ I to jest powód, dla którego powstają frameworki, to jest powód, dla którego convention over configuration ma sens,
+ pod warunkiem, że te konwencje są na tyle szerokie i na tyle używane w danej firmie, w danej technologii,
+ że nie jesteś jedyną osobą, która tą konwencję stosuje, nie?
+ No tak, dokładnie, a poza tym, że nawet wiesz, tutaj wdrażanie, wdrażaniem, ale nie wiem,
+ chcesz kogoś zapytać o pomoc jakiegoś innego developera, nie?
+ No to zanim on się, wiesz, przebije przez rzeczy, które widzi pierwszy raz w życiu, no to trochę mu to zajmie.
+ W momencie, jak znasz dane konwencje, które są wprowadzone w firmie, spoko, nie?
+ Wiadomo, to się będzie różnić per projekt takimi tam niuansami i bibliotekami, których używasz.
+ Jasne, nie? Są takie detale, które po prostu będą...
+ Główne założenia będą, powinny być te same, nie?
+ Tak. Znaczy konwencje, nawet spójrzmy na frameworki, nie?
+ Konwencje we frameworkach zazwyczaj dotyczą struktury, nazewnictwa,
+ jakiegoś rozłożenia elementów, co jest, do czego, gdzie są, w razie czego te konfiguracje,
+ bo nigdy nie ma tak, że nie ma konfiguracji w projekcie, natomiast celem jest, żeby było ich jak najmniej, nie?
+ I jeżeli są, to jak tak naprawdę do nich podejść, jak tak naprawdę tutaj porobić, nie?
+ Bo tak naprawdę konwencje, to tak jak mówimy, są takimi regułami, zasadami, które...
+ Technicznie można by to było wyryć w kamieniu, napisać i powiedzieć, że to są zasady, którymi się kierujemy, nie?
+ No tak. Ma to sens.
+ Natomiast to i tak mnie tutaj mocno zaczyna interesować, co w przypadku...
+ Co tak naprawdę to nam daje w kontekście takiego developmentu?
+ Bo oczywiście będziemy szybciej wdrażać ludzi, oczywiście będziemy szybciej dewelopować,
+ ale jak ten development tak naprawdę w wielu przypadkach tutaj będzie wyglądać?
+ Bo przeczytałem taką ciekawą, nazwijmy to, zbiór zasad dobrego wykorzystania narzędzi
+ podczas dewelopowania właśnie według convention over configuration, nie?
+ Z myślą tej zasady, nie?
+ I to jest bardzo interesujące, bo to zakłada coś takiego, że jeżeli wykorzystujemy jakiś zewnętrzny system,
+ to w pierwszej kolejności próbujemy daną rzecz zaimplementować tak, jak ten system nam mówi, nie?
+ Tak jak ten system został stworzony, a dopiero jeżeli nam się to nie uda,
+ to będziemy się zastanawiać, jak go wpleść w nasz system w taki sposób, żeby można by go było w pewnym stopniu przekonfigurować pod nasze zastosowanie, nie?
+ Żebyśmy mogli z nim manipulować, okej, no?
+ Tak. I to jest ciekawe, jeżeli weźmiemy właśnie pod uwagę ilość integracji, które my tworzymy, nie?
+ W dewelopmencie, że zamiast tak naprawdę wymyślać koła na nowo, bo to oto tak naprawdę...
+ Korzystajmy z tego, co jest dostępne.
+ Dokładnie, korzystajmy z tego, co jest w taki sposób, jak jest i zastanawiam się, jak na to np. patrzą klienci, nie?
+ Czy co, bo wiesz, te rzeczy też mają swoje ograniczenia bardzo często, nie?
+ No i właśnie, ale to jest bardzo dobry punkt, nie, bo poruszaliśmy to już kiedyś w jednym odcinku, chyba no-code,
+ jeżeli mamy narzucone pewne ograniczenia, to trochę mniej lecimy z fantazją, nie?
+ I czasami, nie wiem, jeżeli wytłumaczymy klientowi, że z tego date pickera to możemy zrobić taką i taką listę,
+ a nie możemy zrobić jakiejś fikuśnie, którą chce, bo zajmie nam to, nie wiem, 5 dni, to on sobie wtedy przeliczy,
+ czy to da mu odpowiednią wartość, czy wydanie tych pięciu dni pracy, czy to ma sens w ogóle, nie?
+ Myślę, że tak samo też spojrzy na to trochę innej perspektywy. To jest te słynne, że no, na razie będziemy wykorzystywać
+ taki system płatności, a kiedyś może w przyszłości zmienimy, nie?
+ Tak, tak.
+ I teraz...
+ Często, Gęsto, wiesz jak to jest, te pierwotne rzeczy zostają z nami na długo, nie?
+ Tak.
+ Te prowizorki tak zwane.
+ Natomiast bardzo często jak słyszymy może kiedyś w przyszłości, to od razu załącza nam się tryb konfiguracja, nie?
+ Tak, tak.
+ I próbujemy tak naprawdę robić rzeczy, które są, no, bardzo na wyrost, nie?
+ Są, jasne, są wzorce projektowe, wzorce architektoniczne, które pomagają takiej rzeczy niskim kosztem tak naprawdę potem zaprojektować, nie?
+ Żeby te systemy były rozwijalne, ale bardzo często próbujemy robić tak naprawdę mega genericzne klasy,
+ które odpowiedzą nam na wszystkie przypadki życia, niezależnie od tego, co będziemy chcieli w przyszłości robić, nie?
+ O, dokładnie, dokładnie, a nie zawsze jest na to potrzebne.
+ No i wydaje mi się, że to jest praca po prostu, to jest z klientem i uświadomianie go.
+ Klienci rozmawiają zawsze przez pryzmat pieniędzy.
+ Tak, no, co by nie patrzeć.
+ Więc jeżeli powiesz komuś, że to będzie plus 500, a to minus 300, to zrobisz tą rzecz minus 300, nie?
+ Prawdopodobnie tak będzie, prawdopodobnie.
+ No, jednak ten feature to w sumie, wiesz co, to może kiedyś.
+ Tak, dokładnie, może kiedyś w przyszłości tam jak wdrożymy i będzie fajnie, to to dodamy.
+ Dokładnie tak samo myślę.
+ To co, ostatecznie, gdybyś miał, które podejście tak naprawdę dla ciebie okazuje się takie, nie wiem, lepsze w twoim takim codziennym podejściu?
+ Znaczy ja uważam, że te konwencje firmowe, czyli ustalanie tych takich, wiesz, bazowych rzeczy i współdzielenie tego przez wszystkie projekty i to jest najlepsza opcja,
+ a później per projekt już korzystanie z tego, co nam daje, wiesz, co mamy dostępne przy danej technologii, nie?
+ Ja to trochę tak widzę jak taka piramida testów, piramida konwencji, że mamy te konwencje bazowe, które są fundamentem, te takie ogólnotechnologiczne,
+ które są uznane w całym, w całej branży i tak dalej, potem mamy, nad nimi są konwencje firmowe, które pewne rzeczy zmieniają, pewne rzeczy modyfikują, dostosowują pod daną organizację,
+ a gdzieś wyżej są na samej górze konwencje stricte projektowe, nie?
+ Które są jeszcze takim dodatkowym override'em na to, co ustaliliśmy na poziomie firmy, nie? Bo takie sytuacje się zdarzają, pewna elastyczność jest po prostu potrzebna, nie?
+ I to dla mnie, cała ta piramidka jest takim fajnym po prostu kierunkiem do budowania kultury, standardów w obrębie firmy,
+ a nie zastanawianie się jak zbudować coś mega konfigurowalnego, co prawdopodobnie spowoduje, że 90% tych konfiguracji nigdy nie użyjemy, bo będziemy zawsze używali defaultów.
+ Ale tu bym jeszcze jedną ważną rzecz podkreślił, wprowadzając konwencje w firmie. Pamiętajmy, że to są konwencje, których nie wprowadzamy raz na zawsze. One powinny żyć i powinny ewoluować razem z technologią, nie?
+ Najbardziej, no, framework'i też się zmieniają, nie? Są jakieś zmiany grubsze, mniejsze, natomiast te zmiany są na bieżąco, nie? Języki, technologie też się zmieniają, nie? Biblioteki się zmieniają, które wykorzystujemy, wiesz?
+ Konwencją może być, że używamy Axiosa, nie? Ale za 5 lat okaże się, że Axios już nie jest tą fajną biblioteką, nie?
+ Tak że mówię, no, tylko mówię, żeby pamiętać, że to musi żyć, nie? To musi się rozwijać, bo wtedy też deweloperzy są zadowoleni, że pracują z nową technologią, a nie z czymś sprzed 2 czy 3 lat, bo sobie konwencje wymyśliliśmy i nie chcemy tego zmienić.
+ Dokładnie. To co? Konwencje.
+ Tak jest.
+ Uuu, zwycięzca. Rzadko się to zdarza, ale...
+ Wiesz, ja myślę, że nie każdy odcinek musi mieć zwycięzcę. Ważne, żeby z każdego odcinka wyciągli, wychodziły fajne wartościowe materiały i wartościowa wiedza.
+ I donajty.
+ I donajty.
+ Dobra, w takim razie na zakończenie dzięki wszystkim za kolejny odcinek. Tym razem również zachęcamy do łączenia do naszego Discorda, tsch.io/programowanko.
+ Wysyłajcie nam pomysły na kolejne tematy, w komentarzach, na maila, podcast@tsch.io albo możecie nas łapać na LinkedInie.
+ Tak, standardowo na LinkedInie, na community, na mailu, wszędzie jesteśmy tak naprawdę tutaj dostępni dla was.
+ No i oczywiście czytamy wasze komentarze, czytamy, patrzymy na to, na wszystkie cyferki, subskrypcje, lajki, standardowo donajty też.
+ Wszystko to tak naprawdę jest dla nas bardzo istotne i zawsze będziemy czekać na taki bezpośredni feedback od was. Możecie też pisać oczywiście fajny feedback na LinkedInie.
+ Tak jest. Zapraszamy do kontaktu i jeszcze raz dzięki, że nas wysłuchaliście.
+ Dzięki i do usłyszenia.
+ Cześć.
+ Napisy stworzone przez społeczność Amara.org

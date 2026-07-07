@@ -1,0 +1,279 @@
+ Witam Cię w podcaście "Tabby vs. Spacie".
+ Miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef działu frontem w The Software House.
+ Andrzej, o czym dzisiaj gadamy?
+ A dzisiaj porozmawiamy sobie o testach.
+ Testach.
+ I chciałbym, żebyśmy porównali testy manualne kontra testy automatyczne.
+ To jest taki dla mnie temat.
+ To przynajmniej porozmawiamy o testach związanych z informatyką.
+ Myślałem, że będzie o Covidzie.
+ (śmiech)
+ Widzę, że siadło.
+ (śmiech)
+ Wyschło strasznie. Wszystko, nawet woda w szklance im się skończyła automatycznie.
+ No ale dobra, mamy, tak jak powiedziałeś, mamy testy, mamy testy automatyczne, testy manualne.
+ To są, to jest w ogóle jedyny możliwy podział?
+ Czy, jak to w ogóle wygląda od strony takiego developmentu?
+ O właśnie, dobra, to może ustalmy na jakich testach chcielibyśmy się dzisiaj skupić.
+ Bo ten obszar testowania jest dość, dość duży.
+ Dokładnie, bo tam mogą być testy bezpieczeństwa, testy wydajności.
+ Tak naprawdę tego jest multum, nie?
+ Można by, myślę, że spokojnie moglibyśmy gadać przez 5 kolejnych odcinków i jeszcze by nam czasu zbrakuło.
+ Może byśmy nawet kogoś zaprosić tutaj od nas z działu testów.
+ Ale nie, słuchaj, ja bym się chciał skupić na testowaniu aplikacji przez testerów, przez deweloperów.
+ Jak to wygląda na co dzień?
+ No, to każdy wie, jak to wygląda, nie?
+ Bierzesz, piszesz unity, potem jakieś integracyjne, potem dajesz jakieś end to end i na końcu jeszcze tester clicka, co nie?
+ No to chyba mamy po odcinku.
+ Dokładnie tak by było, dokładnie tak by było.
+ Jednak tak naprawdę co, interesuje nas najbardziej, co tak naprawdę jest istotne w testowaniu
+ i co jest istotnego w tworzeniu procesu, który będzie dostarczać jakość, bo chyba to jest tak naprawdę główny…
+ Tak, to jest dla nas najważniejsze, czy wszystkie testy mają sens?
+ Czy wszystkie testy mają sens, no właśnie.
+ To jest takie główne pytanie, żebyśmy nie pisali na siłę czegoś, co nam się do niczego nie przyda.
+ Dokładnie, ja generalnie spotkałem się z dwoma podejściami i podejrzałem, że ty również tak naprawdę miałeś okazję je zobaczyć.
+ Jedno to jest, że nie robimy automatów, a drugie, że tak naprawdę automatyzujemy wszystko.
+ Natomiast wydaje mi się, że to też nie do końca jest prawda, bo tu trzeba chyba odseparować troszkę,
+ za które testy odpowiada deweloper, za które testy odpowiadamy tak naprawdę my programiści,
+ a które rodzaje testów, albo jakie warstwy, bo tu najczęściej są warstwy, za które odpowiadają już testerzy quality assurance, jak zwał tak zwał, nie?
+ No dobra, więc teraz tak, no to gdybyśmy to podzielili tak najprościej, jak się da, czyli właśnie tak jak mówiliśmy, mamy unity, mamy testy integracyjne,
+ weźmy od razu potem testy end to end i testy manualne.
+ I jakbyśmy na to tak podzielić, to według ciebie, może nawet według wszelkich zasad, jakie obowiązują dookoła nas, za które testy odpowiada deweloper?
+ I tutaj podejrzewam, że będę bardzo kontrowersyjny, bo ja wychodzę z założenia, że za wszystkie testy odpowiada deweloper.
+ Ma to sens.
+ I nawet mogę wytłumaczyć, dlaczego, nie? Bo po tym jak stworzy… jest to całe podejście test driven development, nie?
+ Które zakłada, że pierw w ogóle musimy stworzyć testy unity, które pokryją nam naszą funkcjonalność, a dopiero po niej tworzymy kod.
+ Nawet jeżeli tego nie stosujemy, to i tak będziemy tworzyć testy jakieś, żeby sprawdzić to, co napisaliśmy, czy to działa, czy ta funkcjonalność w ogóle ma sens.
+ Teraz samo testowanie jednostkowe, to jest ryzykowna rzecz, nie? Bo nie wiem, czy widziałeś tego pięknego mema, czym się różnią testy jednostkowe od testów integracyjnych z okienkiem, że są, jest takie, wiesz, skrzydło okienne, jedno okno otwierane w prawo, drugie w lewo.
+ Bo problem w tym, że klameczki otwierają się do środka i okazuje się, że unity przechodzą, ale integracyjne, nie? Nie można o tym równocześnie otworzyć obu okien, nie? A przynajmniej nie tak w tym samym momencie, nie?
+ Więc w którymś momencie wchodziłem w ten etap, że potrzebne są testy wyższego poziomu, które sprawdzają, czy ta aplikacja funkcjonuje, nie?
+ I to, z czym ja się spotkałem, to, co zawsze mnie bolało na pewnym etapie, to to słynne mówienie back-end działa albo front-end działa. I dlatego uważam, że deweloper powinien być w stanie przetestować całą aplikację, swój feature, który robi, zanim odda go do QA, bo QA powinien być tak zwanym tą ostatnią bramą, która weryfikuje, czy na 100% to wszystko działa.
+ Tak, dokładnie, tu się zgodzę. No i też wiadomo, też QA też czasami może coś przepuścić. To nie jest tak, że to też oni są nieomylni tak naprawdę, nie? I nie powinniśmy zrzucać odpowiedzialności na kolejnego członka zespołu, tak? No tutaj, tu się zgadzam z tobą w 100%, że ten oddawany feature powinien być przeklikany przez deweloperu.
+ Natomiast wydaje mi się, że jest pewien poziom testów, nad którymi bardziej albo częściej będzie się tak naprawdę skupiać właśnie tester, będą się skupiać testerzy.
+ Najczęściej są to właśnie takie ostateczne testy, czy to manualne, czy np. właśnie testy automatyczne pisane w konkretnych narzędziach już, nie? Bo to, co ja bardzo często widzę, to po co mam klikać 50 raz coś, co się nie zmienia i za każdym razem muszę klikać to samo, nie? A muszę to sprawdzić, bo jest to ta słynna regresja, nie?
+ Czyli co? Czyli muszę się cofnąć tam bardzo daleko, żeby sprawdzić, czy przypadkiem dodając nowy feature nie popsuliśmy czegoś, nie? I to są takie obszary, gdzie tak naprawdę, ja bym nie powiedział, że to nie chodzi o to, żeby pisać testy aplikacji, tylko po to, żeby usprawniać sobie swoją pracę, żeby ona była bardziej wydajna, nie?
+ Bo testów, które trzeba zrobić z scenariuszy testowych, zawsze będzie więcej, nie? One zawsze będą dochodzić. No tak, tu się zgodziło. Nie spotkałem się jeszcze z aplikacją, która w którymś momencie usuwa swoje scenariusze testowe, bo mówię, ty mi się już nie przejmujemy.
+ No dobra, z tych feature'ów i tak nikt nie korzysta, nie? Dokładnie, więc po co? Szkoda to testować. Wywalmy te zwroty, reklamacje, to raz na rok ktoś to użyje, to niech wyślą maile, nie? I ja bardziej patrzę na automatyzację, jak na usprawnianie sobie pracy, nie?
+ I to nie tylko poprzez pisanie testów, ale również poprzez wykorzystywanie szeregu innych technik, narzędzi, które sprawiają, że po prostu będzie nam łatwiej i wydajniej pracować przez to, że po prostu pewne rzeczy wyniesiemy, nie?
+ Ok, dobra, czyli ta automatyzacja to nie jest tak, że powinniśmy tam robić 100% naszych testów.
+ To jest ciekawy myk właśnie, ten tak słynny już test coverage, nie? Bo to się tak naprawdę z tym wiąże. Gdzieś kiedyś czytałem i ja jestem akurat wielkim fanem tego stwierdzenia, że 100% pokrycie testami całego kodu to jest code smell.
+ To ma trochę w tym sensu, bo to oznacza, że testować będziemy też rzeczy typu pobierz mi jakiś parametr, nie? Tak zwane gettery, które zwracają tylko wartość, nie?
+ Które i tak są testowane podczas innych testów, żeby bardziej rozbudowano jakiś testów komponentowych, testów integracyjnych i tak dalej, i tak dalej, nie?
+ I okazuje się, że takie naprawdę 100% pokrycie prawdopodobnie nie jest do końca możliwe, nie? Natomiast…
+ No i nie ma wartości tak naprawdę, nie?
+ Tak. Natomiast podejrzewam, że gdybyśmy zebrali wszystkie warstwy testowania, unity integracyjne, jakieś end-to-end i również testy manualne, to podejrzewam, że osiągniemy 100%.
+ Bo to znaczy, że prawdopodobnie każdy feature w jakiś sposób powinien być przetestowany, natomiast to my powinniśmy zdecydować jak to wygląda, nie?
+ No dobra. Ale kto tak naprawdę powinien ustalać w tym momencie co testować, czego nie testować? Czy to powinien robić deweloper, czy to powinien zrobić właśnie tester, czy tam quality assurance?
+ Nie powinniśmy mieć do tego jakiegoś planu?
+ I dokładnie jest tak jak mówisz, nie? Że w różnych projektach to będzie wyglądać w różny sposób, taka jest prawda. Natomiast to, czego my się nauczyliśmy w którymś momencie, to w tych bardziej wymagających projektach masz plan.
+ Dokładnie wiesz, co będzie testowane w jaki sposób, które rzeczy powinny być otestowane jednostkowo, które integracyjnie, które będą testowane funkcjonalnie, czyli te takie black box testy, że wiesz, że wrzucam jakiś request i oczekuję, że dostanę konkretny response, nie?
+ Od razu mi się przypomina, wiesz, tester, jak tester wchodzi do baru, ale…
+ Ale to jest, powiedzmy, jedna warstwa, nie? Potem decydujemy też, które rzeczy będą testowane end-to-end na UI-u, nie? Bo pomimo, że te testy są o wiele szybsze niż testy manualne, to jednak one też zajmują czas, nie?
+ A potem idząc dalej, musimy też decydować, które rzeczy zakładamy, że będą testowane manualnie, po prostu, nie? Pokrycie testami takimi prawdziwymi end-to-end UI-owymi pisanymi, nie wiem, w Selenium, w Cypressie, w czymkolwiek, jest bardzo kosztowne.
+ I to, czego często nie widzimy, to, że w którymś momencie to powód, dla którego to robimy, zaczyna przejawiać się również w testach automatycznych, nie? Staramy się, żeby testy manualne nie trwały dwóch godzin, po czym nagryzyskujemy testy automatyczne, które trwają dwie godziny.
+ Dokładnie. No dobra, spoko. A teraz, jakbyśmy mieli się tak zastanowić nad przewagami testów automatycznych nad manualnymi, czy są jakieś?
+ Znaczy, no, oczywistym jest ten czas, nie? Jednak klikanie, co by nie mówić, klikanie tego samego, nawet, albo nawet jeżeli wiemy, jak to działa, nawet jeżeli będę wiesz, w pamięci znał całe flow na pamięć, to i tak to trwa, i tak to będzie wolniejsze niż automat, który w ogóle nie zastanawia się nad niczym, tylko po prostu pyk, pyk, pyk i leci, nie?
+ No, nie ukrywajmy też, nie? Jest pewien aspekt procesu developmentu, który da się wykonać tylko i wyłącznie testami automatycznymi, nie? Jeżeli chcemy mieć fajny proces dostarczania continuous delivery bądź continuous deployment, tak naprawdę jeżeli chcemy mieć continuous deployment, to w ogóle na 100% musimy mieć dobre pokrycie testami. Jeżeli chcemy mieć continuous delivery, to tam jest ten aspekt manualny, który pozwala nam pewne rzeczy sprawdzić ręcznie, nie?
+ Natomiast, no to, to jest taki dla wielu projektów to jest święty gral, nie? Że to jest taki cel, który chcemy tak naprawdę osiągnąć, żeby móc dostarczać tak na zawołanie, nie? Bez, w moment kiedy mergujemy to już tak naprawdę to jest na produkcji, nie?
+ Tylko to wymaga rzeczywiście odpowiedniego poziomu automatyzacji, nie? Ok, dobra. No a teraz odwróćmy ten trochę w drugą stronę. Jakie przewagi będą miały testy manualne w tym przypadku?
+ To akurat jest, no to może być ciekawe, bo ja nie do końca, byłeś kiedyś w projekcie, w którym były pisane testy automatyczne tak naprawdę od samego początku tego projektu?
+ Przez testy automatyczne, mam na myśli testy automatyczne end to end UI'a.
+ Tak, tak, tak. Wiem, wiem o czym mówisz. Od samego początku były pisane? Tak. Nie kojarzę. Raczej one się pojawiają już po jakimś czasie, jak już projekt przejdzie jakąś tam pewną fazę.
+ I ja miałem okazję być w takim projekcie. W jednym to fajnie wyszło, a w drugim dla odmiany był problem, nie? Bo tak długo, jeżeli mamy niezmienny UI, który już jest ustabilizowany, nie zmieniają się często wymagania, no to pisanie testów automatycznych to jest naprawdę przyjemność.
+ Wtedy na pewno, jeżeli się nie zmienia UI.
+ Z drugiej strony, jeżeli co drugi sprint okazuje się, że modyfikujemy wygląd aplikacji i rozstawienie UX tak naprawdę, całe flow, no to testy automatyczne są bardzo brutalne wtedy, bo za każdym razem trzeba je zmieniać.
+ No dokładnie, tu się zgodzę z tą. Nie ma sensu pisać testów automatycznych na początku projektu, jeżeli wiemy, że ten nasz UI będzie się mocno zmieniał. Tak.
+ Znaczy to jest takie, ja bym tak powiedział. Ja to tak trochę spłyciłem, nie? Ale to jest gdzieś tam ta reguła, że jeżeli mamy z tyłu głowy, że jesteśmy na początku, że mamy, nie wiem, szalonego PO, który będzie co chwilę wywracał nam projekty góry nogami, to pisanie tych testów może być po prostu udręką.
+ Okej, no ale jeszcze na pewno są jakieś inne aspekty przy testach manualnych, chociażby, nie wiem, porównywanie odzwierciedlenia implementacji designu i tak dalej. Są do tego też narzędzia automatyczne, żeby nie było. Są systemy, które pozwalają, tak na pewno na podstawie screenshotów, nie?
+ Robi, wiesz, screenshot bazowy, tego co ma być oczekiwane, screenshot tego co jest aktualne. I porównuje. Porównujesz różnica i robisz po prostu, jakie maksymalne odchylenie może być, jest okej, nie?
+ Okej. Na tej podstawie da się to zautomatyzować. Nie są to jakoś mega super narzędzia, natomiast te narzędzia są. Jednak prawda jest taka i to w wielu przypadkach, w wielu projektów się spotkałem,
+ że to naprawdę to odwzorowanie wizualne to wcale nie jest testowane przez testerów. Tylko testerami wtedy jest design. Tak, tak.
+ I byłem w świetnym projekcie, gdzie design robił sobie dosłownie screenshot i chyba w Photoshopie zaznaczał mi, to naprawdę był fajny projekt dla mnie, gdzie były jakie różnice w pikselach, co się nie zgadza, które style.
+ Teraz to jest łatwiejsze, bo jest Figma i Figma w dużej mierze tak naprawdę powoduje, że te...
+ Pomaga w tej pracy. Tak, że te style są zgodne, nie? Natomiast w tamtych czasach to dosłownie, pamiętam, linijką, nie? Okej, dobra, miało być 5 pikseli, jest 7.
+ Tak, tak się robiło. Tak się robiło, też to pamiętam. No, świetne czasy.
+ Czasy testów manualnych. Dobra, ale spoko, skoro jesteśmy już przy tych, przy tych narzędziach, no to wiemy, okej, możemy sobie przetestować to odwierciedlenie projektu graficznego, jak zostało to wdrożone.
+ Wspomnieliśmy już o Cypressie, o Salenium, jakieś narzędzia inne byłbyś w stanie polecić?
+ Powiem tak, ja... Wydaje mi się, że w tym momencie na rynku najpopularniejszy jest Cypress. I to, podejrzewam, że to była prawdopodobnie najlepsza zmiana,
+ jaka miała miejsce, największa taśmiana miejsce w testowaniu takim UI ever, bo jednak do tego czasu tylko Salenium tak naprawdę królowało. Wszyscy narzekali, nikt nie chciał tego zmienić, w końcu pojawił się Cypress.
+ No i w Cypressie nawet fronti chętnie piszą testy, więc...
+ Tak, tak. To sprawiło po prostu przejście na JS-a, bo mimo, że wcześniej też był WebDriver.io, wydaje mi się, było takie rozwiązanie, był też Protractor, tak. Było w Angularze. Tak, tak, tak.
+ Było kilka rozwiązań, które można było stosować do testowania tak szeroko pojętego, to mimo wszystko ten JS wcale nie był takim popularnym rozwiązaniem.
+ Teraz tak naprawdę, jak mówimy, testy, wtedy w ogóle pamiętam, że najpopularniejszym rozwiązaniem kiedyś do testowania był Python. Nie wiem, czy zdajesz sobie sprawę, że Python był najpopularniejszym językiem wśród testerów swego czasu.
+ No, to fajne. No, nie wiedziałem nawet, serio.
+ Ale serio, serio tak było, nie? Ja pamiętam, że jeżeli ktoś myślał o testowanie, to myślał Python. A obecnie, jeżeli myślimy testowanie, to raczej wszyscy myślą Cypress, czyli myślą JS, nie?
+ I po prostu ten JS to kolejny kawałek świata.
+ Tak, gdzieś słyszałem, że jeżeli coś może być zrobione w JS-ie, to na pewno będzie zrobione w JS-ie wcześniej czy później.
+ Idziemy w monopol, przejmujemy wszystko spokojnie.
+ Ale patrz teraz, wystarczy nauczyć się JS-a i robisz backend, robisz frontend, robisz testy, robisz co chcesz tak naprawdę.
+ I gierki na telefon.
+ Tak, żeby cię jeszcze mocniej tak dobić, to można też pisać infrastrukturę jako kod w JS-ie do tego rozwiązania.
+ No, ale wracając, nie?
+ Najpopularniejszym rozwiązaniem oczywiście jest Cypress.
+ Natomiast to z jednej strony ma niski próg wejścia, a z drugiej strony ma też pewne ograniczenia.
+ I to, co zauważyłem, to warto jednak znaleźć również inne mechanizmy, jak na przykład Playwright albo Puppeteer.
+ Mechanizmy, które dają nam większą elastyczność, mniej uzależniają nas od konkretnego frameworka, bardziej pozwalają nam zbudować pewne narzędzia do testowania
+ i często będą szybsze niż tak naprawdę Cypress w swojej takiej oryginalnej postaci.
+ Ale wszystkie te narzędzia mają tą samą wadę.
+ Proces testowania, proces budowania tych testów jest masakryczny. Sorry, ale dalej będę to mówić.
+ Pomimo, że Cypress ma świetny UI i tak dalej działa w przeglądarce, to sam ten proces też nie jest idealny,
+ bo za każdym razem, jak coś pójdzie nie tak, to muszę sobie znowu odpalić cały test, zobaczyć, czy działa czy nie.
+ O, Jejku, Jejku, o, Pan Maruda, no.
+ Tak, Pan Maruda, dokładnie tak będzie.
+ Natomiast, bo to są testy ekstularacyjne, nie, to jest taki specjalny rodzaj testów,
+ które nie wiesz, jak chcesz to przetestować, wiesz dokąd chcesz dojść, ale nie wiesz, jak tam dojść, nie.
+ I teraz, ja jestem z tego pokolenia, które wie, co to jest logo Comeniusz.
+ Dla tych, którzy nie wiedzą, to w czasach mojej młodości była taka aplikacja,
+ która miała uczyć programować albo bardziej logicznego myślenia, taki żółw z mazakiem.
+ W tych czasach twojej młodości nie było komputerów, Adam.
+ Nieprawda była.
+ Taki żółw z mazakiem, który miał dojść do konkretnego punktu, nie, i po prostu trzeba był tak krok po kroczku mu mówić,
+ idź do przodu, skręć w lewo, idź do przodu i tak dalej, i tak dalej.
+ I jest fajne narzędzie, nazywa się TycoJS.
+ To jest narzędzie, na które trafiłem chyba z rok temu, które dokładnie w taki sposób pozwala pisać testy.
+ Z jednej strony mamy przeglądarkę, z drugiej strony mamy edytor.
+ Jak wpisujemy komendy, to ta przeglądarka robi jeden krok do przodu, nie, czyli na przykład otwórz przeglądarkę, ok, otwiera się.
+ Wpisz adres, otwiera się adres.
+ Znajdź taki selektor, ok, znalazłem selektor, użyj tego selektora w taki i w taki sposób.
+ Krok po kroku, co chcemy wykonać, nie.
+ Jak coś jest, nie tego jest, coś nie przeszło, to możemy wycofać ten krok.
+ I teraz na samym końcu, jedyne, o co prosimy, to co?
+ Daj mi kod i to jest w pełni zautomatyzowany test eksploracyjny, który będzie działać, który będzie do odpalenia na CI, na CD, gdziekolwiek.
+ O, i to jest najważniejsze, nie, to jest dla mnie najważniejsze, że niezwykle tak.
+ Fajne narzędzie.
+ Natomiast ja bym jeszcze jeden zestaw narzędzi dodał, nie.
+ Bo my tu cały czas gadamy tylko o testach automatycznych, jak automatyzować, pisać kod i tak dalej, nie.
+ Ale tak jak powiedzieliśmy, automatyzacja to nie tylko klapanie kodu.
+ Automatyzacja to jest też wykorzystywanie narzędzi, które mają na celu usprawnić naszą pracę, nie.
+ Czyli przykładowo nie muszę być programistą, żeby zwiększyć wydajność wypełniania formularzy manualnie, nie.
+ O tak, to na pewno.
+ Wiem do czego teraz dążysz, na przykład do automatycznego wypełniania formularzy w aplikacjach, tak.
+ Są do tego narzędzia, które można wykorzystać, które po prostu zrobią to za nas.
+ Są pluginy do Chroma, są pluginy do Firefoxa, praktycznie do każdej przeglądarki, nie.
+ Bez problemu można coś takiego znaleźć.
+ Są też inne fajne narzędzia, które może nie są tak elastyczne jak programowanie, ale też zajmują się automatyzacją, nie.
+ Nagrywałeś kiedyś testy?
+ Nie, ale nagrywałem podcast.
+ Niestety nie jest zbliżony, ale tak, można nagrywać testy, nie.
+ To wygląda tak, że każdy twój ruch, każde kliknięcie jest zapisywane pod spodem jako kod i z tego jest generowany jakiś automat.
+ Nie musisz być programistą, żeby to zrobić, nie.
+ No, to brzmi ciekawe, ale no dobra, ale to będzie działać tak fajnie?
+ W większości przypadków tak.
+ No w sumie odklikuje selektory, wypełnia formularze i tak dalej.
+ Wiesz, co masz wypełnić? To dokładnie działa jak automat.
+ Różnica jest taka, że ten kod, który wygeneruje, że on pewnie nie będzie super wydajny, nie.
+ Ale będzie działać, tak? Możesz sobie poprawić swoją pracę codzienną.
+ No tak, no w porównaniu do tego, jakbym miał wypełnić 50 raz ten sam formularz i gdybym nie miał doświadczenia jako programista,
+ a nie znał jakiegoś języka, to szczerze wolałbym sobie to wyklikać i wiecie, szanujmy swoją pracę, nie.
+ Wiadomo.
+ Teraz wypełniać formularz w 5 minut dajmy to automatowi, który to wypełni w 15.
+ A my napijemy się kawy.
+ A pozostałe 4, 45 mamy na kawę, nie.
+ No ale trochę tak jest i tak naprawdę automatyzacja to nie jest tylko pisanie kodu.
+ To jest po prostu cały szereg innych mechanizmów, które można wykorzystać po to, żeby nawet jako tester manualny
+ pewne rzeczy sobie automatyzować, zamieniać w pewne skrypty i tak dalej, i tak dalej, nie.
+ Nie, no to brzmi super, nie, właśnie tutaj pod względem tych testów manualnych.
+ No wyobraźmy sobie nawet, kurczę, taki przykład pierwsze z brzegu, mamy formularz, który ma, nie wiem, 40 pól,
+ bo takie formularze też się zdarzają, tak?
+ Tak, jak najbardziej.
+ Kurczę, no to jest, wiesz, to jest moment i masz robotę zrobioną tak naprawdę, nie.
+ Natomiast to ma jedną wadę, nie.
+ Takie coś będzie świetnie działać, jeżeli potrzebujemy sprawdzić na przykład positive pathy, ewentualnie jakieś tam edge case, coś w tym stylu, nie.
+ Pamiętajmy, że w którymś momencie wyjdziemy w taki tryb i to jest tryb, na który trzeba uważać,
+ że będziemy zawsze wpisywać te same dane, niezależnie od tego, czy się aplikacja zmieniła.
+ I to potrafi być ryzykowne.
+ OK, ale wydaje mi się, że tam pewnie można podłączyć jakieś randomowe rzeczy, żeby generowało, nie.
+ Jasne, jasne, można. Bardziu właśnie chodzi mi o to, żeby nie testować cały czas tylko i wyłącznie tych flow, które znamy na pamięć,
+ w taki sposób, jaki znamy, żeby były przetestowane, bo tak testują deweloperzy.
+ I potem właśnie po to są QA'y, żeby wyłapywać te inne przypadki.
+ OK, to nie róbcie tego. Jednak nie, jednak. Nie odbierajcie nam pracy.
+ To jest fajne, żeby sobie tą pracę automatyzować, natomiast chodzi o to, żeby nie wkłaść w taką rutynę totalną
+ i nie zapominać o tym, że cały jakiś czas warto coś tam zmienić, żeby zobaczyć, czy to rzeczywiście działa.
+ Ale widzisz, znowu poruszamy to samo, że do tych testów naprawdę trzeba podchodzić z takim zdrowym rozsądkiem, nie?
+ Tak, no trzeba podchodzić z zdrowym rozsądkiem.
+ Wiesz, najsłynniejsze stwierdzenie, piramida testów, która mówi, że jest rozwiązaniem wszystkich naszych problemów, nie?
+ No chyba nie.
+ No najwyraźniej nie. Wiesz, piramida mówi, że jak masz dużo unitów, dużo integracyjnych i trochę tam end to end,
+ to twoje życie będzie super, nie? Okazuje się, że nie do końca, błędy dalej są.
+ Co więcej, wiesz o tym, że istnieje odwrócona piramida?
+ Tak, wiem, wiem. To wygląda jak lód.
+ Dokładnie, wygląda jak taki rożek, nie? Gdzie masz pełno testów end to end, trochę mniej integracyjnych, mało unitów albo w ogóle
+ i na końcu masz taką chmurkę, która jest testami manualnymi, których jest najwięcej, nie? Na samej górze.
+ No i idealne rozwiązanie. Każdy jest zadowolony.
+ Dokładnie, każdy jest zadowolony, nie? Tych strategii testowania jest multum, nie? I teraz kluczem jest znaleźć taką, która nam pasuje, nie?
+ No, dokładnie. Czyli tak naprawdę podejdź do tego z głową, sprawdzić, sprawdzić co się sprawdza, nie?
+ Dokładnie.
+ Bo w jednym przypadku faktycznie te testy end to end będą środkiem złotym na wszystko, a w innym przypadku lepsze mogą okazać się manualne testy, nie?
+ Natomiast taka jedna rada, gdybym miał komuś teraz poradzić jak, na czym się skupić będąc testerem, to tak czy siak bym się skupił na automatyzacji, nie?
+ Że testy manualne testami manualnymi wcześniej czy później w każdym projekcie nie będziecie dawać rady nadążyć, bo…
+ Nie ma małych projektów.
+ Nie ma małych projektów, kodu zawsze będzie dochodzić, feature'y zawsze będą dodawane, nie?
+ Mało który projekt zamyka się w którymś momencie i nie dokładamy nic do niego.
+ A to oznacza, że ilość test planów, które trzeba, scenariuszy testowych, które trzeba wykonać będzie coraz większa, nie?
+ No i zawsze nam przychodzi ta regresja.
+ I zawsze przychodzi regresja, która potem, ja sobie zawsze regresję wyobrażam, jak wiesz, tak przychodzi taki ktoś z dziesięcioma segregatorami, nie?
+ Rzuca ci tak na stół i mówi, robimy regresję.
+ Woj, kolegów.
+ Ale tak było.
+ Załatwiłem wam wieczór.
+ Ale naprawdę tak było, ja kojarzę projekty, gdzie dosłownie każdy dostawał taki gruby plik, taki dokument, to są twoje testy.
+ Ty masz te zrobić i po prostu się brało długopis i odhaczało, pierwszy, drugi, trzeci, czwarty.
+ I tę regresję nie robiła jedna osoba, tylko na przykład robił cały dział, wiesz, 15 osób, nie?
+ No tak.
+ I każdy miał osobne testy, inne, niektóre się pokrywały, żeby sprawdzić, czy na pewno, wiesz, ktoś się tam nie pomylił, nie?
+ Natomiast, wiesz, to było pracochłonne.
+ Teraz staramy się tę regresję przenosić do automatów, nie?
+ To wszystko są tak naprawdę celem tego całego procesu.
+ Jest sprawdzenie, że ten, że jest sprawienie, że będziemy mogli dewelopować większe aplikacje.
+ No i spać spokojniej.
+ I spać spokojniej, nie?
+ Bo tak naprawdę dobre testy to jest gwarancja tego, że aplikacja będzie działać i nie będziemy mieć potem supportów po nocach, że coś się wysypało.
+ Że na pewno to, co sprawdzaliśmy, że będzie działać.
+ Dobrze, że to dodałeś.
+ Sorry, musiałem.
+ Czyli sprawdzajmy jak najwięcej, tak naprawdę.
+ Dlatego ważne jest też zastanowienie się, co należy naprawdę sprawdzać, nie?
+ Czyli te plany testowe.
+ Plany testowe, przypadki, jakie są dla nas istotne.
+ Pamiętajcie, najważniejsze, jeżeli macie coś, co powoduje, że jeżeli jest jakiś feature w aplikacji, który spowoduje, że jeżeli nie będzie działać, to tracimy kupę hajsu, to prawdopodobnie on powinien być tak przetestowany, że on nie ma prawa nie działać.
+ O, w każdą stronę.
+ Ale jeżeli w polu maila przejdzie walidacja, może nie maila, ale imienia, gdzie ktoś może wpisać minus 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, no to ok.
+ Jakoś przeżyjemy, nie?
+ Dokładnie, dokładnie. Żeby testy też były pragmatyczne, a nie tylko takie, żeby na siłę coś znaleźć.
+ No dokładnie, dokładnie. Bo to właśnie też jest ważna chyba taka rzecz, że no testujmy to z głową. Jak już wybieramy te narzędzia z głową, układamy te plany z głową, to te testy też powinny być robione w taki sposób, żeby miały sens.
+ Dokładnie, dokładnie. To co Andrzej, jaki werdykt? Testy manualne czy automatyczne?
+ Wiesz co? I tutaj powiedziałbym, że to zależy, ale skłaniałbym się chyba dzisiaj jednak trochę to zwycięstwo bym przesunął na te automatyczne.
+ Mają więcej zalet niż testy manualne, a i tak przy pisaniu testów automatycznych trochę tych manualnych trzeba zrobić, więc...
+ Znaczy ja się z tobą zgadzam. Testy automatyczne nie wyeliminują manuali. Manuale będą zawsze. Trzeba pewne rzeczy przeklikać. Taka jest prawda, nie?
+ Natomiast ja jestem wielkim fanem automatyzacji, ale nie automatyzacji w takim rozumieniu, że klepmy tylko end to end i klepmy tylko kod, bardziej automatyzacji pracy.
+ Dokładnie.
+ I jeżeli da się coś zautomatyzować dowolnym narzędziem... To automatyzujmy. To automatyzujmy, nie? Bo robienie 50 raz tego samego naprawdę jest nudne, nie?
+ Czekaj, czy w przeciwieństwie do tego będzie, czy da się coś zmanualować?
+ Zmanualizować.
+ Mam nadzieję, że nasza produkcja nie pomyśli teraz, że nie znamy polskiego. W sumie nie wiem, czy to w ogóle ma sens w tym kierunku. Tak szczerze. Wydaje mi się, że to się nie zdarza.
+ Nie, wydaje mi się. Nie ma sensu. To po prostu nie ma sensu. Usunąć te testy automatyczne i masz.
+ Dokładnie, dokładnie. Wracasz wtedy do punktu kiedy i tak będziesz klikać, nie? Więc nie, ja jestem za tym, żeby jak najwięcej automatyzować. Tak, dokładnie.
+ Mamy zwycięzcę tego odcinka.
+ Tak. Testy automatyczne i ogólnie automatyzacja to jest przyszłość.
+ Dałoby się konfetti, bo to jest chyba pierwszy odcinek, gdzie coś wygrało.
+ Bardzo możliwe.
+ Dobra, więc co? Na tym zamykamy ten odcinek. Natomiast standardowo komentarze, lajki, subskrypcje, wszystko co tak naprawdę jest możliwe.
+ I oczywiście, jeżeli dalej macie jakieś propozycje, to są dwa sposoby, żeby z nami się skontaktować obecnie. Pierwszy.
+ To jest mail.
+ Tak.
+ Podcast Małpa TSH.io.
+ Tak, a drugi? Z nasz drugi?
+ Oczywiście, to jest nasz Discord.
+ Dokładnie, dostępny na tsh.io/programowanko. Jeżeli ten temat was w ogóle zainteresował i chcielibyście jeszcze trochę pogadać o testach, to zapraszamy was właśnie na Discorda,
+ bo tam najłatwiej z nami prowadzić dyskusje właśnie na te wszystkie tematy, które tutaj poruszamy.
+ I w takim razie, do usłyszenia, dzięki jeszcze raz.
+ Dzięki, cześć.
+ Hej.
+ Napisy stworzone przez społeczność Amara.org

@@ -1,0 +1,704 @@
+ Trzeba przejść przez ten pierwszy mur, ale ja bym tutaj radził nie poddawać się, bo potem, jak już te wrota się otworzą, to już jest spajka.
+ Potem jest kompletna zmiana.
+ Developer się przyspiesza prace dwa razy.
+ Dwa razy.
+ I co robi reszta?
+ Reszta biega po prostu w panice dookoła, bo jest nagle tyle roboty, że nie wiadomo w co wsadzi ręce.
+ I to rodzi kolejny problem, zwiększać inne warstwy czy zmniejszać developer.
+ To nie jest rzecz, którą jak włączycie, to nagle jakość waszego generowanego kodu albo przyjemność pracy z tymi narzędziami wzrośnie.
+ Bo żeby dojść do tego poziomu, dopiero musicie mieć te fundamenty, czyli musicie zmienić trochę swój mindset, taki workflow kodzeniowy.
+ Cześć! Słuchasz podcastu Taby vs. Spacie od The Software House - miejsca, gdzie rozmawiamy o tym, co dzieje się w świecie developmentu i IT. Usiądź wygodnie, zapnij pasy i bądź na bieżąco z tym, co napędza dzisiejszą technologię. Subskrybuj nasz podcast, żeby być na bieżąco z nowymi odcinkami.
+ Witam wszystkich w kolejnym odcinku Tab vs. Spacie. Adam Polak, Andrzej Wysoczański.
+ A codzien pracujemy w The Software House, gdzie budujemy fajne aplikacje, a po godzinach z całą tą zdobytą wiedzę przekazujemy właśnie wam.
+ Dzisiaj będzie temat, który myślę, że rozgrzeje trochę naszą publikę. Coś, co jedni są fanem, inni już nie. Wszystko zależy trochę od punktu widzenia.
+ No tak, porozmawiamy sobie o temacie, który już poruszaliśmy tutaj nie raz, ale myślę, że jesteśmy teraz na takim etapie, który przewidywaliśmy jakiś czas temu.
+ No trochę tak jest. Szczerze też można powiedzieć, że specjalnie czekaliśmy z tym tematem, żeby właśnie pewne testy, doświadczenia, jakieś takie nasze eksperymenty powiedzmy się zakończyły, żebyśmy mieli tutaj naprawdę co powiedzieć tak praktycznie,
+ a nie tylko w teorii to, co wszyscy tam możecie przeczytać na jakichś stronach, bo będziemy chcieli rozmawiać o wykorzystaniu AI przez deweloperów do tworzenia aplikacji.
+ Tak jest. Czyli temat, który powiedziałbym uderza w każdego z nas. Zapewne każdy słyszał o Copilotcie, Kursorze, Cloud Codezie, Windsurfie. Szereg tych narzędzi, tego multum nagle wysypało w ostatnim półroczu bym powiedział.
+ No i część ludzi z tego korzysta, część ludzi jest dalej przeciwna tym rozwiązaniom. Część tego nie rozumie. No ale my mamy jakieś już swoje doświadczenia i też nie jesteśmy dzisiaj sami.
+ Dokładnie. Mamy osoby, które pracują z tym po prostu na co dzień też i robią w tym dużo więcej niż my.
+ Samo to, że my korzystamy z tych narzędzi to jeszcze nic. Jest z nami również Olek Paczek i jeden z naszych architektów, ale również influencer w branży IT. Jeżeli ktoś jeszcze nie był na profilu Olka na LinkedInie to zapraszam.
+ Dużo można się fajnych rzeczy dowiedzieć. Można też poczytać bardzo fajny newsletter. Dlatego jeszcze raz tutaj witamy Olka.
+ Cześć i dzięki wielkie za kolejne zaproszenie, bo tu już chyba trzeci odcinek z nas wspólny.
+ A, możliwe, możliwe. Już kto by to liczył, Olek?
+ Widzicie, to jest dodatkowy bonus. Jeżeli jesteście pracownikiem TSH, możecie być w tym podcastie.
+ Damy to jako benefit.
+ Najszybsza droga do taby vs. spacje leci przez zatrudnienie.
+ Owocowe czwartki już są pasen.
+ My będziemy mieli nagraniowe poniedziałki.
+ To by było całkiem spoko.
+ Takich rzeczy nie ma nigdzie indziej. AI może jest wszędzie, ale to nie.
+ Ale poczekaj, bo zaraz to dla nas też może nie być, tylko AI będzie tutaj siedziało.
+ Ten odcinek jest nagrywany na żywo przez prawdziwe osoby z krwi i kości.
+ Pokazałbym dzisiejszą gazetę, ale nie mam pod ręką.
+ Którzy to jeszcze gazety?
+ Nie ma tu zaangażowanego żadnego AI'a w tworzenie, w produkcję tego odcinka.
+ Mamy nadzieję.
+ Mam nadzieję.
+ W nagranie. Co się dzieje potem?
+ No dobra chłopaki, temat dość rozległy. Każdy z nas jakieś doświadczenia ma.
+ Więc moja propozycja, podzielmy się kto z nas w ogóle używa i jak używa.
+ To zacznijmy od emi, bo ja mam najmniej doświadczenia z naszej trójki tak naprawdę.
+ Ja sobie przetestowałem w pewien sposób, żeby też trochę zrozumieć co my tak naprawdę robimy.
+ Żeby też móc porozmawiać z developerami na jakimś przynajmniej podstawowym poziomie zastosowania tych narzędzi.
+ U mnie wybór padł na kursora.
+ No i po przejrzeniu jakichś tam wytycznych od naszych ludzi, którzy się tym zajmują.
+ Przejrzeniu instrukcji.
+ Postanowiłem, że zrobię sobie jakąś tam małą aplikację.
+ Ale to też nie było jakieś takie typowe, bo to była aplikacja, która korzystała z trzech rzeczy.
+ Czyli potrzebowałem część webową na front-endzie, potrzebowałem backend i potrzebowałem taki mały łącznik w React Native do aplikacji mobilnej.
+ Nie będę wchodził w szczegóły tej aplikacji, ale zacząłem sobie to robić w kursorze.
+ I faktycznie nie było to takie oczywiste i proste na samym początku.
+ Czyli trafiłem na ten mur, którego dużo ludzi po prostu nie przechodzi.
+ Czyli zacząłem sobie setupować tę aplikację.
+ No i tam już się pojawiły pierwsze problemy, gdzie ten kursor zaczynał się trochę gubić, trochę denerwować.
+ Chociaż denerwować to chyba ja się bardziej zaczynałem.
+ Jak musiałem za każdym razem wcisnąć Enter i to, że coś nie działa, to nie znaczy, że to jest problem.
+ Nie wiem, ja bym się chciał tak denerwować. W jednym ręku kawka, ciasteczko, Enter.
+ To była racja IT, nowa definicja.
+ To było trochę irytujące.
+ Ale mnie to wkurza, że muszę to wcisnąć.
+ Ale sam sobie nie może wcisnąć.
+ No ja pierdziele, na jakim poziomie to działa? To tak jak była ta kiedyś klawiatura specjalna do Stack Overflow z trzema klawiszami.
+ Ctrl+C, Ctrl+V, to teraz już tylko jest jeden, Enter.
+ No ale, no to jest dobre.
+ Ale okej, no mi setupowało całe środowisko, no i z racji tego, że to były trzy rzeczy do setupowania,
+ no to faktycznie pojawiły się na początku problemy u mnie ze środowiskiem deweloperskim na komputerze.
+ Więc stwierdziłem, dobra, wyjdę na chwilę z tego kursora, odpaliłem warpa, sobie terminal, tam sobie odpaliłem tryb AI
+ i tam ten AI szybciej sobie poradził z tymi problemami kursorowymi, bo tam nie musiałem tyle tego Entera wciskać, nie?
+ Także on od razu wiedział co robić, klik, klik, klik, dobra, zrobiłem.
+ Zanotujcie sobie, jeżeli nie lubicie wciskać Enter, to AI nie jest dla Was.
+ Wróciłem do kursora i ku mu i jemu zdziwieniu, po wszystkie rzeczy, które poprawiłem sobie w tym warpie,
+ zaczęło wszystko śmigać, działać. Ale jeszcze bym zrobił krok wstecz, bo jak się za to zabrałem,
+ to nie było tak, że ja po prostu sobie wrzuciłem do kursora, że hej, zrób mi tą aplikację i nara.
+ Nie, nie, ja poszedłem do tego zupełnie inaczej, czyli zaplanowałem całą tą aplikację, no jak ją mogę zaplanować, jak nie z czatem GPT.
+ Więc czatem GPT sobie zaplanowałem, bo powiedziałem czatowi, że będziemy pracować z kursorem,
+ więc AI versus AI, jeden uczył drugiego co ma robić. No i dla mnie działało to rewelacyjnie.
+ Robiłem sobie code review tego, co mi kursor gdzieś tam wytworzył.
+ Jak już mi się coś nie podobało, to wrzucałem to do czata GPT i mówiłem "Ej, ziomuś, weź to jeszcze sprawdź", nie?
+ A on pisze "Wiesz co, tutaj schemat bazy danych jest zmieniony i..." Nie, nie, nie, zapomniałeś o najważniejszej.
+ Świetne pytanie Andrzeju. Masz rację, tutaj coś jest nie tak. Masz rację.
+ Ale właśnie nie, ale powiem wam, że tutaj nie było tej sytuacji, bo ja mu mówiłem, że to kursor zrobił
+ i on sprawdzał co zrobił kursor i na przykład wyrzucił mi, że "Słuchaj, w schemie bazy danych
+ brakuje ci tam pola dla usera takiego i takiego", nie? A wcześniej ci o tym mówiłem, nie?
+ Mówię "No dobra, no to już". I wracałem do kursora, mówię "Ej, ty, tu nie ma takiego pola w tej schemie", nie?
+ Czyli jak dobrze rozumiem, to tak naprawdę większość doświadczenia, które ty masz, to jednak jest właśnie tryb agentowy od razu.
+ Tak, tak. Myślisz, że do tych trybów sobie zaraz przejdziemy, bo ok, ten tryb uzupełniający, komplementacyjny,
+ jak on się nazywa? Complations. Complations, yeah. No to już testowaliśmy dawno temu, nie?
+ Tak, tak. Więc totalnie o tym zapomniałem, ale właśnie ten tryb agentowy działał super. Potem przyszedłem
+ oczywiście do robienia feature'ów i robiłem je na bazie tasków, które sobie razem z czatem GPT
+ poustalałem, co tam ma być, jak to ma działać. No i dla mnie to zaczęło działać rewelacyjnie, nie?
+ W sensie byłem w stanie zrobić jakąś tam prostą aplikację w bardzo krótkim czasie, dawno nie kodząc.
+ W ogóle chciałbym powiedzieć, że Andrzej troszeczkę napuszcza na siebie różne AI, bo tak,
+ najpierw w cloudzie, potem wrzuca do GPT, jeszcze za chwilę kursora niech od visual kopilota i tak wiesz,
+ wojna AI, no nie, nie, tamten miał problem. Ale powiem ci, że pewne aspekty tego flow,
+ które ma Andrzej są zbliżone, bo ja zazwyczaj na przykład jak mam generować nową mapkę od zera,
+ to user stories generuje w GPT, w czacie GPT, ale potem na bazie user stories mówię,
+ żebym wygenerowało mi plan implementacyjny i to już robię w kopilocie. Natomiast najwyraźniej
+ oni o sobie nie wiedzą, więc jest ok. Może ja zrobiłem błąd, że im o sobie powiedziałem.
+ Możliwe. Chociaż nie, bo w kursorze nie mówiłem, bo tam używałem tego cloda w kursorze,
+ ale ja mu nie mówiłem, hej żołmuś, bo ty masz kolegę z GPT, ale to ja mu tego nie mówiłem.
+ Ale to może lepiej mu się powiedzieć i takie, jednak oni konkurują ze sobą, nie, nie,
+ tam clod nie ma racji, tu są błędy, może będzie bardziej krytyczny.
+ Zapytałem czata GPT, bo jak sobie ustawiałem kursora, to powiedział mi czat GPT, żebym użył cloda.
+ Tutaj to dziwne.
+ Bo w kursorze też była ta opcja wybrania modelu, z którego będę korzystać. Tam jest standardowo
+ automatyczny, później jest clod, później GPT, jakieś Gemini i tak dalej. I tak od słowa do słowa,
+ jak już sobie z tym GPT pogadałem, to powiedział mi, że ten clod powinien być ok.
+ Materiał sponsorowany przez Antropik.
+ [śmiech]
+ Antropik nie dał mi ani grosza.
+ Gdyby się do nas odezwali, to byśmy pewnie coś pogadali, niestety nie.
+ Nie odezwali się. Dlatego dzisiaj nie będziemy sponsorować nikogo.
+ Może dzwonili, ale nie odbieraliśmy telefonu.
+ Dzisiaj będziemy jechać po wszystkich tak samo.
+ [śmiech]
+ Ale Andrzej fajną rzecz właśnie powiedział, że kiedyś testowaliśmy wszystkie inne
+ sposoby działania z AI-em. Ask, mode, edit, czyli ten ask, czyli taki czat trochę.
+ Między innymi te podpowiedzi. No i tak parę miesięcy temu, no może nie parę,
+ tak z pół roku, siedem, osiem miesięcy temu, to jeszcze bym powiedział, że to nie jest
+ jeszcze tam. Ale mniej więcej od pół roku, właśnie jak też zacząłem mocniej
+ wykorzystywać tamte feature'y. Mniej więcej wydaje mi się, że od kwietnia tego roku
+ wszystkie cały ten agent mode to działa bardzo ciekawie. Łącznie z tym,
+ że nieważne jak dużą aplikację miałem, mamy w TSH takie super fajne legacy.
+ Nasza aplikacja HR-owa, której nikt nie tyka, albo raczej tykają tylko dwie osoby,
+ bo jako jedyne pamiętają jak się to kodzi. Nawet Olek, który ją tworzył,
+ jej nie tyka.
+ Dziesięć lat temu ją zacząłem, już tyle razy za to przepraszałem, nie chciałem tam
+ wrzucać AngularJS-a.
+ A tam już nie ma AngularJS-a?
+ Jest.
+ Jeszcze jest?
+ Jasne, że jest.
+ To jest chyba najdłużej żyjąca aplikacja z AngularJS-em w takim razie.
+ Z tego co ostatnio rozmawiałem, to mi tam wrzucili Laravela na front.
+ No tak, ale z tego co wiem, to ten Angular dalej tam jest, częściowo przynajmniej.
+ No, to wina Olka.
+ No, więc to jest właśnie ten typ aplikacji, który w którymś momencie,
+ jak już nikt nie chce tykać, to wpadło na to ok, czy AI se da radę.
+ No i rzuciłem tam parę zadań i okazuje się, że w sumie daje radę,
+ że przeanalizowało kod dość obszerny, żeby nie było.
+ To jest wiecie, mieszanka Symfony, Laravela.
+ Takie typowe dziesięcioletnie legacy rozwijane, po prostu utrzymywane w życiu.
+ Ale leciuteńko zmieniamy schemat organizacyjny i teraz trzeba troszeczkę pozmieniać logikę.
+ To jest czopiarstwo, ja chciałem zauważyć, że to jest czopiarstwo z waszej strony.
+ Ale właśnie wtedy zobaczyłem, że to naprawdę może na takich randomowych sytuacjach działać.
+ Jest kilka co prawda takich rzeczy, które mnie wkurzały przy pracy z AI-em.
+ No ale generalnie moje doświadczenie zarówno od części budowania kompletnych feature'ów,
+ jak i apek od zera, jak i jakichś podsów, jak i wejście w istniejący system po to, żeby coś tam poddawać.
+ Rzeczywiście jest kilka aspektów, które tam trzeba sobie przygotować, żeby to sensownie działało.
+ Ale realnie działa nieźle.
+ Tak, ale to jest głównie zasługa najnowszych modeli, bo tak jak mówisz, to zaczęło działać fajnie w tym roku.
+ Tak mniej więcej, gdzie mamy dostęp do tych faktycznie modeli już wyższych, lepiej wytrenowanych.
+ Niektóre już są specjalnie już na trenowane pod kątem właśnie kodowania.
+ I to widać, bo ten Ag and Mont faktycznie, można powiedzieć, że to jest troszeczkę właśnie jakiś junior programista,
+ który dostaje od nas zadania i je wykonuje. Im lepiej mu je opiszymy, tym lepiej działa.
+ Tak samo z dokumentacją. Jeśli mamy jakąś dokumentację w projekcie i mu damy tą dokumentację,
+ no to znowu.
+ Co to jest dokumentacja?
+ To jest to, co Ci czas GPT Wenderuje.
+ Dokładnie.
+ Tylko teraz nazywamy to Instructions.
+ Dokładnie.
+ Nie, ale coś w tym jest generalnie, że jest nawet sposób pracy, bo to, jak ja tak na pewno pracuję,
+ jak bym to określił, moja praca czy to z kursorem, copilotem, windsurfem, kilka tych narzędzi
+ na okazję testować, to tak naprawdę jest per programming.
+ Tylko nigdy nie jestem tą osobą, która kodzi. Zawsze jestem tą osobą, która musi robić review i enter.
+ Tak, więc jeżeli jesteś akurat tymi, którzy nie lubią code review, ciężkie czasy czekają.
+ Tak, to będzie ciężkie, to będzie ciężkie. I to widać moim zdaniem trochę,
+ bo właśnie jakbyśmy teraz przeszli trochę, wiecie, specjalnie czekaliśmy z tym odcinkiem długo,
+ jak to wygląda u nas w TSH. Trochę czasu nam minęło.
+ Realnie zaczęliśmy wdrażać, zresztą Olek też był w to zaangażowany w kwietniu tego roku,
+ w kolejnych projektach wykorzystywanie właśnie, w naszym wypadku Copilota, GitHub Copilot,
+ aczkolwiek mamy też trochę projektów z kursorem, żeby było śmieszniej.
+ Tak naprawdę to już nie ma jakiegoś wielkiego znaczenia, bo w każdym z tych aplikacji mamy te same modele
+ i potem już kwestia jest tak naprawdę znajomości modelu, to trochę wojny pomiędzy tym,
+ czy GitHub Copilot, czy kursor, to trochę mi przypomina, nie wiem, parę lat stęża,
+ jak ludzie się kucili WebStorm, Visual Studio Code.
+ Tak, dokładnie tak jest. I ja już też teraz nie widzę większej różni,
+ bo nawet funkcjonalności są bardzo podobne, natomiast często właśnie dalej widzę takie przeświadczenie,
+ na przykład pamiętam na początku, jak zaczęliśmy wdrażać, że ktoś mówił "nie,
+ bo w kursorze to będzie lepiej działać, w Copilocie będzie działać lepiej", że gdzieś tam...
+ Tak, a wyszedł Windsor, no w ogóle już jest super.
+ Tak, a testowaliście już Zoda? I wiecie, to jest takie FOMO, niesamowite po prostu tutaj jest,
+ że każdy zakłada, że jak wyjdzie nowy soft, to to będzie działać o wiele lepiej.
+ Jesteśmy na takim etapie, że to działa coraz lepiej, ale tak naprawdę przez modele bardziej,
+ niż przez same narzędzia. Narzędzia już mają podobne feature.
+ Tak, trochę się cofnęliśmy tak 10 lat temu. Andrzej, jak pamiętasz, to co się działo na front-endzie,
+ nowy framework co tydzień, ten nie najlepszy. Musimy wszystko przepisać na ten nowy framework,
+ który przechodzimy za to.
+ Natomiast wiecie, to co ja tak naprawdę tutaj chciałem, żeby brzmiało, to tak naprawdę
+ wiele bardziej istotne jest wymasterowanie tego narzędzia i nauczenia się korzystać z niego,
+ bo na przykład u nas w którymś momencie wyszło, że większość devów nie korzysta z tego,
+ nie korzysta z trybu agent, tylko albo tych podpowiedzi, albo z ASK-a.
+ Trybów, które totalnie w sumie nic nie dają, to działa jak troszkę lepszy stack overflow.
+ Inaczej, completion już zawsze było, było troszeczkę słabszej wiadomo, ale ono było
+ zawsze w idę w jakiejś formie. Na ASK to jest troszeczkę taki ulepszony Google po prostu,
+ zakierowany, że nie musisz za dużo kopiować, bo już ma dostęp do twojego pliku.
+ Google, który od razu szuka na stack overflow.
+ [śmiech]
+ I że tak naprawdę prawdziwym tym bonusem, taka prawdziwa wydajność, to właśnie moim zdaniem
+ tkwi w umiejętności korzystania jakiegoś narzędzia. Jedne są lepsze, jedne gorsze,
+ oczywiście, żeby nie było. Powiedziałbym, że ten top obecnie to jest GitHub Copilot,
+ Cursor, są pretendenci typu Zood, Windsurf i są firmy, które...
+ Próbują zdobyć finansowanie, mówiąc, że zrobią nowego GitHub Copilota.
+ Tak, jest, jak to się nazywa? Juni? Gdzieś tam na dole?
+ Raz odpaliłem i zawiesił webstorma, więc...
+ No, więc...
+ To może o webstorma w dzisiejszych czasach, Olej.
+ No właśnie...
+ Do tego, chłopaki, do tego dojdziemy.
+ [śmiech]
+ Wszystkie rekomendacje na koniec.
+ Okej, okej.
+ Nie, ale...
+ Chciałem w to brnąć.
+ [śmiech]
+ Ja widzę, że Andrzej tutaj, wiesz, gotowy do walki.
+ Nie, ale widzę po prostu, że są obawy ludzi,
+ właśnie przed wykorzystywaniem tych narzędzi, tego trybu agenta.
+ I dużo jest tych obaw. Na przykład, wiecie, w zeszłym tygodniu,
+ jak akurat u nas tutaj dużo osób było na miejscu,
+ miałem okazję rozmawiać z różnymi dewami.
+ No i, wiecie, pierwsza ich myśl, ale czy ten kod będzie utrzymywalny?
+ Czy ten kod będzie zgodny z praktykami?
+ Czy to nie będzie tak po prostu wciepnięte w jeden plik?
+ No ale to nie będzie mój kod, jak ja z tym będę pracować, nie?
+ I dużo jest właśnie takich obaw związanych z taką,
+ ja bym to trochę nazwał, poczuciem utraty kontroli.
+ Tak. To do tego bym dodał jeszcze...
+ Ja już słyszałem, że ten kod nie jest koszerny wtedy, o.
+ To jest takie jeszcze określenie.
+ To, ale ja bym dodał jeszcze do tego jedną rzecz,
+ z którą też widziałem, że się deweloperzy zmagają.
+ Właśnie ten pierwszy mur, ta pierwsza ściana,
+ gdzie napotykają na jakieś problemy,
+ gdzie ten model nie do końca jeszcze robi to, co byśmy chcieli.
+ To, co ty, Olek, powiedziałaś, że to jest taki junior developer.
+ Tak, jakby te w ogóle oczekiwania czasami są za wysokie.
+ Troszeczkę sami to pompujemy, troszeczkę tą bańkę,
+ że AI już nas zastępuje po prostu.
+ I potem deweloper siada, pisuje pierwszą komendę
+ i widzi, że ten kod nie spełnia założeń, które ten,
+ i mówi, ee, to się do niczego nie nadaje i odstawia na bok.
+ Dokładnie.
+ I tu potem sobie sami robimy troszeczkę pod górkę.
+ No bo niektórzy myślą, że to jest właśnie takie, że wejdę,
+ hej, napisz mi tą aplikację.
+ I od razu jest perfect.
+ I jest, wszystko działa.
+ No nie, to tak nie będzie działać.
+ Ja mam taki dobry przykład, bo jeszcze testowałem chaty GPT
+ podczas grania w grę.
+ Stwierdziłem, że zagram sobie drugi raz w cyberpunka.
+ No i poprosiłem go, żeby mi tam pomógł budować postać itd.
+ to drzewka umiejętności.
+ I on zaczął mi pisać jakieś totalne pierdolę.
+ Ja już robiłem tak, że po prostu robiłem zdjęcie telewizora,
+ wysyłałem mu, dobra, co mam klikać, nie?
+ I on mówi, to weź taką i taką umiejętność.
+ Ja mówię, ty ziomuś, tu nie ma takich umiejętności w ogóle,
+ o czym ty do mnie rozmawiasz, nie?
+ A daj mi to zdjęcie jeszcze raz.
+ I on mówi, to kliknij to.
+ No dobra, ale to jest coś innego.
+ A on, dobra, a widzę, bo ty masz patcha w wersji 2, coś tam, coś tam.
+ I tam się te drzewka umiejętności zmieniły.
+ I to samo jest przy dewelopmencie.
+ Jak on zrozumie, nie wiem, z jakiej wersji my korzystamy,
+ co my tak naprawdę chcemy zrobić,
+ w jakiej architekturze chcemy pracować
+ i jak mu to wytłumaczymy,
+ to on zaczyna działać lepiej, lepiej, lepiej, lepiej, nie?
+ To strasznie widać, wiecie, miałem świetną historię.
+ Ostatnio muszę od zera setupować dość dużo aplikacji frontendowych.
+ I zauważyłem dwa ciekawe paterny, nie?
+ Jeżeli powiecie AI'owi, że chcecie mieć material UI,
+ to na 100% dożycie wam Emotion.
+ Jeżeli powiecie mu, że chcecie Shaziena, dożycie wam Tailwinda.
+ I teraz z Tailwindem są piękne sytuacje.
+ To jest powód, dla którego używam częściej material UI.
+ Gdyby ktoś się zastanawiał, dlaczego używa material UI,
+ bo Tailwind niedawno wydał nową wersję,
+ która nie jest kompatybilna wstecznie z poprzednią.
+ I to tak dość mocno nie jest kompatybilnie wsteczna,
+ że nawet konfiguracja jest inna.
+ Pewne lipki trzeba inaczej powgrywać.
+ AI tego nie wie. Kompletnie o tym nie wie, nie?
+ I moment, kiedy jak widzę, że instaluję mi Tailwinda,
+ to ja już mam pod ręką taki issue z GitHuba,
+ gdzie jest wytłumaczone, co trzeba zrobić, żeby to naprawić.
+ Bo już wiem, że będę zaraz to musiał wklejać
+ i na bazie tego zrób to.
+ Ale to są w sumie dwie rzeczy.
+ Bo ja na przykład inaczej podchodzę do tworzenia projektu,
+ bo ja zaczynam od stworzenia sobie boilerplate'u,
+ skonfigurowania, ustalenia jakiejś architektury.
+ Akurat ja lubię tam Feature Sliced.
+ Teraz też zacząłem coś tego robić.
+ Akurat w przypadku AI'owych mi się bardzo podoba Feature Sliced,
+ bo w jednym na przykład obrębie katalogu
+ mam całe jakby wiedzę na temat takiej zielonej funkcjonalności
+ i wtedy AI fajnie sobie z tym radzi.
+ A druga rzecz, to są właśnie te nowe biblioteki
+ pod tytułem "coś się zmienia, ale AI na przykład ma
+ 99% wiedzy ze starszych wersji".
+ I to teraz nie jest problem,
+ ale to problem będzie za chwilę, za rok, za dwa,
+ kiedy okaże się, że albo się zabetonujemy w aktualnych bibliotekach,
+ bo AI nie zna nowych i ich nie proponuje.
+ Ostatnio próbowałem na przykład przetestować Tanstak Forma.
+ No i AI próbował, próbował, próbował,
+ po czym powiedział "a, ja widzę, gdzie jest problem".
+ Nie użyłeś jak hook forma, ja przepiszę po prostu wszystkie twoje formularze.
+ Ale to jest prawdziwe, z życia wzięte flow.
+ Tak.
+ Deweloperskie.
+ Dokładnie.
+ Nie, ja właśnie na co mówiłem, chłopaki,
+ no mieliśmy taki przypadek, że przyszedł do nas nowy gość.
+ Nie mam do niego broń Bożego pretensji,
+ bo trafił gdzieś tam do projektu dwuosobowego,
+ gdzie był tylko on i back-end developer.
+ Nie do końca znał naszą architekturę.
+ Oczywiście przeszedł bootcamp, nauczył się tej architektury.
+ Ale wygodniej mu było pracować w jego wcześniejszej architekturze,
+ z jego wcześniejszymi bibliotekami.
+ No i po pół roku się zorientowaliśmy,
+ że kurczę, to jest wszystko zupełnie inaczej niż my robimy na co dzień.
+ I jak tam trafił kolejny developer,
+ to musiał się uczyć wszystkiego tak, jak tamten robi.
+ I to jest dokładnie ten sam przypadek.
+ "Hej, ja tego nie umiem, zrobię to w inny sposób".
+ To generuje błędy, nie róbmy tego.
+ I tak, i póki co jest spoko, bo w miarę ta wiedza jest świeża.
+ Ale co się będzie działo na przykład za jakiś czas?
+ Albo w ogóle już nic nie będzie wychodziło?
+ Albo będzie trzeba jakąś tą wiedzę mu dostarczać bokiem?
+ - Myślę, że dojdziemy. - Ta druga opcja.
+ Myślę, że raczej będzie ta druga opcja w końcu.
+ Bo to będzie problem rzeczywiście.
+ I to widać już teraz właśnie, ja też to wyczarzyłem,
+ że są pewne takie aspekty,
+ które ja trochę zawsze nazywam czymś w stylu AI-enabled project.
+ Że rzeczy, które warto sobie przygotować po prostu wcześniej,
+ albo jak skonfigurować projekt, żeby to miało sens.
+ Bo dużo z tych rzeczy, o których tutaj właśnie mówimy,
+ że jestem pierwszy mur, że to nie chodzi tak, jak ja chcę,
+ że wychodzą te błędy takie konfiguracyjne,
+ to one bardzo często właśnie wynikają z tego, co Andrzej Ty powiedziała,
+ że AI nie ma kontekstu.
+ Po prostu nie wie, co ma robić, więc robi to, czego zostało nauczone
+ na bazie tam iluś setek, tysięcy pewnie projektów.
+ Temu, jak bierze materiał UI, to bierze emotion,
+ bo wychodzi na to, że najczęściej tak stosujemy.
+ Temu, jak jest Shazien, to bierze tailwinda,
+ bo prawdopodobnie taka kombinacja najczęściej jest w internetach.
+ I to też się łączy z tym, co potem powiedziałaś,
+ że wchodzi nowy deweloper i nagle przebudowuje sobie architekturę,
+ bo technicznie AI tak by mogło działać.
+ Natomiast są techniki, tutaj nie ukrywajmy.
+ Jednak fakt, że używamy AI...
+ Myślę, że tutaj otwarcie mogę powiedzieć, że my używamy AI komercyjnie.
+ To nie jest tak, że wiecie, bawimy się w...
+ R&D...
+ Nie, my naprawdę wykorzystujemy to komercyjnie w projektach
+ i nie mamy utraty jakości w ogóle.
+ Bo mamy pewne triki, które po prostu widzimy, że działają
+ właśnie po to, żeby tę jakość utrzymywać.
+ Żeby to chodziło jak ja, a nie jak ja 10 lat temu.
+ Jak ogół internetu.
+ Ale to, co powiedziałeś, to jest fajne, że klienci widzą w tym wartość
+ i też sami do nas przychodzą, czy byśmy mogli z tego korzystać.
+ Albo czy byśmy ich nauczyli, jak sobie korzystać.
+ Tak, bo widzą, że to po prostu działa, że jakość nie spada
+ i ta praca jest naprawdę szybciej wywożona.
+ Dokładnie. Tutaj padło w którymś momencie piękne stwierdzenie,
+ że zamiast dokumentacji będą instructions.
+ Olek tutaj wyprzedził pewną cechę.
+ Ale tak, jest tak, że temu też mówiłem o tym masterowaniu narzędzi.
+ Bo to też zauważyłem u nas.
+ Że ludzie chcą mieć narzędzie, myślą, że ono będzie działać,
+ po czym wchodzę w projekty, gdzie wykorzystujemy AI
+ i na przykład w ogóle nie ma ani cursor rules, ani instructions.
+ Tak, nawet tego najbardziej podstawowego,
+ który Visuals Copilot po prostu dostarcza,
+ instrukcje do wygenerowania tej najbardziej podstawowego Copilot instructions.
+ Bo wiecie, dla tych, którzy pierwszy raz słyszą właśnie o tym, jak działa AI,
+ są pewne myki, które można dorzucić,
+ które automatycznie zarówno cursor, jak i Copilot sobie zbierają
+ z waszego repozytorium i to są pewne takie reguły, jak to ma być kodzone.
+ To jest pewne takie coding guidelines, to mogą być decyzje architektoniczne.
+ Tak naprawdę to jest dobrze napisana dokumentacja
+ i dobre praktyki w repozytorium, ale tak bardzo dobrze napisane,
+ łącznie z pewnymi przykładami, jak to powinno wyglądać i tak dalej.
+ I nagle, jak to mamy, to okazuje się, że AI zaczyna kodzić w inny sposób.
+ No i wtedy zaczyna działać. Niespodzianka.
+ To tak jakby faktycznie wchodzi junior do projektu i dajesz mu pełną specyfikację.
+ Tak, robisz mu bootcamp. Tak, jak powinien to robić.
+ Że jeżeli napiszesz tutaj sobie ten handler, to dopisz do niego testy.
+ Tutaj masz, jak się pisze testy, masz przykłady.
+ Po więcej sobie zobacz, ten plik, ten plik.
+ Ile mnie nerwów. Wiesz, Domena to jest coś takiego, w ogóle nasz biznes jest ok.
+ Właśnie to jest dobre. Tu nie zapominajmy o tych aspektach biznesowych też.
+ I nagle, jak to wszystko jest, to on nagle rozkminia.
+ I mówi, a ok, to w takim razie zrobimy to tak.
+ O, to to musi iść do Domeny, a to idzie do warstwy aplikacyjnej.
+ I nagle okazuje się, że to może działać.
+ No korzystasz z Reacta, to może ta biblioteka.
+ O, widzę, że już korzystasz z czegoś takiego, to wykorzystajmy to ponownie.
+ Wiecie, natomiast, żeby to zrobić, to trzeba przygotować sobie właśnie ten projekt.
+ I wiesz, domyślam się, że jak setupujeś swój własny starter, albo używasz jakiegoś gotowca,
+ to pewnie już masz to jako Pilot Instructions, czy tam Course Rules skonfigurowane.
+ To była pierwsza rzecz, którą do naszego startera ekspresowego, tego open-sourceowego dokładaliśmy.
+ Żeby to tam było po prostu, że jak setupujemy nowy projekt, to żeby AI nam od razu działało.
+ To jest to, co ja robiłem w naszym serwer lesowym tak samo.
+ Tak, i to wiecie, jak my np. wchodzimy teraz do projektu, to pierwszą rzeczą, pierwszy task, który się pojawia,
+ to nie jest tam setup czegoś, tylko jest dodaj Instructions, Copilot Instructions, zbuduj całe to.
+ Potem to trzeba oczywiście utrzymywać, to musi żyć, ale może też żyć w taki sposób, że mówisz Copilotowi, żeby dodał.
+ W końcu ten Living Documentation ma sens i ktoś będzie to robił, AI po prostu będzie przypisywał te pliki Markdown.
+ Dokładnie, działa to tak, że mówisz tutaj skopałeś, nie robisz już tak nigdy, dopisz do Instructions.
+ I zamrz to na później.
+ Super szybkie Code Review.
+ Z tą pamięcią w tym AI czasami jeszcze tak dziwnie jest, ale generalnie zaczyna to działać coraz lepiej.
+ Ale widzę właśnie pewne takie, nie wiem czy też to zauważyliście, że pomimo, że czasami mamy to skonfigurowane
+ i pomimo, że wiecie, sami zrobiliśmy starter, to ja dalej mam wrażenie, że często back-end zaczyna działać tam lepiej niż front-end.
+ Myślę, że tak, ale to myślę, że to jest po prostu specyfika troszeczkę back-endu i front-endu.
+ Bo jednak back-end to jest dużo tej części takiej logiki, jakichś przetwarzania danych, zapisywania, odczytywania.
+ I to naprawdę super działa, jeśli chodzi o ten AI, o agent mode, on sobie to rozkminia, dopisze testy, uruchomi.
+ No a front-end jednak mamy tą warstwę wizualną, jest tacyjną.
+ I tu jest ten problem, że póki, logika napisze fajnie, ale co z tymi wszystkimi nieszczęsnymi CSS-ami, HTML-em,
+ żeby to jeszcze wyglądało dokładnie tak, jak nam designer dał.
+ Ja już się przyzwyczaiłem, że jak generuje apkę tak od zera, to dokładnie wiem, jaki będzie styl.
+ To będą takie gradienty fioletowe i tak dalej. To jest najpopularniejszy styl AI-a w tym momencie.
+ No tak, właśnie chciałem to powiedzieć, że ten back-end jest tak ustrukturyzowany, że tam nie musisz się nad tym zastanawiać.
+ No a ten front-end jednak ta wersja wizualna, okej, tabelka tabelką.
+ No ale potem to już wchodzą te kwestie artystyczne naszych kochanych designerów.
+ I nie, żebym to gdzieś potępiał czy coś takiego, bo rozumiem, że to ma sens.
+ To ma jakieś tam swoje zasady UI-owe, UX-owe plus warstwa prezentacyjne, żeby przykuć to oko, zdobyć klienta albo cokolwiek innego.
+ No i to nie jest powtarzalne. Oczywiście są panele, gdzie to będzie powtarzalne, ale to jest ta część, która jest ciężka do ustrukturyzowania.
+ I to nawet jak masz Design System, bo oczywiście robiliśmy takie fajne eksperymenty, gdzie mając Design System nauczyliśmy w Instruction z AI-a, że tutaj mamy tego typu komponenty.
+ Jak składasz widoki, to wykorzystuj je. Ale nawet wtedy, AI ma trochę problem z analizowaniem tego, co realnie jest nawet na plikach PNG.
+ Miałem taki fajny eksperyment, wziąłem sobie wygenerowane w figmie landing page w formie PNG, wrzuciłem do AI-a, powiedziałem na bazie tego "zbuduj mi".
+ Nawet jak miałem wszystkie komponenty, to to wyglądało inaczej. To nie wygląda tak samo.
+ No bo pewnie tam w figmie sobie designer poprzestawiał coś.
+ Tak, czy PIXEL na przycisku z lewej strony, czy z prawej.
+ Tak, AI jest bardzo kreatywne, tego mu nie odmówię. To jest tak kreatywne, że jak ma dojść do jakiegoś celu, to dojdzie, nie ważne w jaki sposób.
+ To jeszcze na frontendzie też często kwestia np. tego, że mamy różne wielkości ekranów, a AI czasami potrafi sobie tak zahardkodować, żeby akurat dobrze wyglądało na jakimś jednym, konkretnym, po czym nie wiem, rozszerzasz, zmniejszać i to już po prostu jest jakaś tragedia.
+ Olek, ostatnio trafiłem na prawdziwy hit. Jak zbudował mi appkę, to na macu zrobił mi tak, że w sumie cała aplikacja była wyskalowana do połowy ekranu.
+ I mówił cały czas, że to działa dobrze, że tak ma być. A ja mówię, no nie działa dobrze.
+ Ale wezmiesz co? Odpowiedź teraz jakąś stronę z lat, z początku 2000, jak będziesz miał ustawione na sztywno 640.
+ Czekam na elementy marki po prostu.
+ Andrzej, ale ja to rozumiem, gdyby to było wycentrowane, ale mi to do lewej dał. Czyli miałem po prawej taką pustkę i to wyglądało tak, jakby tam było miejsce dalej.
+ Po prostu miałeś za duże okno.
+ No mobile first.
+ A po drugie to myślałem, że po prostu to jest miejsce, żeby sobie, bo każdy normalny...
+ Na DevTools.
+ Dokładnie, każdy normalny zawsze ma odpalone DevTools.
+ Dokładnie i po problemie.
+ To jest, widzisz, to jest developer experience. Przemyślane, nie jakieś tam, wiesz, production dla userów, tylko dla developerów.
+ Ale widzę, że jest pewna rzecz, która zaczęła nieźle nawet działać. Robiliśmy niedawno test, który jeszcze będziemy...
+ Nie powiedział "nieźle".
+ Powtarzać.
+ Po prostu rozwaliło mózg.
+ Chciałem być miły, w sensie powiedzieć tak delikatnie.
+ Ja byłem miły, bo nie użyłem słowa bulgarskiego.
+ Ja chciałem być delikatny.
+ Ale właśnie ten sam case, ten sam landing, który powiedziałem, że nie zrobiło fajnie, to potem zrobiliśmy taki mały test.
+ Podpieliliśmy sobie figmę z dev mode'em i ich MCP do copilot'a. No i powiem, że wyniki były znacząco inne i to tak w pozytywnym tego stopia, tego słowa znaczeniu.
+ Wyniki były tak znacząco inne, że Adam chodził po biurze i pokazywał wszystkim po prostu wyniki tego eksperymentu i patrz, patrz, patrz, patrz.
+ Wyniki były tak dobre, że jak dostałem dwa zrzuty ekranu, to jak pokazywałem to Olkowi, to musiałem w którymś momencie się zapytać osoby, która to robiła.
+ Który to jest oryginał z figmy?
+ Bo z tego tak przeklikiwaliśmy i tak "ty, który to jest figma?".
+ The future is now.
+ Ale inaczej, to ma sens. To jest jeden z tych przykładów MCP, które faktycznie mają sens, bo my dajemy dostęp naszemu temu AI'owi faktycznie do tego, co zawsze mieli deweloperzy.
+ Czyli nazwa komponentu, te wszystkie "propertiesy", czyli wszystkie szczegóły, których nie da się wyciągnąć z obrazka na chociażby te hasze kolorów.
+ No bo AI coś tam wymyśli, ale to nie jest to.
+ I teraz troszeczkę będzie piłka po stronie designu, że trzeba będzie dobrze zrobić ten design, fajnie ustrukturyzować, żeby ta cała struktura miała sens i frontend będzie formalnością.
+ Nie dość, że dobrze, to jeszcze szybko, bo ile można na to czekać.
+ Śmiem twierdzić, że figma zrobiła dobry interes kupując Builder.IO. To był bardzo dobry ruch z ich strony, że jeżeli teraz to w dwóch kierunkach zoptymalizują, to mogą naprawdę dużo wygrać.
+ I z Papy i Loada też.
+ Też, też.
+ Więc mają właściwie cały start będąc robili pod siebie.
+ Mają cały start do robienia landingów tak na zawołanie po prostu.
+ I to może być bardzo, bardzo interesujący ruch. Natomiast tak jak mówię, dla nas przede wszystkim jest to dostępne. Wystarczy tylko sobie skonfigurować MCP firmy, dostać DevMode.
+ DevMode tam jest, wiecie, do tej pory to bym powiedział, że ten DevMode nie był jakoś super spoko, a teraz to jest kasa warta pieniędzy tak naprawdę, bo to naprawdę nagrywa po prostu kosmiczne rzeczy.
+ Powiedzmy sobie szczerze, że możesz zrobić tydzień roboty w dzień. Jest tak, jest tak. Więc naprawdę wszystkich tutaj zachęcamy, żeby się sprawdzić.
+ Natomiast, żeby to wszystko fajnie działało, naprawdę efektywnie działało, to trzeba czasami podjąć bardzo trudną decyzję.
+ Czy wcisną cię enter, czy nie?
+ Żebym pierw móc wcisnąć ten enter, to te narzędzia, o których mówimy, muszą wam działać. A okazuje się, że nie w każdym edytorze to działa równie dobrze.
+ Ok, czyli wracamy do wojny między edytorami.
+ Czekaj, czekaj, czekaj. Jakie mamy edytory? Visual Studio i ten kursor, nie?
+ Ok, zamykamy. Jeszcze jest Windsurf. One też działają na tym samej bazie, więc spokojnie.
+ To wszystko jest code, tak naprawdę, z nową skórką.
+ Nie, to generalnie takie nasze doświadczenia. U nas w firmie mniej więcej jest 50-50. 50% używa JetBrainsów, 50% używa Visual Studio Code'a.
+ Jeżeli chodzi o AI i prace z AI, to powiedziałbym, że na getta wartość się zmienia 90% do 10%, gdzie 90% to jest Visual Studio, 10% to jest ci, którzy jeszcze się nie wkurzyli na JetBrainsa.
+ Albo ci, którzy mają JetBrainsy, a AI'a generują obok Visual Studio.
+ Dlatego miałem na myśli, że 90% tak używa Visual Studio obok, nawet jak coś, nie?
+ Ja tak robię, bo mam WebStorma dla projektów, które nie mogą mieć AI'a, a cała reszta już jest Visual Studio Code'a.
+ Jest tak, jest tak.
+ Ale mnie to strasznie smuci, bo ja przez 10 lat faktycznie WebStorm był moim głównym edytorem i ciężko mi było przeskoczyć.
+ I to jest naprawdę smutne, że taka firma jak JetBrains tak po prostu sobie popłynęła w ogóle na tym temacie.
+ Ale to jest. Ja widzę, że cisną tego swojego agenta w Juni, no ale rynek jest trochę znacząco dalej.
+ Dla odmiany już wszystkie pluginy dodatkowe, jeżeli chcecie sobie podpiąć Copilot'a.
+ Wiem, że można hejtować Microsoft za to, że ten plugin jest napisany tak, jak jest, ale on tak jest napisany, bo tylko tak może być.
+ No tutaj mi się wydaje, że też się gdzieś nie dogadali chłopcy na górze, jeśli chodzi właśnie o JetBrains, o Microsoft.
+ I może tutaj też jest gdzieś powód tego. Albo jedni się unieśli dumą, albo drudzy wcale tego nie chcieli gdzieś tam pompować.
+ No nie wiem. Ale tak jak mówicie, to jest dziwne podejście do obecnego rynku ze strony JetBrainsów.
+ No jest tak. Dlatego wiecie, szczególnie jeżeli ktoś się decyduje na Cursora, to na pewno będzie odchodzić od JetBrainsów.
+ Cursor to jednak jest cały edytor wbudowany. Copilot to jest troszkę inna zasada. Plugin po prostu wgrywasz sobie, instalujesz, płacisz osobno i spoko.
+ Ale widać po prostu, że nawet Copilot nie działa tak samo dobrze w JetBrainsach, co w Visual Studio Code.
+ I to od jakiegoś czasu bardzo mocno widzimy różnicę. Podobne prompty, inne efekty, podpinanie dodatkowych narzędzi, funkcjonalności z opóźnieniem półrocznym w najlepszym wypadku.
+ Więc jest to trochę smutne. Co prawda modele dostajemy te same równie szybko, co jest ok, ale to jest wynik, że te modele są powiązane z Copilotem, a nie z JetBrainsem.
+ Ale dalej w sposób działania pod spodem, chociażby odkrywania projektów, tych przechodzenia klikami, no to...
+ Jest kompletnie inne. Nawet nie działają wszystkie instructions. Copilot ma dwa rodzaje instructions. Są to właśnie standardowe, supergenericzne, co Olek mówił wcześniej, Copilot Instructions.
+ Ale VSC ma takie lepsze, bardziej szczegółowe, które po prostu działają. I to nie jest tak, że chyba tam nie ma zakazu, żeby ktoś inny ich nie mógł używać, tylko po prostu nie wspierają i tyle, sorry.
+ I to widać. Niestety to widać.
+ Jak nie wiadomo o co chodzi, to chodzi o pieniądze.
+ Ale ta konfiguracja środowiska, co by nie mówić, jednak ma znaczenie duże. Bo tutaj często pojawia się ta nazwa MCP.
+ Olek już trochę napomknął o różnych potencjalnych wykorzystaniach.
+ No generalnie MCP-ki to są takie, nazwijmy to, powiedziałbym, pluginy do naszego AI-a. Jeżeli chcemy, żeby tam miały jakieś dodatkowe feature, to możemy sobie takie pluginy dopiąć.
+ I mają ciekawe feature. Jeden to jest ten case z firmą, że podpinamy sobie i nagle ma dostęp do firmy, może fajniejsze rzeczy robić.
+ U nas to chyba jeszcze korzystamy tak z trzech innych. Wydaje mi się, że dość często popularny wykorzystywany był Playwright, żeby mieć dostęp do generalnej webówki i przeglądać strony, oglądać jak ona wygląda i tak dalej.
+ Do pisania testów end-to-end.
+ Tak, dokładnie. Do pisania testów end-to-end to jest magia.
+ Ja korzystałem z czegoś takiego przez długi czas jak sequential thinking, ale powiem szczerze przestałem, bo zobaczyłem, że Copilot to ma w experimental features już.
+ Kolejny startup ubity przez korpo.
+ Więc już nie potrzebuje sequential thinking. Pomimo, że fajna rzecz to jest taki, powiedziałbym, plug-in do większej rozkminy.
+ Pod spodem mówi, że skomplikowany problem trzeba rozbić na mniejsze problemy, więc zaczyna to tam rozdzielać każdą ideę, rozkminiać osobno i na końcu daje ci taki kierunek.
+ Tak, ale da się to też zrobić na prawdę inaczej bez tego plug-inu.
+ Bo tu pod spodem jest prąd taki, który się tam odpala, specjalny sekwencyjny prąd i tyle.
+ No wielki startup, prąd.
+ Znaczy, żeby nie było.
+ 90% startupu w AI, nakładka nota, chat GPT.
+ Chłopaki, żeby potwierdzić, co to nie jest startup, to akurat jest MCPick od Anthropica, więc oni sami to wydali, bo to jest podkloda zrobione.
+ Pozdrawiamy Anthropic.
+ Tak jak mówimy, nie są sponsorowani.
+ Naprawdę, żeby nie było.
+ Naprawdę, naprawdę.
+ A ostatni, dość popularny u nas context 7, ten akurat jest ciekawy.
+ Tak, taka dokumentacja na zawołanie.
+ Tak, dokładnie. Ostatnio zacząłem nawet wykorzystywać, ale widzę, że nie wykorzystuję go aż tak często, jakbym myślał, że przy Tailwindzie go wykorzystałem.
+ Ale już na przykład w innych sytuacjach widzę, że na razie AI sobie daje radę i to może być odpowiedź właśnie na ten problem, który możemy mieć za rok, jeżeli wszystko się będzie zmieniać.
+ Tak, szczególnie, że to działa trochę lepiej od takiego LLM TXT, czyli troszeczkę innego podejścia, jak mają biblioteki, czyli właśnie, że dostarczają click markdown z opisem tej biblioteki jako wsad do AI.
+ No tutaj MCP ma tą zaletę, że możemy sobie wyfiltrować te rzeczy, które faktycznie są potrzebne w danym momencie.
+ No i wtedy ten precyzja jest lepsza, bo kontekst mamy mniej rozdmuchany niepotrzebnymi informacjami.
+ Natomiast nie wiem, czy też za chwilę to może nie być po prostu jakoś wbudowane, po prostu w VS Code, jaką wiecie, taka biblioteka, rozwiązań, które się wykorzystuje, bibliotek i tak dalej.
+ Znaczy ja się nie zdziwię, jak dużo z tych rzeczy będzie wbudowane i to jest właściwie powód, dla którego, o ile dla zewnętrznych produktów, jak na przykład dla PlayWrita rozumie, dla FIGMY rozumie, nawet nie wiem, dla jakichś baz danych też to potrafię zrozumieć, to takie funkcjonalne rzeczy mam wrażenie, że raczej będą docelowo wszyscy celować, żeby były wbudowane na przykład w Cursor, na przykład dużo by na tym zyskał, gdyby miał wbudowany taki feature i nie zdziwię się, jak jeżeli to się pojawi tam.
+ Szczególnie, że mają szansę po prostu to zoptymalizować, chociażby jakiś lokalny embedding, sobie wyciągać te informacje, no bo tutaj też pod kątem MCP, no trzeba pamiętać o tym, że jest to droższe, w sensie to nas kosztuje dodatkowe requesty, jeśli chodzi o te...
+ Requesty, tokeny, więc kwestia od tego, nieważne jaki macie sposób rozliczania, bo są różne modele, to tak czy siak to będzie dla was droższe.
+ I to, co ja jestem wielkim fanem też, żeby po prostu, żeby wszyscy wiedzieli, no osobiście to nie korzystam z wielu MCP.
+ Ja w ogóle nie mam.
+ Pomimo, że wiem, że to działa, to rzadko kiedy tak naprawdę wykorzystuję, bo po prostu widzę, że ten efekt jakości generowanych obecnie odpowiedzi do tego, co bym mógł, ten wzrost, nie jest aż tak znaczący względem tego, co oryginalnie myślałem, że będę mógł dostać.
+ Takie właśnie konkretne use-case'y i to jest właśnie ten use-case figmy, który sprawia, że z jakości 10% dostajesz 99% i to jest kosmos, to po prostu bierzesz w ciemno i jeszcze płacisz.
+ I cieszysz się, że płacisz.
+ Tak.
+ Ale nie jest to taka rzecz, żeby tak jeszcze podsumować, nie jest to taka rzecz, którą sobie włączasz, żeby ją mieć, żeby ją mieć.
+ Ja bym też powiedział, że to nie jest rzecz, którą jak włączycie to nagle jakość waszego generowanego kodu albo przyjemność pracy z tymi narzędziami wzrośnie.
+ Tak.
+ Ale żeby dojść do tego poziomu, to pierwsze musicie mieć te fundamenty, czyli musicie mieć właśnie te instructions, to jest baza, musicie zmienić trochę swój mindset, taki workflow kodzeniowy, przejść z tego mindsetu, że ja będę wszystko klepać na mindset, że będę robić code review kodu, który tworzy AI i krok po kroku analizować i mówić, co robi źle, tak żeby to wtedy działało.
+ Bo to, co fajnego zauważyłem, to, że największą wartość w tej pracy z AI-em obecnie, to zyskuje się, jeżeli idzie się trochę w taki kierunek full stackowy, bym powiedział.
+ Taki full stackowy architekta.
+ Tak.
+ Nagle właśnie z osoby, która ten klepie ten kod, my jesteśmy osobą, która nadzoruje ten proces klepania, czyli już nie musimy się zastanawiać, jak tam zmienić, wywołać coś po kliknięciu w przycisk,
+ tylko jak ustrukturyzować ten kod, żeby generowanie tego było jak najszybsze.
+ Tak. To, co na przykład mi z mojej takiej pracy wyszło, to gdybym miał robić tylko sam backend, to prawdopodobnie miałbym zysk wydajności, ale pewnie nie aż taki, jakbym chciał mieć.
+ W niektórych aplikacjach byłby mega duży, w niektórych byłby mniejszy.
+ Jakbym miał na przykład generować kruda, to raczej byłby niższy. Jak mam już generować jakieś feature, które i tak bym musiał rozkminiać, to jest o wiele większe.
+ Ale jak dożyczyłem do tego frontend, o kurde.
+ Tak, bo tutaj dochodzimy do sytuacji, gdzie musimy minimalizować te wąskie gardła chociażby między komunikacjami, między ludźmi w zespole.
+ Czyli jedna osoba robi frontend, druga backend i jeżeli oboje nawet będą korzystali z tych copilot'a AI'a, no to gdzieś musi być ta warstwa integracji.
+ My tracimy czas chociażby na dyskutowanie o tym, na wypuszczaniu do repozytorium, na code review w tym faktycznym już w repozytorium, merge'owania, budowania i tak dalej.
+ To się wydaje proste rzeczy, ale to potrafi zająć na jeden task z kilka godzin prawdopodobnie, żeby to całość ogarnąć.
+ A nagle jak jedna osoba to robi, tracimy w ogóle cały ten narzut taki komunikacyjny.
+ Natomiast to też może powodować trochę inne problemy, to nawet w TSH mieliśmy, że jak nam wydajność w jednym projekcie wzrosła, to się okazało, że nasze flow deweloperskie trochę nie domaga.
+ W sensie nazwijmy to deploymentowe trochę nie domaga, a bardziej chodzi o flow takiej całości code quality.
+ No bo jeżeli nie macie odpowiedniego poziomu testów end-to-end, automatyzacji albo robicie jakieś testy manualne, to jak do tej pory wam to działało, to było spoko.
+ Po czym wyobraźcie sobie, że zwiększacie wydajność trzykrotnie, czyli to już nagle nie jest, że jest jeden czy tam dwóch deweloperów, tylko to jakby było trzech albo sześciu.
+ No dokładnie, a QA zostaje dalej na połówkę.
+ A QA dalej na połówkę i wierzcie mi, jest to ciekawe, jest to problem, który chce się mieć.
+ Tak, ale ten problem się pojawia na wielu warstwach, bo weźmy pod uwagę, że te projekty, produkty to jest złożona maszyna, to nie jest tylko deweloper.
+ Tak, mamy design, mamy product ownera, QA, jakby kwestia DevOpsowa.
+ Mamy testy na użytkownikach, mamy masę rzeczy, które wpływają na cały ten timeline.
+ No i też budujemy te zespoły pod ten timeline, bo dobra, wiemy, że zespół pięcioosobowy będzie dostarczał w takim tempie,
+ więc do tego potrzebujemy jednego P.O.S.A., jednego QA, a w biznesie tam dwie osoby sobie będą siedzieć, tak dalej, tak dalej, aż tu nagle...
+ Development się przyspiesza prace dwa razy. I co robi reszta? Reszta biega po prostu w panice dookoła, bo jest nagle tyle roboty, że nie wiadomo, w co wsadzi ręce.
+ I to rodzi kolejny problem - zwiększać inne warstwy czy zmniejszać development?
+ Właśnie ja jestem wielkim fanem automatyzować inne warstwy, więc prawda jest taka. Fakt, że zautomatyzujecie albo zwiększycie, wesprzecie AI-em waszą warstwę developmentu,
+ praktycznie od razu, że musicie też wspierać resztę. Temu na przykład zaczęliśmy eksperymentować z testami end-to-end,
+ które też świetnie działają z pomocą MCP Playwrighta. Temu teraz zaczynamy patrzeć też w ten obszar designu, bo jak widzimy, że z PIRM-ą będziemy w stanie dość szybko generować front-end,
+ to potrzebujemy trochę więcej tego designu i szybciej.
+ No albo muszą chłopaki i dziewczyny dużo szybciej zaczynać, nie?
+ O, to jest inna opcja.
+ O, ale może dojdziemy do tego po prostu, że development już będzie siadał, jak cały design jest gotowy.
+ Wracamy do Waterfalla?
+ No, chyba.
+ Nie no, wiecie, prawda jest taka, przed nami bardzo powiedziałbym, że ciekawa przyszłość właśnie, w szczególności patrząc na to, jak to teraz wygląda już,
+ co my już widzimy, że działa, bo myślę, że wszyscy się zgodzimy, że to działa. To nie jest takie coś, że mówimy, że...
+ Pamiętam z Andrzejem, rok temu mówiliśmy o tym, że za jakiś czas może to będzie działać.
+ I działa.
+ No teraz działa, no.
+ I to tak z ręką na sercu 100% mogę wam powiedzieć, tak, to działa.
+ Trochę się będziecie wkurzać na początku, nie?
+ Jak będziecie z tym pracować. To jest 100% pewno, to jest to, co Andrzej mówił, że po prostu trzeba siąść i tam pisać.
+ Nie no, skopałeś, musisz to poprawić.
+ Trzeba przejść przez ten pierwszy mur, ale nie, ja bym tutaj radził nie poddawać się, nie?
+ Tak.
+ Nie poddawać się, bo potem jak już te wrota się otworzą, to już jest...
+ Potem jest kompletna zmiana, nie?
+ To naprawdę pobawi cię tym instructions. Jak widzisz, że AI cały czas coś robi źle,
+ to poproś go o wygenerowanie instructions, które będzie korygowało to zachowanie.
+ Dokładnie.
+ I tak krok po kroku po prostu ulepszać ten workflow, aż dojdziesz do takiego momentu,
+ że faktycznie ilość tej pracy twojej, gdzie trzeba coś ręcznie napisać, znacząco maleje.
+ Tak, natomiast ja bym tu pilnował, pamiętajcie, to nigdy nie będzie perfekt.
+ To zawsze celujcie w pareto, nie?
+ 20% wysiłku, 80% efektu, bo na pewno nie da się zrobić, żeby AI zrobiło idealnie.
+ Nawet ja widzę, że po pewnym czasie pewne rzeczy zapomina.
+ Dokładnie.
+ Natomiast przestałem się wkurzać na to. Po prostu wiem, jak szybko dojdę do celów, których robię.
+ Ale u nas chłopaki robiły, nie wiem czy ktoś własny robił w tym udziału. Jeden z inżynierów
+ i menadżerów mówił, że czas wdrożenia u dewelopera umiejętności korzystania z tego
+ narzędzia to jest około 40-50 godzin.
+ Tak.
+ Tylko to nie jest te 50 godzin, że po prostu siedzisz i się uczysz przez 50 godzin,
+ tylko pracujesz z tym na co dzień przez 50 godzin.
+ Dokładnie tak jest.
+ I po tych 50 godzinach przebijasz już ten mur.
+ Już wiesz jak z tym działać, już wiesz jak z tym pracować.
+ Tak, 40-50 godzin się bierze z jakiegoś raportu, który gdzieś tam testował deweloperów.
+ Pewnie znacie go po socialach leciał jako, że "AI spowalnia deweloperów".
+ To był ten tytuł, po czym się zaczynało wczytywać, że większość deweloperów
+ to tam w ogóle nie widziało tego AI na oczy i tylko jeden tam miał ponad 40%.
+ Jego wydanie się faktycznie było dużo większe.
+ Olek się zaskoczył, bo akurat Andrzej mówił o 40-50 godzinach mojej empirecznej pracy.
+ Więc dobrze, że ten raport się zgada z tym co ja robię.
+ No widzisz, ja właśnie znam z tego raportu.
+ On szerokim echem się przez social media przewinął, że jakiś miesiąc, dwa miesiące temu.
+ Też kojarzę ten raport.
+ Ten raport też pokazał, że samo danie narzędzia nic nie daje,
+ tylko dopiero wyexpienie tego narzędzia.
+ To designer robi figmę, który nigdy nie korzystał z figmy.
+ To nie będzie od razu w tym robił wszystkiego.
+ To jest tak jak dalej wspomnę, 10 lat temu przechodziliśmy z notatnika do webstorma.
+ To jest dokładnie to samo.
+ Żeby faktycznie efektywnie korzystać z webstorma, trzeba spędzić tam trochę czasu,
+ nauczyć się tych wszystkich możliwości, jakie tam są, skrótów klawiszowych
+ i dopiero faktycznie po jakimś czasie jesteś w stanie efektywnie korzystać z tego narzędzia.
+ Gdyby wziąć jakiegoś juniora, który nigdy nie widział webstorma,
+ bo wiadomo, teraz wszyscy zaczynają od Visual Studio Code,
+ to pewnie by sobie ręce połamał i by klnął na czym świat stoi, bo nie da się tego używać.
+ Oleg, ale dokładnie tak jest.
+ Teraz widzimy to właśnie jak np. nasi PHP-owcy niektórzy przechodzą na Visual Studio Code ze względu na AIA.
+ Tylko właśnie te 40-50 godzin to jest czas wliczony w to, że musisz przejść albo na A - narzędzie, którym jest nowy idee,
+ albo B - nauczyć się też nowego procesu pracy z tym narzędziem.
+ To jest to, co powiedzieliśmy na samym początku. Dużo osób, większość deweloperów.
+ Jak powiemy, jak korzystać z AIA i czy korzystać z AIA, to powiedzą, tak korzystam.
+ Zadaję czasami pytania, jak by coś zrobił.
+ Nie pytania "zrób mi to za mnie", tylko "jak byś to zrobił, żebym ja to mógł zakłodzić".
+ A my właśnie potrzebujemy, żeby to było na odwrót.
+ Że ja wiem, jak to zrobić, albo zapytam się innego narzędzia, a potem mówię "zrób to tak". Koniec.
+ Albo "powiedz mi, jak to zrobisz i ja ci to zaakceptuję, albo nie".
+ Tak, albo to jest jeszcze inne flow.
+ Generalnie chodzi o to, żeby w tym czasie, w tych 40-50 godzinach sobie to potestować.
+ Rozumiem, że wszyscy na to patrzymy jak na ryzyku, bo ja np. widzę po projektach, że dajemy narzędzie...
+ Nie mamy czasu, stary. Mamy sprint, musimy dowiedzieć, jak mi dajesz takie rzeczy jeszcze.
+ To jak bieganie z tą pustą taczką. Czemu biegasz z pustą taczką?
+ Nie ma czasu, kiedy załadować. To jest dokładnie to.
+ I dokładnie tak jest. I teraz wiecie, jeżeli tak na to będziecie patrzeć, to ten pociąg wam bardzo daleko odjedzie w którymś momencie.
+ Bo wszyscy inni będą już na takim poziomie, że naprawdę będą w stanie wykorzystywać to efektywnie.
+ No i pomimo, że teraz trzeba sobie tak spojrzeć trochę z innej perspektywy.
+ Ktoś może być teraz najlepszym deweloperem, najszybszym, najbardziej efektywnym deweloperem w firmie.
+ Za chwilę przyjdzie ktoś, kto był średniakiem, ale zaczął tak wykorzystywać AI, że wydajnościowo będzie na tym samym poziomie.
+ Nie mówię, że wiedzą, ale wydajnościowo będzie prawdopodobnie na tym samym poziomie.
+ Tak. I wtedy będzie moment, gdzie ci sceptycy, którzy są bardzo dobrze i bardzo szybcy, będą się musieli przełamać od tego AI.
+ Będą się musieli przełamać.
+ To są przypadki i też powiedziałem właśnie, że poczekaj, niech ci wolniejsi go dogonią, to się przekona.
+ A mieliśmy kilka takich przypadków u nas, osoby, które jeszcze w czerwcu, lipcu mówiły "nie, nie, nie, AI nie działa, nie działa".
+ Obecnie mają 90% kodu generowanego AI-em u siebie. W sensie sami generują to.
+ Sami używają i mówiłem, że w życiu już nie wrócą do takiego normalnego kodzenia.
+ Myślę, że tym akcentem możemy domykać ten projekt, ten projekt też, ale ten odcinek.
+ Myślę, że taka główna wiedza z tego odcinka, to tak naprawdę jest to, żeby właśnie eksperymentować.
+ Tak. Wziąć, popracować z tym, podenerwować się właśnie na początku na to, jak AI daje kod.
+ Popisać jakieś instructions, żeby właśnie poprawić tę wiedzę. Czasem nawet warto czasami napisać coś samemu
+ i potem powiedzieć AI-owi "hej, tu jest poprawny przykład korzystania z tego, wykorzystuj to".
+ Ja na przykład tak korzystam w przypadku nowych bibliotek.
+ Sam konfiguruję, a potem mówię mu "tu masz przykład jak z tego korzystać, rób to dokładnie tak samo".
+ No to ja bym dodał jeszcze właśnie tak jak się wydaje, to co już tutaj powtarzaliśmy ciągle, że ta wiedza jest mega potrzebna.
+ To jest to, co Olek powiedział. To wy jesteście tym architektem, który sprawdza tego junior-developera, co robi.
+ Więc tutaj taka mała uwaga, żeby się nie zatracić w tym AI-u i nie przestać zdobywać tej wiedzy,
+ bo w pewnym momencie możecie się gdzieś potknąć. Nie będziecie w stanie tego skonfigurować.
+ Tak. I nagle się okaże, że ta wydajność znacząco spada, bo teraz to jest coś dla nas znanego.
+ Wiemy "okej, to jest okej, to nie jest okej, jakby popraw to, bo robiliśmy to przez lata".
+ Jak zapomnimy o tym, to się cofniemy troszeczkę do poziomu tych użytkowników biznesowych, którzy korzystają z CloudCode'a do wygenerowania prostych rzeczy,
+ no ale potem się potykają na tych bardziej skomplikowanych i nie wiem, usuwają sobie całą bazę danych przypadkiem na produkcji.
+ No i tak. Dokładnie tak może być. Dlatego jednak dalej zachęcamy do takiego normalnego uczenia się, pozyskiwania wiedzy,
+ a jednocześnie równolegle odpalić Copilot'a, Kursora, zacząć tutaj na jakimś projekcie działać, przejść przez ten pierwszy mur
+ i tak odblokować sobie tą taką bardzo fajną wydajność i można wręcz powiedzieć, dla wielu to może być wejście w świat mocno full stack'owy wręcz.
+ O, to jest dobre, to jest dobre.
+ A jeśli nie wiecie co zrobić, spróbujcie sobie na przykład jakieś własne DevTool'e porobić.
+ Coś, co wiecie, nie wiem, korzystacie online albo macie jakieś płatne rzeczy, spróbujcie faktycznie wygenerować takie narzędzia do waszej pracy właśnie z AI'em.
+ Tak, jak kiedyś wam brakowało czasu albo nie chciało się czegoś robić, bo wiedzieliście, że to zajmie tam 3 miesiące, dużo z tych rzeczy teraz zajmie 2 dni.
+ Także weekendzik i możecie sobie...
+ Dokładnie, weekendzik najlepszym czasem eksperymentów, więc myślę, że tym punktem możemy domknąć ten odcinek. Dzięki wielkie i do usłyszenia.
+ Dzięki, na razie.

@@ -1,0 +1,244 @@
+ Witam Cię w podcaście "Tabby vs. Spacie".
+ Miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim.
+ Dzielimy się wiedzą i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef działu front-end The Software House.
+ Dzisiaj mamy temat dość ciekawy, bo odejdziemy od tematu front-endowych,
+ które tam ostatnio często poruszaliśmy.
+ Teraz wyjdziemy na prawdziwy backend, na taki brutalny backend bym powiedział,
+ wręcz nawet na infrastrukturę.
+ No bardziej brutalnie już się raczej nie da, ale zobaczymy.
+ Dokładnie.
+ Bo dzisiaj fajnie by było pogadać o tematach związanych z serverless i konteneryzacją.
+ Czyli jak tak naprawdę, które z tych rozwiązań ma obecnie większy sens,
+ albo które ma przed sobą bardziej świetlaną przyszłość.
+ Ok, no to mówisz fajne rzeczy, dokeryzacja, serverlessy.
+ Ale Adam, czy Ty nie pamiętasz czegoś takiego jak FTP?
+ Jasne, że pamiętam.
+ Znaczy, za naszych czasów, czasów dinozaurów, to oczywiście było,
+ że każdą stronkę deployowało się po prostu FTP.
+ Miałem wg. Total Commandera, najlepszy możliwy program ever.
+ I co, wchodziło się tylko na VPC, nie, nie VPC, kurde, VPS-a, tak, to się nazywało VPS.
+ Wchodziło się na VPS-a i co, i od razu upload.
+ Wyrzucasz, działa, modlisz się po drodze, żeby się jakieś tam, nie wiem,
+ nie były problemy synchronizacyjne, bo cały plik się wtedy traciło.
+ Dokładnie, no, o, piękne czasy.
+ No, znaczy piękne jak piękne, ja to trochę gorzej wspominam w którymś momencie,
+ bo zawsze był ten dreszczyk trochę emocji, że dopóki się miało jeden projekt
+ i trzeba było go postawić lokalnie, po to, żeby sobie tak lokalnie robić,
+ zresztą lokalny development w tamtych czasach.
+ Tak jest, chociaż ja ci powiem, ja też, żeby sobie zasymulować prawdziwy development,
+ a nie lokalny, to obok swojego komputera miałem postawiony jakiś stary komputer
+ z Linuxem, do którego normalnie się łączyłem FTP-em, żeby mieć chociaż trochę pewności,
+ że to potem będzie działać, nie?
+ No to widzę, wiesz, zaawansowane podejście, natomiast, no, ja pamiętam, że, no dobra,
+ w którymś momencie ten lokalny development się pojawił, natomiast, no, nie wyglądał,
+ nie wyglądał on tak jak teraz, na pewno nie był tak, powiem, przyjemny, nie?
+ Trzeba było wszystko sobie samemu poinstalować na swoim komputerze,
+ jeżeli trzeba było wgrywać jakąś bazę danych, trzeba było ją zainstalować,
+ jeżeli potrzebowałeś serwer HTTP, trzeba było go zainstalować.
+ Wyobraźcie sobie, że teraz, wiecie, każą wam postawić backend, jakieś aplikacje
+ opartej o mikroserwisy czy o coś i musicie wgrać sobie Rabitta, Reddisa, Postgresa
+ i jeszcze jakiegoś Elastic Searcha.
+ I wszystko to skonfigurować, żeby razem działało i w tej samej sieci.
+ Tak, dokładnie, zero żadnych, żadne skrypty, robicie to ręcznie, nie?
+ Tak dokładniej wyglądał development w przeszłości.
+ Znaczy, to mi było fajne, wiesz, o co chodzi, wiesz, jak to dawało radości, jak to zaczęło działać?
+ Znaczy, to wydaje mi się, że dawało coś, pewien inny aspekt, że wszyscy wiedzieliśmy,
+ jak coś działa, bo sami musieliśmy to pierw poustawiać, lokalnie pokonfigurować,
+ a nie, że dostaliśmy jakiś black box i voila, i działa, nie?
+ Natomiast pamiętam, ile było z tym problemów.
+ Tak, no ja żartuję, że to były fajne czasy, no to było naprawdę katorżnicza praca czasami.
+ Dokładnie, wiecie, wyobraźcie sobie sytuację, gdzie, no, pracujemy w różnych projektach,
+ potrzebujemy odpalić dwie bazy danych w różnej wersji.
+ Teraz jak to odpalamy, to co, wszystko jest odizolowane, kontenery i nie ma problemu,
+ ja mogę mieć 10 baz, każda w innej wersji będzie działać, nie?
+ Wtedy to był mega problem, żeby na jednym urządzeniu, na jednym komputerze mieć wgrane,
+ na przykład, nie wiem, Postgresa teraz w wersji 10 i Postgresa w wersji tam, nie wiem, 9 i 8.
+ A musiałeś tak mieć wgrane, nie było, nie dało się tego ominąć, nie?
+ No, a teraz co, w którymś momencie pamiętam, zrobiliśmy pewien krok do przodu, nie?
+ Wyjawiły się narzędzia, które pomagały nam właśnie prowizjonować, przygotowywać pewne,
+ tak naprawdę przejęły za nas pewną odpowiedzialność, setupowały pewne rzeczy, nie?
+ Ja pamiętam Vagranta.
+ Tak, Vagrant był super.
+ Pamiętam też, bo Vagrant tak naprawdę co, stawiał wijemki, nie? Virtual boxy.
+ Ja pamiętam też właśnie dużo firm, które właśnie wykorzystywały bardziej maszyny wirtualne, nie?
+ Pamiętam też, jak po raz pierwszy wchodził, teraz jak to się nazywało?
+ Ansible to była jedna rzecz, ale też pamiętam, że był szef i pamiętam, że był chyba Puppet przed Ansible.
+ To były tak naprawdę co, takie narzędzia do oskryptowywania tego, co ma się wydarzyć na doprowizjonowania już samej infrastruktury, nie?
+ Albo bardziej tego, co ma być wgrane, że zamiast klepać ten kod, to nie, to odpalałeś sobie Ansible, jakiś skrypcik, pyk, on setupował ci,
+ instalował ci postgresa, baski i tak dalej i tak dalej, nie? Coś, co teraz, no dawno nie musiałem tego robić, tak powiem, nie?
+ No, natomiast co? W którymś momencie, przechodzimy już do takiego czasu obecnego, czasów obecnych, wchodzi doker.
+ O tak. Zbawienie lub znienawidzona rzecz przez deweloperów.
+ No, dokładnie. Z jednej strony super fajne narzędzie, nie? Które sprawia, że te nasze środowiska są na tyle proste do postawienia,
+ że jedną komendą doker compose up i co? I wszystko działa, nie?
+ Na back-endzie.
+ No, na back-endzie. Na front-endzie w sumie ten doker wydaje mi się, że się tak mocno nie zakorzenił, przynajmniej jeszcze.
+ Problemy z live reloadem i jakieś tam inne rzeczy i to gdzieś zawsze nas powstrzymywało przed ogarnianiem tego, nie?
+ Natomiast to jest też coś, czego wydaje mi się, że nie uciekniemy, nie? Bo doker tak mocno, konteneryzacja tak mocno się zakorzeniła w naszym świecie,
+ że pewnym takim standardem stało się pytanie, OK, czy apka jest konteneryzowana, nie?
+ Czy jak szybko postawię to środowisko? A jeżeli nie jest konteneryzowana, to pierwszym krokiem będzie, OK, trzeba to skonteneryzować.
+ No, dokładnie. Bo wszyscy muszą to uruchomić, nie?
+ No. I widzę, odkąd przychodzimy z SSR-a, w ostatnich odcinkach, które o tym gadajmy, to właśnie ten doker na front-endzie też będzie się pojawiać, nie?
+ Tutaj patrzę pod względem gdzieś tam, wiesz, czystego Reacta czy coś. To nie wnosi nam to po prostu żadnej takiej wartości, żeby to...
+ No, dokładnie, nie? Wtedy to prawdopodobnie nawet nie ma sensu, to jest dodatkowa komplikacja, nie?
+ Ale faktycznie przy Nextie, SSR-ze to już jest warte rozważenia, nie?
+ No, ale tak czy siak można powiedzieć, myślę, że tutaj się zgodzimy, że doker po pierwsze to jest tak swoją drogą pewna... pewna umiejętność, pewna kompetencja.
+ Konteneryzacja tak szeroko pojęta, którą warto sobie posiąść i warto się tego nauczyć, natomiast z drugiej strony to jest też coś, co dla...
+ Wydaje mi się, że dla deweloperów to jest skomplikowany temat. Jest to... ma pewien próg wejścia, nie? Który...
+ No, trzeba się tego nauczyć, nie? To nie jest tak, że sobie klikniesz dwa razy, zainstaluj i już działa, bo musisz trochę wiedzieć, co tam się dzieje, trochę wiedzieć, jak przekonfigurować sobie tego compose'a pod siebie czy coś.
+ Ja generalnie fajnie, że powiedziałeś właśnie teraz compose, nie? Bo ja nauczyłem się, że dzielę deweloperów na trochę dwie grupy, tak?
+ Teraz się boję, do której mnie zaliczysz.
+ Zaraz się przekonamy. Jest grupa osób, która używa właśnie doker compose'a i wie, jak to używać, wie, jak to działa, nie? Potrafi modyfikować, ale...
+ O, dzięki to ja jestem w tej grupie.
+ Dla mnie to są właśnie bardziej te osoby, które wykorzystują dokera do celów deweloperskich, natomiast jest druga grupa. Dla mnie to są ci prawdziwi specjaliści.
+ A, nie, nie.
+ Sorry, Andrzej, zaraz zobaczymy, czy tutaj jesteś.
+ Mianowicie, ktoś musi zrobić te obrazy dla tych aplikacji i żeby można było użyć czegoś w doker compose'ie, to pierw trzeba stworzyć dokerfile'a.
+ I okazuje się, że grupa doker compose'a, użytkowników doker compose'a jest o wiele większa, niż grupa osób, które potrafią robić konteneryzację, nie?
+ Czyli tak naprawdę stworzyć od zera dokerfile'.
+ No tutaj na pewno musiałbym doczytać, nie?
+ Dlatego są fajne kursy, potem ci podeślę. Popracujemy nad tym, nie?
+ Ale tak jak mówię, bardzo wartościową umiejętnością, często niepotrzebnie łączoną z zespołem dev'ów, z moim zdaniem, jest umiejętność konteneryzacji aplikacji od zera, nie?
+ Jak prawidłowo przygotować obraz, który będzie działać zarówno na produkcji, jak i na środowiskach lokalnych i stagingowych, nie?
+ Nie, okej, to robiłem parę razy, zdarzyło mi się, ale fakt faktem nie zagłębiałem się w to jakoś super gdzieś tam, wiesz, mocno.
+ Także fajna umiejętność na pewno.
+ Umiejętność fajna, wymagająca czasu, żeby się nauczyć. I właśnie to jest coś, co ma rozwiązać generalnie ten szeroko pojęty serverless, nie?
+ Bo konteneryzacja to jedno, natomiast wchodzimy tu w tematy teraz, co zrobić, żeby ten development był szybszy, żeby deployment był mniej problematyczny, żeby deweloperzy nie musieli kombinować, tylko po prostu mogli się skupić na dostarczaniu wartości.
+ Okej, dobra, dobra. Tylko teraz tak, jak słyszę Docker, to wiem, że to jest coś, co każdy sobie szybko uruchomi na swoim komputerze, ale jak słyszę serverless i wiem, że to działa w chmurze i tak dalej, mamy tam jakieś funkcje i mam flashbacki teraz z uruchamiania tego, wiesz, lata temu na lokalnym środowisku, a jak to wygląda w przypadku serverlessa?
+ - Jeżeli chcemy to uruchomić u siebie. - Pierwsze, że zaczniemy od tego, żeby zdefiniować to pojęcie serverless, bo to jest też często mylone, bo serverless to jest bardzo szerokie pojęcie, nie?
+ Na przykład EC2 na AWS, czyli, wiesz, kupmy sobie serwerek, taki coś, jak jakiś droplet na DigitalOcean, to też jest serverless. To jest poziom, o ile dobrze pamiętam, infrastructure as a service, że po prostu zamiast mieć swojego serwera postawionego pod biurkiem i musieć tam wszystko instalować, zarządzać, to oddajemy ten poziom infrastruktury do jakiegoś prowadzenia.
+ To jest bardzo ważne, bo to jest taki pomysł, wiesz, żeby sobie weiderach chmur jest, żeby on sobie tam tym zarządzał, on sprawia, że ten sprzęt jest aktualny, że to po prostu działa, a my mamy sobie tylko zarządzać tą instancją, nie? Idąc dalej, potem mamy coś takiego, co się nazywa platform as a service, nie?
+ Function as a service to przykładowo będzie takie narzędzie, jak Elastic Beanstalk, nie? Czyli my dajemy gotowy kod, a tam pod spodem się dzieje magia, która to wszystko setupuje i nagle, voila, ta aplikacja działa tam jednym kliknięciem, nie?
+ Teraz idąc jeszcze dalej, w którymś momencie dojdziemy do tego najwyższego poziomu abstrakcji, który najczęściej nazywamy serverless, czyli function as a service.
+ To są wszystkie Azure Functions, Cloud Functions, nawet Cloud Run będzie do tego zaliczany i między innymi też AWS Lambda, nie? I dla wielu pojęcie serverless to jest właśnie to i załóżmy, że w tym dzisiaj dokładnie tak będziemy to nazywać, że serverless to jest to.
+ Więc, gdybyśmy byli na poziomie infrastructure as a service, to postawienie lokalnie wszystkiego nie jest problematyczne.
+ No dokładnie, no.
+ Natomiast postawienie serverlessa lokalnie, takiego prawdziwego serverlessa, w pewnych sytuacjach będzie możliwe, w pewnych już nie.
+ I teraz o co tutaj chodzi? Dopóki wykorzystujemy takie usługi, powiedzmy, no dość proste, nie? Na przykład budujemy jakieś proste API, takiego typowego cruda, który komunikuje się z BASCOM, nie?
+ Nie wykorzystujemy żadnych specjalnych usług danego providera, to bez problemu postawimy to obecnie lokalnie, nie?
+ Serverless Framework automatycznie pozwala postawić, odpalać API w wersji offline.
+ OK.
+ SAM, Serverless Application Model, taki twór AWS-a stworzony pod Lambda, pod Development Lambda również posiada w pełni lokalne środowisko, a co więcej te narzędzia fajnie wylułowały.
+ Jakiś czas temu trafiłem na coś takiego, jak model hybrydowy, model hybrydowy lokalnego developmentu i to jest, powiem Ci, to jest świetne.
+ To działa jak webpack, tyle że synchronizuje Ci dane bezpośrednio z providerem chmurowym. Jest taki tool, nazywa się Serverless Stack i obecnie też Serverless Application Model, chyba z dodatkiem Accelerate, niedawno to ogłosił AWS na swojej konferencji, pozwala właśnie na taką synchronizację real-time bezpośrednio z Lambdami.
+ To znaczy, że jak ja coś zmienię w swoim kodzie, to to po chwili jest deployowane w tle jako div i od razu mogę odpalić moje API w chmurze i działa.
+ No, brzmi super.
+ I to naprawdę działa tak. Ztestowałem to, natomiast pamiętajmy, nie jest to jeszcze jakaś taka wersja super, ekstra, to nie jest webpack, który ma tam, nie wiem, 4-5 lat.
+ Ok, dobra. Dobra, no brzmi, powiem Ci mega, nie? Tylko powiedz mi teraz jaki jest próg wejścia, jeśli miałbyś porównać Docker versus właśnie takie wejście w Serverless'a.
+ I tu, moim zdaniem, jest pewna znacząca różnica, nie? Bo z Docker'em jesteśmy już za pan brat od wielu lat, nie?
+ To znaczy, że jest on ustawiony, ten mindset tworzenia aplikacji skonteneryzowanych jest już znany praktycznie wszystkim, nie?
+ I to powoduje, że raczej łatwo nam jest znaleźć ludzi, którzy byliby w stanie to dewelopować w taki, a nie inny sposób, co nie?
+ Serverless jest mniej znany. Natomiast jeżeli cofnę się do TSH 5 lat temu, kiedy wprowadzaliśmy Dockera, to uważam, że szybciej udało nam się wprowadzić Serverless'a niż Dockera.
+ Ok. Że o wiele łatwiej każdemu było zrozumieć jak działają funkcje i pewne ich ograniczenia niż nauczyć ludzi jak działa Docker Compose, jak działa ta konfiguracja Docker Compose'a, jak działa konfiguracja, jak działa Docker File.
+ Zresztą, no bądźmy szczerzy, nawet teraz nie każdy potrafi na tym samym poziomie zrobić konteneryzację, przeprowadzić, nie?
+ Dobra, ale czy jesteśmy w stanie sobie tego Dockera w ogóle gdzieś tam pominąć w naszej karierze i dając się tylko Serverlessem? Wydaje mi się, że nie.
+ Nie, moim zdaniem tego nigdy nie zrobicie i nie ma sensu się specjalizować. To są, to są tematy, które będą szły razem. Głównie przez to, że są miejsca, gdzie konteneryzacja jest overkill'em.
+ Przykładowo, jeżeli chcecie postawić jakieś API, które wiecie, że nie będziecie, nie będzie wykorzystywane 24 godziny na dobę, nie? Nie wiem, jesteście systemem wewnętrznym jakimś, albo jakimś back-office'em, który wiecie, że wasze godziny pracy to jest, nie wiem, od 8, od 7 do maksymalnie 18, to trzymanie cały czas załączonego servera 24 godziny na dobę.
+ A nie da się go jakoś wyłączyć po prostu? Do tego zaraz dojdziemy, ale to właśnie też będą usługi w pewien sposób nie serverlessowe, nie? Natomiast trzymanie takiego servera jest problematyczne, nie? I to jest koszt.
+ Z drugiej strony, w większości przypadków, jeżeli nie mamy odpowiednio zrozbudowanej, czy to kultury DevOps, czy osób, które mają już doświadczenie z deploy'owaniem, to ciężko będzie tak naprawdę komuś o ciebie wejść i po prostu tą aplikację postawić. Taka jest prawda, nie?
+ Z drugiej strony mamy serverless, który… w internecie jest ogromna ilość fajnych starterów, w razie czego też mogę pochwalić się, że my też mamy fajny starter, nie? Ale tych starterów jest o wiele więcej.
+ Nawet domyślna konfiguracja serverless framework'a, ona jest gotowa, żeby dodać jedną funkcję z jakimś tam endpointem i wpisać sls deploy koniec. I to API jest w chmurze, już dostępne, już ci działa od razu, nie?
+ Zmieniasz coś, robisz znowu deploy, nie? I znowu działa, nie? Jeżeli potrzebujesz postawić jakiś aspekt infrastruktury, jakąś tabelkę w Dynamo, czy gdzieś, to tworzysz pewną konfigurację w tak zwanym cloud formation, albo w Terraformie.
+ W Terraformie jest bardziej zaawansowany, okej, więc większość używa jednak cloud formation tutaj, przynajmniej na starcie. I masz tą tabelkę. I generalnie serverless oddaje w ręce developerów całą odpowiedzialność za tą apkę.
+ To pozwala bardzo szybko to setupować i jest jeszcze jeden fajny benefit. Ile ci zajęło postawienie, nie wiem, wiesz, mamy, budujemy apkę, nie? Stawiamy staging, nie? I nagle przechodzisz do, w którymś momencie do takiego etapu, że hej, kurde, przydałyby nam się z 2, 3 środowiska testowe.
+ No dobra, wiem do czego zmierzasz. Nagle to jest problem, nie? Tak, no to się robi problem. Tak, jeżeli nie mamy infrastructure as code, to nawet jeżeli mamy, to jednak postawienie tych środowisk trochę zajmie, nie?
+ Wiesz, ile mi to zajmie w serverlessie? No nie mam pojęcia, ale pewnie powiesz, że 2 sekundy. No może nie 2 sekundy, ale myślę, że z 5 minut potrzebuję, nie? Nie, no to jest super.
+ Nie wiem, ile deploy będzie leciał, nie? Natomiast jeżeli deploy leci 5 minut, to tyle potrzebuję, nie? Bo po prostu zrobię sobie SLS deploy, zmienię stage tak zwany, że, nie wiem, nazwę go development1 i on się setupuje momentalnie, nie?
+ To jest ta różnica, nie? Natomiast to ma swoje wady, bo wiesz, serverless nie nadaje się do wszystkich APEC.
+ No właśnie to było moje pytanie, czy tak naprawdę jesteśmy w stanie wszystko zrobić na tym serverlessie, czy on zawsze będzie taki super?
+ Serverless ma, większość providerów ma swoje indywidualne ograniczenia, dla przykładu AWS na jednym koncie potrafi trzymać maksymalnie 75 GB w LAMP, jeżeli dobrze myślę i jednocześnie tak stale odpalonych non stop może być maksymalnie 1000, nie?
+ OK, dobra. Ale tutaj, no to mi się od razu tutaj włącza LAMP-ka. A co z aplikacjami hybrydowymi? Część na LAMP-dzie, część na dokerze, część, nie wiem, co tam jeszcze możecie sobie wymyślić na tym back-endzie, czy to ma sens i prawo bytu i to jest takie prawidle, że tak robimy, nie?
+ Właśnie, apki hybrydowe, czyli łączenie ze sobą serverlessa z konteneryzacją, a nawet, bo wróćmy jeden krok wcześniej, pisać funkcję, ich wcale nie trzeba pisać takim czystym, to nie jest tak, że nie można jako funkcję odpalić kontenera, możesz tak naprawdę skonteneryzować swoją funkcję.
+ A, czyli to jest to moje wyłączanie serwerów, zaraz do tego dojdziemy? Nie, teraz idziemy dalej. To tak naprawdę pierwszy poziom to jest, że tak, dowolną funkcję możesz sobie skonteneryzować i technicznie wtedy mogę tak sobie skonfigurować do kilku pałza, że one będą odpalalne z poziomu, tak, po prostu, nie? Że nie będę nawet musiał mieć serverless framework, a po prostu będę tam pchać pewne dane i one będą automatycznie przychwytywane i przetwarzane, nie? Potem jest poziom wyżej.
+ I to są usługi serverlessowe, które nie wszystkie z nich są oznaczone jako function as a service, niektóre będą na poziomie trochę wyższym, znaczy trochę niższym, przepraszam, chodzi o usługi, które pozwalają wam odpalać kontener, ale w taki sposób, że to nie wy zarządzacie w pełni skalowaniem, tylko one też są skalowane automatycznie.
+ Okładowo Cloud Run to jest taka usługa z GCP, która jak widzi, że przez 5 minut nie było ruchu na waszym kontenerze, to go wyłącza, a bardziej może nie wyłącza, tylko wycisza, że nie płacicie aż tyle już za niego, tam jakieś grosze, moment kiedy zostanie sygnał to moment od razu powstaje.
+ I to nie jest tak, że to zajmuje, nie wiem, tam 10 sekund, to zajmuje tam, nie wiem, z 500, 600 milisekund, więc będzie zauważalny ten peak, ten moment, natomiast pozwala wam to wyciszać.
+ I takich usług jest więcej, przykładowo nawet bazy danych teraz tak działają, Aurora Serverless, baza danych od AWSa, która może symulować MySQLa, Postgresa i chyba jeszcze MSSQLa, nie jestem pewien teraz.
+ Ok, i jak tam wtedy jest z rozliczaniem tego, rozliczasz ten właśnie faktyczny czas jak to pracuje? Tak, tak i plus czas za storage danych, nie, ale to są grosze, nie.
+ To brzmi jak świetne rozwiązanie do małych aplikacji. To jest świetne do małych APEC, APEC, które nie wymagają dużej wydajności na dzień dobry i ogólnie środowisk deweloperskich.
+ I na tej samej zasadzie działa taki system, taki nowy serwis AWSowy, uprunner. Moment, kiedy nie jest, nie działa, moment, kiedy przez 5 minut nie dostał żadnego requestu, uprunner ogranicza zasoby zużywane przez instancje do minimum.
+ To minimum to nie jest 0, to jest na tyle mała wartość, że jeżeli odpalicie tam krona jakiegoś, to raczej nie chcecie tego robić, bo tick procesora będzie na tyle rzadki, że generalnie to chyba będzie działać 200% wolniej, 300% wolniej, coś koło tego. Ta różnica jest zauważalna, nie?
+ Dobra, okej, a jak to się ma na przykład, powiedzmy, nie, już ma tą swoją aplikację i tak dalej, coś tam ładnie wszystko usypia, jak się to ma, jeśli chodzi o rozproszenie użytkowników, którzy z tego korzystają, czyli dostępność tego, nie wiem, wiesz o co mi chodzi, jeżeli jest to uruchomione w jednej części świata, nie wiem, jest to leży sobie gdzieś tam w Niemczech, w bazie gdzieś tam Amazona i nie wiem,
+ i nagle ktoś z Australii wchodzi, to u niego też się to osobno odpala, czy to jest jakoś…
+ To generalnie wchodzimy w tak zwany edge computing już, nie? I to niezależnie czy to będzie serverless czy doker, to da się załączyć i będzie działać podobnie, nie? To znaczy dawniej, żeby osiągnąć takie coś, to musielibyśmy znaleźć jakieś data center w danym kraju, tam…
+ Wiesz, ja patrzę przez pryzmas front-endu, przez CDN-y i tak dalej.
+ No tak, no i właśnie, nie? Obecnie coraz częściej da się zrobić taki myczek, że rzeczy są hostowane albo w wielu regionach, albo wręcz pewne obliczenia przenosimy właśnie na te edge'e, do tych lokalizacji, które są najbliżej, przykładowo my w Polsce nie mamy regionu AWS'owego, ale mamy dwa edge'e i dużo rzeczy, które byśmy chcieli odpalić i jesteśmy w stanie odpalić właśnie na tych krawędziach,
+ będzie odpalane albo w Warszawie, albo w Krakowie, nie? Tak praktycznie chwilę od nas, więc można mieć takie złudne wrażenie, że to działa… ten region był u nas w pewnych sytuacjach, nie? I właśnie najczęściej to jest wykorzystywane do front-endu, nie? Bo właśnie CDN-y, w ogóle dużo CDN-ów ostatnio odpaliło swoje usługi, które właśnie są funkcjami, nie?
+ Na przykład wiem, że Cloud layer odpalił funkcję, oni to chyba tam nazywają jakiś worker, coś w tym stylu, ale generalnie to są normalne funkcje, które można po prostu sobie odpalić, jakąś tam logikę uruchomić, która się ma wykonać w konkretnej sytuacji, nie?
+ Natomiast, co ja mówię, przyszłością raczej takiego developmentu to jest jednak model hybrydowy, że w miejscach, gdzie funkcje się nie sprawdzają, prawdopodobnie będziemy mieli konteneryzację Kubernetes, może ECS, uprunner, no przeróżne tak naprawdę rozwiązania w zależności od tego, jaki to jest provider,
+ ale pewne aspekty, zamiast kombinować i budować tak naprawdę coś, wymyślać koło na nowo, bądź musieć zarządzać pewną infrastrukturą, będziemy sobie przenosić po prostu albo do zarządzalnych serwisów, nie? Albo będziemy właśnie je robić na lambdach.
+ Ok, dobra, ale ja tu mam dobre pytanie, bo mówisz tutaj o providerach i mówimy tutaj o funkcjach. Czy mogę sobie je tak łatwo przerzucać właśnie, nie wiem, tutaj mam lambdę na AWS, tutaj mam coś tam na Google i tak dalej?
+ I teraz to znowu zależy, nie? Bo patrz, jeżeli na przykład zdecydowałeś się, że twoje funkcje są skonteneryzowane, to przeniesienie ich z jednego providera, a przynajmniej logiki tych funkcji z jednego na drugi nie jest aż takie trudne, natomiast będzie wymagać tak jakiś zmian, bo nie ma czegoś takiego jak ustandaryzowane wejście do funkcji, nie? Nie ma czegoś takiego, to nie istnieje.
+ Każdy provider ma swój model, swój schemat danych, które wysyła, więc i tak będzie trzeba ten punkt wejścia zrobić na nowo. Natomiast tutaj znowu wchodzimy w taki ciekawy temat, który myślę, że kiedyś musimy poruszyć, czyli po co nam właściwie architektura warstwowa?
+ Bo odpowiedzią na to pytanie, żeby to robić efektywnie, jest właśnie podejście do architektury w taki sposób, żeby ta warstwa, która służy za integrację z providerem była jak najcieńsza i żeby w ogóle ona istniała i była odseparowana od tej warstwy, nazwijmy to, całej aplikacji, nie? Jeżeli tak to zrobisz, to to jest superproste, jeżeli tak nie zrobisz, no to raczej zostaniesz u siebie na swoim providerze.
+ Ok, czyli rozumiem, że providerów też nie zależy na tym, żeby to tak...
+ Był kiedyś taki popularny temat jak multi cloud, że wiesz, deployowanie tej samej aplikacji na różnych providerów, nie? Natomiast wydaje mi się, że ten temat trochę umiera, że już przestaliśmy to robić.
+ Część bardziej popularna jest łączenie ze sobą usług różnych providerów pod kątem jakimś tam biznesowym, nie? Że na przykład Google ma świetne BigQuery, to wykorzystujmy BigQuery do analityki, a główną część aplikacji na przykład miejmy na AWS, nie?
+ To jest dość popularne.
+ Dobra, a powiedz mi jeszcze, jeśli chodzi o serwisy takie jak Versel na przykład.
+ To jest też świetny przykład, bo właśnie taką potęgę serverlessa, dobra, tak mówię, potęgę serverlessa nad kontenerami, nie? Natomiast to prawda jest taka, że widać pewien trend, nie?
+ Ostatnimi czasy widać pewien trend, który się pokazuje. Gartner o tym mówił w swoim raporcie parę lat temu, pokazywał, tak trochę zwizualizował, że serverless jako rozwiązania
+ nie jest nawet na górce, na szczycie swojej popularności, że to dopiero rośnie. W ciągu dwóch lat my na przykład zauważyliśmy, że to jest prawda, bo mamy o wiele więcej projektów opartych o serverless.
+ I teraz to też widać właśnie wśród wszystkich dostawców usług, nie? Bo Cloudflare nagle ma swoje funkcje. Versel nagle wchodzi w temat deployowania Nexta na serverlessie i dodatkowo budowania swojej platformy, która wystawia funkcje,
+ które pod spodem są lambdami, żeby było śmiesznie, nie? Okazuje się, że AWS nawet w tym temacie kombinuje, ma Amplify'a, AWS Amplify, który Nexta, typowo frontowy, może nie typowo frontowy, ale generalnie stworzony pod front-end system, deployuje właśnie z pomocą S3 i serverlessa znowu, nie?
+ Jest takie rozwiązanie, na które ostatnio trafiłem, SuperBase. To jest taki system, który w pewnym stopniu pozwala nam zastąpić na przykład Firebase'a. Cały ekosystem mam na myśli Firebase'a, nie?
+ Jesteś dostępny w wersji open source. I teraz zgadnij w jaki sposób pozwala tam wykonywać jakieś operacje. Pomyślmy. Pewnie przez jakieś funkcje. Dokładnie. Żebyś wiedział. To mnie zaskoczyłeś.
+ Widać, że coraz więcej operatorów, providerów czy twórców jakichkolwiek systemów myśli o funkcjach. Czemu? Bo one są lekkie, są szybkie do napisania. Zazwyczaj działają jako swego rodzaju taki trochę middleware, nie?
+ Jest takie rozwiązanie jak Hasura, nie? Ciekawe rozwiązanie, które słyszył jako taki back-end for front-end, wystawiający automatycznie mapujące wam bazę na GraphQL'a, ale możecie też robić pewne customowe operacje, nie?
+ I te customowe operacje, jak chcecie dodawać, to jest normalny kod. I najszybszym sposobem, zamiast stawiać całą apkę, żeby ten kod, wiecie, można było odpalić, to napisać funkcję. I ją po prostu zdeplayować i podpiąć. Koniec. Tyle.
+ Ok. No dobra. Dla mnie, znaczy mnie przekonałeś, spoko. A jak byś miał teraz startować jakąś aplikację, to serverless czy jednak...
+ I to jest, dobra, to może trochę taki insight wewnętrzny. Większość nowych projektów, które startujemy w TSH, czy to wewnętrznych, czy dla naszych klientów, to jest serverless.
+ Ok.
+ Ale to nie jest serverless dlatego, że po prostu tak powiedzieliśmy, że to ma być serverless, tylko bierzemy pod uwagę wszystkie za i przeciw, nie?
+ Jest natomiast system nowy, który postawiliśmy jednak na kontenerach.
+ I teraz głównym wykładnikiem jest tak naprawdę wydajność i koszt. Jeżeli to jest aplikacja, która wiemy, że przez większość dnia, przez większość dnia mamy na myśli jakieś tam 16-17 godzin, musi być mega szybka, mega szybko odpowiadać, a jednocześnie nie chcemy wydawać fortuny na infrastrukturę, to wtedy wybraliśmy tak naprawdę kontenery.
+ Głównie przez to, że, wiesz, my mamy postawiony kluster kubernetsowy też, nie?
+ Ok.
+ Ewentualnie apprunner też jest dostępny dla nas, mamy bazę danych, którą możemy też wejść i czego sobie współdzielić, nie?
+ I wychodzi na to, że po prostu koszt dla nas tego będzie znośny.
+ Ok.
+ A jednocześnie wydajność będzie o wiele wyższa, bo w przypadku LAMP, gdybym chciał mieć taką samą wydajność, jak mam takiej standardowej aplikacji skonteneryzowanej, to żeby mieć to samo latency, musiałbym na pewno załączyć creszowanie i prawdopodobnie musiałbym załączyć też prowizjonowanie LAMP, tak żeby one były już wcześniej rozgrzane, żeby nie miały tego elementu, że, wiesz, jako uruchamiasz Lambdę, to ona tam musi, wiesz, odpalić się, trochę pogrzać, nie?
+ I dopiero jak, jak już jest gotowa, to...
+ O, szkoda, że nie poruszyliśmy tego tematu, zawsze mnie to właśnie zastanawiało, rozgrzewanie LAMP, to było zawsze, zawsze zabawne, uznajmy to za suchar.
+ No widzisz, trzeba, czasami warto je rozgrzać, na przykład jak Lambda już jest rozgrzana, no to potem w tym magicznym okienku, nieważne ile razy ją odpalić, to ona będzie działać mega szybko, nie?
+ Ok.
+ A teraz problem jest taki, że u nas w systemie ta wydajność jest mega znacząca, a nie mamy stabilnego ruchu. Jeżeli nie ma stabilnego ruchu, to ta Lambda nigdy nie będzie rozgrzana.
+ Ok, rozumiem.
+ Więc ja, jako użytkownik wielu z tych aplikacji, po prostu akurat w tych systemów najbardziej krytycznych, gdzie ta wydajność jest krytyczna, to raczej robimy je normalnie na kontenerach.
+ Ok, ok. Dobra, czyli jak zawsze w IT to po prostu zależy.
+ To zależy, natomiast tak, żeby dać mój punkt widzenia tak bardziej dokładnie, to większość rzeczy, które teraz budujemy, to jest naprawdę serverless.
+ I prawdopodobnie to jest coś, co warto, nieważne czym się zajmujemy, to warto już patrzeć na tą technologię i warto się jej uczyć.
+ Super. Mam już naprawdę ostatnie pytanie, a czy łatwo jest przejść z serverlessa na konteneryzację albo w drugą stronę?
+ Wydaje mi się, że łatwiej jest z konteneryzacji na serverlessa niż z serverlessa na konteneryzację. Próg wejścia do kontenerów jest większy, w szczególności te tematy devopsowe, te tematy związane z deploymentem itd.
+ Żeby tak naprawdę, nazwijmy to, mieć pełen pakiet, nie?
+ Jasne.
+ Wszystko tak naprawdę robić dokładnie tak samo jak robimy w serverlessie, to łatwiej jest po prostu przejść osobom, które już to umieją na serverlessa, niż osobom, które z serverlessa muszą przejść na dokera, nauczyć się konteneryzacji,
+ compose'a, dokerfile'i i potem jeszcze jak to wszystko potem deployować, nie? Bo deployment kontenera to nie jest doker deploy, tylko no niestety to jest wrzucenie obrazu gdzieś tam itd.
+ Jest to bardziej skomplikowane po prostu, nie ma co ukrywać.
+ Ok, czyli polecamy wam się nauczyć i tak tej kontenerizacji, bo na pewno się z tym spotkacie w pracy programisty.
+ Jak najbardziej, jeżeli idziecie w backend, a nawet jeżeli, nawet albo nie wiem, full stack'owanie się, to nie uciekniecie od tego tematu. To jest temat, który będzie wam potrzebny i będzie jeszcze bardziej rósł w najbliższych latach.
+ Także uczcie się tego, uwierzcie nam, że kiedyś było dużo gorzej.
+ No i było, było, było. Dobra, myślę, że na tym standardowo możemy zakończyć. Ja wszystkim wam dziękuję za wysłanie kolejnego odcinka.
+ Standardowo zapraszamy do wysyłania propozycji na podcast@tsh.io.
+ Dokładnie.
+ Recenzje, lajki.
+ Tak, właśnie nam trzeba na dole pod tym pisać jakieś komentarze na pewno itd.
+ Tak, my to wszystko tak naprawdę czytamy, na bieżąco staramy się reagować.
+ Też możemy was zaprosić na pewną nowość, którą ostatnio stworzyliśmy.
+ Stwierdziliśmy, że fajnie by było tak częściej móc z naszymi słuchaczami rozmawiać, a nie tylko zdalnie w komentarzach i mailowo.
+ Teraz to tylko my mówimy, a odpowiedzi otrzymujemy dopiero po emisji odcinka.
+ Dokładnie, więc wszystkich zapraszamy na nasze community dyskordowe.
+ Tak, brawo.
+ Wejść jest bardzo łatwo, wystarczy wpisać w przeglądarce tsh.io/programowanko
+ i dostaniecie automatycznie przekierowanie na naszego dyskorda, gdzie będzie o wiele łatwiej podrzucić też propozycje, pomysły,
+ co tak naprawdę, co warto, żebyśmy poruszyli w tym...
+ Tak, tam nas możecie też hejtować, jak będziemy chcieli, to będziemy tam, na miejscu będziemy mogli się jakoś podnieść.
+ Tak, dokładnie, będą dysy.
+ Więc jeszcze raz dzięki i do usłyszenia.
+ Dzięki, cześć.
+ [MUZYKA]

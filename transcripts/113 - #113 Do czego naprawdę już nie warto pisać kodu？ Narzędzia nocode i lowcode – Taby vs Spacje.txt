@@ -1,0 +1,239 @@
+ [muzyka]
+ Witam wszystkich w kolejnym odcinku Taby vs Spacie.
+ Adam Polak, Andrzej Wysoczański na codzienni w The Software House, gdzie budujemy fajne aplikacje webowe,
+ no a po godzinach całe to doświadczenie przelewamy w tym podcastie na naszych słuchaczy.
+ Andrzej, jest taki fajny temat, o którym kiedyś mówiliśmy.
+ Nawet chyba mieliśmy odcinek, albo przynajmniej zahaczaliśmy trochę.
+ Związany z pewnymi platformami, które mają sprawić, że zamiast coś budować kompletnie od zera,
+ to po prostu mogę sobie tam, wiesz, wyklikać, połączyć pewne rzeczy i mieć to zrobione o wiele szybciej.
+ WordPress.
+ Dokładnie. Dzisiejszy odcinek będzie w stu procentach o WordPressie.
+ W końcu musiał nastąpić ten moment.
+ Dobra, zajdźmy na ziemię, bądźmy poważni, mówimy tu o platformach do budowania rzeczy, no code, low code.
+ Tak, dokładnie. To jest dla mnie mega ciekawy trend ostatnimi czasy,
+ bo z jednej strony widzę obawę wielu osób, że no code, low code,
+ albo to kijowe, bo jakość słaba, a z drugiej strony mamy ten front osób, które mówią nie, nie, nie.
+ No code, low code to jest przyszłość. Są rzeczy, które o wiele lepiej zrobić właśnie w tych narzędziach,
+ niż babrać się w brudnym kodzie, próbować coś budować przez tonne lat.
+ No tak. Znaczy ja uważam, że prawda jak zawsze leży gdzieś po środku.
+ Dokładnie.
+ Bo faktycznie budowanie wszystkiego i wszystkich aplikacji na no codach, low codach
+ mogłoby być pewnego rodzaju utopią, ale wspieranie się tym jest jak najbardziej OK.
+ Wiesz, ja pamiętam parę lat temu, byłem bardzo niechętny do tych narzędzi.
+ Natomiast ostatnimi czasy, odkąd, wiesz, widzę taką pewną ewolucję, że te narzędzia też się zmieniły.
+ To już nie jest tak toporne, jak bywało. Są pewne zastosowania, gdzie na przykład o wiele chętniej
+ korzystam z czegoś no codowego, low codowego. Nawet widzę, powiesz, w naszych architektach,
+ gdzie na początku był totalny, totalna niechęć, a obecnie jest, widzą pewien use case
+ i jest "nie, nie, nie, tego nie kodzimy, to robimy w tym". Albo tu używamy gotowca,
+ tu używamy gotowca, tutaj low cod, a to będzie custom.
+ No tak, tak, jak najbardziej, ale właśnie dobrą rzecz powiedziałaś.
+ Te narzędzia bardzo mocno ewoluowały w ostatnim czasie. To nie jest już też taka
+ mega zamknięta rzecz, gdzie się musisz związać z jakimś rozwiązaniem w stu procentach,
+ bo ciężko jest wyjść poza nie.
+ - To jest prawda. Generalnie te narzędzia, o których mówimy, czyli nie wiem,
+ możecie sobie z tyłu głowy wyobrazić Bubble, Webflow, N8N, Make, Ritual, tego typu narzędzia
+ tak naprawdę, w zależności od tego, które z nich wykorzystacie, mają swoją specyfikę
+ pracy i pewne możliwości, do których możecie być przyzwyczajeni albo i nie.
+ Bo my jednak ze świata kodu wychodzimy, czyli zakładamy, że jeżeli coś nie ma
+ repozytorium, na którym może pracować równolegle 10 osób, to jest do niczego.
+ Albo jeżeli coś nie ma ogromnego wersjonowania, nie ma takich mechanizmów,
+ które pozwalają mi wyjść w ogóle z tej platformy, to prawdopodobnie bym tego nie używał.
+ Natomiast vendor log, to myślę, że wszystkim nam jest znany.
+ Dla większości najsłynniejszym vendor logiem jest Chmura.
+ Dzień dobry.
+ Oj tam, oj tam, ale mieliśmy fajny odcinek o tym, także możecie sobie tam poszukać.
+ Mieliśmy fajny odcinek o tym, jak to unikać. Niestety w przypadku platform
+ no code, low code jest to trochę trudniejsze.
+ Natomiast tak czy siak są bardzo fajne zastosowania, które my na co dzień widzimy
+ właśnie dla tych platform, w szczególności przy budowaniu aplikacji.
+ Ja bym takie use cases, które bym wytypował na dzień dobry, to na pewno jest prototypowanie.
+ Widzę, że bardzo często właśnie w tej części takiej administracyjnej,
+ dashboardowej, internalowej, back officeowej.
+ Wiele chętniej korzystamy z tego typu narzędzi niż tej bezpośrednio customer facing.
+ No tak, bo to jest rzecz mega powtarzalna i to jest narzędzie,
+ które ma spełnić swoje zadanie, wiesz, masz wykonać odpowiednie akcje.
+ To jest rzecz, którą robisz co chwilę.
+ I to w ogóle jest kolejny use case, wszelaka automatyzacja procesów.
+ To jest generalnie świetne.
+ Postaramy się dać wam kilka ciekawych przykładów, jak to można wykorzystywać.
+ Ale generalnie, jeżeli musicie zrobić jakiś workflow, jakiś proces,
+ to czasami warto się zastanowić, czy ten proces musi być custom coded,
+ czy na przykład można wykorzystać coś, co już ma ten proces w pewnym stopniu zakodzone.
+ Nawet w takiej skali, nie mówimy, wiecie, mała skala, tylko skali naprawdę biznesowej,
+ bo żeby nie było, są platformy no-code'owe, low-code'owe,
+ stworzone do naprawdę enterprise projektów.
+ I działają.
+ I działają, to jest ważne.
+ No, a przy tych automatyzacjach, no też właśnie można wyjść poza tą bańkę.
+ No i masę rzeczy można teraz automatyzować właśnie z tym N8N czy make'em,
+ gdzie możemy sobie układać tak naprawdę, co ma się dziać,
+ podłączyć tam swoje jakieś, wiesz, czata, GPT i inne rzeczy,
+ które nam przeanalizują jakąś część kodów, rzucą nam już przeanalizowane rzeczy do bazy i tak dalej,
+ gdzie normalnie musielibyśmy to całościowo codzić, nie?
+ - Dokładnie tak jest, wiesz.
+ W naszym wypadku mamy bardzo dużo integracji na przykład pomiędzy HubSpotem,
+ a naszymi wewnętrznymi systemami. To jest w ogóle ciekawy use case, nie?
+ Na rzędzie do automatyzacji, czyli właśnie N8N, make, jest tego multum.
+ Równie dobrze nawet wydaje mi się, że HubSpot ma jakąś swoją ochroną wersję do automatyzacji.
+ Wszystkie one praktycznie zawsze mają feature, które out of the box pozwalają się integrować z innymi, nie wiem, popularnymi serwisami.
+ Na przykład, nie wiem, jeżeli potrzebujecie, jeżeli używacie taką platformę Deal do zarządzania pracownikami.
+ Super platforma. Andrzej, nie śmiej się, naprawdę fajna platforma.
+ Ale jeżeli na przykład macie coś takiego i potrzebujecie, nie wiem, zareagować za każdym razem, jak dodacie nowego pracownika,
+ czy coś się ma wydarzyć, nie?
+ To albo możecie budować apkę, wiecie, stawiać kontener albo lambdy, reagować na eventy robić,
+ reagować na te webhooki albo po prostu użyć gotowca, który sprawi, że jeżeli w make'u wybieracie sobie deal, jeżeli przyjdzie taki event, to zrób to.
+ I to zrób to, może być na przykład integracja do innej appki albo zrób HTTP request z tymi danymi, tutaj będzie schemat, do mojej appki.
+ Tak, tu do mojej appki, tutaj możesz te routingi całe robić, więc tych rzeczy może być o wiele więcej, nie wiem, tu do mojej appki zrób to,
+ tu do Excel'a dla HR'ów wrzuć to, tutaj dla prezesa puszcz tam jakieś push notyfikacje i tak dalej, nie?
+ Więc tych rzeczy jest cała masa, nie?
+ I teraz wiesz, jeżeli musisz coś dodać nowego, to wchodzisz tylko w make'a, dodajesz nową odnogę i teraz jeszcze wyślij to tu, nie?
+ I okazuje się, że to jest tak trywialnie proste, że w którymś momencie tak naprawdę nie potrzebujesz mieć, nie wiem,
+ super zaawansowanego, doświadczonego dewelopera, żeby w tym zrobić, tylko tak naprawdę nawet, nie wiem,
+ marketing jest w stanie sobie po prostu pewne rzeczy tutaj dodać samodzielnie i będzie to działać, nie?
+ No ja ci powiem, przed tym odcinkiem już ja specjalnie sobie zrobiłem, chciałem upiec dwie pęczenie na jednym ogniu,
+ bo na czacie GPT pojawiły się już jakiś tam czas temu te projekty takie, że sobie może ten kontekst ustawić i tak dalej.
+ Ja mówię, dobra, przetestuję sobie te projekty, odpaliłem sobie projekt, mówię, dobra,
+ napisałem jakieś tam wytyczne, że ma działać jak jakiś tam deweloper, jakieś tam technologii, bla, bla, bla,
+ z doświadczeniem w takiej i takiej branży, no i napisałem, zaplanuj mi całą tutaj aplikację mobilną taką i taką, nie?
+ No i dostałem wszystko, no to to zrób w React Native, tutaj backend zrób sobie w Node'zie, to sobie zrób tu,
+ przechowywanie plików tu, bla, bla, bla i mówię mu, dobra, a teraz zrób mi alternatywę korzystając z usług SAS-owych,
+ no code'owych i no code'owych i od razu wypisał mi, to dobra, to to zrób na tej platformie, to zrób na tej platformie,
+ to zrób na tej platformie i wiesz, ile mnie to będzie kosztować, no tutaj to kosztuje tyle, tyle, tyle,
+ 140 dolarów na miesiąc, nie? I która opcja jest lepsza? Jeżeli chcesz się grzebać w kodzie,
+ zrób sobie wersję pierwszą, jeżeli chcesz zrobić to szybko, zrób sobie wersję drugą.
+ - Wiesz, tak naprawdę w większości przypadków powiedziałbym, że jeżeli chcesz mieć naprawdę pełny ownership
+ nad kodem, to musisz zrobić custom. - Tak, tak. - Ale jeżeli na przykład chcesz coś przetestować,
+ zrobić jakiś prototyp i tak dalej, to prawdopodobnie o wiele szybciej zrobisz jakąś kombinację,
+ nie wiem, n8nmake, zano, coś w tym stylu, nie? Tak wiesz, jakieś tam narzędzia po prostu low-code, no-code,
+ czy to do front-endu, czy do back-endu, pewnie jak użyjesz, nie wiem, nawet jakąś jakiś system typu Flutter Flow,
+ czy coś tak naprawdę, co też właśnie ten UI może ci fajnie wygenerować. Ostatnio też bawiłem się
+ wszelkimi jakimiś builder.io, lovable, babu i tak naprawdę budujesz sobie po prostu gotową aplikację,
+ która potencjalnie już będzie zarabiać albo nie wiem, będzie fajnym testem na użytkownikach,
+ żeby patrz, to będzie działać tak, to jest spoko czy nie. A dopiero jak wchodzisz w taki moment,
+ kiedy wiesz, że to będzie to i chcesz tak naprawdę mieć już pełną kontrolę nad wszystkim, wszystkim,
+ to mówisz, okej, dobra, no to teraz to zbudujmy. Tak, tak. No i kolejna rzecz jest taka, że to można łączyć, nie?
+ Okej, masz swój zespół i tak dalej, deweloperów, oni ci to szybko gdzieś tam jakąś część zrobią,
+ no ale te właśnie rzeczy automatyzacji, rzeczy, które chcesz dopiero przetestować i tak dalej,
+ one mogą być tylko częścią twojej aplikacji, częścią tego twojego flow tak naprawdę,
+ będzie działać, okej, pamiętajmy jedną rzecz, wszystkie te narzędzia no code, no code niosą za sobą
+ zawsze jakiś koszt, więc w momencie, jak ten koszt staje się uciążliwy, za duży i tak dalej,
+ no to on się będzie stawał za duży w momencie, jak będziemy mieć tam dużo operacji,
+ jak mamy dużo operacji, to w domyśle, okej, zaczynamy na tym zarabiać kasę albo coś, że zrobiliśmy,
+ ale jak zarabiamy kasę, no to żeby uniknąć tego kosztu, no piszmy to sami, nie?
+ Tak, natomiast warto pamiętać, że te narzędzia w większości przypadków też dobrze się łączą z custom code'em,
+ że praktycznie zawsze jest opcja, żeby jakąś część wydzielić u siebie i żeby te narzędzia tam strzelały, nie?
+ Inna sprawa, że te narzędzia też mogą pewne nasze standardowe feature'y wyciągnąć do siebie,
+ że zamiast po prostu klepa, nie wiem, kolejny panel admina, to nie wiem, odpalam sobie retoola, konfiguruję go,
+ podpinam do naszej struktury danych i buduję sobie szybko panel administracyjny na dane w retoolu.
+ I to są mega ciekawe rozwiązania, my przez długi, długi czas tak naprawdę, wiesz,
+ pamiętam, budowaliśmy wszystkie panele administracyjne samemu od zera,
+ pamiętam, ile to estymacyjnie wymagało czasu, nie?
+ W którymś momencie przeszliśmy właśnie, że zaczęliśmy się bawić retoolem,
+ potem zrobiliśmy kolejny krok, stwierdziliśmy, ej, może dałoby się użyć payload headless CMS-a jako panel administracyjny
+ i okazuje się, że to też działa spoko, nie?
+ Natomiast obecnie zrobiliśmy krok jeszcze dalej, bo znaleźliśmy sobie po prostu swego rodzaju bibliotekę
+ low-code'owy tool zwany Refine, który okazuje się, że jest takim, nie wiem,
+ design systemem na sterydach, bo nie tylko ma komponenty, ale ma od razu integracje porobione, nie?
+ Że tak naprawdę, jeżeli mam back-end przygotowany pod to, żeby się z tym integrować,
+ to momentalnie bardzo szybko jestem w stanie zbudować naprawdę fajne dashboardy, panele administracyjne, nie?
+ Tak i to jest, no to jest mega, mega. I możesz właśnie, to jest, w Refine jest też fajne to, że możesz sobie to hostować u siebie, nie?
+ Czyli masz tą wersję taką open-source'ową, możesz to hostować u siebie, no i porobić sobie swoje szablony tak naprawdę do tych paneli, nie?
+ I to dalej jest React, nie? Tak naprawdę mogę pomieszać Refina ze standardowym Reactem i to dalej będzie działać, nie?
+ Może albo użyć komponenty, nie wiem, moje własne, które stworzę, albo komponenty Refine'owe, podpiąć tylko do ich data source'ów
+ i voila, dalej wszystko będzie po prostu śmigać tak jakby, to było po prostu zakodzone, a prawda jest taka, że ilość czasu,
+ który spędzamy na tym kodzeniu jest minimalna w tym momencie.
+ Tak, zgadzam się. I tutaj znowu się pojawia rzecz, która będzie hasłem w tym roku, efektywność, nie?
+ W tym ostatnim odcinku też o tym rozmawialiśmy, no ta efektywność pojawia się wszędzie i właśnie te narzędzia mega to wspierają.
+ To co wydaje mi się, że fajnie, żeby, o czym żebyśmy zaczęli myśleć, to, że do niedawna cały soft, który tworzyliśmy,
+ musiał albo po prostu był custom kodem, nie? Że cała aplikacja musiała być zawarta w tym repozytorium i tak dalej.
+ Obecnie, coraz częściej idzie się w kierunku, gdzie twoja aplikacja, o ile naprawdę nie masz takiej potrzeby albo koszty cię już nie zabijają,
+ to jest tak naprawdę połączenie szereg third parties, które są połączone jakimś, albo store frontem, takim, wiesz, UI'em,
+ albo jeszcze jakimś middleware'em pomiędzy, czyli to jest ten middleware, to będzie prawdopodobnie ten custom code, który potrzebujesz.
+ I to jest jedyna rzecz, którą hostujesz, potencjalnie też frontend. Cała reszta, nie wiem, zarządzanie jakimiś danymi, tutaj jakiejś płatności, tutaj jakieś flowy różne,
+ to tak naprawdę jest wydzielone poza, nie? I dzięki temu, zamiast skupiać się właśnie na budowaniu, nie wiem, po raz kolejny CMS'a, po raz kolejny admin panel'a,
+ po raz kolejny jakiegoś standardowego flow KYC, nie? To skupiasz się tylko, OK, tu jest nasza logika, jakaś integracyjna, tutaj jest nasz UI, OK,
+ aplikacja skończona, nie?
+ Tak, ale to właśnie pokazuje w jakim kierunku to zmierza, nie? Bo tak jak śmialiśmy się z WordPress'a na początku, no to wiesz, no jest WordPress, ale jest masa headless CMS'ów,
+ bo kto teraz pisze CMS'a od zera? To nie ma najmniejszego sensu finansowego, nie? W sensie napisanie tego rozwiązania jest na tyle kosztowne,
+ że lepiej jest skorzystać z jakiegoś właśnie storyblocka, contentfula, payloada, cokolwiek tam mamy dostępnego albo znamy, albo chcemy poznać. No i te możliwości właśnie tego retoola,
+ refina itd. otwierają nam to, że możemy te małe elementy właśnie korzystać z usług SAS'owych, nie musimy ich pisać, nie? Bo czasami koszt napisania faktycznie tych wszystkich integracji itd.
+ będzie dużo, dużo wyższy niż nasze rachunki za dwa czy trzy lata na tej platformie, nie?
+ Tego jestem pewien. Czasami nawet wiesz, taki prosty przypadek, nie? HubSpot jest dla mnie bardzo ciekawym casem. HubSpot połączony z Make'iem.
+ Generalnie na HubSpocie nie ma czegoś takiego, nie ma takiego feature'a, żebyś dostał akurat webhooka na informację, że pojawiła się nowa notatka pod danym klientem, nie?
+ Po prostu tam akurat są kontakty, więc jeżeli masz kontakt, piszecie notatkę, chcecie poinformować wszystkich, że hej, pojawiła się nowa notatka, chcecie, żeby to było spostowane na jakimś kanale na Slack'u, nie?
+ Nie ma takiego feature'a, nie da się podpiąć żadnym webhookiem pod to, ale okazuje się, że da się to zrobić w inny sposób, nie?
+ Że możesz tak naprawdę wiesz, na bieżąco w swojej bazie danych, tak jakby przechowywać wszystkie notatki, synchronizować i nie wiem, co 15 minut pobierać wszystkie, patrzeć, które są nowe i jeszcze nie zostały opublikowane i wrzucić, nie?
+ I teraz, mógłbym taki feature'a zaimplementować. Wiem ile on by zajął jego zaimplementowanie, bo już sobie wyobrażam, że wiesz, trzeba zrobić job'a, który będzie cyklicznie odpalać, trzeba podpiąć bazę danych, trzeba to schostować,
+ trzeba gdzieś to przechowywać, zrobić te querki, zrobić tą integrację ze Slackiem, żeby na konkretne kanały, jak już będę chciał pewne rzeczy zrobić, to trafiało.
+ No i wiesz, tak spojrzałem na to kiedyś i mówię, no, jeżeli to mamy developmentem robić, to ta robota będzie tyle i tyle.
+ Ale wyczailiśmy, że w Make'u jest to zaimplementowane. Wiesz, jest taki magiczny typ, nie? Że wybierasz HubSpota i mówisz, oczekuj na nowe notatki. To działa dokładnie w taki sposób.
+ I jedyne, co musieliśmy zrobić, to integrację, że jeżeli są nowe notatki, to te nowe notatki Make ma wysłać na nasz endpoint na Lambdzie, który wie o tym, jakie są kanały projektowe,
+ połączyć klienta HubSpot ID z danym klientem i wysłać tam informacje.
+ I mamy, no. I to, żeby to zrobić, to chyba, nie wiem, godzinę nam dają. Gdybym miał budować całe rozwiązanie, na pewno bym tego nie zrobił w godzinę.
+ A koszt utrzymania tego? Nawet nie wiem, jaki jest teraz koszt, bo raczej wiem, ile płacimy za Make'a i chyba dalej jesteśmy blisko zera.
+ Wiem, ile płacimy za Lambdy, tam wiem, że jesteśmy na zero. No, ale to jest właśnie mega, mega przypadek, bo to jest rozwiązanie nasze, internalowe. Tam nie ma niewiadomo ile requestów.
+ Ale w momencie, właśnie mamy to zapytanie. Czekaj, czekaj, czekaj. Chcesz powiedzieć, że nie mamy dużo notatek?
+ No nawet, nawet licząc, wiesz, jakby każda osoba codziennie dodała jedną notatkę i byłoby ich tam, wiesz, z 300, no to i tak nie jest, to nie jest liczone gdzieś tam w setkach tysięcy, nie?
+ No okej, rozumiem. No, ale jeżeli jest taka rzecz udostępniana produkcyjnie klientom, gdzie masz, wiesz, kilka tysięcy klientów albo kilkadziesiąt tysięcy klientów
+ i oni tam dodają rzeczy, które lecą przez Make'a i tak dalej, to w tym momencie patrzysz, właśnie możesz sobie monitorować ten koszt i mówisz, okej, to nas kosztuje tyle i tyle miesięcznie.
+ Adam, ile czasu zajmie napisanie tego? No cztery tygodnie powiedzmy, jakiegoś tam rozwiązania, koszt taki i taki. Dobra, to teraz jest ten moment, że już w Make'u będzie za drogo i piszemy, nie?
+ Ale mamy to rozwiązanie, które jest, wiesz, od razu, nie?
+ Wtedy wchodzi słynne już Return of Investment, nie? I tak naprawdę liczysz sobie to i wychodzi ci, że development będzie kosztować więcej, ale zwróci się, nie wiem, po czterech, trzech, dwóch miesiącach, nie?
+ I wtedy sobie zrobisz szybka decyzja, okej, jest to warte czy nie jest to warte, nie? Natomiast w większości przypadków, dopóki nie dobijemy do pewnej skali, to zapewniam was, że to nigdy nie będzie bardziej opłacalne, nie?
+ No tak, tak, tak. Właśnie dlatego to jest fajne, nie? Że możesz sobie to, wiesz, robić tych integracji, tych automatyzacji bardzo dużo i koszt jest nieznaczny.
+ Ale w momencie, jak widzisz, że to rozwiązanie jest mega potrzebne twoim użytkownikom, jest bardzo często wykorzystywane i zaczynają te koszty rosnąć, to zawsze jest ta opcja, że możesz sobie to napisać po prostu po swojej stronie, nie?
+ Więc jesteś w stanie uciec od tych kosztów, o, może tak. Ty wiesz, no i jedno to jest to, a drugie to prostota customizacji tych narzędzi, nie? Wiesz, ten prosty fakt, co ci powiedziałem, nie?
+ Że jeżeli bym teraz miał tam coś dodać, że te notatki by miały lecieć jeszcze gdzieś indziej, to sobie po prostu dodam kolejny bloczek i to poleci, nie?
+ Gdzie w przypadku standardowego developmentu musiałbym to znowu zaplanować, musiałbym to zrefinować, wiesz, cały proces, który musi się wydarzyć przed tym, żeby tak naprawdę móc to zrobić,
+ gdzie w przypadku tych narzędzi low-code'owo, no-code'owych po prostu wchodzę, dodaję bloczek, podpinam, działa, nie? Oczywiście ma to swoje ryzyka, że czasami to się dzieje za szybko albo, nie wiem, wystąpią tam jakieś błędy, nie?
+ Ale to bardzo szybko coś wyłapujecie, okej, coś tam nie działa, okej, usuwamy tylko ten bloczek i działa znowu tak samo jak działało, nie?
+ Tak, dokładnie. Albo, nie wiem, cofam do poprzedniej wersji i działa dokładnie tak samo, nie? Więc to też nie jest tak, że jesteśmy, nie wiem, zablokowani, że nie możemy łatwo, nie wiem, wracać do poprzednich punktów.
+ Natomiast wymaga to trochę zmiany podejścia mindsetu, nie? Przezwyczajenia do tego, że część twojego kodu, jakaś tam część integracyjna, wcale nie jest u ciebie w repo, nie?
+ Aczkolwiek, wiesz, jeżeli spojrzeć na to jak na mikroserwisy... No właśnie, to jest tylko część integracji, nie? Tak, to jest mikroserwis, nazywa się make.
+ Make America great again. Może być i tak, nie? Akurat tam pewnie makea nie można użyć. Aczkolwiek efektywność efektywnością na pewno w automatyzacji się przyda.
+ Nie, ale, wiesz, patrząc na to z takich różnych perspektyw, nie? To coraz częściej właśnie wychodzi wiele takich narzędzi, które właśnie mają nam ten development przyspieszyć.
+ Tutaj parę nas wpadło już, bo to nie są tylko aplikacje właśnie takie, nie wiem, mające zapewnić nam jakąś integrację, backendowe części, ale też coraz częściej wchodzimy w ten obszar projektowania UI, budowania UI.
+ Nawet pewne platformy, które mają nam pomóc wygenerować kod bezpośrednio albo UI bezpośrednio z FIGMY. Coraz bardziej wchodzimy właśnie w ten ciekawy świat.
+ Ostatnio bawiłem się kilkoma, ciekawe doświadczenie. Bawiłem się bubblem generalnie. Przepraszam, nie bubblem, tylko builder.io. Taki ciekawy plugin podpinacie sobie do FIGMY, zaznaczacie sobie co chcecie przekonwertować na UI.
+ To w pierwszej kolejności wybieracie czy to ma być, nie wiem, React, Vue, Angular, czy to ma być styled component, CSS modules, czy tam nie wiem, Tailwind, czy mają być testy, czy nie ma być testów.
+ Wszystkie takie rzeczy możecie sobie powybierać. Nie powiedziałbym, że skuteczność, taka pixel perfect to to na pewno nie jest, ale to co mnie zainteresowało to, że bardzo często struktura, którą to wygeneruje,
+ jeżeli by potem ją przepuścić właśnie przez jakieś rozwiązania typu github, copilot, edits, albo kursor, wygląda OK.
+ Że da się tak naprawdę dość szybko użyć te narzędzia do automatyzacji, pewne takie no code, low code, do tego, żeby ostatecznie dostać szybciej pewien wynikowy kod, który potem możecie wykorzystywać bezpośrednio w systemach.
+ Tak, to jest kolejny krok, bo kiedyś to się, wiesz, tylko CSS kopiowało, żeby sobie zaimplementować u siebie, no a teraz mamy już trochę więcej.
+ Nie zdziwię się, jak w którymś momencie Figma coś takiego wprowadzi bezpośrednio u siebie po prostu, jako płatny feature i tyle.
+ Tak, tak jak zrobili developer mode, najpierw za darmo wszystkich przyzwyczajili, a potem stwierdzili, a jednak wiecie co, jednak nie będzie za darmo.
+ No bardzo możliwe, że coś takiego będzie miało miejsce, ale to właśnie pokazuje, wiesz, jak bardzo ten świat automatyzacji brnie do przodu.
+ Parę lat temu wszyscy zachwycaliśmy się bablem, potem wyszedł Flutter Flow, jabłki mobilne nagle stały się też możliwe do low codowania, no codowania. Od dawna są systemy typu zano do robienia backendów no codowych.
+ W świecie fintechu bardzo duża część workflow, takich standardowych, które, nie wiem, procesy onboardingu, procesy KYC i tak dalej, są pewne templatki, które można wykorzystać do takiego narzędzia, które nazywa się Kamunda.
+ Kamunda.
+ Ale tak, to są właśnie, to jest tak naprawdę też narzędzie, właśnie takie low cod, no cod do budowania pewnych procesów biznesowych i ich mapowania.
+ I summa summarum właśnie tego typu systemy, mają na celu sprawienie, że zamiast po prostu przenosić wszystko do kodu, gdzie modyfikacja jest kosztowna, bo za każdym razem, jak trzeba coś zmodyfikować w kodzie, to o ile nie zbudujecie skomplikowanego UI, którego te platformy już dawno mają, to tak naprawdę za każdym razem musicie klepać kod, przechodzić przez cały proces rilisu i Bóg daj, nie macie rilisów, które wymagają czekania dwóch, czterech tygodni na feature.
+ Niestety, często tak nie jest.
+ No.
+ To wiesz, to generalnie, jeżeli to wygląda w taki sposób, to okazuje się, że naprawdę ta umiejętność integracji z tymi gotowymi narzędziami staje się naprawdę kluczowa w którymś momencie.
+ Tak, no właśnie to ja podkreślę jeszcze raz, to pokazuje, jak bardzo wchodzimy w takie usługi SASowe nawet na mniejszych elementach. Ok, kiedyś normalną rzeczą jest, że nie wiem, integrujesz sobie system do płatności u siebie w systemie, tak?
+ No nie będziesz pisał tego sam. Nie jesteś w stanie. Nie wiem, normalną rzeczą jest, że jak potrzebujesz, jeśli przechowywasz jakieś pliki, no to integrujesz się wiesz, możesz się integrować z jakimś Dropboxem, Google Drivem i tak dalej.
+ Nie piszesz takich narzędzi od zera, bo jest to po prostu nieopłacalne i bez sensu.
+ I wchodzimy właśnie w ten czas, gdzie coraz więcej takich małych rzeczy, usprawniających naszą pracę codzienną, możemy wykorzystywać poprzez właśnie te usługi SASowe.
+ I wiesz, właśnie dlatego fajnie, żeby nasi słuchacze też zaczęli tego typu platformy korzystać, bawić się.
+ Albo robić.
+ Albo budować. Jak coś fajnego zrobicie, to podeślijcie nam.
+ To do nas.
+ Wiecie, nie wiem, prosta rzecz. Zainteresować się NO8N, make'iem, refine'em. Wydaje mi się, że ta trójka, jeżeli jesteście albo front-endowcem, albo back-endowcem, to jest to, co wam się mega przyda.
+ I fajna rzecz powiedzieć, to też nie są takie tur po prostu narzędzia, że ktoś, kto nie jest w ogóle osobą techniczną, siądzie i sobie to ogarnie. Nie, nie, nie. Tam jednak trochę tej wiedzy warto mieć.
+ Nie bez powodu są firmy, które specjalizują się w make'u.
+ No, także to jest, a to są narzędzia, które mega mogą was wspierać w waszych projektach i w codziennej pracy tak naprawdę.
+ Dokładnie. Więc zamiast marnować czasu na klepanie kodu, poduczyć się i potem tak naprawdę wykorzystywać te platformy, to jest zadanie na najbliższy czas.
+ Możesz sobie włączyć podkaz na słuchawkach i uczyć się make'a.
+ O tak, dokładnie. Jeżeli jeszcze macie HubSpota i potrzebujecie obsługiwać notatki, to już macie gotową recepturę.
+ No, ale to jest też fajna rzecz, w której mówisz, bo warto przejrzeć rodzaje integracji w tych narzędziach właśnie, czy to make, czy n8n, bo jest tam cała masa.
+ Tak, dokładnie. W sensie, jeżeli istnieje jakiś, wiecie, popularny SaaS, to zapewniam was, że jest duża szansa, że on tam jest, a jeżeli go nie ma, to albo A, sami możecie zrobić taką integrację,
+ albo B, możecie po prostu się zintegrować przez API i to będzie działać.
+ Ale tam można nawet robić te połączenia, że łączysz sobie n8n z Zapierem.
+ Tak, tak, tak.
+ Albo n8n wysyła coś do Rtable, Rtable wysyła hooka do Zapiera, Zapier robi coś tam i dodaje ci to do twojego CRM-a, który nie ma integracji bezpośrednio z n8n.
+ Generalnie, ilość możliwych kombinacji jest raczej nieskończona, więc jeżeli chcecie coś zrobić, to prawdopodobnie da się w make'u to wykonać.
+ Gdybyście chcieli, nie wiem, zbudować system, który korzystając z jakiegoś LLM-a robi to jakieś przetwarzanie AI-owe, da się, potwierdzam, da się.
+ Także bawcie się, wdrażajcie, szalejcie.
+ I myślę, że tym miłym akcentem możemy zakończyć dzisiejszy odcinek, dlatego dzięki wielkie i do usłyszenia.
+ Cześć.

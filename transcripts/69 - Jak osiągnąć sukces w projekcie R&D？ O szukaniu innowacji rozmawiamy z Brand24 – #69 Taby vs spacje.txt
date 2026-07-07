@@ -1,0 +1,645 @@
+ - A statystycznie, ile macie sukcesów, a ile porażek? - Sto procent sukcesów.
+ Andrzej, bo wie jak to się robi, nie?
+ Andrzej, deployujemy tylko to, co będzie sukcesem, a wszystkie inne to do kosza i nigdy nie było.
+ Reszty przemiłczowe gdzieś tam.
+ - Jakaś droga była. - Opowiedz nam swoją historię.
+ Czyli ma historię jak ze starych reklam McDonalda.
+ A wiecie, przyszedłem na chwilę, zostałem na dłużej i teraz mówią do mnie "Kierowniku".
+ Jak chcecie taki tip, jak byście chcieli kiedyś naprawdę jeździć na gruby maraton tak, żebyście naprawdę nie mieli czasu na odbieranie telefonu, to polecam maraton "Władcy pierścieni" wersja reżyserska.
+ - Przecież na tym idzie zastęp. - Próbowałem, nie pozwolą Ci.
+ Co przybiega, jakiś hobbit rzuca w ciebie kamieniami czy coś?
+ (Muzyka)
+ - Witam wszystkich w kolejnym odcinku Tab vs. Spacie, Adam Polak. - Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy naszym klientom budować fajne aplikacje cloudowe, no a po godzinach dzielimy się wiedzą właśnie w tym podcastie.
+ - Andrzej, jak sobie wyobrażasz R&D? - R&D to ta muzyka taka, nie?
+ Tak, dokładnie, wiesz, takie fajne rytmy, tutaj bounce, nie?
+ Nie, ja akurat mam na myśli R&D.
+ Ok, no to jakieś nudy zaś, wiesz, szukanie fajnych rozwiązań i tak dalej. Zamiast klepania czystego, prawdziwego kruda to trzeba, wiesz, wymyślać nowe rozwiązania.
+ Dosłownie, czysty, prawdziwy krut, nie? To będzie nasze hasło reklamowe.
+ Nie, no R&D zawsze super, nie? Zawsze super, poznajesz czegoś nowego, sprawdzanie jakichś nowych rozwiązań.
+ Wiesz, dla mnie to zawsze była taka wizja, wiesz, goście w takich białych pelerinkach tutaj wchodzą, nie? Tu rozkminiamy taki trochę Tony Stark, nie?
+ Tak, a pod spodem JavaScript. I nie działa.
+ Nie mów tego głośno. Nie mów tego głośno i ten, jeszcze gdzieś tam obowiązkowo coś tam undefined.
+ No, każdy sobie to wyobraża w różny sposób, natomiast jestem pewien, że właśnie wiele osób kojarzy R&D jako właśnie testowanie, takie wchodzenie na takie nieznane wody,
+ testowanie rzeczy, które w sumie nie są pewne, że na pewno zadziałają, ale jednak takiego swego rodzaju eksperyment.
+ No, ale to jest właśnie fajne w tym R&D, nie? Że niezbadane są dobre, lecimy dalej.
+ No, widzę Andrzej, że dzisiaj nie będzie takiej weny. Miałem węny, ale stwierdziłem, że to się po prostu nie nadaje.
+ Wiem w którym kierunku szedłeś. Wszedłeś w te niezbadane wody. Nie idźmy tam.
+ Tak, właśnie dlatego od razu mnie oświeciło. Nie, nie. Wody.
+ Nie idźmy tam, a na pewno nie pójdziemy sami. Jest z nami Krzysiek Rajda, head of AI w Brand24. Krzysiek, miło nam cię gościć.
+ Cześć.
+ Będziemy gadać o temacie, który bardzo mocno wiąże się z wami, ale zanim do niego przejdziemy, to fajnie by było pogadać trochę o tobie.
+ Czym się zajmujesz w brandzie, co tak naprawdę, za co odpowiadasz, ale też o was jako firmie, nie?
+ Bo pomimo, że myślę, że jesteście jedną z bardziej rozpoznawalnych marek na rynku polskim, a przynajmniej wśród osób,
+ które komercyjnie zajmują się właśnie jakimś marketingiem, jakimiś tego typu tematami, to myślę, że fajnie by było właśnie naszym słuchaczom
+ tak bardziej nakreślić, co tak naprawdę robicie.
+ Co robimy? To jest dobre pytanie. To samo pytanie zadają nam szefowie cały czas i odpowiedź jest niezdefiniowana.
+ Chłopaki, chłopaki, kurde, co wy właściwie robicie? Za to my wam pocimy.
+ - Hajs się musi zgadzać. - Tak jak mówisz, R&D, ludzie w Bianchitlu, więc jak widać, całe nawioło dzisiaj.
+ - Ale jest na urlopie. - Właśnie jestem zaskoczony, bo myślałem, że będziesz w mundurku, a tutaj nie ma go.
+ Ja jestem na czarno, chłopaki zazwyczaj też i to tak ja mi stroję, ale nasze R&D zajmuje się wszystkim i niczym, choć może trochę mniej.
+ Ale nie mamy jednej sprecyzowanego zadania, które robimy. Na pewno wszystkie rzeczy AI-owe, to jest nasza domena.
+ Wszystkie rzeczy nowe, wszystkie rzeczy, które gdzieś tam odkrywamy, testujemy, nowe feature, nowe analizy, to wszystko jest faktycznie pod naszą działką.
+ - Ale pytaj, co robi Brandt. - Dokładnie. - I tutaj od tego pewnie zacznijmy.
+ Tak jak mówisz, w branży marketingowej, PR-owej jesteśmy dosyć znani. Na studiach nas używają jako defaultowe narzędzie.
+ W branży IT, w sumie znani, raczej nie jesteśmy, więc dzięki wielkie, że mogłem tu przyjść i z nami pogadać, bo może się to zmieni.
+ No i już za to zadbamy.
+ Brandt zajmuje się monitoringiem internetu, czyli klient daje nam słowo kluczowe, kilka słów kluczowych, jakieś nazwy swojej firmy, nazwy swojego produktu, coś, co chcę monitorować, hashtag jakiś, czy jakiś temat.
+ Taby vs. Spacie, najlepszy podcast techniczny.
+ Na to będzie zero wpisów.
+ - Poszły pocięcie. - Dobra, mamy to, mamy to. Dobra, ten pojedynek się właśnie rozpoczął.
+ W czerwonym narożniku.
+ Tak jak mówię, dostajemy słowo kluczowe i znajdujemy wszystko, co w internecie jest z tym słowem. Wszystkie wpisy w sociali, wszystkie wpisy na blogach, wszystkie newsy, ogłoszenia, wszystko.
+ Po prostu wszystko znajdujemy, monitorujemy na bieżąco w trybie rzeczywistym, więc jak coś nowego się pojawia, to się pojawia.
+ - A usuwacie też na życzenie? - Nie, klient sam może usuwać, ale tylko od nas.
+ Ale oprócz monitoringu mamy też dużo, dużo różnych analiz, no i tym się głównie zajmuje R&D.
+ Właśnie, żeby robić analitykę, wyciągać różne rzeczy z tekstu, różne rzeczy ogólnie, globalnie, z ruchu, który się pojawia.
+ No i klienci na tej podstawie mogą, znaczy my teraz wprowadzamy feature, które automatycznie za nich wyciągają pewne wnioski.
+ A klienci wnioski mogą wziąć i u siebie zaimplementować, zrobić nowe strategie reklamowe, zmienić swoją firmę pod to, czy swoje produkty,
+ pod to, czego oczekują ich użytkownicy i odbiorcy.
+ Andrzej, patrz, jakie to są potyki, tu jest potencjał do wyciągania wniosków. Dajesz słowo kluczowe, jesteś tam, masz dużo swoich wyświetleń i nagle system ci mówi, to znaczy, że jesteś popularny.
+ To jest ten poziom AI, na który aspirujemy.
+ Fajne, nie? A teraz wyobraź sobie, że jak nie ma wyników, to możesz powiedzieć...
+ Nie jesteś popularny.
+ Dokładnie. Super.
+ Nie no, robię trochę bardziej zamastowane rzeczy, jakby nie patrzeć.
+ Nie, tak na serio to mniej więcej kojarzę od tej strony, czym się też zajmujecie. Między innymi też mieliście pewne narzędzia związane z takim...
+ To jest tak zwana analiza sentymentu. Badanie też takiego odbioru po prostu, jak o was piszą, co o was piszą, czy to jest pozytywne, negatywne w jakimś stopniu, tak naprawdę jak to wygląda.
+ Bardzo fajne rzeczy, ale właśnie takie rzeczy nietypowe, bym powiedział, bo technicznie, jakby tak spojrzeć na cały Internet, to Andrzej tutaj powiedział, że jedynym słuszną rzeczą, którą się buduje, to są czyste, dobre krudy.
+ Tak, tak.
+ A tu nagle wchodzi firma, która będzie monitorować Internet po to, żeby dać mi odpowiedź na to, jak tak naprawdę, nie wiem, jaka jest siła mojej marki przykładowo.
+ Znaczy analiza sentymentu to tak naprawdę teraz to jest już jedno z podstawowych zadań tak studenci sobie, wiecie, na studiach, na zajęciach z AI robią jakąś model analizy sentymentu.
+ Nie tak dawno, znaczy jakiś czas temu, powiedzmy, udało nam się w Brędzie wypuścić przy współpracy z uczelnią też bibliotekę, która może pomóc w analizie sentymentu.
+ Zebraliśmy masę różnych ogólnodostępnych data setów i fajny interfejs, dlatego napisaliśmy, więc jak ktoś chce zbudować sobie sam jakiś model, potrenować, pouczyć się, pobawić, teraz może zrobić jedną liniką.
+ No, brzmi ciekawie.
+ No i to jest właśnie R&D w pewnym stopniu, właśnie takie też fajne wypuszczenie takich ciekawych rzeczy, ale dużo mówimy o Brędzie, ale teraz o tobie.
+ Ile by było wyników, gdybyśmy wpisali twoje imię, nazwisko w Google?
+ Trochę by było. Jak byłem mały, to wygrałem jakiś konkurs na wiersze czy na jakieś opowiadania i dalej znajduję te wpisy.
+ Chcesz mi porozmawiać?
+ Nie, nie, nie. To tak przypadkiem.
+ Dla mnie bardziej ciekawe jest to, że obecnie jesteś szefem head of AI.
+ Ale przed tą rozmową trochę pogadaliśmy, że ten background początkowo był troszkę inny.
+ Że do tego AI, od miejsca, z którego wyszedłeś, to jednak wydaje mi się, że trochę...
+ Jakaś droga była.
+ Opowiedz nam swoją historię.
+ Czy ma historię jak ze starych reklam McDonalda?
+ Przyszedłem na chwilę, zostałem na dłużej i teraz mówią do mnie kierowniku.
+ Trochę tak było, bo naprawdę przypadkiem przyszedłem do biura Brenda ze znajomym.
+ I jakoś się zakręciłem.
+ Idziesz ulicą i tak patrzysz, fajne biuro, wejdę.
+ [śmiech]
+ Zaczynałem jako student, jako starzystę za 1/4 etatu i głodową pensję studenta starzysty.
+ Wiecie, jak to wygląda.
+ Najpierw zaczęliśmy w PHP.
+ No bo cała firma stoi tak naprawdę, stała jeszcze do niedawna głównie na PHP.
+ No i od zadania do zadania robiliśmy coraz bardziej, ja robiłem coraz bardziej
+ zaawansowane rzeczy, zaawansowane systemy.
+ No bo ile można pięknego, czysty okruda pisać, nie?
+ [śmiech]
+ No i jakoś tak się rozwinęło.
+ Też przy okazji zacząłem na uczelni działać, bo to jest w ogóle zabawna historia.
+ Jeszcze jestem doktorantem na katedrze jasnicznej inteligencji na Politechnice Wrocławskiej.
+ Mówię jeszcze, bo z końcem roku niestety mnie wyrzucą.
+ [śmiech]
+ Ale ustawowe tematy.
+ Może po tym podcastie uda się załatwić, żeby cię nie wyrzucili.
+ Przedłużą ci jeszcze o pół roku.
+ Ja powiem tak, to trzeba do ministra, nie wiem jakie tam macie wtyki.
+ [śmiech]
+ Tu Andrzej, wiesz, telefon.
+ Tak, Andrzej i wszystko jasne.
+ [śmiech]
+ Ale nie będę doktorantem, będę miał zaczęty przewód doktorski.
+ To są różne zabawy, ale w każdym razie mam nadzieję, że kiedyś doktorat skończę.
+ [śmiech]
+ To się dosyć płynnie łączy właśnie z działalnością R&D w Brandzie,
+ bo staram się żenić te dwie rzeczy i działalność naukową na uczelni.
+ W pracy też rozwijać, czy używać tych naszych wyników z jednego miejsca w drugim.
+ I oba miejsca na tym korzystałem tak naprawdę.
+ No ale właśnie, wiesz, ta ścieżka dla mnie to jest dość ciekawy, nie?
+ Bo, wiesz, właśnie pH raczej nie jest związany...
+ No nie jest.
+ Znaczy, no nie jest popularny w takich właśnie tematach, które wyrobicie,
+ właśnie związanych z AI-em, jakieś R&D związane z modelami.
+ No gdzieś tak naprawdę w którymś momencie musiała być ta magiczna zmiana, nie?
+ I to mnie właśnie ciekawi, w którym momencie tak naprawdę,
+ jak wyglądała też ta tranzycja z twojej strony, nie?
+ Bo jednak przyszedłeś do firmy, właśnie do Brand jako starzysta, który uczył się PHP-a,
+ i nagle w którymś momencie tak naprawdę domyślam, że nawet musiałeś zmienić mindset,
+ musiałeś zmienić język, nie?
+ Tak, no teraz głównie w pejtonie działamy i wszystkie AI-owe rzeczy, no chcąc nie chcąc.
+ Znaczy, jest biblioteka do PHP-a, PHP AI się nazywa, nie wiem nawet kto ją zrobił,
+ ale całkiem fajnie działa, tam może nie ma żadnej magii,
+ ale prostsze rzeczy, nie, regresję liniową można w PHP-ie jak najbardziej uczyć,
+ odpalać i działa, nie?
+ Ale no chcąc robić coś bardziej ambitnego, no to PHP nie jest językiem pierwszego wyboru.
+ Wydaje mi się też, że większość takich rzeczy związanych właśnie z ML, ML-AI,
+ no to jednak nawet przykłady, to zawsze będzie pejton po prostu.
+ Pomimo, że technicznie nie będzie można to zrobić w każdym języku,
+ nawet w JS-ie widziałem, że TensorFlow ma swoje libki, TensorFlow.js i tak dalej,
+ no to summa summarum skończy się na tym, że musisz wziąć przykład z pejtona,
+ przetrawić go, przekonwertować na JS-a i potem jak będą błędy,
+ to musisz się zastanawiać jak to zrobić.
+ No i wtedy piszesz do czata GPT.
+ Wydaje mi się, co chciałem powiedzieć. Mamy już technologię, która pomaga.
+ Widzę tutaj doświadczona osoba, Andrzej.
+ Nie spodziewałem się.
+ Ale jeśli pytasz jak to się podziało, że PHP poszło w R&D,
+ no to właśnie sentyment był tutaj kluczową rzeczą,
+ no bo brand od zawsze miał model analizy sentymentu.
+ To jest po prostu, odkąd brand powstał.
+ Jak zacząłeś sentyment, to myślałem, że to zmierza widymkiem.
+ Przepraszam, ja się sentymentem zajmuję od dziesięciu lat
+ i już jestem spaczony trochę.
+ Analiza wydźwięku, tak to się po polsku nazywa.
+ Pierwszy model mieliśmy w PHP, to taki model słownikowy.
+ Kiedyś takie się robiło, one działały najlepiej jak tylko można było w tamtym czasie.
+ No ale przyszedł czas, że technologia się rozwinęła
+ i chcąc mieć coś lepszego niż to, co mieliśmy,
+ trzeba było zbudować jakiś model z prawdziwego zdarzenia.
+ No i tu poszliśmy już właśnie w Pythona
+ i machine learningowe rozwiązania takie bardziej prawilne, że tak powiem.
+ A jakie miałeś tam właśnie największe wyzwania,
+ jak przechodziłeś na tego Pythona?
+ Gładko poszło, są bardzo podobne języki.
+ No, idealnie.
+ Znaczy, trochę się pieprzy, tu średniki, innego średników nie ma,
+ ale tak poza tym, tego się człowiek złapie.
+ I mówisz, że w końcu trzeba też patrzeć na te odstępy, nie?
+ Nie można tak po prostu tutaj różne wcięcia.
+ Tak, tak, tak, taby z pacjentek.
+ Taby z pacjentek, tego typu rzeczy, tak, rozumiemy, rozumiemy.
+ Ale co do języków, to przyznam, że jak już się wgryzłem w mindset Pythonowy
+ i operacje na listach i wszystkie używanie tych listowych, że tak powiem, wyrażeń,
+ no to w PHP też zacząłem w ten sposób pisać,
+ bo się da, PHP wspiera wszystkie operacje na listach,
+ czy tam na RIK-ach, tylko no nie tak natywnie.
+ Mamy RIMAPy, RIM, inne rzeczy.
+ No i ten kod już nie wygląda tak pięknie,
+ ale już nie umiem pisać tego tak, wiecie, bardziej rozwlekle.
+ I więc, wiesz, nawet dla mnie to jest taki coś, co potrafię tutaj zaobserwować,
+ bo w tym pokoju wszyscy kiedyś kodzili w PHP.
+ Tak jest.
+ Tak. I nawet ja zauważam, że wiesz, po tylu latach już kodzenia w JS-ie,
+ to jak muszę coś napisać w PHP-ie, to zaczynam pisać to tak, jakbym pisał w JS-ie,
+ to wszystko, że właśnie tutaj dużo funkcji, coraz mniej klas itd.
+ I to po prostu bardzo widać, że to, co używasz najczęściej napływa,
+ więc się nie dziwię, że nagle, że jesteś przyzwyczajony po prostu
+ do wykorzystywania konkretnych mechanizmów Python-a,
+ to próbuję, że tak naprawdę przenieść sobie po prostu na PHP-a,
+ natomiast efekt tego zawsze jest ciekawy.
+ Aż dziwne, że w drugą stronę to nie działa.
+ Kiedyś stawiałem dolarki przy nazwach zmiennych w Python-ie, więc...
+ Nie, wiesz, myślę, że przy każdym języku, bo to bardziej jest, powiedziałbym,
+ ogólny temat, że przy każdym języku, jak przechodzimy z jednego na drugi,
+ to jest taki moment, kiedy trzeba się wyzbyć pewnych przyzwyczajeń,
+ tylko po to, żeby tak naprawdę wejść na wyższy poziom,
+ bo są po prostu pewne rzeczy, pewne konwencje, pewne podejścia,
+ które zaczynają, jak tak ci klikną, to już zaczynasz po prostu je używać cały czas.
+ I w JS-ie prawdopodobnie na przykład to "Higher Order Function".
+ Moment dopóki tego nie czaisz, to jest tak, że klepiesz po prostu kod,
+ jak już to wyczaisz, to już potem to wszędzie używasz.
+ No dobra, a jak to jest w tym R&D?
+ Tam też jest tak, jak kliknie, to już leci?
+ Jak kliknie, to już leci?
+ Jak kliknie i produkcja nie płonie, to już leci?
+ Mówisz, że klikacie "Deploy", to jest taka czerwona alarmia.
+ Wszyscy czekają.
+ Wszyscy kaski, nie?
+ Ja powiem tak, no w R&D już mamy dosyć taką tradycję,
+ że jak coś się dzieje, to R&D się bawi, nie?
+ Przyznam, że mieliśmy dosyć długą drogę, zanim doszliśmy do takiego poziomu rozwoju,
+ że już nie wywalamy co tydzień czegoś.
+ A co było takie najbardziej spektakularne?
+ Spektakularne? Wiecie, ludzkie błędy.
+ Deploy kodu, wyłączenie telefonu, pójście do kina.
+ Ale to się mogło zdarzyć każdemu.
+ A że zdarzyło się mi, to już przypadek.
+ To, że Deploy wpuszczałeś przed całą salą kinową, no to...
+ Tak, tak.
+ I spektakularny był też Deploy Wigilię.
+ Przyznam, że CTO musiał od Karpia odejść, żeby tam naprawić.
+ Ale to było zaplanowane, po prostu nie chciało się z rodziną, czy jednak...
+ Dogadaliśmy się.
+ To jeszcze powiedz, że pamiętasz, jaki film w kinie oglądałeś
+ i że przypadkiem to był "Avatar" albo coś, co trwało cztery godziny.
+ Tego, że niestety nie pamiętam.
+ To był "Maraton".
+ Ale jak już piwo, to to jeszcze wpadło chyba po tym kinie.
+ Tak naprawdę to był "Maraton" filmu, który trwało od 22.00 do 5.00 rano.
+ Jak chcecie taki tip, jakbyście chcieli kiedyś naprawdę jeździć na gruby maraton,
+ tak żebyście naprawdę nie mieli czasu na odbieranie telefonu,
+ to polecam "Maraton" władcy pierścieni wersja reżyserska.
+ Przecież na tym idzie zastępczo trochę.
+ Próbowałem, nie pozwolą ci.
+ Co przybiega? Jakiś hobbit rzuca w ciebie kamieniami czy coś?
+ Kamieniami nie, ale chrupkami tak.
+ Trzeba uważać.
+ Dwanaście, trzynaście godzin, coś koło tego.
+ Więc idealna na deploy.
+ Można wtedy pomóc.
+ Pasuje, pasuje.
+ Nie, no już takich rzeczy nie robimy, więc spokojnie.
+ To było jeszcze zanim było R&D, jeszcze byłem sam.
+ To jest dla mnie teraz właśnie taki ciekawy punkt.
+ Gdybyś miał porównać pracę obecnie przy R&D
+ kontra pracę, tak nazwijmy, tak typowo, wiesz, projektową.
+ Czy jest jakaś różnica, jak to wygląda, jak to tak naprawdę wygląda?
+ Praca R&D też jest projektowa.
+ Jeszcze jedna rzecz.
+ My jesteśmy firmą, która ma swój produkt.
+ Jesteśmy SaaSem, mamy naszych klientów, dla naszych klientów robimy rzeczy,
+ ale też robimy je sami, może nie dla siebie, ale nie mamy klienta,
+ która nam nad głową z deadline'ami wisi.
+ Więc to jest też trochę inny zakładam, rodzaj pracy niż, nie wiem, chociażby u was.
+ Ale przez to, że mamy swój produkt, też możemy sobie swobodnie sami tam eksperymentować.
+ I każdy zespół nas trochę eksperymentuje.
+ To nie jest tak, że tylko my robimy coś nowego.
+ Mamy trzy zespół, mamy zespół data, który zajmuje się zbieraniem danych,
+ utrzymaniem tych danych ogółem, danymi, które wyświetlamy klientom.
+ Mamy zespół frontowy, który robi fronty.
+ I mamy zespół R&D, który robi wszystko.
+ R&D.
+ Właśnie tak patrzę na zespół R&D, że my robimy trochę wszystkiego.
+ Niczego może nie robimy tak dobrze, jak wyspecjalizowane zespoły,
+ ale i trochę frontów robimy, i trochę danych robimy,
+ analityki robimy, devopsu robimy.
+ Wszystkiego po troszku.
+ Właśnie dlatego mnie to ciekawi, bo ja sobie wyobrażam, że w takim podziale jest zespół frontendowy.
+ On ma zadania tam, że robimy jakiś feature i on ma być zdeplayowany za dwa miesiące.
+ Dla mnie to jest taki konkretny cel, który będzie zrobiony.
+ Gdzie z drugiej strony, tak naprawdę, wiesz,
+ moje wyobrażenie zespołu R&D jest takie, że zakładamy sobie jakąś hipotezę i próbujemy ją potwierdzić.
+ I że to nie jest takie, wiesz, w przeciwieństwie do normalnego feature'a,
+ dla mnie, co ja właśnie rozumiem przez projekt w tym momencie,
+ co jest mierzalne, dostarczalne, co jest łatwo przewidywalne, ile nam to zajmie,
+ da się to wyestymować, kontra hipotezę, którą musimy w pewnym stopniu, wiesz, zbadać,
+ czy ona w ogóle jest możliwa do zrobienia.
+ Na przykład dla mnie taką hipotezą może być, nie wiem, nasz model,
+ jakieś przetwarzanie czegoś zajmuje dwa dni, chcemy to zmniejszyć o połowę i czy to się da zrobić.
+ I teraz w sumie nikt nie wie, jak to zrobić, dopiero siadamy i zaczynamy rozkminiać.
+ I teraz moje pytanie, czy dobrze to widzę, czy to jest...
+ To na pewno jest jeden z rodzajów projektów, które mamy, bo wiecie, robimy też AI.
+ W tej chwili AI to już jest zwykły projekt, IT tak naprawdę.
+ Mamy zrobić model, nie wiem, analizy emocji, wykrywania tematów, robienia czegoś tam.
+ I wiemy, co zrobić, tak? Trzeba zebrać dane, trzeba nauczyć model, trzeba go zdeployować.
+ Na każdym etapie może się... Są jakieś niepewności, może się okazać, że coś tam nie pójdzie, tak?
+ Pracujemy z anotatorami, czyli osobami, które nam oznaczają dane, potrzebne do nauczenia modelu.
+ No i już tutaj wychodzą czasem rzeczy, że sobie zakładaliśmy 15 różnych klas,
+ że będziemy, nie wiem, klasyfikować nasz tekst na 15 różnych rodzajów.
+ No a w danych, które przetwarzamy w brandzie, tych rodzajów jest 8.
+ Więc musimy już tutaj coś zawężać, tak?
+ Potem uczymy model i na poziomie modelu nie uzyskujemy takich wyników, jakbyśmy chcieli.
+ No i pytanie, czy idziemy z tym dalej czy nie.
+ No i właśnie, to jest ten proces decyzyjny, wydaje mi się, że to jest taka różnica względem
+ typowego takiego rozumienia, no, czysty krót, nie?
+ Wiesz, tu mamy jakiś cel, idziemy od punktu A do punktu B.
+ Wy macie jakiś cel, ale w pewnym momencie może się wydać, że to chyba nie zadziała.
+ I kiedy jest taki właśnie ten punkt, że "Ej, idziemy z tym do kosza".
+ Te nasze 3 miesiące pracy to już wystarczające, przepalone czas.
+ Nie zdarzało się tak, że wywalaliśmy parę dobrych miesięcy do kosza.
+ Głównie wtedy, jeśli wyniki nie są takie, jakbyśmy chcieli, na każdym setupu.
+ Ostatecznym wyznacznikiem, czy coś jest dobre, to jest to, czy używa tego klienta.
+ My z naszymi klientami staramy się rozmawiać, jak często tylko się da średnio raz w tygodniu
+ z jakimś klientem rozmawiamy, pokazują mu nowe feature, pytamy, po co on tak naprawdę nas używa
+ i co jest dla niego ważne, jak jest jego use case.
+ Jeśli widzimy, że to, co zrobiliśmy, w ogóle do tego nie pasuje, to jest jakaś poszlaka.
+ Ale już wcześniej, jak mówię, jeśli model daje zbyt niską jakość, to już to już sami prostoceniamy,
+ że jeśli mamy klasyfikację binarną, czy to spam, czy to niespam, i mamy 50% jakości na tym,
+ to to nie jest zbyt dobrze, bo tak jakbyśmy sobie randoma zrobili.
+ Albo jest spam, albo nie jest.
+ Zawsze bo jesteś popularny, albo nie jesteś.
+ Jak chcecie, to taki model mogę wam pomóc zrobić.
+ Tam random 0,1, a jak jest 0, to jest spam, jak jest 1, to nie jest.
+ Faktura przyjdzie posztom, nie dzieci.
+ Celujemy, w które wyższy poziom, ale...
+ Ale takie POC, wiesz, MVP, obczekali zawsze.
+ Zacznijmy. Ja się zgadzam, jak najbardziej.
+ No właśnie, a często macie jakieś takie, wiesz, piwoty podczas tego R&D, że robicie coś i nagle
+ "O kurczę, przecież możemy to wykorzystać".
+ Tak, dużo naszej pracy to jest tak naprawdę takie luźne eksperymentowanie.
+ Mamy całą listę pomysłów, nowych metod, których można użyć, czy jakichś nowych wyników,
+ które gdzieś uzyskujemy, no i trochę z tymi wynikami przechodzimy do reszty firmy.
+ Patrzymy kto, co, gdzie, może komuś się zaświeci jakieś lampka, że to w porządku z tamtym i działa.
+ No, a statystycznie, ile macie sukcesów, a ile porażek?
+ 100% sukcesów.
+ Andrzej, bo wie, jak to się robi, nie?
+ Andrzej, deployujemy tylko to, co będzie sukcesem, a wszystkie inne, to do kosza i nigdy nie było.
+ Resztę przebił, trzeba wejść samochód.
+ [śmiech]
+ Staramy się na tyle wczesnym etapie reagować, żeby nie zagrzebać się w czymś, co będzie gdzieś tam porażką na końcu.
+ Dobra, a jakiś taki właśnie największy sukces, jakiś taki R&D, który Ci się mega...
+ Największy sukces? Dużo mamy sukcesów. Z różnych poziomów trzeba patrzeć.
+ Ale nie, taki dla Ciebie.
+ Coś, czego Ty uważasz, że jesteś tak dumny, że udało Wam się to zrobić, że...
+ Myślę, że czymś, co naprawdę jest czymś, jest nasza analiza tematyczna.
+ Czyli bierzemy wyniki monitoringu, których może być milion w miesiącu,
+ bo mamy takie projekty, że klient dostaje milion wpisów na twarz.
+ No i nie przeczyta tego, bo miesiąca mu nie starczy.
+ My na tym robimy analizę tematyczną, wyłuskujemy 5-6 głównych tematów dyskusji, dajemy statystyki do każdego.
+ Który był pozytywny, który był negatywny, o czym tam się mówiło,
+ co to tak naprawdę się działo w tym milionie wpisów.
+ No i już wie, życi sobie jednym okiem i on wie, że w tym milionie wpisów w ciągu tego miesiąca
+ mówiło się w sumie o tych czterech rzeczach. Tu ktoś narzekał, tu ktoś był zadowolony.
+ Mam gotowe wnioski, nie?
+ Super, no to brzmi fajnie. To się udało, to gratuluję. Możesz być dumny.
+ Możesz być dumny. Taki wiesz, chat GPT Samarais.
+ A w drugą stronę?
+ Też używamy.
+ A w drugą stronę? Jakaś taka największa porażka, że nie spędziliśmy na czymś. Masę czasu się okazało.
+ Najwięcej zagrzebaliśmy się kiedyś w zmianach architektonicznych.
+ Chcieliśmy trochę usprawnić nasz model, zrobić tutaj mikroserwisy, systemy kolejkowe,
+ użyć do tego gotowych jakichś tam rozwiązań. No i to nie działało za dobrze.
+ W końcu wróciliśmy, zrobiliśmy po prostu krok w tył, wróciliśmy do czegoś, co mieliśmy kiedyś napisane,
+ tak wiecie, ręcznie z palca przez dwa czy trzy po południa. Poświęciliśmy kolejne dwa czy trzy po południa,
+ żeby to usprawnić do poziomu działającego dostatecznie dobrze. No i działa. Dobrze.
+ Jak działa, to nie ruszaj.
+ No to jest trochę wniosek czasem. A to może tylko z architekturą tak działa.
+ Ja akurat bym powiedział, że zmiany architektoniczne zawsze są ryzykowne, bo to też ciężko jest określić,
+ czy to naprawdę przyniesie taki benefit, jak się wydaje, bo dopóki nie zrobisz jakiegoś POC,
+ które naprawdę będzie wykorzystywać tą nową architekturę, to nawet tego nie przetestujesz,
+ tak chociażby na papierze nawet. Więc nie dziwię się, że…
+ Ideowo działa wszystko.
+ Ideowo tak, ideowo to działa wszystko. Tutaj pięknie kolejki, 10 mikroserwisów albo i 100. Wszystko ładnie się komunikuje,
+ po czym nagle wchodzimy w moment, że trzeba to wszystko połączyć, pojawia się pierwszy błąd
+ i wszyscy się zastanawiają, gdzie coś poszło nie tak.
+ Zresztą 100 mikroserwisów jeszcze działało i to wszystko się komunikowało, ale jak jeszcze do tego
+ wszedł model Serving i GPU, z którym trzeba było się dogadać i te modele miały jakąś przepustowość odpowiednią,
+ która była w sumie nie zdefiniowana, nie była stała, to to już się robiło trochę bagno.
+ No bardzo ciekawe, ale i tak gratuluję tego poprzedniego sukcesu.
+ To jest na to większy sukces. Z takich sukcesów jeszcze czymś, co też się chwalimy i publikujemy nawet,
+ to właśnie sentyment. Doszliśmy już do takiego poziomu sentymentu, że jest state of the art
+ i jesteśmy z tego naprawdę dumni. Już klienci się przestali skarżyć na to, że źle działa.
+ Działa dobrze, dostatecznie dobrze.
+ To od razu tutaj pojawia się takie dla mnie pytanie, bo dużo mówiliśmy o tym, że to są projekty,
+ które robimy coś, w którymś momencie może się okazać, że niestety musimy to wyrzucić do kosza.
+ Ale też wspomniałeś o tym, że na przykład rozmawiamy z innymi zespołami,
+ próbujemy tak trochę między słowami wyłapać pewne rzeczy, że coś połączymy z czymś i tak dalej.
+ I ciekawi mnie właśnie, jakie twoim zdaniem osoby, jakie cechy tak naprawdę są megawartościowe
+ właśnie wśród osób, które chciałyby pracować przy tego typu projektach, przy takich tematach R&D
+ i też jakie umiejętności tak wiesz, ogólnie twoim zdaniem osoby, która już przeszła całą tą ścieżkę
+ będą najbardziej wartościowe. Bo dużo osób, które nas słucha to są właśnie dopiero zaczynający adepci programowania,
+ osoby, które…
+ Studenci z Politechniki Warszawskiej, którzy randomowo wchodzą do różnych firm.
+ Rozumiem.
+ Jako z Wrocławskiego.
+ Rozumiem. No to jest dobra ścieżka, polecam.
+ Wiesz co, są różne R&D. Od tego bym też zaczął. My jesteśmy małą firmą. Nasze R&D ma tych osób.
+ Zależy jak liczyć, ale powiedzmy pięć tak core'owo.
+ Ale są też R&D, które mają tylko osób sto. Jak masz to osób, to już masz wyspecylizowane zespoły w samym R&D
+ od budowania modeli i one przychodzą i cały dzień budują modele, albo masz od analizy danych
+ i one przychodzą i cały dzień analizują dane. To tam wymaga też trochę innego mindsetu niż u nas.
+ U nas, przez to, że jest nas mało, a zakres odpowiedzialności jest duży, to trochę…
+ Ja lubię nas patrzeć jak takie komórki macierzyste, że gdzieś się coś czegoś potrzeba, tam się wpasujemy
+ i tam jesteśmy w stanie coś zrobić dobrego. I taki mindset też trochę promujemy, żeby to było w miarę uniwersalne,
+ żeby każdy w miarę, w każdym miejscu mógł się odnaleźć. No bo w jednym tygodniu potrzeba,
+ żeby do nas podziałała trochę, nie wiem, poczarowała chat GPT drugiego dnia, musi deployować modele,
+ a w trzeciego jest potrzeba, żeby zrobić jakąś, nie wiem, analitykę czerną czy konwersji i trzeba zobaczyć,
+ czemu klienci od nas odchodzą, jak my robimy fajne feature. Więc trochę to jest przynajmniej u nas kluczem,
+ żeby mieć otwartą głowę na tyle, żeby potrafić zmieniać sobie zadania i odpowiedzialność.
+ Czyli nie taka stricte, wąska specjalizacja, tylko tak naprawdę, powiedziałbym, szeroko.
+ Szeroko, ale powiedzmy, że analitycznie mocno przynajmniej u nas.
+ Ok, czyli jest taki, powiedziałbym, jeden obszar, który warto mieć wyspecjalizowany, to jest właśnie ta analityczność,
+ ale dodatkowo też musi być na tyle mocny w innych, żeby móc tak płynnie sobie przeskakiwać do różnych tematów, tak?
+ Tak, myślę, coś, co łączy dobrego człowieka z R&D, to jest połączenie analitycznego umysłu i zarazem kreatywnego umysłu,
+ tak żeby móc się w czymś wgłębić, coś poznać, coś zrozumieć, ale przy tym nie zamykać się tylko na jedno konkretne użycie,
+ ale móc tego użyć wszędzie, w różny sposób.
+ I właśnie to mnie, wiesz, ciekawi, bo jak w taki sposób to mówisz, to dla mnie na przykład to brzmi,
+ to raczej muszą być osoby, które już trochę doświadczenia mają, że tam z wielu miejsc, wiele doświadczeń różnych sytuacji przeżyły,
+ że wiedzą, że na przykład coś może działać tu, ale może nie działać tu, że taki mam pogląd, jak tak o tym opowiadasz.
+ Tak trochę jest. Bardzo mało mamy takich juniorów, że dopiero zaczynają swoją drogę.
+ Głównie R&D brandowe rekrutuje się z Politechniki, z kierunku Sztucznej Inteligencja, więc taki mindset mamy,
+ że ten kierunek jest naprawdę wysoki, poziom ma. Szczerze polecam wszystkim studentom i tym, którzy chcą iść na studia.
+ Najlepsza reklama.
+ I na Politechnice Wrocławskiej.
+ Na prawdę poziom to jest wysoki i ludzie, którzy przychodzą, wiecie, bez żadnej pracy, nie świeżo po studiach,
+ potrafią po prostu wejść i rozwalać system.
+ To mi też za to jest, trochę takimi zajawkowiczami, że to raczej powinny być osoby, które tak trochę czują pasję do tego, co...
+ No, a musi ich to kręcić.
+ Tak, myślę, że osoba, która po prostu chce sobie przyjść rano, posiedzieć 8 godzin, coś tam poklepać,
+ to tak trochę nie jest to może dla niego zajęcie. Nie mówisz, że to jest złe zajęcie, bo to się...
+ Nie, nie, mój Boże.
+ Po prostu nie rędziało.
+ Bardziej właśnie chodzi o to, wiesz, naszym celem tu bardziej jednak jest po prostu naszkicowanie takich trochę...
+ nastawienie ludzi na to, ok, czy to na pewno będzie dla mnie na podstawie tego, jakie mam preferencje, nie?
+ Bo ja się zgadzam, wiesz, dla mnie praca w R&D to nie do końca jest...
+ Pomimo, że, wiesz, możemy mieć tutaj takie wszystkie rytuały skramowe, nieskramowe, cokolwiek, nie?
+ Możemy mieć to fajnie ustrukturyzowane, to i tak to jednak jest trochę dla mnie bardziej dynamiczna praca, zmienna, nie?
+ Takie typowe tu masz zadanie, odklepie, bo i po prostu punktu A do Z masz tą trasę taką bardzo prostą, gdzie u was tak naprawdę, wiesz,
+ A do Z mogą, a punkty AB mogą być obok siebie, ale ta trasa to może być 10 zawijaców i nagle dochodzimy do tego ostatniego punktu.
+ Albo nie dochodzi.
+ A po drodze może się jeszcze okazać, że właśnie nie ma trasy, nie?
+ To tak jest, to tak bywa, nasz skram to tak się, wiecie, skram z nazwy, robimy daily.
+ Dobrze.
+ Mamy to.
+ Ale główna praca nad zadaniami to tak naprawdę jest werbalna, po prostu gdzieś między spotkaniami przegadać coś, gdzie jesteśmy, dokąd zmierzamy, jak się nazywamy.
+ No dobra, Krzysztof, a tak jeszcze patrząc technologicznie, bo to wiemy, że osoba powinna mieć jakieś doświadczenie itd. i im więcej tego doświadczenia ma, tym lepiej.
+ A na co patrzeć tak właśnie w przód technologicznie? Czy tylko ten AI, czy jest coś jeszcze, jakieś technologie, na które zwracasz uwagę?
+ Pehap? Nie, to się śmieję z tym pehapem, ale trochę też tak jest, bo my jako R&D też mamy pod naszym nadzorem bezpośrednim taki dział Brenda, jak Lab24, gdzie wrzucamy sobie jakieś feature, takie, które wiemy, że może nie są jakoś super.
+ Dla wszystkich klientów potrzebuje tylko jakaś mała działka, jakąś analitykę, emotikonek na przykład.
+ Część tego potrzebuje, część nie, ale to jest takie miejsce, gdzie możemy coś takiego wrzucić.
+ Ale to wziął ciekawe, co tam, nie wiem, jak ktoś wrzuca jakieś emoji uśmiechnięte, to potem na podstawie tego coś wyciągacie w jakieś wnioski?
+ No jesteśmy w stanie, wiecie, czego więcej się używa, czego nie, w jakim kontekście, no można ryzykować w każdy sposób.
+ Musimy po odcinku pogadać, pokażę ci co my mamy.
+ Jestem otwarty w pozycji.
+ Więc jeśli pytajmy się technologicznie, to tak, w Brandzie PH też jest ważny, no bo też jako R&D robimy PH-owe rzeczy.
+ Ale tak w ogólności, no myślę, że w tej chwili AI-em trochę R&D stoi, a jeśli nie AI-em, no to chociaż Pythonem,
+ no bo gdzieś te wszystkie AI-e trzeba wrzucać, deployować, obsługiwać, wiecie, cała działka monitoringu choćby AI-owych rzeczy albo właśnie serwingu modeli,
+ no to to jest masa inżynierii potrzebna, żeby to wszystko działało.
+ I to takiej inżynierii niskopoziomowej czasem i tam może nie trzeba aż tak wiele kreatywności, jak mówiłem na początku,
+ no bo tam się dostaje gotowy model i on ma działać.
+ To już jest zadanie takie bardziej standardowe, no ale też wymaga wielu wyzwań, bo to jest różnie.
+ Co serwer, co GPU, to różnie modele tam wchodzą.
+ Ale wiecie, dla mnie to jest trochę naturalne, że skoro mamy...
+ Wiesz, ja zawsze sobie tak tłumaczę trochę R&D, że to musi być zespół, który z jednej strony patrzy na technologie do przodu,
+ ale z drugiej strony też musi mieć kompetencje w technologiach, które obecnie używamy,
+ bo te technologie będzie optymalizować w pewnym stopniu.
+ Więc gdyby Brent siedział na Kobolu, to prawdopodobnie te osoby z R&D musiałyby trochę tego Kobola rozumieć.
+ Bo to jest po prostu naturalne po to, żeby móc to optymalizować, żeby móc tam dodawać jakieś nowe feature, jakieś nowe funkcjonalności.
+ I dlatego dla mnie właśnie to jest taki ciekawy mindset od strony osób, które może, jeżeli chciałyby pracować w R&D,
+ to żeby właśnie patrzyły na to w taki sposób, że będą musiały o wiele szerzej rozumieć całą takie, nazwijmy to IT, całą branżę,
+ taką technologię wykorzystywaną, a nie tylko specjalizować się, że na przykład jestem React-Developerem, tylko i wyłącznie.
+ Bo taka osoba prawdopodobnie będzie miała bardzo ciężko, żeby wejść w tego typu projekty.
+ Tak, mamy w zespole też Reactowca, bo też stoimy na Reakcie.
+ I też jest konieczne, żeby choć na wstępnym poziomie rozumiał różne AI-owe rzeczy, żeby chociaż móc wiedzieć, co my tak naprawdę chcemy tam przedstawić na froncie.
+ Tu jeszcze tylko się wtrąca, bo mówi, że konieczna jest znajomość technologii, ale powiem nawet więcej, wymagana wręcz w R&D jest znajomość całego biznesu i produktu.
+ Zauważyliśmy już po sobie, że jak kiedyś R&D działało troszkę z boku, chcąc nie chcąc przyczyn różnych, to nie było to tak sprawne,
+ jak jest w tej chwili, gdzie działamy naprawdę już jako core firmy chwilami, gdzie z produktem na codziennej stopie rozmawiamy, używamy.
+ Większość osób z R&D ma w małym palcu po prostu strukturę bazy danych, strukturę kodu, strukturę klientów i czego klienci używają, czego nie używają.
+ Wiecie, tylko wtedy jesteśmy w stanie kreatywnie robić rzeczy, które do tych klientów będą w stanie dotrzeć.
+ - Tak, wy też musicie się zasilić danymi, z którymi będziecie pracować. - Dokładnie tak.
+ - Już sobie to wyobrażam, w środek nocy Krzysiek dzwoni do jakiegoś Deva, "powiedz mi sobie, u której tabeli tej i tej".
+ - Klient podajeni 60023.
+ - No tak może nie, ale różne smaczki, które gdzieś tam przez 10 lat istnieją w firmie, mapingi, pól, nazwy, różnych tabel tam gdzieś głęboko w systemie,
+ to trzeba znać, chociaż tego się nie używa, ale trzeba wiedzieć, co tam w ogóle jest.
+ - Wiesz, to co tak naprawdę wszystko tu mówimy, to dla mnie jest taki świetny przykład właśnie tego słynnego T-shape development.
+ Czyli tak naprawdę, żeby być takim deweloperem, który liźnie większość tych obszarów, które są istotne, ma jakąś swoją specjalizację,
+ ale jednak się rozwija po prostu o wiele szerzej niż tylko w takim bardzo wąskim rozwiązaniu.
+ A dodatkowo właśnie ma też tą wiedzę taką w pełni biznesową, w czym kompletnie się zgadzam, że w przypadku takiego R&D,
+ w której w szczególności mam wrażenie, że w pewnych aspektach u Was może być też trochę takim, taką lokomotywą pewnych tematów,
+ to jest istotne, żeby to rozumieć, jaki to będzie miało wpływ na biznes.
+ I wydaje mi się, że to jest wiedza, która takie wiedza albo rada, którą nasi słuchacze właśnie bardzo tutaj docenią.
+ Więc jeżeli chcecie jakoś podziękować Krzyśkowi za tą radę, to zostawiamy suba, dzwoneczek, lajka, piszemy komentarze,
+ czy to na Spotifyu, czy na Apple Podcast, czy na YouTubie.
+ Krzysiek to potem przeanalizuje razem z Brandem, będą monitorować te komentarze.
+ Zbadamy wydźwięk.
+ Właśnie i teraz wiesz, teraz jest to magiczne pytanie, nie?
+ Krzysiek, będziesz teraz monitorować swoją obecność w mediach, czy nie?
+ Ja muszę zacząć.
+ I tu nagle wiesz, pełna analiza wszystko, czy pozytywnie, czy negatywnie, czy ktoś chce więcej.
+ O nie, nie.
+ Wiecie, mamy też nowy feature AI-raportów codziennie, co, czy co tydzień, w poniedziałek rano o dziewiątej, dziesiątej.
+ Raport, co tam w zeszłym tygodniu się o tobie mówiło.
+ Wszystko działa, nie?
+ Bierzesz kawkę, herbatkę i sobie czytasz.
+ I od tego zależy twój tydzień stary. To jest, wiesz...
+ Taka jest nasza idea zasadnicza, nie?
+ Żeby się przy kawce pierwsze co robisz w ciągu tygodnia pracy, czy pierwszego dnia pracy...
+ Nie ma to jak się wkurzyć w poniedziałek.
+ Ale wiesz, lepiej w poniedziałek niż jak we wtorek przyjdzie do ciebie twój szef i ci powie, że zjebałeś.
+ Racja. To zawsze to lepsze.
+ No właśnie, to teraz mamy już profil takiej osoby, to teraz mnie ciekawi jedna rzecz.
+ Czy możesz podzielić się jakimiś tematami, nad którymi obecnie pracujecie, które testujecie?
+ Mocno działamy, od zawsze działamy z analityką tekstu.
+ I tutaj wszystko co się da, jesteśmy w stanie z tym przemielić.
+ Bo widzimy naprawdę potencjał duży w praktycznie każdym rozwiązaniu z NLP.
+ Zamówię zawsze o tym sentymencie, no to jest jakby kluczowe dla naszych klientów.
+ Czy mówią o nich pozytywnie, czy negatywnie.
+ Ale 10 tysięcy innych różnych modeli u nas działa, które analizują inne różne rzeczy.
+ I powiedz mi, że ta liczba to nie jest właśnie mniana.
+ Nie, nie, no oczywiście trochę przesadzam, to bardziej kilkanaście może.
+ Między 7 a 10 tysięcy, no i że już.
+ Znaczy od pewnego poziomu rozwoju w firmie już bardziej się wchodzi w marketing wewnętrzny niż...
+ Dobre.
+ Z innych rzeczy nad którymi działamy to mocno analityka wewnętrzna.
+ Właśnie zachowań klientów, samych klientów, co oni robią, czemu oni kupują, czemu oni nie kupują.
+ Czyli właśnie takie rzeczy, które na swoje własne potrzeby tam naprawdę wykorzystujecie.
+ I wyciągałem fajne nieoczyliste wnioski, które potem właśnie implementujemy od razu w innych miejscach.
+ Badaliśmy kiedyś chociażby jakie są słowa kluczowe klientów, którzy po prostu wchodzą, zobaczą Brenda i wychodzą.
+ No i wyszło nam parę naprawdę fajnych spostrzeżeń.
+ Bardzo się jawne grupy pokazały, które w większości po prostu ktoś wpisał błędnie.
+ Jak ty na początku mówiłeś, TAB vs SPACIE, najlepszy projekt coś tam, coś tam, coś tam.
+ To na to byśmy naprawdę znaleźli zero wpisów, bo to jest za długie.
+ Nikt takiej frazy nie używa. Jeśli by inaczej to skonfigurować, to by było.
+ Najlepszy podcast technologiczny. Albo najlepszy podcast o technologii, dalej za długie, ale bez TAB vs SPACIE.
+ Może po prostu najlepszy podcast.
+ A nie może być po prostu podcast technologiczny.
+ To już lepiej.
+ Ale wykryliśmy parę grup, gdzie zespoły frontowe potem mogły odpowiednio nasz kreator projektu zmodyfikować,
+ żeby chociażby wykrywał, pomagał, różne rzeczy usuwał.
+ Więc tego typu analityką wewnętrzną też R&D zajmuje.
+ I to nie jest taka analityka, jak wiecie, analitycy robią, że dashboard zbudują i można obserwować, czy idzie w górę, czy w dół.
+ Tylko właśnie schodzimy głębiej i łączymy różne rodzaje danych też o samych projektach, samych klientach, o samych danych.
+ Dane o danych może brzmić kiepsko, ale tak jest.
+ To jest ciekawe, bo powiem ci, że to wiąże się trochę z nami na przykład.
+ Bo jeżeli ja miałbym szukać u nas jakiegoś R&D, to to właśnie będą wszystkie rzeczy wewnętrzne, które robimy.
+ I między innymi właśnie bardzo często bazuje to na tym, że zbieramy dane, różne dane.
+ Na przykład, wiesz, jak nam idą projekty, jakie mamy osoby, jakie mają umiejętności.
+ To osoby zadowolenie, jakie mamy projekty w pipeline i tak dalej.
+ Optymalizowałbym.
+ I potem tak naprawdę na podstawie tego wyciągamy konkretne już wnioski.
+ Łączymy ze sobą różne te, szukamy jakichś korelacji, tego typu tak naprawdę rzeczy.
+ Obecnie też dość dochodzi do tego, że jakieś eksperymenty właśnie z OpenAI-em, gdzie tu można tak naprawdę pewne rzeczy tak naprawdę robić.
+ I wiesz, tak naprawdę szukanie na przykład odpowiedzi na proste pytanie, kto będzie najlepiej pasującą osobą do tego i tego projektu, który ma takie i takie potrzeby.
+ Albo w jaki sposób możemy rozwiązać taki i taki problem na podstawie wszystkich projektów, które do tej pory wykonaliśmy.
+ Czy gdzieś jest coś podobnego.
+ I to są na przykład obszary R&D.
+ To jest klasyka, to mówię, studenci nas na studiach to robią.
+ Kurczę, to myślałem, że robimy fajne rzeczy.
+ Złe miasto wybraliście.
+ Może polityka klinickiej też jest, ale po prostu nie wiem.
+ Nie, wydaje mi się, że jest.
+ Wydaje mi się, że jest coś.
+ Powinno być. Powinno być, bo mamy nawet jednego znajomego, który gdzieś tam uczęszcza na takim zajęcie.
+ Tak. Zwracam honor.
+ Nie, wydaje mi się, że w tych czasach to już praktycznie każda politechnika, każdy uniwerek raczej ma.
+ Może nie ma katedry stricte powiązanej z AI, ale na pewno ma jakiś specjalizację obszar.
+ No to jest jednak taki temat, który po prostu musi być.
+ Musi być. Myślę, że tak.
+ W dzisiejszych czasach to bez AI to nie nic.
+ Czyli co, czyli tak naprawdę mówisz, że nasze R&D jednak jest dość zacofane w tym momencie?
+ Nie, nie, nie.
+ Wiesz, naprawdę poczułem ten ból serca.
+ Ukłócie, powiem.
+ Nóż w pleca.
+ Wiecie, to jest tak, że są R&D. Nie znam definicji R&D.
+ Nie znam wielu firm, które by stricte robiły takie R&D na poziomie podstawowym, jak robi Meta czy inne duże korporze,
+ że realnie robią badania naukowe na poziomie dobrym i wypuszczają bazowe modele, rozwijają naukę.
+ Większość R&D to jest tak jak u nas, że bardziej używamy gotowych rozwiązań, rozwijamy swój produkt.
+ Więc w zależności od tego, jaki macie produkt, jakie macie potrzeby, to takie jest R&D. Tu nie ma co tego.
+ Wybrnąłeś, wybrnąłeś.
+ Znaczy, nie, nie, nie.
+ Jeszcze mały link.
+ Tutaj szereg fajnych informacji padło.
+ Że właśnie trochę takie zarządzanie oczekiwaniami, bo wiele osób może zakładać, że jak gdzieś pojawi się temat R&D,
+ to że właśnie wiesz, to będzie poziom Google, poziom Mety, gdzie nagle te rzeczy potem będą jakoś naprawdę mega innowacyjne,
+ zmieniające branże często, coś w tym stylu.
+ A tak naprawdę w większości firm to R&D to właśnie będzie coś, co ma rozwinąć produkt, jakieś testy, jakieś próby, eksperymenty.
+ Często właśnie łączenia nawet gotowych klocków. Połączmy to z tym i z tym i zobaczmy, czy to nam da lepsze rezultaty niż jakiś, nie wiem,
+ soft, który używamy od iluś tam dziesięcioleci, który się sprawdza, ale może już nie spełnia wszystkich naszych takich oczekiwań.
+ I ja się zgadzam, że w zależności od tego typu firmy, to te problemy, te R&D, które potrzebujesz, jest troszkę inne.
+ W waszym wypadku jest to R&D, które tak naprawdę ma pchać ten produkt do przodu. W naszym wypadku jest to R&D, które będzie pchać możliwości firmy jako takiej,
+ a naszym produktem, jakbyśmy mieli wskazywać, to jest wiedza i doświadczenie, które mamy, więc budujemy wszystkie R&D wokół tego, żeby tą wiedzę, doświadczenie
+ jeszcze bardziej tak naprawdę wykorzystywać większego rodzaju takie systemy wspomagające decyzyjność albo podejmowanie tych decyzji. To jest tak naprawdę nasz core R&D,
+ wokół którego tak naprawdę tutaj będziemy budować. Jeszcze inna firma, jeżeli to byłby, nie wiem, jakiś sklep internetowy, to podejrzewam, że całe R&D będzie
+ związane wokół tego, jak sprawić, żeby sprzedaż zwiększyć albo dobierać lepsze produkty dla...
+ - Tak, tam będą systemy rekomendacyjne. - Dokładnie, dokładnie. Bo to pasuje po prostu do branży, więc w zależności od tego, gdzie tak naprawdę trafisz,
+ gdzie pójdziesz, z jaką firmą będziesz pracować, to musisz się spodziewać czegoś innego.
+ To się tutaj łączy z tym, co mówiliśmy wcześniej, że właśnie R&D musi współpracować stricte z biznesem i produktem, bo to jest nierozłączne.
+ I wydaje mi się, że to jest takie najlepsze tutaj podsumowanie tak naprawdę całego tego odcinka w naszym wypadku, że jeżeli myślicie R&D,
+ to to nie jest tylko, że musicie być super technicznie, ale musicie rozumieć, do jakiej firmy idziecie, co ta firma robi, jakie będzie miała problemy
+ i rozumieć ten aspekt taki bardzo mocno biznesowy. Jak zamierzacie iść do firmy zajmującej się sprzedażą lodówek i chcecie robić tam R&D,
+ to prawdopodobnie musicie rozumieć, jak to funkcjonuje.
+ I jak można wepchnąć AI do lodówki.
+ Gdzie jest, a już nie musimy wpiechać, bo już tam jest.
+ Krzysiek, mega dzięki za te wszystkie rady, które tutaj padły, za tą całą wiedzę i doświadczenie, natomiast jest jeszcze jedno pytanie.
+ Najważniejsze.
+ Na samym początku już był pewien sneak peek tego, słyszałem, ale taby czy spacje?
+ To teraz pytanie, jakie jest defaultowe ustawienie?
+ Tego nie wiem. Dusza tabulator i się robi przerwa.
+ Czyli widzisz, Krzysiek jest z naszej grupy, my klikamy taba, ale w sumie pod spodem to nie wiemy, co jest.
+ Dokładnie. Pewnie spacje.
+ Prawdopodobnie prettier u nas zamienia na spacje ostatecznie, ale tak pewności nie jestem w stanie dać.
+ Nie sprawdzałem nigdy szczerze mówiąc.
+ Ale to rozumiem, że nie macie tam jakiś wojenek w środku.
+ Nie mamy wojenek raczej. Mamy kiedyś ustawiony jakiś coding standard i on jest.
+ I tak został.
+ Tak został.
+ Chcieli go zmienić, ale skończyło się teraz architekturą, więc...
+ No wiesz Andrzej, prawdopodobnie wiesz, podczas rekrutacji nikt o tym nie mówi, ale patrzą na ten kod.
+ Liczymy.
+ Nie będzie pasować kulturowo.
+ Póki mówimy z nońskiej kompetencji.
+ Niedopasowanie kulturowe to się nazywa.
+ Chłopaki, myślę, że na tym spokojnie możemy zakończyć dzisiejszy odcinek.
+ Fajnie było pogadać właśnie o tym temacie R&D. Mam nadzieję, że dla naszych słuchaczy było to bardzo interesujące.
+ Jestem pewien, że było, bo tyle wiedzy, ile tutaj się pojawiło, to myślę, że spokojnie można teraz wykorzystać i wiedzieć, w jakim kierunku się rozwijać.
+ Jeżeli ktoś by miał pytania, jakiekolwiek, to śmiało można pisać do mnie i do Andrzeja na LinkedIn.
+ Dla mnie to jeszcze najbardziej zachęcam.
+ Dokładnie. Dodatkowo, standardowo podcast, małpa.tsh.io, do nas na maila, że będą jakiekolwiek pytania.
+ Będziemy redirekta robić do Krzyśka.
+ - Do mistrza R&D. - Do mistrza R&D, tak.
+ - Bez przesady. - W sobotę grę koncert.
+ Tu my szalają.
+ - Sie śmiesz, ale nasz prezes też ma zespół i gra koncert teraz. - No.
+ Czemu nie R&B?
+ - R&B, R&D, to by było... - I mieszkasz w R&B.
+ Andrzej, widzę, że grubo.
+ Gdzie jeszcze można nas złapać? Na naszym Discordzie, tsh.io/programowanko.
+ No i oczywiście w komentarzach śmiało piszcie, my będziemy monitorować.
+ Krzysiek na pewno będzie monitorował. Także im więcej komentarzy, tym więcej będzie miał roboty.
+ Odpiszę szybciej niż oni.
+ Będą jeszcze pisać, a to już będziesz przygotowywać.
+ Już mam czapę odpalonego.
+ Widzę, że mamy tutaj pomysł na R&D przyszłości, automatyczne odpowiadanie na to, co piszesz.
+ Ale wywołamy cię o pierwszej w nocy, zadawamy, sami naprzyjemy komentarz. Krzysiek, śpisz?
+ Nie, to ten w poniedziałek rano się do Krzysiek nam odpisze, bo dostanie wtedy rapet.
+ Więc to trzeba w niedzielę wieczorem.
+ Nie spałem.
+ Chłopaki, myślę, że tym miłym akcentem możemy domykać dzisiejszy odcinek.
+ Dzięki wielkie jeszcze raz wszystkim za zostanie z nami do samego końca i wysłuchania tego odcinka.
+ Dzięki wielkie Krzysiek za dołączenie do nas, widzę, że dalej uśmiechnięty.
+ Dzięki, że za zaproszenie naprawdę było fajnie.
+ Sorry, że ci przerwałem, to znaczy, że NPS pójdzie w górę.
+ I co, myślę, że na tym kończymy i do usłyszenia.
+ Cześć, dzięki, hej.

@@ -1,0 +1,193 @@
+ Witam Cię w podcaście "Tabby vs. Spacie".
+ Miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim.
+ Dzielimy się wiedzą i rozmawiamy o tym bez czego nie ruszysz dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wsyczański, szef dział frontend w The Software House.
+ Andrzej, pracowałeś kiedyś w firmie produktowej?
+ Pracowałem w firmie, która miała swój produkt, tak.
+ I to, co mnie ciekawi, to jakie są różnice w tego typu firmach względem takich firm jak my.
+ Czyli Software House'ów, czyli firm tak naprawdę co wytwarzających oprogramowanie dla wielu klientów, a nie tylko dla jednego konkretnego.
+ Ok, dobra. To może tak, no właśnie czym jest ta firma produktowa?
+ No dla mnie ta firma produktowa to jest firma, która wytwarza jakiś produkt, który później jest sprzedawany też wielu odbiorcom, tak.
+ Tylko raczej dział techniczny nazwijmy to, czy tam developmentu, czy czegokolwiek innego.
+ Tego już raczej nie współpracuje potem z klientami bezpośrednio, zajmują się tym jakiś inny dział.
+ A programiści wytwarzają ten produkt razem z biznesem i tak dalej.
+ Mnie zawsze produkt kojarzy się z tym, że jest dział wdrożeniowy.
+ Jest tak, jest tak. Ale właśnie ja pracowałem w takiej firmie, bo produktem firmy, w której ja pracowałem był jakiś tam system CMS.
+ I to było gdzieś wdrażane w urzędach, nie urzędach i tak dalej. Więc tego trochę było.
+ No ja też tam miałem jednak kontakt z klientem, bo oprócz tego, że to robiliśmy, to jeszcze musieliśmy to wdrażać, bla, bla, bla.
+ Potem ta firma dalej ewoluowała, zaczęła robić inne produkty, które już miały na przykład odbiorców.
+ Finalnie nie jakiś tam wdrożeniowy, tylko osoby prywatne to nazwijmy. Więc tak, była to zupełnie inna praca niż praca w firmie.
+ No ale właśnie dlaczego? Dlaczego zupełnie inna? Bo to tak od razu stawiasz tą ogromną granicę.
+ I na pewno muszą być tutaj jakieś takie znaczące tematy, które są kompletnie inne pomiędzy produktem a software house'em.
+ Ok, dobra. To może teraz jeszcze czym jest ten software house i potem sobie przejdziemy do tego porównania.
+ No dobra, to software house z kolei w drugą stronę wytwarza wiele produktów, na przykład dla różnych klientów.
+ Ale my nie pracujemy bezpośrednio dla klientów końcowych tego produktu. Tak? Naszym klientem jest jakaś firma, która produkt wytwarza
+ i potrzebuje zlecić development na zewnątrz. No i różnica jest taka, że faktycznie mamy innego odbiorcę.
+ I to jest dla mnie ta największa różnica. No a oprócz tego to, że tak naprawdę software house może się fokusować na jakichś danych rodzajów produktów,
+ ale może też brać totalnie różne rzeczy. W jeden dzień możemy robić, nie wiem, sklep internetowy, a w drugi dzień panel do zarządzania startami rakiet.
+ Tak? Bo akurat taki klient przyszedł. Więc to mogą być zupełnie inne rzeczy. Albo robić jakiś bank, albo cokolwiek innego. Nie?
+ Firma produktowa przeważnie fokusuje się na swojej branży. Tak? Bo w tym mają wiedzę i to im najlepiej wychodzi.
+ No na pewno tak jest. To jest jak najbardziej niezaprzeczalne tutaj. Dla mnie ta, powiedziałbym, największa różnica jednak pomiędzy software house'em a produktem to jest właśnie ten klient końcowy.
+ Bo to też nie jest tak, że my tego klienta końcowego nie widzimy czy coś w tym stylu. Natomiast dla nas takim bramą dla tego klienta zazwyczaj jest jakiś product owner.
+ I tu w ogóle jestem ciekaw, bo nie jestem pewien, tak w wielu firmach produktowych, których pracowałem, to jednak też ten właśnie, im bardziej wchodziliśmy w techniki scramowe, tym bardziej okazało się, że właśnie product owner, product manager bardzo często stawał się też taką samą bramą w firmach produktowych.
+ Tak, zgadzam się. Tak naprawdę ta ewolucja, bo w czasach kiedy tam tych odległych, to też pamiętam właśnie, że jak pracowałem w firmie produktowej, no to właśnie byłem bardzo blisko tego klienta mimo wszystko.
+ Natomiast obecnie im bardziej, nawet jeżeli pracuję w produktach, to coraz bardziej widzę, że ta odległość trochę się dystansuje. Nawet jak nie wiem buduję sklep albo buduję jakiś produkt, no to jasne ja patrzę na oczekiwania tego klienta, patrzę na jego potrzeby, ale to już nie jest taka sytuacja jak miałem nie wiem kilkanaście lat temu, gdzie wręcz potrafiłem wymieniać i odpowiadać na maile od klientów albo wręcz nawet telefony.
+ Więc wydaje mi się, że tutaj nadchodzi taka pewna ewolucja. Coś, co natomiast jest takim bardzo dużym rozgranicznikiem dla mnie, no to to jest jednak fakt, że będąc, pracując w software house w ciągu nie wiem iluś lat tam 8, 9, no to tych projektów miałem dużo, bardzo dużo.
+ I najważniejsze też jest dla mnie to, że oprócz tego, że miałeś dużo tych projektów, to one były z różnych branż. Tak one były różne, no to jest to. Natomiast jak pracowałem w produkcie, no to technicznie produkt miałem jeden i na nim się skupiałem, to nie znaczy i to jest właśnie ciekawe w sumie jak było u Ciebie, bo u mnie pomimo, że to był jeden produkt, to nie znaczy, że to był jeden projekt.
+ Tak, u mnie też to było wiele projektów. Bo w praktyce, i to jest może często źle rozumiane, pracowanie w firmie produktowej nie oznacza, że tam jest jeden projekt, który cały czas ciągnie się i tak dalej. Tak naprawdę im bardziej rozbudowany produkt, tym większe prawdopodobieństwo, że tych projektów jest wiele.
+ Pracowane będą powiązane pewną wspólną częścią, pewnym aspektem i raczej będą z jednej branży, z jednej takiej grupy tematycznej.
+ Albo przynajmniej odbiorcy będą podobni. Nie, bo to też może być tak, że nie wiem, jednego dnia robimy coś, nie wiem, typu jakąś mapę albo coś tego typu, a innego dnia robimy, nie wiem, faktycznie sklep, nie wiem,
+ z produktami, wiesz, które kupują ludzie, którzy chodzą po góra, nie wiem, strzelam, nie? Jasne, nie? Ale odbiorcy przeważnie będą ci sami, nie?
+ Wiesz, taki fajny przykład, nie wiem, budujesz platformę streamingową, nie? Więc prawdopodobnie będziesz miał projekt dotyczący produkt, twoim produktem jest platforma streamingowa.
+ Więc na bank będziesz miał jakiś projekt dotyczący płatności, projekt jakiś, dotyczący zarządzania tymi wszystkimi streamami, projekt, który będzie rzeczywiście streamował.
+ No, dokładnie. Coś to musi wziąć. Ale jestem pewien, że to będzie jakoś właśnie powydzielane, porozbijane na mniejsze części.
+ Natomiast wszystko będzie dawać, będzie połączone w taką jedną wielką spójność, gdzie w przypadku software house'u to jest tak, że dla nas, z naszej perspektywy,
+ na przykład projektem od razu byłby moduł płatności do, nie wiem, firmy streamingowej, a za jakiś czas później buduję już, nie wiem, system do śledzenia metryk na Kubernetesach, nie? Przykładowo, nie?
+ Kompletnie, wiesz, dwie totalnie niepowiązane ze sobą branże, ale tak naprawdę, no, po prostu dwa osobne projekty z naszej perspektywy, nie? I produkty w tym momencie, nie?
+ No dobra, no, czyli patrząc na to tak, w produkcie możesz mieć wiele projektów, w software house'ie możesz mieć wiele projektów, jednak różnica będzie taka, że w software house'ie one będą właśnie z różnych branż,
+ w produkcie będą w jakiś sposób ze sobą, ze sobą powiązane. No i co według ciebie daje większy rozwój dla programisty?
+ Wydaje mi się, że to trochę zależy od etapu, na którym się jest, bo albo bardziej warto być i w jednym, i w drugim, tak szczerze tak powiem, nie? Bo to, czego uczy produkt, czego bardzo często nie będzie uczyć praca w software house'ach,
+ to jest pewien poziom odpowiedzialności za konkretny wycinek i że tylko ty jesteś w stanie pomóc. Produkt bardzo często łączy się ze wszelkiego rodzaju utrzymaniem, supportem, reagowaniem na problemy w tym twoim wycinku, nie?
+ Bardzo często to jest ze sobą powiązane, bo to ty jesteś tak jakby właścicielem tego, tej części, nie? I to ty jesteś tym, nazwijmy to corem całości. To też oznacza, że bardzo często w firmach produktowych to zespół bierze,
+ o wiele łatwiej jest wprowadzić kulturę DevOps w firmie produktowej niż w software house'ie, nie? Bo firma produktowa po prostu wprowadza swoją kulturę i od teraz mówi,
+ że to zespół deweloperski musi przejąć w pełni odpowiedzialność za infrastrukturę swojego projektu, za monitoring, za reagowanie na jakieś krytyki, jakieś błędy, tego typu rzeczy, nie?
+ Łatwiej jest po prostu to schować za DNA firmy, gdzie w przypadku software house'ów jest to o wiele bardziej wymagające, nie? Bo my tak naprawdę wchodząc do firmy wchodzimy do kompletnie nowej kultury.
+ Teraz jeżeli ta firma w sobie nie ma kultury DevOps, to ciężko, to tak naprawdę trzeba ją wprowadzać, nie? I to może ukazać się, że za każdym razem robimy to samo, że pomimo, że my sami już jesteśmy w tym mindset'cie, to mamy mur po drugiej stronie przykładowo, nie?
+ I to jest pewna różnica, nie? Że zobaczyć często taką kulturę rzeczywiście działającą łatwiej będzie w firmie produktowej. Natomiast prawdopodobnie software house będzie tym miejscem, w którym łatwiej jest zobaczyć pełny cykl życia aplikacji.
+ I częściej można go zobaczyć, nie? Bo częściej zobaczysz projekt, który jest startowany od zera, gdzie możesz właśnie ten pczesny etap zobaczyć, który w firmie produktowej bardzo często przychodzi i to ten produkt już jest.
+ Tak, on już stoi, jest stabilny, co jakiś czas jasne, będziemy stawiać jakiś nowy serwis, coś w tym stylu, OK, ale to się nie zdarza super często, nie? Gdzie w przypadku software house'u raczej będzie to po prostu miało miejsce częściej, bo chociażby zmieniasz projekt i stawiamy coś nowego, nie?
+ Tak, bo ja bym tu dodał jeszcze jedną rzecz, bo musimy wziąć pod uwagę, że w software house'ie też jest taka sytuacja, że na przykład robimy produkty, które robimy bardzo długo, nie?
+ Więc to też jest bardziej wtedy tak, że jak ktoś jest cały czas w takim projekcie, to może się naprawdę w software house'ie poczuć jak w firmie produktowej, nie?
+ Nie, że na przykład jest i od startu i wyjście na produkcję i później jest maintenance, rzadko się to zdarza, ale jednak są takie przypadki. No i pytanie wtedy, co dla takiej osoby, no ale ktoś może chcieć zmienić projekt, więc ma ten komfort w software house'ie, że nie musi zmieniać prac, jak mu się produkt znudzi.
+ W firmie produktowej to na pewno jest trudniejsze, nie? Z drugiej strony jak ja sobie na to spojrzę, to wiesz, jednak właśnie firma produktowa to jest takie miejsce, gdzie przez to, że jesteś tam, to będziesz czuć pewną przynależność do tego produktu, pewne powiązanie.
+ Nauczysz się tak naprawdę, że ten produkt jest jakby trochę częścią twojego życia, że to dbasz, właśnie za niego opiekujesz się nim, nie? Na odmiany, no, software house, no co by nie mówić, nie? Mimo wszystko zawsze jest trochę tego dystansu, nie?
+ Utożsamia się ze swoją firmą, w której pracujesz, nie? Tak, dokładnie, utożsamia się z tą firmą, nie? I to jest pewien narzut, pewien mindset, który potem jest trudno zniwelować, nie? Bo jednak cel jest taki, żeby zespół to był zespół, nie?
+ Jeżeli jesteśmy w firmie X, no to tak naprawdę zarówno część software house'u, jakby z innych software house'ów i z 10 innych firm powinna budować po prostu jedną wielką taką rodzinę, nie? No, dokładnie.
+ A teraz czy to jest możliwe? Pewnie ciężko. No, raczej ciężko, raczej ciężko. Ok, no ale patrząc na to, to czy teraz jesteśmy w stanie określić, jakie kompetencje powinna mieć osoba, która idzie pracować do software house'u, a jakie kompetencje powinna mieć osoba do firmy produktowej?
+ Czy to raczej nie ma wpływu i to jest raczej... Właśnie jestem ciekaw, czy to w ogóle teraz ma wpływ, nie? Bo moim zdaniem, jasne, możemy to próbować odseparować na kompetencje miękkie i twarde, nie, techniczne, gdzie prawdopodobnie okazuje się, że techniczne są podobne, 100%.
+ Chyba, że produkt jest jakiś specyficzny, no ale to wiemy o tym już zanim pójdziemy dalej do pracy. No tak, nie? Raczej jasne, jeżeli ktoś, nie wiem, bardzo szuka jakichś takich tematów algorytmicznych, budowanie jakichś algorytmów, to prawdopodobnie szczerze znajdzie to częściej w firmie produktowej niż w software house'ie, nie?
+ To chyba, że to jest bardzo wyspecjalizowany software house, jakiejś bardzo wąskiej dziedziny, który właśnie zajmuje się projektowaniem algorytmów, nie? Pewnie takie są, nie znam, ale pewnie takie są.
+ Natomiast z drugiej strony, jak spojrzymy właśnie na te aspekty komunikacji, nie? Te aspekty miękkie, nie? To, to czego jestem na 100% pewien, to praca w software house'ie bez języka jest prawie niewykonalna.
+ Obecnie, praktycznie wszystkie software house'y pracują z klientami zagranicznymi, nie? Język jest najbardziej istotną bronią tutaj. W firmie produktowej w większości przypadków nie ma znaczenia czy znasz angielski czy nie.
+ Chyba, że chcesz pracować w zagranicznym produkcie.
+ Chyba, że chcesz pracować w zagranicznym produkcie, nie? Natomiast jeżeli mówimy właśnie o firmach, które mają siedziby w Polsce, no to bardzo często to totalnie nie jest istotne, nie?
+ Gdzie w przypadku software house'u pierwszy skill, pierwszą umiejętność, którą się weryfikuje to jest angielski.
+ Tak, zgadzam się.
+ I generalnie umiejętność takiej komunikacji, rozmowy, nie?
+ No właśnie, to chciałem poruszyć, nie? Czy tutaj jednak w tym software house'ie te skile miękkie nie są trochę ważniejsze niż w firmie produktowej, nie?
+ Wydaje mi się, że to zależy od software house'u, nie? Bo my jesteśmy trochę specyficznym, powiem, software house'em, nie? Bo u nas jednak ten mur pomiędzy klientem a deweloperem praktycznie nie istnieje.
+ Tak, staramy się go zawsze niwelować.
+ No, to znaczy, że my raczej wypychamy ludzi, żeby to oni rozmawiali z klientem, a nie jakaś tam dezygnowana osoba, nie? Gdzie w przypadku wielu innych software house'ów, wiesz, będzie jakiś analityk biznesowy, jakiś PM.
+ Tak, ich chowamy zanim wszystkich deweloperem poszedzi i tam siedzą nikogo.
+ Tak, dokładnie, nie? I wtedy, wiesz, wtedy to wygląda troszkę inaczej. I tak bardzo często, przynajmniej ja to tak postrzegałem w wielu takich...
+ Im bardziej korporacyjna firma, tym częściej to tak wyglądało, że jest zespół, przed nim jest product owner i oni w sumie nie muszą rozmawiać z nikim dalej, nie?
+ Że ten product owner to jest najdalej, gdzie sięgamy, cała reszta z tej holderzy, to my ich widzimy tylko na review i tyle, nie?
+ Ale tak generalnie to wszystkie dyskusje, no to lecą przez product owner'a. I teraz to, co u nas jest różnicą, to, że wiesz, w firmie produktowej ten product owner jest pracownikiem tej firmy, nie?
+ Dla, z punktu widzenia naszej, to ten product owner jest klientem, nie?
+ Tak, tak. I to jest dla nas bardzo fajne, bo ci ludzie też mają, nabierają fajnego doświadczenia w pracy bezpośrednio z klientem i, nie wiem, właśnie rozmowie nawet na temat wymagań.
+ Tak, tak, tak. Ale właśnie widzisz, to jest ta różnica, nie?
+ Że trochę inaczej się rozmawia, no bądźmy szczerze, trochę inaczej się rozmawia z kolegą, który pracuje w tej samej firmie, nawet jeżeli jest z innego działu.
+ A rozmowa ze świadomością, że to jest klient, czyli że musi być profesjonalnie, musi być na odpowiednim poziomie, nie?
+ Że to jasne, z czasem to...
+ Z czasem budujemy tą relację.
+ Buduje się relację koleżeńską, nie? Ale dalej jednak z tyłu głowy ma, że to jest klient, nie?
+ Tak.
+ Więc to jest, to jest diametralna różnica i te skille miękkie prawdopodobnie w social house'ach są bardziej pielęgnowane bądź wymagane, nie?
+ W porównaniu do firm stricte produktowych.
+ Natomiast firmy produktowe częściej będą wymagać takich bardzo niszowych, bym powiedział, wymagań technicznych, gdzie dla nas, no...
+ Zbudowałeś algorytm, który podpowiada wszystkim jaki kod mają wykorzystywać, brałeś udział w, nie wiem, w projektowaniu czatu GPT.
+ Super, ale podejrzewam, że to nie będzie dla nas istotne.
+ Tak, dokładnie.
+ No okej, dobra, no ale patrząc teraz jeszcze z takiej innej perspektywy, ona może być troszkę kontrowersyjna.
+ Mając to wszystko na uwadze, o czym teraz rozmawialiśmy, czyli różnorodność tych projektów w firmie produktowej, raczej fokusowanie się na tym, na tej jednej gdzieś tam, na jednym biznesie.
+ Co według Ciebie daje większe poczucie bezpieczeństwa i takiej stabilizacji zawodowej?
+ Kiedyś bym powiedział, że nie ma znaczenia.
+ Ale patrząc co się teraz dzieje na rynku, to co się dzieje w Ameryce...
+ To moim zdaniem dalej jest tak samo.
+ Dobra, o co chodzi, że firmy produktowe słynęły z tego, że zatrudniały ponad to, co potrzebują, tam zawsze był bardzo duży bufor.
+ Natomiast żeby nie mówić, co w tych hausy robiły dokładnie to samo. I teraz mamy przypadki, gdzie firmy produktowe, przez to, że zatrudniły za dużo ludzi, te ogromne korporacje zwalniały dziesiątki tysięcy ludzi.
+ To słychać po prostu na prawo i lewo, jak wiele dużych korporacji zwalniało ludzi, albo ludzi, których zaplanowało do rekrutacji, ostatecznie nie przyjęło. Albo, że chwilę po tym, jak przyszedłeś do firmy, to dostajesz wypowiedzenie, bo nie jesteś potrzebny, bo po prostu nie potrzebujemy już tyle etatów.
+ To jest też ciekawe, bo to generalnie potem stymuluje ciekawe tematy, na przykład osoby, które odchodzą z firm, właśnie typu Google, Facebook, znaczy Meta, to one zakładają swoje startupy.
+ Gdzie zatrudnią kolejnych deweloperów.
+ Gdzie zatrudnią kolejnych deweloperów. Więc to może, w sumie to może być ciekawy temat, ciekawy aspekt, że jednak to wyjdzie na plus. Natomiast dużo z tych startupów pewnie też padnie.
+ Ale to jest jakiś taki sposób na rozwiązanie problemów. Z drugiej strony to nie jest tak, że software house'y są o wiele bardziej bezpieczne, bo na tej samej zasadzie, jeżeli kurczy się rynek potrzeb w firmach produktowych, a to bądźmy szczerzy, pierwszym teamem, z którego się rezygnuje to zazwyczaj są kontraktorzy.
+ Z punktu widzenia takiej firmy produktowej, software house jest niczym innym jak kontraktor.
+ Idąc dalej, software house'y też rekrutowały, zatrudniały ludzi ponad swoje możliwości.
+ I znam kilka przypadków firm, gdzie albo projekt, duży projekt, duży klient tak naprawdę im odszedł praktycznie z dnia na dzień.
+ Nie wiem, jest tam jakieś okresy wypowiedzeń czy coś, ale nagle to sprawia takie, że daje takie ryzyko, że ok, masz bardzo dużo ludzi bez pracy technicznie i teraz albo ci ludzie znajdziesz dla nich inny projekt, albo są sytuacje, kiedy są firmy, gdzie dochodziło normalnie do zwolnień.
+ Ja bym powiedział, że jedno wpływa na drugie. Czy jedno jest jakoś znacznie bardziej bezpieczne?
+ No powiedziałbym, że w większości przypadków w software house, jeżeli ci nie masz projektu, no to dalej masz pracę, bo pracujesz dla tego klienta.
+ Chyba, że jesteś naprawdę w takiej typowej body leasingowni, tak zwanej, że jak nie masz projektu, to nie zarabiasz, więc wtedy to masz problem.
+ Ale jeżeli w większości przypadków, w większości software house'ów, jak nie masz projektu, no to dalej jesteś pracownikiem tej firmy, dalej zarabiasz.
+ Trochę ci się odsuwa od ciebie ten problem tego, co się dzieje gdzieś tam z tymi klientami.
+ Więc to może podnosić takie poczucie bezpieczeństwa, jasne, natomiast to wszystko zależy od firmy, bo są też firmy, w których słyszałem o 10% zwolnieniach,
+ w software house'ach, gdzie zwalniali 10%, są firmy, gdzie słyszałem, że ludzie, którzy zostali dopiero co zatrudnieni już są zwalniani.
+ No miałem nawet kilka takich przypadków już na rozmowę, że ktoś był zatrudniony już w jakimś, ale to akurat w startupie i nie zdążył jeszcze rozpocząć pracy, już dostał wypowiedzenie z miesięcznym,
+ więc dostanie pieniądze za miesiąc, nie robienia nic, ale nie rozpocznie nowej pracy. Dobra, a jeszcze chciałem tu podnieść taką rzecz.
+ Dobra, a nie uważasz, że na przykład, wiesz, mamy firmy produktowe, czy tam w Stanach, Anglii, nieważne, Skandynawii, które zwalniają tych pracowników,
+ ale jednak robota musi zostać zrobiona i czy nie wydaje ci się, że oni wtedy przyjdą na przykład właśnie po tych kontraktorów, których mogą wziąć sobie, wiesz, na dwa, trzy miesiące i potem...
+ To jest też ciekawy aspekt. Jak zaczęła się pandemia w 2020, jak wystartował COVID, to w ogóle, pamiętam, były śmieszne sytuacje, kiedy firmy produktowe,
+ żeby dostać dofinansowanie z państwa, musiały swoich pracowników odesłać na przymusowe tak jakby urlopy, czyli że oni po prostu nie mogli pracować.
+ Oni dostawali pełne wynagrodzenie, ale nie mogli pracować w żaden sposób. I teraz jednocześnie masz produkt, który działa, który trzeba utrzymywać, który trzeba rozwijać.
+ I były sytuacje, kiedy właśnie takie firmy uderzały wtedy do firm do Software House'ów właśnie po to, żeby tak naprawdę...
+ - Zapewnić tą lukę, tak naprawdę. - Tak, żeby zapewnić tą lukę, nie?
+ Też ciekawym aspektem jest, bo ja się zgadzam, że bardzo często Software House jest pewną pomocą, uzupełnieniem, albo może być doraźną, albo może być długoterminową.
+ Często to też się wiąże z uzupełnieniem pewnych braków kompetencji, bo coraz częściej Software House to nie jest taki, brzydko mówiąc, typowy outsourcing, bodleasing.
+ To jest tak naprawdę kopalnia know-how i zbierania doświadczeń. I teraz to, co jest najbardziej wartościowe, to jest, że zamiast zatrudnić jednego człowieka, jednego dewelopera, który ma doświadczenie z jakiejś tam wąskiej branży,
+ ale tylko z tej branży i tylko z tych projektów, których był, możesz zatrudnić firmę, która ma doświadczenie z 50 branż, 400 projektów na przykład. I że powie ci dokładnie, co działa, co nie działa.
+ I nawet jak weźmiesz jednego człowieka z tej firmy, no to masz dostęp tak naprawdę do całej tej kopalni wiedzy, bo to jest trochę tak jak, nie wiem, chcesz obejrzeć jeden film na Netflixie, ale masz dostęp do całego katalogu, w razie czego.
+ No czyli co wychodzi na to, że Software House lekarstw pewne problemy firm produktowych?
+ Na pewno bym polecał Software House dla firm projektowych właśnie w celu zobaczenia innego punktu widzenia, poznania pewnego punktu widzenia w takich aspektach konsultacyjnych, coś w tym stylu.
+ Z powiązanym to jest megawartościowe, nie? No i też w razie czego po prostu właśnie jak mamy takie ogromne zwolnienia, no to jasne, to Software House też może tutaj wspomóc w tym zakresie krótkoterminowym.
+ Więc to może mieć pewien wpływ na to, że ta, nie wiem, stabilność albo bezpieczeństwo wydaje się lepsze w Software Houseach, nie?
+ Natomiast tak, żeby pamiętać, po prostu to nie jest reguła, nie? To zależy od Software House'u, zależy od tego jak jest prowadzony. Nie każdy Software House jest takim samym Software House'em.
+ Zgadzam się jak najbardziej. No dobra, a jak byś miał teraz podjąć decyzję?
+ Oj, zadałeś mi trudne pytanie.
+ Zadałeś mi trudne pytanie, ale serio, masz teraz, wyobraź sobie, że jesteś x lat młodszy, nie chcesz się wypominać wieku, stary pierdzielu.
+ Znaczy, ja zaczynałem od firmy produktowej, nie? I tak szczerze, myślę, że w ogóle nie patrzyłbym teraz na to, do jakiej firmy bym poszedł, czy produktowej, czy Software House'u.
+ Bardziej bym patrzył na to, żeby to nie była mała firma.
+ Ok.
+ Tak, to wydaje mi się, że to jest punkt. Bo doceniam, tamta firma mnie nauczyła bardzo dużo odpowiedzialności jakichś takich tematów DevOps i tak dalej, ale bardziej dlatego, że musiałem się sam tego nauczyć, bo nikt inny by tego nie ogarnął, nie?
+ Natomiast, no jeżeli to jest kwestia już taka personalna, nie? Subiektywna, czy ktoś jest w stanie naprawdę tak do tego podejść.
+ O wiele szybciej nauczymy się w firmie, która ma zespoły, jest większa i moim zdaniem nie ma znaczenia, czy to będzie firma produktowa, czy Software House.
+ Chcesz mi powiedzieć, że nie będziemy mieć zwycięzcy w tym odcinku?
+ Moim zdaniem to jest nie do zrobienia, kto jest zwycięzcą, niestety, nie? Bo ja tak jak tak przy tym rozwoju, tam jednego tematu nie powiedziałem, nie?
+ Że i w jednej, i w drugiej firmie da się przeżyć ten pełny cykl, nie?
+ Tak.
+ Natomiast tak jak mówię, moim zdaniem o wiele więcej takiej odpowiedzialności uczy produktowka, a dla odmiany takiej elastyczności i doboru takiego, nie wiem, wachlarzu możliwości uczy Software House.
+ Ja naprawdę polecam, żeby każdy w ciągu swojej takiej kariery przeszedł. I tu, i tu. I tu, i tu przeszedł, pomiędzy jedną, a drugą firmą tak naprawdę latał, bo to jest jedyny sposób, żeby poznać tak naprawdę taki pełny software development.
+ Myślę, że jedyną, jeszcze jest jeden tam etap, można spróbować jeszcze założyć swoją własną firmę i wtedy to już w ogóle zobaczyć.
+ I zrobić swój Software House albo swój produkt.
+ Na przykład, nie? Bo my też Software House'y rysujemy tak, że to jest właśnie tylko pomaganie klientom, natomiast pamiętajcie, są Software House'y, które zbudowały swój produkt i te produkty są bardzo znane, nie?
+ Na przykład Devante, nie? Zbudowało View Storefront, nie? I nie tylko. Więc Software House'y jak najbardziej są w stanie budować też produkty, nie?
+ Na początku pod siebie, bo bardzo często są to narzędzia techniczne, nie? My też budujemy narzędzia dla nas, narzędzia, które budujemy po to, żeby lepiej zarządzać firmą, nie?
+ Na mnie małe Software House'y tego raczej nie robią. Duże już zaczynają, bo rozumieją, że potrzebują pewnej, pewnej autonomii tutaj, nie?
+ I im większa firma, tym większe prawdopodobieństwo, że zbuduje coś. I teraz pytanie, czy to coś będzie na tyle popularne, żeby stać się tak naprawdę osobnym produktem, osobną firmą wręcz?
+ Czy to po prostu będzie coś, co wspiera taką ogólne życie, ogólne życie firmowe, nie? Więc technicznie w Software House'ie można mieć i jedno, i drugie, nie?
+ Można mieć produkt i można mieć projekty. Natomiast wcześniej czy później to się rozdziela, nie?
+ Wtedy możecie wybrać.
+ Wtedy bardzo często tak, no wtedy to jest wybór, czy jesteś tu i tu. Natomiast wtedy w ogóle podejrzewam, że są ciekawe połączenia, że dostawcą deweloperów jest twój Software House.
+ Tak, do twojego produktu. Dajcie nam niższe stawki.
+ Tak. Myślam się, że to może ciekawie wyglądać. Kiedyś trzeba kogoś zaprosić właśnie z takich firm i zapytać się, jak to wygląda księgowo.
+ A jestem ciekawy, co nasi słuchacze myślą właśnie też o tym. To napiszcie nam w komentarzach, czy raczej Team Product, czy raczej Team Software House.
+ Tak. Ja bym bardzo chciał też usłyszeć, dlaczego, nie?
+ Tak.
+ Bo te powody, dla których np. jesteśmy w firmie produktowej, a nie w firmie, a nie w Software House'ie mogą być ogromnie różne, nie?
+ Takie mogą być bardzo ciekawe, nie? Bo wyobrażam sobie nawet takie sytuacje, że ktoś chce pracować w danym produkcie, bo akurat lubi dany produkt, nie?
+ I to też uważam za całkiem fajne doświadczenie, nie?
+ Dokładnie. Więc jak mówię, w tym odcinku, moim zdaniem, nie ma opcji, żebyśmy znaleźli zwycięzcę.
+ No dobra. Ale wiemy wszyscy, że jedna i druga opcja da nam fajny rozwój i jedna i druga opcja się od siebie różni.
+ W jednej jest trochę rzeczy, z drugiej, czyli w Software House'ie może mieć trochę produktu. W produkcie też może być pewnie trochę Software House'u.
+ Jak najbardziej.
+ Więc to wszystko gdzieś tam się ze sobą wiąże. Ale no, tak jak Adam powiedział, zwycięzcy jasnego tutaj nie będziemy mieć, więc mamy tutaj remis. Dla każdego coś dobrego.
+ I tym optymistycznym akcentem chyba możemy dzisiaj powoli kończyć.
+ Dokładnie. Myślę, że możemy kończyć. Jeszcze raz zachęcamy do zostawienia komentarzy, zachęcamy do dodawania gwiazdek na Spotify'u, Apple Podcast i wszystkich innych platformach, tam lajków, subów.
+ Tak. Patronite'a nie mamy, nie planujemy, więc pieniądze sobie zostawcie, ale dajcie nam lajki.
+ Dokładnie. To jest to, co nas najbardziej tutaj napędza i najbardziej interesuje w tym momencie. To jeszcze raz dzięki wielkie za dzisiejszy odcinek i do usłyszenia.
+ Cześć.
+ [Napisy stworzone przez społeczność Amara.org]

@@ -1,0 +1,338 @@
+ Witam Cię w podcaście "Tabby vs. Spacie",
+ miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef dział Frontend w The Software House.
+ Andrzej, znasz jakiegoś architekta?
+ No, takiego wnętrza, bo mi tam pani też się do mieszkania...
+ Tak, dokładnie, dokładnie o to mi chodzi.
+ Tak, potrzebuję jakiejś osoby, żeby mi zaprojektowała jak będzie wyglądać moje mieszkanie.
+ O, no to polecę Ci, po odcinku dam Ci namiary.
+ Wielkie dzięki. A teraz to, o czym naprawdę chciałem pogadać,
+ to o roli architekta w IT.
+ OK, możemy gadać.
+ Temat, który dość często się przejawia, czym tak naprawdę taki architekt się zajmuje,
+ jakie powinien mieć predyspozycje i generalnie co to jest za stanowisko w naszym zdanie.
+ I czy każdy może zostać takim architektem?
+ I to też jest dobre pytanie, czy każdy może zostać architektem, bo to okazuje się,
+ że wcale nie jest takie oczywiste, jeżeli chodzi o odpowiedź.
+ No dobra, to zacznijmy może od takiego prostego pytania, nie?
+ A może nawet prostego, ale może skomplikowanego.
+ Czym Twoim zdaniem zajmuje się architekt?
+ Oj, wiesz co, i teraz tak, no musielibyśmy ich podzielić i tak dalej,
+ ale ogólnie dla mnie to jest osoba, która jest odpowiedzialna za planowanie, wymyślanie może bardziej
+ rozwiązań w świecie software'u, tak?
+ Czyli wie, jakich narzędzi użyć, które będą najlepsze do danego produktu, potrzeby, problemu.
+ Wie też, czasami nawet, jakiego języka programowania najlepiej skorzystać przy danym rozwiązaniu.
+ Co jeszcze taka osoba może robić? Może coś tam pokodzić czasami, ale nie musi.
+ Dla mnie tak naprawdę architekt to jest jeszcze ktoś, kto nie do końca uważam,
+ że musi być odpowiedzialny za wybór narzędzi, że to on musi tak naprawdę wymyśleć coś.
+ Natomiast uważam, że to jest osoba, która prawdopodobnie będzie pilnować wizji.
+ To jest dla mnie bardzo często taki walidator, bo ja często jednak jestem fanem, że zespół wymyśla,
+ zespół dostaje tą możliwość, że on może wymyślić, jak coś zostanie zaimplementowane,
+ ale to architekt tak naprawdę jest takim walidatorem, czy to ma sens.
+ I na tej zasadzie po prostu zespół też może tutaj zdobywać doświadczenia,
+ uczyć się projektować systemy, a architekt, który już to potrafi,
+ jest tak naprawdę tym punktem, tym taką ścianą, tym murem, który mówi "okej, to nie przejdzie".
+ - Jak mnie przekonacie... - I to nie przejdzie dlatego,
+ bo to, to, to i to, ale możecie mnie spróbować przekonać.
+ I to jest jeden aspekt, a drugi aspekt to jest właśnie wykorzystanie architekta
+ jako takiego, nazwałbym to konsultanta, że jeżeli nie wiemy, jak coś zrobić,
+ albo mamy pewien problem, jak do niego podejść, to idziemy tak naprawdę do architekta,
+ jako do tej skarbnicy wiedzy z wielu projektów.
+ Bo bardzo często, wiesz, ja to widzę tak, że zespół w wielu projektach
+ jest sfokusowany na ten projekt, ma taki bardzo wąski kanał wiedzy.
+ Znamy tylko te rzeczy, które używaliśmy do tej pory
+ i znamy rzeczy, które używamy teraz w projekcie, nie?
+ Natomiast możemy nie znać wszystkiego, co jest po bokach.
+ I architekt to jest ta osoba, która ma te pole widzenia na tyle szerokie,
+ że jest w stanie powiedzieć "wiecie co, w tym i w tym projekcie
+ używaliśmy jeszcze to, to, to, to i to", nie?
+ I może warto to, albo rozwiązywaliśmy podobny problem w taki sposób,
+ może to jest coś, co was, co wam spomoże.
+ Więc dla mnie architekt to jest, powiedzmy, taki...
+ Baza wiedzy też.
+ Tak, taki przenośny konfluens, nie?
+ Tak.
+ [śmiech]
+ Bardzo fajne podsumowanie, no, to jest, to jest super.
+ Zgadzam się jak najbardziej.
+ Natomiast, natomiast to, co powiedziałaś, że architekt tu można jeszcze dzielić,
+ to też jest ciekawe, nie?
+ Bo zrobiłem taki szybki research i znalazłem co najmniej 5 różnych architektów
+ w samym IT, bo oczywiście gdybyśmy weszli w architektów wnętrz, to...
+ To ich będzie jeszcze więcej pewnie.
+ Natomiast w samym IT znalazłem coś takiego jak Solutions Architect,
+ Software Architect, Tests Architect, Cloud Architect,
+ czyli jednak 4, a nie 5.
+ Czyli nie umyśl liczyć.
+ A nie, jest jeszcze, sorry, jest jeszcze Enterprise Architect.
+ OK, czyli dobre.
+ [śmiech]
+ OK.
+ I każdy z nich, okazuje się, że ma jakieś, wiesz, takie swoje, swój obszar,
+ w którym się specjalizuje.
+ I mnie najbardziej tak naprawdę ciekawi Solutions i Software Architect.
+ No dobra.
+ Ja też troszeczkę gdzieś tam o tym poczytałem.
+ I teraz, czy każdy z tych architektów musi być programistą, osobą turbotechniczną?
+ I to jest mega ciekawe, bo okazuje się, że nie.
+ Że architekt wcale nie musi być stricte techniczną osobą,
+ albo przynajmniej nie musi być taką osobą, którą sobie wyobrażamy,
+ że to jest, wiecie, super, doświadczony koder, który tam programista,
+ który zbudował setki systemów.
+ To skąd on będzie wiedział, czy coś ze sobą zadziała, czy nie?
+ Na bazie doświadczeń, nie?
+ To o wiele bardziej znaczące są to tak naprawdę doświadczenia i znajomość różnych patternów.
+ Ale to też zależy od typu architekta, nie?
+ Bo jego odpowiedzialności.
+ Bo jeżeli przyjmiemy, że architekt jest tą osobą, która jest głównym takim, wiesz,
+ punktem wiedzy, doświadczenia, walidacji, rozwiązań dla developerów,
+ no to oczywistym jest, że architekt musi być techniczny.
+ Tak, no to wiadomo, przyjdzie developer, zapyta, o, to mnie działa, to mnie nie działa.
+ To ten architek powinien mieć na tyle wiedzy, żeby mu gdzieś z tym rozwiązanie pomóc.
+ Dokładnie. I bardzo często okazuje się, że ten architekt musi mieć taką wiedzę dość rozbudowaną, nie?
+ Nie tylko z jednego obszaru, nie?
+ Tylko raczej, wiesz, trochę frontend, trochę backend, trochę devops.
+ Tutaj jakieś taką wiedzę bardzo szeroką, nie?
+ Natomiast okazuje się, że to, o czym my teraz mówimy, to jest software architect.
+ To jest osoba, która właśnie odpowiada mocno za ten aspekt implementacyjny, wspieranie zespołu.
+ To jest osoba, która tak naprawdę pewną wizję high-levelową przekuwa na realne diagramy implementacyjne.
+ Gdybyśmy spojrzeli na ten model C4, nie, jest taki model projektowania architektur, który ma...
+ Zmawialiśmy kiedyś o tym.
+ Tak, kiedyś o tym gadaliśmy, właśnie, że jest, wiesz, kontekst, container, komponent
+ i potem jest tam jeszcze design kodu, to ten architekt, software, to on tak naprawdę będzie prawdopodobnie wchodzić dopiero od momentu kontenerów,
+ a już na 100% na etapie komponentów, to on tak naprawdę to projektuje.
+ Natomiast to, co jest wyżej, to jest taki poziom, który nazywa się solutions architect.
+ I to jest ciekawe.
+ To jest bardzo ciekawe. No, tutaj chwila rozmawialiśmy o tym.
+ I też się nie spodziewałem, że to nie musi być taka osoba, wiesz, mega, mega techniczna,
+ tylko musi mieć wiedzę na temat usług, produktów i połączenia tego wszystkiego razem ze sobą.
+ Dokładnie, że to tak naprawdę, wiesz, to jest takie trochę zniszczenie całej wizji tego, co znaczy architekt.
+ Jak architekt bez backgroundu deweloperskiego.
+ Tak, a nagle się okazuje, że wielu architektów, takich właśnie solutions architektów,
+ to są osoby, które raczej mają na przykład doświadczenie analityka, doświadczenie project managera, product ownera.
+ Coś w tym stylu, nie?
+ Osoby, które są w pewnym sensie wyeksponowane na development, ale nie na taki stricte kodzenie,
+ tylko bardziej na właśnie wysokopoziomowe projektowanie systemów.
+ Teraz przez projektowanie systemów, znowu nie rozumiemy tutaj, że ten system ma się superskalować,
+ że wykorzystamy tu Kubernetesa czy coś, nie?
+ Tylko bardziej, że jakie mniej więcej usługi będziemy tutaj mieć, jak to będziemy ze sobą łączyć,
+ jakie serwisy są dla nas istotne, a dopiero jak to pod spodem będzie tak naprawdę zaimplementowane.
+ To już zrobi software architekt.
+ To już zrobi software architekt, nie?
+ Czyli ten solution architekt jest bliżej biznesu, bliżej tego produktu niż developerów.
+ Tak i to jest...
+ No ja w drugą stronę.
+ Wiesz, to mi odpowiedziało na pewne pytanie, które kiedyś sobie zadawałem, bo patrzyłem jakiś czas temu na to,
+ jakiego typu osoby mają certyfikację solution architekt AWS-ową na przykład, nie?
+ Okazuje się, że wiele z tych osób z mojej perspektywy to nie są osoby, które miały background stricte techniczny, nie?
+ Ja tak siedzę i myślę, ale jak to możliwe, nie?
+ I potem dopiero połączyłem te kropki, nie?
+ Że to wcale, w sumie to nie do końca jest niezbędne, nie?
+ A teraz pytanie, czy każdy software architekt może zostać solution architektem?
+ I mam dziwne przeczucie, że to też zależy.
+ Właśnie.
+ A zależy od kwestii takich kompetencji miękkich, nie?
+ Bo to, co my często zauważamy, tak mi się wydaje, że to, co na przykład w TSH widzimy,
+ to u nas te kompetencje solution architekta i software architekta są w pewnym stopniu połączone, nie?
+ Tak.
+ Nasi architekci są bardzo blisko klienta też zawsze.
+ Tak, tak. I to właśnie oznacza, że nasi architekci na przykład odpowiadają za tą wysokopoziomową wizję projektowania,
+ jednocześnie niskopoziomową wizję za współpracę z zespołami i tak dalej.
+ I teraz z jednej strony to wymaga niesamowitych kompetencji i doświadczenia technicznego od nich,
+ a z drugiej strony wymaga również całego szeregu kompetencji miękkich, wręcz bym nawet powiedział, czasami sprzedażowych, nie?
+ Tak.
+ Żeby umieć zaproponować pewne rozwiązania, znaleźć ten kompromis i jednocześnie dobrać to rozwiązanie do czasu,
+ czy na przykład chociażby budżetu, nie?
+ Bo to solution architekt, jego zadaniem jest tak naprawdę dobrać też rozwiązania, w ogóle każdego architekta zadaniem,
+ jest dobrać rozwiązania do budżetu, który jest dostępny, nie?
+ Więc teraz patrząc na to, to wymaga niesamowitego takiego zrozumienia, jak to będzie funkcjonować o statecie na produkcji, nie?
+ Tak, no musisz wiedzieć, musisz w głowie już gdzieś tam te dolary liczyć, tak?
+ Ta usługa tyle, ta usługa tyle i wtedy to jakoś wszystko posklejać, tak?
+ Żeby klient był zadowolony i żeby ten produkt działał.
+ No dobra, no bo to jest tak trochę właśnie powiedziane od tej strony klienta,
+ czyli wspieramy go, wymyślamy mu to całe to rozwiązanie, łącznie z kosztami.
+ No a jak wygląda ta w takim razie praca tego software architekta, który jest bliżej zespołu?
+ Jak tutaj to będzie działać w tą stronę?
+ I to też jest takie, tu też bym zapisał kilka możliwości, nie?
+ Bo widziałem firmy, gdzie architekt tak naprawdę pełni rolę takiego lead developera w pewnym sensie,
+ że to on jest głównym tym, nie wiem, to liderem zespołu i można więc powiedzieć,
+ że jest kurcze na full time w tym projekcie wręcz, nie?
+ Natomiast też widziałem firmy i to na przykład bardziej u nas tak to funkcjonuje,
+ gdzie architekt rzeczywiście jest częścią zespołu, ale jest bardziej takim konsultantem.
+ I to znaczy, że on może być w wielu projektach równocześnie, za które odpowiada od A do Z.
+ Czemu? Bo on je zaprojektował, nie? To on tak naprawdę dał pewną tą wizję,
+ jak to będzie wyglądać, więc teraz tak naprawdę jest tą osobą, która najczęściej jest w stanie odpowiedzieć,
+ OK, dlaczego wykorzystaliśmy takie inne narzędzia.
+ Dla mnie na przykład istotne jest, żeby architekt przykładowo był na refinementach, nie?
+ Jako osoba, która jest w stanie odpowiadać na te pytania techniczne.
+ Tak, ten układ mi dowiedział, co się dzieje.
+ Ale na przykład nie jesteśmy fanami tego, żeby architekt estymował.
+ No nie, bo to nie on będzie robił. Nie może architek wziąć odpowiedzialności za estymacje,
+ które, wiesz, czegoś, co wykonają inni ludzie.
+ No dokładnie. Natomiast z drugiej strony architek jest w stanie powiedzieć,
+ że jeżeli widzi, że coś jest bardzo wysoko estymowane, to możemy to przegadać.
+ To przegadajmy to, dlaczego tak jest.
+ Bo może deweloperzy myślą o zupełnie innym rozwiązaniu.
+ Dokładnie. I to jest właśnie rola architekta, żeby teraz, OK, dobra, to jeżeli okazuje się,
+ że to jest zbyt skomplikowane, to spróbujmy znaleźć coś łatwiejszego, nie?
+ Coś w jakiejś prostszą wersji tego, jak to zaimplementować,
+ która też będzie spełniała wszystkie wymagania, a jednocześnie pozwoli nam,
+ na przykład, szybciej ruszyć z tematem, nie?
+ No jestem ciekaw właśnie. A wy też możecie nam napisać w komentarzach,
+ jak to wygląda u was. Czy takie rzeczy robią architekci, seniorzy, techniderzy?
+ Bo to tak naprawdę sprowadza się do tego, że to jest taki lider w projekcie,
+ ale na przykład ten architekt to jest taki lider niekodzący,
+ który gdzieś tam pomoże, pogada, wspomoże, wie, jak coś wykonać,
+ ale nie będzie siedział i kodził. Ale czy zawsze nie będzie kodził?
+ Są takie sytuacje, że architekt jednak siada i napisze kodek kodu?
+ Często wykorzystywaliśmy architektów właśnie do zakodzenia pewnych POC, nie?
+ Takich wpływów konceptu, żeby pokazać pewien kierunek, pewną wizję,
+ ale tak, żeby, wiesz, architekci byli odpowiedzialni za zakodzenie całej,
+ jakieś tam konkretnej funkcjonalności od A do Z, no to raczej nie.
+ Bo, wiesz, żeby zakodzić funkcjonalność od A do Z, no to trzeba naprawdę być potem wciągnięty
+ w ten projekt non stop, bo z tą funkcjonalnością potem trzeba ją przetestować,
+ pojawiają się jakieś poprawki i tak dalej i tak dalej.
+ Coś, co wymaga jednak takiej obecności w tym momencie, nie? Cały czas, ciągłej.
+ Więc jeżeli chodzi o POC, to jak najbardziej i to właśnie się wiąże z tym tematem,
+ z tym takim stwierdzeniem, które my często wykorzystujemy, że architekt, no, raczej nie kodzi.
+ Nie kodzi w projektach, często kodzą, ale po takie rzeczy niezwiązane z projektami,
+ jakieś właśnie pomysły, prototypy stworzone na przyszłość, nie?
+ Tak, okej, może też architekt zrobić na przykład jakiś per programming.
+ Jak najbardziej, nie? Bardzo często architekci są wykorzystywani właśnie do takiej pomocy,
+ jeżeli coś jest niezrozumiałe, okej, siądę z tobą, coś tam razem przejdziemy,
+ jeżeli widać, że jest jakiś błąd, o.
+ Architekci bardzo często przewodzą w rozwiązywaniu problemów na produkcji, nie?
+ Że skoro architekci to zaprojektowali, no to naturalnym jest,
+ że są też dostępni w sytuacji, kiedy coś się wywala na produkcji, żeby tutaj w zespół wspomóc, nie?
+ Nie wyobrażam sobie na przykład, wiesz, sytuacji, gdzie, nie wiem, ja albo ty zaprojektowaliśmy system,
+ ta część, którą zaprojektowaliśmy ewidentnie się wywala z jakiegoś powodu
+ i moment, kiedy pojawia się błąd na produkcji, to nas tam w ogóle nie ma,
+ tylko mówimy, że to nie my kodziliśmy, nie?
+ No nie, nie, ale wy to wymyśliliście, chłopaki, nie? To my nie przewidzieliśmy czegoś tam.
+ I tak naprawdę, tak, architek to jest tą pierwszą osobą, która moim zdaniem najszybciej będzie wiedziała, co poszło nie tak, nie?
+ Prawdopodobnie tak. Prawdopodobnie zespół może sobie nawet nie zdawać sprawy z tego, dlaczego to poszło nie tak,
+ a architekci już będzie wiedział, że okej, dobra, wysłaliśmy to i to i prawdopodobnie to powoduje to i to.
+ I wystarczy sprawdzić szybko jakimś testem jednostkowym, że rzeczywiście tak jest i szukać poprawki, nie?
+ W przypadku takiego typowego, no nie wiem, typowej osoby, typowego developera,
+ no wcale to może nie być takie oczywiste w tym momencie, nie?
+ Szczególności, że bardzo często patrzymy na jakiś taki bardzo mały wycinek, który my zakodziliśmy na przykład
+ i możemy nie rozumieć, nie znać całości kodu, która jest w aplikacji, gdzie architek bardziej patrzy nie z punktu widzenia,
+ okej, taki kod, taki kod, taki kod, tylko patrzy taki blok, taki blok, taki blok i jeżeli ten blok dostanie to, to się wywali, nie?
+ No okej, dobra, to kto tak naprawdę może zostać takim architektem, tak?
+ Tak, patrząc na to też z perspektywy ścieżki rozwoju, jakie predyspozycje powinno mieć...
+ Ja bym to trochę tak odseparował znowu, właśnie w zależności od którego architekta, nie?
+ Skupmy się może na tych solutions i na software architekcie, nie?
+ Bo solutions to na pewno u jednego i u drugiego jest taka część wspólna, część, której moim zdaniem się nie da zastąpić, to jest doświadczenie
+ i teraz doświadczenie to musi wynikać moim zdaniem z szerokiej gamy projektów, to nie jest coś, co...
+ Jeżeli ktoś przez cały czas budował jeden projekt przez ostatnie 10 lat, to prawdopodobnie... i ten projekt się praktycznie nie zmieniał, wiecie,
+ że to jest cały czas to samo, cały czas ta sama architektura żadnej rewolucji, to prawdopodobnie nie będzie dobrym kandydatem na architekta,
+ bo brakuje mu tego szerszego poglądu, szerszej wiedzy na temat różnych możliwości.
+ Architekt tak naprawdę musi być takim, no, taką osobą, która ma cały zestaw narzędzi i jak, nie wiem, potrzebuje odkręcić śrubkę taką i taką,
+ to wie, że weźmie taki i taki klucz, ale musi mieć ten klucz dostępny, nie?
+ Jeżeli nigdy tego klucza nie używał albo nie wiedział, że taki klucz jest, to będzie to próbować odkręcać kombinerakami
+ i tę śrubę w końcu zetrze i że nikt już jej nie odkręcił, nie?
+ Świetne porównanie powinien być.
+ Wiem, rozkręcam się.
+ I teraz, wiesz, żeby mieć odpowiedni zestaw narzędzi, no to trzeba jednak wejść w różne miejsca.
+ To nie znaczy, że trzeba być w różnych projektach, bryńboże, to może być ten sam projekt, który ewoluował z czasem, który się rozwijał,
+ ale bryńboże to nie może być projekt, który po prostu cały czas od początku do końca wygląda tak samo i dodajemy nowe funkcjonalności.
+ Tak, i po prostu jesteśmy po jakimś czasie na utrzymaniu.
+ I to nas zablokuje, dlatego dla mnie na przykład w przypadku Solutions Architecta fajną osobą na pewno jest ktoś,
+ kto miał okazję przygotowywać albo pracować w wielu różnych projektach.
+ To może być PM, to może być analityk, którzy analizowali różne tematy, więc mają szeroką gamę na przykład.
+ Ok, że systemy płatności są takie i takie, każde z nich ma takie i takie zalety, CMSy są takie i takie, każde z nich ma taką i taką, nadaje się do tego i tego.
+ Teraz to możemy połączyć w taki sposób albo w taki sposób w zależności od potrzeby, dane możemy przechowywać tak i tak.
+ Natomiast jak zejdziemy w stronę Software Architecta, to dochodzi do tego, co tam jest na górze, dochodzi jeszcze aspekt, ok,
+ ja muszę rozumieć jak działają tematy devopsowe, jak rozumieją, działają tematy front-endowe, jeżeli mówimy o webówce, back-endowe architektury różnego rodzaju.
+ Muszę wiedzieć kiedy warto klepać tego kruda, a kiedy lepiej wykorzystać jakąś hasurę, post grafaila, post gresta, tego typu rozwiązania.
+ I to zdobywa się też z doświadczeniem, doświadczeniem programisty. Więc na przykład Software Architect dla mnie, to musi być ktoś, kto...
+ Zwiad zęby na kadzeniu.
+ Tak, ale też kto przeszedł przez całą gamę różnych projektów. Na przykład to musi być osoba, która w moim rozumieniu w pewnym stopniu brała udział, nie wiem, w stawianiu, projektowaniu infrastruktury,
+ żeby rozumieć co jest możliwe. Musi rozumieć, na przykład to jest H, architekt musi rozumieć chmurę, nie? Bo to jest pewne DNA naszej firmy, nie?
+ I tak samo gdybyśmy spojrzeli na inne firmy, to założy się, że są tematy, z których te firmy są znane i które są na przykład takie core'owe technologie,
+ i to będzie znaczyło, że architekt musi być specjalistą w tych technologii, bo musi potrafić odpowiedzieć na większość pytań, nie?
+ Natomiast, znowu, o ile Software Solutions Architect to raczej jest tylko kwestia znajomości narzędzi, jak je łączyć ze sobą, nie musi być tak nisko poziomowo do poziomu kodu,
+ a to jest Software Architect, to sorry, to już te znajomości języków, programowania, doświadczenie z nimi jednak jest dość istotne, nie?
+ I to raczej nie są osoby, które mają tam, wiecie, 3, 4, 5 lat doświadczenia, nie?
+ No, dokładnie, czyli patrząc na to w ten sposób i wracając jeszcze do mojego dużo wcześniejszego pytania,
+ teoretycznie ten Software Architect mógłby zostać Solution Architectem, jakby się chciał odciąć od tego kodu,
+ ale Solution Architectowi raczej by było ciężko pójść na Software Architecta, jeżeli nigdy nie kod.
+ Tak, prawdopodobnie tak by było, nie? I teraz idąc dalej można to bardziej zawężać, nie?
+ Bo wiesz, na przykład masz Cloud Architecta, więc Software Architect może zostać Cloud Architectem, żeby było śmieszniej, o ile robił chmurę.
+ Czyli można to, że ten Software Architect to jest król wszystkich architektów?
+ Tak, ale i nie, bo może się okazać, że Software Architect jednocześnie nigdy nie będzie Cloud Architectem, jeżeli nigdy nie robił chmury.
+ Jeżeli robiłeś wszystko na on-premisach, no to nigdy nie będziesz Cloud Architectem, bo nie rozumiesz, nie wiem, GCP albo Azura, nie?
+ Ok. Więc to się trochę tak przecina, nie? Wszystko z każdy z kimś, bo może się okazać, na przykład Solution Architect może zostać Cloud Architectem, bo rozumie wszystkie usługi chmurowe, nie?
+ Ok, ale dobra, to nas doprowadza właśnie do takiego jednego stwierdzenia, że to jednak nie będzie tak, że właśnie będzie jeden omnibus w firmie, który będzie ogarniał wszystkie projekty.
+ Bo mu nie starczy na to czasu. Tak, raczej nawet powiem ci u nas, nawet wewnątrz architektów, już teraz widać, że są pewne specjalizacje, nie?
+ My tu tylko powiedzieliśmy o pięciu, ja bym dodał do tego, że prócz takich Test Architects, Cloud Architects, Enterprise Architects, Software Solutions, nie?
+ To prawdopodobnie jesteś ktoś, kto się specjalizuje z tej informacji, na przykład ktoś w roli takiego Infrastructure Architecta, który rozumie wszystkie te aspekty związane z Kubernetesem, z ECSem,
+ z jak to działa w różnych chmurach, nie? Jak te sieci powinny być postawione, co wykorzystać, taki konsultant do tego, który pozwala nam tak naprawdę te tematy projektować, nie?
+ Super. Nie wiem, dlaczego nie mówisz tutaj nic o front-endzie, a obradłeś mi ludzi.
+ Bo dla mnie front-end ukrywa się pod Software Architect, nie? Tak samo temu nie mówię, wiesz, Backend Architect, nie? Albo tam Node.js Architect, tylko mówię Software, nie?
+ Bo dla mnie to jest po prostu osoba, która prawdopodobnie musi mieć wiedzę z całości tej naszej działki, nie?
+ Jasne. No dobra. To powiedzmy teraz tak, ja wiem jaki będzie werdykt na pewno w tym odcinku, ale czy ten architekt ma sens? Czy jest nam potrzebny?
+ Patrząc jeszcze z tej perspektywy na przykład, że niektóre role architektów mogą właśnie pełnić tam seniorzy, liderzy.
+ Moim zdaniem to zależy od skali projektu tak szczerze i skali tego, co tak naprawdę potrzebujesz w firmie, nie?
+ Gdybym, będąc szczerym, gdybym robił firmę produktową w tym momencie, to prawdopodobnie tym architektem byłby albo jakiś właśnie lead, albo CTO, nie?
+ Ktoś po prostu, kto tą, tak wiem, narzucałby pewną wizję, taką wysoko poziomową, nie? Nie byłby architektem tak nazwanym, nie?
+ To jest tak naprawdę tylko nomenklatura. To jest nomenklatura, nie? Natomiast gdybym teraz w tym samej firmie zaczął budować kolejne pięć zespołów, to już bym sobie wyciągnął tą osobę jako architekta, nie?
+ Albo jako architekta, albo nazwałbym ją /principle software engineer, coś w tym stylu, nie? To jest jedna z tych opcji, zależnie od tego jak się to chce tam do tego podchodzić, ale wtedy już bym sobie wyciągnął. Czemu?
+ Bo znowu wchodzimy w ten aspekt taki co daje architek. Architek daje pewną pewność standardizacji, pewien aspekt uspolnienia, nie?
+ Że i zawsze mamy winnego.
+ I zawsze mamy winnego, nie? No ale jednak główną wartością tutaj to jest to, że ten architekt rozumie cały ekosystem, albo ten /principle/ rozumie cały ekosystem wykorzystywany w danym projekcie, w danej firmie, nie?
+ Projekt to nie jest tylko jedno, nie wiem, jedno repozytorium. To może być tak naprawdę dziesięć różnych aplikacji, które składają się na jedną rzecz. Każda z tych aplikacji jest zawrządzana przez inny zespół projektowy, nie?
+ I nagle okazuje się, że co? Że używamy dziewięć CMS-ów, bo każdy z zespołu zdecydował, że będzie używać coś innego.
+ I teraz to, co rozwiązuje właśnie taki /principle/ architekt, to jest to, że ok, mamy pewność, że w obrębie danej organizacji będziemy wykorzystywać na pewno narzędzia, które i praktyki, które gdzieś już były sprawdzone, albo gdzieś wprowadzone, i żeby była pewna spójność pomiędzy tymi różnymi rozwiązaniami, nie?
+ Tak, wtedy wiemy, że to działa i faktycznie mamy standard w jakiejś firmie, tak?
+ Natomiast to dopiero jest początek od pewnej skali, nie?
+ Teraz po co w software house'ie architekt? No właśnie do tego samego, nie? Bo jak przychodzą do nas klienci, to my też musimy rozumieć i wiedzieć, co już wykorzystaliśmy gdzieś i zadziałało, albo co wykorzystaliśmy i nie zadziałało, nie?
+ I jak proponujemy te rozwiązania, to teraz wiesz, gdybym na przykład dał to, dał zadanie zaprojektowania jakiegoś systemu, któremuś z moich seniorów, nie? Albo tydał, któremuś ze swoich, to on będzie patrzeć na wszystkie doświadczenia, które ma i wszystkie projekty, w których był, ale nie będzie widzieć tych boków, które są, wiesz, nie będzie widzieć tych pozostałych 100 projektów, które TSH zrobiło.
+ Gdzie architekt widzi, wszyscy całą tam setkę 150, nie? I jest w stanie, OK, dobra, w tej 30-ce użyliśmy w to, w tej 20-ce to, w tej 10-ce to.
+ I tutaj lepiej zadziałało, nie?
+ Te projekty są podobne do tego, zbieramy do kupy, co teraz wykorzystamy dokładnie, nie?
+ Tak, to się zgadza. No i też chyba taka rzecz, że nazwanie tej roli trochę, trochę pomaga uporządkować pracę tej osoby, tak? Bo jeżeli ty znali jakiś senior czy coś.
+ O, w pewnym momencie ktoś go ukradnie do kodzenia.
+ Dokładnie.
+ Nie? A tutaj już mamy tego architekta i wiemy, że on się zajmuje po prostu tym.
+ Dokładnie, to jest trochę takie skategoryzowanie, OK, to jest architekt, to są jego odpowiedzialności, raczej nie będzie, to są jego główne odpowiedzialności, może z nich wychodzić czasami, ale to znaczy, że czasami, a nie na stałe, nie?
+ Gdzie typowy senior, typowy lead developer, jak nazwijmy to, no to jest przyporządkowany, tu jest twój projekt, ty jesteś w nim i tu robisz, nie? Więc jest coś, fokus jest tylko na to, nie?
+ No tak, no i wtedy wiesz, twoja odpowiedzialność, ty też czujesz tą odpowiedzialność, ja za to odpowiadam, tak? Ja tu jestem liderem, nie?
+ Ty za to odpowiadasz i jednocześnie cały zespół też wie, do kogo ma uderzyć, nie? Bo wie, że ty za to odpowiadasz, to tak naprawdę działa dwustronnie, taka trochę pewność siebie tutaj w tym momencie wchodzi, nie?
+ No okej, czyli uważamy, że ci architekci są potrzebni.
+ Tak, ale od pewnej granicy, nie? Od pewnego poziomu. To nie jest tak, że architekt jest potrzebny za każdym razem, od samego początku, natomiast im bardziej dojrzała firma, dojrzały produkt, tym większe prawdopodobieństwo, że takie osoby się pojawią, nie?
+ Dobra, to jeszcze teraz tak, żeby to trochę odwrócić od strony dewelopera i ścieżki rozwoju, czy to powinno być jakaś taka naturalna kolej rzecz, że wiesz, jestem seniorem i czegoś mi brakuje i idę w tego architekta?
+ Moim zdaniem nie i moim zdaniem to jest dość ryzykowne stwierdzenie, bo generalnie architekt to jest osoba, która o wiele mniej kodzi niż typowy senior.
+ I teraz jeżeli ktoś myśli, że musi obowiązkowo iść na architekta, bo to jest naturalna kolej rzeczy, to jest w błędzie, nie? Bo wydaje mi się, że to trochę u nas jeszcze tak, to IT jeszcze aż tak bardzo, nie wiem, się nie rozwinęło.
+ U nas bardzo często w Polsce osoby, które tam, nie wiem, mają około czterdziestki, pięćdziesiątki, to praktycznie nie kodzą już, nie? Że tak się przyjęło, że to są osoby, które już nie kodzą, nie? Gdzie na świecie, w Stanach, to są dalej deweloperzy.
+ Jak my przejrzeli przez, nie wiem, osoby zatrudnione w Google czy w Microsoftie, to tam dalej jest szereg software inżynierów, którzy po prostu dalej kodzą w tym wieku, nie? I moim zdaniem tak długo, jeżeli ci to sprawia pasję, że właśnie chcesz budować te rzeczy naprawdę swoimi rękoma, nie? To jak najbardziej...
+ To siedź i programuj.
+ Tak, to kodź, nie? I lepiej zostać po prostu seniorem, który będzie coraz bardziej w obrębie tego seniorstwa. Jasne, pewnie nie zmieni się tytuł, przyznaję, to jest ciężko wymyślać jakieś fancy tytuły.
+ Senior plus plus.
+ Można dodawać cyferki, znam to, że senior jeden, dwa, trzy, cztery, pięć, dziesięć, nie? Ale prawda jest taka, że nie każdy musi zostać architektem.
+ Jest coś takiego, widziałem też taką strukturkę, gdzie jest architekt, ścieżka architektów, właśnie jest jakiś tam solution, software i tak dalej i osobna ścieżka dewelopera, gdzie ta ścieżka dewelopera nie kończy się na seniorze, tylko jest w poziom wyżej principle, nie?
+ Ale ten principle też się kończy, ale to nie znaczy, że musisz z niego uciekać na architekta, nie?
+ I jeżeli ktoś właśnie popatrzy w takich kategoriach, że to jest, nie wiem, to jest szklany sufit już i potem trzeba przeskoczyć na drugą ścieżkę, no to prawdopodobnie sobie może odebrać dużo takiej przyjemności fanu z pracy, nie?
+ Bo nagle będziesz robić coś, co okej, robisz tylko dlatego, że masz większy tytuł, lepszy tytuł może.
+ Ale nie do końca sprawia ci to przyjemność.
+ No zgadzam się jak najbardziej.
+ No okej, to co, chyba mamy to. Ci, co chcą być architektami, to mogą nimi zostać.
+ W firmach, gdzie ta skala jest odpowiednia, to architekci mogą być bardzo przydatni, ale też nie zawsze powinniśmy z tym szaleć i brać to z rozwagą.
+ Śmiało możecie do nas pisać też w temacie, jak to na przykład u was wygląda, czy to na naszym Discordzie tsch.io/programowanko, czy na maila podcast@tsch.io.
+ A może ktoś z was był architektem, ale mu się nie spodobało i wrócił do bycia programistą?
+ To też była ciekawa historia, więc jeżeli jest taka osoba, to z chęcią wysłuchamy.
+ Też chcielibyśmy posłuchać na przykład o powieści kogoś, kto jest architektem, ale nie wywodzi się z aspektów technicznych na przykład.
+ O właśnie, kogoś z Solutions Architectów.
+ Tak, że to też by było ciekawy punkt widzenia dla nas, bo tak jak mówimy, jest to dla nas zaskoczenie.
+ My jednak żyjemy w świecie, gdzie architekt musi być techniczny, a okazuje się, że nie.
+ No. No co, dzięki wielkie. Zapraszamy do subskrypcji, lajków, komentarzy.
+ Zapraszamy też do naszego Discorda tsch.io/programowanko i piszcie do nas maila programowanko@tsch.io.
+ Dokładnie. Dzięki wielkie i do usłyszenia.
+ Cześć.
+ [MUZYKA]

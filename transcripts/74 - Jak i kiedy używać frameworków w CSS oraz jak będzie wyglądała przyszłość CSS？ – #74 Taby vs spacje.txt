@@ -1,0 +1,662 @@
+ - Prawdziwy kod rozpoznaje się po ilości wykrzykników na końcu, bo są rzeczy, które są important i są rzeczy, które są very, very important.
+ - I important, important of important.
+ - Tak, i wtedy wiesz, ilość wykrzykników mówi, jak bardzo to jest istotne.
+ Tak, w szczególności, jak jestem w tym garażu i widzę te puste ściany, to tak, to wtedy...
+ - No to one czekają na implementację.
+ - Wtedy dokładnie, tak, wtedy stwierdzam, że całe zasy się nie załadowały.
+ - Musisz zawołać jakichś lokalnych graficiarzy, to ci zrobią kolorowe ściany.
+ Myślałem, że pewien lokalnych frontendowców.
+ - No, zwał jak zwał.
+ - Jedno i to samo.
+ - Jak wszyscy wiemy, centrowanie D.I.V.A. to jest naprawdę trudne zadanie, to nie jest prosta zabawa.
+ Andrzej o tym wielokrotnie wspominał.
+ [muzyka]
+ - Witam wszystkich w kolejnym odcinku Tab wersu w spacie.
+ Adam Polak.
+ - Andrzej Wysoczański.
+ - Na co dzień pracujemy w The Software House, gdzie pomagamy naszym klientom
+ budować fajne aplikacje webowe i cloudowe, a po godzinach dzielimy się całą zdobytą
+ wiedzą właśnie w tym podcastie.
+ Andrzej, CSS-y, mój ulubiony temat, tapeta, w końcu musimy to poruszyć.
+ - Bierz mnie stary.
+ - Wolałbym CSS-y, ale ok.
+ - Nie no dobra, to była przenośnia Adam, nie wszyscy zajmy, ale fajnie, fajnie,
+ że w końcu porozmawiamy o CSS-ach i rozumiem, że porozmawiamy o CSS-ach takich,
+ jak to się robi teraz.
+ - No nie no, ja myślałem, że będę mógł tutaj wziąć pędzelek, wiaderko farby
+ i będziemy gadali o tym, jak będę remontować mieszkanie, no ale...
+ - Jeśli chcesz to...
+ - CSS-y, tapeta, no myślę, że podobny temat, no.
+ - Tak, bardzo podobny, bardzo podobny, tak jak na przykład piwnica i back-end.
+ - Myślałem, że powiesz DevOps, ale back-end też jest pomiędzy, więc spoko.
+ [śmiech]
+ - Tak, to są takie bardzo znane połączenia, myślę, że wiesz, to jest problem, nie?
+ Bo ja jestem back-endowcem, a mieszkam na czwartym piętrze i się nie czuję jak u siebie w domu.
+ - No tak, no tak. - Źle dobrałem...
+ - Nie no, czemu, jesteś w chmurach po prostu, w klaudzie.
+ - No klaud, no racja, dobrze myślisz.
+ - I potem dzięki DevOpsom, którzy są odpowiedzialni za windę lub klatkę schodową,
+ możesz zejść na dół.
+ - Tak, do garażu. - Tak.
+ - To jest prawdziwy mój cel, potrafić zjeżdżać do garażu.
+ - A my jesteśmy wszędzie.
+ - Tak, w szczególności, jak jestem w tym garażu i widzę te puste ściany, to tak, to wtedy...
+ - No to one czekają na implementacje.
+ - Wtedy dokładnie, tak, wtedy stwierdzam, że CSS-y się nie załadowały.
+ - Musisz zawołać jakichś lokalnych graficiarzy, to ci zrobią kolorowe ściany.
+ - Myślałem, że powiesz lokalnych front-endowców.
+ - No od, zwał jak zwał.
+ - Jedno i to samo.
+ - No ale właśnie, no CSS-y, coś, co nawet ja zauważam, jak dużą zmianę to przeszło na przestrzeni czasu.
+ Pamiętam, jak byłem jeszcze webmasterem.
+ - No, ja też byłem webmasterem.
+ - Pamiętam, jak pierwsze CSS-y wchodziły w chyba IE5, IE6.
+ W gazetkach czytałem, że tam można, jak się najedzie na linki, to będą się kolorki zmieniały.
+ I to było takie wow.
+ - No, to było dobre, to było dobre.
+ No tak, kiedy się układało cały layout strony na tabelach, jakieś iframe-y się wrzucały, jak chciałeś mieć część scrollowaną, a część nie.
+ - I oczywiście cięcie layoutu tutaj, jakie części powtarzalne mają być, takie małe fragmenty.
+ - To byli czasy.
+ - No, tylko eksperci potrafili to robić.
+ I wtedy zrobić pixel-perfect, to była zabawa.
+ No tak, ale na przestrzeni lat trochę się to zmieniło.
+ Bardzo mocno ewoluowały te CSS-y, bardzo.
+ Wiesz, mieliśmy takie przełomowe momenty, tak jak właśnie tutaj wspomniałem, że kiedyś robiliśmy układ strony na tabelkach.
+ Później gdzieś tam, żeby coś przesunąć w lewo, w prawo, to mieliśmy jakieś alajny i tak dalej.
+ Aby centrować coś już po środku strony, to też było zawsze jakieś wyzwanie.
+ Wiem, centrowanie, diva to jest naprawdę trudne zadanie, to nie jest prosta zabawa.
+ Andrzej o tym wielokrotnie wspominał.
+ - No, ale wiesz, dla mnie takim dużym przełomem było pojawienie się RWD.
+ I naprawdę ten przełom wchodzenia na strony z urządzeń mobilnych.
+ No i z pomocą przyszły nam wtedy media queries.
+ - Tak, to był ten magiczny przełom, kiedy estimacje poszły dwa razy w górę.
+ - No tak, ale z czegoś trzeba żyć, nie?
+ - Wchodzisz do każdego klienta i mówisz, no a pewno będziesz potrzebować strony w wersji mobilnej,
+ bo ta, co teraz masz jest do niczego, dwa razy tyle.
+ - Nikt nie będzie z tego korzystał, tak. - Dwa razy tyle.
+ - No, ale te media queries były bardzo takie, bardzo pomocne.
+ Aczkolwiek dużo ludzi nie wie, że te media queries można też tam do innych rzeczy wykorzystywać.
+ Taki anegdota z media queries, to było moje pytanie na rekrutacji do TSH.
+ Pamiętam, że tam rozrysowywałem architekturę, którą gdzieś tam zastosowałem.
+ I albo Marek, albo Matt do mnie, no a jakbyś miał tak stronkę zrobić, w zależności od ekranu,
+ inaczej się prezentowała, tak wiesz, tak od niechcenia rysując te kwadraciki.
+ No, no, media queries, no, no.
+ Ja to tak mogę podpowiedzieć ludziom, którzy nas słuchają i wpadają do nas na rekrutację
+ czasami, to ja często pytam o media query.
+ Ale nie pytam też tylko o te media query właśnie dotyczące manipulowaniem obrazu,
+ bym tak powiedział, czy tym dostosowywaniem contentu do rozdzielczości,
+ bo media query ma tam jeszcze kilka innych parametrów, na przykład możesz sobie ustawić,
+ co ma się drukować, nadrukować i tak dalej. - Właśnie, właśnie.
+ - I te media query nie są tylko i wyłącznie do tego stworzone, nie?
+ - No, ale wiesz, to powiedziałbym taki jeden z punktów,
+ bo potem dla mnie na przykład bardzo dużym skokiem to był moment,
+ kiedy pojawiły się animacje tak naprawdę bezpośrednio na CSS-ach, nie?
+ Kiedyś to najlepszą animacją, jaką można było zrobić,
+ to, że po najechaniu na przycisk zmieniał kolor.
+ - A potem się robiło tak, że ten przycisk się tak, wiesz, ten kolor się zmieniał
+ animując się i wypływał tak do góry albo w dół.
+ No, to były czasy, to były czasy, tak. - Teraz?
+ - No, te animacje, super, ale dla mnie jeszcze większym przełomem później było
+ dodanie Flexboxa, który odmienił bardzo mocno zarządzanie właśnie
+ elementami na stronie i umiejscowianie ich tam, gdzie chcemy.
+ I wtedy już wyśrodkowanie elementu nie było takie trudne?
+ - Dla mnie to już jest amatorstwo, niestety, bo to jest uczytowanie.
+ - Tak, spójrzcie na łatwiznę. - Prawdziwy frontend powinienem potrafić
+ wycentrować w Diva bez Flexboxa. - Bez Flexboxa i bez Grid'a, tak.
+ No i właśnie i kolejnym elementem był też Grid, który nam pomaga fajnie
+ budować całe layouty strony. No to były takie przełomowe dla mnie momenty.
+ Co tam jeszcze, ale dodawanie na przykład importów dynamicznych w CSS-ach,
+ to też było fajne. Teraz, wiesz, teraz jeszcze doszły nam zmienne w CSS-ach.
+ - No właśnie, właśnie o tym chciałem powiedzieć. - Ale to też się wzięło tak naprawdę
+ z zapotrzebowania? - To się wzięło z zapotrzebowania, ale też wydaje mi się,
+ że to się wzięło z czegoś innego. No bo zanim do tego doszliśmy, no to wiesz,
+ każdy z tych przełomowych momentów tak naprawdę był
+ wspierany, bym powiedział, pewną zmianą podejścia do CSS-ów.
+ Pojawiło się aplikacje mobilne, telefony, smartfony, OK, musi być media query,
+ musi być jakiś sposób robienia RWD. Zanim tak naprawdę zaczęliśmy
+ podrobić ten, nazwijmy to, nowoczesny CSS, no to ja do teraz pamiętam,
+ jak wszyscy hejtowali na CSS-y i dlatego przechodzili i stosowali narzędzia
+ preprocesory czy różne podejścia typu SAS, LESS, właśnie po to,
+ żeby mieć dostęp do tego nestowania, dostęp do, żeby móc to jakoś organizować.
+ - Do zmietnych, do mixinów. - Tak, tak. - Tak, no ale wiesz, preprocesory właśnie
+ SAS, SCSS, LESS, no to był game changer. To był w pewnym momencie
+ game changer, ja sobie nie wyobrażam. Tak naprawdę jakbyśmy mieli teraz, wiesz,
+ budować apkę, gdzie mamy bardzo dużo tych CSS-ów. - No właśnie.
+ - I nie korzystać z tego, wiesz. - Brak tej takiej, wiesz, to jest w ogóle śmieszne,
+ bo CSS, style kaskadowe technicznie, a tutaj tak naprawdę tej kaskadowości
+ albo takiej hierarchiczności struktury to wcale, znaczy jest, ale nie w taki sposób,
+ żebym powiedział, że gdybym miał to naprawdę robić na dużą skalę,
+ bez dodatkowych narzędzi obecnie, to myślę, że bym się załamał.
+ - No tak, jest to coś problematycznego. Wtedy miałbyś bardzo dużą powtarzalność
+ kodu, który musisz wytwarzać, bardzo musiałbyś dbać o kolejne
+ ładowania tych styli. - Wydaje mi się, że kwestia trudna w CSS-ach to jest to,
+ że pomimo, że to w pewnym stopniu ma jakiś standard podejścia, to nie ma,
+ to jest tak naprawdę wolna Amerykanka, nie? To jest powód, dla którego
+ powstawały różne podejścia. - Tak, no mamy metodologię
+ do pracy z CSS-ami, najpopularniejszy będzie BEM. - Tak.
+ - I to jest, no to jest game changer przy dużych projektach, nie?
+ - Wiesz, wydaje mi się, że to też był powód, dla którego wiele osób swego czasu
+ kochało bootstrapa, bo tak naprawdę narzucał pewien standard, nie?
+ - No miałeś, wiesz, fajny właśnie bootstrap też ci pokazywał, że hej,
+ pracujmy z CSS-em, z LESS-em, zależność, którą wersję sobie tam wybrałeś,
+ pracowałem z LESS-em, później się przerzuciłem na CSS-a. No i tam już,
+ jak się przejrzało kod tego bootstrapa i się zobaczyło te wszystkie miksiny
+ po raz pierwszy, jak można naprawdę z tego korzystać, no to mózg rozwalony, nie?
+ Jak fajnie można operować na tych wszystkich danych, które mamy w tym CSS-ie.
+ Wiesz, czy nawet głupia zmiana koloru ustawiana przez, nie wiem, dark-end 20%,
+ żeby tylko przyciemnił ten kolor 20%, on już wie, co ma zrobić, nie?
+ Więc takie elementy, które dawały nam te preprocesory, w dalszym ciągu dają,
+ bo to jest w dalszym ciągu używana technologia i bardzo dużo projektów
+ z tego korzysta, no to jest naprawdę game changer, nie?
+ No tutaj wiesz, nie możemy uciec teraz od tego, jak już jesteśmy przy tych preprocesorach,
+ kolejnym takim elementem będzie właśnie przerzucenie trochę tych styli
+ już w aplikacjach do JS-a, nie?
+ Czyli ten CSS in JS i cały na przykład state component.
+ Bardzo lubię, bardzo fajnie przy apkach reactowych, bardzo, bardzo fajne podejście.
+ Dla mnie to jest ciekawy myk, nie? Bo ja pamiętam, jak to wchodziło,
+ jaki był ogromny hejt, żeby to robić. Wszyscy mówili...
+ Też to hejtowałem.
+ A ja wtedy mówię, zajebiste podejście, podobawi się.
+ Ale już to wywalamy, nie?
+ Powiedziałem, że to będzie dobre, wiedziałem wtedy, że style component,
+ zobaczycie, przyjmie się, przyjmie się.
+ No przyjęło się tak naprawdę, chociaż sama myśl na początku,
+ mieszanie JS-a z najczystszą formą, z CSS-em, po co, nie? Dla kogo?
+ Gdzie nam to potrzebne? I nagle dynamiczność tych styli w tych aplikacjach wszystkich,
+ w zależnych od tego, co się dzieje w aplikacji, przekazywanie propsów w jedną,
+ w drugą stronę, no to w pewnym momencie był naprawdę wow, nie?
+ To było wielkie wow. Ale, no, nie jest też tak kolorowo zawsze z tym CSS in JS.
+ O ile robimy sobie jakieś apki, które nie muszą być turbo wydajne,
+ które są jakimiś panelami administracyjnymi i tak dalej, spoko.
+ Ale jak już dochodzimy do wydajności, to użycie style component może nieść ze sobą
+ pewnego rodzaju ryzyko.
+ Powiedziałbym, że użycie dowolnego CSS in JS, cokolwiek, co będzie odpalać JS-a
+ tak naprawdę po to, żeby wygenerować stronę, to będzie ogromny narzut.
+ I to widać. Im bardziej rozbudowana strona, tym rzadziej zobaczycie,
+ że jest tam rzeczywiście wykorzystywane.
+ Tak jak mówię, jeżeli to niezależne, masz tak bardzo na każdej milisekundzie,
+ to to CSS in JS, spoko?
+ Natomiast, natomiast wydaje mi się, że jest pewna alternatywa,
+ która powoli zaczyna wchodzić, to jeszcze nie jest popularne,
+ ale dla mnie to jest znowu naturalny bieg rzeczy, nie?
+ Że mieliśmy sasy, lesy, które konwertowały ładny, jakiś tam czytelny kod
+ z dodatkowymi feature'ami do CSS-a, zamieniliśmy to na JS-a,
+ który jest konwertowany niby na CSS-y, ale w praktyce duża część z tych rzeczy
+ jest na żywca tak naprawdę aplikowana.
+ No a teraz wchodzimy w erę Zero Runtime CSS in JS,
+ które wyciąga te wszystkie rzeczy, które się dzieją na runtime-ie podczas builda,
+ buduje osobnego CSS-a i tak naprawdę wracamy do punktu wyjścia, nie?
+ Tak, ale wiesz, CSS też się trochę zmienił pod tym względem
+ i ja jestem też fanem łączenia możliwości CSS-a z tym CSS in JS,
+ bo na przykład zmienne CSS-owe, które są wbudowane w CSS-a,
+ są dużo bardziej wydajne niż te zmienne po prostu JS-owe, nie?
+ I nawet podejście takie w CSS in JS, żeby stosować tam zmienne CSS-owe,
+ daje już na starcie dużego boosta, nie?
+ Także to jest fajne podejście. Możecie sobie sami nawet, wiecie,
+ przetestować to i zrobić taki benchmark, jak wam to działa
+ i naprawdę dużo milisekund można na tym urwać.
+ No ale tak, no mamy, wiesz, to są takie podejścia, te nasze takie metodologie.
+ Tu bym jeszcze wspomniał chyba o CSS Modules,
+ czyli tak naprawdę izolowanie tych CSS-ów w naszym projekcie,
+ w naszej aplikacji do konkretnych komponentów,
+ czyli możemy sobie pisać te same CSS-y w każdym miejscu w aplikacji, gdzie chcemy.
+ No i ten, to podejście, te CSS Modules zapewnia nam to,
+ że one będą zawsze wyizolowane, no czyli po wygenerowaniu już tego builda
+ zawsze dochodzą tam jakieś prefiksy itd. i nic się tam ze sobą nie gryzie.
+ To, o czym ty mówiłeś, że chyba byś się zajechał, jakbyś musiał to budować
+ i o tym pamiętać, nie?
+ Też pamiętam, jak wchodziło w CSS Modules dla odmiany
+ i wszyscy narzekali, ale jak to, że ten komponent jest tak odizolowany,
+ a co jak będę musiał zmienić coś z zewnątrz w tym komponencie?
+ No przecież to jest niewykonalne, no.
+ No właśnie nie powinieneś, nie?
+ No, potem mamy też te globalne style gdzieś tam sobie zawsze możemy skonfigurować,
+ które są współdzielone dla wszystkich komponentów, możemy sobie je importować,
+ no ale te modułowe rzeczy powinny zostać izolowane.
+ Też pamiętam, że często to było łączone z różnymi design systemami,
+ że właśnie, że jeżeli budowałeś coś takiego, co ma być spójne w całej, nie wiem,
+ ekosystemie aplikacji, to ta izolacja była mega istotna,
+ żeby nikomu przypadkiem nie odbiło, żeby zmienić ten kolor minimalnie ciemniejszy.
+ No tak, i wiesz, no to pozwala też zachować tą spójność tak naprawdę
+ i czuć się bezpiecznie, nie, że nagle kolega sobie wymyśli taką samą klasę,
+ użyje ją kawałek dalej i twoje, nie wiem, twój kawałek się rozsypie,
+ bo on ci nadpisał style, nie?
+ A jeszcze jego się nadpisywały, więc dawały tam jakieś importanty
+ i po tym rzeczem zaczyna się problem.
+ Prawdziwy kod rozpoznaje się po ilości wykrzykników na końcu.
+ Bo są rzeczy, które są important i są rzeczy, które są very, very important.
+ I important, important of important.
+ Tak, i wtedy, wiesz, ilość wykrzykników mówi, jak bardzo to jest istotne, nie?
+ I to jest dobry, wiesz, to jest fajny, czytelny CSS, wchodzisz w niego,
+ patrzysz i mówisz, o, to ma 10 wykrzykników, to znaczy, że jest wale.
+ Tak, jeszcze z takich fajnych, zawsze mi się przypomina ten pod SEO,
+ ukrywanie treści, wiesz, display non, margin top, minus 9,9,9,9,9,9,
+ albo, albo ustawianie z indexów z turbo wielkimi liczbami, nie?
+ To zawsze pamiętam, bo to jest też sztuka i taki tip.
+ Tego się uczysz w momencie, kiedy potrzebujesz na przykład nadawać jakieś sztywne ID-ki,
+ że robisz coś takiego, że na przykład rzeczy, które są na piątej warstwie,
+ nadajesz im ID-ki od 4 tysięcy w górę do 5 tysięcy, masz wtedy 1000 tych takich wolnych ID-ków.
+ To jest jak pula adresów IP, zawsze musi być więcej.
+ - Działa? - Działa, no.
+ No, także tak, to są takie ciekawe rzeczy CSS-owe.
+ No dobra.
+ Ale jest jedna rzecz, którą wydaje mi się, że pominęliśmy tutaj właśnie w tym nowoczesnym takim podejściu,
+ coś, co wydaje mi się, że względnie niedawno zaczęło tak naprawdę się często pojawiać,
+ taka biblioteka na te.
+ Właśnie chciałem do tego przejść, do naszego tailwinda.
+ Dla mnie ten tailwind to jest zajebista rzecz, nie będę ukrywał,
+ ale to jest taki bootstrap na STA-1, powiedzmy sobie szczerze.
+ To jest powrót do bootstrapa, nie?
+ I cieszę się, że to powstało i bardzo to pomaga w tworzeniu aplikacji.
+ Wiesz, wydaje mi się, że to jest fajna rzecz dla osób, które może, nie wiem,
+ nie czują się mega silne w CSS-ach, albo nie chcą się czuć w ogóle mega silne w CSS-ach,
+ a chcą coś fajnego zrobić, nie?
+ Ale to też jest czasami zgubne i to bardzo często widzę, jak rozmawiam z ludźmi na temat tych CSS-ów.
+ Może wiesz, zaraz dojdę do mojego podsumowania z tym,
+ ale ktoś jest w stanie w tym tailwindzie zrobić naprawdę fajne rzeczy,
+ ale jak już go zapytasz o te CSS-y...
+ Dlatego ja bardziej, wiesz, patrzę na to z perspektywy.
+ Tailwind to jest coś, co będą kochać back-endowcy.
+ Tak, ale dla mnie to jest trochę tak, jak mamy tych słynnych React-developerów.
+ Ale tak będzie.
+ I front-end-developerów, nie?
+ To jest to samo, co ja pamiętam właśnie.
+ Wiesz, w czasach, jak był bootstrap, to praktycznie każdy back-endowiec miał wpisane, że zna bootstrapa,
+ bo wszyscy znaliśmy rzeczywiście, nie?
+ No tak, bo musisz się nauczyć po prostu zestawu class i pracować sobie z dokumentacją tak długo,
+ jak nie znasz tego na pamięć, nie?
+ Był bootstrap, wtedy też było coś takiego jak foundation.
+ Foundation, tak.
+ To jedno z tych wystarczyło, że znasz i...
+ Tak, potem już się bulma pojawiła do tego,
+ tak że tak, to ciągle działa, nie?
+ Znasz, jedno jest spokój, nie?
+ Tak.
+ Natomiast to oczywiście nie daje ci możliwości, że, nie wiem...
+ To jest tak jakbyś się, tak jak mówiłeś,
+ nauczysz się framework'a, ale nie znasz na przykład JavaScriptu, tak?
+ Naprawdę niskopoziomowy JavaScript.
+ Tak, tak, tak.
+ Jeżeli trafisz do projektu, gdzie jednak będziesz musiał to robić od zera,
+ a wcześniej czy później się taki projekt pojawi,
+ no to jesteś zgubiony.
+ Tak, tak.
+ Ja, broń Boże, nie hejtuje Tailwinda.
+ Super rozwiązanie, naprawdę bardzo fajne.
+ Bardzo takie nowoczesne podejście tam jest też,
+ patrząc na architekturę w ogóle tego
+ i na przykład nawet samo to, że możesz sobie
+ połączyć to z figmą poprzez plug-iny
+ i w jedną i w drugą stronę modyfikować konfigurację
+ całego tego Tailwinda, tak?
+ No bo tak w skrócie mówiąc, jest plik konfiguracyjny,
+ w którym sobie ustawiam jakieś tam kolory,
+ paddingi i tak dalej
+ i może to robić zarówno designer,
+ który ma u siebie wgranego
+ całego UI-kita z Tailwinda,
+ na podstawie którego sobie buduje te...
+ buduje sobie design.
+ No i tak samo deweloper pracuje na tym samym pliku konfiguracyjnym,
+ więc spójność tego jest super.
+ No i fajnie, że to działa dwustronnie, nie?
+ I na przykład, nie wiem, deweloper zauważy,
+ hej, słuchaj, te kolory tutaj, bla, bla, bla,
+ trzeba zmienić, bo klient chciał.
+ Ja tu poprawiłem, weź sobie zać tutaj nową konfigurację
+ i, wiesz, designerowi się poprawia to wszystko w figmie
+ na to, co deweloper gdzieś tam zmienił.
+ I potem to patrzył i mówił "O Jezu, kto te kolory, kurde, kto te kolory".
+ Designerowi nie słuchajcie tego, my nie zmieniamy kolorów bez waszej zgody.
+ Ślepy jesteś, że nie widzisz, że to źle wygląda.
+ No Jezus Maria, no.
+ Przepraszam, w tą stronę to nie działa, to dziadków.
+ W drugą stronę, jak designer zmieni, to wtedy,
+ to wtedy możemy sobie to zaciągnąć.
+ Teraz już rozumiem, czemu, wiesz, designerzy tacy smutni chodzą,
+ jak widzą po prostu co front-end odwala.
+ No tak, tak.
+ No i to, to ten, ten cały taki podejście tego tailwinda,
+ to się nazywa utility first.
+ No i to działa całkiem spoko.
+ To, co jest tam może przerażające na początku,
+ mnie to bardzo gdzieś tam bolało,
+ będąc na etapie CSS in JS,
+ albo nawet CSS modules,
+ dodając tego tailwinda, wiesz, tam pracujesz na klasach, nie?
+ Dla mnie pierwsze było tak, bo co ja mam zrobić,
+ żeby tych klas tyle nie mieć, nie?
+ Więc ja sobie w CSS in JS importowałem te klasy pod swoją klasę
+ i pracowałem w CSS in JS na tych klasach,
+ które miałem gdzieś tam w komponencie później
+ dodany jeden props tylko i tyle.
+ Ale z czasem to przechodzi, trzeba sobie przestawić tylko głowę
+ i już czytasz te klasy później w taki sposób,
+ że wiesz dokładnie, co w tym komponencie się dzieje.
+ No, wydaje mi się, że to jest właśnie kwestia takiego
+ przestawienia się i tyle.
+ Tak, tak.
+ Wiesz, coś innego. To jest dokładnie to samo, co kiedyś,
+ jak przechodziliście z LES-a i SAS-a na CSS in JS,
+ to trzeba się było przestawić, że na getto wszystko ma być w JS, nie?
+ Tak, tak, tak.
+ No i tutaj też trzeba się przestawić z powrotem na te klasy,
+ które już były w bootstrapie, nie?
+ No i co? Ogólnie bardzo fajne, wydajne narzędzie.
+ Fajnie skalowalne w dużych aplikacjach też.
+ Mamy bardzo dużą spójność.
+ Fajnie nad tym wszystkim zapanować.
+ No i wprowadzając cały zespół, mamy od razu gotową dokumentację.
+ To też jest dość istotne.
+ Wiesz, ale to są jednak wszystko narzędzia,
+ które w pewnym stopniu, powiedziałbym, wymagają jakiejś znajomości CSS-a.
+ A coraz częstszym takim podejściem jest stosowanie wręcz gotowych frameworku,
+ które już mają gotowe komponenty, nie?
+ Jest Material UI, jest ANT, jest szereg tak naprawdę
+ rozwiązań, które można stosować, które wręcz są takimi gotowymi paczkami
+ dla zbudowania aplikacji.
+ Tak, tu bym dodał jedną rzecz jeszcze.
+ Zaraz przejdziemy sobie do materiala, ale właśnie Tailwind ma też swoją wersję UI-ową.
+ Oczywiście ona jest płatna.
+ I w tym momencie też masz te gotowe komponenty, tak jak w na przykład materialu.
+ Material, ANT, Boolma, tam jest jeszcze parę innych takich rzeczy.
+ Wydaje mi się, że to powstaje częściej niż frameworky JS-owe.
+ A, czyli musiałeś znaleźć tutaj jakiś punkt, żeby pokazać, że na front-endzie,
+ przynajmniej na frameworkach front-endowych JS-owych już się aż tak dużo nie dzieje.
+ Po prostu zmieniliście miejsce, gdzie zaczynacie sobie...
+ Tak, tam już jest nudne, wiesz, co chodzi.
+ To był komponent, przekaż dane, powiesz dane, a tu przynajmniej coś się dzieje.
+ Są kolory, coś, wiesz, jakoś to wygląda, masz na to wpływ.
+ No więc, racjąc do materiala, dla mnie wybór numer jeden, jeśli mam robić aplikację taką
+ panelową, czy bardzo jakoś ustrukturyzowaną, dużą, gdzie wszyscy to znają tak naprawdę,
+ to taki framework CSS-owy daje nam to, że już właśnie mamy gotowe komponenty.
+ Nie, potrzebujemy tabelkę, to mamy tabelkę.
+ Potrzebujemy date picker, mamy date picker.
+ Oczywiście musimy sobie to podłączyć w naszą logikę.
+ Komunikację z backendem, obróbkę danych, bla, bla, bla, bla, bla.
+ Ale nie musimy już wymyślać komponentów, które są zrobione, przetestowane, z accessibility,
+ responsywne, tak dalej, tak dalej, tak dalej.
+ Tak naprawdę dopóki, wiesz, dopóki zawierają wszystkie funkcjonalności,
+ które potrzebujecie, no to to jest super, nie?
+ No i one zawsze też są rozszerzalne, nie?
+ To nie jest tak, że nie możemy sobie, jak już pójdziemy w materiale, nie ma tam jakiegoś komponentu,
+ to nie jesteśmy w stanie sobie go dorobić.
+ To jest zawsze rozszerzalne, możemy też sobie robić jakieś wrapery na te komponenty.
+ To jest też fajne, fajne podejście, często gdzieś tam stosowane u nas,
+ że robimy wrapery do komponentów tych wizualnych i w momencie,
+ jakbyśmy potrzebowali jednak wymienić tego materiala na coś innego,
+ no to jest mniej, mniej problematyczne, niż jakbyśmy się faktycznie bardzo mocno
+ z tym materialem gdzieś tam zintegrowali.
+ Czyli tą logikę staramy się wyrzucić poza, poza ten widok.
+ Czyli jednak używacie wzorców projektowych.
+ Oczywiście, że tak. Nagrywaliśmy chyba kiedyś odcinek o wzorcach projektowych.
+ Tak, ale tam były głównie back-endowe.
+ O, wiesz. No to zrobimy w przyszłym roku ten wzorce projektowe na front-endzie.
+ Robimy odcinek, który będzie o 15 minut.
+ [śmiech]
+ Tyle, tyle i tyle, koniec.
+ Także tak. I te framework'i, no to się różni właśnie od tego podejścia, z tego samego stylowania.
+ One też często właśnie korzystają z tego CSS in JS.
+ I to ma bardzo duży wpływ też na UX i na design.
+ Korzystanie z takich gotowych framework'ów.
+ Bo to jest już przemyślane, już przetestowane.
+ Designerzy też znają te framework'i, więc jest fajnie na tym pracować.
+ I tutaj chciałbym taką rzecz jeszcze dodać, że to, że material wygląda, jak wygląda,
+ to nie znaczy, że on musi tak wyglądać.
+ Tak? My zawsze tę warstwę wizualną możemy sobie przeedytować.
+ Możemy sobie to zmienić i globalnie te komponenty przerobić.
+ Jednak warto, żeby zachować ich funkcjonalność.
+ Wtedy zyskujemy całość tego dobrodziejstwa, materiala.
+ A jednak wygląd możemy mieć zupełnie inny.
+ Wiesz, i tu znowu tak wskoczę z tym, że dla mnie na przykład fakt pojawienia się...
+ Bo ja akurat zacząłem od ANTA, pamiętam.
+ Pojawienia się ANTA, undesign, to to był ogromny skok.
+ Nagle praktycznie każdy back-endowiec był w stanie zbudować z klocków całą apkę bez większego problemu.
+ Jeżeli to był właśnie jakiś panel, pyk, pyk, pyk, bierzesz tabelkę, listę, podpina, że tutaj mają wejść dane, tu ma być paginacja,
+ reagowanie, że jak klikasz w inną stronę, to tam ma ci się pojawić.
+ To ma się zrobić request, koniec, zrobione, działa.
+ Masz gotowe, nie? Myśmy dużo mieli też projektów na ANTI.
+ Mieliśmy tak w pewnym momencie 50/50.
+ W pewnym momencie to chyba nawet mieliśmy więcej ANTA niż materiała.
+ Ale potem jakoś tak poszliśmy w tego materiała.
+ Mieliśmy tam przygody też z innymi frameworkami, ale gdzieś tam z naszych testów wyszło, że to jest na nas najlepsze rozwiązanie.
+ Ale nie zawsze.
+ No właśnie.
+ I tu wchodzi jeszcze jedna opcja.
+ I tu bym wrócił do tego naszego tailwinda, no bo mając tego materiała, ciężko nam z tego tailwinda korzystać.
+ A jak on jest taki fajny, no to stwierdziliśmy, że może faktycznie korzystajmy sobie dalej z niego,
+ ale miejmy też jakąś bibliotekę komponentów.
+ No i tu nam się pojawia i przychodzi z pomocą coś takiego jak Headless UI na przykład.
+ Czyli framework z gotowymi komponentami, które są nieostylowane.
+ No i możemy to sobie fajnie połączyć z tailwindem na przykład.
+ Czyli dokładamy tą trzecią warstwę jakby, czyli mamy tą warstwę logiczną, mamy tą warstwę odpowiadającą za sam komponent,
+ jak on działa i tak dalej.
+ No i dochodzimy jeszcze tutaj do tej warstwy CSS-owej, za którą nam w tym momencie wtedy odpowiada tailwind.
+ Więc takie połączenie to już jest w ogóle bajka dla designerów i dla developerów, bo tracimy te wszystkie jakieś ograniczenia.
+ Wiadomo, framework zawsze narzuca nam jakiś styl pracy, zawsze nam narzuca jakieś ograniczenia i z tym się musimy godzić,
+ bo czasami zmiana, nie wiem, selekta, żeby działał zupełnie inaczej, to będzie tydzień albo dwa tygodnie roboty.
+ Ostatnio rozmawialiśmy o tym, żeby nie zmieniać selectów.
+ No dokładnie, bo klient by chciał, żeby to jednak działało inaczej, bo ten z materiala to mu się nie podoba.
+ Pamiętajcie, jak chcecie mieć jako argument, dla którego nie zmieniamy selectów, to accessibility.
+ Tak, tak. Także accessibility też jest bardzo ważnym tutaj elementem.
+ No ale tak, i właśnie tutaj mamy trochę mniej tych ustępstw, korzystając z takiego podejścia,
+ trochę bardziej panujemy nad tym, jak to wszystko wygląda, jakie to ma interakcje, jak to się zachowuje.
+ Wydaje mi się, że to jest taki fajny zbiór tutaj wszystkich podejść, bo w sumie przeszliśmy przez wszystko,
+ co jest możliwe w tym momencie, co chyba jest takie najbardziej istotne.
+ I myślę, że to jest właśnie taki moment, kiedy możemy zrobić małą pauzę i poprosić naszych słuchaczy,
+ że jeżeli to są właśnie treści, które was pomagają wam, to mega prosimy o łapki w górę, dzwoneczek, czyli tam subskrypcje.
+ Na pewno będzie to dla nas bardzo wartościowe. Tak, pewnie. A my będziemy dawać jeszcze więcej takiego kontentu.
+ Nawet teraz. Nawet teraz, możemy jechać dalej z tym tematem.
+ Bo kolejny temat, to jedno to jest wiedzieć, co tak naprawdę jest wartościowe, drugie to rozumieć,
+ kiedy można wykorzystywać, kiedy jest warto wykorzystać dane rozwiązanie.
+ No tak, no i to jest temat też duży, można by zrobić z niego pewnie osobny odcinek.
+ Można by tak popatrzeć na to, podzieliłbym to na takie elementy jak ten CSS in JS,
+ na Sasa, Sasa bym połączył też z tej Windem i na CSS Modules, nie?
+ Czyli tak jak już wspomniałem wcześniej, jeżeli na pewno zależy nam na wydajności, to jest dla nas klucz,
+ i mniej tych rzeczy, nie idźmy w CSS in JS, nie testowałem jeszcze tego podejścia...
+ Zero runtime. Zero runtime. No to jest świeży temat, bardzo świeży.
+ To jest świeżo, więc tego nie testowałem, nie wiem jak to się zachowuje na produkcji,
+ ale na pewno to podejście takie, czy to z Sasem, czy z tailwindem, gdzie mamy tak naprawdę
+ klikowo czysty CSS już wygenerowany w momencie buildu, to też jest ważne jak ten build jest zrobiony,
+ bo tam też można to dzielić na paczki itd. To też można by się zastanowić nad tym,
+ jak to sobie dokładnie gdzieś tam poczankować itd. Więc wydajność, im bardziej czysty ten CSS,
+ czyli preprocesor plus ewentualnie ten tailwind, to jest super rozwiązanie.
+ W momencie mamy duży zespół, potrzebujemy właśnie tej izolacji, to na pewno iść w te CSS modules.
+ I ja bym nie szedł prawie zawsze. Jestem za tym, żeby jednak izolować te style per component,
+ chyba że faktycznie one bardzo często się będą powielać, powtarzać i nie będą się ze sobą gryzły,
+ to wtedy można się zastanowić, żeby tego nie używać. No i później ten już ostatni element,
+ czyli w momencie jak już mamy coś, co ja nie mówię, że to musi być zły mega performance,
+ ale właśnie jakieś takie panele administracyjne, aplikacje działające po zalogowaniu,
+ gdzie ten performance nie walczymy o każdą milisekundę, spokojnie można iść w ten CSS in JS.
+ I uważałbym na to właśnie przy Nextie, przy ten CSS in JS, jeżeli idziemy w Reacta, to nie ma problemu,
+ ale przy Nextie jednak właśnie ten CSS modules działa dużo lepiej. To bym tak skwitował na te trzy podejście.
+ - Wiesz, podejrzewam, że jedyny moment, kiedy CSS in JS może być uporczywe w panelach,
+ to jeżeli te panele mają wyświetlać dziesiątki tysięcy wierszy rekordów
+ i nie zastosujemy innych narzędzi, które to zoptymalizują.
+ - Tak, tak, tak. To już mieliśmy odcinek o performance, no tutaj...
+ Możemy znowu do tego wrócić, nie? To powinno nam wyjść już w momencie dewelopmentu,
+ że hej, to podejście nie będzie dobrze działać z performancem, nie?
+ Więc powinniśmy to wyłapać im szybciej, tym lepiej, bo tak jak już tam wtedy wspominałem,
+ mieliśmy taki przypadek, że musieliśmy w bardzo dużej aplikacji wywalać całe CSS in JS
+ i przerabiać to na CSS modules, nie?
+ - Dlatego nie polecam testowanie tabele, które domyślnie będą miały bardzo duże rekordów na trzech rekordach.
+ - Tak, no to trzeba sobie zrobić jakieś lepsze dane, ale tam back-endowcy potrafią generować
+ jakieś tam, jak wy to nazywacie...
+ - A my mamy różne triki tutaj, wiesz, na back-endzie będziemy mogli jakieś rzeczy tutaj
+ cashować, jakoś ładnie ciąć. Mamy też nasze myki w stylu ESI, jeżeli jest coś potrzebne.
+ - O, o. Wszystko da się zrobić, wszystko da się zrobić.
+ - Więc spokojnie back-end w razie czego jest w stanie coś tam wykminić.
+ - No tutaj jeszcze bym dodał, jak nie idziemy na przykład w tego Tailwind'a, tylko jednak
+ piszemy swoje klasy, swoje style, to bardzo warto, bardzo mocno zastanówcie się na przykład nad BEM-em,
+ który wam ustrukturyzuje te wasze klasy, czyli blog, element, modifier.
+ Jak to powinno działać? W połączeniu z CSS-em, super podejście, każdy wie,
+ patrząc na klasy też, co się dzieje w kodzie, można łatwo nad tym zapanować.
+ - To są wszystko fajne tak naprawdę rzeczy. W szczególności zaczynają być istotne,
+ jeżeli wchodzisz właśnie w taką aplikację produkcyjną z wysoką wydajnością.
+ No a co by nie mówić, to myślę, że często jest jednak pomijany aspekt.
+ Mówiliśmy o tym, że CSS jednak ma duży wpływ na tą ostateczną wydajność aplikacji.
+ I teraz tu znowu wchodzimy w takie coś, że jeżeli założymy, że wszystkie te gotowe frameworki,
+ czy to Tailwind, czy nawet jakieś komponenty ANTA, czy materiala, że one są zrobione pod wydajność,
+ no to możecie się czasem od tego odbić. Wcale tak może nie być, że jednak będziecie musieli
+ właśnie wdejść ten poziom niżej i zrozumieć naprawdę, jak działa CSS, właśnie po to,
+ żeby tą prawdziwą wydajność móc tam wyciągnąć.
+ Tak, tak. No i czasami, wiecie, zasada tak sama jak z JS-em. Czasami łatwiej coś napisać samemu,
+ niż korzystać z jakichś dużych gotowych rozwiązań.
+ No ale właśnie, jak wchodzimy w pisanie samemu, to wiesz, jak ja muszę naklepać jakiś kod,
+ czy to na froncie, czy na back-endzie, to moim najlepszym przyjacielem jest console.log.
+ A tutaj są najlepszym przyjacielem, będą DevToolsy. Ale to działa lepiej, stary.
+ Ale właśnie chciałem tylko się zapytać, bo pamiętam jak robiłem CSS-y, to moim najlepszym przyjacielem...
+ To działa dalej tak samo.
+ Odpalam sobie tam chyba F12, to jest ten magiczny skrót, czy tam F10, teraz nie pamiętam.
+ Pojawia się ta konsolka, po lewej stronie masz HTML, a po prawej stronie masz CSS-y.
+ Klikasz w element i okej, to tutaj margin left 10.
+ I działa live, nie? I potem tylko sobie to... Kiedyś, nie wiem, czy to jeszcze jest popularne,
+ kiedyś było tak, że można sobie było cały ten stan, który sobie wyklikałeś w DevToolsach, tak naprawdę,
+ eksportować, ja to do Angulara jeszcze wtedy eksportowałem, można było sobie pluginem po prostu wyeksportować gotowe CSS-y.
+ Wszystkie te, które ty zmieniłeś, tylko robisz tam klik, kopiowałeś i wklejałeś sobie w swoje CSS-y w Angularze, nie?
+ Czyli nic się nie zmieniło. Czekaj, kiedy to było? Kiedy ostatnio raz myślałem front-end tak?
+ Albo kiedy zaczynałem, to było jakieś 20 lat temu, narzędzia dalej te same.
+ Działa, nie ruszaj.
+ Jest tak.
+ Ale wiesz, możemy się śmiać, ale to jest najlepsze narzędzie tak naprawdę,
+ bo widzisz kod, widzisz co się dzieje na ekranie i w czasie rzeczywistym to modyfikujesz.
+ Co najważniejsze widzisz też, jak to wpływa ta jedna zmiana na wszystkie inne elementy na stronie.
+ Jak robić to w totalnej izolacji, no powodzenia. Niby wygląda, ale nagle jak to wrzucić to okazuje ci, że rozjeżdża ci całą stronę, bo coś tam.
+ A tutaj wiesz, no i ważne też przy debugowaniu odpalać ten tryb taki, czy się responsive view nazywa,
+ nie pamiętam jak się nazywa w polskiej wersji tego Chrome'a, może po prostu tryb responsywny, nie wiem,
+ gdzie możesz sobie klikać i przestawiać sobie rozdzielczość ekranu, to jest bardzo ważne, żeby sprawdzać.
+ I problemy też się zaczęły pojawiać w momencie, jak bardzo popularne stały się monitory 4K, albo szerokie panoramiczne,
+ gdzie niektóre strony nagle się rozjeżdżały, wiesz, na 32 cale i żeby kliknąć w menu z jednej strony i z drugiej strony,
+ to potrzebujesz myszką przejechać po całym biurku, nie?
+ No to widzisz, kiedyś za naszych czasów...
+ 800 na 600 i jedziemy.
+ Dokładnie, nie, nie, nie, za naszych czasów i za czasów Bootstrapa i Foundation to było ustalone, że jest grid,
+ który centruje ci stronę, on tam był...
+ Tak, masz kontener ustawiony, tak.
+ Wydaje mi się, że on na początku był robiony pod 1000 pikseli czy coś w tym stylu.
+ Tak, no bo standardowa rozdzielczość wtedy to było wiesz, 1280 był już fajny monitor, ale 1024 na 768 to był standard.
+ Ale powiem ci teraz, jak robimy jakieś aplikacje panelowe i widzę, że ktoś ustawia tego grida tam na 720...
+ To znaczy, że ma dużo lat doświadczenia.
+ Tak, ale to jest tak wkurzające teraz.
+ Ale wiesz, no warto ten kontener zawsze sobie ustawić właśnie ze względu na te monitory panoramiczne, nie?
+ Bo jak tego nie ustawisz i wiesz, jakby ci się ten panel rozjechał tak, że masz go na całą stronę...
+ Jeżeli jednocześnie na tych 32 calach będę miał więcej danych, które potrzebuję, to ja powiem ci, będę w niebo wzięty.
+ Nie, nie będziesz miał więcej danych.
+ To znaczy, wiem, że nie będę miał.
+ Bo zwykle dłuższą tabelkę.
+ Tak, wiem, że...
+ I będziesz, tu będziesz czytał w jakim jesteś wierszu, a tu będziesz klikał "edytuj".
+ Żeby było śmiesznie jeszcze pewnie to będzie wiesz, tak, że...
+ Bo tam zazwyczaj teraz dość często robi się te jakieś menu po lewej stronie cieniutkie, tutaj jakiś wyskakujący po prawej stronie.
+ I te będą miały szczywną szerokość i okaże się, że będzie taki wiersz, tak, lecący wiesz, na 2000 pikseli czy nie więcej.
+ No idealnie, no czemu nie?
+ I teraz tu będzie imię i nazwisko albo jakaś informacja, tutaj będę klikać "pokaż detale".
+ No.
+ Cudna aplikacja.
+ Tak.
+ No i jeśli jesteśmy przy debugowaniu jeszcze, no to warto też sprawdzać inne przeglądarki niż tylko Chrome.
+ To jest taki protip.
+ Tylko normalny używa coś innego niż Chrome.
+ Nikt, ale...
+ Ale nie, nie, dobra, zgadzam się, do teraz pamiętam i to taka dobra rada.
+ Zweryfikujcie co używa osoba, która jest głównym stakeholderem projektu.
+ Tak, tak. Często będzie to Safari.
+ Tak, czy okazać, właśnie, okaże się, że często jest to niestety Safari.
+ No chyba, że macie jakiegoś klienta, który pracuje na jakichś Windowsach, no to, no to jest wtedy Internet Explorer.
+ Chociaż teraz już będzie Edge, więc trochę lepiej.
+ Ale są też do tego narzędzia, bo wiem, że testowanie strony, jak masz na przykład Maca,
+ odpalenie jej w Internet Explorerze może stanowić problem, jak nie masz drugiego kompa z Windowsem.
+ Odpalenie Internet Explorer na Macu to teraz to już nie jest aż tak trudne.
+ O, teraz tak.
+ Ale ja pamiętam, jak musiałem odpalać IE8 na Macu.
+ Tak, tak.
+ Żeby nie było, są gotowe obrazy do Virtual Boxa, Microsoft sam udostępnia.
+ Jest to do zrobienia, ale tyle, ile się namęczyłem, żeby to zrobić.
+ No, znaczy, ja bym bardziej poszedł, wiecie, w rozwiązanie front-endowe, czyli jest coś takiego jak browser stack.
+ Taka platforma, gdzie pochodzisz i klikasz sobie na jakimś systemie, jaką przeglądarkę chcesz przetestować.
+ Masz tam dostęp do wszystkiego, więc polecam. Nasi testerzy też QA'owie z tego korzystają.
+ Także bardzo, bardzo ważne, żeby testować to na innych przeglądarkach niż moja.
+ Bo powiedzenie "u mnie działa" wydaje mi się, że na front-endzie jest częstsze niż na back-endzie.
+ Wiesz, bo u nas to kontenerki, wszystko, izolacja i tak dalej.
+ Tak, my jesteśmy wyizolowani właśnie, dokładnie.
+ Chociaż przyznaję, że w czasach, kiedy jeszcze nie było kontenerów, to w zależności od tego, na jakim serwerze hostowałeś, to albo działało, albo nie, ale u mnie działało zawsze.
+ No tak, ale wtedy na serwerze nie działało, no to już wiedziałeś, że na serwerze nie działało.
+ Rozmawialiśmy kiedyś o tym w jakimś odcinku, że u klienta może być masa różnych rzeczy.
+ No i tak by to wyglądało z tymi CSS-ami na dzień dzisiejszy.
+ Na dzień dzisiejszy, ale przed nami jest przyszłość.
+ Co tu się wydarzy?
+ Wiesz co, nie chcę być jakąś wyrocznią.
+ Teraz Andrzej bierze swoją kryształową kulę.
+ Kryształową kulę, czekaj, pójdę pożyczyć.
+ Bierz Andrzej kryształową kulę i będzie wróżył.
+ Tak. Ja bym obstawiał tak, że te CSS-y właśnie pójdą w ten podejście Tailwinda, czyli mocną integrację z narzędziami od designerów.
+ A co za tym idzie, pokusiłbym się nawet w mocniejsze generowanie już gotowych komponentów, jeśli chodzi o CSS.
+ Jeśli będziemy generować komponenty reaktowe, to już w ogóle ten CSS będzie tam dodatkiem i powinno być to skompletowane.
+ No ale tak, tak jak już się to pojawiało w Sketchu, czy nawet w Photoshopie były jakieś pluginy do generowania CSS-ów.
+ W FIGM-ie to też jest standard, że klikając element widzisz jakie tam są parametry.
+ Brakuje jeszcze właśnie tego, żeby one były odzwierciedlone w całej aplikacji,
+ bo na razie to działa tak, że masz do danego komponentu i bez sensu to kopiować za każdym razem, więc musisz nad tym jakoś sobie zapanować.
+ Ale jestem w stanie sobie wyobrazić, że za pomocą jednego kliknięcia wyeksportujesz sobie CSS-y dla wszystkich komponentów w App-ce
+ i po prostu będziesz działać live w FIGM-ie zmieniając coś, będzie się zmieniało w aplikacji.
+ Powiem ci, że ja jestem w stanie sobie wyobrazić, że za jakiś czas proste stronki tak naprawdę będzie można układać w FIGM-ie i wygenerować je w całości.
+ Tak, to też się zgadza.
+ Nie mówię o jakichś rozbudowanych systemach, ale na przykład, że widok, surowy widok po prostu będzie już wygenerowany
+ i potem będziemy się tylko wpinać z danymi, tutaj coś dodać, tu coś dodać, tutaj coś pozmieniać w razie czego.
+ Wydaje mi się, że w dobie tej Generative AI, które mamy teraz, to wcześniej czy później ktoś się za to zabierze, pewnie już się ktoś za to zagrał, żeby to robić.
+ Chciałbym tutaj sprostować jedną rzecz. W FIGM-ie, w której nie będzie potrzebny designer, tylko ten widok po prostu wygenerujemy sobie za pomocą AI.
+ To też coraz bardziej w tym kierunku idzie, w szczególności te proste stronki. Myślę, że za niedługo będziemy mogli coś takiego zrobić.
+ Ja kiedyś byłem bardzo zafascynowany, nie wiem na jakim etapie to jest, będę musiał sprawdzić, wręcz, że nie tyle w FIGM-ie ktoś coś rysował,
+ co rysował na tablicy tak naprawdę i od razu mu wchodziły cały szablon strony.
+ Tam pod spodem siedział jakiś Hindu z szybkimi rękami.
+ Pod podobnie tak było. Natomiast patrząc na obecny rozwój technologiczny, myślę, że w którymś etapie to może być możliwe.
+ Proste strony, że rysowałeś sobie boxy, to ci konwertuje je na DIV-y. Na DIV-y albo na inne elementy. Tak naprawdę na taki samantycznie poprawny HTML.
+ Jednocześnie po prostu od razu ustawia je od strony takiej CSS-owej. Myślę, że do tego dojdziemy.
+ Tak i łączysz to z jakimś no-code'em, low-code'em i masz gotową aplikację w przeciągu dwóch tygodni.
+ Na przykład. To nie będzie nic super zaawansowanego, ale właśnie w takich prostych przypadkach. Wyobraź sobie, że jesteś na spotkaniu z klientem,
+ jako front-endowiec, rysujesz jakiś tam rozkład elementów, coś w tym stylu i dajesz od razu prototyp w ciągu na żywo.
+ W tym samym momencie, bo od razu ci się wygenerował. To by było fajne.
+ I myślę, że to jest do zrobienia. To jest jak najbardziej do zrobienia, więc jak komuś się nudzi w weekend, to może machnąć taką łapkę.
+ My z Adamem będziemy korzystać. Rzeczywiście chcemy subskrypcję gratis, bo to nasz pomysł i udział we firmie.
+ Dokładnie, dokładnie. Andrzej, dobrze, że o tym wspominasz.
+ Patent.
+ Prawda jest taka, że CSS-y przeszły ogromną tak naprawdę ewolucję tutaj.
+ I cały czas się rozwijają. Nie stoją w ogóle w miejscu.
+ Tak, i to widać. Wchodzą coraz to nowe rozwiązania.
+ Co więcej, widzę, że pewnego rozwiązania przechodzą właśnie, czy to z SAS-ów, czy z LS-ów, do CSS-a.
+ Podobnie jak to ma miejsce z JS-em, gdzie na przykład z różnych bibliotek rzeczy są przenoszone do bibliotek,
+ albo na przykład z TypeScripta są przenoszone jako części wspólne już takie ustandaryzowane w JS-ie.
+ Więc to widać, że po prostu to tutaj jest takie obustronne wyciąganie fajnych rzeczy, taka trochę konkurencja.
+ Tak, i działa to dość sprawnie, bym powiedział.
+ W JS-ie długo czekamy na jakieś tam zmiany na wydanie nowych wersji, bo powiedzmy sobie szczerze,
+ jest to język dużo bardziej skomplikowany niż CSS-y.
+ W tych CSS-ach to wydawanie tych nowych jakiś tam funkcjonalności jest dość sprawniejsze,
+ aczkolwiek zawsze trzeba czekać, bo o tym nie można zapominać, na implementację obsługi natywnych rzeczy CSS-owych w przeglądarkach.
+ No dokładnie. Myślę, że to jest największa blokada obecnie. Zresztą to samo jest z JS-em, że fajnie, że ktoś to dodał.
+ Jasne, możemy zacząć używać jakichś narzędzi, które to spróbują przekonwertować na działający JS.
+ W back-endzie wydaje mi się, że jest trochę łatwiej, bo my możemy wrzucić coś do node'a i zrobić łatwiejsze.
+ Wy nie potrzebujecie przeglądarki.
+ Podbijemy tylko wersję node'a i to już jest. Dlatego dużo z tych JS-owych fajnych rzeczy szybciej jest na back-endzie niż na front-endzie.
+ Tak, zgadzam się.
+ Natomiast taka jest prawda. W CSS-ach pomimo, że mogą mieć o wiele szybszy cykl wydawniczy nowych rzeczy,
+ czy to jednak ostatecznie trzeba poczekać, aż to wejdzie do przeglądarek.
+ Tak, bo to jak policzysz ilość przeglądarek, jakie są dostępne na rynku, to jest ogrom.
+ Nie ograniczajmy się tylko do PC-ów. Są jeszcze komórki, różne lodówki. Tego jest cała masa.
+ Nie wyobrażam sobie, jak gdyby moja lodówka nie potrafiła wyświecić CSS.
+ No właśnie. Jakbyśmy odliwał zamiast na środku, tylko z lewej strony u góry jeszcze uciętego,
+ którego nie dałoby się kliknąć, bo touch jest w innym miejscu.
+ Nie zamówiłbyś jedzenia, byś chodził głodny.
+ No właśnie. A nie chcę chodzić głodny, dlatego pamiętajmy, CSS-y są istotną częścią tej aplikacji.
+ Proszę mi to nagrać, wyciąć. Adam powiedział, że CSS-y są istotne.
+ Adam powiedział, że coś jest ważne.
+ Ja zrobię sobie taką koszulkę.
+ CSS-y są ważne, ale Polak.
+ Adam Polak.
+ 2023. Myślę, że na tym możemy tak naprawdę, to jest chyba najlepsze podsumowanie tego odcinka.
+ Lepszego już nie będzie. W razie, gdyby były jakiekolwiek pytania, to śmiało możecie pisać do nas na LinkedIna.
+ Śmiało możecie pisać na podcast@tshio oraz na Discordzie.tshio/programowanko.
+ Z Andrzejem z chęciem odpowiemy na wszystkie pytania, które tutaj są, które się pojawią.
+ I analogicznie również piszcie w komentarzach.
+ Będziemy obserwować, będziemy patrzeć, co tam się dzieje.
+ Andrzej, myślę, że możemy zamykać temat.
+ Wielkie dzięki, że zasysteś się z nami do samego końca i do usłyszenia.
+ Cześć. Cześć.

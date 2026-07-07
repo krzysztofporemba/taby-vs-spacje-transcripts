@@ -1,0 +1,683 @@
+ Marcin, ale to ty, czemu nie rzucałeś ich po prostu do ten, wiesz, tak jak się uczy pływać, przecież wszyscy wiedzą jak się uczy, bo jemu zależy by ten projekt dojechał.
+ To chodzi o zarządzanie ryzykiem, wiesz. To by było od razu takie 10 na 10 po prostu, na zasadzie po prostu, wiesz, to się wywróci z rowerka, nie?
+ Dobra, punkt dla niego, ok. Czasami są potrzebni w projekcie. Pluliście sobie w zupy albo coś? To za pytaski, co nie dowiadłeś.
+ Słuchaj, nawet ja nie dowierzałem.
+ Patrz, to się naprawdę udało. Marcin już mieszka gdzie indziej.
+ Ja mieszkam teraz gdzie indziej.
+ Nawet razy nie pracują.
+ Tak.
+ I jeszcze, wiesz, jeszcze zarządzanie zmianą, zarządzanie ryzykiem.
+ I urzędalni się z developerami.
+ I dokładnie tak.
+ I ta najlepsza część tej pracy.
+ Słuchaj, Andrzej, ja nie wiem jak w twoim przypadku. Ja się nie użeram z developerami.
+ Ja nie zarządzam z projektami.
+ Ja z nimi po prostu współpracuję.
+ Witam wszystkich w kolejnym odcinku TAB vs. Pacje. Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, a po godzinach dzielimy się całą naszą zdobytą wiedzą w tym podcastie.
+ Dzisiaj będzie fajny odcinek, Andrzej.
+ Bardzo interesujący na pewno.
+ Porozmawiamy trochę o zarządzaniu pewnie.
+ No dokładnie, trochę o zarządzaniu, trochę o projektach.
+ Trochę o ludziach.
+ I budowaniu relacji.
+ Brzmi jak zarządzanie projektem.
+ No powiedziałbym zarządzanie projektem, ale od takiej strony jak budować dobrą relację z zespołem, który tak naprawdę razem z tobą ten projekt buduje.
+ Ale właśnie, czy to nie jest klucz do dobrego zarządzania projektem, ta relacja?
+ Prawdopodobnie tak. Opowiem nam o tym dzisiaj Marcin Kuśmierz, Senior Project Manager z The Software House.
+ Marcin, fajnie, że do nas wpadłeś.
+ Dziękuję za zaproszenie.
+ Co prawda nie miałeś daleko, ale mimo wszystko dziękujemy.
+ Nie, no wiesz, tutaj...
+ Tak jak już po drodze.
+ W sumie racja, to jest troszkę po drodze.
+ Ale wiesz, dzieli nas parę ścian.
+ Tak.
+ Więc jednak trzeba przejść ten kawałek.
+ No ale poszukaliśmy po prostu jakiegoś fajnego PM-a u nas w firmie, który mam nadzieję opowie nam same ciekawe rzeczy.
+ Dokładnie. To nie była wcale jakaś łapanka, że wyszliśmy po prostu na korytarz i ty...
+ Akurat ten był w biurze.
+ Trochę tak wyglądało, no ale...
+ Tego miałaś nie mówić.
+ No właśnie, umowa była inna.
+ No ale dobra, zanim przejdziemy tak naprawdę do głównego tematu, myślę, że fajnie, żebyś się trochę przedstawił.
+ Wszyscy już wiedzą, że jesteś PM-em, no ale wiesz, czym tak naprawdę się zajmujesz?
+ Czym się zajmuje PM? To jest ciężkie pytanie, tak naprawdę.
+ I Andrzej bardzo lubi odpowiedź "niczym".
+ Dobrze o tym wiem.
+ Natomiast tak naprawdę myślę, że ogólnie zależy to tak naprawdę od struktury firmy.
+ W każdej firmie ta rola będzie wyglądać zupełnie inaczej.
+ Natomiast w naszej firmie tak naprawdę opiekujemy się projektem, ludźmi, którzy są przypisani do takiego projektu.
+ No i naszym celem jest tak naprawdę odniesienie sukcesu z tym projektem, tak?
+ To jest główny cel.
+ Czyli sukces, to znaczy wracając do definicji Andrzeja, przyszła faktura i została opłacona.
+ Niektórzy mogą tak to zdefiniować. Dlaczego wyciągacie moje teksty tak na publikę po prostu? Ja nie wiem.
+ No bo są zdane.
+ Więc tak, można też zdefiniować taki sukces z punktu widzenia samej firmy, tak?
+ No bo ogólnie firma istnieje po to, żeby zarabiać, tak?
+ Natomiast...
+ Brawo.
+ Natomiast ogólnie...
+ Wydział Andrzej Wysoczecki.
+ Ogólnie tak naprawdę wiemy rozwiązywać problemy, które pojawiają się w projektach.
+ I ułatwiać ludziom, którzy realizują taki projekt, w naszym przypadku IT, tak?
+ Czyli programowanie, tworzenie aplikacji.
+ Ułatwiać im tak naprawdę pracę.
+ Więc to jest główna rola.
+ No ale poza tym też oczywiście pozostaje kwestia odklikania checklists, o których też dobrze tutaj wiemy.
+ Czyli po prostu są jakieś stałe zadania, które trzeba po prostu wykonać i zrobić.
+ Czyli jednak coś robicie.
+ Coś robimy, no.
+ Umiejętności niezbędne PM-owi.
+ Znajomość spreadsheetu.
+ Czekaj, czekaj, czekaj.
+ W zasadzie powiem, że ta checklista jest w spreadsheetie.
+ To może być jakieś, wiesz...
+ A, przepraszam.
+ Umiejętność kliknięcia checkboxa, tak?
+ Żeby nie iśćmy tak daleko.
+ Od dziwu nie musimy go sobie sami zakodzić.
+ O Jezu.
+ Nie, ale wiesz, ja też tak sobie zawsze rozumiałem pracę PM-ów.
+ Że to jest ta osoba, która tak naprawdę sprawia, żeby ten projekt szedł odpowiednimi torami.
+ Nagle się nie wykoleił, nie wyleciał, nie spadł z rowerka, tak mówiąc bezpośrednio.
+ Tylko żeby tak naprawdę doszedł do jakiegoś etapu, doszedł do jakiegoś punktu.
+ Nie wiem, żebyśmy dowieźli milestone, żeby tak naprawdę ten projekt właśnie okazał się sukcesem, nie?
+ Ale tutaj ja bym poruszył jeszcze jedną rzecz.
+ Bo właśnie wspomniałeś o projekcie, wspomniałeś o deweloperach, że to są te dwa punkty styków.
+ Wspomniałeś o tej checkliście.
+ Ale jeszcze zapomniałeś wspomnieć na pewno o kliencie, nie?
+ Że to też jest duża część waszej pracy, czyli ta praca bezpośrednio z klientem, nie?
+ Tak, to zdecydowanie.
+ Bo przede wszystkim, przynajmniej w naszym przypadku, to jest akurat klient zewnętrzny.
+ Więc musimy zrozumieć jego potrzeby i jego cele, po to żeby móc pomóc mu je zrealizować.
+ I nieraz też się pewnie z tym spotkaliście, że klient mówi "mam takie i takie cele",
+ mówi je dosyć wyraźnie, a w momencie, kiedy zaczynamy pytać "dlaczego?",
+ to się okazuje, że te cele są troszkę inne jednak.
+ I to też jest nasza rola, żeby klienta tego uświadomić,
+ że po prostu te cele, jak on sobie je definiuje, niekoniecznie dokładnie tak może je zrealizować.
+ Więc jak najbardziej współpraca z klientem, pomaganie zespołowi w dowiezieniu tego,
+ co zrealizuje ten cel klienta, ale też przewidywanie tak naprawdę troszeczkę przyszłości.
+ Nie mamy co prawda do tego magicznej kuli, szklanej kuli, przepraszam.
+ Natomiast musimy przewidzieć na bazie naszych doświadczeń,
+ jakie ryzyka mogą się pojawić w trakcie trwania projektu
+ i już działać tylko po to, żeby zapobiec im, czy uniknąć ich.
+ Czasami kończy się to akceptacją takich ryzyk, ale takie jest życie.
+ Ważne, żeby te ryzyka były zarządzone.
+ Ale fajną rzecz tutaj też powiedziałeś przy tej pracy z klientem.
+ Wspomniałeś też, że wy w roli macie trochę takiego też product managera.
+ Ja nie mówię, że w pełnej skali tego, ale w takim gdzieś tam małym zakresie.
+ Jednak też patrzycie na to, co ten klient chce dowieźć
+ i czy to, co on dowozi, to w ogóle ma ręce i nogi i jest realne do zrobienia.
+ Tak, jak najbardziej rola, tak naprawdę przynajmniej w naszym przypadku,
+ w roli project managera kryje się dużo więcej ról.
+ Nie jest to tylko project managera, jest to też product managera,
+ jest Scrum Master też w naszym przypadku, więc jakby jest więcej tych ról.
+ Taka hybryda managera.
+ No może powinniśmy tak zacząć nazywać u nas projekt managera.
+ No brzmi całkiem fajnie.
+ I jeszcze, wiesz, zarządzanie zmianą, zarządzanie ryzykiem.
+ I używanie się z deweloperami.
+ I dokładnie tak, ta najlepsza część tej pracy.
+ Słuchaj Andrzej, ja nie wiem jak w twoim przypadku, ja się nie używam z deweloperami.
+ Ja nie zarządzam projektami.
+ Ja z nimi po prostu współpracuję.
+ Andrzej też się nie używa z deweloperami, od tego ma team managera.
+ Tak.
+ Ja się urządzam z team managerem.
+ Pozdrawiamy team managera Andrzeja.
+ Nie, warto dla sobie chłopaki, żeby nie było.
+ No ale nie, duża część tej pracy, takiej jednak codziennej,
+ no to to jest właśnie współpraca z teamem deweloperskim.
+ No i to potrafi wyglądać różnie.
+ Czasami widzimy, że jest taka ogromna miłość z jednej i drugiej strony,
+ no a czasami widzimy, że tej miłości jednak troszkę brakuje.
+ Że można by było zrobić jakąś freakową galę, nie?
+ Deweloperzy kontra PMI.
+ Od czego to zależy?
+ Pytanie jakby to nazwać w ogóle, nie?
+ No stary, ta nazwa popadnie 65 razy pewnie.
+ Natomiast od czego to zależy?
+ Myślę, że od wielu rzeczy, tak naprawdę jest wiele składników, które się na to składają.
+ No ale najważniejszym jest, z mojej perspektywy przynajmniej,
+ chyba zaangażowanie PMI w projekt.
+ Bo to już dużo daje w momencie, kiedy ta współpraca jest budowana.
+ Więc jakby tutaj kwestia, na ile też ten project manager może sobie pozwolić,
+ ile czasu może spędzić w tym projekcie i też jak ten projekt wygląda.
+ No bo są różne typy projektów, gdzie project manager rzeczywiście musi tylko doglądać
+ i żeby cyferki się zgadzały w tym sitie.
+ A są też takie, gdzie rzeczywiście jest zaangażowany, albo powinien być zaangażowany.
+ I wtedy to powinno wyglądać zupełnie inaczej.
+ A to nie jest właśnie trochę tak, że to jest,
+ musicie żonglować tymi rolami, o których wcześniej wspominałeś per projekt?
+ Czyli czasami będziesz faktycznie gościem, który tam wypełni tego Excela.
+ Czasami będziesz Scrum Master'em, czasami będziesz project managerem,
+ czasami będziesz product managerem, a czasami będziesz wszystkim?
+ Zdecydowanie i to nie zależy tylko i wyłącznie od projektu, a tak naprawdę od sytuacji często też.
+ Dokładnie.
+ To tak na szkoleniach często mówią, teraz zakładasz taką czapeczkę, teraz taką czapeczkę.
+ I rzeczywiście w jednej chwili musisz mówić jako na przykład project manager,
+ w innej chwili bardziej jako Scrum Master.
+ Więc tymi rolami trzeba żonglować cały czas, nawet czasami w momencie jednej wypowiedzi.
+ Ja też widziałem takie fajne, słyszałem takie ciekawe porównanie, że to nie tyle są czapeczki,
+ bo czapeczki to jest tak, że raz zakładasz jedną, raz drugą, tylko bardziej masz po prostu taką
+ klawiaturę, pianino, fortepian, coś w tym stylu.
+ I po prostu grasz różne dźwięki, gdzie każdy dźwięk to jest troszkę inna rola,
+ ale możesz zagrać po prostu jednocześnie trzy dźwięki i wymieszać ze sobą
+ Scrum Mastera, tam nie wiem, psychologa i project managera i dostajesz kapitana planetę.
+ Kurczę, trochę mi zepsułeś teraz, bo chciałem zadać Marcinowi pytanie,
+ jaką czapeczkę lubi zakładać najbardziej.
+ Swoją.
+ No, zdecydowanie swoją, taką po prostu.
+ Bielokolorową po prostu wtedy i jesteś tą hybrydą.
+ Ale ja się totalnie zgadzam z tym, co powiedziałaś, że to zaangażowanie PMA
+ to może być dość istotny taki punkt.
+ Natomiast jak to rozumiemy, co to znaczy, że ktoś jest zaangażowany?
+ Bo dla wielu osób myślę, że definicja, albo nie wiem, jak sobie wyobrażają
+ czasami pracę PMA w projektach, przynajmniej w tych takich, powiedziałbym, gorszych.
+ Wiecie, był taki mem, jak wygląda praca na budowie.
+ Tak, jeden dołek kopie, a reszta menedżerów dookoła.
+ I że dokładnie tak to wygląda.
+ Developer jest złopatą, żeby nie było.
+ Tak, developer jest złopatą.
+ To już jest jakaś chyba byłaby rozszerzona wersja mikro menedżmentu, nie?
+ No w sumie tak.
+ Bardzo dobrze rozbudowana.
+ Dobrze zarządzana.
+ No ale jak jeszcze powiedz mi, jeśli chodzi o to zaangażowanie w ten projekt.
+ Masz jakieś takie, nie wiem, swoje złote rady, protipy,
+ jak się w ten projekt angażować, na co zwracać uwagę przy tym projekcie.
+ Gdzie powinieneś być, gdzie cię jednak powinno nie być, nie?
+ Bo ja też rozumiem, że czasami lepiej jak ten projekt menedżer usunie się trochę na bok,
+ a czasami jednak jak stoi gdzieś tam ramię w ramię z zespołem, nie?
+ Tak, no tutaj można to zdefiniować różnie tak naprawdę to zaangażowanie.
+ I ja myślę, że tak naprawdę trzeba zdefiniować kilka obszarów ogólnie takiego zaangażowania.
+ Bo to nie będzie zaangażowanie tylko w sam projekt i w to, żeby po prostu był dowiedziony, tak?
+ Tutaj fajnym przykładem są na przykład cele, tak?
+ Bo tak naprawdę w projekcie, w zależności ile osób jest zaangażowanych,
+ to tak samo dużo celi znajdziemy, bo każdy będzie miał swój cel w tym projekcie tak naprawdę, tak?
+ Ale wszyscy razem chcemy poprzez te cele zrealizować cel klienta.
+ No bo będzie deweloper na przykład, który jest midem i on chce dostać awans na seniora, tak?
+ On chce się wykazać, nie? I to będzie jego cel tak naprawdę w projekcie.
+ Jego mniej interesuje to, czy klient będzie zadowolony, czy pijem będzie zadowolony.
+ On chce, żeby jego przełożony był na tyle zadowolony, żeby on dostał awans, tak?
+ To przełożony będzie zadowolony, jak projekt będzie sukcesem.
+ Tak, ale wiesz, każdy inaczej na to patrzy, nie?
+ Nie dokończam w głowie tego deweloperu, tak.
+ W tym momencie tak naprawdę to jest na przykład rolą PM-a,
+ zrozumienie takich celi też indywidualnych, żeby móc pomóc je zrealizować po prostu, tak?
+ Może inny przykład? Nie wiem, back-end chce zostać full stackiem, tak?
+ No to w tym momencie ja jako PM, skoro wiem, że taki jest cel tej osoby,
+ wiem, że o tym też rozmawia ze swoim przełożonym,
+ no to staram się udawać zadania na froncie na przykład, tak?
+ Żeby mógł je jakoś zrealizować, ale dla dobra projektu,
+ nie daję mu od razu tych najcięższych zadań, tylko daję mu proste na początek, tak?
+ Zobaczymy, jak sobie z nimi poradzi, jak on się będzie czuł w tym.
+ I dopiero potem idziemy dalej. To jest jeden z takich przykładów.
+ Marcin, ale to tym, czemu nie rzucałeś ich po prostu do TN, wiesz?
+ Tak jak się uczy pływać, przecież wszyscy wiedzą, jak się uczy.
+ Bo jemu zależy, by ten projekt dojechał.
+ Tutaj dochodzi zarządzanie ryzykiem, wiesz?
+ To by było od razu takie 10 na 10 po prostu, na zasadzie po prostu, wiesz,
+ to się wywróci z rowerka, nie?
+ Dobra, punkt dla niego, okej. Czasami są potrzebni w projekcie.
+ Niech będzie.
+ Czasami się przydają, no.
+ No, więc przede wszystkim zrozumienie tych celów i pomoc w ich realizacji.
+ Więc to jest jedno, ale drugie to jest to, żeby nie tylko wydawać rozkazy
+ i powiedzieć "ty zrobisz to, ty zrobisz tamto",
+ tylko rzeczywiście z tymi ludźmi pracować przy tym, tak?
+ Ja nie powiem, no, jakby nie usiąść i kodzić teraz, tak?
+ No bo nie o to chodzi w roli PM-a, tak?
+ Ale o to, żeby ich wspierać, tak?
+ Czyli zapytać na przykład "Hej, jak ci idzie? Nie masz jakichś problemów, tak?
+ Jeżeli są jakieś problemy".
+ Czemu tak wolno?
+ Na kiedy to będzie?
+ Dlaczego nie na wczoraj?
+ Dlaczego nie na wczoraj, dokładnie.
+ Zdzwonienie się na przykład, zrobienie z siebie kaczuszki, tak zwane.
+ Pomoc jakby w tym.
+ To też buduje relacje, dzięki czemu tak naprawdę
+ jesteśmy w stanie fajnie tutaj potem razem podziałać, tak?
+ Kiedyś Marek powiedział na jednym z uszanowanek takie coś.
+ Marek nasz CTO.
+ To jest ważne, że najłatwiej relacje się buduje poprzez bycie po prostu pomocnym.
+ I teraz co to znaczy "pomocnym bycie"?
+ Że on jako CTO przykładowo konfigurował,
+ pomagał komuś skonfigurować drukarkę.
+ Bo akurat nikogo innego nie było dookoła.
+ To ja pomogłem skonfigurować drukarkę.
+ I ta osoba będzie to pamiętać, nie?
+ I teraz analogicznie, ja trochę to widzę właśnie w projektach z developerami,
+ że nie musisz za nich zaimplementować jakiegoś feature'a, nie?
+ Ale może, że na przykład jak widzisz, że ktoś tam, nie wiem, potrzebuje pomocy,
+ to oj, załatwiłem ci tu pomoc, nie wiem, naszego architekta.
+ Albo o tutaj nie wiecie jak to zrobić od strony biznesowej,
+ to ja z klientem już tam to przegadałem, to wygląda tak i tak, nie?
+ To tutaj mogę to zrobić za was, nie?
+ Mogę ściągnąć część jakichś takich mniejszych rzeczy,
+ albo pomóc wam pokonać pewne przeszkody, nie?
+ Ale właśnie to, co mówicie obydwaj, to jest właśnie to,
+ że ten PM powinien być tą częścią tego zespołu, nie?
+ A nie stać z boku i tylko patrzeć na ten projekt,
+ jak on sobie idzie i żeby mu się tabelki zgadzały.
+ Tylko właśnie powinien być ramię w ramię z tymi developerami.
+ Tak i ramię w ramię, znaczy, wiesz, jestem zarówno w tych dobrych momentach,
+ jak i w tych złych momentach, nie?
+ Na przykład złym momentem, nie wiem, robisz deploy o 21, bo musisz.
+ No to fajnie, jak jednak to nie jest tylko zrzucone,
+ że ten 1DF tam jest smutny, będzie o 21 siedział przy compie
+ i klikać deploy i będzie w sumie patrzeć, jak ten progress leci
+ i nie robił nic innego, bo musi po prostu przy tym siedzieć.
+ Tylko, że jednak ktoś tam, nie wiem, posiedzi z nim.
+ Hej, no, jak tam? Idzie spoko? No, no, no, to nie wiem.
+ Znam PMów, m.in. wiem, że Marcin to robił,
+ że nawet się z ludźmi, nie wiem, na hadla zdzwoniali i po prostu siedzieli
+ i jak ten deploy leciał, to i tak nie mieli co robić, to sobie gadali, nie?
+ Dokładnie, zresztą mieliśmy ten przypadek Adam w biurze, nie wiem, czy pamiętasz kiedyś.
+ Jeszcze jak byłeś deweloperem, a nie, przepraszam, wtedy już byłeś headem.
+ Wtedy już byłem headem, wtedy już byłem headem.
+ Dokładnie, budowaliśmy działo node.
+ To tylko potwierdza, że po prostu Marcin to jest dobry synek,
+ a nie jakiś tam pierwszy z łapanki na korytarzu, więc...
+ No dobra, umówiliśmy się wcześniej, że tutaj przyjdę, no okej.
+ Ta łapanka była bardzo specyficzna.
+ Tak. Długo się nie zastanawiał.
+ No ale wiecie, żeby to zaangażowanie, ta obecność, bym powiedział PM-a,
+ że po prostu jest w tym projekcie, jest częścią zespołu, w ramię w ramię,
+ tak na pewno można powiedzieć walczy tutaj, żeby ten projekt osiągnął sukces.
+ To jest też coś, co stopniowo zaczyna budować takie coraz to większe i większe zaufanie, nie?
+ Bo z mojej perspektywy, żeby współpraca była fajna, no to ludzie muszą być,
+ trochę nie mieć przed sobą tajemnic, nie?
+ Że nie może być takiej akcji, że, nie wiem...
+ Wiemy, że to zadanie zrobimy w tydzień, a PM-owi mówimy, że zrobimy je w dzień.
+ Tak, a team menedżerowi mówimy, że no to jest nierealne, żebyśmy to zrobili, nie?
+ I nagle ten proces komunikacji widzimy, że jest totalnie naokoło,
+ bo to ten team menedżer przyjdzie do PM-a i powie "Hej Marcin, wiesz co?
+ Bo ja wiem, że ci powiedzieli, że to dowiozą, ale oni tego nie dowiozą".
+ Tak, no to jest też jedna z rzeczy, na którą ja zawsze uczulam zespoły, nie?
+ Że jeżeli coś ma zająć więcej i nawet to się nie spodoba klientowi,
+ powiedzcie to na głos, nie bójcie się tego.
+ Jakby ja też po to jestem, że jeżeli klient zacznie krzyczeć, to jakby krzyczy do mnie, nie?
+ Nie do was, bo to do mnie ja odpowiadam za projekt i do mnie ma pretensje w tym momencie.
+ Tylko, że jeżeli wiecie, że nie zrobicie tego w dzień, tylko potrzebujecie na to tydzień,
+ to czemu nie powiedzieć tego od razu, nie?
+ I to jest to, co wracamy do samego początku, czyli ty musisz zarządzić ryzykiem.
+ Tak, dokładnie.
+ I w tym momencie ty masz jakikolwiek wachlarz, wyciągasz ok.
+ Z jednego dnia na tydzień powiem klientowi to, to, to i dlatego nie dowieźnij, nie?
+ Zmieńmy to na coś innego, nie?
+ Ten wachlarz potrafi być o wiele szerszy, nie?
+ Bo wiesz, może być tak, że zespół mówi, że to zajmie tydzień, ok.
+ To nie wiem, skonsultujmy się może z kimś, nie wiem, z architektów znowu, nie?
+ Z headem czy coś, czy ta osoba nie ma jakiegoś pomysłu, jakby się to dało jednak zrobić szybciej.
+ Jeżeli się nie da, to lecimy dalej, nie?
+ Mam wrażenie po prostu, że jednak dla wielu zespołów to jest taka, powiedziałbym, trochę trauma, nie?
+ Że, wiesz, że wy mówicie, że to jest nie do dowiezienia i nagle tak widzimy po prostu, że ta, nazwijmy to, ten balans, gdzie ten PM tak naprawdę jest,
+ nagle przechyla się nie, że ok, ja jestem trochę tarczą dla zespołu,
+ tylko przechyla się, ok, ja jestem tarczą dla klienta, nie?
+ I nie mówię, że tak jest zawsze, nie?
+ Ale wydaje mi się, że dla wielu zespołów po prostu to jest taka największa obawa, że jak my powiemy prawdę,
+ to ostatecznie będzie tak, że to zespół będzie się sam bronić, nie?
+ Rozumiem. No, zgadzam się z tym jasne.
+ Ja zawsze staram się zrozumieć też, dlaczego to zajmie ten tydzień, tak?
+ I wtedy nie raz w rozmowach z developerami na przykład wyszło, nie?
+ Że, no bo, wiesz, żeby zrobić ten komponent, żeby wyglądał tak, jak tutaj jest zaprojektowany, to to zajmie dużo czasu, nie?
+ No to może uprościmy ten komponent, tak?
+ Jakby klient chce dowieźć MVP na przykład, jemu zależy na czasie, to może to uprościmy.
+ Dalej będzie wyglądać ładnie, schludnie, będzie pasować i ten.
+ Będzie troszkę inaczej działać, ale dowieziemy to na przykład w dwa dni, tak?
+ Wiesz, idziesz jako PM i mówisz, OK, jeżeli nie wiecie, czy to jest OK, no to ja pójdę do klienta i się zapytam.
+ Jest taka opcja, dowiemy, czy to jest wystarczające, tak, nie, tak, OK, dobra, no to tak robimy, koniec.
+ Boże, jak potem i tak będą to dowodzić w tydzień, no ale...
+ Wtedy to już jest nasza robota.
+ No, w takich sytuacjach też byłem.
+ Natomiast to też bardzo jest takie pouczające dla PM-u w ogóle, nie?
+ Nie patrząc tylko już w stosunku do relacji, ale też to, że właśnie nie idziesz do tego klienta i nie mówisz mu.
+ Hej, drogi kliencie, nie dowieziemy ci w tydzień, znaczy w jeden dzień.
+ Sorry, będzie tydzień, nie? I koniec.
+ Tylko, hej, drogi kliencie, aktualna estimacja jest na tydzień.
+ Ale mamy pomysł, że jeżeli na przykład zmienimy ten komponent, to dowieziemy to w dwa dni, nie?
+ Więc zyskasz trzy dni, dzięki czemu możemy zrobić coś innego, nie?
+ I z punktu widzenia klienta, to też nie jest takie, że przyszedł do mnie z problemem i ja mam go rozwiązać,
+ tylko przyszedł z problemem i ma potencjalne rozwiązanie, nie?
+ Możemy pomyśleć jeszcze o innym rozwiązaniu, ale już jest lepiej i też ta relacja z klientem nie ucierpi, nie?
+ Ale powiedzi, to jest ciekawe, jak podświadomie pewną rzecz cały czas używasz,
+ że ani raz nie padło, że zespół deweloperski może to dowieźć, tylko cały czas pada "może my", nie?
+ Nie "wy", nie "oni", tylko "my" po prostu, nie?
+ No tak, no ja wychodzę z założenia, że zawsze jestem częścią tego zespołu, tak?
+ I moja rola po prostu opiera się o tym, że ja mam właśnie usuwać te przeszkody,
+ ja mam jakby ciągnąć to do przodu w sposób taki właśnie, żeby były gotowe zadania do przodu też,
+ żeby było zrozumienie tego wszystkiego, więc no nie wiem, ja się zawsze czuję odpowiedzialny za to,
+ w taki realny sposób, nie tylko realnie za to, że wszystko mi się zgadza w jakimś Excelu czy czymś,
+ tylko realnie za to, czy coś działa, czy nie działa.
+ W czekliście.
+ W czekliście, tak, bo jak dobrze też wiecie z doświadczenia, zarówno zdarzało mi się testować rzeczy,
+ zdarzało mi się kodzić z deweloperami, różne rzeczy.
+ Ale to są właśnie, to są dla mnie super, wiesz, elementy, nie?
+ Właśnie, bo ja kompletnie zapomniałem o tym, że czasami, nie wiem, robimy jakiś deploy,
+ trzeba coś sprawdzić, mówimy, że jest dużo do roboty, testerzy, nie wiem, są zawaleni robotom,
+ to czemu PM nie siądzie i na przykład nie pomoże, wiesz, w takich,
+ no to ja przeklikam część tych flow, znam tą apkę przecież, nie?
+ Dokładnie, no.
+ I właśnie, to jest, PM powinien znać tą apkę, nie?
+ To jest, tak, tak, od razu pomyślałem o tym samym, że spotkałem się też z tym,
+ że PM-owie nie znają swojej apki, tak?
+ Ja zawsze staram się przez nią przejść, przeklikać,
+ wiedzieć, gdzie są mocne, gdzie są słabe strony.
+ Zresztą, no, mimo tego, że robimy takie demo, gdzie zmieniamy zawsze prowadzącego,
+ to ja zawsze też wychodziłem z założenia, że ja na tej liście też powinienem być,
+ bo jestem częścią zespołu, tak?
+ Ja też powinienem to demo poprowadzić, nie?
+ Mimo, że ja go nie będę w pewien sposób przygotowywał w kontekście dewelopmentu,
+ to i tak powinienem się przeklikać, tak?
+ Nieraz coś wyszło, tak?
+ Że były jakieś błędy, że coś jeszcze trzeba było poprawić,
+ ale tak, to też jest rola, którą powinien PM pamiętać.
+ Ale dawno jeszcze w TSH, ja pamiętam, że z PM-ami, jak mieliśmy na przykład demo czy coś,
+ to po prostu PM nawet prowadził demo przed klientem, nie?
+ Były takie.
+ I nie było tutaj problemu pozdrokoju.
+ I to był gość, który musiał znać całą aplikację,
+ wiedział jaki był scope na dany sprint itd.
+ I wszystko, wszystko klientowi.
+ Wiedział gdzie nie kliknąć, żeby się nie wywaliło.
+ A to też.
+ Wiedział gdzie nie kliknąć, bo ktoś mu pokazywał palcem, ale nieważne.
+ Każdy wie, jak wygląda wprowadzenie demo.
+ Każdy wie, że jesteś przygotowany na to,
+ że które rzeczy raczej są ryzykowne do pokazania,
+ bo może się coś wywalić. Taka jest prawda.
+ Ale wiesz, jak nie masz tej wiedzy, no to jesteś na przegranej pozycji, powiedzmy sobie szczerze.
+ Albo co gorsza, sam powiesz. A teraz kliknijcie to.
+ No właśnie.
+ Ej, ale tego nie było w tym sprintie. To nie działa, nie?
+ To nie działa.
+ Ale wiecie, właśnie mówimy tutaj, bo to są takie, wydają się małe, wiesz, małe rzeczy, nie?
+ Typu wiesz, co ta appka potrafi.
+ Używanie języka takiego "my" zamiast "wy", nie?
+ Po prostu sposób nawet mówienia.
+ To są rzeczy, które wcale nie wymagają jakiegoś ogromnego, nie wiem,
+ ogromnej zmiany podejścia, ale jednocześnie dają tak dużo, nie?
+ Że zespół kompletnie inaczej zawsze na to patrzy, nie?
+ I to się nie tyczy tylko PM-ów, nie?
+ Bo to samo, nie wiem, jeżeli mamy w zespole, nie wiem, umówmy się.
+ Zazwyczaj w zespole jest taki, nie wiem, trzon typu back-end, front-end, QA
+ i czasem, i są osoby, które są z doskoku, nie?
+ I teraz, jeżeli z doskoku jest jakiś DevOps, jakiś, nie wiem, designer,
+ to to jest dokładnie ta sama sytuacja, nie?
+ To dalej są, mówimy "my", "wy", mówimy "my", a nie "oni", nie?
+ "Oni" to narysował.
+ Co ten DevOps zrobił, no?
+ Tak.
+ Jak on, no, my tutaj pracujemy, a on tam...
+ A on przychodzi i psuje.
+ Tak, tutaj ważną rolą PM-a jest to, żeby właśnie cały zespół to zrozumiał, nie?
+ Czyli jakby pokazanie, że jakby mimo, iż te osoby poświęcają na przykład dwie godziny dziennie,
+ pamiętajcie, że oni dalej są członkami zespołu, tak?
+ Oni dalej pracują z nami, więc bądźcie z nimi w komunikacji, tak?
+ Przede wszystkim rozmawiajcie ze sobą, bo bardzo dużo problemu w projektach i w ogóle w życiu codziennym
+ jest po prostu w komunikacji, tak?
+ Ale najłatwiej się rozmawia przez tikety w dzirze przecież.
+ No. Tam go pisz małpa nazwa tego DevOpsa albo desainera i piszesz co chcesz i tyle.
+ No, mimo, iż mam przydomek tutaj w TSHG Master, to i tak wolę tego hadla, czy wolę po prostu za nocą pisać.
+ Ale to już wymaga, że trzeba mówić.
+ A ty, ale to jest też chyba potrzebny skillu PM-a, że potrafi mówić, nie?
+ No. I kolejne ogłoszenie o pracę. Zatrudnij PM-a, który potrafi mówić.
+ Marcin, bo my tak naprawdę to budujemy, wiesz, zestaw skili potrzebnych do oferty.
+ Tak, no dokładnie. Czyli umie odklikać checkboxa, umie mówić, nie? Dwie rzeczy.
+ Dobrze idzie.
+ I w tym miejscu pozdrawiamy Tomka.
+ Nie, ale wiecie, są takie, tutaj dużo fajnych rzeczy nam teraz wychodzi,
+ bo wiesz, też fakt, że interesuje się jak ta appka działa, interesuje się co ona robi,
+ to też pokazuje, że prawdopodobnie jakiś element takiej trochę technicznej, około technicznej wiedzy na ciebie w sumie przechodzi, nie?
+ I mam po prostu wrażenie, że pomimo, że tak jak mówię, wiesz, twoją odpowiedzialnością nie jest kodzenie, nie?
+ To jednak mniej więcej jakieś takie tematy ogólne, ty jako PM rozumiesz, nie?
+ Że, no nie wiem, wywalił nam się build, tutaj ten pipeline musimy zrobić, że pojawiają się takie stwierdzenia, wiesz,
+ dla wielu taki żargon mocno techniczny i teraz mamy po prostu taką trochę, powiedziałbym, dwie grupy, nie?
+ Są PM-owie, którzy to bardziej rozumieją i są tacy, którzy na przykład w ogóle, to jest czarna magia na tym etapie, nie?
+ Tak, no zdecydowanie, no jak to mówią, powiedz do mnie coś po programistycznemu, nie?
+ No i ja myślę przynajmniej, żebym zrozumiał, natomiast są PM-owie, którzy nie bardzo.
+ No ja mam ten plus, że mam wykształcenie techniczne, tak, więc sam pisałem kiedyś kody.
+ Natomiast żeby być PM-em nie trzeba mieć wykształcenia technicznego, bo nie chodzi o to.
+ Nie trzeba, ja się zawsze lubię śmiać, że po prostu, no, nie szkoliłem się na dewelopera,
+ ale coś w moim życiu poszło nie tak i zostałem PM-em, nie?
+ No.
+ Można i tak.
+ Spółczujemy, ale jak to jest być niepotrzebną częścią zespołu?
+ Nie, żartuję, żartuję.
+ Myślę, że już udowodniłem, że jednak potrzebna, więc tak, natomiast…
+ Andrzej robi notatki.
+ Tak.
+ Ja doskocuję wszystko.
+ No, natomiast, no, na pewno to bardzo pomaga, tak, w momencie, kiedy nie jest się na spotkaniu,
+ na przykład refajmencie, tylko osobą, która robi notatki i jeszcze…
+ Ej, a jak się pisze to słowo, które tam wypowiedziałeś, nie?
+ Co to było?
+ Lambda, jak to się pisze?
+ Przez G.
+ Lambda.
+ No, więc jakby to są rzeczy, które na pewno pomagają, tak, bo nieraz zresztą z wami również,
+ jak byliśmy razem w projektach, mieliśmy możliwość rozmawiania o rzeczach technicznych
+ i jasne, czasami zadawałem pytanie, które dla was było bardzo oczywiste,
+ ale czasami robiłem to z premedytacją, żeby zmusić ludzi do myślenia,
+ a czasami po prostu nie wiedziałem, tak, i to też jest bardzo ważne w roli PM-a,
+ żeby nie wadź się pytać, nie? Tylko, no, trzeba też jakąś podstawę tej wiedzy
+ po prostu posiadać już, żeby, no, też nie pytać o wszystko, tak?
+ Wiesz, akurat powiedziałbym, że tutaj dwie fajne cechy znowu wyszły, nie?
+ Bo jedno to jest właśnie wiedza, ale drugie to jest, że takie,
+ trochę powiedziałbym, zainteresowanie, ciekawość,
+ bo jednak to też jest element budowania relacji, nie?
+ Że jeżeli uderzysz do takiego Andrzeja…
+ O, miałem takie przypadki.
+ I nagle się go zapytasz, ej, a ten Dockerfile to co to właściwie jest, nie?
+ Tak, a bo wiesz co? Nawet pracowałem kiedyś z PM-em, który nie był techniczny,
+ ale bardzo chciał posiadać wiedzę techniczną i poprosił mnie,
+ żebym mu nie przygotował właśnie jakichś materiałów i tak dalej,
+ żeby on zrozumiał od tej strony takiej wysoko poziomowej,
+ co my tak naprawdę w tym projekcie robimy technicznie, nie?
+ Dokładnie.
+ Czyli właśnie, żeby zrozumiał te wszystkie pojęcia i tak dalej,
+ żeby wiedział co to jest API, tak? Jak te dane są tam przesyłane,
+ co się może wywalić, na jakim poziomie on może rozmawiać z klientem.
+ No, to nie chodzi o to, żeby wiesz, żeby nagle potrafić, nie wiem,
+ używać, kurde, wzorca projektowego strategii, nie?
+ Ale wystarczy wiedzieć, że mamy API, które, nie wiem, ma taki endpoint,
+ że jeżeli musimy zrobić jakąś funkcjonalność, to pewnie trzeba dodać ten endpoint.
+ Tak. Dla mnie proste by było też tak to tłumaczyłem, na przykład właśnie rozrysowanie tej aplikacji,
+ nawet na jakimś zwykłym diagramie, to bierzemy stąd, to bierzemy tu,
+ ale żeby to wziąć, to potrzebujemy tutaj, nie wiem, jakiegoś tam właśnie endpointu,
+ czy jakiegoś back-end for front-end, cokolwiek tam było, nie?
+ I żeby oni rozumieli takie rzeczy, no to dla mnie to jest na dzień dzisiejszy,
+ tak naprawdę must-have u PM-a, żeby on chciał, ja nie mówię, że on to musi umieć,
+ ale żeby on chciał poznać to, z czym on tak naprawdę pracuje, nie?
+ Żeby nie patrzył tylko przez pryzmat Excela, przez pryzmat, nie wiem, timesheetów,
+ swojej czeklisty i zadowolenia zespołu, bo na to też gdzieś tam z tej rozmowy wynika,
+ że PM powinien zwracać uwagę, no ale jednak ten aspekt technologiczny tego projektu
+ też powinien być mu znany, nie?
+ Zdecydowanie, jakby na pewno to pomoże, nie zaszkodzi, to na pewno, o ile nie przesadzimy, tak?
+ I nie zaczniemy mówić deweloperom, jak mają robić rzeczy, tak?
+ Tak, o właśnie, tak przekraczajmy tej granicy, nie?
+ Trzeba tę granicę poznać i jej nie przekraczać po prostu.
+ To jest bardzo cienka granica, trzeba uważać, nie?
+ Że jeżeli wejdziemy w etap, kiedy próbujemy się narzucać naszymi rozwiązaniami
+ i mówić, że prawdopodobnie wiemy lepiej, to...
+ Nie wiecie.
+ Nie, to nie zadziała.
+ Ale ja czasami mam tak wrażenie, że na przykład deweloperzy mówią, zrobimy to tak i tak, nie?
+ Ja mam takie, a czemu nie inaczej, nie?
+ Jakby, ja poschodzę do tego inaczej.
+ Ja nie powiem, hej, nie, zróbcie to tak, bo tak będzie lepiej.
+ Tylko wytłumaczcie mi dlaczego robicie to tak.
+ Tylko, a dlaczego nie tego, nie?
+ Jakby, powiedzcie mi dlaczego nie, no bo jakby chciałbym wiedzieć, nie?
+ I czasami jest takie, wiecie, jakby ta żarówka się zapala, nie?
+ Po prostu, ty, to jest dobre, nie?
+ Może rzeczywiście to by było...
+ Ale to jest bardzo dobre.
+ Ale nieraz, nawet częściej, jest na zasadzie, po prostu powiedzą dlaczego nie.
+ I dla mnie to jest ok.
+ Ja w tym momencie też poszerzam swoją wiedzę, po prostu, tak?
+ I przy, na sam tej takiej sytuacji, ja będę już wiedział,
+ które na przykład narzędzia AWS-a użyć, a które nie.
+ Bo które jest lepsze w danej sytuacji.
+ Tak, ale właśnie, akurat to co powiedziałaś, ten przykład,
+ że prosisz o wytłumaczenie dlaczego to, a nie to,
+ to jest super, bo ty nie masz na przykład tych ograniczeń technicznych w głowie,
+ że, kurde, to się nie uda, tamto się nie uda, tamto też się nie uda.
+ Wiesz, deweloper patrzy przez pryzmat swojego doświadczenia
+ i on wie, że to się tysiąc razy nie udało,
+ ale może w tym jednym akurat przypadku, bo on już w ogóle o tym nie myśli
+ i fajnie mu pokazać ten element.
+ Ej, słuchaj, a może jednak tędy?
+ A, bo dlaczego nie tędy?
+ Bo to zawsze nie działa.
+ A, jednak tutaj może zadziałać, nie?
+ I to jest bardzo dobre, nie?
+ To jest bardzo dobre.
+ Czasami takie proste pytania właśnie
+ powodują, że myślimy out of the box, nie?
+ Po prostu.
+ I fajne rzeczy idzie wtedy też zrobić.
+ Natomiast, wiesz, jak już jesteśmy przy granicach,
+ no to fajnie jest budować takie relacje,
+ dobry kontakt z zespołem, nie?
+ No, ale jednak każda rola menedżerska ma jakiś taką...
+ W pracy nie ma kolegów, też o tym porozmawialiśmy.
+ Dokładnie.
+ A tutaj tak wrzucę taką ciekawostkę.
+ Ostatnio ci tłumaczyłem, że w koreańskim "kolega w pracy",
+ technicznie Andrzej nie jesteśmy kolegami.
+ Nie.
+ Sorry.
+ No, a z tobą też w ogóle.
+ W sumie tak jest.
+ W sumie tak jest, żeby było im śmieszniej.
+ Natomiast wiecie, prawda jest taka...
+ Marcin odpowiada za dowiezienie tego projektu.
+ To też wymaga czasami podejmowania decyzji,
+ które mogą nie być przyjemne dla deweloperów,
+ którzy tam pracują.
+ A z drugiej strony budujemy relacje.
+ I teraz, jak tu nakreślić tą granicę,
+ że tu jesteśmy kolegami, a tutaj to już w sumie...
+ Nie.
+ Struktura jest troszkę inna.
+ No, to jest ciężkie do zrobienia, naprawdę.
+ Bo chciałoby się zbudować tę relację najlepszą,
+ jak tylko można chodzić na przysłowiowe "piwo po pracy".
+ Ale trzeba po prostu umieć postawić w odpowiedni sposób taką granicę.
+ W kontekście "hej, słuchaj, po pracy możemy iść na piwo,
+ ale jeżeli ja na przykład proszę Ciebie, żebyś coś zrobił,
+ no to oczekuję, że to zrobisz, bo jednak nie jesteśmy w pracy.
+ Tutaj nie chodzi o jakieś bad feelings do kogoś, o jakieś takie rzeczy.
+ Tylko po prostu o to, że musimy zrobić swoją robotę.
+ I uświadamianie też na przykład zespołu,
+ czy kolegów z zespołu, koleżanek,
+ że "hej, jeżeli Ty tego nie zrobisz, Ty tego nie dowiedziesz,
+ to pamiętaj, jeżeli tak ja oberwę najmocniej".
+ I wtedy, przez to, że już mamy na przykład tę relację fajnie zbudowaną,
+ to ta osoba wręcz chce Ci pomóc,
+ bo nie chce, żebyś miał po prostu...
+ Czyli martingra na sumieniu.
+ Troszeczkę tak, no ale wiesz jak to działa.
+ No po prostu skoro się kumplujemy, że tak powiem, zbudowaliśmy taką relację,
+ no to kumpelsko do tego po prostu podchodzimy.
+ I nie staram się stawiać takiej granicy "hej, ja tutaj w projekcie jestem Twoim przełożonym
+ i teraz Ty musisz mnie słuchać i w ogóle".
+ Tylko właśnie bardziej w tą stronę, żeby uświadomić tych ludzi,
+ którzy z Wami pracują w projektach,
+ że no po prostu "hej, wszyscy pracujemy na sukces tego projektu,
+ ale pamiętajcie, że jak się wywali z tego rowerka,
+ to najbardziej oberwę ja".
+ - Kiedyś na... - Powinno Ci zalec, żeby Cię lubili.
+ Kiedyś na jednym takim szkoleniu menedżerskim
+ właśnie widziałem trochę taką, nazwijmy to coś wzorowane na podstawie tych czapeczek,
+ że po prostu wprost mówisz, że teraz będziesz jednak mówić jako szef,
+ nie jako wiesz, kolega zespołu i że to naprawdę się musi wydarzyć tak i tak,
+ bo to, to, to, to, to i to.
+ I że po prostu naprawdę moment, kiedy dajesz tą super twardą granicę, nie?
+ Że, wiesz, jak my gadamy nawet z ludźmi na jeden na jeden, na jakichś takich synkach, nie?
+ To zazwyczaj jesteśmy luźne rozmówki, jesteśmy koledzy,
+ ale moment, kiedy na przykład musisz coś powiedzieć twardego, to jest ok, odcinek w tym miejscu.
+ No tak, to jest zawsze, zawsze trzeba mieć w głowie, to jest praca, nie?
+ Tak, dokładnie. No to jest, to jest bardzo trudne do, do zrobienia.
+ I tu chyba mój najcięższy przykład rozgraniczenia takich rzeczy,
+ to było, Adam się już śmieje, bo wie, o czym chcę powiedzieć,
+ to był przykład w trakcie rozpoczęcia się pandemii,
+ kiedy mieszkałem z bratem w jednym pokoju i dostałem go do mojego projektu.
+ Super, nie?
+ Co za błąd.
+ No, więc z jednego pokoju pracowaliśmy w jednym projekcie i ja byłem jego PM-y.
+ I tutaj nie musieliśmy rozdzielić tylko na zasadzie koleżeńskiej,
+ ale tak naprawdę braterskiej. Pozdrawiam Wojtka, żeby nie było.
+ No, słuchajcie, naprawdę to się udało, nie?
+ Pluliście sobie w zupę albo coś?
+ Nie, bo...
+ To za tytawski, co nie dobrałeś.
+ Nawet ja nie dowierzałem.
+ Patrz, to się naprawdę udało, Marcin już mieszka gdzie indziej.
+ Ja mieszkam teraz gdzieś indziej.
+ Nawet razem nie pracują.
+ Tak, nie, po prostu, nie, nawet ze sobą nie rozmawiamy.
+ Wszystko poszło po myśli.
+ A więc zupełnie...
+ Jeden, jeden, no, nam się teraz udało.
+ No, ale mówiąc zupełnie serio, naprawdę myślę tutaj udało się to
+ i głównie dlatego, że jakby obaj podeszliśmy do tego po prostu porządnie,
+ tak, że jakby możemy sobie pośmieszkować, możemy sobie żartować,
+ ale w momencie, kiedy chodzi o pracę, to staramy się zrobić po prostu,
+ pokazać najlepszą wersję siebie, nie?
+ I tak do tego podeszliśmy, tak, więc...
+ I pykło.
+ I pykło i udało się i sam projekt był wielkim sukcesem, więc było super.
+ Był sukcesem, faktura opłacona.
+ Idealnie, PM zadowolony, deweloper zadowolony, no czego chcieć więcej?
+ Dokładnie.
+ Tylko takich projektów, naprawdę.
+ Zapomniałeś o kliencie, klient też był zadowolony.
+ Tak.
+ No, takich klientów tylko.
+ W sensie, zdziwiłbym się jakby był niezadowolony.
+ Wtedy by faktura nie zapłacił.
+ To jest wiesz, rozumiem się samo przez to.
+ Dokładnie.
+ Nie no, wiesz, na mnie to, co dzisiaj tutaj tak naprawdę powiedzieliśmy,
+ te wszystkie punkty, to są bardzo fajne rady właśnie dla...
+ Myślę, że zarówno tych PM-ów, którzy już, nie wiem, są na rynku od dawien dawna w branży,
+ ale również takich osób, które dopiero chciałyby wejść,
+ ale również dla deweloperów, żeby zrozumieć po prostu troszkę inny aspekt tej pracy,
+ jak to, co tak naprawdę można zrobić.
+ Zawsze możecie, wiecie, uderzyć do waszych PM-ów,
+ podrzucić ten odcinek do przesłania, albo powiedzieć, że Marcin Kuśmierz powiedział.
+ Tak.
+ No tak, Marcin powiedział.
+ Bo Marcin powiedział, że musisz zrozumieć moje cele.
+ I nie możemy cię już więcej okłamywać.
+ To znowu jeden jeden, nie?
+ No ale tak, to co najważniejsze, to ta komunikacja i ten team building tak naprawdę w tych zespołach,
+ to powinno być na najwyższym poziomie.
+ I deweloperzy muszą zrozumieć, i PM-owie muszą zrozumieć, znaczy może nie zrozumieć.
+ Zawsze pamiętać o tym, że grają do jednej bramki.
+ Dokładnie.
+ I stoją po tej samej stronie i każdy chce tak naprawdę dowieźć ten projekt.
+ No chyba, że ktoś nie chce, no ale to już jest inny temat.
+ Zakładamy, że chcą.
+ Tak, raczej cel powinien być taki, żeby projekt dojechał.
+ I te wszystkie rady, o których tutaj Marcin dzisiaj powiedział, no myślę, że warto sobie gdzieś tam je wykorzystać, posłuchać, spisać, zrobić cokolwiek.
+ Check listę.
+ A żebyś lecił check listę.
+ Żeby się ten, żeby się gdzieś tam zakodowały w tej głowie.
+ Marcin, dzięki wielkie za ten odcinek.
+ Bardzo dziękuję za zaproszenie.
+ Widzę, że dalej się uśmiechasz, to znaczy, że łapanka była dobra.
+ Tak, tak, udało nam się.
+ Udało nam się.
+ A naszym widzom jeszcze raz dziękuję za bycie z nami do samego końca.
+ Uuu, to to wytrzymało.
+ To to wytrzymał, dokładnie.
+ PM-owie wiesz, oni nic nie robią, więc będą siedzieć i słuchać.
+ Jeszcze raz dzięki wielkie i co, do usłyszenia.
+ Cześć.
+ Dzięki, cześć.

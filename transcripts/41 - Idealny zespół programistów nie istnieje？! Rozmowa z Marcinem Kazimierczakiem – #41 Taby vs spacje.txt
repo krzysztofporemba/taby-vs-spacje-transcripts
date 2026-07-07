@@ -1,0 +1,576 @@
+ Witam Cię w podcaście "Tabby vs. Spacie".
+ Miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim.
+ Dzielimy się wiedzą i rozmawiamy o tym bez czego nie ruszysz dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wseczański, szef dział Frontend w The Software House.
+ Przez lata projektowaliśmy różne systemy, pracowaliśmy w różnych zespołach
+ i myślę, że dzisiaj fajnie pogadać o tym jak w ogóle taki zespół może wyglądać.
+ O, bardzo ciekawe.
+ Wiesz, budowaliśmy aplikację 15 lat temu, kiedy w sumie prawdopodobnie zespół nie istniał.
+ Wtedy byli web developerzy.
+ Wtedy byli ninja.
+ Tak, i szef.
+ I szef, dokładnie, ninja i szef.
+ No ale dobra, my, jakbyśmy tylko opowiadali o naszych doświadczeniach,
+ to myślę, że to nie by było aż tak interesujące, dlatego dzisiaj mamy gościa specjalnego.
+ Razem z nami jest Marcin Kazimierczak z firmy Modivo.
+ Marcin, miło nam Cię powitać.
+ Tak, cześć Wam, bardzo mi miło, że tutaj przyjechałem dzisiaj, pogadamy troszkę.
+ Mam nadzieję, że będzie interesująco.
+ Ja też mam nadzieję, myślę, że nasze doświadczenie temu służy, żeby było interesująco i ciekawie.
+ Także lećmy.
+ Dokładnie, lecimy.
+ Ale tak na samym początku fajnie by było dowiedzieć się czegoś więcej o Tobie.
+ Czym się zajmujesz, czym się zajmuje Modivo, nie?
+ Bo myślę, że dla wielu naszych osób, słuchaczy, to może nie być tak naprawdę w pełni oczywiste.
+ Chociaż te logo już się pojawia w coraz większej ilości miejsc, jak mi się wydaje.
+ Jest tak, jest tak.
+ Ale to najlepiej, żeby Marcin nam opowiedział.
+ Tak, to wiecie co, ja krótko o sobie, dosłownie jednym zdaniem z webdevelopmentem jestem związany już chyba 15 lat.
+ Bo właśnie dzisiaj sobie sprawdzałem, kiedy pierwszą aplikację taką napisałem, komercyjną, dla kogoś.
+ I to było chyba w 2008 roku, taka wyszukiwarka połączeń telefonicznych dla Call Center Orange.
+ Także to i to było równo 15 lat temu.
+ Ej, to grubo, jak od razu Orange i od razu wyszukiwarka.
+ Ja się spodziewałem, że powiesz jakiś, wiesz, kalkulator.
+ Nie, ale to było bardzo proste. Ja akurat kolega pracował w Orange i potrzebowali taką aplikacji do takiego, wiecie, biura gdzieś takiego mniejszego.
+ Nie dla całej korporacji, nie?
+ To było wiesz, 15 osób wtedy miało telefon, więc ta wyszukiwarka nie miała, to nie było big data.
+ Nie było problemu jeszcze wydajnościowego, powiedzmy, tak?
+ No bo tak próbuję teraz wybadać, 15 lat, nie no, 15 lat temu już na pewno miałem telefon.
+ Nie no, na pewno, no na pewno.
+ Tak, nie, to wtedy był chyba duży rozwój ogólnie telefonii, że wszyscy chcieli mieć telefon
+ i wiecie, te sieci przeżywały taką, taki rozkwit można powiedzieć, nie?
+ No i od tamtej pory siedzę w tym web-developmencie, większość czasu chyba jako programista.
+ Pracowałem w różnych branżach, właśnie czy to, czy to jakieś e-commerce, czy logistyka, czy też kryptowaluty się przewinęły,
+ a tak jak teraz powiedzieliście, obecnie duży e-commerce polski Modivo, który tak naprawdę chyba jest bardziej znany pod marką eobuwie.pl,
+ bo eobuwie.pl to największy e-commerce chyba w Polsce do sprzedaży butów, natomiast firma po prostu tylko zmieniła nazwę na Modivo,
+ natomiast dalej my jesteśmy jednym i drugim brandem, nie? To są te same zespoły, ci sami ludzie.
+ Z tym, że Modivo było takim zabiegiem marketingowym, że jak wchodzimy na nowe rynki zagraniczne,
+ szczególnie to, że zawsze nazywamy się Modivo, bo jeśli wchodziliśmy jako eobuwie, to w różnych krajach mieliśmy różną nazwę, różną domenę.
+ Mieliście jakąś taką śmieszną nazwę w jakimś kraju?
+ Mamy śmieszną nazwę, na przykład Węgry.
+ No właśnie.
+ Tam jest ecipo.hu.
+ Brzmi ciekawie, od razu mam ochotę kupić buty, powiem ci.
+ Tak, albo w Rumunii e-pantofii.ro, czy we Włoszech escarpe.it, także.
+ Myślę, że dobry ruch z tym Modivo.
+ Tak, jak dobry pomysł.
+ Tak, a najwięksi jesteśmy generalnie w Polsce, ale jak najbardziej w innych rynkach też się rozwiniamy,
+ a szczególnie właśnie tam Rumunia, Bułgaria, tam też logistycznie mamy bardzo duży, nowoczesny magazyn,
+ żeby te wysyłki szły szybciej, więc tutaj są duże wyzwania też logistyczne, nie tylko e-commerce.
+ A ogólnie to jesteśmy specyficznym e-commercem, bo nie tylko sprzedajemy buty czy ubrania w sieci na Modivo czy obuwie,
+ ale też, jak wiecie, mamy sklepy swoje stacjonarne i to w dużych galeriach, plus oprócz sklepów jesteśmy jeszcze,
+ naszym właścicielem jest CCC, więc w sklepach CCC też mamy swoje takie, to się u nas nazywa fachowo Kioski
+ i tam też można kupić nasze produkty.
+ I w tych sklepach, czy to są te sklepy, gdzie macie takie fajne roboty?
+ Tak, to są roboty w tych naszych firmowych sklepach, tak.
+ I to są połączone też sklepy właśnie brandowo e-obuwie z Modivo, czyli część jest do butów i część do ubrań,
+ gdzie mamy też przymierzalnie.
+ I mierzenie stopy.
+ I mierzenie stopy, tak, i size mi też nasz projekt, żeby łatwiej było te buty dopasować i też, wiesz,
+ przez internet, żeby łatwiej ci się kupiło, tak, łatwiej dopasować rozmiar i żebyś nie musiał zamawiać czterech rozmiarów,
+ bo nie wiesz, który trafisz.
+ No więc w sumie to taki, powiedziałbym trochę, full service, że nie tylko taka typowa web-developerka,
+ ale tak naprawdę też wchodzi troszkę inne obszary, w inne tematy.
+ I to znaczy, no, że prawdopodobnie zespoły, które macie, są zbudowane w różny sposób.
+ Dokładnie i też mamy różne technologie, tak, czyli gdzieś tam główna ta technologia wiodąca to jest PHP,
+ ale jak najbardziej właśnie mamy, czy Java, czy też mamy aplikacje mobilne na iOS-a,
+ no to wiadomo też, że kolejny język, też mamy jakieś aplikacje w Raście, Frontend gdzieś we Vue,
+ tak, że tych technologii jest dużo i te zespoły są bardzo zróżnicowane.
+ No i właśnie, nie? Tak, gdybyś miał cofnąć, wiesz, te 15 lat wstecz, pamiętasz swój pierwszy zespół,
+ albo inaczej, swój pierwszy projekt, w jakim zespole był robiony?
+ Tak, tak, właśnie pamiętam, też sobie próbowałem przypomnieć przed tą rozmową
+ i to było w bardzo małym takim software house-ie we Wrocławiu.
+ No i tam znowu nie było takiego stricte zespołu, tak, byliśmy my deweloperzy i tak jak powiedzieliście,
+ był szef plus zatrudnili jakiegoś project menadżera, żeby to spinał i próbowaliśmy coś zrobić,
+ żeby to dało jedną całość, tak, ale każdy gdzieś tam trochę sobie osobno, ja na przykład nie wiedziałem,
+ kto robi co z frontu albo czy ten front się ze mną zepnie i tak dalej, to takie czasy kiedyś były.
+ Ale Poncie, to i tak już jakiś luksus, jeżeli szef nie był project menadżerem.
+ No na bogato.
+ Tak, to już jest na bogato.
+ To też się zdziwiłem, ale był taki problem, że wiecie co, ten project menadżer nie był z branży IT.
+ Może dlatego zespołu nie wiedział, kto robi.
+ Tak, tak i zawsze się zastanawiałem, czy to zadziałało, i ostatecznie zadziałało,
+ natomiast to była duża zasługa programistów, bo jednak ten project menadżer, on nie miał pojęcia
+ o tym, dlaczego coś długo idzie, jakie to jest skomplikowane i tak dalej, bo on był w całkiem innej branży.
+ No ale myślę, że to właśnie jest taki problem nawet obecnie, że trochę inaczej jednak ta branża działa
+ i sposób wytwarzania oprogramowania w IT jednak wymaga osób, które mają w pewnym stopniu wiedzę,
+ jak to powinno wyglądać.
+ Jakieś takie, okej, jakie są istotne punkty, na przykład te punkty styku, o których powiedziałaś,
+ że front-end w sumie robi swoje, back-end robi swoje, a tutaj tak naprawdę to magicznie się nie połączy.
+ Jeżeli nie ma kogoś, kto to skoordynuje i sprawi, że to jakoś będzie wyglądać,
+ to skończymy tak, jak gdzieś widziałem takiego fajnego mema, jak od jednego miasta budują tory,
+ od drugiego budują tory, potem się łączą i okazuje się, że coś tu nie gra. Przesunięte.
+ Ups. Ups.
+ Ale wiecie co, teraz pomyślałem, że jeszcze mi jednej roli wtedy brakowało, takiego admina, czy opsa można powiedzieć,
+ bo pamiętam, że to programiści wdrażali, co znaczy wgrywali pliki przez FTPa na serwer.
+ Na końcu wróciliśmy do Sedna. Czekałem, żeby to padło. Wydaje mi się, że Andrzej, potrzebowaliśmy jakieś 4 miesiące,
+ 4-5 miesięcy, żeby znowu się pojawił temat wrzucania rzeczy przez FTPa. Ciągle jest to w moim sercu.
+ Tego się chyba nie da zapomnieć.
+ Bardzo fajne doświadczenie, szczególnie kiedy wrzucasz pliki, nie zrobiłeś sobie kopii i nagle przerywa ci połączenie FTPa.
+ Oj, tylko kawałek się nadpisało.
+ Tak.
+ Najgorzej jeszcze nie wiesz, które tam.
+ Taka adrenalina wtedy.
+ I jeszcze rozłącza ci modem i w ogóle nie możesz tego wgrać.
+ Teraz to jest luksus. Wtedy to był każdy deploy, to była prawdziwa adrenalina.
+ Tutaj trzeba było się... niepotrzebne były jakieś środki wspomagające, po prostu od razu byłeś nabuzowany, będzie fajnie.
+ Myślę, że stąd się wzięło, żeby nie deployować w piątki.
+ Tak mogło być.
+ Teraz to nazywamy "Welcome to Git Hell".
+ [śmiech]
+ Jak ktoś coś pomiesza w komitach szczególnie.
+ O, wszystko przed nami.
+ No ale właśnie, zaczynamy od takiego totalnego chaosu, bo myślę, że i ja, i Andrzej, i ty praktycznie przeżyliśmy to samo.
+ Czyli zespół, gdzie w sumie, nie wiem, czy można nazwać go zespołem, często to było właśnie szef i jacyś tam pracownicy.
+ Nie było jakiegoś procesu ogarniętego.
+ Tak naprawdę każdy odpowiadał za wszystko.
+ Wchodzi, nie wiem, jakiś temat front-endowy robimy, wchodzi temat back-endowy, robimy.
+ Wchodzi, trzeba to zdeployować, no dobra, odpalamy FTP, deploy, restart serwera, komendy linuxowe na prawo i lewo.
+ Ewentualnie zapisane w notesiku, żeby potem po kolei przepisywać, bo kto z pamięci pamięta, jak się ten odpala na nowo serwer.
+ Więc suma sumarą dochodzimy do jakiegoś etapu, no ale potem nagle zaczął się cały ten ruch zmieniający kompozycję tych zespołów.
+ Mój drugi zespół, którego jedną zacząłem, to już nie był zespół taki, nazwijmy to YOLO.
+ Już pojawił się cały temat związany ze Scramem.
+ Praktycznie od razu przeskoczyłem z takiego bez kogokolwiek.
+ Przeskoczyłem ten etap, żeby był jakiś project manager, przeskoczyłem i trafiłem od razu do Scrama, nie wiem jak było u was.
+ To może ja zacznę, u mnie było tak, że w jednej firmie powiedzmy nie było Scrama i ta firma zdecydowała się na tą transformację,
+ żeby przejść w tego Scrama, te zespoły takie Scramowe domyślnie cross-funkcyjne i to tyle, w tym temacie tak kropkę postawię,
+ bo jeszcze chciałem dosłownie o jedną rolę zahaczyć, która jest teraz bardzo poszukiwana na rynku, czyli taki full stack,
+ o którą bardzo trudno, prawdziwego full stacka, który ma dużą wiedzę i z front-endu, i z back-endu i tak dalej,
+ a kiedyś chyba wszyscy byliśmy full stackami. To był standard, bo nie dało się inaczej pracować.
+ I tak jak ty zacząłeś o tych pracach, to ja miałem jeszcze jedno doświadczenie, gdzie pracowałem bezpośrednio z klientem amerykańskim,
+ który sam nam taski robił i to był w ogóle właściciel tej firmy w Stanach i on oczekiwał wszystkiego.
+ Mówi "jak to, Marcin? To tam we froncie mi nie zmienisz? Co ty tutaj mi dasz?" A później "kto to w graczy na produkcję wrzuci?"
+ Też ty, tak?
+ Tak, i to jest to, co ja powiedziałem też na początku. To były web-developerzy. Tam nie było takiego rozjazdu mocnego.
+ Więc widzisz, to jak podejrzewam, że gdybyśmy weszli w LinkedIny wielu osób, które są właśnie z tego starszego pokolenia,
+ to na bank w którymś momencie pojawi się full stack bądź web-developer i nagle w którymś momencie jest transformacja,
+ że teraz jestem back-end inżynierem albo front-end inżynierem, coś w tym stylu.
+ Dokładnie, dokładnie.
+ Więc jak najbardziej się zgadzam, kiedyś nie było tego podziału, każdy robił wszystko i technicznie można powiedzieć,
+ że mieliśmy tą taką pełną zgodność nawet powiedziałbym trochę z kulturą DevOps jeszcze zanim to w ogóle powstało.
+ Tak, i wszystko renderowaliśmy po stronie serwera i teraz zobacz, jak to wszystko wraca, nie?
+ I zmierzam do tego, jak zaczęliśmy mówić o tych zespołach scramowych, że właśnie musimy mieć różne role teraz w tym zespole,
+ bo kiedyś to była jedna osoba albo dwie, które miały wszystkie moce, umiejętności, a teraz musimy mieć te zespoły cross-funkcyjne
+ i coś to musi spajać, ktoś musi nad tym czuwać, żeby one dowodziły temat.
+ Dobra, ale to też jest chyba moim zdaniem, dlatego potrzebujemy tyle tych ludzi, bo jednak te aplikacje, które teraz robimy,
+ są dużo bardziej zaawansowane niż to, co robiliśmy 15 lat temu. W ramie tej wersji będziemy się trzymać.
+ To też na pewno.
+ Dlatego, wiesz, dlatego potrzebujemy pięciu frontów, pięciu back-endów i potrzebujemy PM-a i testerów i tak dalej,
+ a kiedyś potrzebowaliśmy pięciu web-developerów, nie?
+ Zgadza się.
+ To ja będę stać w opozycji, bo wydaje mi się, że to nie jest tak, że potrzebujemy stricte te role, tylko potrzebujemy osób,
+ które mają bardziej rozwinięte te kompetencje, nie? Natomiast idealnym rozwiązaniem, bo nawet full-stack, każdy full-stack był trochę inny, nie?
+ Ja się nazywałem full-stackiem, natomiast czy byłem tak mocny z frontu? Pewnie nie, nie? Natomiast potrafiłem ten front robić i w sumie dalej potrafię.
+ Andrzej, no bank się nazywałeś full-stackiem.
+ Nie, nigdy się nie nazywałem full-stackiem, zawsze się nazywałem Andrzej.
+ Dobra, to Andrzej web-developer Wysoczański.
+ Tak było, tak było.
+ I natomiast podejrzewam, że raczej byłeś bardziej...
+ Ja byłem zastawiony na front, aczkolwiek potrafiłem sobie, nie wiem, w PHP jakiś mały back-end zrobić czy coś, żeby mieć te dane, które będę wyświetlał.
+ I wydaje mi się, że nawet teraz, obecnie w tych zespołach takich, których mamy już tę specjalizację, dalej najfajniejszym,
+ najbardziej wartościowym takim dodatkiem osobom jednak jest posiadanie tych, to się nazywa T-shape, nie? T-shape development,
+ że praktycznie każda osoba ma rozwinięte kompetencje do jakiegoś poziomu, ale ma jedną tom taką, albo dwie, albo trzy,
+ które są mega mocno rozwinięte, gdzie można powiedzieć mają wymasterowane je do takiego progu, że mogą po prostu tutaj przewodzić, nie?
+ Natomiast fakt jest taki, że tak, mamy ten rozjazd. Obecnie typowy zespół składa się z wielu ról, nie? Jest ktoś, kto nad tym czuwa.
+ I w przypadku takiego typowego Scrama na samym początku, no to wydaje mi się, że to była rola Scrammastera w pewnym stopniu,
+ który miał skoordynować te działania.
+ Tak, na pewno na samym początku, nie? Kiedy ten zespół dopiero się kształtuje, dopiero się poznaje
+ i tak naprawdę nie wie, jak ten Agile, ten Scram powinien działać, w którym kierunku iść, jakie powinny być ceremonie,
+ do czego one służą i w ogóle do czego służy ten Scram, jak dostarżać inkrementacyjnie jakąś wartość, jakiś artefakt.
+ No, to wydaje mi się, że to obecnie nawet jest dalej najpopularniejszy sposób pracy, z którym nasi słuchacze tak ustają,
+ że mogą się najczęściej spotkać, mimo wszystko dalej, aczkolwiek wydaje mi się, że to będzie powoli zmieniać się w innym kierunku, nie?
+ Natomiast dalej, tak jak patrzę po różnych firmach, to ta reklama, że robimy Scrama, jak najbardziej jest taką wiodącą, nie?
+ To znaczy, jeśli chodzi o moje zdanie, to na pewno w web-developmencie ten Scram ma dosyć duże zastosowanie,
+ bo tu jest duża dynamika zmiany, tak? Że widzimy, zrobimy jakiś feature, powiedzmy, na jakiejś stronie internetowej czy w e-commerce'ie,
+ widzimy, że on performuje i teraz chcemy zmienić plany, nie chcemy już tego, co mieliśmy zaplanowane, tylko coś innego,
+ bo pod ten feature chcemy coś rozwinąć, bo widzimy, że przynosi nam to duże korzyści biznesowe.
+ Natomiast, tak jak tutaj rozmawialiśmy chwilę poza Antennium, to powiedzmy branża gier, to czy tam jest tak Scram potrzebny,
+ to już mi się nie wydaje, gdzie oni muszą tę grę wyprodukować, mają tam stały backlog, stałe feature'y, no i muszą je zrobić i to w jakiejś kolejności itd.,
+ bo inaczej ta gra będzie niekompletna na przykład, nie?
+ Prawda jest taka, że im bardziej mamy taki ustalony, ustandaryzowany backlog, listę feature'ów, im bardziej mamy to już doprecyzowane,
+ tym mniej ten Scram ma realnie jakieś znaczenie, szczególnie jeżeli to nie jest coś, co, nie wiem, możemy naprawdę tak stopniowo wydawać
+ i potem zwinnie zmieniać, nie? Aczkolwiek z grami teraz, potem się skrapułem, że jest pewien myk,
+ który może powodować, że ten Scram może mieć sens, jest takie coś na Steamie, co się nazywa bodajże Greenlight.
+ To jest ten myk wydawania wersji beta, alfa gry i tak naprawdę gracze już mogą w nią grać, a wy równocześnie możecie ją zmieniać.
+ Wtedy podejrzewam, że to może mieć sens.
+ Czyli znów trochę tak jak w tym e-commerce'ie, co bardziej performuje, to idziemy w jedną, drugą bądź jeszcze trzecią stronę.
+ Tak, i kilka gier widziałem, że z tego dobrze korzystało. Nie wiem, czy gra się jest, taka gra Hades.
+ O, grałem.
+ Hades był wydany właśnie w tym tylu, że pierw była wersja alfa, która tam chyba była przez rok czy przez dwa.
+ Ludzie w nią grali, dawali feedback, na bieżąco mówili, co jest fajne, co nie jest i rzeczywiście twórcy modyfikowali,
+ po czym tę grę wydali, stała się hitem. Teraz będzie za niedługo chyba wersja na PS5 albo na PlayStation,
+ generalnie na konsolę z tego, co kojarzę, albo już jest.
+ Jest, już jest, ja grałem na konsoli, tak, tak, tak.
+ Więc wiesz, to pokazuje, że to może mieć sens, natomiast to oznacza, że trzeba w ogóle zmienić cykl wydawniczy, nie?
+ Że to nie jest tak, że wydajemy grę wtedy i wtedy, tylko że ta gra musi być dostępna odpowiednio wcześniej,
+ żeby móc brać feedback od użytkowników, żeby odpowiednio wcześniej móc reagować,
+ a nie już po fakcie, jak wydaliśmy ogromną grę i co teraz.
+ No tak, ale wydaje mi się, że tu jest akurat taki przykład planu wydawniczego w ten sposób, nie?
+ Że tutaj się nastawiamy na to, że wypuszczamy wersję nieskończoną, tak?
+ No i musimy się jakoś przygotować na tą dynamikę zmian tak naprawdę, nie?
+ Bo to co chwilę dostajemy coś nowego, coś nowego i musimy to zmieniać.
+ W web development'cie to działa cały czas tak, że ta dynamika jest po prostu duża, a ten Scrum daje nam to,
+ że jeżeli mamy tego Scrum'a, uważam, że to jest duże słowo w tym przypadku, czasami w web development'cie,
+ ale oznacza to, że my tę dynamikę i ten chaos, który często się może pojawiać, mamy jakimiś procesami opanowany, nie?
+ Znaczy, bo Scrum tak naprawdę to są procesy, nie? Nawet sami się nazywają, że to jest bardziej framework,
+ bo gdybyśmy zeszli do takich podstaw, to by się okazało, że tak naprawdę po prostu mówimy o byciu zwinnym, nie?
+ Agile. I to, w jaki sposób to zrobimy, jest do ustalenia. Scrum po prostu wyszedł jako taka najbardziej popularna,
+ najbardziej spopularyzowana opcja i dzięki temu tak naprawdę wszyscy mamy pewne doświadczenie z konkretnymi ceremoniami.
+ Mamy daily, mamy sprint review, nie? Mamy backlog refinement i tak dalej, i tak dalej. Mamy retrospektywę, nie?
+ I ceremonie, których myślę, że nikt z nas nie neguje, że mają sens, nie? Bo akurat wydaje mi się, że one są najbardziej wartościowe
+ z całego tego pakietu. Ta standardizacja, pewne takie odblokowanie komunikacji, bo to w sumie o to chodzi, nie?
+ Komunikacji, koordynacji, nie?
+ O ile się ich dobrze używa też tych ceremonii.
+ O ile się dobrze używa. Daily, które trwa godzinę, to raczej nie jest daily, nie?
+ Tak, może tracić wartość. Albo gdy na daily się spotykają ludzie, gdzie każdy robi coś innego, no to po co oni mają słuchać siebie wzajemnie,
+ gdzie nikt z nich nie spaja, nikt z nich nie łączy. Jeżeli nie ma jakiegoś właśnie tego połączenia wspólnego, jakiejś takiej wspólnej warstwy,
+ no to po co mamy gadać? To jest szkoda czasu.
+ No tak, ja powiem o swoim, ty powiesz o swoim, posłuchamy, posiedzimy, wypijemy kawkę, nie? I co? I tyle, nie?
+ Natomiast tak mówisz, nie? Że to ewidentnie pokazuje, że potrzebujemy mieć takiej osoby, która nas łączy, która nas właśnie nauczy.
+ Kiedy to daily jest dobre, kiedy ten refinement jest wartościowy, czy kiedy ta retrospektywa to jest retro, a nie takie wyrzucenie z siebie wszystkich żalów do...
+ Albo w drugą stronę, w ogóle nie powiedzenie, że coś jest nie tak.
+ Albo w ogóle nie powiedzenie, że coś jest nie tak. W sumie można wejść na retro, powiedzieć było super, sprytno, wiezione, wychodzimy.
+ Tak, no tam jest dużo tematów, a szczególnie jak, może nawet i są te żale, ale później nic się z nimi nie dzieje, to chyba ta retrospektywa też jest wartościowa.
+ No dokładnie.
+ Ale myślę, że tu powinniśmy iść teraz co porozmawiać bardziej o tych rolach niż o tym, czym jest scram, bo o tym my moglibyśmy długo pewnie.
+ Oj, myślę, że tak. Myślę, że to jest temat, który z dwa odcinki, może więcej...
+ To kiedyś jeszcze poświęcimy.
+ Pytanie, czy nasi słuchacze chcą tego słuchać, więc jak coś, to zostawiajcie nam komentarze i zobaczymy po prostu, co możemy z tym zrobić.
+ No ale dobra, wróćmy do głównego tematu, do ról, nie? Scram master, tak jak mówisz, taki, można powiedzieć, nauczyciel prowadzący.
+ Czasami facilitator w początkowym etapie, taki challenger, tak, on zada właściwe pytanie, czy to w dobrym właśnie kierunku idzie i potrafi dać ludziom do myślenia,
+ żeby się zastanowili nad tym, co oni chcą zrobić i czy to, tak jak mówię, przybiera dobry obrót.
+ Prawda jest taka, że jego głównym zadaniem jest sprawić, żeby cały zespół wiedział po prostu, jak taki poprawny proces powinien funkcjonować.
+ Przed naszą rozmową nawet się nabijaliśmy, że głównym zadaniem Scram Mastera jest sprawić, żeby był niepotrzebny.
+ Trochę tak jest, jeśli on jest niepotrzebny, niewidoczny, to znaczy, że zespół działa dobrze, tak?
+ Czyli dobrze zrobił swoją robotę.
+ Tak? Dlatego też teraz dużo firm idzie trochę w kierunku agile coachów i takiego systemu pracy konsultacyjnej,
+ że ktoś wchodzi, patrzy jakie są problemy w zespole, jak to poukładać, robi swoją robotę i wychodzi, idzie albo do innego zespołu,
+ albo do innej firmy, albo jakiś innym procesem się zajmuje.
+ Tak. I to w ogóle widać. Ja przed tą rozmową przeanalizowałem dość mocno Big Tech.
+ Jest taki newsletter Pragmatic Engineer, gdzie właśnie ten temat niedawno był poruszony.
+ Jak robią projekty, produkty firmy technologiczne, te największe firmy technologiczne.
+ I okazuje się, że większość z nich odeszło od stricte Scrama Scrama, nie?
+ Zostali z agile, ale tak naprawdę zrobili pewną transformację. Zamiast Scram Masterów, jasne, dalej mają właśnie agile coachy,
+ ale zamiast Scram Masterów, przeszli w kierunku rol związanych z taką, z pomocą bardziej technologiczną już zespołu,
+ tak żeby mieć też osoby, które są powiedzmy z tej bardziej z branży, nawet często właśnie osoby techniczne, albo engineering manager,
+ albo ktoś taki jak staff engineer, a nad nimi tak naprawdę pojawia się rola product, product managera, nie PM, nie PO.
+ Nie project, tylko product.
+ Tak, nie project manager, nie product owner, product manager. I to jest taki najnowszy trend, nie?
+ Tak, i ja bym tu jeszcze dodał, że taką rolę Scram Mastera to mogą pełnić też team leadi, jeśli oni mają taką wiedzę,
+ a też wiem, że dużo osób ma na przykład certyfikaty Scram Mastera.
+ Natomiast jeszcze, żeby wrócić chwilkę wcześniej, to uważam, że Scram Master jest potrzebny na początkowym etapie kształtowania się zespołu.
+ A szczególnie, gdy tam są ludzie, którzy nie byli w Scramie albo nie pracowali, albo są świeży na rynku, bo też przecież takie zespoły mogą mieć juniorów,
+ którzy dopiero wchodzą na ten rynek IT i chcą poznać, jak to się, jak te procesy poskładać, jak to powinno działać, więc tam jak najbardziej.
+ Natomiast im ten zespół ewaluuje, im się bardziej poznaje, przechodzi przez różne swoje etapy kształtowania, sztormingu i tak dalej,
+ to później myślę, że ta rola już nie jest tak istotna, jeśli to wszystko działa, bo jeśli nie działa, to dalej musimy tam dużo czasu poświęcić,
+ żeby to układać, challenge'ować i tak dalej. Natomiast, tak jak powiedziałeś, później te role czy te odpowiedzialności mogą przejmować inne osoby,
+ tak jak właśnie według mnie team lead czy engineering manager, czy staff engineer.
+ Czyli faktycznie ten Scram Master ma dążyć do tego, żeby nie był potrzebny po prostu?
+ No chyba tak, chyba tak. Taki naturalny kierunek. No ale wiesz, prawda jest taka, w którymś momencie Big Tech spojrzał jeszcze na inny aspekt.
+ Ich cykl wydawniczy, właśnie to jest to, co mówiliśmy wcześniej, w szczególności tych dużych firm jest bardzo dynamiczny.
+ Nie wiem, czy przeglądaliście kiedyś proces developmentu, czy to Amazona, czy nawet Facebooka, czy Google'a. Oni opierają się o konkretne metryki.
+ Jedną z tych metryk jest częstotliwość deployowania kodu na produkcję i ile czasu zajmuje, żeby commit, który został dodany do repozytorium,
+ ostatecznie trafił na produkcję. I dosłownie sobie to mierzą. Wokół tego budują pewne procesy.
+ Ok, tylko tu jest jeszcze Adam pytanie, czy ten Scram cię w tym blokuje? W sensie, czy nie możesz w sprincie wdrażać kilka razy?
+ Bo wydaje mi się, że tak. I pytanie wiesz, w czym on przeszkadza, albo w czym cię blokuje?
+ To jest dobre pytanie. Dlaczego tak jest? Może to jest pytanie, które powinniśmy zadać właśnie komuś, kto bardziej zajmuje się tym strict Scramem.
+ Z tego, co ja zrozumiałem w przypadku BigTechu, to największą blokadą jednak jest to, że technicznie gdzieś na końcu powinniśmy mieć na koniec sprintu
+ wdrożone konkretne, gotowe funkcjonalności, gdzie BigTech bardzo często idzie wdrażanie już w rzeczy, które nawet jeszcze nie działają.
+ Chowają to za feature togglami, chowają to za feature flagami. To są rzeczy, które są totalnie niedostępne dla użytkowników,
+ ale już idą w tym, ale już mają to na produkcji, już mają pewność, że ten kod się nie wywali. W ogóle. Albo znaczy nie popsuje czegoś, co już działa.
+ To bardziej nie popsuje. Bo to, że się wywali, to racja. Nagle może tak być. Natomiast fakt, że już to mają wdrożone troszkę wcześniej.
+ I w tym właśnie, w takim procesie dla nich bardziej wartościowe było, żeby jednak mieć te osoby na techniczne blisko zespołu,
+ które mogą też w takim aspekcie codziennym pomagać, kierować, rozumieć ten proces związany z taką mocno rozbudowaną,
+ dojrzałą kulturą devopsową. Bo to tak naprawdę był kierunek, w którym, w którymś momencie sobie po prostu obrali.
+ I to mnie ciekawi, jak to wygląda w MoDiWo. Bo Marcin, ty jesteś inżyniering menedżerem.
+ Pytasz teraz o wdrożenia? Czy o samego skrama? Pytam bardziej o to, jak ten proces wygląda. Tak naprawdę, wiesz,
+ jaka jest obecnie twoja rola w zespole? To znaczy, ja w tej chwili opiekuję się czterema zespołami.
+ Moim zdaniem to już jest dużo. Optymalnie według mnie jest trzy i mniej, tak mi się wydaje.
+ Są to akurat zespoły z takiego obszaru post-salesa, można by powiedzieć, czyli gdzieś tam stoki, zamówienia, dostawy, zwroty.
+ I ja bardziej współpracuję wtedy z moimi team liderami. W sensie zespołami też. Znam się, wiem, kto tam pracuje,
+ jak ci ludzie wyglądają. Znamy się, co lubią, czego nie lubią. Bywam u nich na różnych ceremoniach skramowych.
+ Raczej wiem, jakie mają problemy, z czym się mierzą jako zespół, bo często jest tak, że wachlarz problemów.
+ W sensie jeden zespół ma jakieś problemy osobowościowe, ktoś tam się nie może dokadać, albo ktoś się nie lubi,
+ albo ktoś chce w ogóle coś robić innego, bo to, co tam robi, mu nie pasuje. Inny zespół ma problem, że nie ma takich narzędzi,
+ których potrzebuje, albo ma problem z jakimś dostawcą zewnętrznym, z którym się integruje i tam są konflikty czy problemy.
+ Także to jest naprawdę całe spektrum. No i moja praca polega głównie na tym, żeby tworzyć to środowisko lepsze,
+ żeby wiedzieć, co powinniśmy zrobić, do czego dążymy i żeby też, nie tylko żeby ja to wiedział, ale żeby moje zespoły wiedziały
+ i żeby wiedziały w tym sens. Czyli ja bardzo lubię to, żeby zespoły wiedziały, dlaczego coś robią.
+ Dlaczego na przykład nasza roadmapa w dostawach wygląda tak, a nie inaczej. Jakie my mamy korzyści jako firma,
+ co nam to przyniesie i co będzie, jak tego nie zrobimy albo zrobimy coś innego w zamian. To jest taka bardzo podstawowa sprawa,
+ więc jak już się domyślacie, też blisko pracuję z product ownerami, z dyrektorami produktu, bo pracujemy nad taką wspólną roadmapą.
+ No i też jeśli realizujemy projekty takie strategiczne, które przecinają kilka domen, bo często tak jest, że jeden projekt przecina kilka domen,
+ więc nie da się zrobić tylko w jednym kawałku, a drugi nie. No to też moim zadaniem jest sprawić, żeby te wszystkie domeny się o tym dowiedziały,
+ żebyśmy współpracowali z osobami, które są nam potrzebne przy tych projektach, żeby tych wszystkich ludzi połączyć,
+ żebyśmy wypracowali jakąś jedną koncepcję, czy to procesową, czy to też techniczną, taką związaną z architekturą.
+ No ale wtedy już wiadomo, zdaje się bardziej na tych moich team leadów czy specjalistów, którzy są w zespołach, bo oni są jednak bliżej jeszcze technologii.
+ No i jeszcze kolejnym takim zadaniem moim jest to, żeby te kompetencje były adekwatne do tego, co robimy, czyli żebyśmy mieli odpowiednich ludzi
+ z odpowiednimi technologiami do tego, co chcemy zrobić. I to są takie główne ramy, w których się poruszam, natomiast też jak robimy projekty,
+ które dotykają zewnętrznych dostawców, firm, które dostarczają nam jakiś soft, jakieś API albo piszą dla nas specjalnie jakiś soft pod jakiś feature,
+ to też ja się z nimi komunikuję, ja gdzieś czuwam, czy to idzie w dobrym kierunku, jeśli tam są jakieś problemy, to też je rozwiązuje.
+ Także no tutaj widzicie, jest taki cały przekrój od trochę people managementu, przez architekturę, przez roadmap, przez produkt.
+ Natomiast mam wrażenie, że to jest właśnie taka ścieżka bardziej menedżerska, stricte. To nie jest ścieżka, gdzie osoba, pomimo że w nazwie jest engineering,
+ że ktoś może oczekiwać, że nie wiem, będzie dużo kodu pisać, bo przez cały czas jak powiedziałeś, to ani raz nie padło to stwierdzenie.
+ Tak, tak, a to możemy poruszyć, tylko to znowu jest tak, że w różnych firmach jest inaczej, natomiast wydaje mi się, że taka właśnie, tak powiem inaczej,
+ widziałem definicję engineering managera, gdzie pisanie kodu to było od 0 do 30%. U nas jest to 0%. I domyślam się, że w większości firm,
+ gdzie ta ścieżka jest typowo menedżerska, a spotkałem się na przykład w bankach też tak jest, że tam nie ma pisania kodu, a w niektórych firmach,
+ gdzie ten engineering manager ma jeden zespół mały, mały to powiedzmy do 10 osób i jest bardziej traktowany jak team lead, gdzie ten zespół właśnie nie ma
+ team leada, ani tech leada, to tam jak najbardziej ten kodzik pisze i nawet jest to wymagane, czyli czasem w ofertach oni od razu, niektóre firmy mówią hands-on,
+ czyli tak, czyli ten engineering manager na pewno będzie ten kodzik pisał. Natomiast jeśli o moje dotykanie kodu, to w tej chwili ograniczało się to do robienia
+ code review, choć od tego już też odszedłem, bo już coraz dalej jestem od tej technologii.
+ Ja zobaczyłem właśnie też takie ciekawe analizy i nawet z naszego doświadczenia, Andrzej, widzę, że w zależności od skali projektu, im większy projekt,
+ im bardziej rozbudowany, tym mniejsze prawdopodobieństwo, że właśnie taki engineering manager, u nas to się nazywa bardziej team leader,
+ że w ogóle będzie... - Team manager. - Team manager, przepraszam, team manager, że w ogóle będzie dotykać kodu. Jasne, code review jeszcze robią,
+ natomiast to code review też wtedy jest bardziej specyficzne, bo ty też jesteś w stanie wyłapać bardziej aspekty biznesowo-domenowe niż stricte techniczne,
+ tak mi się wydaje. - Tak, w moim przypadku właśnie ta inżynieria się przydaje w tym, że jak przychodzi, powiedzmy, biznes szeroko pojęty, czy ktoś z produktu
+ i mówi, mamy takie plany, to chcemy, będziemy robić to, to ja od razu, moja wiedza pozwala mi stwierdzić, jakie mamy ograniczenia, czy w ogóle jesteśmy w stanie,
+ czy my musimy coś z tym zrobić, czy potrzebujemy kompetencji, czy jeszcze dodatkowych technologii, czy dodatkowych narzędzi i tak dalej.
+ I później jeśli idziemy w tym kierunku, to moją rolą znów jest tworzenie tego środowiska, czyli na przykład zapewnienie tych narzędzi,
+ czy tej technologii, która będzie nam potrzebna, czy takiego składu osobowego, którym jesteśmy w stanie ten problem rozwiązać albo ten feature dowieźć.
+ Natomiast zgadzam się też z tym, co powiedziałeś właśnie, że w niektórych to będzie 30%, bo w projektach takich start-upowych widzę,
+ że jeżeli jest engineering manager, to zazwyczaj to właśnie jest hand-on. - Tak, i tam to się bierze chyba ze skali, bo też spotykam właśnie firmy,
+ które jak dopiero zaczynają budować te zespoły, budować tę strukturę, to jak najbardziej od razu mówią, no wiesz, no ale teraz nie masz za bardzo kim zarządzać, tak?
+ Czy tworzyć dla tego środowiska, więc ty musisz pomóc w tym kodzie, w tej architekturze bliżej. - Ty nawet sam powiedziałeś, u was struktura,
+ ona jest bardziej rozbudowana niż się wydaje, bo jest zespół deweloperski, który ma team leader, który tak naprawdę podlega pod engineering managera
+ i te warstwy są tak widoczne już. - Tak, to chodzi o to, wiecie, wszystko, żeby mieć, móc obsłużyć wszystkich swoich podopiecznych,
+ czyli żeby nie było tak, że jedna osoba ma pod sobą 30 osób i ona nie jest w stanie zająć się każdym, poznać każdego problem i tak dalej, bo to jest fizycznie niemożliwe.
+ - Tak, ale właśnie to, wydaje mi się, że to jest taki naturalny kierunek tej ewolucji tego zespołu i ewolucji jak to wygląda, bo jest taki framework do mierzenia
+ wydajności zespołów, nazywa się space i jednym z obszarów, jednym z takich pionów, które jest mierzone jest zadowolenie osób z bycia w projekcie
+ i zadowolenie osób bycia w firmie. To się bierze pod uwagę po prostu i teraz na 100%, coś co u nas zauważyliśmy, że jeżeli jedna osoba ma pod sobą właśnie 30 osób,
+ nazwijmy to, to zadowolenie naturalnie jest mniejsze niż ma tych osób na przykład 10-15, kiedy może więcej czasu poświęcić na każdą z tych osób,
+ przeprowadzić rozmowy, być bliżej po prostu. I ta struktura w którymś momencie naturalnie powstaje właśnie po to, żeby rozwiązać ten problem tej, nazwijmy to, dostępności.
+ Twój czas jest ograniczony, nie jest z gumy, chyba że zmienimy planetę, na której będziesz, to wtedy doba trwa dłużej, ewentualnie krócej w zależności od tego, w którym kierunku pójdziemy.
+ Albo wiesz te słynne nadgodziny, gdzie tam w żarcie było, no ja mam już 5 lat doświadczenia, ale jak Pan od dwóch lat pracuje, nadgodziny.
+ Dokładnie, tak też może być, natomiast nie idziemy w tym kierunku, to nie jest cel.
+ Można mieć jednak ten work-life balance. No dokładnie, ale powiedziałeś też w fajną rolę, że macie kogoś takiego jak team lead i rozumiesz, że to jest właśnie osoba już bardziej techniczna w zespole,
+ która pilnuje pewne takie aspekty stricte techniczne. Ale właśnie on już kodzi? I to zależy znowu. W większości zespołów tak, team lead normalnie pracują przy kodzie,
+ bardzo blisko tworząc feature'y, natomiast to zależy znów od tego jakie problemy albo jakie kompetencje ma zespół, bo niektóre zespoły są bardzo silne technicznie,
+ ale na przykład nie tworzą zespołu i tym, czyli tak dużo kompetencji miękkiej, team leader musi właśnie poświęcić trochę na te rzeczy takie, które miał Scrum Master powiedzmy wcześniej,
+ jeśli tego Scrum Mastera nie ma, czyli poukładać różne procesy, popracować nad kontraktem zespółowym na przykład na co się umawiamy, czego od siebie wymagamy, jak chcemy pracować,
+ aniżeli ten kodzik powie, że on ma super seniorów, którym zdeleguje jakiś temat, jakiś feature i wie, że oni to dobrze zrobią, on tylko ewentualnie zobaczy,
+ czy tam służy radom, pomocom, czy chce tylko wiedzieć jak to rozwiązanie będzie wyglądać. A gdzie nie gdzie jest tak, że on jednak koduje dużo.
+ Na przykład połowę swojego czasu albo i więcej, bo to lubi, bo może ma troszkę słabszych tych ludzi w zespole, bo może na przykład ma więcej juniorów i, powiedzmy,
+ musi z kimś per programming robić co drugi dzień i tak dalej.
+ - Ale to jest team leader zawsze przypisany do projektu, nie? Taki team leader nie będzie miał kilku projektów, rozumiem, tak?
+ - Nie, to jest team leader przypisany do zespołu, a zespoły są domenowe, czyli tak powiedzmy produktowe. I zespoły mogą rozwijać różne projekty, ale z jednej swojej domeny.
+ - I wydaje mi się, że właśnie, że ten opis, on po części pokrywa się z tym, co obecnie na rynku nazywa się staff engineer.
+ Mam dziwne przeczucie, że to jest w pewnym stopniu ta rola, patrząc na to, że to jest właśnie ta druga ścieżka, o której mówimy, nie?
+ Bo engineering manager jest stricte ścieżką menedżerską, natomiast jest też ta ścieżka bliżej technologii, związana właśnie z kierunkiem, że okej,
+ w którymś momencie zarządzasz, zarządzasz, wspomagasz zespół, wspomagasz zespoły, ale dalej jesteś na tyle bardzo blisko technologii, mimo wszystko.
+ - To jeśli chodzi o moje zdanie, no to tak, na pewno engineering manager jest ścieżką menedżerską, co sam drugi człon w nazwie skazuje i później pewnie idzie się bardziej na stanowiska dyrektora,
+ który ma kilka na przykład, kilku engineering managerów pod sobą, a później pewnie jakieś VP czy CTO i tak dalej. Natomiast jeśli chodzi o tego team leader,
+ to uważam, że on może jeszcze iść w dwie strony, czyli jeszcze może skręcić w menedżerską ścieżkę, jeśli to go kręci i to lubi i woli taki bardziej people management uprawiać.
+ A jeśli woli być bliżej technologii, to możemy to tak trochę nazwać jako staff engineer i później właśnie w kierunku jakiegoś principal software inżyniera iść.
+ Ja się zgadzam, bo to jest fajne to, co powiedziałaś, że właśnie w którymś momencie można powiedzieć, że to jest taka otwarta księga, otwarty kierunek, w Google'u mieli ten problem przez jakiś czas.
+ Że jeżeli ktoś wybrał sobie złą ścieżkę i ostatecznie w projekcie robił rzeczy z tej drugiej ścieżki, no to na jakichś takich performance reviews czy coś w tym stylu były problemy.
+ To znaczy ja jeszcze bym tutaj tylko zaznaczył, że to też nie jest tak, wiecie, na stałe, bo znam osoby i nawet ostatnio taką osobę zatrudnialiśmy,
+ kiedy była ostatnio menedżerem i tak dalej, a teraz znowu wróciła sobie na przykład na stanowisko seniora, bo chce być blisko kodu, chce dalej się rozwijać w nowych technologiach i tak dalej.
+ Ja myślę, że to jest warto powiedzieć, w szczególności tym takim nowym osobom, które nas słuchają i osobom, które dopiero wchodzą do IT. W IT istnieje coś takiego, jak możliwość powrotu do poprzedniego stanowiska
+ albo do stanowiska, które nas bardziej kręci. To nie jest kontrakt, który podpisuje, to nie jest cyrograf, który podpisujemy kerfiołom i od teraz na zawsze już zostajemy.
+ Bez problemu w większości firm, które znam, da się coś takiego osiągnąć.
+ Tak i też to jest fajne, jest inaczej niż w instytucjach państwowych, gdzie tam jak pieniesz się w szczebelkach, to też więcej zarabiasz, bo w naszej myślę branży można tak samo zarabiać
+ na stanowisku menedżerskim jako i specjalisty jakiegoś inżyniera czy dewelopera.
+ Ale to fajnie, że o tym mówisz, bo wiele osób myśli, że właśnie jest duża dysproporcja w zarobkach pomiędzy tymi dwoma ścieżkami, a to nie jest prawda.
+ To w zależności od tego, na którym poziomie szczebelka w danej ścieżce jesteś, to tak naprawdę to są role, które generalnie są na tym samym poziomie w którymś momencie.
+ To jest różnica obowiązków, a nie wynagrodzeń technologii.
+ Natomiast chyba te wynagrodzenia, wydaje mi się, że trochę działają tak, że im więcej odpowiedzialności masz, tym teoretycznie powinieneś więcej zarabiać.
+ Ale ja nie mówię, czy tu masz więcej odpowiedzialności za ludzi, czy za kod, za technologię, ogólnie chodzi o więcej odpowiedzialności.
+ Ja się z tym zgadzam. To dokładnie o to chodzi. Więc naturalnym jest, że jeżeli ci kręci technologia, to prawdopodobnie będziesz chciał iść w tę ścieżkę jakichś team lead, lead developer,
+ potem ktoś w stylu staff, inżynier, potem jakiś principal i tak dalej, i tak dalej. Idziesz naturalnie tym kierunkiem.
+ Natomiast w dowolnym momencie, jeżeli nagle stwierdzisz, że w sumie tak widzę, że ja to bardziej tymi ludźmi się zajmuję, a nie technologią, no to szybki switch.
+ Iś na menadżera, dokładnie. - I to zależy, wiesz, co większą satysfakcję ci przynosi. Czy to, że ty wypuścisz nowy kodzik, on zadziała, i tak dalej,
+ czy na przykład to, że widzisz, że ludzie się rozwijają, są zadowoleni z pracy, lubią przychodzić do pracy, i tak dalej, nie?
+ - Ja słyszałem takie fajne właśnie określenie, że powinieneś sobie wyobrazić, wiesz, statek kosmiczny, który leci w kosmos i się zastanowić,
+ która rzecz by ci najbardziej sprawiła ci największą radość, nie? Czy zaplanowanie całego tego lotu, czy kierowanie tym statkiem, czy, wiecie,
+ czy budowanie tego statku. - Jak zaczęłeś to mówić, to się bałem, że pójdziemy w kierunku, że powinieneś sobie wyobrazić, co będziesz robić za piłką.
+ - Jakim zwierzęciem będziesz. - No i to jest, widzicie, i teraz chyba właśnie tego pytania już się w IT nie zadaje na rekrutacjach,
+ no bo tak jak powiedzieliśmy, to może być różnie. Teraz jestem menadżerem, a za 5 lat będę chciał być inżynierem, ale za 2 lata może mi się
+ znudzić, bo znowu stwierdzę, że chcę być architektem, bo bardziej idę w tych. - No dokładnie tak jest, nie? Ja znam osoby, które w ciągu 3 lat zmieniały,
+ tak na prawdę, kierunek 2 razy i to jest ok, nie? - Tak, no robisz to, co ci sprawia radość, a jeżeli coś ci sprawia tę radość, to będziesz w tym po prostu lepszy, nie?
+ Nie robisz tego na siłę. - I to chyba zahacza też o ważny problem, który ogólnie się w naszej branży pojawia, czyli tego wypalania zawodowego.
+ I dzięki temu myślę, można tego uniknąć, bo możesz jednak robić znowu inny temat, inne rzeczy, które ci sprawiają radość.
+ Jak najbardziej. No ale właśnie powiedziałaś ciekawą rzecz, że właśnie ten inżyniering manager może właśnie być tą osobą, która wspomaga ludzi,
+ można powiedzieć odblokowuje ich potencjał, nie? Tak twoim zdaniem, jakie cechy powinien mieć inżyniering manager? Gdybyś na przykład tak spojrzał na kogoś
+ i ktoś powiedział "Ej, Marcin, bo ja bym chciał kiedyś zostać takim IM-em". - Chciałbym być taki jak ty. - Chciałbym być tobą.
+ Nie, no myślę, że się nic nie chce mi naśledować. Natomiast wiecie, to znowu wynika z tego, że tutaj bliżej ludzi pracujesz, czyli moim zdaniem ważną cechą
+ to jest taka empatia. Czyli mieć takie indywidualne podejście do każdego, patrzeć na jego potrzeby, na jego problemy. Wiecie, nie wiem, powiedzmy,
+ dają jakąś hipotetyczną sytuację. Firma daje jeden dzień zwolnienia lekarskiego, możesz wziąć taki. A ktoś przychodzi i mówi "Słuchaj, no jestem dzisiaj".
+ Nie nadaję się kompletnie, ledwo patrzę, czy mogę drugi dzień z rzędu być na tym zwoleniu. No i jeśli ty masz taką sobie empatię i wiesz, że ten człowiek
+ nie kłamie, masz do niego zaufanie, to jak najbardziej. To po pierwsze, czyli ta empatia do ludzi. Po drugie, to już teraz wymieniłem przy okazji, czyli zaufanie.
+ Czyli myślę, że powinien ufać ludziom. Tak z definicji. Jeśli ktoś jest taki cały czas podejrzliwy, nie ufa, on myśli, że go wszyscy oszukują, to ja myślę,
+ że daleko nie zajedzie, bo wydaje mi się, że jeśli ludziom dajemy autonomię, to jest też w książkach o motywacji bardzo często napisane,
+ to wam podpowiem, to oni pracują efektywniej, bo oni wiedzą, oni dążą do tego, co chcą zrobić. Im to sprawia satysfakcję i nie musisz nad nimi wiedzieć,
+ stać z batem i ich poganiać albo być takim, czy ty na pewno to zrobiłeś, czy ty tam mnie nie oszukujesz i tak dalej. Także to są myślę, że dwie takie cechy.
+ No a w dobie tego, gdzie idziemy jeszcze w tym kierunku zespołów, to powinien być takim teamplayerem. W sensie, jeśli chodzi o menadżersko,
+ to żeby nie bał się delegować zadań, czyli rozkładać ich na cały zespół czy na swoje zespoły. Żeby nie brał wszystkiego sam na siebie i później się nie wyrabiał.
+ Czyli taka umiejętność delegowania, dzielenia się obowiązkami. Tak, o ile to jest możliwe, bo nie zawsze to jest możliwe, bo nie zdelegujemy komuś
+ jakiegoś trudnego zadania, gdzie wiemy, że on w tej technologii się nie zda, raczkuje i tak dalej, albo nie zdelegujemy mu jakiegoś dużego kluczowego tematu biznesowego,
+ gdzie wiemy, że on nie zna tych ludzi, z którymi powinien się skomunikować, nie miał jeszcze styczności np. z jakimiś umowami, z jakimiś SLA, coś, a my mu powiemy, zajmij się tym.
+ Nie no, super pomysł, bierzesz na, do sprintów rzucasz komuś zadanie, że tłumacz, ogarnąć fakturki, znegocjować tą umowę.
+ No to nie, to nie, tak.
+ A my po prostu wtedy, jak to jest Scrum Master, nie? Usuwamy się w cień.
+ Wszystko adekwatnie do umiejętności, tak?
+ No ale właśnie powiedziałaś też fajną rzecz znowu, że to nie są tylko, bo teraz głównie padły umiejętności takie miękkie, umiejętności takie zarządcze,
+ ale też menedżerskie, ale właśnie zahaczyliśmy o ten biznes i mam dziwne przeczucie, że ten właśnie engineering manager musi mieć takie zrozumienie biznesu,
+ w którym operujecie, na troszkę prawdopodobnie innym poziomie, nie?
+ Musi trochę rozumieć i musi rozumieć, jak ten biznes działa i mieć taką głębszą wiedzę domenową.
+ Nie, jakie tam procesy pod spodem są, czego np. oczekuje logistyka, czego transport, jak oni pracują, bo my to robimy np. dla nich, tak?
+ Żeby coś przyspieszyć, czy coś jakby speformować, żebyśmy więcej zarabiali na jakichś rzeczach, ale musimy wiedzieć, jak ten biznes tam pod spodem działa.
+ A technologia? Gdzie w tym wszystkim jest technologia?
+ Technologia jest na tym etapie, w którym też wspominałem projektów, tak? Czyli jeśli dostajemy road mapę, mamy jakiś projekt, który przecina kilka domen,
+ to później, żeby zaprojektować coś technologicznie, jakieś rozwiązanie, to oczywiście nie robię tego sam, tylko powiedzmy, zbieramy się z team leadami czy z jakimiś seniorami,
+ bo to, że jesteś team leadem nie określa tego, że tylko ty możesz brać udział w projektowaniu jakiejś architektury.
+ No i tam takie rzeczy wypracowujemy, także jak widzicie, z mojej perspektywy to jest bardziej z lotu ptaka, w sensie przychodzimy, siadamy,
+ rozkminiamy, co nam potrzebne, jaki proces, co chcemy zrobić. I ja jestem też trochę na zasadzie takiego challengera, nie?
+ Czyli na przykład mówię, a czy nie możemy tego prościej, a czy nie możemy użyć takiej technologii zamiast takiej, a czy nie możemy skorzystać z gotowego softu,
+ bo może to nam przyniesie jakieś tam szybsze zyski, nie?
+ To teraz właśnie, czy twoim zdaniem ta znajomość, ten background technologiczny tutaj jest istotny, czy na przykład inżyniering menedżerem można zostać bez takiego stricte,
+ bo wiesz, ty wychodzisz tak naprawdę z roli bycia full stackiem, nie? Więc z takiego bardzo szerokiego.
+ Czy, jeżeli masz się zajmować na przykład całym zespołem, całym zespołem produktowym, to musisz być, nie wiem, właśnie kimś z developerów,
+ czy tak naprawdę to może być dowolna osoba z zespołu, żeby zostać takim inżyniering menedżerem?
+ Wiesz co, jeśli chodzi o stricte inżyniering menedżera, to jednak musisz mieć ten background technologiczny, co sama też znowu nazwa na to wskazuje,
+ no bo ciężko, żebyś challenge'ował jakieś rozwiązanie techniczne, gdzie ty się nie wywodzisz z tej technologii, ale na przykład nie musisz być z danego języka.
+ Wiesz, jeśli ja mam jakąś wysokopoziomową architekturę, to ja nie muszę wiedzieć, jak tam w Java dokładnie to zakodzić czy w PHP-ie.
+ Mogę mieć zespoły Java'owe jak najbardziej, ale tą architekturę będę umiał gdzieś pokończyć.
+ Tak jak sam powiedziałeś, helicopter view, taki lot ptaka.
+ Tak, bo ja już się nie wdaję w ten sam kodzik, tylko bardziej ten poziom wyżej, na jaką komunikację zastosujemy, czy na przykład mamy bezpieczeństwo danych,
+ czy tam musimy coś w tej kwestii jeszcze zrobić.
+ To, jak to będzie w środku, to totalnie nie ma znaczenia tak naprawdę. Ważne, że tutaj mamy wysoką dostępność, tutaj mamy wydajną komunikację,
+ ja wiem, tu użyjemy jakieś kolejki czy coś, koniec. Tyle mnie interesuje.
+ Tak, tak. Więc technologicznie, inżyniersko od tej strony, natomiast nie musi, wiecie, jak mamy zespoły, to jeśli ja jestem z PHP-a,
+ to równie dobrze mógłbym zespołami Java'owymi też kierować, opiekować.
+ Więc dla mnie można powiedzieć, że wy trochę musicie mieć takiej wiedzy architektonicznej tak naprawdę, że to tak trochę przecina się w tym kierunku.
+ Tak, to bardziej ta inżyniera właśnie skupia się tu o tą architekturę niż już sam kodzik.
+ Ale to znowu to jest tak, jak powiedzieliśmy na początku. Jeśli ty chcesz kodować, to musisz znać ten język, albo sprawdzić code review,
+ to musisz znać ten język, bo jak będziesz sprawdzał code review z Java, jak ty nigdy Java nie widziałeś.
+ W sumie ciekawe, czy się tak da. Dostajesz kodik z Java albo z jakiegoś Eliksira, żeby było bardziej egzotycznie.
+ I patrzysz i mówisz "okej". Ok, będzie dobrze. Grażliwy temat Adam z tym Eliksirem, ale to sobie zostawimy.
+ No dobra, ale wiesz, trochę musisz tam wiedzieć, bo potem finalnie to ty odpowiadasz przed zarządem, tam inwestorami i tak dalej, nie?
+ To znaczy, jeśli wiesz, chodzi o firmę taką produktową jak naszą, nie o Software House, to bardziej odpowiadam przed moim dyrektorem.
+ No, to przed dyrektorem, nie? To rozwiązanie w ogóle działa, tak? Albo czy w ogóle je dowieźliśmy.
+ Tak, coś się tu wymyślił. Przecież miałeś nad tym zapanować.
+ To później raczej do mnie sądzę.
+ Także to zaufanie w dół musi być bardzo, bardzo duże wtedy, nie?
+ Zgadza się. Ale to też jest, wiesz, łatwiej, jak na przykład sam sobie dobierasz ludzi.
+ Bo ja w wielu przypadkach w Modivo sam rekrutowałem różnych team leadów i seniorów, no i mam do nich zaufanie, bo się poznaliśmy,
+ bo dobrze nam się rozmawiało, bo widziałem, jaką mają wiedzę, czy miękką, czy techniczną.
+ Także to też jest inaczej niż jak dostajesz jakiś zespół, co już działa stałe i ty dopiero ich poznajesz, niż jak sobie budujesz ten zespół.
+ Tak. I właśnie o to chciałem zapytać. Czy właśnie ten aspekt tutaj rekrutacji na twoim stanowisku jest też...
+ Tak, jak najbardziej. To jest bardzo duży, szczególnie jak budujesz te zespoły na początku.
+ To jednak tam poświęcałem z połowy mojego tygodnia na początku, no, same rekrutacje, tak? Jak nie więcej.
+ Ja nie chcę tu kłamać, bo nie liczyłem procentowo, ale było to większość.
+ No tak, no ale musisz zbudować zespół, za który ty będziesz ręczył tak naprawdę.
+ No zgadza się, tak. I to naprawdę działa, bo nie wiem, jakby macie jakieś podejście do rekrutacji, ale często ja na rekrutacji mam tak,
+ że już wymienię dwa, trzy zdania i ja wiem, że już osobowościowo pasujemy, że jest to flow, że czasami umiemy zażartować na tym samym poziomie.
+ I później, jeśli jeszcze się te techniczne aspekty zgadzają, to jest...
+ To bardzo szybko widać kulturowo, czy się dogadujecie. Jeżeli jest chemia, to po pierwszych pięciu minutach jesteś pewien, że wiesz,
+ ok, że jeżeli technologia nie zawali, to jesteś w stanie pracować.
+ Tak, zgadza się. I takich ludzi też zatrudniałem i zatrudnialiśmy, więc dobrze się pracuje.
+ Ale tu widać, że w wielu firmach teraz właśnie ten culture fit jest bardzo istotny. Dlatego właśnie fajnie, jeżeli menedżer sam zatrudnia sobie
+ ludzi, sam buduje ten zespół, o wiele trudniej rzeczywiście jest, a takie sytuacje też są, no nie ukrywajmy, że przejmujemy zespół po kimś, nie?
+ No i wtedy tak naprawdę ten aspekt takiego przekazania tej wiedzy, kto ma jakie mocne umiejętności, kto jest jakim typem osoby...
+ Co na kogo działa, tak.
+ Tak, to jest istotne, żeby coś takiego coś posiadać.
+ Co kogo motywuje.
+ Natomiast no, tu widać, że rolą inżynier... inżynier... inżyniering menedżera jest tak naprawdę, powiedziałbym, bycie takim... to jest chyba modne słówko dalej.
+ A servant leader, tak, że nie jesteś tym takim bacikiem za zespołem do przodu, tylko jednak można powiedzieć, że idziesz razem z nimi
+ i tak naprawdę budujesz to, prowadzisz ich, motywujesz, żeby...
+ Nie, ja na pewno, wiecie, ja na pewno nie jestem osobą, która coś komuś nakazuje, która wymyśla, jak coś ma być i tak róbcie, to nie, to w ogóle nie jest ta rola
+ i na pewno nie ta kultura pracy też motywu, tak?
+ Wydaje mi się, że większość firm jednak idzie teraz w tym kierunku, żeby odejść od takiego... bo to jest prawda, nie, że osoby, które mają autonomię, będą wydajniejsze.
+ Natomiast jednocześnie, żeby tą autonomię mieć, to my musimy mieć zaufanie do tych osób, nie?
+ Że to musi działać w dwie strony, nie? Bo inaczej, jeżeli można dostać autonomię, ale ty nie będziesz komuś ufać, to ta autonomia nie będzie autonomią.
+ Ale to szybko, to szybko wychodzi na jaw, tak? Jak gdzieś jakiś temat delegujesz, czy na coś się umawiacie i ktoś widać, że dowozi, że cię nie zawiedzie,
+ to bardzo szybko się ujawnia. Albo też w drugą stron, nawet jak powie "Słuchaj, Marcin, zapomniałem o tym" albo "Nie wiem tego, pomóż mi" i tak dalej,
+ to też jest bardzo, bardzo istotne, tak? Żeby tą prawdę jednak mówić, cokolwiek byś widział.
+ Tak, takie zaufanie do powiedzenia, nawet jeżeli jest coś nie po naszej myśli, albo czegoś nie wiemy, to też pokazuje, jak istotne właśnie jest budowanie
+ tej takiej komunikacji manager ze swoim zespołem, z pracownikami, nie? I to tym bardziej pokazuje, jak ważna jest ta rola w postaci, jak ważne są te takie aspekty,
+ powiedziałbym właśnie, miękkie, nie? Bo gdybyś był typowo techniczną osobą, wiesz, zamknięty w piwnicy, w developer i nagle ktoś do ciebie tak przyszedł,
+ to co odpowiesz? A co mnie to obchodzi? Nie, to by nie zadziałało, myślę. Ten manager jednak jest stricte, większość to jest people management, a mniej ta technologia.
+ Ale ta technologia jak najbardziej jest i ta inżynieria się przydaje, a jeszcze kończąc ten wątek właśnie prawdy, to ja zawsze później zastanawiam się nad sobą.
+ W sensie, jak, wiecie, przyjdzie jakaś osoba i powie na przykład, że nie wie, jak coś zrobić, albo nie umie, albo zawaliła, bo coś, to ja się zastanawiam,
+ czy ja dobrze to przekazałem, czy ja na pewno dobrze to wytłumaczyłem, czy ja mogłem jednak coś więcej zrobić, żeby takiej sytuacji nie było.
+ I na tym chyba jakby teraz polega to nowoczesne tak jakby liderowanie, tak?
+ I trzeba odpowiednio delegować tak naprawdę te zadania, nie?
+ I myślę, że tym aspektem tak naprawdę możemy zamknąć ten temat, bo to jest świetne podsumowanie, jak wygląda nowoczesne tak naprawdę podejście do tworzenia zespółów.
+ Znaczy, mi się tu jeszcze jeden aspekt wpadł do głowy, o którym nie powiedzieliśmy, to jest jeszcze to, że taki engineering manager ma budżet, zarządza budżetem,
+ czyli i budżetem w swoich zespołach, jaki ma budżet na te zespoły, żeby dopasować odpowiednie kompetencje, odpowiednie osoby,
+ ale też na przykład budżet właśnie na rzeczy, które robimy, powiedzmy z innymi firmami, gdzie na przykład jakaś firma X robi dla nas jakąś część softu
+ i wystawia nam na przykład fakturę i ten engineering manager musi wiedzieć, czy ta faktura jest poprawna, czy może ją zaakceptować, czy oni dowieźli to, na co się umawialiśmy itd.
+ Więc tu on też musi gdzieś tą technologię mieć z tyłu głowy, oczywiście może to zdelegować, powiedzieć słuchaj drogi zespole, czy możecie sprawdzić to, na co się umawialiśmy,
+ czy ta firma nam dowiozła, tak? Ale on tu tym budżetem jednak zarządza.
+ Czyli dla mnie to tak właśnie jest ten pion taki biznesowy też, nie?
+ Bo już team leader u nas nie zarządza budżetem, on nie ma wiedzy, nie?
+ I to wydaje mi się, że nawet to jest dość, tak wiesz, na logikę to ma sens, bo ścieżka technologiczna bardziej, bliżej kodzenia,
+ kontra ścieżka biznesowa, menedżerska i to jest naturalne, że im bardziej idziemy w technologię, tym mniej tak naprawdę wiemy o tych aspektach finansowych.
+ Podejrzewam, że wiemy o aspektach związanych, nie wiem, z kosztami chmury, bo musimy je optymalizować, ale nie musimy znać kosztów wszystkich kontraktorów, których mamy, nie?
+ Na przykład, wiesz, zdarzałem się takie sytuacje, że masz z kimś rozmowę, rekrutację, on jest super i tak, ale później mówisz, no nie no, on jest za drogi, nie mamy tyle pieniędzy.
+ Chciałbym go, no ale mi się to nie zepnie, tak?
+ No tak, no i to naturalnym jest, że tak naprawdę to jest po twojej stronie, natomiast to też jest duża odpowiedzialność właśnie, nie?
+ Mówisz, bo to ty tak naprawdę zarządzasz tym. Myślę, że w IT najtrudniejszym tematem to nie jest właśnie zrekrutować kogoś, tylko że potem to ty musisz summa summarum sprawić,
+ żeby twoje słupki się zgadzały.
+ To też.
+ I wiele osób sobie nie zdaje może nawet z tego sprawy, jak bardzo takim ciężkim tematem jest zbilansowanie budżetu, żeby wszystko było okej.
+ Zgadza się tym bardziej, że pracujesz w firmach, które chcą zarabiać, a nie żeby wydawać pieniądze dla samego wydawania.
+ No tak, dokładnie. To jest oczywiste, nie? Więc tym bardziej tak naprawdę to spycha nam menedżera, engineering manedżera w taką, nazwijmy to rolę biznesowo,
+ biznesowo z dużą ilością kompetencji miękkiej, gdzie ta technologia jest istotna, ale takim, ja wyjąłem, takim parasolem trochę jest, takim elementem, okej, high level,
+ że musimy wiedzieć, jak to tak naprawdę tutaj zrobić.
+ No i tu pytałeś o te cechy, to znowu, jeśli cofamy się do budżetu, to tu jest cecha negocjacji. Jeśli ktoś jest dobrym negocjatorem, umie się w tym poruszać w tym świecie, to to też.
+ Tak, to też ten moment teraz wszyscy odpalają ten, na YouTubie był taki film, tylko teraz nie pamiętam z kim, chyba właśnie negocjator się nazywał.
+ [śmiech]
+ Wszystkie ubiedności stamtąd wyciągnąć, zanotować na karteczkę.
+ Teraz piszemy do czata GPT i się go pyta, że jak wynegocjować?
+ To nie racja. Przygotuj mi argumenty do negocjonowania wynagrodzenia.
+ Jak obniżyć wartość tej faktury?
+ Ale to też są takie rozmowy, prawda? Czy jeśli chodzi o feedback, czy właśnie rozmowy dotyczące wynagrodzenia, że ktoś przychodzi z prośbą o podwyżkę, tak?
+ No tak, tak właśnie tak podejrzewałem, że jednak ten kierunek, skoro tu mamy już finanse, to że właśnie engineering manager jest tą osobą, do której się uderza w tych tematach, a nie raczej team lead.
+ Team lead może co najwyżej jest tak naprawdę, może, na pewno jest wkładem dla Ciebie, żeby ok, to teraz Ty mi powie coś więcej o tej osobie,
+ albo może też to zainicjować ze swojej strony, prawdopodobnie, nie? Ale na pewno nie jest osobą, która wtedy się będzie decydować, skoro nawet nie wie, jak wygląda kwestia budżetu w tym momencie.
+ Tak, albo właśnie wszelkie rzeczy związane z umowami i tak dalej, że coś chce ktoś zmienić, albo coś ma być inaczej i tak dalej, dogadane, to też wszystko engineering manager, nie?
+ Wiesz, jak ja tak słucham, to stwierdzam, że w sumie zamieniłeś jednego ninja na innego ninja.
+ No, trochę tak jest, ale to są, widzisz, znowu inne wyzwania po prostu, które inną satysfakcję przynoszą na tym etapie akurat życia.
+ No i to widać, że tak, siedzimy tu trochę, widzę z jakim uśmiechem, o tym opowiadasz, więc domyślam się, że sprawia Ci to satysfakcję.
+ No, sprawia, sprawia. Jakby nie sprawiała, to pewnie bym zmienił znowu stanowisko.
+ Dokładnie, dokładnie wracamy do punktu, tej horyzontalnie zmiana na coś innego.
+ Tak, tak. Wiecie, to jest fajny widząc ludzi, którzy się rozwijają, którzy są jakby wdzięczni Tobie za coś, z którymś się dobrze pracuje,
+ z którymi macie wspólne flow i przychodzisz z uśmiechem na ustach do pracy.
+ Super, super. To na tym myślę, że zamykamy temat główny.
+ Tak, trochę się rozgadałem.
+ Trochę się rozgadaliśmy, to będzie dłuższy odcinek, ale takie odcinki też są dobre.
+ Każdy odcinek z gościem jest długi.
+ Najwyżej ktoś przewinie, jak nie będzie chciał.
+ Nie, u nas się nie przewija.
+ Nie włączą sobie, wiesz, odtwarzanie na jeden i pół na przykład.
+ Nie, u nas się nie włącza na jeden i pół. Wszyscy słuchają nas z pełną uwagą.
+ Po prostu pójdą na dłuższy spacer, nie tylko 30 minut, tylko na godzinę.
+ O, tak.
+ Dobra, to co? Marcin, ja Ci bardzo dziękuję za to, że dzisiaj do nas dołączyłeś.
+ Fajnie było właśnie pogadać o tym, jak wygląda tak naprawdę rola engineering managera w zespole.
+ Fajnie było pogadać o tym, jak to historycznie wygląda.
+ Mam nadzieję, że jeszcze będzie okazja, żeby w innym temacie porozmawiać.
+ Mamy zahaczony temat Scrum'a i tak naprawdę jego wykorzystania w projektach.
+ To sobie rozbijemy na 4 odcinki.
+ To jest bardzo modny temat, widziałem ostatnio, bo też w innym podcastie,
+ bo Mariusz Gili też rozmawiał o Scrum'ie i też tam widziałem, była fala komentarzy.
+ I ostatnio też kolega mój, który robi szkolenia ze Scrum'a i tak dalej wrzucił jakieś pytanie na Linkedin'ie
+ i też tam gdzieś odpisałem na jakiś komentarz i tam dalej fala komentarzy.
+ Więc ten Scrum to jest naprawdę taki temat rzeka, wiecie.
+ Zobaczymy, czy przebije chat GPT.
+ O.
+ To jeszcze raz, dzięki wielkie.
+ A co, ja standardowo chciałbym zachęcić wszystkie osoby, jeżeli macie pomysł na kolejne odcinki,
+ chcielibyście, żebyśmy o czymś pogadali, to śmiało zostawiajcie komentarze.
+ Możecie też dołączyć do naszego Discord'a tsch.io/programowanko,
+ gdzie tam i ja i Andrzej jesteśmy tak naprawdę na bieżąco dostępni i możemy sobie właśnie pogadać o podcastie.
+ Możecie do nas pisać na Linkedin'ie albo na maila podcast@tsh.io.
+ No i co, suby, lajki, komentarze, co tam chcecie, zostawiajcie.
+ My jesteśmy zawsze bardzo wdzięczni i czekamy na pomysły na kolejne odcinki.
+ Dokładnie. Dzięki i do usłyszenia.
+ Cześć.
+ Dziękuję wam bardzo, cześć.
+ [MUZYKA]

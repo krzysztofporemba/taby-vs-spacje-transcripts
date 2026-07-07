@@ -1,0 +1,609 @@
+ Większość tych serwisów operuje po prostu na głupim jamlu, to jest super sprawa.
+ Na jamlu wywal to słowo głupi.
+ Widziałem takie CI/CD, gdzie jest jeden stage tam upchane wszystko i nic jednocześnie.
+ Działa, działa.
+ Działa, działa, tylko potem się okazuje, że jak robimy deplay na produkcję to nie działa.
+ Ale na stage już działa.
+ Nikomu to nie przeszkadza wtedy.
+ Tak dokładnie, nikt tego wtedy nie używa, dla nas to jest spoko.
+ Rano tylko przychodzisz, łapiesz się za głowę i wylecia o błędów.
+ No dokładnie, rano patrzysz na kanał i widzisz "o kurde, będzie co robić dzisiaj".
+ To jednak dzisiaj nie gramy w grę.
+ Witam wszystkich w kolejnym odcinku TabiWersoSpatie, Adam Polak, Andrzej Wysoczański.
+ Na co dzień budujemy apki w TSH, a po godzinach dzielimy się wiedzą w tym podcastie.
+ I dzisiaj będziemy się rzeczywiście dzielić wiedzą, w końcu.
+ O, to poprzednie zagranie robiliśmy.
+ A nie, bo dzisiaj nie mamy gościa.
+ W poprzednim to tylko goście się dzieli i wiedzą, a teraz to tak naprawdę znowu my musimy.
+ Więc tutaj wiesz, Andrzej pełen fokus, szare komórki uruchomione na full.
+ Wyłączam tego YouTube już.
+ Będzie gorąco, bo będziemy gadać o CI/CD.
+ To żeby nam się przeciwpożarowy nie włączył.
+ Dokładnie, tym razem będzie bezpiecznie.
+ Będziemy gadać o CI/CD, bo jeden z naszych słuchaczy poprosił nas o to, co tak
+ naprawdę, żebyśmy odpowiedzieli na takie pytanie, co to znaczy mieć naprawdę dobrze
+ ogarnięte, dobrze zrobiony CI/CD, proces CI/CD, czyli taki proces weryfikacji,
+ deploymentu, integracji w
+ aplikacjach, w reprezytoriach.
+ Zarówno od tej strony wiesz, jakie narzędzia wybrać, jak i od strony procesowej.
+ Bardzo ciekawe, dzięki za podrzucenie tematu.
+ Jak macie inne, to wiecie, co robić.
+ Dokładnie, jeżeli macie jakiekolwiek takie tematy albo chcielibyście, żebyśmy o czymś
+ pogadali, to śmiało wysyłajcie czy to komentarze na YouTube, śledzimy je, czy to
+ pisać do nas na LinkedInie, mailem.
+ Wszystko tak naprawdę, wszystkie możliwości są otwarte.
+ Raczej na co dzień je śledzimy, więc jesteśmy w stanie po prostu tutaj reagować.
+ Damy radę.
+ No ale właśnie wiesz, CI/CD, ja nie ukrywam.
+ Wydaje mi się, że w TSH możemy śmiało
+ powiedzieć, że każdy z naszych projektów ma CI/CD.
+ Tak, jest to taki must have u nas jak
+ najbardziej. No ja bym powiedział, że w obecnym świecie, w obecnych takich
+ procesie dewelopmentu, nieważne, taki standard, powiedziałbym, ogólny standard
+ światowy, no to jednak to CI/CD stało się, na tyle się upowszechniło, że jest to takie,
+ po prostu jest.
+ Tak, ale tutaj ja bym jeszcze się zatrzymał na chwilę.
+ Co to w ogóle jest to CI/CD, bo już tak przechodzimy trochę dalej.
+ Continuous Integration i Continuous Deployment.
+ Tak, dokładnie.
+ Jedno odpowiada tak naprawdę za
+ upewnienie się, że wszystko, co z zestaw jakichś takich procesów reguł
+ automatyzujących, merżowanie rzeczy do
+ w naszym repozytorium, łączenie, sprawienie, że one dalej po prostu, nie wiem, poprawnie
+ funkcjonują, działają, spełniają jakieś standardy.
+ To jest to Continuous Integration.
+ No a drugie, dodajmy tam ogólnie jakieś testy, lecie, wszystkie właśnie jakieś
+ sprawdzenia kodu i tak dalej, wydajności, niewydajności.
+ No na przykład jakieś tematy związane z
+ zapewnieniem bezpieczeństwa i tak dalej i tak dalej.
+ No a drugie to już jest kwestia OK Deployment.
+ Deployment, który uwielbiają robić deweloperzy.
+ Jak najbardziej każdy deweloper uwielbia, kiedy trzeba w piątek o piętnastej zrobić
+ deploy na produkcję.
+ No właśnie, ale to jest dobry temat, bo
+ to CI/CD
+ tak się kiedyś ucierało, że to robią dewopsi, nikt tego nie chce ruszać,
+ ale obydwaj jesteśmy w tym zgodni, że to jest narzędzie tak naprawdę dla deweloperów.
+ Myślę, że jak najbardziej, wiesz, kiedyś bym powiedział, że to naprawdę jest
+ narzędzie dewopsowe, wiesz, zresztą myślę, że dobrze pamiętasz
+ czasy, kiedy raczej królował Jenkins, tak, i myślę, że wszyscy się,
+ nawet nasi słuchacze myślę, że się zgodzą, że Jenkins to jednak była trochę
+ katorga dla wielu z nas, rozwijanie go, utrzymywanie.
+ Ale nie wiem, czemu, to się tylko zgroszało do dewopsów.
+ Dokładnie, pisały się tikety do dewopsów, żeby to zrobili.
+ W którymś momencie stało się to troszkę bardziej przyjemne.
+ Ja już pamiętam, że byłem w stanie
+ odpalać pipeline'y, ale tak, żeby je samemu budować, to było mega ciężkie.
+ Natomiast nastąpił ten piękny moment, kiedy na rynek
+ zaczęły wchodzić systemy typu Circus CI, GitHub Actions, Bitbucket Pipelines, GitLab CI.
+ Wszystkie takie, powiedziałbym, rzeczy,
+ które raczej były stworzone z myślą "okej, niech te rzeczy CI/CD zaczną robić
+ deweloperzy". Wiesz, w moim odczuciu raz, że to bardzo usprawniło pracę z tym,
+ a dwa, to też było pole do zarabiania kasy dla dostawców tego rozwiązania.
+ Jak najbardziej, a ci, wiesz, modele praktycznie zawsze są takie same.
+ Płacisz za ilość minut, które to wykonuje, natomiast, wiesz.
+ Ale, wiesz, idąc tym tropem, jak robimy to przyjazne dla deweloperów, to jest duża szansa,
+ że więcej projektów będzie z tego korzystać, więc więcej sobie pieniędzy zarobimy.
+ Efekt skali.
+ Grunt to tak naprawdę sprawić, żeby ten
+ system był przyjemny dla deweloperów, żeby chcieli to robić, czyli żeby to było w miarę
+ proste. I uważam, że ten standard, który mamy obecnie, większość tych
+ serwisów operuje po prostu na, wiesz, głupim Jamlu.
+ To jest super sprawa.
+ Na Jamlu wywal, to słowo głupi.
+ To jest super fajna rzecz.
+ Po prostu bierzesz, w łatwy sposób możesz dodać kolejne kroki, kolejne operacje.
+ Wszystko śmiga, działa, potrzebujesz zrobić
+ jakiegoś customa, zaczynasz go robić. Natomiast przez to, że teraz to jest takie
+ proste, to czasami zapominamy o tym, co tak naprawdę powinno się zawierać w tym Jamlu,
+ żeby to było takie efektywne, optymalne i naprawdę wartościowe.
+ Bo widziałem takie CI/CD, gdzie, wiesz, jest jeden stage, tam upchane wszystko i nic
+ jednocześnie.
+ Działa, działa.
+ Działa, działa, tylko potem się okazuje, że jak robimy deploy na produkcję to różnie.
+ Ale na stage już działa.
+ Więc tak jak powiedziałeś, jest ten podział
+ CI/CD, gdzie to Continuous Integration, to nie chodzi tylko o to, żeby móc
+ zmerżować coś do brancza, tylko o to, żeby się jeszcze upewnić, że to coś,
+ co mergujemy, jest dobre, że spełnia jakieś nasze reguły.
+ I teraz, wiesz, każda firma będzie troszkę inne rzeczy sprawdzać.
+ Natomiast ja bym wewnętrznie zbudował kilka takich, wiesz, taki mindset,
+ że
+ z naszego doświadczenia trochę, miałem sytuację, gdzie, wiesz, u nas na back-endzie
+ standardem jest, że na jakimś etapie trzeba zbudować obraz, nie, jakiegoś tam
+ dokera, coś w tym stylu, doker, file muszą przejść, nie.
+ I naprawdę byłem w projektach, gdzie
+ ten build nie działał.
+ Wiesz, kod ładnie przeszedł, testy przeszły, ale build ten obrazu produkcyjnego nie działał.
+ Oj.
+ Super sprawa.
+ Od tego czasu nauczyłem się, żeby to
+ weryfikować w CI/CD, po każdej zmianie jakiegokolwiek kodu sprawdzić, czy się buduje.
+ No to jest raczej istotny step w CI/CD, żeby jednak ten build przechodził, nie.
+ To wiesz, nie ma znaczenia, czy budujesz apkę front-endową, back-endową, nie.
+ Jeżeli jest kluczowy element,
+ nie wiem, musi wypchać ci na końcu kod HTML-owy, musi wypchać ci obraz dokerowy.
+ Cokolwiek, coś, co jest zbudowane podczas tego dyplomatu.
+ Chociaż sprawdź, że to się buduje, nie, że to przechodzi.
+ Dość istotny punkt i od tego faktycznie można by zacząć.
+ Nawet jeszcze nie jesteśmy na etapie, czy to działa, ale przynajmniej, że się buduje, nie.
+ No to jest, zapamiętajcie, kluczowy moment, czy aplikacja się buduje, czy to front-end, czy to back-end, cokolwiek.
+ Dopiero teraz przejdziemy na sprawdzanie poprawnego działania, nie?
+ No właśnie, no i co sprawdzać przy
+ działaniu? No na pewno zaczęlibyśmy od testów.
+ Tak, myślę, że, wiesz, testy, ewentualnie można trochę wcześniej spróbować właśnie taką
+ rzeczy typu, czy kod, który stworzyliśmy, czy on jest zgodny z naszymi standardami, na przykład, nie, wiesz, jakieś
+ ES-linty, jakieś takie bezpieczeństwo statyczne, tego typu rzeczy, nie.
+ Więc to pewnie bym zrobił pierw, a zaraz po tym po prostu lecieć całymi testami.
+ No i tutaj znowu mamy, wiesz, szeroki wachlarz, nie, bo...
+ A tutaj właśnie, tu bym powiedział, że przy tych ES-lintach, to tu powinno być najmniej
+ błędów, bo powinni sobie jeszcze zapewnić jakiegoś huskiego, wiesz, przed pushem w ogóle.
+ To jest bardziej po to, żeby, wiesz... Żeby się upewnić, tak, double-check, nie?
+ Jeżeli ktoś, na przykład taki
+ menadżer, któremu się nie chce robić czegoś z IDE, tylko po prostu zmienia kod
+ pośrednio na repo, hejtujemy takich, ale tak może być,
+ że żeby ten kod był zweryfikowany na pewno. Chodzi o to, że jeżeli ktoś
+ spróbuje coś skipnąć, to żeby się tego nie dało zrobić, nie?
+ I po to właśnie mamy CI, nie, że to jest taki, jak mówimy, to strażnik spójności
+ bezpieczeństwa kodu, nie? I mamy podpięte te reguły lintera,
+ mamy podpięte wszystkie reguły ES-linta, no i w którymś momencie mówimy, OK, dobra,
+ kod wygląda przynajmniej nieźle, to teraz zobaczymy, czy działa.
+ Tak.
+ No i co? Właśnie wchodzimy w temat testów, nie?
+ Bo to też jest szeroki temat. Testować można wiele rzeczy, nie?
+ Można robić unity, chyba najbardziej popularne, nie?
+ No i co z tymi unitami?
+ Można na nich mierzyć, na przykład to jest w ogóle ciekawy case.
+ Wiele firm jednak utrzymuje pewien code coverage.
+ I właśnie CI/CD może być też dla nas takim ciekawym wyznacznikiem, że, hej,
+ umówiliśmy się, że będziemy mieli, nie wiem, 60% pokrycia.
+ Ewidentnie spadliśmy na 59.
+ Prawdopodobnie oznacza to, że nie dodałeś testów.
+ Tak, i to ten build Ci nie przejdzie.
+ I zapomnij, że to poleci dalej, nie?
+ Zgadzam się, jak najbardziej.
+ No ale właśnie, ja bym przy tym coverage, test coverage, tu bym się zatrzymał,
+ bo ważne, żeby to jednak było ustalone z głową.
+ Tak. Nie, żebyśmy trochę nie przecholowali w drugą stronę, że będziemy
+ sprawdzać rzeczy, które nie mają totalnie sensu.
+ Ja ci wiesz,
+ ja nie jestem fanem sprawdzania coverage, na przykład osobiście, ale uważam, że jest
+ pewna granica poniżej, której nie powinniśmy zejść, natomiast nigdy nie mam
+ granicy, która powinna być maksem. Tak.
+ Ale jednocześnie uważam, że celowanie w 100 procent, a nawet powiedziałbym 90 parę
+ procent, to jest trochę utopia i to jest strata czasu po prostu.
+ Ja się zgadzam, jak najbardziej.
+ I o wiele lepiej podejść do tego w taki sposób pragmatyczny.
+ I ten krok jest mega istotny, żeby mieć po prostu przetestowane rzeczy, żeby mieć
+ jakiś poziom pokrycia, ale jednocześnie żeby się nie blokować tym, że zawsze musimy
+ potestowane 90 procent aplikacji. Więc ja na przykład jestem fanem
+ tej wartości około 60-70 procent. Tak i to ma sens.
+ To jest takie coś, co na pewno ci da jakiś tam konkretny pogląd,
+ bo pamiętajmy, że też mamy inne warstwy testów.
+ To nie jest tak, że musimy testować wszystko unitami.
+ Chwilę później kolejna warstwa to są testy
+ integracyjne, które już nie patrzą na pojedyncze jakieś małe wycinki, tylko na
+ pierwsze funkcjonalności, całe endpointy na przykład.
+ Mamy też testy end-to-end.
+ No i dla mnie to jest najbardziej wartościowe.
+ Patrząc ze strony front-endu, no to
+ to jest dla mnie ten wyznacznik.
+ Bo wiesz, to jest super sprawa, akurat robić sobie pewną suitę testów end-to-end,
+ potestować front-end i back-end, jakieś takie kluczowe funkcjonalności.
+ Właśnie, to też bym chciał dodać, że robienie testów end-to-end wszystkiego, co jest
+ w aplikacji, jest totalnie bez sensu. Przejdźmy do tej najważniejszej rzeczy
+ biznesowego punktu widzenia, czy da się zamówić, czy da się zapłacić, czy da się
+ kupić cokolwiek. Wiesz, testy end-to-end są mega kosztowne od strony wydajności.
+ To są najwolniejsze testy, jakie możecie
+ kiedykolwiek stworzyć, nie da się tego ominąć.
+ To będzie klikać po przeglądarce, to będzie miało mega wartość, bo będzie
+ symulować prawdziwego usera, no ale jak bym chciał całą aplikację,
+ takie możliwe edge-case, use-case, błędy, nie błędy, przetestować na end-to-end, to by mi
+ testy leciały trzy godziny, co najmniej.
+ Ok, jestem w stanie zaakceptować takie
+ testy, jeżeli mamy czas, żeby je napisać i tak dalej, a my mamy osobę odpowiedzialną za te testy,
+ ale nie chciałbym, żeby to było część tego CI na codziennej pracy, tylko niech sobie to
+ leci jakoś tam w nocy. Czemu byś nie chciał? Przecież to jest super.
+ Wystawiasz PRK i ona tak się buduje trzy godziny.
+ No właśnie, dlatego bym nie chciał, nie? Dlatego bym nie chciał.
+ Raczej bym się skupił przy tych testach end-to-end, na tej głównej ścieżce
+ biznesowej, krytycznej dla aplikacji, czy ona działa, a te testy takie całościowe
+ można sobie zaplanować, żeby latały w nocy, jak nikt nie pracuje i tak dalej.
+ Dokładnie i to jest znowu kolejna rzecz.
+ Dobre CI/CD jest przemyślane, ten ten proces, to nie znaczy, że wszystko co
+ odpalacie obowiązkowo musi lecieć w momencie, kiedy robicie PRK albo wrzucacie komita.
+ To oznacza, że część z tych rzeczy prawdopodobnie powinna się odpalać na
+ przykład podczas deploy'u, a część tych rzeczy powinna być po prostu
+ zeskeczulowana i teraz narzędzie, które wybieracie, my na przykład bardzo często
+ siedzimy na Bitbucket Pipelines, GitHub Actions i wiemy, że te narzędzia posiadają
+ możliwości, żeby puścić tak zwane, nie wiem, night-buildy, nie, że raz na jakiś
+ czas, nie wiem, o godzinie drugiej w nocy, odpala się jakiś proces, który
+ wypuści nam grubszą suitę testów end-to-end, która poleci przez, nie wiem,
+ półtorej godziny i to jest okej.
+ Nikomu to nie przeszkadza wtedy, nie?
+ Tak, dokładnie, nikt tego wtedy nie używa.
+ Dla nas to jest spoko.
+ Rano tylko przychodzisz, łapysz się za głowę i wyleciało błędów.
+ No dokładnie, rano patrzysz na kanał i widzisz, o kurde, będzie co robić dzisiaj.
+ To jednak dzisiaj nie gramy w grę.
+ No nie, jednak nie.
+ A teraz chodzi o to, żeby sobie to dobrze
+ planować, a nie tylko po prostu wrzucać wszystko w Wasz
+ pipeline, bo ten czas budowy, czas, ile wam tak naprawdę sumarycznie zajmuje
+ pełna integracja, to będzie wartość, na którą będziecie potrzebowali patrzeć, nie?
+ Bo to jest ta wartość, która określa, że w momencie, kiedy wam się wywali
+ produkcja z powodu jakiegoś błędu, to ile czasu stracicie, żeby to zintegrować
+ dokładnie. Tak, to jest dość istotny współczynnik tutaj.
+ Miecie posiadania pożaru w projekcie i nie posiadania pożaru w projekcie.
+ Chcecie, naturalnie tak naprawdę chcemy iść w kierunku, gdzie ta wartość jest jak
+ najniższa, ale jednocześnie pokrywamy jak najwięcej rzeczy, nie?
+ No tutaj mówię, no przy tych testach, już
+ wielokrotnie chyba to nawet mówiliśmy, rozmawiając o testach, żeby to robić z
+ głową, nie? To jest potrzebne, ale rozsądnie.
+ Dlatego wchodzimy tutaj w kolejny etap tak naprawdę, bo wiesz, takich rzeczy, które
+ będziemy weryfikować jest więcej, na przykład mamy już tego linta, mamy już
+ etap budowania, mamy testy jednostkowe.
+ Kolejny punkt to na przykład weryfikacja bezpieczeństwa, czy rzeczy, które używamy
+ są bezpieczne, czy one są bezpieczne, czy wersje są poprawne, czy obrazy, które
+ używamy dokerowe nie mają jakiś luk bezpieczeństwa, takie trochę testy security, nie?
+ Dokładnie, no na froncie oczywiście testy tych paczek to jest dla nas kluczowa rzecz.
+ Tak jak czasami, nie wiem, gdzieś dostajesz
+ github chyba wysyła te monitoring security, czy jak i twoich aplikacji, które są
+ umieszczone na repozytorium, że hej słuchaj, ta paczka jest deprikated albo ma jakieś
+ security issue, nie? Więc to powinniśmy sami robić, też sprawdzać te paczki, czy one są.
+ Tak i reagować, nie? W razie czego to jest tak na prawdę może być powód do zrobienia
+ perki, nie? I im bardziej wasza aplikacja
+ jest,
+ musi przechodzić przez jakieś tam procesy
+ weryfikacyjne, musi przechodzić przez jakieś certyfikacje, tym bardziej chcecie
+ mieć to wpięte w CI/CD. I tym lepiej jest dla was, bo ja też się spotkałem z czymś takim,
+ że developerzy raczej starają się ominąć te CI, w sensie, no bo powiedzmy sobie szczerze, to może
+ być w niektórych przypadkach upierdliwe, nie? W sensie,
+ ale skoro to się staje upierdliwe, to znaczy, że trzeba coś naprawić w tym
+ projekcie, a nie ciągle skipować tą rzecz, która wam przeszkadza, nie? To bardziej trzeba
+ patrzeć na tą stronę, to ma być pomocne developerowi i to, że marudzi, że te paczki
+ są stare, tutaj popraw tego lintera, tutaj tych testów jest za mało.
+ To znaczy, że aktywujemy tryb harcerza, nie?
+ Coś kauta i może jednak warto próbować je troszkę podbijać już, bo zaraz...
+ No to się po prostu może źle skończyć, nie?
+ Lepiej o tym wiedzieć wcześniej i zadziałać, niż ryzykować, że gdzieś ta produkcja
+ po prostu zapłonie i będziemy się musieli martwić wieczorem, nie?
+ Wiesz, generalnie CI/CD ma nas uchronić z jednej strony przed tym, że nie wdrożymy
+ żadnej regresji błędów, ale też na przykład, że dalej utrzymujemy taki sam
+ albo lepszy bezpieczeństwa, czy wydajności. To jest w ogóle też ciekawy punkt.
+ Ja pamiętam, w jednym z projektów miałem w CI/CD wpięte testy wydajnościowe, po
+ prostu robiliśmy taką operację, że był pewien endpoint, który chcieliśmy, żeby był
+ mega wydajny, ewentualnie mieliśmy projekt, gdzie widzieliśmy, że przez szynę danych
+ musimy zapewnić, że przejdzie co najmniej taki poziom
+ ilości wiadomości na sekundę i dosłownie mieliśmy test, który sprawdzał, czy jesteśmy
+ na poziomie tam, nie wiem, 30 tysięcy na sekundę, czy nie.
+ Jak obiliśmy jakąkolwiek zmianę w kodzie, to od razu było porównanie.
+ Jesteś na poziomie 30 tysięcy, OK, jesteś poniżej, sorry, ta zmiana nie przejdzie.
+ My mieliśmy to samo, jak mieliśmy projekt, gdzie klientowi bardzo zależało na Lighthouse
+ score i sprawdzaliśmy ten Lighthouse score na każdym bildzie przy właśnie na tym CIU.
+ I wiesz, i to samo, nie?
+ Hej, jesteś poniżej, stary, musisz to naprawić.
+ To nie przejdzie na tym branczu.
+ I teraz właśnie dla mnie istotne jest, żeby CICD, bo są rzeczy, których w niektórych
+ projektach będziesz miał, w niektórych nie. W niektórych będziemy mierzyć wydajność,
+ w niektórych nie będziemy mierzyć wydajności.
+ Natomiast ważne jest, żeby zrozumieć, które metryki będą dla Ciebie istotne.
+ Mieliśmy projekt, gdzie mierzyliśmy
+ wielkość obrazu wynikowego, zmiana wielkości obrazu wynikowego.
+ Wiecie, czy Docker zajmuje 100 mega, czy już 300 mega, jeżeli zajmuje powyżej
+ jakiejś tam wartości, którą sobie ustaliliśmy, to nie przejdzie.
+ Z czego to wynika?
+ Mieliśmy projekt, gdzie badaliśmy, jak zmienił się czas buildu aplikacji, nie całego
+ buildu, nie całego buildu CICD, tylko samej aplikacji na przestrzeni czasu.
+ I jak nagle ktoś rzucił jakąś zmianę, która spowodowała, że build, który trwał
+ 3 minuty, nagle trwa 5 minut, to coś jest nie tak, to coś jest na pewno nie tak.
+ To jest za duży przyrost, nie?
+ Wiesz, chodzi o to, żeby te CICD tutaj Was blokowało przed robieniem właśnie tak,
+ przed popełnieniem takich pomyłek, nie?
+ I im więcej tych kroków macie, tym dużej trofa ten build, więc teraz znowu wchodzimy
+ właśnie w zrozumienie tego, które z tych kroków można na przykład zrównoleglić, nie?
+ W którymś momencie można wejść w taki tryb, gdzie
+ my na przykład tak często mamy, gdzie z tych rzeczy, które tutaj, wiecie, tak opowiadamy,
+ testy jednostkowe, weryfikacja bezpieczeństwa, wydajności i tak dalej,
+ to co najmniej dwie, trzy można tak naprawdę sprawić, że one się odpalają
+ równolegle, jak co najmniej jedno z nich się wywali.
+ To znaczy, że i tak by był koniec, więc nie ma znaczenia, to nie musi być sekwencja.
+ Tak, tak, tak, no to są rzeczy niezależne, no to powiedzmy sobie szczerze.
+ No i właśnie to, co mówisz, to powinno być
+ bardzo mocno przemyślane i zaplanowane pod dany projekt, nie?
+ Mówię, tutaj w jednym będziesz sprawdzał tą wydajność, w drugim totalnie ci to nie obchodzi, nie?
+ Więc to nie jest tak, że te wszystkie rzeczy zawsze muszą być, nie?
+ Ale no, tak jak my staramy się to zawsze dostosować.
+ Ale umówmy się, nie?
+ Testy jednostkowe, weryfikacja takich, analiza statyczna,
+ deep build sam w sobie i security, powiedziałbym, że to jest takie core.
+ To są cztery rzeczy, które...
+ Tym, że ktoś nie pisze testów.
+ Powiedzmy, że to są cztery rzeczy, które naprawdę w 95 procentach aplikacji
+ będziecie chcieli mierzyć, teraz jeżeli robicie API, które będzie konsumowane przez
+ wiele aplikacji albo celem jest, że inni będą się mogli z nim integrować,
+ to prawdopodobnie chcecie dorzucić jeszcze mierzenie wydajności, nie?
+ Jakieś metryki tego,
+ metryki wydajności, jeżeli budujecie apkę, która jest na przykład
+ ten case, o którym mówiłeś z Lighthouse'em, to są często spotykane przy aplikacjach,
+ które mają być tak zwanym trusted web application na Androidzie, nie?
+ Czyli takie PWA, ale lepsze.
+ Ale lepsze, które ci daje więcej możliwości po prostu w sklepie.
+ No to będziecie potrzebować mieć konkretny
+ poziom Lighthouse Scora i wtedy automatycznie dajecie to w CI i to pilnujecie, bo
+ inaczej będziecie mieli problemy i to takie duże problemy.
+ No po prostu wylecicie.
+ Apkę wam wywalą, nie chcecie tego.
+ No dobra, ale to CI sobie sprawdziliśmy, czyli...
+ Jest fajnie, działa.
+ Bang, działa.
+ No i kolejnym krokiem jest nasze CD, czyli nie Compact Disk, tylko Continuous Deployment.
+ Dokładnie to bym powiedział, że to jest chyba bardziej skomplikowane, bo CD można
+ rozwinąć na dwa skróty. Jest Continuous Delivery i Continuous Deployment.
+ I okazuje się, że one się różnią między sobą dość znacznie.
+ Bo jedno to jest, że tak naprawdę
+ nasz ostateczny deployment to będzie musiał być zrobiony w pewnym stopniu
+ strigerowany ręcznie, że ktoś go musi zainicjować, że idziemy dalej.
+ No a drugie to jest Continuous Delivery tak naprawdę.
+ A drugie Continuous Deployment to już jest naprawdę
+ w pełni automatyczny system, wiecie.
+ Trafia na mastera i już jest na produkcji.
+ Ewentualnie jest otagowane czymś i trafia produkcja, dziękuję.
+ Więc lepiej żeby było sprawdzone.
+ Tym bardziej, właśnie ten prawdziwe CD, prawdziwy ten proces automatyzacji CI/CD,
+ taki, który, wiecie, wszyscy się tym chwalą, jakieś tam firmy typu Facebook, Amazon, że
+ wrzucasz na brancha i od razu jest na produkcji, to to naprawdę wymaga bardzo
+ dobrej też architektury, rozwiązania, feature flag i tak dalej.
+ Natomiast przede wszystkim wymaga właśnie
+ mega dobrego i pewnego procesu testowania Continuous Integration,
+ że nic wam naprawdę tam nie przechodzi.
+ Natomiast pomimo tego, że ja jestem naprawdę
+ takim fanem automatycznego deployu, wiecie, trafia coś na produkcję i
+ na mastera i jest od razu na produkcji, to wiem, że to jest bardzo często
+ nierealne do osiągnięcia. Bądźmy szczerzy, to jest mega trudne.
+ Wymaga dużej pewności, bardzo dużej dojrzałości procesowej.
+ Jeżeli nie mamy pewności, że sprawdzamy naprawdę wszystko co kluczowe,
+ to zrobimy sobie więcej ała niż
+ niż zyskamy tak naprawdę na tym.
+ Więc ja niezależnie od tego, jak to
+ wygląda ten proces, to zawsze propsuję, jeżeli tak czy siak mam dostępne
+ buildy, które pozwalają mi na przykład zdeployować dowolny branch
+ na dowolne środowisko ręcznie.
+ Ja to nazywam trochę taki
+ emergency switch, że gdyby się coś dziwnego stało i potrzebowałbym
+ naprawdę w miarę szybko trafić na produkcję,
+ to jestem w stanie powiedzieć ten branż tutaj.
+ No to jest dość istotne, nie?
+ Ale to co właśnie mówiłeś o tym deploymencie takim automatycznym,
+ moim zdaniem to też właśnie wymaga takiej pracy od samego początku projektu,
+ że każda ta jedna mała zmiana, która się
+ pojawia, przeszła przez to CI, przeszła przez QA i tak dalej, wszystko jest git.
+ To jeśli mamy tą ciągłość taką, że te
+ wszystkie małe zmiany faktycznie trafiają od razu na produkcję, to myślę, że jesteśmy
+ w stanie sobie wypracować te procesy, aczkolwiek w momencie, jak już mamy tą
+ produkcję taką zarabiającą pieniądze i mającą dużo użytkowników,
+ to ja bym był ostrożniejszy tutaj wtedy, nie?
+ Wiesz, tu właśnie chodzi o to, że
+ procesy, jeżeli masz dobrze opanowane, to wiesz, mówimy o dużych firmach,
+ mówimy o Amazonie, mówimy o Facebooku, naprawdę tam to działa w taki sposób, że
+ masz firmy, które na pewno zarabiają kupę hajsu i produkcje, które na pewno
+ i to wiesz, każdy wyobraź sobie, że robisz komita i to trafia, natomiast to wymaga,
+ że to nie tylko dobrego CI/CD, bo CI/CD tak naprawdę jest tym, nazwijmy to,
+ ostatnim bezpiecznikiem tego procesu, to wymaga tak naprawdę mega dobrze
+ rozwiniętego takiego Software Development Life Cycle, nie?
+ Te nazwane SDLC, które na pewno masz 100% pewności, że twoje
+ praktyki developmentu, które masz, pozwalają na coś takiego.
+ To nie jest coś, co ja nie wiem, wszedłem teraz do dowolnej firmy i powiedział,
+ od jutra będziecie deployować automatycznie po każdym komicie na
+ produkcję, bo wiem, że to się wydupi.
+ Znaczy ja też sobie wyobrażam, że wiesz, przy tak dużych projektach, to nawet jak masz
+ te deploymenty produkcyjne, to one i tak nie dotyczą wszystkich użytkowników.
+ Rzuca się na jakąś grupę kontrolną, nie wiem, tysiąca, pięciu tysięcy, stu tysięcy,
+ nieważne. Chowa się feature za feature flagami, one są na produkcji, ale są
+ nieużywane, ktoś je tam wyklika, przetestuje sobie na jakimś
+ konkretnym ID użytkownika na przykład, nie?
+ To jest kompletnie inny proces developmentu niż nam się wydaje.
+ To nie jest tak, że wiecie,
+ w większości firm feature związane z Black Friday są na produkcji o wiele wcześniej.
+ No to, to jest pewnie. Ale wiemy, że ich nie są aktywne.
+ Natomiast są ludzie, którzy je testują, czy na pewno to zadziała poprawnie.
+ I teraz gdybym poszedł do dowolnego sklepu
+ internetowego, prawdopodobnie losowego w tym momencie i powiedział im, że od
+ teraz będziecie właśnie puszczali od razu wszystko na produkcję i
+ będzie deployowane, to następnego dnia obstawiam, że miałbym Black Friday.
+ Taką mam teorię.
+ Okazało się, że jest drożej.
+ O, i że jest drożej, tak.
+ No tak, tak, tak. Także to wymaga masy pracy, żeby w to pójść.
+ I kolejna rzecz, taka ostatnia moim zdaniem, która jest tutaj istotna, bo wiesz, możemy
+ mieć fajny deployment, możemy mieć fajnie zrobione CI/CD.
+ Natomiast to jest coś, na co trzeba cały czas patrzeć.
+ I ja bardzo często widzę taką,
+ że zapominamy o tym procesie, że on też wymaga pewnej optymalizacji.
+ Na przykład ten czas buildu.
+ Tym razem mówimy już czas buildu całości, czyli od momentu, kiedy wchodzi nam nowy
+ commit do momentu, kiedy przejdzie nam CI i potem od momentu, kiedy przejdzie nam CI,
+ do momentu, kiedy zostanie coś zdeployowane.
+ Te dwie liczby, ile one zajmują i jak zmieniają się na przestrzeni czasu.
+ Bo jeżeli zobaczymy, że trend jest wzrostowy, to jest bardzo złe, że wiecie, jeżeli
+ wasz build po każdym commit dostaje dodatkowe dwie sekundy czasu,
+ to bardzo szybko dobijecie do takiej wartości, która będzie nieosiągalna,
+ która nie pozwoli wam efektywnie, dynamicznie, szybko wdrażać nowych poprawek albo
+ nawet robić głupich fixów.
+ To jest to, co mówiłem wcześniej, że jeżeli wasz build będzie trwać dwie godziny,
+ to dokładnie tyle, co najmniej tyle, potrzebujecie na wdrożenie zmiany, która
+ uratuje wam płonącą produkcję.
+ No dokładnie.
+ Więc
+ są takie fajne metryki, których ja bardzo lubię mierzyć i obserwować.
+ To jest czas buildu, nie, czyli ile realnie trwa nam build na CI i to mieć
+ prezentowane w formie v-kresu, nie, czyli nie wiem, w średni czas buildu
+ w ostatnim miesiącu to było 10 minut, a w tym miesiącu jest 15.
+ Oj.
+ A wiesz, tam dwa miesiące temu to było 5, nie, i nagle już widzimy 5, 10, 15.
+ To robi się interesująco.
+ To generalnie są części tej tak zwanej Dory bardzo często, nie, że wiesz, że mierzysz
+ sobie czas buildu, mierzysz sobie też na przykład częstotliwość deploymentów, nie,
+ bo to też jest ciekawa wartość.
+ Jak często... Z Koczkiem kazałam, że się bardzo mocno...
+ Tak, dokładnie, Piotrek kazała też o tym wspominał, jak często wasz zespół jest
+ w stanie deployować, nie, bo może się okazać, że właśnie z powodu tego, że CI/CD działa
+ słabo, to deployujecie raz dziennie, bo to zajmuje trzy godziny, no.
+ No sorry.
+ To ma to sens, nie?
+ Ale ja znam takich na przykład ludzi.
+ Nie ruszy mi komputer, robią mi testy, lecą.
+ I kawkę.
+ Ja nie mogę nic tu klikać teraz, bo mi się wysypię.
+ Buduje się.
+ Buduje się, teraz się buduje, kompiluje.
+ Ja mam teraz półtorej godziny przerwy, więc no.
+ Wiesz, teraz dużą część tej części odsyłamy na CI/CD, ale to też są, wiesz.
+ Na tym CI/CD jest bardzo dużo właśnie metrów, które warto pilnować.
+ Ten czas buildu, tę częstotliwość buildu.
+ Nawet takie głupie rzeczy jak pilnowanie.
+ Ile w ogóle mamy w danym momencie wiszących PR-ek?
+ Ile czasu średnio spędzają te PR-ki po prostu w oczekiwaniu na akceptację.
+ Tak, na przykład. Ile czasu zajmują?
+ Albo na odrzuceniu.
+ Ile czasu zajmuje nam tak naprawdę ten proces
+ odrzucenia bądź akceptacji zrobienia, zakończenia tego procesu integracyjnego?
+ Tylko tak, tylko to już nie jest właśnie ten
+ proces CI/CD, tylko to jest po prostu proces
+ bardziej ludzki tutaj zarządzania w tym projekcie, jak to idzie.
+ No tak, natomiast to jest coś, co właśnie te
+ narzędzia związane z CI/CD, związane z zarządzaniem kodem pozwalają nam robić.
+ To wszystkie narzędzia typu Bitbucket, typu
+ GitHub i tak dalej.
+ No to obecnie stały się trochę takim
+ powiedziałbym synonimem CI/CD dla mnie, bo przez to, że to jest zawarte w tych
+ narzędziach, to automatycznie potrafimy mniej więcej rozkminić, że jeżeli nasz
+ build średnio trwa 30 minut, a ta PR-ka wisi od trzech dni i
+ prawdopodobnie przeszła 10 buildów, to znaczy, że to możliwe, że to nie jest
+ optymalny proces, że za długo nam ten build trwa, może zróbmy coś z tym.
+ Bo wiesz, jak skrócimy ten build o 3-krotnie, czyli na 10 minut, dalej wydaje się
+ długo, ale to już jest 3 razy mniej czasu.
+ I wiesz, takich rzeczy stamtąd z takiego
+ dobrego procesu CI/CD dużo się wyciągnie, bo możesz też, wiecie,
+ dla mnie najfajniejsza wartość z Dory, jedna z fajniejszych wartości Dory, jaka jest,
+ to jest czas do przywrócenia,
+ czas potrzebny do przywrócenia działania systemu.
+ O.
+ To się mierzy.
+ Ale dobra, teraz mówimy tutaj obojętnie, jaki, jaki, jaki sposób przywrócenia, czy to
+ będzie rollback, czy to będzie fix, czy cokolwiek.
+ Rollback też przechodzi przez pewnym stopniu przez CI/CD, nie?
+ Może być, że musisz, nie wiem, puścić nowy kod, ale to może być też właśnie,
+ hej, ratujmy się, wróćmy do poprzedniej wersji, nie?
+ I to też znaczy, że trzeba puścić build, nie?
+ I teraz pytanie, ile czasu zajmie wam puszczenie tego buildu?
+ Czy to jest 10, 15 minut, czy to mówimy w godzinach, czy to się liczy w dniach, nie?
+ No to już wtedy robi bardzo problematyczne, że przy tych godzinach mi się trochę, wiesz.
+ To już godziny są problematyczne, nie?
+ A tu, wiesz, są firmy, gdzie prawdopodobnie to zajmuje dni, nie?
+ Ale wtedy, wiesz, jak masz na godziny, to potem możesz to przestawić.
+ Jak masz na godziny, to wtedy więcej zarobisz.
+ Ja takiego fajnego mema, jak
+ jedzie gość do pracy, tak wyskakuje auto na górce, nie?
+ No jest 7.68, a ja mam na ósmym do pracy.
+ Nieźle.
+ CI/CD to jest coś, o czym naprawdę będzie trzeba dbać, nie?
+ I mierzyć pewne rzeczy, nie tylko używać, ale też patrzeć.
+ I teraz właśnie to jest
+ to jest coś, co wydaje mi się, że
+ wielu deweloperów o tym zapomina.
+ W czasach, kiedy CI/CD należało do DevOpsów,
+ to DevOpsi tego bardzo pilnowali.
+ W czasach, kiedy CI/CD stało się usługą,
+ to o wiele mniej, o wiele rzadziej patrzymy na to, żeby to było naprawdę
+ relektywne i działało, a to jest część naszej pracy obecnie, nie?
+ Żeby zapewnić, że to CI/CD działa optymalnie
+ i że nagle nie powoduje nam przestorów pracy, nie?
+ Bo to już jest taki element procesu.
+ To jest nasza odpowiedzialność, tak naprawdę, nie odpowiedzialność deweloperów.
+ Chłopaki macie coś zrobić, dostarczyć, to ma działać, nie?
+ Działać, to znaczy, tak jak rozmawialiśmy
+ ostatnio, że projekt zakończony sukcesem to jest po prostu zapłacona faktura.
+ Tutaj deployment na produkcji, który działa, to jest sukces po prostu tego.
+ Tak, jeszcze w skończonym czasie, nie?
+ Nie, że ten deploy tam trzy godziny trwa, tylko że naprawdę to się dzieje w miarę
+ szybko. Co to znaczy szybko, to już zależy od projektu, nie?
+ Ok, jestem w stanie zrozumieć, że mogą być takie deploymenty, które trwają trzy
+ godziny przy dużych aplikacji, nie?
+ Nie mówię, że nie, natomiast zrozummy sobie, czy to jest normalna wartość w tym
+ projekcie, czy to jest coś, co raczej nie powinno mieć miejsca i czy ten
+ trend, który mamy, to było, że na początku w tym projekcie deploy trwał 15 minut, a
+ teraz trwa trzy godziny, czy on na starcie już trwał na przykład dwie godziny 50, nie?
+ Bo to jest różnica, nie?
+ Jeżeli zaczynaliśmy od 5 minut, 10 minut przy normalnej wielkości projektu i teraz
+ mamy trzy godziny, to
+ moje zrozumienie raczej jest takie, że coś gdzieś w którymś momencie poszło nie tak.
+ Mogły zostać jakieś dwie decyzje.
+ Pewnie pijem źle zarządził projektem.
+ Prawdopodobnie coś się tutaj wydarzyło.
+ Nie wiem co, ale coś się wydarzyło i to
+ pewnie jest ciekawe, nie? Warto to sprawdzić.
+ I warto to sprawdzić, nie?
+ Więc
+ tak zbierając to wszystko do kupy, nie, to
+ na przykład z naszej perspektywy totalnie nie ma znaczenia, co będziemy
+ wykorzystywać na CI/CD, natomiast ważne, żeby to było narzędzie, które pozwoli
+ veloperom pracować, żeby oni mogli na tym mieć kontrolę, a nie żeby musieć czekać,
+ aż to ktoś za, nie wiem, zrobimy tiketa, dodajcie nam coś.
+ I ta kompetencja jest na tyle prosta do
+ uzyskania, powiedzmy sobie szczerze, że tu nie potrzebujesz jakichś szkoleń, kursów i tak
+ dalej. To jest serio, napisanie Jamla, a bardziej się trzeba zastanowić, co my tam
+ chcemy. I nad tym, żeby to było efektywne, nie?
+ Zbudować odpowiednie stage'e, sprawdzać ten build, sprawdzać testy,
+ sprawdzać w pewnych przypadkach wydajność, zawsze sprawdzać bezpieczeństwo, nie?
+ Sprawdzać, zrobić tą statyczną analizę kodu, czy to jest lintem, czy nie wiem, macie
+ sonara, podepnijcie sonara, tylko żeby ten sonar naprawdę tam był i się wywalał,
+ jeżeli widzi, że jest błąd, a nie żeby to była, wiecie, taka informacja, hej mamy
+ sonara, tu masz raport, jak będziesz miał chwilkę, to sobie przeczytaj.
+ Tam pomimo, że w tym raporcie tam wszystko jest na czerwono, ale to spoko, jak będziesz
+ miał czas. No wyluzuj.
+ To nie jest ważne.
+ A wy nam napiszcie w komentarzach, co tam
+ testujecie i sprawdzacie w swoim CI, bo jestem ciekawy, czy w innych firmach
+ deweloperzy mają takie podejście, jak my, żeby te punkty, wiesz, must have, czy będą się
+ tutaj nam pokrywać. To jest dobre pytanie, nie?
+ Czy są jakieś dodatkowe must have, albo czy
+ po prostu co dla was jest tak naprawdę najbardziej kluczowe, nie?
+ No i potem jest ten magiczny deployment już, nie?
+ Gdzie, tak jak mówię, nie?
+ Zależności od firmy
+ albo będziecie mieli automatyczny, albo półautomatyczny.
+ Najważniejsze dla mnie zawsze jest, żebym mógł w dowolnym momencie w razie czego
+ puścić build z dowolnego brancza, tak? To jest kluczowe.
+ I żeby pilnować tych czasów, mierzyć,
+ obserwować, czy ta wartość nie rośnie jakoś dynamicznie, bardzo wiele systemów, które
+ teraz wykorzystujemy do CI/CD, niestety nie ma takiej reprezentacji graficznej na
+ przestrzeni czasu. Ja nie ukrywam, my sobie po prostu zbudowaliśmy narzędzie, które jest
+ nam w stanie ściągnąć po prostu czasy buildów, natomiast są na rynku też takie
+ pewne gotowce, które można podpiąć pod dowolne repozytorium.
+ Wydaje mi się, że Haystack między innymi jest takim narzędziem, że można podpiąć pod
+ repo, ją sobie tam magicznie, po prostu też pilnuje, ale znajdziecie na pewno dużo
+ narzędzi, które mają dore i jeżeli coś ma dore, takie metryki, to na 100 procent
+ pozwoli wam podpiąć się pod dowolne repo i
+ sobie zmierzyć po prostu te czasy, zarówno częstotliwość deploymentu, czas do
+ przywrócenia działalającej wersji, jak i średni czas buildu jaki jest.
+ No, czyli integrujcie, deployujcie i
+ weźcie sobie wszyscy, co tam potrzebujecie, a życie będzie dla was dużo prostsze jeśli
+ chodzi o tą pracę. Dobre CI/CD to jest mega pomoc i mega wartościowa rzecz.
+ Natomiast grunt, żeby to było dobre, a nie
+ po prostu takie zrobione trochę na byle jak.
+ No właśnie to tak, to jest to jest akurat ten element aplikacji, który nie powinien
+ działać na taśmę klejącą i być zrobiony na odwalsie albo wiesz, żeby spełnić tylko
+ wymagania projektowe. I naprawdę to nie jest trudne
+ i nie zajmuje dużo czasu, żeby to pod tej podstawowej wersji sobie skonfigurować.
+ Dokładnie, dokładnie, te narzędzia zostały już na tyle uproszczone, na tyle te
+ development, developer experience, na tyle dobre, że nie jest to coś, nie jest to jakiś
+ rocket science, gdzie nie wiem, będziecie musieli trzy książki przeczytać, żeby się
+ zdoktoryzować, a dopiero potem będziecie mogli zacząć to robić.
+ Nie, to jest siadasz, robisz.
+ A już dzięki nam wiecie co sprawdzić, więc napiszcie sobie Jamla.
+ Dokładnie. Odpalcie pipeline i do przodu.
+ Dokładnie i myślę, że tym miłym akcentem możemy zamknąć ten odcinek Andrzej.
+ Myślę, że tak.
+ Dzięki wielkie i co do usłyszenia.
+ Cześć.

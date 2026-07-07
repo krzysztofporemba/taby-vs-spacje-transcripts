@@ -1,0 +1,177 @@
+ [muzyka]
+ - Witam wszystkich w kolejnym odcinku Taby vs Spacie. Adam Polak.
+ - Andrzej Wysoczański.
+ - Na co dzień pracujemy w The Software House, gdzie pomagamy budować fajne appki,
+ a po godzinach dzielimy się całą wiedzą, którą zdobywamy i wszystkimi newsami z IT,
+ które przeczytamy właśnie w tym podcastie.
+ Trochę czasu minęło. W sumie jesteśmy w nowym sezonie, w tym momencie.
+ - Tak właśnie, bo ustaliliśmy, że jednak trzeba by to nazywać sezonami,
+ bo te odcinki wydajemy w jakimś tam okresie czasu, więc tak, to jest już sezon trzeci.
+ - To jest już sezon trzeci, dobrze idzie i dlatego z tej okazji musimy zacząć czymś grubym.
+ Co jest obecnie najgrubszym tematem na rynku?
+ - Wiadomo, że AI.
+ - No dokładnie, wszystko kręci się wokół AI.
+ - Ale zobacz ile czasu i ciągle trzymają się na fali, nie?
+ - Dlatego to mi się podoba, bo z blockchainem był ten problem, że...
+ - Z czym?
+ - No właśnie, się zaczął i się skończył i nagle było cicho, a tutaj co chwilę ktoś coś dorzuca do pieca, żeby było fajnie.
+ I okazuje się, że niedawno kilka fajnych firm dorzuciło bardzo grubo nam do pieca,
+ bo nie wiem czy wiecie, ale wszystkie nasze LLM-y, które świetne rzeczy potrafią robić,
+ to jednak muszą się na czymś nauczyć.
+ - No tak by wypadało, skądś te dane muszą pozyskać.
+ - No właśnie, te dane skądś muszą pozyskać, tych danych musi być coraz więcej, muszą być coraz lepsze.
+ No i okazuje się, że wraz z rozwojem tych wszystkich narzędzi coraz częściej sięgamy po dane,
+ których myślę, że użytkownicy wcale nie chcieli, albo właściciele tych danych wcale nie chcieli, żeby były dostępne do uczenia maszynowego.
+ - No właśnie, to jest taka, wchodzimy w taką sferę, że chcieli, nie chcieli, bo jednak chcieli, żeby ktoś z tych danych korzystał.
+ - Wiesz, jak ja wchodzę na, nie wiem, buduję swojego bloga, to bardzo chciałbym, żeby ludzie korzystali z tych danych,
+ ale nie chciałbym, żeby na bazie moich danych nagle wszyscy nauczyli się jak pisać takiego samego bloga jak ja.
+ - Tak, to się zgadzam.
+ - No i właśnie niedawno wychodzą dość ciekawe informacje, niedawno dowiedzieliśmy się, że wchodzi nowy akt związany z AI-em w Unii Europejskiej,
+ który tak naprawdę w pewnym stopniu zabrania takiego...
+ - Pozyskiwania danych bez wiedzy użytkownika.
+ - Dokładnie, pozyskiwania danych bez wiedzy użytkownika. No i okazuje się, że jeden z głównych producentów twórców,
+ tak naprawdę takich dużych modeli językowych, Meta, stwierdziła, że nie ma danych, nie ma modelu.
+ - Nie ma AI, dokładnie, to dziękujemy, do widzenia.
+ - Teraz sobie wybierajcie, nie?
+ - Ale to samo zrobiło Apple, powiedziało w Unii Europejskiej, hej, wypuszczamy nowe IPhone, które będą głównych feature,
+ to będzie AI, połączenie z czatem GPT, no, cuda, świetnie, ale wasze regulacje odnośnie security itd.
+ no nie do końca nam leżą, więc wy tej funkcji nie dostaniecie.
+ - Dokładnie, gdybyście chcieli mieć ten feature, to wiecie, to musicie zmienić pewne w tym dokumencie,
+ tam dopisać, że obowiązuje wszystkich, nie Apple, i wtedy będzie ok.
+ - Ale z drugiej strony te firmy też mają swoje za uszami.
+ Żeby nie było, myślę, że dużo z nas mogło słyszeć opowieści o tym, jak Financial Times czy New York Times odkryło,
+ że prawdopodobnie na bazie ich artykułów zostały wytrenowane pierwsze wersje GPT.
+ - Tak.
+ - Niedawno była bardzo gruba akcja, jak najpopularniejsi youtuberzy stwierdzili,
+ że prawdopodobnie słynny model Sora, Gemini, czy nawet...
+ też szkoliło na filmach z YouTube'a. I w ogóle dobór tych kanałów YouTube'owych,
+ to było dla mnie trochę dziwne, gdzieś tam PewDiePie itd.
+ - Dla mnie to nie jest dziwne, wiesz, bierzesz najpopularniejsze kanały na rynku,
+ po to, żeby wszystkie inne wideo były tworzone w podobnym stylu, albo zbliżone.
+ Wtedy to ma sens, to jest dokładnie to, co mówiłem, wiesz.
+ Ja jako autor, na przykład, chciałbym, żeby nasz podcast był unikalny i żeby na podstawie naszego podcastu
+ nie zrobił ktoś tam...
+ - No, dokładnie.
+ - A kontra K, nie? Tylko żeby taby w Ersospacie jednak były unikalne.
+ - To ma sens, to ma sens. To, co tutaj ja widzę, bo czy to będzie PewDiePie,
+ czy to jakikolwiek inny youtuber, czy to będzie New York Times, czy każda jedna osoba, firma,
+ która te dane ma i z których te dane zostały pobierane, czy nie wystarczyłoby,
+ czy nie otrzymali za to wynagrodzenie? Czy to by nie było wtedy fair?
+ - Ty, myślę, że to by było fair. Problem, że chyba nikt jeszcze na to nie wpadł.
+ - No, bo ja mam idealny pomysł na biznes właśnie, żeby to monetyzować.
+ - Nie mów o tym. - Tak, tak.
+ - Nie mów o tym, pamiętaj, na tym podcastie powstało już wiele biznesów.
+ - Żadnie jeszcze nie zostało zrealizowane, ale pomysłów mamy.
+ - Pomysłów mamy mega dużo. Jak zwykle, nic nam nie wychodzi.
+ No, ale właśnie, wiesz. Dobra, nie możemy dostać za to zapłaty, przynajmniej na razie,
+ ale jednocześnie pojawiają się pomysły, co można robić, żeby się przed tym bronić.
+ Bo wiesz, technicznie każdy z tych botów ma swoją nazwę i musi się przedstawić.
+ Musi powiedzieć, hej, jestem Claude Bot, hej, jestem GPT Bot, miło mi Cię poznać,
+ czy mogę od Ciebie uzyskać dane.
+ - Znaczy, nie, nie, on się nie pyta, czy mogę. - Przepraszam.
+ - Przyszedłem po Twoje dane. - Przyszedłem po Twoje dane,
+ a po drugiej stronie mamy takiego pięknego robot TXT, który mówi nie.
+ - A, i tak se wezwę. - I tak se wezwę.
+ No i właśnie jesteśmy w tym momencie w takim dziwacznej sytuacji,
+ że technicznie mamy narzędzia, które powinny być przestrzegane.
+ Mamy robot TXT, które służyło nam po to, żeby odganiać wszystkie crawlery,
+ wszystkie boty, które do tej pory tak naprawdę wchodziły po to,
+ żeby wyciągnąć dane z naszej stronki, na przykład bot, nie wiem, Google'a,
+ po to, żeby dane były w wyszukiwarce. No i okazuje się, że to działało.
+ Po czym wchodzą AI-boty i mówią, wiesz co, ale ja w sumie nie jestem wyszukiwarką,
+ więc ja i tak se pójdę dalej.
+ - Tak, ja tylko chcę się czegoś nauczyć. - Dokładnie.
+ - Ucz mnie, ucz mnie, bądź moim nauczycielem. - Dokładnie i wiedza, wiedza przede wszystkim.
+ No i tutaj ciekawe rzeczy się pojawiają, bo ten przypadek już mega dawno był na tapecie.
+ Wiemy, że były lepsze lub mniejsze lub większe sukcesy.
+ Natomiast ciekawa rola nagle w całej tej opowieści pojawia się słynny CDN,
+ Content Delivery Network Cloudflare. - Tak jest.
+ - Normalnie White Knight, cały na biało, cały na biało wchodzi i mówi co?
+ - Ja was zabezpieczę przed tymi ejajami. Mam guardę jaja, który za pomocą ejaja wygoni tamte ejaje.
+ - Dokładnie, spokojnie. Tutaj panowie, ja od dawien dawna bronię was przed wszelkimi scraperami
+ i teraz padłem na genialny pomysł. Dam wam dodatkowy checkbox w panelu,
+ który nazywa się tam AI Bot czy AI Protection. Klikacie ten checkbox i magicznie inne AI.
+ Od teraz będzie analizować aktywność, czy to botów, czy wchodzących narzędzi po to,
+ żeby ostatecznie zdecydować, czy to narzędzie może mieć prawo do danych, które masz na stronie, czy nie.
+ Oczywiście mamy tam jakąś white listę, mamy wszystkie możliwości, żeby tak naprawdę to bardziej kontrolować.
+ - Tak, bo to jest właśnie dobra rzecz, ta white lista i ta black lista, bo niektórzy mogą wychodzić z tego założenia,
+ że mamy jakieś open source'owe modele językowe i twórcy tych modeli nie zarabiają na tym pieniędzy.
+ Więc skoro wy na tym nie zarabiacie, to ok, weźcie moje dane i uczcie się na tym.
+ Ale jeżeli z drugiej strony mamy modele AI'owe, które zarabiają miliardy dolarów na tych danych,
+ które pozyskują z naszych stron internetowych, no to skoro wy na tym zarabiacie, no to weźcie mi za to zapłacicie.
+ Albo po prostu nie bierzcie moich danych.
+ - W sumie to ma jak największy sens, natomiast z pewnej perspektywy widzimy, że to doprowadzi do ciekawej sytuacji,
+ bo jednocześnie chcemy, żeby modele AI'owe były coraz lepsze, potrafiły coraz więcej.
+ Z drugiej strony za chwilę osiągniemy taki znaczący niedobór danych.
+ Żeby AI było dobre, to musi być uczone dobrym zbiorem danych.
+ Nie możemy sobie wejść na byle jaki wątek na redicie i po prostu ściągnąć dane, aczkolwiek z tego co wiem, to też to robili.
+ - Dokładnie. - Też to robili. Tak samo wiemy, że...
+ - Ale zobacz, ale na przykład właśnie tutaj ta kwestia finansowa.
+ Google płaci Redditowi za to, że może wyświetlać ich wyniki jako pierwsze, nie pamiętam, 40-60 milionów dolarów rocznie.
+ - Tylko wiesz, to jest ciekawy punkt, bo na tej samej zasadzie wiemy, że są umowy między różnymi dostawcami modeli właśnie AI'owych.
+ Na przykład niedawno dowiedzieliśmy się, że Stack Overflow będzie udostępniać w pełni legalnie swoje dane, wszystkie odpowiedzi do innych modeli.
+ Jak zareagowali użytkownicy Stack Overflow?
+ Zaczęli usuwać swoje odpowiedzi.
+ Te najpopularniejsze, które były najbardziej wartościowe zaczęły być usuwane.
+ W którymś momencie doszło do tego, że Stack Overflow zaczął banować użytkowników, którzy usuwali swoje odpowiedzi.
+ - O matko.
+ - Więc widzisz, wchodzimy w taki dziwaczny moment, kiedy pomimo, że jesteś twórcą, jesteś właścicielem tej konkretnej informacji, którą opublikowałeś i ty się nie godzisz na to, żeby to było wykorzystywane.
+ Tam oczywiście wchodzą też terms of use, wszystkie te punkty, więc nie wiem do końca jak to wygląda.
+ - To jest nazwane kapitalizm 2.0, ty nam daj coś za darmo, a my na tym zarobimy po prostu.
+ - Tutaj mówię, nie wiem do końca jak działa umowa pomiędzy użytkownikiem a platformą na Stack Overflow, natomiast ta historia miała bardzo mocny wydźwięk.
+ Generalnie ludzie starają się nie pozwalać żadnym modelom na uczenie się na podstawie ich danych, przynajmniej nie za darmo.
+ A teraz, czy tego będzie więcej? Na 100%. Ja jestem pewien, że dojdziemy po prostu do sytuacji, kiedy właśnie, tak jak wspomniałeś, wszystkie te modele raczej będą musiały znaleźć jakiś konsensus i jakiś kompromis tutaj po to, żeby użytkowników w jakiś sposób tak naprawdę wesprzeć, coś im dać w zamian za to, że będą dostawać po prostu informacje.
+ Bo inaczej nie widzę po prostu tego, żebyśmy nie mieli za chwilę kolejnych dużych pozwów.
+ - Będzie. No właśnie, to jest bardzo śliczki temat jak dla mnie, bardzo i są we mnie dwa wilki. Jeden mówi, że no kurczę, ja lubię to ja i ja chcę, żeby te modele były jak najbardziej wyuczone i niech biorą te dane i po prostu się z tego uczą. Ale z drugiej strony, skoro zarabiają na tym pieniądze, no to jest to trochę nie fair, że korzystają na czyjeś ciężkiej pracy tak naprawdę.
+ I nie dają za to żadnej gratyfikacji twórcom tych danych. To jest kurcze, ale wiesz, czy to nas zastopuje? Nie, czy to nas przyśpieszy w jakikolwiek sposób? Nie, no po prostu będzie w moim zdaniem ciągła walka i jakieś próby pobierania tych danych, walczenia z tym, a z drugiej strony powstanie pewnie cały wielki rynek właśnie takich guardów przed tymi botami, które będą bronić tych danych.
+ AI Independence, czyli cały ten ruch, który uruchomił Cloudflare, to tak naprawdę brzmi trochę jak początek. Za chwilę okaże się, że każdy CDN ma coś takiego wbudowanego, ewentualnie dojdziemy może nawet do sytuacji, kiedy właśnie przez to, jak popularne staje się wykorzystanie AI, bo tutaj wiesz, mówimy tak naprawdę o dwóch sposobach użycia.
+ Jeden case to jest po prostu fine tuning, uczenie modelu i tak dalej. Natomiast jest jeszcze drugi case, taki GPT przykładowo, chat GPT od jakiegoś czasu pozwala tak naprawdę w imieniu użytkownika wchodzić na stronę po to, żeby wyciągnąć jakieś dane po to, żeby tam nie wiem, przeprocesować tą odpowiedź, którą dostaję. Wiesz, że to są dwa boty?
+ Dokładnie tak jest. Jeden nazywa się GPT bot, a drugi nazywa się, uwaga, chat GPT bot. Dwie różne rzeczy, spokojnie. Nie wiemy, czy trafiają ostatecznie do jednego worka?
+ Trafiają.
+ Nikt tego nie mówi.
+ Oficjalnie nie.
+ Oficjalnie nie.
+ Ale...
+ Natomiast wiesz, okazuje się, że teraz będziesz musiał w końcu podjąć decyzję, czy blokujesz oba, czy tylko jeden, czy przy okazji, wiesz, dawniej blokowałeś tylko, nie wiem, crawlery, bo nie chciałeś, żeby ktoś ci sztucznie nabijał ruch, nie?
+ Teraz tak naprawdę musi się jeszcze zastanowić, czy wszystkie boty mają wejść na twoją stronkę, czy nie? Gdybyś miał za każdym razem o tym feature pamiętać i go implementować w każdym swoim rozwiązaniu, które budujesz, no to wiesz, wydaje się straszne po prostu.
+ Żeby za każdym razem pamiętać o czymś takim.
+ Więc wizja, że możesz po prostu wejść sobie, nie wiem, na Cloudflare, a może w przyszłości na Cloudfront, a może na jakiś inny CDN, wchodzisz po prostu, nie wiem, tam klikasz jeden przycisk, zablokuj wszystkie AI'owe boty.
+ Pewnie to podbije ceny tych usług.
+ To na pewno.
+ Wątpię, żeby było inaczej. Na razie może wyglądać tak, że to jest, nie wiem, tam darmowe.
+ Ale prawdopodobnie to będzie miało wpływ na cenę, bo jednak skoro to mają być też modele, które muszą się uczyć, to to też jest jakiś tam, wymaga resursów, wymaga jakiejś mocy obliczeniowej.
+ No i tu przechodzimy do kolejnego właśnie aspektu, nie? Czy będziemy gotowi płacić więcej za to, żeby te boty pobierały, żeby te boty nie mogły pobierać naszych danych, nie?
+ Bo to się wtedy będzie do tego sprowadzać, nie?
+ No tak będzie, nie? I wtedy może dobijemy do sytuacji, kiedy właśnie właściciele tych stron powiedzą, że w sumie to mniejsza z tym.
+ Jak mam płacić więcej, to w takim razie wolę po prostu dać te dane.
+ To może się z nimi spróbuję dogadać, żeby mi płacili jakieś fee za te moje dane.
+ Tak, żeby mi dali zniżkę, kupon na chat GPT.
+ A to by było całkiem fair, nie?
+ Andrzej by od razu wszystkie swoje stronki otwierał. Tutaj bierzcie wszystko.
+ Oczywiście, tutaj poproszę licencję za darmo.
+ Darmowa licencja, darmowe 20 dolców, czyli ile to tam teraz jest.
+ Dobra, faktycznie. Teraz sobie wsiadam, ile to jest.
+ Andrzej, bardzo tanie się sprzedałeś, tak ci powiem.
+ Ale można by to przełożyć, na przykład, naprawdę jakąś tokenizację tego i na przykład możesz te tokeny wykorzystywać w AI-u i tak dalej, nie?
+ Tak, gdyby to było połączone z OpenAI bezpośrednio, w sensie z SDK i tam jakąś pulą, to to jest coś innego niż po prostu masz dostęp do czata GPT za darmo.
+ Tak, bo tu wiesz, ja ciągle mówię o zapłacie za te dane. To niekoniecznie muszą być pieniądze, nie?
+ Ale właśnie jakaś wymiana tokenów. Dobra, pobraliśmy od Ciebie tyle i tyle danych, dostajesz od nas za to tyle i tyle tokenów, nie?
+ I Ty sobie możesz to wykorzystać na przykład do generowania jakiejś rzeczy albo do czegokolwiek innego, nie?
+ Właśnie dlatego, wiesz, jestem ciekaw dokąd nas to doprowadzi. To jest ciągle temat otwarty, nie ma tutaj raczej kierunku, nie jesteśmy w stanie przewidzieć jak to się skończy.
+ Jedyne co jesteśmy w stanie powiedzieć to, że prawdopodobnie warto w tym momencie brać pod uwagę właśnie takie zabezpieczenie się przed wyciąganiem danych,
+ bo o ile to jest stary temat, wiesz, scraping stron i tak dalej, to nigdy nie był on aż robiony na taką skalę jak obecnie.
+ To jest pierwszy raz w historii kiedy dosłownie możemy powiedzieć, że praktycznie każda strona w internecie jest potencjalnie co najmniej kilkukrotnie zeskripowana,
+ dane pobrane i na tej podstawie są wyciągane przeróżne wnioski, nie? W szczególności za każdym razem jak mamy nową wersję GPT, tam, wiecie, jest podawane,
+ że została ona nauczona, tam kat internetu jest do tego i tego czasu, to tak naprawdę w skrócie oznacza, no, że ileś stron zostało tak naprawdę albo dołożone,
+ albo usunięte, albo po prostu douczone na podstawie kompletnie nowego zasobu danych. Myślę, że, wiesz, że to jest temat, który z nami zostanie na długo.
+ Myślę, że tym też możemy zakończyć tak naprawdę, tym całym takim przemyśleniem, gdzie, dokąd będziemy zmierzali i na pewno musimy to obserwować.
+ O, to na pewno, to... No to będzie, dla mnie to jest, wiesz, to będzie wojna po prostu, nie? To się sprowadzi do jakiejś małej wojny między twórcami a LLM-ami.
+ Przed nami kolejna edycja wojny pomiędzy deep fake a systemami, które rozpoznają, czy coś jest z deep fake'iem.
+ Ale finalnie to się skończy ok, nie? Finalnie to się skończy ok.
+ Też tak myślę i mam nadzieję, że ostatecznie tak naprawdę zobaczymy fajny postęp tutaj w LLM-ach AI-a.
+ Ważne, żebyśmy my na tym wygrali.
+ Dokładnie. Użytkownicy.
+ Dokładnie.
+ Użytkownicy.
+ I tym miłym akcentem myślę, że możemy zakończyć dzisiejszy odcinek. Dzięki wielkie i do usłyszenia.
+ Cześć.

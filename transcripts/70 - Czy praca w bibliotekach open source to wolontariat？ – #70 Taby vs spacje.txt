@@ -1,0 +1,653 @@
+ OK, mamy teraz kontrolę, to w końcu wprowadzimy sobie te vary zamiast konstów i letów.
+ To jest władza.
+ To jest władza, tak.
+ I nie musicie mi mówić co mam tu robić, to jest moja biblioteka.
+ Dokładnie, tak to wygląda.
+ Następnego dnia albo za tydzień, okazuje się, że jestem na tyle dużą firmą, że...
+ Że sam Marek Zuckerberg do Ciebie dzwoni, mówi "Ej, mordo, wyłączaj tego, wyłączę tego reakta".
+ Pamiętasz, używałeś reakta?
+ No, to już nie używasz.
+ Ja myślę, że możemy śmiało powiedzieć w kontekście wszystkich open source'ów, że
+ prawdopodobnie one powstały z jakiejś potrzeby i to może być albo potrzeba biznesowa,
+ że nie wiem, chcemy coś szybciej dewelopować, ale też może być taka potrzeba, że
+ po prostu inna biblioteka, która to robi, mnie wkurzała.
+ Albo lubiła coś źle i stwierdziłem, że zrobię to lepiej.
+ Myślę, że to jest dość popularny przypadek, patrząc na to, ile framework'ów się pojawia na świecie.
+ Witam wszystkich w kolejnym odcinku Tab wersus Spacie, Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy naszym klientom budować fajne
+ aplikacje, no a po godzinach staramy się standardowo tutaj dzielić całą wiedzą,
+ którą zdobyliśmy przy projektach.
+ No i dzisiaj w sumie będziemy mogli się naprawdę podzielić czymś, co pojawiło się
+ nas właśnie w związku ze wszystkimi projektami.
+ O, to ciekawe.
+ Bo wejdziemy w temat open source'a i tak naprawdę tego, co nam dają
+ projekty, które możemy tak naprawdę tutaj tworzyć samodzielnie właśnie jako open source.
+ Wydaje mi się, że możemy śmiało powiedzieć, że całe IT obecnie żyje tak naprawdę z
+ open source'ów. O tak, to na pewno.
+ Jak to, jak spojrzymy na wszystkie framework'i, no to...
+ Każdy z nich jest praktycznie open source'em.
+ Wiesz, wiem o projektach, które nie są open source'em.
+ Wiem o framework'ach, które są zamknięte, za które się płaci w konkretny sposób.
+ No ale raczej jak spojrzymy na taką popularność, to najczęściej jednak
+ React, Angular, cokolwiek, nie wiem, back-endowego, to tak naprawdę jest
+ otwarty przykład oprogramowania.
+ Remix na początku chciał być na płatnej licencji, ale dobrze pamiętam,
+ ale dość szybko się z tego wycofali.
+ Właśnie widzimy, że raczej jest taki kierunek, że w którymś momencie przechodzimy
+ na taką licencję open source'ową.
+ Ma to swoje plusy, ma to swoje minusy.
+ No ale summa summarum widać, że jest dużo ciekawych projektów, przykładowo Metabase,
+ które posiada zarówno swoją wersję open source'ową, którą możesz wykorzystywać w
+ dowolnych celach, jak i wersję komercyjną, która tam ma jakieś dodatki.
+ Wydaje mi się, że tak samo ma SonarCube.
+ Ale właśnie często w ogóle tak bywa, że
+ te wersje open source'owe są dostępne dla nas za darmo,
+ ale twórcy tej wersji też robią na przykład to w SAS-ie jakimś,
+ albo jakieś właśnie wersje płatne, albo czasami się gdzieś tam zdarza, że
+ części funkcjonalności po prostu nie ma.
+ To jest w ogóle ciekawy model biznesowy.
+ Wystawiasz wersję open source'ową dostępną, ona tam nie wiem, pewnych rzeczy ma
+ tam ucięta, jakieś dashboardy, które są dostępne tylko na wersji
+ cloudowej, wersji SAS-owej.
+ Nie wiem, jakieś limity, że przykładowo w SonarCube'ie jeżeli masz,
+ chcesz się podłączyć do reprezentorów bitbucketowych, to możesz mieć podpięty
+ maksymalnie jeden workspace na jedną instancję SonarCube'a, tą open source'ową.
+ Więc jeżeli na przykład masz kilka
+ workspace'ów, powiedzmy, że pracujesz dla kilku firm, chcesz je spiąć do jednego
+ SonarCube'a, to nie tego nie zrobisz. Musisz tak, aby osobno to...
+ I już się wtedy zaczniesz zastanawiać, no dobra, to może jednak ten SAS, może to nie jest takie drogie.
+ I potem wchodzisz w cennik, patrzysz sobie i mówisz, kurczę, to może jednak to będzie
+ miało sens. No ale właśnie, wiesz, to pokazuje, że na,
+ że IT bardzo mocno, można powiedzieć, też nauczyło się spienierzać open source'y.
+ Myślę, że to fajnie w ogóle o tym pogadać też dzisiaj.
+ Jak to w ogóle działa, w szczególności po
+ ostatnich przejemach, już jakiś czas temu Microsoft przejął Github'a i wprowadził
+ kilka ciekawych możliwości, które dają naprawdę takie konkretne
+ opcje, aby na naszym open source'ie w pewnym stopniu zarabiać.
+ Co by nie mówić, jednak trochę wiedzy o tym temacie mamy, trochę bibliotek u nas,
+ bibliotek większych też tak naprawdę projektów na open source'ie zrobiliśmy w TSH.
+ I cały czas robimy.
+ I cały czas robimy, bo wiesz, bo mamy
+ mamy naszego
+ startera, w sumie startery, to nie jest jeden, to jest kilka starterów.
+ Kiedyś tworzyliśmy całą bibliotekę do testów automatycznych.
+ O, to jeszcze zanim Cypress był popularny.
+ Tak, to na długo przed tym, jak Cypress był popularny, to jeszcze był czas protraktora.
+ Pamiętne.
+ No a w którymś momencie nawet budowaliśmy i w sumie dalej utrzymujemy bibliotekę do
+ tłumaczeń. Tak, do tronstacji mamy i cały czas z powodzeniem z niej korzystamy.
+ Bardzo fajna biblioteka, nazywa się Bubblesheet i polecamy, jak ktoś
+ nie zna tej biblioteki od nas, to jest bardzo fajne, bo
+ tak naprawdę stworzyliśmy to z potrzeby udostępnienia,
+ dodawania translacji klientowi za pośrednictwą spreadsheet'ów
+ googlowskich, bo taki był wymóg klienta, bo klient pracował tylko na spreadsheetach
+ i nie chcieli jakichś tam kolejnych serwisów, kolejnych aplikacji do tłumaczeń,
+ tylko chcieli mieć to w spreadsheetach, więc
+ stwierdziliśmy, no dobra, no to zróbmy do tego biblioteki i tak się przyjęło, że
+ praktycznie w każdym projekcie, jak robimy translacje, to używamy tej naszej biblioteki.
+ Ja myślę, że możemy śmiało powiedzieć
+ w kontekście wszystkich open source'ów, że prawdopodobnie one powstały z jakiejś
+ potrzeby i to może być albo potrzeba biznesowa, że nie wiem, chcemy coś szybciej
+ dewelopować, ale też może być taka potrzeba, że po prostu inna biblioteka, która to
+ robi mnie wkurzała. Tak, albo robiła to źle i stwierdziłem, że zrobię to lepiej.
+ Myślę, że to jest dość popularny przypadek, patrząc na to, ile framework'ów się
+ pojawia na świecie, ile...
+ Ostatnio jestem zafascynowany nowym boom,
+ który jest, to jest boom na query-buildery bądź ORM-y.
+ Wypływa tego multum, każdy lepszy,
+ to znaczy za każdym razem mówi, że jest lepszy niż.
+ Najczęstsze porównanie to będzie, dawniej było, wszystkie się porównowały do
+ entity z dotnetu, hibernata bądź doktrina z PHP-a.
+ Teraz wszystkie się, teraz dużo się porównuje, że jesteśmy lepsi niż typo ORM-y.
+ Widać ewolucję, powoli, powoli następuje pewna zbiema.
+ Ale wiesz, to jest fajne takie właśnie
+ wskazywanie, jesteśmy lepsi niż typo ORM-y. OK, czyli już wiemy, że typo ORM-y jest najlepszy.
+ No tak, albo wiesz, hej, ale w sumie to ma rację, bo patrz.
+ Jakiś czas temu rozmawialiśmy o Astro
+ i Astro się porównuje do Gatsby i do Next.
+ Ja będę lepszy niż Gatsby i Next.
+ Tak samo jak wychodził BAN.
+ BAN to jest ten nowy runtime do node'a, tak samo zresztą Dino jak wychodziło.
+ To pierwsze co to było porównanie, jesteśmy szybszy niż Express, jesteśmy szybszy niż taki
+ typowy node, jesteśmy szybszy niż coś.
+ No tak to działa.
+ Więc widzicie, pierwszy punkt, jeżeli
+ będziecie chcieli robić open source, musicie znać waszą konkurencję i
+ zrobić wykresiki, że jesteście szybsi i lepsi niż ta konkurencja.
+ Musi być wroga numer jeden.
+ Tak, to w każdym razie.
+ Przepraszam, to jest nie wróg, to jest wróg.
+ Idźmy tym wrogiem, wiesz, to jest każdy,
+ każdy bohater musi mieć swoje przeciwieństwo.
+ Tutaj nauczyliśmy się tego z filmów z DC i Marvela.
+ Musi być czarny charakter.
+ Ważne, żebyście to wy nie byli czarnym charakterem.
+ Kiedyś, jeżeli wam się uda to będziecie.
+ Ale jak będziecie to już w ogóle, to już wtedy to jest miała sukcesu.
+ Jeżeli znajdziecie w internecie, że ktoś
+ mówi, że jest ich produkt szybszy od waszego, to znaczy, że jesteście dobrzy.
+ Skoro już mamy ustalony cel ostateczny,
+ to teraz możemy porozmawiać o tym, jak do niego dojdzie, co tak naprawdę jest
+ najtrudniejsze w tej ścieżce, żeby być tak naprawdę na tym szczycie.
+ Bo ja myślę, że śmiało możemy powiedzieć,
+ nam nigdy nie udało się tego osiągnąć w takim sposób, żebyśmy, nie wiem,
+ nasze open source były mega rozpoznawalne, ale jednocześnie to nie był nigdy nasz cel.
+ Dokładnie.
+ Więc, a teraz dużo doświadczeń przy tej okazji tak naprawdę wyciągnęliśmy.
+ Bo często myślimy, że tak naprawdę najtrudniejszy punkt to jest samo napisanie
+ jakiejś tam lipki, żeby się po prostu stworzyła, ten etap takiej,
+ nazwijmy to, kreatywności i implementacji.
+ Ja bym się jednak tutaj z tym totalnie nie zgodził, bo powiedziałbym, że to jest ten
+ najprzyjemniejszy i najłatwiejszy element.
+ Piszesz sobie coś, co ci się podoba, coś co
+ chcesz zrobić, nikt ci nic nie narzuca, tylko sobie tworzysz swoje jakieś rozwiązanie,
+ żeby rozwiązać jakiś problem.
+ To więcej, możesz sobie eksperymentować technikami, podejściami, których normalnie
+ byś nie mógł robić. Możesz nawet zmienić język w programowaniach, jak masz ochotę, cokolwiek.
+ Wolna Amerykanka, robisz co chcesz.
+ Tylko, że większość tych projektów na początku jest robiona tylko dla siebie.
+ No ale w którymś momencie chcesz iść dalej, chcesz, żeby to było, ktoś inny to
+ wykorzystywał. I pamiętam historię, jak jeden z naszych klientów, ich deweloper
+ zrobił właśnie taką bibliotekę open source'ową, miała jedną, dwie gwiazdki.
+ Od czegoś się zaczyna, miała, miała, właśnie, od czegoś się zaczyna.
+ I wszystko spoko, no ale w którymś
+ momencie mówi, że chcemy, żebyśmy to, chcę, żebyśmy to wykorzystali w projekcie.
+ I wiesz, tutaj pojawia się szereg takich
+ obaw albo szereg takich, tak naprawdę, utrudnień, które bardzo szybko zauważamy.
+ Przede wszystkim dokumentacja.
+ Jak to się używa?
+ I tak, dokumentacja to nie jest street mit, tylko to jest porządne opisanie tej
+ biblioteki, tak naprawdę.
+ Ja bym powiedział nawet dalej, dokumentacja to nie są testy automatyczne, bo bardzo
+ popularny mit wśród wszystkich deweloperów, który słyszę, testy będą dokumentacją.
+ No powodzenia. Wyobraż sobie na przykład, że React nie ma dokumentacji.
+ No tak, no wchodzę w testy i będę teraz szukać jak to działa.
+ No, wybacz, że ten, że Stripe nie ma dokumentacji.
+ Stripe, który słynie z najlepszej dokumentacji ever.
+ No i tutaj pieniądze, tu pieniądze.
+ Weź to sprawdź tam w testach, jaki masz request wysłać.
+ Tutaj masz przypadek, że jeżeli chcesz
+ odpiąć kartę kredytową i subskrypcję, to musisz tutaj zrobić takie zapytania.
+ Działa, działa, działa, działa i potem tak szukasz w tym wszystkim.
+ Tak, ale wiesz, to nie wydaje mi się, że to jest przypadek, że Stripe ma akurat dobrą
+ dokumentację, bo faktycznie operujemy na pieniądzach i to jest biblioteka, która musi
+ wzbudzać bardzo duże zaufanie i nie może pozostawić żadnych takich, wiesz, niewiadomych.
+ Ok, to Stripe, dokumentacja jedno.
+ Może Stripe też nie jest najlepszym przykładem, bo mimo wszystko jest usługą
+ i płatną, więc ok.
+ No ale jest szereg innych, tak naprawdę,
+ które te dokumentacje mają bardzo dobrą, na przykład większość framework'ów.
+ Ja pamiętam dokumentację Reacta kiedyś, pamiętam ją teraz, to jest przepaść.
+ No tak i pomimo, że React był bardzo popularną biblioteką już na samym początku.
+ No to dokumentacja wołała o...
+ Ich dokumentacja to było dno.
+ Tam lepsze rzeczy można było, lepsze rzeczy można się było dowiedzieć,
+ gdzie się tam weszło na jakąś bloga niż to, co tak naprawdę było w tej dokumentacji.
+ Ktoś już rozkminił, no to się podzielił po prostu.
+ No dokładnie, nie?
+ Natomiast obecnie widać, że zmieniają po prostu to podejście i to widać w każdym
+ z framework'ów bardzo fajną dokumentację ma Nest.js, na przykład.
+ Albo Next. Albo Next.
+ Tam, to jest super.
+ Ostatnio byliśmy mocno zafascynowani dokumentacją Astro, gdzie też praktycznie
+ było wszystko, co potrzebowaliśmy.
+ Patrzysz po prostu, pyk, ładnie wylistowane.
+ Adam, nie wydaje ci się, że to jest taki trend, że
+ oni szukają po prostu swoich odbiorców, że jest takie przy scenie rynku, że brak
+ takiej dobrej dokumentacji, po prostu jest, wiesz, od razu strzał w kolano, nie?
+ Ja się jak najbardziej zgadzam.
+ Co więcej, wiesz, obecnie zrobić dobrą
+ dokumentację, dobra, może być trudno, bo trzeba te treści wygenerować.
+ Natomiast pamiętajmy, że od strony takich narzędziowych rzeczy
+ one już są dostępne. Jest mega dużo open source'ów,
+ które są robione po to, żeby robić dokumentację, nie?
+ Jest...
+ Kiedyś rozmawialiśmy z
+ Grześkiem z Redockli, który może służyć do dokumentacji.
+ My wykorzystywaliśmy taką libkę, która nazywa się chyba Docuzauros, wydaje mi się, coś w tym stylu.
+ Nie wiem, czy jeszcze jest używana, żeby było śmieszniej, ale
+ pamiętam, że była rozwijana i pamiętam, że fajną dokumentację budowała.
+ No i widać, że, wiesz, to ten rynek, taki dokumentowania rzeczy też się rozwija.
+ Właśnie podejrzewam, że w dużej mierze przez open source.
+ Wiesz, to zależy na czym ci zależy.
+ Jak chcesz naprawdę tą popularność tej
+ swojej biblioteki, no to ta porządna dokumentacja to jest na pewno must have.
+ Ja bym powiedział, że tak naprawdę tutaj wręcz chodzi o dwie dokumentacje, bo jedna to
+ dokumentacja użytkowa, właśnie to, o czym gadaliśmy, a druga to jest to, co wspomniałeś
+ wcześniej, Readme. Readme ma trochę inne zastosowanie i to jest często mylone.
+ Wiele myśli, że właśnie w tym Readme na GitHubie, w tym jednym pliku md, to tam
+ wrzucimy wszystko. Na początku to może działać.
+ Natomiast obecnie dla mnie na przykład Readme jest bardziej takim zbiorem reguł,
+ jak będziemy tutaj kodzić, jak to zainstalować, jak szybko to postawić.
+ Tak, ja bym nawet poszedł w takim kierunku, że to Readme czasami jest takim landingiem,
+ który ma sprzedać tą lipkę.
+ Dokładnie.
+ Bardziej marketingowym zabiegiem, a nie właśnie specyfikacją techniczną.
+ Wiesz, w naszym wypadku
+ chodzi o JS, to Readme to jest główna rzecz, którą widzisz na MPM-ie.
+ Więc bardzo często inwestuję, żeby to Readme było ładne, żeby na MPM-ie ładnie
+ wyglądało. Tak, bo to się musi sprzedać, sprzedać, to jest darmowe, ale my chcemy, żeby
+ tego korzystali. Z jednej strony to jest kod, ale dalej kupujesz oczami.
+ Jeżeli to nie wygląda OK, to tak patrzysz na to i mówisz OK, to znaczy, że to pewnie
+ nikt tutaj nie włożył serca, pomimo że włożył ogromną, ogromną ilość godzin
+ przepalonych w to. No to nagle tak patrzysz, mówisz nie, no jeżeli Readme jest taki, no to
+ prawdopodobnie to tam ktoś raz na rosyjski log aktualizuje.
+ Zrobił sobie jakąś bibliotekę do szuflady, użył tego pięć razy i wrzucił.
+ To może jednak nie. No, to idę gdzie indziej.
+ Readme to jedna rzecz, ale jest jeszcze
+ coś innego, co zawsze bardzo lubię, jeżeli się pojawia, taki osobny plik bardzo
+ często, ewentualnie jest sekcja dokumentacji "Change log".
+ Jak dokładnie widać co było zmienione, jaki wpływ, to ta zmiana miała na
+ na konkretną wersję aplikacji. Tak, to jest fajne i dodałbym jeszcze do tego, wiesz,
+ zanowane zmiany, które chcemy w kolejnych. O, taka roadmapa na przykład.
+ To mnie zafascynowało właśnie w wielu fajnych open source'ach, tych naprawdę utrzymywanych.
+ Często powiem wprost, utrzymywanych przez już duże firmy, np.
+ TypeScript ma swego rodzaju roadmapę, dużo ORM-ów, które, które znam, dużo
+ bibliotek ORM-owych ma swoją roadmapę z pewnymi planami, takimi dostępnymi.
+ No i to jest fajne, bo, wiesz, pracując z jakąś biblioteką,
+ nie wiem, irytuje cię jakaś tam rzecz i fajnie jakby była zmieniona, sprawdzasz "Hej,
+ w roadmapie za dwie wersje to powinno być", czyli tam sobie sprzedaż 2-3 miesiące, powiedzmy,
+ par 6, no i wtedy wiesz, OK, dobra, nie musimy tego fikcować, nie musimy tego
+ zmienić po swojej stronie, to za chwilę będzie, będzie zmienione, nie?
+ Znaczy, dokładnie tak jest, nie? Wiesz, to fajnie też mieć, wiesz, taki
+ dalszy punkt widzenia, taki, taki wgląd w to, w rozwój tej biblioteki, no bo ostatecznie
+ będziesz wiedział, OK, na co się przygotować, nie wiem, za dwie wersje będziemy
+ robili ogromną zmianę, która będzie breaking change'em, nie?
+ Ja bardzo nie lubię, jak
+ takie biblioteki open source'owe
+ idą tą numeracją nie sem version, bo jest taka,
+ taki trend, że dopóki nie wydasz w wersji 1.0, to jedziesz na
+ minorach i, sorry, na minorach i na patchach, nie?
+ Czyli wiesz, masz 0 kropka coś tam, nie?
+ Jak ja tego nienawidzę, bo nigdy nie wiem, kiedy tak naprawdę jest breaking change,
+ bo raz okazuje się, że breaking change jest na minorze, a innym razem jest na patchu.
+ O, to bo jeszcze nie ma wersji 1.0, stary, to jest...
+ Ale to jest tak dla mnie toporna wymówka, znaczy ja to rozumie z punktu widzenia osoby,
+ która stworzyła open source, naprawdę rozumie.
+ Pamiętam, że jak developowaliśmy Kakunina,
+ no to nie zaczynaliśmy od wersji 0x coś tam, tylko zaczynaliśmy od wersji właśnie
+ bardzo szybko 1.0, no i potem szybko dochodzi do tego, że jak za każdym razem dodajesz
+ jakiś breaking change albo jakąś zmianę, no to ta numeracja bardzo szybko będzie
+ rosła do dwucyfrowej wartości, nie?
+ No ale z drugiej strony wydaje mi się, że na tej samej zasadzie poszedł Angular.
+ Mam takie dziwne przeczucie, bo obecna numeracja Angulara jest bardzo wysoka.
+ React też w którymś momencie zmienił numerację.
+ Pamiętam, że też było tak, że właśnie miało w wersji cały czas 0x coś i nagle
+ chyba potem wskoczyli na dwunastkę albo trzynastkę, że od razu był taki przeskok.
+ I już teraz leci.
+ I teraz to już nikt nawet na to nie patrzy.
+ Ja tylko cały jakiś czas was pytam, jaka jest aktualna wersja, bo w projekcie jest
+ taka i taka i nie jestem pewien.
+ Ale wiesz, ale w Node jest podobnie.
+ No tak, Node też miał dokładnie taką samą
+ historię, pamiętam, używałem w wersji 0.12 a nagle była 4.0.
+ OK.
+ I później tylko NVM, dobra, bo ten projekt to działa jednak tylko na szóste.
+ Musimy obniżyć, a ten działa na 8, OK.
+ Dzięki Bogu, tak, my mamy Node Version Manager, najlepszy tool ever.
+ Tak, to jest, to jest super.
+ Gdybym miał obsługiwać wszystkie wersje na swoim macu, to jezu, chyba bym się załamął.
+ No ale widzisz, Read Me, Change Log, tak naprawdę to pokazuje, że duża część
+ pracy open source'owej w którymś momencie to jednak jest opisywanie tego, jak coś
+ będzie działać. Tak, a nie tylko samokodzenie.
+ I okazuje się, wiecie, to nie jest przyjemna, super przyjemna praca.
+ Ja pamiętam, ile
+ tutaj z kolegami z TSH siedzieliśmy, żeby poopisywać właśnie wszystkie rzeczy,
+ czy to w naszych starterach, czy w kakuninie.
+ To było naprawdę ogrom pracy, nie?
+ I jednocześnie to jest rzecz, którą
+ przechodzisz do dewelopera i teraz mu mówisz, no dobra, teraz w tym sprintie tworzymy
+ dokumentację i tak, no tak, to jest, jakby przyszła do Ciebie Pani z
+ Polskiego i powiedziała, że macie napisywać wypracowanie na 10 strona, 4 na temat,
+ którego nie lubisz, nie?
+ Coś z tym jest, coś z tym jest.
+ To myślę, że jednak wolałbym trafić do
+ jakiegoś projektu, takie typowe spaghetti, legacy, nie?
+ Ja pójdę pochodzić tam, a Wy to napiszcie za mnie.
+ Dokładnie, wracam za dwa miesiące.
+ No dobra, ale to jest jeszcze jedna rzecz,
+ która wiąże się z treścią, a mianowicie licencja.
+ O, to może ten, wyrzucimy taką bombę.
+ To dlaczego TSH tak bardzo lubi open source?
+ Wiecie, my jako firma, która jest
+ software house'em, żeby móc wykorzystywać coś naszego w różnych projektach,
+ to musimy to upublicznić.
+ Tak, bo musimy sobie zdawać sprawę z tego, że każda firma, która wytwarza jakieś
+ oprogramowanie dla kogoś innego, przekazuje tym samym prawa autorskie
+ na rzecz, którą wytworzyła innej firmie, tak?
+ Jeżeli byśmy, nie wiem, zrobili sobie jakąś funkcjonalność w jednym projekcie
+ i chcielibyśmy ją skopiować do drugiego, to nie możemy, bo właścicielem tej
+ funkcjonalności staje się firma, która już za to zapłaciła.
+ Jedyna opcja jest taka, że pogadalibyśmy
+ z tamtą firmą, żeby nam dała jakby pisemnie zgodę na to, że możemy to wykryzać w innym
+ projekcie i może nawet nie jesteście tego świadomi, nawet jeżeli robicie coś
+ freelancersko, to dokładnie to samo was się trzyma, więc potencjalnie, gdyby dwie
+ firmy przypadkiem potem ze sobą współpracowały i zobaczyły, że mają ten sam kod
+ tworzony przez was, to technicznie możecie mieć sprawę.
+ Tak, no tak, jak najbardziej.
+ Te licencje i aspekty prawne są tutaj bardzo ważne.
+ Ale mówię, tutaj furtką jest to, jeżeli macie w umowie zapisane z klientem, że możecie
+ korzystać z projektów open source, to jeżeli macie rzecz, którą chcecie
+ wykorzystać wielokrotnie, tak jak my na przykład mieliśmy ten silnik do translacji,
+ mieliśmy tego kakunina czy nasze startery,
+ to jedną z opcji jest po prostu pójście w open source i upublicznienie tego.
+ Więc wtedy możemy z tego korzystać.
+ Natomiast wtedy też istotne jest rodzaj licencji.
+ Nasze rzeczy wszystkie są na MIT, bo ona jest po prostu najmniej
+ problematyczna dla osób, które chcą wykorzystać wasze narzędzia.
+ Jest najmniej restrykcyjna w taki sposób.
+ Nie stosujemy żadnych gpli,
+ bo to są licencje wirusowe i tak naprawdę w praktyce to oznacza...
+ swego czasu dużo o tym mówiliśmy, że React był na przykład na gplu.
+ I tam był taki brutalny zapis, że potencjalnie jeżeli stworzyć serwis,
+ który może być bezpośrednią konkurencją Facebooka...
+ To już nie możesz korzystać z Reacta.
+ To ci zabronią korzystać z Reacta.
+ I teraz wyobraźcie sobie, że właśnie stworzyliście serwis, jakiś super fajny.
+ Stworzyłem serwis, który
+ zajmuje się wynajmowaniem pokoi
+ na całym świecie. Takie kopie Airbnb, powiedzmy.
+ No i nagle któregoś dnia budzimy się w świecie, gdzie Facebook postanowił
+ zainwestować w ten obszar. Tak.
+ Facebook Rooms. Tak, Facebook Rooms.
+ Czyli jestem bezpośrednią konkurencją Facebooka.
+ I następnego dnia albo za tydzień okazuje się, że jestem na tyle dużą firmą,
+ że... Że sam Marek Zuckerberg do ciebie dzwoni i mówi "Ej, mordo, wyłączaj tego Reacta".
+ Pamiętasz, używałeś Reacta? No, to już nie używasz.
+ No i tak siedzicie przy tym telefonie i się
+ zastanawiacie, co teraz ze sobą tutaj zrobić.
+ Kurczę, trzeba było wybrać jednak Angulara, bo miało MIT.
+ I robi się problem.
+ Więc okazuje się, że ta licencja też ma tutaj duże znaczenie.
+ Pamiętajcie, że to działa w dwie strony.
+ Jeżeli nie macie żadnej licencji, to to też nie znaczy, że jest dobrze, bo wtedy jest
+ tak naprawdę jeszcze gorzej, bo jeżeli nie macie licencji, to zakłada się
+ najgorszą możliwym licencją, jaka jest.
+ No, super.
+ Więc pierwszą rzeczą, którą jak startujecie repozytorium, to GitHub ma taki magiczny
+ feature "Dodaj licencję", nawet ma je nieźle wytłumaczone, która licencja jest do czego.
+ Większość open source'ów obecnie bazuje na MIT.
+ I tak jak mówię, jeżeli to jest najbardziej luźna,
+ najmniej restrykcyjna licencja, która pozwala po prostu współdzielić fajnie kod.
+ No, tam serupce chcesz, niczego nie żałeś.
+ Tak, tam
+ nie ma rzeczy typu, że, nie wiem, jakiejś
+ ograniczeń, że w tej sytuacji komercyjnie nie mogę tego wykorzystać.
+ A musicie być świadomi, to myślę, że też warto powiedzieć, że my nie jesteśmy
+ wyjątkiem, tak jak mówiliśmy, wiele naszych open source'ów tak naprawdę jest
+ myślą o nas, nie będziemy tego ukrywać.
+ Mamy community ludzi, którzy też je wykorzystują,
+ jak najbardziej podrzucają jakieś pomysły, ale prawda jest taka, że rzeczy, które
+ zrobiliśmy dla nas, są robione po to, żebyśmy efektywnie je developowali.
+ Więc jeżeli się nie zgadzamy z czymś, że nie będzie dla nas najbardziej efektywne,
+ to jako twórcy, jako właściciele tego repozytorium i
+ osoby, które kierują się interesem firmy,
+ będziemy takie rzeczy odrzucać.
+ I to widać, że dużo takich open source'ów jednak istnieje.
+ Chciałem powiedzieć, że to nie tylko my, bo tak nie wybrzmiało, że tylko my jesteśmy
+ tacy źli, że robimy te biblioteki i nie pozwalamy ich zmieniać.
+ Ale jednak w świecie open source'u to
+ funkcjonuje bardzo powszechnie, te biblioteki naprawdę powstają z potrzeby
+ biznesowej i ktoś to potrzebuje, żeby efektywniej pracować w swoim
+ świecie komercyjnym i te biblioteki są dostosowywane pod siebie tak naprawdę.
+ W szczególności powiedziałbym, że dużo framework'ów jest robione w takim
+ kierunku. Zazwyczaj to zrobił ktoś po to, żeby sobie ułatwić pewne rzeczy
+ i do momentu, do którego to naprawdę nie stanie się mega popularne, ogromne,
+ że zaangażowane w to będzie nie tylko osoby z tej firmy, tylko na przykład
+ szereg innych osób będzie również kontribułować.
+ No to tak naprawdę trzeba mieć świadomość i to jest coś, co wiele osób
+ postrzega jako ryzyko open source'a, że tak naprawdę nie masz takiego
+ bezpośredniego wpływu na to, w jakim kierunku ta biblioteka pójdzie.
+ Chyba, że znajdziesz sobie bibliotekę,
+ którą bardzo Ci się podoba, jesteś dużą firmą i zaczniesz finansować ten projekt.
+ Tak, to jest pewna luka,
+ to jest pewna ścieżka, którą można iść, jest jeszcze inna ścieżka.
+ Znajdujesz projekt, który Ci się podoba,
+ właściciel tego projektu już go nie utrzymuje i prosi, żeby przetransferował na
+ Ciebie taryby ownership. To jest druga ścieżka.
+ Da się, da się.
+ Znam firmy, naprawdę znam firmy, które korzystały z jakiegoś tam
+ ciekawego wycinku kodu i wyczaiły po prostu, że właściciel tego reprezentorium
+ się nim nie zajmuje i poprosiły, żeby dostać nad nim patronat.
+ Tylko natomiast ten patronat właśnie był
+ 100% biznesowy o to chodziło, że chcieli mieć pewność, że nagle ta biblioteka nie
+ zniknie, bo to jest, wiecie, największa obawa, jeżeli patrzymy na open source
+ i to jest powód, dla którego na przykład wiele firm typu banki
+ bardzo często mówi "zróbcie sobie kopię, forka tego rozwiązania" bądź nawet
+ bazując na tym rozwiązaniu "wsłużmy swoje własne, zamknięte,
+ nad którym będziemy mieli kontrolę".
+ No tak, bo z tym też się musimy liczyć, że
+ no wiesz, stworzenie tej biblioteki to jest jedno, utrzymywanie tego, łatanie
+ jakiś dziur i tak dalej, pilnowanie, żeby to było ciągle up to date, to jest
+ zupełnie osobny temat.
+ To jest coś, co też wydaje, że nas dużo nauczyło, że to jest bardzo inny temat
+ maintenanceu niż w przypadku aplikacji produkcyjnych.
+ Bo my akurat może mamy trochę łatwiej jako
+ TSH, bo jednak przez to, że ten open source jest nasz, no to my też potrafimy
+ wydarzować tam ludzi w naszych godzinach pracy, żeby coś tam zmienili, coś tam
+ dodali, coś poprawili, nie? Natomiast jeżeli jesteście
+ takim pojedynczym twórcom, który też ma swoją pracę normalną
+ i musicie to dzielić jednocześnie tutaj po godzinach jeszcze naprawiać, to im bardziej
+ wasza biblioteka będzie popularna, im bardziej wasz open source będzie popularny,
+ tym bardziej będzie widać, że ilość tych feature'ów, feature'ów i questów i innych
+ feature'ów tak naprawdę się pojawia.
+ Prawda jest taka i tutaj tak myślę, że to też można otwarcie powiedzieć, ilość osób,
+ które będzie naprawdę kontribuować do waszego open source'a nie będzie, jest ogromna.
+ To będzie promil, to jak weźmiecie całe wasze community, powiedzmy tam,
+ powiedzmy dobijemy do miliona, to podejrzewam, że to się będzie
+ zamykać w kilku procentach, a nie w kilkunastu.
+ Tak, i to bardziej w jednym dwóch niż w dziewięciu.
+ I to jest dość istotne, że żeby tę bibliotekę potem utrzymywać na bieżąco tutaj
+ robić update'y, nawet jeżeli macie podpiętego dependabota, nawet jeżeli macie jakieś takie
+ biblioteki wspomagające, nie wiem, jakieś AI wspomagające podpięte, to dalej to będzie
+ bardzo wymagające, dalej to będzie takie,
+ to będzie dodatkowy czas, który będziecie musieli poświęcić.
+ Tak, a trzeba wziąć pod uwagę, że bardzo często jednak
+ praca przy open source'ie to jest wolontariat.
+ Bardzo często tak jest, tak jak powiedziałem na początku, są mechanizmy, które pozwalają
+ to w pewnym stopniu z pieniężem żyć tam, po tym jak Microsoft przejął Github'a, to
+ wprowadził coś typu w stylu patronite'a, że można tak naprawdę finansować,
+ dawać takie donate'y do projektów open source'owych.
+ Fajna rzecz, my akurat z tego nie korzystaliśmy, natomiast znam biblioteki, które
+ naprawdę na tym dobrze prosperują.
+ Natomiast to pokazuje, że wasza biblioteka musi do jakiegoś tam poziomu urosnąć.
+ Tak, im więcej ludzi z tego będzie korzystać, to tym większa szansa, że gdzieś tam ten
+ donate się pojawi.
+ Jest też popularny ten właśnie model biznesowy, że mamy wersję darmową i wersję
+ płatną i tylko wtedy ta wersja płatna zwyczajnie to tam dodaje jakiś support
+ enterprise w tym stylu.
+ Ciekawe są modele biznesowe framework'ów, gdzie
+ framework sam w sobie jest darmowy, ale
+ osoby, które ten framework stworzyły na przykład są w stanie oferować szkolenia,
+ support, wdrożenie, coś w tym stylu.
+ Miałem nawet ostatnio takie spotkanie właśnie z jednym z klientów, który chciał
+ zrobić open source i też poszliśmy w ten model, żeby
+ ten model biznesową i się nad tym zastanawiali, właśnie ten model supportu,
+ tworzeń i tak dalej, to jest u nich płatne normalnie, masz film miesięczny i tyle.
+ Wiesz, myślę, że nie ma co daleko szukać, wiesz, jeden z najpopularniejszych framework'ów
+ node'owych działa na takiej zasadzie, w sensie ma tą wersję płatną, ma też swoje
+ kursy, szkolenia, mówię o neście i to jest fajny model, to jest fajny model, żeby
+ coś takiego spieniężyć, natomiast wymaga on pewnej
+ dopiero w popularności, pewnego takiego masy krytycznej, żeby to tak naprawdę
+ fajnie funkcjonowało.
+ To jest jedno, a drugie właśnie zastanawiałbym się, czy tu nie można tego open source'a
+ czasami potraktować jak takiego startupu i wiesz, i mieć ten exit, że hej, Microsoft
+ kupił mój korek, nie?
+ No to teraz dam inny przykład, znowu open source, który chyba dalej jest open source'em,
+ wydaje mi się, że dalej są open source'em, ale stał się tak naprawdę osobną firmą
+ wydzieloną z innego software house'u, który zrobił to po to, żeby szybciej
+ dostarczać oprogramowanie, tak naprawdę, które tworzy.
+ Mowa o Divante,
+ startup to View Storefront.
+ I piękna historia o tym, jak z projektu
+ open source'owego wewnętrznego stajemy się tak naprawdę niezależną firmą.
+ Tak, to jest super przykład, to jest super przykład.
+ Natomiast wiesz, nie ma tego aż tyle, żeby nie było, natomiast pokazuje to, że są
+ inne możliwości, że tylko to będzie wymagać czasu i będzie wymagać
+ czasami poświęcenia wielu godzin, no i pewnie będzie stresujące.
+ Na pewno. Wiesz, no tak jak rozmawialiśmy, pierwszy etap tworzenia tego, dobór sobie
+ technologii, robienie research'u, pisanie tej biblioteki, framework'a, czy cokolwiek sobie
+ tam piszemy w tym open source'ie, to jest świetny czas.
+ Później przychodzą tematy związane z
+ komentacją, z licencjami, z takimi rzeczami. Oczywiście one są w trakcie, ale
+ trzeba gdzieś tam mieć to z tyłu głowy cały czas.
+ No i później dochodzi
+ ten customer care, tak byśmy to mogli określić.
+ No i też współpraca z tym community, tak naprawdę.
+ Bo to też nie jest takie proste, jeżeli
+ powiedzmy faktycznie odniesiemy jakiś sukces i mamy tych ludzi, którzy gdzieś tam
+ chcą wnieść wkład w naszą open source.
+ Co czasami my się kierujemy biznesem, inni ludzie kierują się zupełnie czymś innym
+ i te standardy tutaj też są
+ bardzo ważne do zastanowienia się.
+ Ja bym powiedział, że praktycznie każdy z nas w pewnym, pod pewnym względem
+ kieruje się biznesem, nie, tylko albo interesem, tylko jak kieruje się swoim
+ interesem, to kieruje się swoim interesem, nie.
+ No tak, no ale wiesz, i teraz masz bibliotekę, czy to nie jest stresujące, wiesz co chodzi.
+ Masz bibliotekę, z której korzysta kurde, nie wiem, milion projektów, nie?
+ Dla mnie stresujące było, jak dwieście osób w tej firmie korzystało z naszej
+ biblioteki i dwieście osób w tej firmie, każdy podawał
+ inny powód, dla którego chcę iść w jakimś kierunku, nie?
+ Oczywiście te kierunki były rozbieżne.
+ No tak, wiadomo.
+ I teraz musisz z dziesięciu wersji wybrać jedną, a ty jeszcze masz swoją w głowie, nie?
+ Która okazuje się, że jest totalnie przeciwna tym wszystkim innym, nie?
+ I skoro my, wiesz, my tworząc open source dla nas potrafimy mieć skrajnie rozbieżne
+ poglądy, nie, że nie wiem, tutaj powinniśmy to zrobić tak, a tu powinniśmy zrobić tak,
+ teraz powinniśmy się skupić nad tym, teraz na tym, to powinno być zmienione tak,
+ to teraz dodajemy do tego open community, nie, nie wiem, tysiąc osób, powiedzmy,
+ zacznijmy czymś małym, nie, i te tysiąc osób powiedzmy, że jest naprawdę
+ aktywne i każdy ma pewną wizję i teraz wprowadzasz pewną zmianę.
+ Zmiany, która twoim zdaniem jest fajna, ale jednocześnie wszyscy inni będą,
+ raczej wszyscy, wiele osób będzie przeciwna tej zmianie, nie?
+ I oczywiście ten żal będzie widoczny bardzo szybko w Isiusach.
+ No właśnie, teraz na to trzeba być też
+ przygotowanym na pewno robiąc open source, nie, bo to nie jest takie oczywiste na dzień dobry,
+ bo najpierw mamy właśnie ten fan z tego, no ale później może się pojawić, że a,
+ te nagonka, te niezadowolenie użytkowników.
+ Trzeba uważać,
+ coś czego, czego, czego,
+ myślę, że z czym trzeba się pogodzić, to, że będą pojawiać się Isiusy, nie, i wiecie,
+ tych Isiusów prawdopodobnie ta liczba będzie rosła, bo nie będziecie w stanie
+ wszystkiego ogarnąć, nie, na wszystkie odpowiedzieć, wszystkich zamknąć
+ i to jest coś, co, co, co trzeba po prostu wziąć pod uwagę, nie.
+ Dla wielu to może być stresujące, że nagle ta ilość, wiecie, rzeczy,
+ pytań, które się pojawia, jest ogromna, a jednocześnie nie macie czasu odpowiedzieć,
+ możecie czuć się przytłoczeni tym.
+ Trzeba sobie tutaj zbudować taką trochę, wiecie, barierę, granicę, nie, że ok, tak, tak
+ będzie, to jest coś, nad czym nie mam kontroli i to nie jest tak, że, że będę
+ w stanie wszystkim pomóc, nie, to nawet widać po tych najlepszych, wiesz,
+ w open source'ach, wiesz, jakichś typeskripty, takich super popularnych, nie, które wszyscy
+ wykorzystujemy, jak zobaczymy, ile tam jest open issues, no to czasami to jest
+ przerażające i teraz jedyna nadzieja bardzo często jest w tym, że buduje,
+ część na przykład open source'ów buduje w którymś momencie swego rodzaju strukturę,
+ nie, że, wiesz, tam tych najbardziej aktywnych użytkowników promuje, że oni są swego
+ rodzaju, takim, nie wiem, adwajzorami i pomocnikami, nie, też widać, że to
+ community z czasem zaczyna być takie bardziej aktywne, że ktoś odpowiada na
+ pytania, to jest fajne, żeby wtedy wykorzystać te osoby w pewnym stopniu, żeby one
+ też po prostu brały czynny udział i miały jakąś tam odpowiedzialność, nie, bo prawda
+ jest taka, że im większe open source, tym mniejsza szansa, że sam będziesz w stanie,
+ sam, sama będziesz w stanie tak naprawdę pociągnąć ten temat, nie, że, że tak naprawdę
+ zająć się tym i raczej bym uważał z taką, takim braniem naprawdę pełnej
+ odpowiedzialności tylko na siebie, jest wiele historii
+ ciekawych historii, jak osoby, jak projekty padały, open source'owe projekty padały tylko
+ dlatego, że jedyna osoba, która miała dostęp do kodu, jedyna osoba, która się tym
+ zajmowała, musiała na przykład iść do wojska na 2,5 roku.
+ Ups, ups i nagle nie ma updateów, nie?
+ No i teraz wyobraźcie sobie 2,5 roku bez opieki nad biblioteką, z której korzystacie.
+ Tak, w świecie JS-a, gdzie praktycznie co chwilę się coś zmienia.
+ DependaBot by co chwilę coś wrzucał, wraca aż stopę Erex DependaBot'a,
+ 10 tysięcy pytań od ludzi, w którymś momencie pojawia się informacja, że ten, że
+ biblioteka już chyba jest nieutrzymywana czy coś, ludzie uciekają, okazuje się, że
+ projekt, który miał mega potencjał, padł tylko dlatego, że ktoś już jest niedostępny.
+ Armia wzywa. Armia wzywa, nie?
+ No, dobry, dobry przykład, no albo po prostu czasami ktoś już nie ma na to czasu.
+ Ale tak, to jest taki najprostszy przykład.
+ My też mieliśmy taką bibliotekę napisaną przez jednego z naszych pracowników
+ do Reacta, do komunikacji z Buckendem i po prostu w pewnym momencie ten
+ człowiek już nie ma na to czasu, bo robił to sobie gdzieś tam po godzinach.
+ Pojawiła się konkurencja tak naprawdę.
+ Wtedy, wiesz, wtedy w cały na biało wchodzą jakieś firmy, które biorą tę bibliotekę
+ pod swoje skrzydła i zaczynają się ją zajmować.
+ To jest prawdziwa historia.
+ Teraz, żebym się, żebym nie skłamał.
+ Moment, kiedy Happy padał, wszyscy używali Joya i Joy był częścią Happy'ego,
+ więc community wyciągnęło Joya poza Happy'ego i stał się tak, aby niezależnym
+ projektem, po czym okazało się, że Happy jednak nie pada.
+ Więc z tym oto sposobem w Krynierzywencie były dwa Joye i chyba dalej są.
+ Może to było, wiesz, przemyślane zagranie.
+ Nie, ale wiesz, to pokazuje, że często
+ chcąc uratować jakąś część, tak naprawdę ten myk z przeniesieniem praw, on naprawdę
+ może mieć sens, że to może naprawdę zadziałać.
+ I tutaj akurat zadziałało, żeby nie było.
+ Przez długi, długi czas, chyba przez rok
+ rzeczywiście były dwa Joye i akurat ten, który był wyciągnięty przez community,
+ o wiele szybciej się rozwijał.
+ No właśnie, to też jest czasami to, że jak masz community, gdzie masz, że tak powiem
+ świeżą krew i chęci do rozwoju tego, no to czasami będzie łatwiej to rozwijać
+ niż w momencie, jak to robi ktoś sobie gdzieś tam.
+ Dokładnie tutaj był taki przypadek, że nagle magicznie, OK, mamy teraz kontrolę,
+ to w końcu wprowadzimy sobie te vary zamiast konstów i letów.
+ To jest władza. To jest władza, tak.
+ I ludzi mi mówi, co mam tu robić, to jest moja biblioteka.
+ Dokładnie, tak to wygląda.
+ Nie no, wiesz, co by nie mówić, open source daje dużo, w ogóle budowanie własnej
+ biblioteki open source'owej daje dużo ciekawych doświadczeń, bo my tak trochę
+ mówimy, wiecie, że to jest trudne, bo to jest trudne, ale to są doświadczenia, które
+ potem prezentują normalnie w projektach, wiesz, niby ten
+ life cycle trochę się różni, bo jednak go live w projekcie greenfieldowym to jest
+ trochę większa inicjatywa niż wypchanie biblioteki do MPMA.
+ Ale jednak cała ta otoczka potem, support itd.
+ odpowiadania na pewne rzeczy są bardzo podobne.
+ I to jest takie doświadczenie, które
+ prawdopodobnie warto sobie
+ kiedyś spróbować tak naprawdę odtworzyć.
+ Tak, ja też bym polecał, żeby spróbować
+ połączyć do jakiegoś open source'a, zrobić swojego, cokolwiek, nie?
+ To jest bardzo, bardzo ciekawe i zupełnie, zupełnie inne podejście do pracy.
+ Wiesz, jedno to inne podejście, a drugie to
+ właśnie ta możliwość eksperymentowania,
+ douczenia się czegoś, zobaczenia tak naprawdę jak to ostatecznie działa,
+ to naprawdę daje dużo.
+ A jeżeli przypadkiem uda się zasłynąć, to jeszcze do tego dochodzi sława.
+ Blicht, pieniądze, wszystko, potem wychodzicie na konferencję i promujecie swoją lipkę.
+ Tutaj z jednej strony ustawiacie sobie tak ludzi, żeby po prawej byli
+ supporterzy, po lewej hejterzy.
+ Open source MMA.
+ Dokładnie, tutaj pytanie raz z jednej, raz z drugiej strony, tak jak dobrze pójdzie, to
+ będzie jeszcze potem sławnie we wszystkich tam prasie, w gazetach, na YouTubie.
+ Wtedy kupuje was Microsoft lub ktoś inny, jesteście milionerami dzięki open source'owi.
+ Może tak być, może tak być.
+ Bardzo, bardzo fajne, bardzo fajne.
+ Andrzej, chyba musimy wrócić do tych,
+ tych projektów open source.
+ Nie, najpierw musimy zrobić kurs nagrywania podcastów.
+ O, racja, to jest, o tym zapomnieliśmy.
+ To będzie nasz open source. Ale coś z te jaja musimy tam dołożyć i wiesz,
+ z apką mobilną, żeby to miało ręce i nogi.
+ Nie, wiesz, ja ostatnio eksperymentuję dużo
+ narzędziami Generative AI pod podcasty jeszcze trochę.
+ To dowiesz się, że tak naprawdę mnie tutaj nie ma.
+ Tak, wiem.
+ Tutaj jest Adam 2.0.
+ No, na to czekamy cały czas.
+ To co Adam? Chyba możemy dobijać.
+ Myślę, że powoli możemy dobijać do końca.
+ Standardowo, jeżeli będziecie mieli jakiekolwiek pytania związane z open source,
+ jak naprawdę zacząć, jak do tego podejść, to
+ śmiało możecie
+ pisać do nas, czy to na LinkedInie, czy to
+ bezpośrednio na YouTubie, czy w komentarzach.
+ Można też wysyłać maile na podcast@tsh.io.
+ Można pisać na naszym
+ Discordzie tsh.io/programowanko.
+ Jestem pewien, że z Andrzejem tak naprawdę na pewno będziemy odpisywać.
+ No i napiszcie nam w komentarzach, czy wy
+ braliście udział w jakichś projektach open source'owych, może wśród słuchaczy jest
+ jakaś gwiazda świata open source'owego, może ktoś zrobi jakąś fajną bibliotekę
+ z milionami odbiorców.
+ Także ja jestem bardzo ciekaw.
+ Też jestem ciekaw, więc czekamy na wasze info od was.
+ No i co? Myślę, że możemy kończyć.
+ W takim razie do usłyszenia.
+ Cześć.

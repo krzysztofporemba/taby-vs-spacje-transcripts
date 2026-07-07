@@ -1,0 +1,430 @@
+ Witam wszystkich w kolejnym odcinku Tabi vs Spacie. Adam Polak, Andrzej Soczański.
+ Zazwyczaj kodzimy aplikacje i projektujemy systemy oparte o cloud, a po godzinach co robimy?
+ A po godzinach nagrywamy sobie ten podcast.
+ Po godzinach nagrywamy podcast i dzielimy się całym doświadczeniem, które udało nam się zdobyć.
+ Dzisiaj po raz kolejny podzielimy się ciekawym doświadczeniem, bo jakiś czas temu opowiadaliśmy o tym jak wystartować projekt na front-endzie, na co zwrócić uwagę.
+ A dzisiaj wrócimy z powrotem do back-endu.
+ Czy ta gorsza część dzisiaj?
+ Na pewno trudniejsza.
+ [śmiech]
+ Na pewno trudniejsza.
+ Ta, co mniej sprzedaje.
+ Tak, ta, która nie jest cukierokowa i wizualna bardzo.
+ Ważne żeby było, nieważne jak.
+ Dokładnie. To jest, nie wiem czy widziałeś tego mema, jak to wygląda szydełkowanie.
+ Że z przodu wiesz tutaj takie ładne kwiatuszki, a z tyłu tam tak połączone, poprzeplatane takie spaghetti, nie?
+ No, a to front-end, back-end.
+ A ty nie powinieneś śmieć mikrofonu z jako, tak?
+ [śmiech]
+ Mój mikrofon jest jak najbardziej poprawny.
+ Front-endowy.
+ Tak, mikrofon jest front-endowy, to jest produkt front-endowy, jak widać od back-endu idzie tylko kabelek.
+ No, no tak, właśnie to jest idealne porównanie.
+ I to jest metafora, tak, tak działa front-end i back-end.
+ Tak, ale jedno bez drugiego istnieć nie może.
+ Kiedyś mówiono, że SPA-ki mają ubić w back-end, więc...
+ O, tak.
+ No, chyba nie wyszło.
+ Cierpliwości.
+ Dostosowujemy się do waszego tempa, wiesz.
+ A, no tak, no tak, no tak.
+ No, nam jeszcze dużo się uczy.
+ No, ale właśnie.
+ Back-end.
+ Nie.
+ Nie mamy tak dużej ponoć elastyczności w doborze rozwiązań.
+ No właśnie, no, ale dobra.
+ Zaczynasz projekt, u nas to wiadomo.
+ Ri, aktangular, bararara i tak dalej.
+ I za tydzień nowy framework.
+ Tak jest.
+ A co się dzieje na back-endzie?
+ Jest to bardziej stabilne, czy jest taki sam wachlarz możliwości?
+ Jak to wygląda?
+ To ja akurat będę mówić mocno node'owo, nie?
+ W przeciwieństwie do front-endu, u nas to jednak ten wachlarz możliwości jest dość szeroki, w zależności od języka, który wybierzesz, nie?
+ Ale prawdopodobnie zawsze wybierzesz jakiś framework, nie?
+ I każdy język ma konkretne rozwiązania, które sprawdzają się w...
+ Każdy język, każda technologia mają konkretne rozwiązania, które sprawdzają się, które są popularne i które sprawdzają się po prostu w projektach, nie?
+ Przykładowo w javie będziemy mieli springa, będziemy mieli springboota, a w PHP'ie, Laravel czy Symfony, nie?
+ Takie dwa najpopularniejsze, nie?
+ W przypadku node'a, zazwyczaj jest taki król, który nazywa się express.
+ I do niedawna powiedziałbym, że to jest prosta odpowiedź, nie?
+ Do niedawna bym powiedział, okej, jeżeli robimy, stawiamy aplikację back-endową w node'zie, no to idziemy w expressa.
+ Ale okazuje się, że to teraz już też nie jest takie proste, bo od jakiegoś czasu back-end troszkę się, można powiedzieć, rozdziela na dwie strony, nie?
+ Jedna powiązana stricte z, nazwijmy to takim, apkami typowo robionymi, czyli weź takie skonteneryzowane, zamknięte.
+ Nawet jeżeli, nie ważne czy to są monolite, czy mikroserwisy, wszystko po prostu budowane taką drogą tradycyjną.
+ No ale odkąd pojawił się na rynku function as a service, nie, czyli np. lambdy, cloud functions, nie, no to to podejście troszkę się zmieniło.
+ I obecnie tak naprawdę w trendach, no to mamy albo serverless, albo kontenery.
+ Jeżeli kontenery, no to jasne, możemy właśnie jakieś springbooty, laravele, symfony, express, nest.js w przypadku node'a również, nie?
+ To takie dwa powiedziałbym najbardziej sensowni.
+ W przypadku ludzi, którzy lubią angulara.
+ Tak, ale tak jest, no jeżeli ktoś lubi angulara bądź wywodzi się ze springboota, z dotnetu, z php, to prawdopodobnie nest.js będzie tym frameworkiem, który będzie mu pasować.
+ I tak to wygląda, nie?
+ Z drugiej strony, jeżeli ktoś wywodzi się z bardziej front-endu, bardziej z Reacta np. czy z Vue, to prawdopodobnie będzie się lepiej odnajdywać w ekspresie, nie?
+ Natomiast nikt z nich nie będzie się dobrze odnajdywać we serverlessie, a od tego mamy serverless framework dla odmiany, nie?
+ Ok, dobra. Podałaś tutaj kilka przykładów, ale od czego to zależy, co warto wybrać?
+ Pomijając kompetencje, powiedzmy, że jestem mega mózgiem i znam wszystkie z tych rzeczy, czy mamy jakieś tutaj takie opcje wyboru typu, nie wiem, robię taką aplikację, to na banki tę w to, robię taką, to idę w to?
+ Ok, to właśnie zależy od tego, jaki mamy workload, nie? Bo, wiesz, aplikacje serverlessowe mają swoje wady, nie?
+ Jeżeli pójdziesz w serverlessa, czy ogólnie w funkcje, nie? Jeżeli pójdziesz w funkcje, to raczej nie zrobisz systemu, który naprawdę potrzebuje, nie wiem, jego celem jest bardzo niskie czasu odpowiedzi.
+ I wtedy raczej będzie się skłaniać ku aplikacjom, które są oparte właśnie o kontenery, nie? I wtedy będzie wszedł we frameworki typu express, typu nest.js, tego typu tak naprawdę rozwiązania, nie?
+ Takie odmiany. Jeżeli nie jest to dla Ciebie kluczowe, a chcesz mieć infra, która prawdopodobnie będzie tańsza i prawdopodobnie będzie, cała aplikacja będzie szybsza do wdrażania, w większości przypadków to akurat jest prawda, to pójdziesz albo w serverless framework, albo pójdziesz w serverless stack, taka nowość na rynku, tego typu rozwiązania, które pozwalają po prostu bardziej dynamicznie i wydajnie i developować tego typu apki, nie?
+ Natomiast, jak mówię, w pierwszej kolejności musisz zrozumieć, że jeżeli budujesz sklep, jakiś e-commerce, to każda milisekunda jest na wagę złota. Jest to udowodnione, że im niższe czasu odpowiedzi, im szybciej pojawia się treść, tym więcej się sprzedaje, nie?
+ Tak, na froncie też to tak działa.
+ Tak jest, tak jest po prostu, więc tak naprawdę będziesz robić wszystko, żeby niwelować ten czas odpowiedzi, żeby go zredukować, nie? I najłatwiejszym sposobem jest OK, zhostujmy aplikację właśnie taką, zróbmy taki troszkę monolithic, tak bym to trochę nazwał, ale żeby to po prostu nie było tych dodatkowych warstw, nie?
+ Serverless function as a service, jak kiedyś mówiliśmy, ma taką wadę, że jest tak zwany cold start, nie? Czyli musi się rozkręcić, zanim on się rozkręci.
+ Grzanie lambdy.
+ No trochę tak, to jest grzanie lambdy i zanim te lambdy się wygrzeją, no to tam może rosnąć ten czas odpowiedzi, wiecie. Dwie sekundy to wcale nie jest niemożliwe, nie?
+ No nie, to już jest, to jest niemożliwe wtedy, żeby coś sprzedać. Natomiast wszystkie te, w naszym wypadku, wszystkie, nieważne co wykorzystujemy, nieważne jaki framework, czy pójdziemy drogą serverless, czy pójdziemy drogą kontenerową, bo tak to, tak to raczej nazywamy, o to na 100% skończymy w TypeScriptie.
+ Właśnie, bo to było moje kolejne pytanie, czy u was TypeScript jest tak jak u nas?
+ Znaczy, ja bym powiedział, że TypeScript był bardziej stworzony pod nas.
+ A nie, żartuję, ale, ale czy to jest taki wybór numer jeden?
+ Znaczy, to jest prawdopodobnie numer jeden obecnie i od dłuższego czasu, głównie przez to, że, no, nie ukrywajmy, dużo osób, które przeszło do nas, do technologii, czyli do node'a, to tak naprawdę wywodzi się albo z PHPa, albo z języków obiektowych, nie?
+ Przez długi czas, jak JS był tak typowo, prototypowy, no to to był problem dla tych ludzi, żeby wejść, zrozumieć jak to działa.
+ Obecnie ta warstwa abstrakcji jest na tyle duża, że technicznie patrzą sobie na, na, na, na kod TS-owy i myślą, o, w sumie jak u nas, nie?
+ No okej, czyli mamy, dobra, wybieramy sobie jakiś framework, albo jakieś lambdy, albo jakieś ekspresy i tak dalej, albo idziemy w PHPa, albo w javę, w przypadku node'a piszemy sobie w TypeScriptie.
+ I w przypadku node'a, no, dojdzie jeszcze jedna warstwa, nie, że, wiesz, my też musimy, jeżeli idziemy w TypeScripta, no, to musimy też mieć coś do transpilowania, kompilowania go z powrotem do, do JS-a, nie?
+ Czyli zazwyczaj, zazwyczaj bym powiedział, że wystarczy nam, wiesz, TSC, nie, jeżeli robimy aplikację oparte o kontenery, to nie ma, nie musimy tej, tej, tego wyniku, tego naszego kodu wrzuć, tak, nie wiem, minimalizować nawet, nie?
+ W przypadku lamp to jest o wiele bardziej jak frontend, bo technicznie musimy to, wiesz, zminimalizować cały ten, tą paczkę, którą będziemy wrzucać na lambdę właśnie po to, żeby ona jak najmniej zajmowała, no to ją minifikujemy, więc dosłownie mamy podpiętego albo webpacka, albo esbuilda, właśnie pod te cele, natomiast z esbuildem jest pewien trik, to tak sobie pamiętajcie,
+ jest pewien problem, jeżeli używacie dekoratory, to w niektórych przypadkach esbuild wam nie zadziała po prostu i zostaniecie tylko na webpacku.
+ Ok, czyli mamy to, potrzebuje framework, potrzebuje sobie go jeszcze tam zbudować, później z tego TSC, no i ok, ale u was jest bardzo ważne podejście do testowania, wy nie macie UI do swojej aplikacji, nie?
+ Nie no, moim UI jest postman i insomniac. No ale taka jest prawda, my raczej testujemy wszyscy endpointy, a nie, nie wiem, wiesz, pełny frontend, jasne mamy postawioną całą apkę, ale żeby jednak lokalnie przetestować coś i sprawdzić, no to musisz też mieć pewność, że te endpointy zanim wystawisz coś na frontend, że one rzeczywiście działa, więc robisz szereg różnych, przeróżnych testów.
+ I tutaj prawie, tutaj jest troszkę bardziej skomplikowane, bym powiedział, nie, bo w naszym wypadku to nie jest tak, że, nie wiem, przynajmniej większość znanych frameworków nie do końca operuje na tym, że ma, nie wiem, gotowe, nie wiem, całe presety do testowania, nie?
+ Jak setupuje sobie Reacta, to zazwyczaj wszystko tam masz. Tak, dokładnie, no my React Testing Library, chyba, że pójdziemy w testy end to end, no to musimy sobie to setupować, no właśnie jak u Was?
+ Jak pójdziecie w Angular, jak zrobisz Angulara weźmiesz, to też od razu masz wszystko skonfigurowane. U nas tak, bo tak jest tylko w Nestie, nie?
+ Nest.js, jako powiedziałbym framework kompletny, nie? Jako taki zestaw naprawdę wszystkich narzędzi, które jest bliżej do Symfony, nie? Po prostu, podobnie jak Symfony, podobnie jak wiele innych narzędzi, po prostu mają już pewne rzeczy wbudowane, nie?
+ W naszym wypadku, jeżeli idziemy w Expressa, jeżeli idziemy w Serverlessa, to pewne podejścia sami sobie budujemy, składamy sobie po prostu z klocków. To jest coś, jakbyśmy, nie wiem, wzięli domyślnie Reacta, ale nie setupowali go przez Create React App, tylko tak samo tutaj układali.
+ Bo to dokładnie to samo jest z Expressem, to samo jest z Serverless frameworkiem, nie? I jest kilka opcji. My najczęściej z pewnego względu idziemy w Moque, a nie w Jesta. I teraz to jest głównie powiązane z tym, że Jest ma bardzo dużo fajnych feature'ów, ale zrobionych pod front-end.
+ I po prostu przez to jego waga jest o wiele wyższa i wolimy po prostu sobie wziąć Moque, pododawać tam parę bibliotek do Acercji, parę bibliotek do Moque'owania jakiegoś, weź, Synona, jakąś Moque i zbudować coś bardziej kompaktowego, a jednocześnie działającego w sumie szybciej.
+ Więc trochę na to patrzymy. Natomiast to nie jest tak, że to jest jedyny wybór, bo tak jak mówię, jest coś bardzo popularnie, na przykład w Neście wszystkie testy są oparte o Jesta i to jest jak najbardziej sensowny wybór.
+ Nie wiem, czy za niedługo nie będzie ciekawego ruchu, gdzie w przypadku node'a będzie przejście z jakiegoś tam runera na ten native'owy. Obecnie tam node od którejś wersji już dodał po prostu natywnego test runera, który w sumie działa nieźle.
+ Więc za niedługo, więc możliwe, że to pójdzie w tym kierunku i będziemy bliżej właśnie tych technologii, które mają, wiesz, taki all-in-one service.
+ No brzmi spoko. Dobra, ale da się to setupować tak jakbym sobie chciał właśnie zbudować taki swój wiesz boilerplate, swój starter.
+ Tak, bez problemu. To są klocki. Bierzesz po prostu, podoba ci się Jest, bierzesz Jesta, podoba ci się coś innego, bierzesz coś innego, składasz, pyk, pyk, pyk, działa.
+ Dobra, no okej. Mamy framework napisany, przetestowany, ale na back-end'zie to jeszcze te dane gdzieś trzeba trzymać. Ja mam local storage, session storage, mam cookie.
+ Ej, nie no macie też tego. O Boże, jak to się nazywa? InfluxDB?
+ A, jest. No dobra, a u was chyba trochę więcej, co? Znaczy o wiele więcej. Znaczy o bazach danych byśmy mogli dużo gadać. Zresztą mieliśmy odcinek o tym, nie?
+ Mieliśmy, dokładnie. Ale u nas z bazami danych jest jednak też powiązany bardzo mocno sposób, w jaki się do nich dobierasz.
+ Wiesz, jak wy wyciągacie coś z local storage, to odpalacie sobie local storage, weź tam. Gdzie w naszym wypadku, w zależności od bazy danych, w zależności od podejścia od tego, czego potrzebujesz, to trochę inaczej do tego podchodzisz.
+ I to też powoduje konkretne rzeczy, które będziemy wykorzystywać, bo przykładowo. Praktycznie podejrzewam, że 80% aplikacji obecnie dewelopowanych to są aplikacje oparte o jakieś bazy relacyjne.
+ I teraz jest kilka sposobów, w jaki sposób można się do tych danych dobrać. Praktycznie większość apek albo będzie się działa na Postgres SQL, albo na MySQL, albo na MariaDB. To są takie trzy najpopularniejsze, które obecnie się pojawiają.
+ My akurat siedzimy najczęściej na Postgresie. Nie jestem w stanie powiedzieć, z czego to do końca wynika, ale tak jest. Prawdopodobnie z preferencji, po prostu kiedyś zaczęliśmy wykorzystywać Postgresa i na tym pozostaliśmy i nie widzimy po prostu powodów, żeby przejść.
+ Natomiast praktycznie każdy system, każdy back-end, nieważne w jakiej technologii, ma dwie, dwa sposoby do komunikacji z bazą relacyjną, taką typową SQL. Albo robimy query buildera, używamy query buildera.
+ Czyli tak naprawdę w sumie to są trzy. Albo piszemy samemu SQL key z palca, da się robić. Albo używamy tak zwanego query buildera, czyli czegoś, co nam pomoże te query składać. Albo idziemy w tak zwanego ORM. Każda technologia ma ORM.
+ To jest ta najbardziej, najwyższa warstwa mapująca, taka abstrakcja, która pozwala Ci zamiast myśleć o tym, jak mają wyglądać tabelki bardziej, to jak mają wyglądać obiekty.
+ Dobra. I najpopularniejszy ORM.
+ Na świecie czy w Nowdzie?
+ W świecie Nowda.
+ Myślę, że… A to może być ciekawe, bo podejrzewam, że albo będzie SQLize, albo będzie TypeORM. I teraz to jest uzależnione od jednej rzeczy. Im bardziej popularne staje się nest.js, tym bardziej popularny staje się TypeORM.
+ Bo one są ze sobą spięte. Ja wiem, że wszyscy mówią, że te tam defaulty można sobie pozmieniać we frameworku. Zapewniam Cię, że większość osób zostawia tak, jak jest. I to znaczy, że większość osób siedzi na TypeORM.
+ I to jest też framework, który my akurat używamy. Można go nie lubić, można go kochać, są różne opinie. Ale prawda jest taka, że działa, jest popularny i ma ogromne community. Jest szereg innych potencjalnych rozwiązań, które też są popularne.
+ Na przykład SQLize dość popularny. Natomiast właśnie nie widać go w tych, nazwijmy to, nowoczesnych frameworkach node'owych. I pewnie jest ku temu powód. Na przykład, że nie jest robiony z myślą o TypeScriptie, albo nie był robiony z myślą o TypeScriptie.
+ Z drugiej strony mamy nowego gracza, a na rynku mamy Prismę. Prisma, która, jak tak zapytasz, nowe osoby, to wszyscy powiedzą, że Prisma, Prisma, Prisma, że to jest najlepszy wybór. Nie ma jest lepszego.
+ A ja z mojej strony powiem, że to zależy. Niestety, ale tak jest. Prisma po prostu nie jest do końca stworzona, albo nie jest zoptimalizowana pod to, żeby być używana na server lesie. Bo jest bardzo ciężka wtedy i to powoduje, że nie do końca jest fajnym rozwiązaniem tam.
+ Dobra, a ciężko jest setupować te RME?
+ Szczerze, to zazwyczaj to w przypadku Nesta to już jest od razu setupowane, a w takim normalnej sytuacji to jest kwestia pliku konfiguracyjnego.
+ Czyli Nest nie jest normalną sytuacją. To chciałeś powiedzieć. Nest nie jest normalną sytuacją, rozkreślam.
+ Nest nie jest normalną, bo nie trzeba nic robić po prostu.
+ Co tu się zadziało, że tu jest Nest?
+ Nie, normalnie po prostu trzeba taką magiczną konfigurację tam poustawiać, parę rzeczy tutaj skonfigurować migracje i tak dalej i tak dalej.
+ Ok, a nierelacyjne bazy?
+ No i właśnie. Tu znowu jest duże uzależnienie od tego, o czym mówimy, bo nierelacyjne to z jednej strony może być Mongo, może być DynamoDB, mogą być nawet bazy używane do cache'owania, ale to jest jeszcze inny temat.
+ Ale załóżmy, że mówimy o Mongo. I tu znowu są dwie drogi. Jest coś takiego, co się nazywa ODM, czyli tak w dużym upieszczeniu ORM dla nierelacyjnej bazy danych, albo możemy iść takim normalnym native driver'em.
+ I teraz to, co ja powiem może nie być do końca polityczne, poprawny. Większość tutoriali pokazuje, że jeżeli startujesz projekt nołdowy, to na 100% MongoDB, bo MongoDB jest najlepszą bazą na świecie.
+ Wszystkie tutorialy tak mówią.
+ Tak, i że obowiązkowo Mongoose, bo to jest najlepszy ODM na świecie.
+ No a ja powiem coś innego, że prawdopodobnie gdybym miał robić aplikację opartą o Mongo, to poszedłbym w native driver i po prostu wokół niego zbudował, bo jest mniej ograniczeń, z którymi potem mniej rzeczy, z którymi potem będę musiał walczyć.
+ I jak na przykład my zaczynamy projekty, czy to w Mongo, czy w Dynamo, to nie używamy żadnej biblioteki. Do tego po prostu bierzemy sobie klienta tego natywnego, oryginalnego, opakowujemy go wiesz wzorcami repozitorii i tak dalej i tak dalej, jakiś data access layer i to wykorzystujemy w projektach.
+ I działa.
+ I działa, i działa wydajnie po prostu.
+ Ok.
+ Ma to swoje wady, ma to swoje zalaty. Podobnie robimy z cache'em, bo praktycznie każda, wiesz, każdy backend na pewno coś wcześniej czy później będzie cache'ować.
+ Możesz się w przeglądarce cache'ować?
+ Tak, możemy, ale te dane potem znikają jak już user sesję zakończy.
+ A wy zmieni komputer.
+ Jest tak. No, ale nie, to właśnie dlatego, dlatego bierzemy jakiegoś cache'a, jakiś Redis, Memcache, DynamoDB, którejś z tych wykorzystujemy po prostu.
+ I to jest dokładnie ta sama zasada co z MongoDB. Po prostu bierzemy native driver'a i wykorzystujemy go do tej, do całej komunikacji.
+ Ok, dobra.
+ A powiedz mi teraz taką rzecz.
+ Wiesz, jak sobie robisz front lokalnie, a jest luzik, wiesz, przeglądareczka, pikk, pikk, wszystko, live reload, wszystko mi tu działa.
+ A jak to jest z tym developmentem u was?
+ Mamy tutaj dwie rzeczy, o które chciałbym właśnie zapytać.
+ Pierwsza to są właśnie te app'ki ekspresowe, nukowe, PHP'owe itd.
+ A druga to są te lampdowe.
+ Wiesz, generalnie to są trzy opcje znowu, bo to trochę jest mocno zależne od przypadku.
+ Lokalny development, jedna rzecz tak na początek.
+ Chcąc, nie chcąc, jeżeli robimy app'ki, które są oparte do Ekspresa, nie wiem, Java itd.
+ Nie unikniecie konteneryzacji, będziecie musieli zrobić Dockerfile'a.
+ Pytanie, czy chcecie w tym Dockerfile'u developować lokalnie też, czy nie.
+ Znam podejścia, które na przykład mówią, że lokalnie jak developujemy,
+ to wystarczy Docker Compose, wszystko wpięte na lokal hosta,
+ a nasza aplikacja będzie działać po prostu, tak jak w przypadku front-end'u.
+ Po prostu robię mpm start i działa. Tam są od razu nasłuchiwania, wszystkie te.
+ To będzie działać szybciej, na 100%, to będzie działać super.
+ Do momentu, kiedy się nie okaże, że potrzebujecie wykorzystywać biblioteki,
+ które muszą się skompilować pod konkretny typ procesora, nie?
+ Albo pod konkretny system operacyjny. Przykładowo, jeżeli macie komunikację opartą o gRPC,
+ to przywitajcie się z Docker'em i developowaniem lokalnie w Dockerze,
+ bo domyślnie, co wam w gra, albo co wam wrzuci w package.json,
+ to będzie na przykład wersja na Maca, albo wersja na M1, albo wersja na Windowsa.
+ Potem za każdym razem, jak będziecie robili deploy na Linuxy, no to wam trochę nie pyknie.
+ Nie? Więc im bardziej istotne, w zależności od tego, jaką apkę budujemy,
+ jak bardzo, jak dobrze znamy paczki albo rozwiązania, które stosujemy,
+ to może się okazać, że albo ta konteneryzacja i development z kontenera jest niezbędny,
+ albo że to jest taki dodatek, który nam daje większą pewność.
+ Inaczej sytuacja wygląda na serverlessie, bo serverless sam w sobie potem
+ ostatecznie nie jest deployowany przez właśnie jakieś kontenery,
+ przynajmniej zazwyczaj się tak nie deployuje. Zazwyczaj się po prostu paczkuje ten kod,
+ tak jak mówiłem, wiesz, jakiś webpack i jest build, bierze się to do jednego pliku,
+ wrzuca, działa, nie? To jest ta sytuacja zazwyczaj. Czasami może być sytuacja,
+ kiedy, nie wiem, chcę mieć w lambdzie Sharpa użytego. Jest taka biblioteka
+ do skalowania obrazków, nie? Do przetwarzania obrazów generalnie.
+ I ona jest kompilowana pod system, więc wtedy znowu będziesz musiał ją
+ wpakować w dokera tylko po to, żeby mieć pewność, że ona będzie ci działać
+ niezależnie od systemu operacyjnego, nie?
+ - Czyli tak słuchając lepiej zaprzyjaźnić się z dokerem.
+ - Na pewno trzeba się zaprzyjaźnić z dokerem i na pewno trzeba się zaprzyjaźnić
+ z dokerfilem i z dokercompose'em. Trzy takie, powiedziałbym,
+ najpopularniejsze rzeczy, najpopularniejsze punkty, bo tego się nie ominie.
+ Po prostu to jest potrzebne. Nawet jeżeli dewelopujesz lokalnie lambdy,
+ to masz dokercompose'a, więc nie ominiesz tego punktu. Nie musisz mieć dokerfile,
+ nie musisz mieć apki skontreneryzowanej, no ale będziesz miał wskazane,
+ że, nie wiem, baza danych jest na lokalchoście, na porcie tam 5432, nie?
+ - No dobra, a później nie wystarczył nam gdzieś jakiś zmienny środowiskowy
+ i tak dalej, bo wiesz, coś tam poprzestawiamy.
+ - Znaczy, ale tak, no ale to wiesz, zmienne środowiskowe to jest bardziej konfiguracja,
+ nie? I teraz jeżeli, jeżeli dewelopujesz jakikolwiek back-end,
+ to na pewno możesz być pewien, że hasło, które masz w bazie lokalnej,
+ to nie jest to samo hasło, które jest na bazie produkcyjnej.
+ - No way.
+ - Znaczy, mam nadzieję, że tak nie jest, bo zazwyczaj to hasło to jest
+ posgres posgres, więc...
+ - Root posgres.
+ - Jest jeszcze drugi user, zazwyczaj, zazwyczaj jest user posgres,
+ więc mam nadzieję, że nikt nie ma tak ustawionej produkcji.
+ Pewnie już są jakieś snifery, które tam, królery, które latają i szukają.
+ No ale tak, konfiguracja, generalnie zaprzyjaźnienie się.
+ Jako back-endowiec, nie uda ci się uciec od takich trochę tematów,
+ powiedziałbym, przecięcie back-end DevOps. Nie ma opcji, nie?
+ Po prostu dużo takich rzeczy będzie już musiał rozumieć,
+ które są o wiele bliżej infry i konfigurowania środowiska.
+ Między innymi zmienne środowiskowe, które są takim, powiedziałbym,
+ podstawowym sposobem konfigurowania czegokolwiek, nie?
+ - Dobra, a macie jakieś narzędzia do zapewnienia sobie,
+ przyśpieszenia sobie powtarzalnej pracy?
+ - Wiesz, to ostatnim razem już trochę tak o tym mówiliśmy, nie?
+ To są rzeczy, które się po prostu wykorzystuje.
+ Są biblioteki, które się używa właśnie po to, żeby nie musieć odtwarzać pewnej roboty, nie?
+ Jest plop, który tak naprawdę z pewnych szablonów pozwala ci wygenerować dowolny kod.
+ I my coś takiego mamy. Zrobiliśmy sobie...
+ I to w ogóle dużo narzędzi widać, dużo frameworków coś takiego ma
+ i walczy się z tym za przyjaciół.
+ Ja wiem, że Nest pozwala generować pewien skafolding do danych, do swoich kontrolerów.
+ My to musieliśmy zrobić plopem, bo Express tego normalnie nie ma.
+ Analogicznie wygląda sytuacja w przypadku...
+ - React Angular.
+ - React Angular. Analogicznie wygląda sytuacja w przypadku Laravel, Symfony.
+ Po pierwsze, rzeczy da się po prostu albo z CLI, albo z pomocą...
+ Bo plop tak naprawdę jest biblioteką do budowania swojego własnego CLI, nie?
+ To w praktyce tak działa, nie?
+ Czyli tak naprawdę zbudowaliśmy CLI, które pozwala ci tam wygenerować jakieś rzeczy, nie?
+ - No dobra. Wiesz, jak jest z dokumentacją, nie?
+ - Znaczy wy jej nie macie.
+ - Czyli wiesz, jak jest?
+ - Nie, no dobra, bądźmy szczerzy. Na front-endzie główną dokumentacją zazwyczaj jest storybook, nie?
+ I to jest takie najbardziej wartościowe. Dla odmiany na back-endzie główną dokumentacją muszą być endpoints, nie?
+ I znałem szereg fajnych, naprawdę fajnych narzędzi. Jest Ridocli.
+ My akurat siedzimy na Swaggerze i OpenAI, nie? Czyli tak naprawdę...
+ Słuchaj, przepraszam, nie OpenAI, OpenAPI. Bardzo podobne.
+ [śmiech]
+ Bardzo podobne, ale nie takie same.
+ Nie, ale tak, no siedzimy na Swaggerze i praktycznie każdy, i to jest istotne, nie?
+ Każdy szanujący się system back-endowy, aplikacja back-endowa, czy to framework, czy nie framework,
+ będzie miał wgrane coś, co generuje, co automatycznie tak naprawdę robi dokumentację, nie?
+ Wszystkich endpointsów, co wchodzi, co wychodzi. To trzeba utrzymywać.
+ My... Widziałem wersję taką, że w niektórych frameworkach, na przykład w Nestie,
+ to się generuje automatycznie na podstawie dekoratorów, co jest super rzeczą.
+ O wiele trudniej to zrobić w ekspresie, tak od razu.
+ Jeżeli ktoś pójdzie w ekspresy, to raczej musi się zaprzyjaźnić z Yamlem, tak jak my.
+ Jeszcze trudniej to zrobić w serverlessie, bo tam dekoratory raczej nie są aż tak spotykane
+ i częściej dużo rzeczy wyciągamy po prostu bezpośrednio z serverlessa.
+ Więc znowu tak na pewno najczęściej wykorzystujemy sobie Yamla do zapisu.
+ Ewentualnie możemy jakieś tam chmurowe rozwiązania spróbować wykorzystać.
+ No ale mniej więcej tak to po prostu będzie funkcjonować, nie?
+ Więc ta dokumentacja to jest takie must-have i przed tym nie uciekniecie.
+ I na pewno warto, żebyście się po prostu zapoznali, OK, że jak setupujecie sobie projekt,
+ to od razu Swagger, od razu OpenAPI, ewentualnie jakieś inne rozwiązanie.
+ OK, OK, dobra. A coś jeszcze na takim poziomie konfigurowania tego projektu?
+ Ja bym powiedział, że jest dużo takich rzeczy, które my bardzo po prostu lubimy mieć, nie?
+ Coś, co na przykład na front-endzie jest mało kiedy spotykane.
+ Wiemy, że łapiecie błędy z Sentry na przykładowo, nie?
+ Ale raczej na frontie nie robicie czegoś takiego, że w ogóle nawet nie możecie tego zrobić, nie?
+ Założenie jest takie, że na frontie wszystkie konsollogi, przynajmniej zazwyczaj jakieś logi, to się wywala, nie?
+ Na etapie, kiedy taki webpack czy white, czy cokolwiek, to to jest wszystko usuwane, nie?
+ W naszym wypadku te logi to jest kluczowy element debagowania, nie?
+ Więc my zamiast tak naprawdę je usuwać, to jeszcze je wzbogacamy, nie?
+ I wiesz, masz całe struktury, standardy tego, jak powinien wyglądać logger, nie?
+ I z tego powodu na przykład my mamy zrobionego, my używamy Winstona, ale są też inne rozwiązania.
+ Jest jakieś Pino, jest szereg innych tak naprawdę bibliotek, które jest Pino, jest Bunyan,
+ szereg innych bibliotek, które można wykorzystać i każdy framework, każda technologia ma swoje.
+ Natomiast najważniejszy jest ten standard, który pozwala nam opisać, wiesz,
+ czy ten log jest krytyczny, czy to jest tylko informacja, czy to jest debag, czy to jest jakiś error i tak dalej.
+ Konkretny wartościowy format informacji, nie? Co tak naprawdę się tutaj stało.
+ I to jest jedna rzecz, nie? Że właśnie takie, żeby mieć dobrze skonfigurowanego loggera,
+ bo to dobrze skonfigurowany logger to jest też logger, który pozwala wam automatycznie anonimizować dane wrażliwe.
+ Ok, to jest ważne.
+ Bo wiesz, jak my logujemy to nie możesz sobie zadawać pytania, czy te informacje są, czy ja mogę ten obiekt zalogować, czy nie.
+ Ja po prostu chcę go zalogować, a niech ten system magicznie sam mi powie ok, tego tu nie powinno być, to powinno być.
+ Są całe, dużo w ogóle takich systemów, które storują potem logi typu Grafana, Loki, chyba nawet Datadog.
+ Jak dostaje dane to może być tak skonfigurowany, że automatycznie wyłapuje, że jeżeli pole nazywa się na przykład email,
+ to dodaje tam magiczne gwiazdki, nie?
+ Albo jak nazywa się, nie wiem, pole password, to po prostu całe pokazuje.
+ To po prostu całe tak, odkodowane i w ogóle, żeby było łatwiej, bo wtedy jest łatwiej dbać.
+ A card number?
+ No card number to od razu wysyła.
+ To na maila wysyła.
+ To od razu na twojego maila.
+ Albo podpinać w Amazonie.
+ Nie, ale właśnie wszystkie te systemy są tak pokonfigurowane, żeby specjalnie to ukrywać, żebyś o tym nie musiał myśleć,
+ a przynajmniej jak są dobrze skonfigurowane, ewentualnie jak twój logger sam potrafi to robić.
+ Z drugiej strony, my w trakcie developmentu bardzo, ale to bardzo mocno, to akurat może być coś stricte back-endowego,
+ aczkolwiek też bardzo popularne w przypadku Angulara, tak zwane dependency injection, nie?
+ Także każdy framework, który, taki lepszy framework, który ja znam, czyli wszystkie PHP, Laravel, .NET, .NET Core, Java, Spring Boot, NestJS.
+ Tak myślałem.
+ Tak?
+ Myślałem, że żadnych lepszych nic nie będzie, to by mi się spodobało.
+ Praktycznie każdy sensowny framework obecnie, back-endowy, lepszy sensowny, no, bazuje na, bazuje na dependency injection, nie?
+ I teraz oni już wykorzystują swoje jakieś narzędzia.
+ W przypadku node'a bardzo często trzeba dorzucić jakąś swoją implementację bądź użyć czegoś gotowego.
+ My używamy takie coś, co się nazywa Aweelix.
+ Natomiast są rozwiązania typu TypeDI, T-Syringe, Inversify, które są popularne, które wiele, wiele, wiele firm, wiele bibliotek stosuje.
+ Gdybym ja teraz tak naprawdę, gdybym na przykład założył, że będziemy kłodzić od teraz tylko i wyłącznie w TypeScriptie i nigdy więcej w JSie,
+ to prawdopodobnie, to tak na 100% bym powiedział, chodźmy w TypeDI, nie?
+ Bo po prostu to jest tworzone pod TypeScripta tak z automatu, nie? I to widać, że coś takiego robią.
+ Natomiast to jest taki element, właśnie to dependency injection, to jest właśnie element, który pozwala nam na back-endzie sterować pewną konfigurowalnością, co, kiedy ma się odpalić, nie?
+ I to są takie istotne dla nas na przykład punkty.
+ W przypadku, to jest taki trochę odpowiednik Higher Order Components albo Higher Order Functions, przykładowo w Reakcie, nie?
+ Że też trochę potraficie wstrzykiwać niektóre rzeczy, nie?
+ No okej, czyli co? Mamy wszystko chyba z takiego setupowania apki.
+ Jeszcze coś chcesz mi dołożyć?
+ Nie, nie, nie, to jest jak najbardziej w początku, to jest jak najbardziej taki setup ogólny.
+ To mi chodzi, żebyśmy mieli taki wiesz, bootstrapping, że od tego wychodzimy i możemy pisać, nie?
+ To jest baza, nie? To jest pewna baza, nie?
+ Tak. A teraz pytanie, czy macie jakieś biblioteki, które dodajecie na przykład taki wiesz...
+ I właśnie, dużo z tej bazy, o której ja mówię, to właśnie jeszcze dodatkowo są biblioteki, nie?
+ Bo framework frameworkiem, ale w zależności od tego, co potem wykorzystujecie, nie każdy framework od razu zapewnia wszystkie niezbędne rzeczy w aplikacji, które będziecie robić.
+ Nie każda technologia ma z góry wbudowane rozwiązania do wykonywania nawet takich prostych operacji, jak nie wiem, jakieś merge'owanie obiektów po kluczach, grupowanie, coś w tym stylu, nie?
+ I my mamy taki szereg, powiedziałbym, rzeczy, które praktycznie w każdym projekcie, niezależnie czy to jest wiesz, niezależnie czy to będzie tam wykorzystywane od razu czy za chwilę, to po prostu od razu mamy powgrywane, nie?
+ No tak, bo was nie obchodzi, ile wam ta appka waży, nie?
+ Różnica jest taka, że to będzie ten dodatkowy coś w tej appce, to to, nie wiem, to będzie... Nie wpłynie na czas response'u z endpoints. Nie wpłynie na czas response'u, a z druga sprawa, że to tak naprawdę realnie to może będzie ważyć o 200 kilobajtów więcej, nie?
+ Czyż tyle na froncie? To jest nic, na froncie to jest dużo, na backend'zie to jest nic, nie? My na backend'zie mierzymy rzeczy w co najmniej megabajtach, nie? Widzisz?
+ Rozrzutni.
+ Tak, no, możemy sobie na to pozwolić.
+ No tak, tak.
+ Dlatego właśnie mówię, że mamy szereg takich różnych bibliotek, które, narzędzi, które nam się przydają. Przykładowo, wiesz, coś, narzędzia do przetwarzania obiektów, robienia na nich operacji, jakieś grupowanie, merge'owanie, wynajdywanie.
+ W szczególności, jeżeli mamy takie nested objective, w JS'ie to jest dość popularne, ale jestem pewien, że po prostu też w innych technologiach w którymś momencie to się może przydać, nie? My używamy do tego loadasha, zawsze go po prostu mamy w piętero.
+ Kiedyś mocno narzekaliśmy, obecnie doszliśmy do tego, że jeżeli widzimy, że co najmniej 3-4 funkcje wykorzystujemy z niego, to już wgrywamy całego.
+ No okej, to fajnie.
+ Różnica jest już na tyle mała w którymś momencie, a i tak zaczynasz go wykorzystywać po prostu wszędzie w którymś momencie, nie?
+ Jak musisz robić requesty, wiesz, no jestem pewien, no my się synchronizujemy, albo integrujemy z wieloma API, więc wcześniej czy później musimy gdzieś tam strzelić, nie?
+ No jeżeli musi gdzieś strzelić, no to musi mieć app'kę do tego, znaczy musi mieć lib'kę do tego, żeby móc takie requesty zrobić.
+ W wielu językach...
+ Nie macie tego fetch'a przylądarkowego?
+ Teraz już mamy, teraz już mamy, natomiast problemem, bo tak naprawdę jest fetch, naprawdę jest fetch w Node'zie i w wielu językach to jest wbudowane.
+ Naprawdę taki fajny sposób komunikowania się tutaj, ale no nie ma co ukrywać, przyzwyczailiśmy się ostatnio już do Axios'a, jest o wiele łatwiej pewne rzeczy tam formatować, ma trochę więcej feature'ów, jakieś intersektory itd.
+ I po prostu ta użyteczność tego rozwiązania powoduje, że wolimy po prostu iść w Axios'a niż coś innego, nie? Ale coś do requestów. Potem wchodzimy dalej.
+ No daty to jest coś, co na back-end'zie praktycznie w każdym systemie wcześniej czy później się pojawia, nie? Jakieś operacje na datach, porównywanie co jest mniejsze, co jest większe, czy coś jest w konkretnym zakresie, generowanie jakiś dat, nie wiem, co będzie za dwa tygodnie, za pięć tygodni, jaki to będzie dzień tygodnia.
+ I znowu wchodzimy, większość systemów, większość języków, technologii ma swój własny obieg dat, ale jak wiemy ten w JS'ie jest ułomny.
+ Bardzo.
+ Raz liczymy od jedynki, a innym razem od zera. Ma to sens, nie? I różne kombinacje, że jak, nie wiem, poprosisz o get day, to się okaże, że to jest albo poniedziałek, wtorek, środa i tak dalej, a nie dzień miesiąca obecny, który jest, więc trzeba uważać.
+ Z tego powodu ostatecznie mamy też osobną bibliotekę do dat, nie? My zawsze siedzimy na Luxonie. Kiedyś byliśmy na momencie, ale moment już jest duplicated, tak, więc uciekliśmy, poszliśmy w Luxona, sprawdza się, działa fajnie.
+ Naszym, wiesz, takim codzienną pracą to jest takie stwierdzenie, albo jest taka biblioteka UUID. Czemu? Bo my praktycznie wszystkie rzeczy, wcześniej czy później, musimy jakoś generować jakieś idiki, po prostu pomaga.
+ Kiedyś się przydaje właśnie pod tego typu rzeczy, biblioteki do autoryzacji, do uwierzytelniania. Obecnie, jak robimy REST API, to na 99% to będzie JWT, więc już tak naprawdę z automatu, wiesz, nawet jeżeli jeszcze nie wiemy, że w tej app będzie uwierzytelnianie, będzie autoryzacja,
+ chyba, że jest to jakaś lambda, która ma tam procesować jakieś rzeczy w jakimś workflow z opartym Oster Functions, czy coś w tym stylu, no to w każdej innej sytuacji, jeżeli to jest endpoint, to wiemy, że będzie potrzebne JWT, więc od razu dajemy w zestawie JSON Web Token, nie?
+ Do tego jakieś libki do nwów typu .nw, awilx już wspomniany, winston. Mamy też takie ciekawe podejście i to może być interesujące, że jak setupujecie sobie taki swój własny starter, no to w którymś momencie, jak będą jakieś błędy zwracane, no to jeżeli to jest REST API, to musicie zwracać odpowiednie kody błędów, nie?
+ Tak jest.
+ I teraz możecie pamiętać cyferki.
+ Nie, zawsze zwracajcie 500.
+ Pięćset dwa. Ale pięćsetki są najlepsze, tak, dokładnie, tylko pięćsetki zwracajmy, nie? Są, no ale właśnie, wiesz, 500, 502, 503, 404, 421 milion tych po prostu cyferek jest, których nikt normalny nie pamięta, co one tak naprawdę oznaczają, więc mamy taki słownik, mamy taką bibliotekę, która nazywa się HTTP Status Codes.
+ I ją dajemy zawsze, po prostu, bo w Code Review każdy się wcześniej czy później u nas przyczepi. A co to jest ta cyferka magiczna? Ok, zrób z niej enva.
+ To już lepiej nie robisz enva, tylko ok, HTTP Status Codes zaciągnij tam, nie wiem, HTTP OK, nie? I tyle nam wystarczy, nie? Albo HTTP Not Found, nie? No, jak już jesteśmy przy tym, no to walidacja, nie?
+ Większość, każdy framework, każda technologia ma jakiś, w sumie to bardziej framework tutaj zazwyczaj, ma sposób do walidowania pełnych requestów i tak dalej, i tak dalej.
+ W przypadku node'a, powiedziałbym, w zależności od frameworku, który użyjemy, jeżeli jesteśmy na nestie, no to mamy wbudowany Class Validator, o ile pamiętam. To jest taka libka, która pozwala nam ustawiać te dostęp, walidować rzeczy na podstawie dekoratorów.
+ Po prostu ustawiamy, że to pole ma być takie i takie, ma taką walidację przejść i to jest ok. W przypadku Expressa, raczej bardziej popularny do niedawna, przynajmniej był Joy, jest taki middleware, bo jeżeli będziemy mówili o Expressie, to bardzo często będziemy właśnie mówić o całym zestawie middleware'ów, które są przydatne.
+ Więc bardzo często używa się takie coś, co się nazywa Celebrate albo Express Validator, to są dwa najbardziej popularne. My jesteśmy na Celebracie, on pod spodem używa Joy'a, ale jeżeli nie chcecie używać żadnego middleware'a, to wtedy zalecam użyć, jest taki nowy gracz Zod, fajna libka generalnie.
+ Celebrate, Joy, Zod.
+ Celebrate, Joy, Zod, tak.
+ Jeszcze Class Validator. Powinniście Andrzej, od tego momentu to się stanie tylko bardziej skomplikowane, bo to są na razie bioteki, które bym powiedział, że można wykorzystywać wszędzie.
+ Tak, bo te same wykorzystujemy też na froncie, czy Axiosa, czy Lodasha.
+ A teraz zapraszam w świat serverless kontra Express, bo tu też jest pewna różnica.
+ We gonna celebrate.
+ Tak, ładnie śpiewasz.
+ W przypadku Express'a żyje się middleware'ami. Każda rzecz to jest prawdopodobnie middleware, który tworzy się.
+ To samo zresztą jest w serverlessie, natomiast w serverlessie jest troszkę prościej, bo w Expressie sam musisz sobie znaleźć pewien zestaw middleware'ów, które chcesz wgrać.
+ I pomijając te rzeczy, które mamy tutaj, prawdopodobnie najbardziej wartościowym middleware'em, który możecie grać i który spowoduje, że wasza appka zyska na wartości biznesowej tak, nie wiem, dwukrotnie.
+ Dwudziestu dwukrotnie.
+ Jest helmet. To jest middleware, który jest stworzony do wzmacniania security waszej appki.
+ Wiecie, szereg wszystkich takich reguł, czy to owaspowych, czy ogólnie dobrych praktyk, które można każdą z osobno konfigurować w jednej bibliotece, w której sobie wpisujecie helmet, bla, bla, bla.
+ Drugą, którą bym polecił, po prostu wrzucać w ciemno, niezależnie czy potrzebujecie, czy nie, na pewno będziecie potrzebować course.
+ Te dwie rzeczy wgrywacie u siebie, za każdym razem jak setupujecie aplikację, czy to nestową, czy ekspresową. Nest też opiera się w dużej mierze, przynajmniej w domyśle konfiguracji na ekspresie, to znaczy, że działają jego middleware, więc też można fajnie zabezpieczyć.
+ A to są dwa takie tematy, które się będą pojawiać. Helmet i course, dwie lipki, które warto wgrać.
+ W przypadku serverlessa jest łatwiej, bardzo proste, jest taka biblioteczka, która nazywa się midi. To jest zestaw tak naprawdę gotowców, zestaw middleware'ów dla serverless framework'a.
+ Po prostu sobie go podpinacie, ustawiacie, które potrzebujecie, wgrywacie te, które wam są potrzebne. Nie wiem, będziecie mieli rzeczy typu walidowanie request'ów na podstawie definicji z lambdy, albo będziecie mieli automatyczne przechwytywanie błędów i formatowanie ich do odpowiedzi, które są niezbędne.
+ Myśmy się nauczyli. Wy jeszcze musicie się dojść do tego poziomu.
+ Dokładnie tak to działa. Musisz wiedzieć co, gdzie, dlatego my się skupiamy na logice biznesowej, a nie na tych takich, wiesz, tam składaniu klocków, bo klocki już mamy.
+ No i jest wiesz, tak naprawdę wszystko u nas w którymś momencie skupia się na tym, żeby budować, używać odpowiednich plugin'ów. Jeżeli masz serverless framework, to używasz plugin'y na przykład, nie wiem, jeżeli używasz step functions, to musisz mieć plugin do step functions.
+ Jeżeli używasz, nie wiem, jakiejś komunikacji z S3, to używasz tego typu rzeczy. I warto wiedzieć, my ze wszystkich plugin'ów, które posiadamy, które używamy najczęściej w serverless'ie, to jest plugin do webpaka, bo używamy webpaka.
+ I plugin do S3, bo bardzo często korzystamy z S3. I plugin do step functions, bo praktycznie cała ta logika biznesowa u nas, to będzie step functions.
+ Więc to tak naprawdę wiesz, ten szereg tych wszystkich bibliotek, które my wykorzystujemy, one nam ostatecznie budują właśnie taki, powiedziałbym, nasz stack, który mamy.
+ Dla wielu technologii on będzie podobny, w sensie znajdziesz odpowiednik konkretnych tych bibliotek, które będą robiły te same rzeczy, ale w niektórych językach może się okazać, że to w ogóle nie jest potrzebne, bo są natywne funkcje, które po prostu będą działać.
+ Ok, bardzo dużo fajnych rzeczy. No dobra, dobra. I co, coś jeszcze tam stepujecie?
+ To już mamy gotowe. Teraz wchodzimy w tą ciekawszą rzecz.
+ Wiesz. CSSy.
+ W sumie możemy wejść w styl.
+ CSSów nie mamy, ale to czy taby, to czy spacja jest bardzo istotne.
+ Czyli code quality.
+ Tak, code quality, generalnie właśnie takie podejście do jakości.
+ W naszym wypadku jest to troszkę, powiedziałbym, troszkę bardziej może rozbudowane, bo o wiele więcej rzeczy zaczynamy walidować na tym etapie takim CI/CD dla nas.
+ Jasne, mamy pretiera, czyli właśnie jakąś standardizację code style'u. Robimy analogiczną analizę statyczną, właśnie jakiś ISLint w przypadku Node'a, w przypadku PHPa.
+ Tam można wykorzystywać szereg innych bibliotek, analogicznie w przypadku Java i tak dalej.
+ Kiedyś pamiętam, że za moich czasów jeszcze było coś jak PHP MD, teraz jest chyba PHP Stan, który generalnie służy do tego typu operacji.
+ Również używamy commit linta, który uwspólnia nam, że comity muszą tam spełniać konkretne zasady, konkretne standardy.
+ Mamy huskiego, który za każdym razem zanim zrobimy pusza, to odpala wszystkie testy lokalnie, odpala właśnie też commit linta i tak dalej, i tak dalej, że nie jesteśmy w stanie tak ominąć pewnych reguł.
+ Natomiast my jeszcze bardzo często dorzucamy sobie do tego SonarCube'a i bardzo często dorzucamy narzędzia, które weryfikują nam np. obrazy dokerowe, które wykorzystujemy, bezpieczeństwo.
+ Taki dodatkowy aspekt security, bo u nas nasza appka ostatecznie działa normalnie na serwerze.
+ W większości aplikacji front-endowych, albo duża część aplikacji front-endowych, to będzie HTML, który jest tam odpalamiany na serwerze. Tak, dział przeglądarski. I wiesz, że to ma mniejsze ryzyko jakiejś tam dodania, stworzenie jakiejś podatności, gdzie w naszym wypadku to jest bardzo proste, appka działa na serwerze, odpala ją na serwerze, pyk, dostęp do wszystkich danych.
+ - Dziękujemy, do widzenia. - Więc jednak musimy te rzeczy weryfikować, czy to jakimś Snykiem, czy jakimś Encorem, czy innym rozwiązaniem.
+ I to jest tak naprawdę ten aspekt, nazwijmy to taki jakościowy, pomijając testy i tak dalej. To są takie te dodatki. No ale potem też wchodzimy w cały taki proces, nazwijmy to deploymentu, proces DevOps'owy.
+ I w przypadku serverless'a to jest proste. To są Lambdy, serverless framework, robisz serverless framework, deploy, koniec, zrobiony.
+ - O, prawie jak nasz Versel. - Tak, to jest praktycznie ta sama idea. Zresztą Versel działa na Lambdach pod spodem.
+ Natomiast w przypadku normalnej takiej aplikacji to już jest bardziej skomplikowane, bo masz, w najlepszym wypadku powiedzmy, że masz dokera, którego musisz gdzieś deployować.
+ - EC2, nie? - Możesz wejść na EC2, super. My akurat mało kiedy siedzimy na EC2 obecnie. Takie wysoce skalowalne aplikacje, to albo będzie ECS, albo będzie Kubernetes.
+ My jeszcze używamy coś takiego jak uprunner na AWS. W przypadku Azura, w przypadku GCP to będą troszkę inne serwisy. Natomiast idea jest bardzo podobna.
+ Po prostu Dockerfile, budujemy obraz, wrzucamy na jakieś tam środowisko, na jakąś infrastrukturę. Jakieś CI/CD do tego nie ma znaczenia, czy to będzie GitHub Actions, GitLab, Bitbucket Pipelines.
+ Ja jestem wielkim fanem Bitbucket Pipelines, nie wiem dlaczego, po prostu lubię. Nie, ale serio, po prostu lubię. Prawdopodobnie dlatego, że w czasie kiedy pojawiło się Bitbucket Pipelines to jeszcze nie było ani Gitlaba, ani nie było GitHuba, GitHub Actions.
+ Jak GitHub Actions się pojawiło, to dla odmiany nie miało feature'a, że w dowolnym momencie możesz dowolny brancz odpalić bez konieczności dodawania jakiegoś tagu, osobnego brancza, czy coś.
+ Że tak manualnie możesz zbudować coś. To od razu miało być Bitbucket Pipelines, więc dla mnie to jest, wiesz...
+ Przyzwyczaiłeś się, zakochałeś się.
+ Tak, tak, po prostu przyzwyczajenie. Nie ma rzeczy, które mnie tam po prostu wkurzą. Wrzucamy to, no ale potem mamy jeszcze dodatkową robotę jako back-endowcy.
+ Wy macie Sentry? Mamy. Wy też macie.
+ Mamy Sentry, ale Sentry używamy zazwyczaj tylko do błędów, żeby nam agregowało i coś tam podpinało. Ale mamy też szereg innych logów, które musimy śledzić.
+ Milion różnych debagów, informacji i tak dalej. Coś, co może być przydatne. Jakieś metryki, które pozwalają nam mierzyć, czy aplikacja działa wydajnie, czy nie. Tego typu rzeczy. Więc dla nas, na przykład bardzo istotnym takim elementem, powiedziałbym, staku back-endowego.
+ No to są wszelkiego rodzaju grejlogi, grafany, loki, ELK, cloudwatche. Wszystko, co te nasze ładnie sformatowane logi ostatecznie nam zamieni na coś, co możemy przetwarzać, wizualizować.
+ Ok. Fajnie być back-endowcem, nie? Fajnie, fajnie. No czyli ja tam wolę na froncie zostać, nie? No ale tak, masa masa przydatnych informacji. Tak, jak chcecie się pobawić tym milionem narzędzi i przeglądać te logi rodem z Matrixa, czy poczuć się jak hakerzy, to zapraszam na back-end.
+ Tak, a jak chcecie po prostu pracować, to zapraszam na front-end. Trochę tak jest. No ale nie, super, super. Naprawdę myślę, że bym wiedział, co sobie zset-upować w takiej appce, po tym, co tu powiedziałeś. Masa przydatnej wiedzy.
+ Także mam nadzieję, że wam, nasi drodzy słuchacze też się to przyda i że się podobało. No i co? Ale widzę tutaj też dużo takich wspólnych elementów jednak, nie?
+ Znaczy, wiesz, przez to, że my jesteśmy, to jest to, nie? Jeżeli jesteśmy technologicznie, niezależnie od technologii, prawdopodobnie można wykorzystywać rzeczy typu Sentry, jakieś te tematy właśnie DevOpsowe i tak dalej, nie? My mamy trochę więcej spójności w przypadku Node'a i back-endu na Node'zie i front-endu, no bo łączy nas jeszcze technologia i język, nie?
+ I teraz przez to, że nas to łączy, no to biblioteki są bardzo mocno połączone ze sobą, nie? Natomiast prawda jest taka, że jeżeli pewne rzeczy już potrafisz robić na, w jednym back-endzie, to bez problemu przeskoczyć na dowolny inny, nie?
+ Bo to tam naprawdę dużo rzeczy jest spójnych, nie? Bardziej będzie kwestia takiej trochę notacji, języka i tak dalej, i tak dalej, nie? Ale tak, jest dużo rzeczy wspólnych i to nawet bym powiedział przekrojowo pomiędzy, pomiędzy całym, ze wszystkimi technologiami, nie?
+ No dobra, no to co? Łapki w górę, komentarze, subskrypcje, dzwoneczki, wszystko dla Adama dzisiaj za tą, za tą wiedzę. Adam się bardzo ucieszy, jak tam po klikacie.
+ Tak, dokładnie, bardzo się ucieszę. Też się ucieszę, jeżeli zostawicie info o czym następnie chcielibyście usłyszeć.
+ O, to jest bardzo ważne.
+ Bo mamy w tym momencie ogarnięty front-end, mamy ogarnięty back-end. Przed nami na pewno jeszcze kilka innych tematów właśnie po to, żeby zebrać ostatecznie taki pełny stack i zrobić z tego, no powiedziałbym, całą serię.
+ No tak, żebyście mogli sami scetepować później z każdego, z każdego, z każdej dziedziny tak naprawdę projekt, nie?
+ No, standardowo, jeżeli będziecie mieli jakieś pytania, to zapraszamy na nasz Discord, tsch.io/programowanko. Śmiało, pisać na maila też tsch.io/podkaz-maupa-tsch.io. Tak, podkaz-maupa-tsch.io. No i też, w razie czego, zawsze jesteśmy dostępni na Linkedinie.
+ Zawsze też z chęcią odpowiadamy na komentarze pod, pod wszystkimi tam wideo i nagrania.
+ Tak, jesteśmy wszędzie na Spotify'u, na Apple Podcast, na YouTubie, na nie wiem czym tam jeszcze, ale znajdziecie nas gdzie chcecie. Podejrzewam, że na lodówkach Samsunga, albo jakichś innych, które mają wyświetlacze, też nas znajdziecie.
+ Mam, mam, mam nadzieję, że tak nie jest. Mam nadzieję, że tak nie jest, że w lodówkach nas jeszcze nie ma.
+ Jeszcze.
+ Jeszcze. I tym miłym akcentem myślę, że możemy zakończyć. Dzięki wielkie za zostanie z nami do końca i do usłyszenia.
+ Cześć.

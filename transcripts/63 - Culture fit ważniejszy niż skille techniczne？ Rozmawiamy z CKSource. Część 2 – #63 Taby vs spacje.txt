@@ -1,0 +1,763 @@
+ Witam w drugiej części odcinka poświęconego tworzeniu edytora tekstowego.
+ Na samym początku opowiemy o tym, co jest bardziej istotne,
+ umiejętności techniczne czy tak zwany culture fit podczas rekrutacji.
+ Następnie skupimy się już na aspektach technicznych
+ i na tym, jak wykorzystanie wzorców architektonicznych i projektowych
+ może pomóc nam tworzyć wysoce skalowalną i utrzymywalną aplikację,
+ by na samym końcu właśnie skupić się na supportie
+ i na tym, jak wygląda support biblioteki,
+ która jest wykorzystywana 24 godziny na dobę,
+ 7 dni w tygodniu przez największe firmy na świecie.
+ Zapraszam.
+ To mnie zastanawiało przy okazji, jak mówiłeś, że zrezygnowaliście z ORM-a
+ albo nie mieliście ORM-a, ewentualnie zbudowaliście swojego.
+ Czy to się np. wiązało z tym, że zastąpiliście to odpowiednimi wzorcami projektowymi?
+ Tak, tak.
+ Jakby za każdym razem już była taka decyzja, że jak bierzemy np. type ORM-a,
+ to i tak budujemy to na swoich repozytoriach.
+ Więc jeśli podaliśmy decyzję, że type ORM co release nam coś psuł
+ i to zostanie coś psuł,
+ szedł, a musimy patrzeć wersję czy coś takiego, on nam wysypywał aplikację,
+ to stwierdziliśmy, że okej, to może trzeba to zastąpić.
+ Ale czym zastąpisz?
+ Research, oczywiście zrobione, dyskusje.
+ No Nista mnie odpowiada, jakby to już kwestie takie, że Nista nie pasowało,
+ bardzo duży narzut, bardzo duży próg wejścia, utrzymanie tego,
+ a my przez to, że mamy bardzo dużo małych serwisów,
+ a to bazy dla naszych serwisów to jest jedna, dwie tabele per serwis.
+ Nie potrzebujesz robić joinów, nie potrzebujesz wyciągać żadnych skomplikowanych modeli.
+ Więc wkrócie potrzebujesz zrobić cele gwiazdka from where.
+ - No dokładnie tak. - Insert into coś tam.
+ Więc stwierdziliśmy, to piszmy SQL-ki. Okej, to piszmy SQL-ki.
+ To, co potrzebujemy do SQL-ek, no tylko mapera.
+ Więc napisaliśmy swojego, tak jakby, nie ORM-a, tak, ale mapera do tego,
+ że mamy po prostu naszego SQL-drywera, który wysyła SQL-kę,
+ zwraca ci respons, on mapuje ci do obiektów JavaScript-owych, działa.
+ I to jest wystarczające do nawet teraz bardziej skomplikowanego projektu,
+ czyli CKBox, który ma bardzo dużo tabel łączących różne joiny i tak dalej.
+ I to działa. I jest bardzo fajnie wydajne, bo nie masz narzutu żadnych.
+ Więc z tą strony poszliśmy.
+ Oczywiście to były różne przygody, że tu coś zamuliło.
+ Teraz mamy problem, że pula połączeń dziś tam na Ażurze nie do końca się czyści.
+ Na przykład jest tak, że aplikacja działa, nagle przestaje działać,
+ bo nie może dostać wolnego połączenia do SQL.
+ Zdarzają się takie rzeczy.
+ Natomiast nie mamy żadnych problemów z tym, że ktoś przestaje utrzymywać wersję.
+ Albo pojawia się jakiś dziwny bug, który nie było wcześniej i kładzie produkcję.
+ Albo jakieś podatności. To wszystko nam wyszło.
+ I jak to się stało, że my tą kulturę stworzyliśmy?
+ Core zespołu był na tyle mały i na tyle zajarany na początku tym projektem,
+ że stworzyliśmy pewne wzorce pracy.
+ I to już poszło naturalnie.
+ Ten projekt się nie skończył, on nadal trwa.
+ Więc jeśli mamy core'owe osoby, które wyznaczyły pewien trend w projekcie,
+ to już naturalnie dochodzą znowu osoby, one wchłaniają tę synergię, te ustalenia.
+ Też u nas rotacji nie ma w ogóle.
+ Były takie momenty, że naprawdę przez rok, przez dwa, nic, nikt nie odchodził, w ogóle zero.
+ I w sumie dalej tak jest, że my w teamie piątkowym, ja jestem w 11 lat,
+ jest mój kolega 11 lat, jest kolejny 7, 10 teraz marek będzie miał.
+ Jest łącznie 30 osób, jeśli chodzi o to.
+ To trzeba jasno powiedzieć, odchodzą ludzie od nas i tu nie ma tak, że nie odchodzą.
+ Natomiast jest u nas taka, nie wiem czy zasada, ale takie zachowanie,
+ że jeśli ktoś przejdzie przez pierwszy rok i nie odejdzie z powodu, nie wiem,
+ projekt nie pasuje, kulturowo się nie dopasował, czy po prostu z jakiegoś takiego powodu,
+ to pracuje bardzo długo z nami.
+ Jakby ten pierwszy rok wyznacza tak naprawdę, czy się złapiemy, czy się dogramy, czy nie.
+ I na przykład na back-endzie, tak mówimy, nie ma tych podatności,
+ projekt jest duży, skomplikowany.
+ Kory zespołu tak naprawdę, to było tak, że jak ja zatrudniliśmy tu osoby,
+ to ściągnąłem swojego dobrego kolegę, który jest też technitem u nas aktualnie
+ i zajmuje się, już mieliśmy doświadczenia razem, razem studiowaliśmy.
+ A też na przykład zatrudniliśmy wtedy osoby do pierwszej pracy,
+ starzystów w dniu, czy osoby totalnie bez doświadczenia,
+ a są z nami po 4-5 lat.
+ - No, ładnie. - I teraz są seniorami, technitami.
+ Więc jeśli ty nauczysz te osoby swoich takich przyzwyczajeń,
+ taki wskażysz kierunek i oni to kupią, zrozumieją, poczują,
+ to łatwiej jest to rozprzestrzenie potem do innych.
+ Myśmy też mieliśmy tak w crowd-service, bo kiedyś to jest trochę inaczej.
+ Myśmy mieliśmy tak, żeby nam łatwiej było wdrażać juniorów i regularów niż seniorów.
+ - Ale to jest akurat ciekawe sprzeżenie, bo ja pamiętam, wiesz,
+ ty mówisz, że jak zaczynaliście tak naprawdę tę tę część back-endową,
+ to node nie było aż tak popularne w Polsce.
+ To jest mniej więcej w czasie, tak rok, półtorej przed tym,
+ jak my otwieraliśmy dział node'a.
+ I ja wtedy pamiętam, że to było mało popularne.
+ I pamiętam, że sposób, w jaki tak naprawdę znajdowaliśmy ludzi do node'a,
+ to było tak naprawdę migrowanie z innych technologii i uczenie ich od tak naprawdę podstaw.
+ Ważne było, żeby był po prostu ktoś, kto ogarnia ten temat
+ i jest w stanie pociągnąć ten temat, nie?
+ Tak poprowadzić tych ludzi, nauczyć konkretnych praktyk.
+ I teraz na przykład to zauważamy, że to, co nauczyliśmy wtedy,
+ my też w ogóle mieliśmy taki moment, że praktycznie budowaliśmy
+ cały zespół mega doświadczonych osób, ale od juniorów wręcz, nie?
+ I to się sprawdza, nie?
+ Cała, wtedy masz wchłoniętą całą kulturę, wszystkie praktyki,
+ te osoby potem tak naprawdę propagują to dalej.
+ Więc jeżeli tak to zrobiliście, to nie dziwię się, że to teraz u was działa.
+ Tak, jakby u nas to ruszyło i tak jak mówię, na przykład startowaliśmy nowy projekt,
+ czyli CKBox typowo na tej samej infrastrukturze.
+ I to jest fajny przykład, bo jak startowaliśmy CKBox,
+ totalnie nowy projekt, jakby biznesowo nowy projekt,
+ to usiedliśmy z zespołem back-endowym, wyznaczyliśmy osoby,
+ które delegujemy do tego projektu, bo musieliśmy wydzielić,
+ nie mogliśmy zatrudnić, tylko musieliśmy znaleźć zasoby, żeby ten projekt ruszył.
+ Usiadując z osobami z zespołu back-endowego,
+ oni mówią "okej, startujemy projekt od cera, możemy wszystko, możemy wszystko".
+ A i chłopacy właśnie z zespołu, którzy nie byli wtedy super seniorami,
+ nie mieli 10 lat, 15, 20 doświadczenia, tylko to była ich pierwsza praca, pierwszy projekt.
+ Był zaangażowany tam osoba, która była zatrudniona, tak jak maja stażysta do tego projektu
+ i poszła decyzja podjęta przez zespół, że "okej, idziemy nadal w ten frame,
+ który my zbudowaliśmy", został spisany ADR, gdzie były wyciągnięte wnioski
+ i fajnie było mieć nowy framework fancy, technologie i tak dalej,
+ ale więcej zyskamy będąc na tym samym frameworku, bo my już go znamy,
+ więcej wartości nam dostarcza i już, co jest najważniejsze, on jest sprawdzony w boju.
+ My wiemy, jak coś się zepsuje, wiemy, co się zepsuło.
+ Jak mamy takie sytuacje, że my używamy pewnych zależności zewnętrznych
+ i dostajemy na przykład zgłoszenie, że coś tam nie działa,
+ np. w AWS SDK dostajemy jakąś podatność, która jest w Node.js na poziomie 28,
+ a w AWS 30 i weź teraz to z napraw, bardzo trudne,
+ więc my dlatego unikamy tych zależności, a możemy to robić, bo mamy jakby to dojrzałe,
+ nie wiem, czy dojrzałość o to chodzi, ale jakby tą kulturę zaszczepioną wśród ludzi,
+ którzy to poczuli i dobrze się z tym czują, natomiast też nie każdy,
+ bo mieliśmy sytuację, że zacznęliśmy kogoś i próg wejścia w taki twój customowy framework
+ jest duży. - Tak, i właśnie to mnie teraz, wiesz,
+ tak wyszli mnie w ten temat rekrutacji.
+ Ja się zastanawiam właśnie, to jest w sumie pytanie do was obu, bo
+ łatwo jest rekrutować ludzi, którzy są, nie wiem, na przykład, nie wiem,
+ w przypadku tego, szukamy jakta, szukamy ludzi, którzy, nie wiem,
+ znają serverless framework, expressa, nest.js, nie?
+ A teraz mam wrażenie, że u was to jest trochę trudniejsze jednak w tym momencie.
+ - No a jak to wygląda na froncie? - Wojna.
+ Jest, jest naprawdę ciężko, bo...
+ Ciężko próbowaliśmy też spróbować rzeczywiście osobami zupełnie świeżymi,
+ ale próg wejścia do projektu, jeśli chodzi o algorytmikę, jeśli chodzi o skalę,
+ rozszerzalność, bo wszystko, co budujemy, gdzie tam jest rozszerzalne,
+ jest konfigurowalne, jakby jest rekomponowalne na wiele sposobów.
+ I bardzo ciężko już nam znaleźć zadania, które są odizonowane, które są takimi,
+ że można powiedzieć, tu jest A, tu jest Z, robisz to, to, to, on jest zrobiony,
+ to są wszystkie wymagania, praktycznie, praktycznie nie, też, też kultura,
+ z którą, z którą wyszliśmy jakby te lata pierwsze, powiedzmy, projektu,
+ była taka, że było stosunkowo u nas niedużo, ale bardzo mocnych osób,
+ bardzo samodzielnych, które brały jeden ogromny temat i praktycznie same były w stanie
+ gdzieś tam w dwie osoby, żeby chociaż z kimś móc pogadać, żeby mi się tą kaczkę
+ taką trochę bardziej ruchawą i z tego wychodziliśmy.
+ I w sumie to trochę do dzisiaj, do dzisiaj zostało i jakby opór materii jest duży,
+ bo projekt ma taki, taki stopień skomplikowania, więc ta, ta, ta metoda dla nas
+ akurat nie działała w tych takich, edytorowych rzeczach, gdzieś, powiedzmy,
+ na przykład cały tooling, relisowy i tak dalej, tam jest, tam jest mniej tej takiej
+ domenowej wiedzy i tam, tam się sprawdza rzeczywiście ten pattern, żeby sobie
+ wyhodować, wyhodować developerów, więc to naprawdę fajnie, fajne takie teamy działają.
+ No więc szukaliśmy zawsze, powiedzmy, te poziomy wyżej, a znowu szukamy też
+ algorytmików, którzy w zasadku na froncie i właśnie, i ten, i ten JS, ten świat JS,
+ a niestety, raz, że algorytmika tak se, bo dużo, dużo frontu to jest
+ jak, mocno związana z UI-em, a u nas tego UI-a, tak jak gdzieś tam wcześniej mówiłem,
+ jest stosunkowo niedużo, jest dużo, dużo rzeczy dzieje się w jednym miejscu,
+ to jest w ogóle specyfika też jakby tego, jak działa edytor, to nie jest tak, że mamy
+ tu jeden podsystem do zarządzania tym, tam drugi podsystem do zarządzania tym,
+ one się gdzieś tam spotykają, może w bazie danych, mam jakieś, ale tego jest niewiele.
+ W edytorze wszystko dzieje się w jednym miejscu, mamy jeden, ten canvas,
+ editing area, wszystkie feature operują praktycznie naraz, mamy toolbar z wszystkimi
+ przyciskami, one wszystkie mogą być zaplikowane do tego samego miejsca i tych
+ zależności jest strasznie dużo i, i nie znaliśmy takiego patternu, kto, kto się
+ sprawdza do czego. - Ok, dobra, ale to jest, to rozumiem tutaj, no pozyskanie osoby,
+ to w tym przypadku czasami może być loteria, no wiadomo, potrzebujecie właśnie
+ tą algorytmikę i tak dalej, dobrą znajowość JavaScriptu, czy tam TypeScriptu teraz,
+ a samo wdrożenie w projekt, ile czasu to zajmuje, albo ile sobie dajecie czasu,
+ że na przykład... - To jest, ja właśnie, przez to, że tak długo pracuję w CK-Source,
+ to trochę nie rozumiem tego pytania, bo na przykład team HR-owym zadawał mi w
+ przeszłości to pytanie, ile trwa u was on-boarding w teamie? Nie wiem, no rok,
+ dwa, trzy... No, mamy osoby, które, znam tylko jedną osobę u nas w teamie,
+ która po trzech latach, można powiedzieć, dotknęła prawie wszystkiego.
+ - Aha, myślałem, że powiedziała, dobra, nie, dobra, znowu.
+ - Nie, nie, nie, osoby, która rzeczywiście przeskoczyła po większości tych, tych
+ systemów, a tak naprawdę, no to dla mnie ciągle jest on-boarding, w sensie można
+ poznać podstawy frameworka. - Nigdy w sensie nie pozna się całej
+ domeny, może w ten sposób, że bardzo ciężko jest poznać całą domenę edytora.
+ - Tak, tak. - I nawet powiesz, że ok, znam część na
+ przykład plug-inową, URL-ową i tak dalej, i wchodzisz nagle w część kolaboracyjną,
+ nie lesz nic. - Ściana, ściana.
+ No i to wymaga od nas jakby dostosowywania też sposobu pracy, kiedy dzielimy się
+ zadaniami, kiedy współpracujemy z bardzo dużo takiej współpracy live gdzieś
+ per programingu chociażby. To się, to się sprawdza fajnie,
+ no a też nie dla wszystkich jest komfortowe, więc tutaj też bardzo istotny fit
+ kulturowy do zespołu. - Dokładnie, ale to fajnie, bo na
+ przykład jak cię znudzi gdzieś w jednej części, to pójdziesz sobie właśnie do plug-inu
+ albo coś i masz po prostu, na nowo musisz się tego nauczyć, więc nie znudzisz się w
+ firmie produktowej, zawsze jest coś nowego. - O, ja ci powiem tak, że ja myślałem,
+ że jak się tu zatrudniałem, to mówię, dobra, dwa, trzy lata w firmie, to już, to na pewno
+ się zmieni firmę, a tu jest tak, że ja siedem lat pracuję, Piotrek jedenaście i
+ ciągle nas te firmy zaskakuje, ciągle mamy challenge, ciągle mamy nowe wyzwania.
+ - Miałeś już coś takiego, Jezus Maria, kto to napisał?
+ - Tak, tak, oczywiście. - O, to ja trzy lata temu.
+ - Dokładnie. Zawsze, zawsze tak jest, jak dotykam kodu i tak mówię,
+ coś mi tu nie pasuje, ale jednak fajnie, tak fajnie jest to zrobione.
+ - Ten kto to zrobił, to był super gościeb jednak.
+ Mam nadzieję, że jeszcze nie pracuje. O, i jednak, co jeszcze pracuje, to ja.
+ - I w tym momencie, wiesz, drukareczka, rezygnacja, składamy na biurko prezesa.
+ - Pełny honor. - Piotrek fajnie tu podsumował chyba, jak
+ szukamy ludzi do zespołów i front-endowych, i back-endowych, no i na back-endzie na
+ przykład przede wszystkim fit kulturowy. Jakby uważam, że technologii jesteś w stanie
+ nauczyć bardzo szybko, natomiast nie jesteś w stanie nauczyć kogoś tej kultury, w sensie
+ tego, jak się dogaduje z osobami, czy masz to flow, czy potrafisz się komunikować,
+ to jest bardzo trudne. I jakby, ja wychodzę z założenia, że nawet jeśli jesteś senior
+ deweloperem, technidem w danym firmie, w danej technologii, zmieniając firmę,
+ tak naprawdę zaczynasz od poziomu, może powiedzieć, juniora. I tak musisz to powiem.
+ W tym procesu onboardingu jest po prostu szybszy dla ciebie, bo jesteś w stanie dużo
+ rzeczy jakby przeskoczyć, byłeś jak kumasz. Natomiast to nie jest tak, że jeśli ja
+ znam Node'a, to znam Node'a też nie wiem, The Software House. To jest zupełnie inny
+ świat, więc my bardziej stawiamy na to, żeby osoba złapała chemię zespołem,
+ z osobami, które ma pracować i chciała się uczyć. Jakby, jeśli chce się ktoś
+ rozwijać, to jest tylko kwestia dania odpowiednie narzędzi, czyli odpowiednich
+ zadań, zapewnienia odpowiedniej rotacji i tak dalej, to osoba będzie pracować.
+ My mamy naszego guru od infrastruktury, osoby odpowiedzialnej, bo na początku w
+ projekcie ten backendowym ja całą infrastrukturę tworzyłem, ja całego cloud'a
+ tworzyłem, CIA i tak dalej, potrzebowaliśmy znaleźć kogoś do infrastruktury.
+ Ktoś ktoś na tym znał.
+ 7 lat temu, 7 lat temu. To nie jest tak jak teraz, że mamy Kubernetesa, który jest
+ standardem na rynku i on jest. Nie, mieliśmy AWS'a. Mieliśmy Terraforma jako
+ infrastruktury od samego początku i znalezienie kogoś było nierealne, jakby
+ powiedzieć, w sensownych pieniami. Jakby też nie mieliśmy worka pieniędzy, żeby to było
+ jasne i zatrudniliśmy nie do infrastruktury, ale zatrudniliśmy JavaScript developera,
+ który robił na frontendzie Sebastiana i metodą propellentów u nas takie, że spróbuj
+ tego, dotnij tego, zrób coś na CIA'u, zrób coś na infrastrukturze i jakby na
+ samym początku możesz dotknąć czego tylko chcesz. Na niej Sebastian się okaże z
+ frontendowca, który robił czarty w jakiejś JavaScriptie, więc u nas można powiedzieć
+ hadam, jeśli chodzi o infrastrukturę AWS'a i całego CIA'a teraz, po kilku latach, więc
+ raczej fit kulturowy i znalezienie osób, które chcą coś robić fajnego.
+ Gwarantuję Ci, jakkolwiek to brzmi, ale sukces.
+ To dla mnie to znowu wracałem do takiego tematu, że prawdopodobnie znowu to takie
+ softskill, te rzeczy miększe, tak naprawdę niż stricte techniczne są o wiele bardziej
+ istotne. To jest coś, co ja myślę, że my tu będziemy powtarzać jeszcze milion razy.
+ Ja tak uważam i 100%.
+ Ale wiesz, to jest ciekawe, bo za każdym razem jak gadamy właśnie z jakimiś
+ menadżerami, engineering, menadżerami, team leadami, CTO, to widać po prostu, że
+ jednak wszystko idzie w tym kierunku, że bardziej istotnym dla nas jest taki
+ culture fit, bo całej rzeczy, technologii, ja się zgadzam totalnie, wszystkiego się
+ nauczysz. Jeżeli chcesz się tego nauczyć, to się tego nauczysz, widzimy to po naszych
+ ludziach, że właśnie robisz coś na back-endzie, chcesz się nauczyć frontendu,
+ no dobra, no to damy Ci do tego możliwości, tylko chodzi o to, żeby ten ktoś chciał i
+ żeby rzeczywiście miał chęci, a nie że, nie wiem, za każdym razem już widzimy, że
+ tutaj mamy jakieś, wiesz, tarcia, spięcia, no tak się nie będzie dało po prostu pracować.
+ Ale wiesz, to też trzeba jasno sobie powiedzieć, że to nie jest tak, że każdy
+ ma tą chęć rozwoju i się rozwija cały czas. Są osoby, które są bardzo doceniane, że
+ po prostu robią swoją robotę bardzo dobrze, ale na równym poziomie. I tam nie ma, wiecie,
+ progresu rok do roku na przykład. Rzetelni deweloperzy, którzy robią swoją robotę, są
+ dobrymi ekspertami, są mega doceni na rynku. To nie jest tak, że każdy z nas musi robić
+ coś, zrobić progres i tak dalej.
+ - Ale tak, jakby wszyscy chcieli robić progres, to w końcu by zabrakło ludzi.
+ - Samych menadżerów byśmy mieli, tak.
+ - Dokładnie, no.
+ - Nie no, my się odczuje, w momencie, to ten, potem techniczni to chcą iść w architekta,
+ nie, jakiś tam menadżer.
+ - No a to też menadżer, wiesz, to też jest menadżer, tak, jakby ścieżki się rozdzielają na
+ tych bardziej miękkich i tych technicznych, nadal to są menadżerowie, no.
+ - Jest tak, jest tak.
+ Zahaczyliśmy już o temat infry, to już zostajmy przy tym temacie, bo na samym
+ początku padło takie coś, że mieliście multum mikroservisów na AWS, a ostatecznie...
+ - Mamy nadal.
+ - O, czyli macie nadal, bo myślałem, że skończyliśmy jednak w tej wersji, w wersji onupremisowych.
+ - Mamy nadal bardzo dużo mikroservisów i mamy on premisa.
+ - I to jest bardzo ciekawe, bo my startowaliśmy, tak jak mówiłem, ze względu na to, że to jest
+ hot, trendy, fancy i te wszystkie słówka, buzzwordy po prostu się pojawiły na początku projektu.
+ Wtedy jeszcze byliśmy zajarani tym startujemy nowy projekt, możemy zrobić wszystko.
+ - Podoba mi się taki hype do Give&Give'em.
+ - Tak, tak, dokładnie tak to było.
+ Jeszcze jakby nam, przepraszam, nasz biznes nam pozwolił na to, żeby ten hype był,
+ bo sama nazwa projektu mówiła Cloud Services, to mówisz "piękna sprawa, lecimy w Clouda".
+ I poleciliśmy w Clouda, poleciliśmy w mikroservisy.
+ - Przepraszam, że cię przerwę, bo trochę nie wiedzieliśmy też z początku, jaki w ogóle
+ ruch będzie musiał być, w sensie nie wiedzieliśmy, czego zupełnie się spodziewać po tych
+ pierwszych dniach, miesiącach.
+ - Więc od razu było założenie, że robimy na duży ruch, dużą skalę przyjmujemy,
+ robimy to na Cloudzie, duża skala, no i tak poszło.
+ Ale biznes nam zweryfikował też, że dużych klienci, którzy chcą dużo płacić,
+ co chcą? Chcą hostować u siebie, bo security, bo data, bo różne rzeczy.
+ Więc tak naprawdę, zanim pozyskaliśmy pierwszych sensownych klientów na Cloudzie,
+ to my sprzedaliśmy ileś tam wersji on-premisów.
+ Tylko jak zrobić on-premisa, który jest hostowany na iluś tam serwera w Cloudzie,
+ który ma ileś mikroserwisów i tak dalej.
+ Jak zaczęliśmy tworzyć on-premisa, mieliśmy tylko może 20 mikroserwisów.
+ Jak to dostarczyć klientom, którzy mogą to postawić na dowolnej infrastrukturze,
+ u siebie w data center czy gdziekolwiek u siebie.
+ Więc mieliśmy projekt, który miał przekonwertować, tworzyć skrypty,
+ stawiania infrastruktury na dowolnym targetzie, że tak to powiem.
+ Czyli jeśli ktoś miał AWS-a, mogliśmy postawić nowe.
+ Jeśli ktoś miał DockerSforma, wtedy jeszcze DockerSforma,
+ to mu postawić na DockerSformie.
+ Nie było wtedy jeszcze EKS-a, Kubernetes-a.
+ Wiesz, jak tak powiedziałeś, to mówię, co to jest?
+ Kubernetes-a, pyk, pyk, pyk, tutaj helmet, czarty, wszystko działa.
+ Kubernetes wtedy jeszcze nie był na rynku takim standardnym, jaki jest teraz.
+ Teraz to brzmi prosto.
+ Natomiast musieliśmy postawić całą infrastrukturę jakościu klientów.
+ I teraz tak, mieliśmy skrypty, które jako tako działały i stawiały to w różnych miejscach.
+ Czyli tam było taki skryp konfiguracyjny.
+ Mam SQL, podawałeś dane.
+ Nie mam SQL, a on ci stawiał to jakieś tam DockerSforma czy coś tam,
+ czy musiałeś postawić.
+ No i to wszystko pięknie działało.
+ Natomiast przyszła jednak taka kwestia.
+ Pamiętam, jak to dzisiaj, mi ciągle coś nie pasowało w tym projekcie.
+ Nie pasowało mi, jak to supportować.
+ Wyobraźcie sobie, że masz u klienta postawioną infrastrukturę,
+ do której ty nie masz wjazdu, a ona stawia ci na przykład 20 aplikacji,
+ ileś tam baz danych, a on ci zgłasza problem.
+ Jak to wysupportować? Tego się nie da wysupportować.
+ Bo my nie mamy wjazdu do infrastruktury naszych klientów, no bo security.
+ Więc coś mi tam nie pasowało.
+ No i to jest taka śmieszna historia.
+ Ja poszłem do toalety, pomyśleć.
+ Wychodzę z toalety i mówię tylko do swojego zespołu.
+ Wy mnie kurwa zabijecie.
+ Oni tak na mnie spojrzeli, odsunęli się.
+ Ja mówię tak, zrobimy on-premisa.
+ Wszystkie mikroserwisty zamknęmy w monolit.
+ Dwa dni później mieliśmy działający MVP.
+ Ale spojrzenie chłopaków było takie i teraz za każdym razem idę do toalety jest takie.
+ Idziesz pomyśleć? Mówię nie, spokojnie.
+ Więc dzięki temu, że mieliśmy ten swój framework,
+ to podejście, że wszystkie serwisy mają wyglądać w podobny sposób.
+ Mają mieć handlery, mają mieć jakąś taką logikę.
+ I wszystkie te serwisy były tak samo napisane.
+ Co więcej, my wzięliśmy ze świata dotytowego całe szukiwanie zależności Pateł.
+ Co w tutorialach node'owych nie jest często spotykane.
+ To teraz to masz mój szacunek.
+ Rewczykujemy zależności od samego początku, kiedy ja pracuję z node'em.
+ Po pierwsze, bo testy.
+ Nie używamy żadnych tam domokowania tych monkey patchingów i tak dalej.
+ Nie, nie, nie, wcikujemy zależności i mogliśmy wziąć każdy serwis jako osobny plik,
+ wstrzyknąć, podmienić zero MQ, podmienić SQSA, podmienić rabita,
+ bo wtedy że mieliśmy rabita, nie SQSA.
+ I z komunikacji takiej cloudowej, czyli po TCP/IP, zrobiliśmy komunikację in memory.
+ Bartek, teraz to masz taki mój szacunek.
+ Ja też od razu, jak wchodziliśmy w node'a.
+ Panowie, dependency injection, żadne zabawy.
+ Tak, ale wiesz, to chodzi o to, że my nawet, to jest właśnie o co mówiłem,
+ to nawet serwera HTTP, nie potrzebujesz mieć fancy framework'a.
+ Wystarczy ci, że trzy ife na krzyż, żeby zrobić shunt pointy.
+ My w szykiwaniu zależności zrobiliśmy to samo.
+ My nie mamy kontenera zależności.
+ My po prostu szykujemy przez konstruktor zależności, które są używane.
+ Możemy to mokować w testach, możemy to zrobić.
+ I na to pozwoliło wziąć 20 klas, które się nazywają coś tam, coś tam, serwis,
+ które w konstruktorze przyjmowały połączenie do bazy danych,
+ połączenie do, nie wiem, zero MQ provide'era.
+ Jakieś tam inne wszystkie protokoły komunikacyjne i powiedzieć,
+ nie musimy mieć serwis discovery, bo mamy wszystko in memory.
+ Eventy nie muszą lecieć przez rabita czy przez SQS'a,
+ tylko mogą lecieć in memory.
+ Dwa dni zrobiliśmy działające MVP.
+ Zarobiliśmy na tym kupę kasy.
+ Teraz to oczywiście się zmieniło niesamowicie.
+ I wprowadziliśmy Redis'a, system kolejek.
+ O, to też jest przykład, że na przykład dla on-premisa my mamy implementację,
+ wcześniej mieliśmy implementację do eventów opartą na rabicie.
+ Przeszliśmy na SQS'a ze względu na to, że utrzymywanie rabita kosztuje bardzo duże,
+ jeśli chodzi o zasoby ludzkie.
+ Żeby go zupdate'ować bez downtime'u i tak dalej,
+ przeszliśmy na SQS'a, czyli usługi zarządzane przez AWS'a.
+ A co z on-premisem?
+ No nic, napisaliśmy swój system kolejek oparty na Redisie.
+ Więc podmieniam system kolejek oparty, który jest na SQS'ie i działa to na Redisie i śmiga.
+ Teraz tu muszę Ci przerwać, bo to jest właśnie wiedza.
+ Po pierwsze, doświadczenie z prawidłowe wykorzystanie wzorców projektowych.
+ Tutaj implementacja takich rzeczy po prostu w prosty sposób, żeby nie kombinować.
+ Wydaje mi się, że to jest wiedza, którą warto podkreślić dla naszych słuchaczy i widzów,
+ którzy teraz nas oglądają, że to jest właśnie ten materiał,
+ który jeżeli lubicie naprawdę, tutaj Bartek zasługuje na to, żeby zostawić suba.
+ Bartek zasługuje na lajka.
+ Bartek zasługuje na to, żeby tak naprawdę ten materiał stał się mega popularny.
+ Więc jeżeli tak naprawdę teraz się zastanawiacie, to klikać.
+ No właśnie, chmura.
+ Ale jeszcze powiedzieć, że my też potrafimy przekomplikować.
+ I jak my to wiele razy się przewróciliśmy, poprawiliśmy bardzo dużo błędów.
+ Cały image poszedł.
+ Mamy jakiś ten historię.
+ Wiesz co, nie wiem, w historię były właśnie takie, że poszliśmy w decyzję, nie wiem,
+ mikroserwisy, tak, to słówko mikroserwisy jest bardzo hot.
+ One nie są fajne, jakby utrzymowani, one są trudne.
+ W sensie jest bardzo duży narzut, metryk, logowania, połączenie tego wszystkiego,
+ debagowania, supportowania, to jest kosmicznie trudne.
+ Zawsze jestem pod wrażeniem, wiesz,
+ nasi klienci, niektórzy jak przychodzą do nas i mówią, no chcemy wystartować taki
+ projekt, od razu robimy na mikroserwisach, to odseparujemy, to, to, to my tak siedzimy,
+ patrzymy na nich, nie, i tak.
+ Plus jeden, zero, dosyć.
+ Ale zdajecie sobie sprawę, z czym to się będzie wiązać i tak dalej.
+ Nie, nie, nie, to na pewno będzie proste, przecież to jest pattern, który wszyscy
+ używają, no tak, ale po pewnym czasie.
+ Tak, dokładnie, my tu poszliśmy właśnie na odroczyń, najpierw mikroserwisy, to był
+ największy błąd, jaki podjęliśmy, powiedzmy, zrobić najpierw on premisa, monolit,
+ potem rozdzielę, co to musimy, teraz nam to faktycznie się zwraca, bo mamy, nie wiem,
+ workery, które wymagają uruchomienia papetera pod spodem, które są bardzo
+ zobożerne, więc to mamy odizolowane, mamy nasze usługi backendowe do konwertowania
+ PDF-ów, czy do KIX-ów w jedną i w drugą stronę, które też są oparte na kolejkach,
+ mają workery, to wszystko nam się teraz wraca, jak najbardziej, ale bardzo duży
+ narzut zrobiliśmy, żeby mieć cały tooling do tego zrobiony.
+ Tak, teraz możemy sobie to łatwo budować serwisy, przenosić różne inne serwisy
+ i to fajnie się spina, natomiast popełniliśmy bardzo wiele błędów, które wyciągamy
+ po prostu wnioski i próbowaliśmy różnych rzeczy, przewracaliśmy się i właśnie o tych
+ mikroserwisach, poza tym, że musieli bardzo duży narzut robić, to było tak, że skoro
+ mamy mikroserwisy, to w edytorze są komentarze i komentarze to jest tak, że to
+ jest struktura taka, że masz komentarz, który jest do fragmentu tekstu i to my
+ nazywaliśmy to jest comment thread, do comment thread możesz mieć odpowiedzi i
+ stwierdziliśmy, że ten jeden taki malutki plugin, taki feature, który jest na
+ edytorze, to rozbiliśmy na trzy mikroserwisy, czyli mieliśmy comment thread collection,
+ czyli coś, co agreguje dokumenty, serwis dla jednego dokumentu i tak dalej, potem
+ mieliśmy serwis, który zajmował się tym jednym specyficznym comment threadem, potem
+ mieliśmy coś dla komentarzy i to wszystko rozbiliśmy na trzy mikroserwisy, bo
+ chcieliśmy, że tam w ogóle było OT, żeby wszystko na tym zbudować, nie tylko
+ komentarze, ale te wszystkie inne rzeczy, mega skomplikowaliśmy projekt, zaoraliśmy
+ to i zrobiliśmy to wszystko w jednym mikroserwisie, który ma kilkukrotnie
+ mniej i mniej kodu niż to wszystko, co zrobiliśmy na początku i takich błędów,
+ wiesz, moglibyśmy tu przytaczać i przytaczać.
+ To właśnie pytanie, czy zbieracie potem właśnie, gdzie się te wnioski, błędy,
+ także zbudować taki, wiecie, trochę post-mortem story?
+ Tak, jakby post-mortem u nas to jest za każdym razem, kiedy jest incident, to jest
+ cudowne, bo jest to kulturę, ale jak coś się tylko wypieprzy, to robimy post-mortemy,
+ spisujemy i to jest bardzo fajna lekcja, bardzo dużo można wyciągnąć z tego, więc
+ jeśli są incydenty na produkcji, bo mówimy o incydentach na produkcji, bo one
+ najwięcej uczą.
+ No tak, wszyscy się uczą na produkcji i testują.
+ Post-mortemy robimy z produkcji i one są naprawdę bardzo wartościowe.
+ Udało się też zbudować taką kulturę,
+ zapisywanie dużych decyzji. Na początku to olewaliśmy, jakby
+ development, development, development, pisać kod, pisać kod, takie było podejście.
+ Nikt się nie przejmował dokumentacją, spisywaniem tego.
+ Teraz po tylu latach nam się udało to zrobić, że jeśli jest kluczowa decyzja,
+ spisujemy ADR-a, czyli architecture decision record i tam wszystko jest opisane.
+ To nie jest jeden super długi dokument, to są myślniki.
+ Co rozważaliśmy, co przeważyło na to, jakie argumenty za,
+ jakie argumenty przeciw, tyle.
+ Jakby była, żeby była informacja, dlaczego taką decyzję podjęliśmy i co jeszcze
+ dało nam najwięcej narzucenie w naszych ISHUS-ach pewnego formatu, czyli nasze ISHUS-y
+ na Bakendzie w piątej testowej, na czym to jest projekt open source'owy, gdzie wiele
+ osób pracuje nie tylko z danego zespołu.
+ My na Bakendzie sobie narzuciliśmy te platki w ISHUS-ach,
+ że mamy trzy punkty, które muszą być uzupełnione, jak zakładać ISHU.
+ Why, what i when.
+ Na te trzy pytania musisz dać odpowiedź, pokazać, napisać, dlaczego.
+ I potem już stała dyskusja, wszystko, jak mamy jakieś spotkania.
+ To ktoś spisuje w ISHU, żeby było w jednym miejscu.
+ Może nagrać spotkanie, by ten materiał się znalazł.
+ Myślniki, cokolwiek, jakie decyzje, żeby one były dziś zapisane.
+ To nam daje bardzo dużo po tej informacji zwrotnej, bo po prostu jest w stanie wrócić do tego.
+ A największą wartość, to chyba dają nam odpowiednie comment, message'e.
+ Na zasadzie takiej, że skłoszujemy wszystkie PR-y, które wchodzą,
+ więc na naszym masterze, mainie, jest historia liniowa.
+ I tam mamy opisane nie co jest w danym commit'ie, bo to widzisz.
+ Widzisz realnie, ale jest opisane, dlaczego ten commit wchodzi, co jest w danym PR-ze.
+ I więc, jakbym wam pokazał, wiecie, naszego maina, to w każdy...
+ Ja byłem na urlopie, byłem już tam w Gruzji, na wyjeździe służbowym.
+ Wróciłem, otworzyłem sobie GitHub'a, rozwinąłem commit'y,
+ przeczytałem, widziałem wszystko, co się wydarzyło w projekcie.
+ - Super. - I to daje naprawdę dużą wartość, więc...
+ Kultura, kultura, kultura i iterowanie swojej kultury i swoich procesów.
+ Jakby to nam daje najwięcej.
+ - Gdzieś tam na końcu jest kodzik. - Tak, tak, tak.
+ - Z wszystkim? - Ile procent czasu siedzisz nad kodem?
+ - Teraz? - Nie, zespół jakby.
+ Zespół. O dziwo dużo.
+ Ale jakby nie liczymy tego, nie myślmy tak realnie,
+ natomiast tak stricta nasi deweloperzy nie mają jakichś dużo spotkań i tak dalej.
+ To jest tak, że przygotowanie commit' message'a to jest dosłownie chwila.
+ A więc oni zajmują im to... To jest przyzwyczajenie.
+ Takie przyzwyczajenie. Na początku to boli.
+ I to jest takie, "A muszę to robić, po co to wymyślił?"
+ A potem, jak zobaczysz, że to dało tobie wartość, musiałeś się cofnąć do czegoś,
+ co robiłeś pół roku temu, rok, i widzisz, że masz do czegoś się cofnąć,
+ to ci daje ogromną wartość.
+ Więc nie jest to jakiś duży narzut ze spotkań.
+ Nie musisz robić, nie wiem, eseja czy cokolwiek, jakiegoś raportu.
+ Wystarczy, że napiszesz trzymyślniki.
+ Nie pytałem też przez pryzmat narzutu, bo on rzeczywiście...
+ Podobne praktyki mamy po naszej stronie, powiedzmy.
+ - Po jasnej stronie. - Po jasnej stronie, tak.
+ Bo tak, gdzie słońce świeci.
+ - Ale... - U nas może być w tych notatkach
+ większy bałaga, nie mogą być napisane, ale są napisane.
+ Na fronte nie muszą być ładniej.
+ - A to jest w ogóle coś, co nas bardzo różni. - Właśnie mówi o tych i 6-ach.
+ To nas bardzo różni, bo wiemy, że na nasze raponik nie patrzy back-endowe poza nami,
+ a wiemy, że na 1505 patrzą wszyscy.
+ Więc my możemy sobie pozwolić na to, żeby riz na back-endzie nie był perfekcyjny
+ i go literować. W priądce musi być wszystko, wiecie, dopolerowane perfekcyjnie, bo...
+ No, właśnie nie przestańmy to.
+ Ale prawda jest, że wcześniej mówiłeś o tych mikroservisach,
+ jak zobaczyliście, że z początku było tego za dużo, było to zbyt skomplikowane.
+ Potem byliście w stanie to uprościć.
+ I zawsze mnie ciekawi, bo nigdy się nie dowiemy, co gdybyśmy zaczęli od drugiej strony.
+ Zaczynijmy prosto, a potem, a co, kiedy trzeba wydzieść to?
+ Co, kiedy trzeba wydzieść to?
+ I pytanie, czy kiedy z początku nie postawimy sobie tak wysokich oczekiwań,
+ czy potem, czy ta architektura się nie degraduje do poziomu takiego, że potem nie da się?
+ Mamy dodatkowo jeszcze taki problem, że mamy ogromne API, wszystko, jakby...
+ To API nie tylko my używamy, wręcz to używają głównie integratorzy,
+ czy twórcy third-party add-onów.
+ I większa część architektury edytora może być dotknięta,
+ może być użyta przez kogoś, przez to jakakolwiek zmiana w tym API to jest breaking change.
+ No, deweloperzy nie lubią zbyt breaking change.
+ Mówię, że akurat breaking change, że w ogóle dzielimy sobie na minor breaking change
+ tej major breaking change, że mamy opisane mniej więcej co jest co.
+ No ale nie, jednak nie możemy co gdzieś tam, nie wiem, co pół roku zmienić architektury.
+ To absolutnie nie wchodzi w grę.
+ Zrobiliśmy to raz na dziesięć lat i do dzisiaj jakby
+ klienci i community, którzy używali CKTora 4, migrują się do CKTora 5.
+ To jest to niesamowicie jakiś tam momentami kosztowne.
+ I wielokrotnie jakby projektując architekturę CKTora 5
+ zadawaliśmy sobie pytanie, czy musimy to zrobić jeszcze lepiej, pozwolić na jeszcze
+ większą kustomizację, jeszcze większą elastyczność tego fragmentu
+ gdzieś API systemu, czy możemy tu przyciąć i zrobić.
+ Mamy teraz taki use case, wiemy, że będzie taki feature, taki, taki, taki.
+ Zróbmy to pod to, żeby działało z tymi czterema.
+ Zazwyczaj mieliśmy wcześniej jeden, tylko dwa, tak cztery to już jest ok.
+ Ale klienci przychodzą z kolejnymi, z kolejnymi, z kolejnymi.
+ I akurat tu, no, na pewno przydało nam się, przydało nam się doświadczenie tego, że to
+ była enda wersja edytora, więc startując następną, wiedzieliśmy już mniej więcej,
+ mieliśmy wyczucie, intuicję, z czym przychodzą klienci, z czym przychodzi
+ community, jakie problemy napotykają, co próbują osiągnąć.
+ I próbowałyśmy to wbudowywać w to API, przewidywać i przewidywać jeszcze
+ trochę, jeszcze trochę, a w którymś momencie też się trzeba zatrzymać.
+ Ale pamiętam te rozmowy gdzieś też z osobami, które były świeższe w zespole,
+ że, no ale czemu wy to robicie, czemu my tak przesadzamy, przecież tego nikt
+ potem nie użyje, przecież okazuje, że jednak tak, gdzieś tam po latach, po latach jest.
+ I tutaj wszyscy uczą, że overengineering jest zły, a nagle mamy info, a spokojnie.
+ Kiedyś się przyda.
+ Koszt jest, koszt jest duży, no to nie ma co ukrywać naprawdę, dlatego spytałem o to,
+ ile czasu tak naprawdę idzie, takie naprawdę wypuszczanie kodu, w sensie to
+ jest tak, że my możemy sobie pozwolić na puszczenie czegoś i przeliterowanie nawet na produkcji.
+ Jeśli jesteś w stanie przemigrować z jednego rezynzania na drugie,
+ to możesz robić wszystko. I tak często robimy, że
+ jak to kiedyś usłyszałem, przecież przeczytałem cytat, że dobrego architekta poznaje się po tym,
+ że odkłada podjęcie decyzji jak najpóźniej, w sensie, jeśli nie masz odpowiedniej ilości
+ informacji, to nie podejmujesz decyzji, tylko ją odkładasz, odkładasz i zabezpiecza się
+ przed tym i dokładnie tak robimy, że jeśli nie wiemy, czy będzie nam, nie wiem,
+ kaszowanie to potrzebne,
+ to puszczamy na produkcję, mamy metryki, czekamy na większą ilość danych.
+ Spływa nam ilość więcej, widzimy, że jestem, dodajemy kaszowanie, bo to jest tak proste.
+ Tego wam zazdroszczę, u nas coś tak jak real time nie istnieje poza feature'a.
+ Powiem wam, że właśnie to jest świetny moment, że weźmę do tego tematu, bo dla mnie
+ CK Editor, no to sami powiedzieliście, to musi działać, a z jednej strony tutaj dostaje
+ się info z back-endu, że my tutaj możemy tam na back-endzie się bawić, z info
+ z front-endu, że jak tu się coś wywali, to jest koniec świata.
+ No bo front-end zawsze widać.
+ Dlatego widzicie, to jest nowo podsumowanie tego, co powiedzieliśmy na początku, że ciężko jest
+ być u nas full-stackiem takim, od infrastructure do front-endu, bo różniły nas
+ nawet podejście w wytwarzaniu oprogramowania.
+ Mindfuck bym miał, jakbym, ok, teraz robię na front-endie, to tu musi być super odwalone,
+ a tu jest back-end, eee, ale też nie jest tak, że jest eee.
+ No dobra, dobra, dobra, dobra. Anowie na produkcję.
+ Można sobie to poprawić. Nie, właśnie, powiedząc na odwrót, to u nas jest ten komfort, po tej front-endowej
+ stronie, jakby nikt nie update'uje się automatycznie w następnej wersji z agmatą, tak, z klieniem.
+ Wypuszczamy na npm raz na miesiąc, częściej tak naprawdę nie za bardzo jesteśmy w stanie, teraz dopiero to
+ zmieniamy, bo proces testowania i tak dalej zajmuje mnóstwo czasu, ale leci to na npm raz na miesiąc,
+ klienci się update'ują po dwóch, trzech miesiącach, oni sobie też to przetestują.
+ A wy utrzymujecie ten back-end, ja mam tak strasznie słuszność.
+ Jeśli my puścimy takie eee, to musimy to utrzymywać przez eee.
+ No dobra, to właśnie dla mnie to, co naprawdę chciałem zapytać, to właśnie jak wygląda taki
+ support i utrzymanie edytora, nie, bo wiecie, ja jestem pewien, że każdy, kto, nie wiem,
+ część firm, jak działa, no to, nie wiem, mają klientów tylko w Europie, więc da się wymierzyć godziny,
+ kiedy ktoś wykorzystuje wasze rozwiązania, no ale u was to jest niewykonalne, bo to jest cały świat,
+ 24 godziny na dobę, 7 dni w tygodniu, święta, nie święta i teraz co, mi akurat wywala się w 25 grudnia.
+ Nie mogę dołączyć zdjęcia do mojego posta na blogu.
+ Wiecie, tu trzeba też, znowu zaskoczy was, rozdzielić support edytora i support kolaboracji,
+ bo jakby to musimy rozdzielić, support edytora, to jest zupełnie inna kwestia.
+ I tu mamy dużo czasu.
+ Nie, jakby to nie jest tak, że jest bug w edytorze i już musi być natychmiast naprawiony,
+ raczej zostanie naprawiony może w kolejnej wersji, a może i nie.
+ Ale zostanie naprawiony.
+ No, to jest tak, wiesz, że masz repozytorium na GitHubie, ktoś zgłasza Isiu, jest to bug,
+ tak samo może zgłosić prezydent deska do nas, gdzie customer care team to obsłuży.
+ Dobrze to do pewnie naszego KTEAM-u, czy do do developerów zespołu Piątki.
+ Natomiast to proces taki, gdzie
+ to może poczekać chwilę.
+ To nie jest tak, że jesteśmy w stanie wypuścić edytor z dnia na dzień.
+ To też jest proces.
+ Więc chłopacy tutaj podchodzą trochę spokojniej.
+ Na back-endzie faktycznie jest tak, że po pierwsze, co się stanie, jak komuś się położy on-premise.
+ A ma produkcję na tym.
+ To tu już mamy bardzo dużo problemu z
+ supportowaniem tych rozwiązań, czyli ktoś ma on-premise, ustawia u siebie.
+ Nie przestaje mu działać jego produkcja, a my nie mamy wjazdu do on-premise.
+ To nas boli najbardziej, to jest najtrudniejszy
+ przypadek, w którym musimy się zmierzyć.
+ No i mam naszego Clouda,
+ który jest usługą SaaSową, bo tutaj też się podążają użytkownicy i ona na szczęście
+ zazwyczaj działa, chyba że AWS nam się położy, a jest to ostatnio coraz bardziej popularne, że jeden
+ bardzo istotny region na AWS się kładzie raz do roku, dwa razy do roku
+ i nas to boli, bo my hostujemy tam naszą naszą infrastrukturę.
+ Rozumiem, że pozdrawiacie ten region na fał, tak?
+ Koniecznie, pozdrawiacie.
+ Ogarnijcie się proszę.
+ Tak, ten region się położy, nie może się zalogować do AWS-a, bo całe logowanie jest tam.
+ Pozdrawiamy, mikroserwisy, multi-regiony, tak pozdrawiamy.
+ Pozdrawiamy wszystkich, którzy nas słuchają z AWS-a.
+ Tak, więc jeśli chodzi o
+ prostsze rozwiązania, supportowe, czyli NAS/SAS kolaboracyjne,
+ to oczywiście mamy monitoring, mamy grafane, permateusze, te wszystkie dane.
+ Mamy bardzo dużo metryk, jakbym pokazał do zbordy, każdy serwis ma, wiecie,
+ ma swój dashboard, wszystko mierzymy, ilość metryk.
+ Jak kiedyś powiedziałam, że stosujemy LDD, czyli Log Driven Development,
+ po prostu logujemy, co tylko możemy.
+ Co więcej, to też jest fajne.
+ Napisaliśmy swojego loggera przez to.
+ Wzoruję się trochę na PinoJS i tak dalej, ale jakby musieliśmy postawić na
+ wydajność i na ograniczoną ilość feature'ów, bo my naprawdę logujemy praktycznie
+ każdy request, bardzo dużo danych, żeby potem to debugować, bo potrzebujemy to
+ dodebogować przez kolaboracji.
+ Więc nasz logger, po prostu chcieliśmy, że napiszemy samemu, żeby on te stringi
+ łączył, te JSON i tak dalej i to działa naprawdę wydajnie.
+ Czego by nie napisaliście samemu?
+ AWS SBK, ale gdybyście mogli teraz napisać, jestem pewien.
+ No niestety, na to nam nie pozwolili jeszcze.
+ Nie napisaliśmy MySQL drivera, choć teraz go
+ debaguje i chyba by to napisał i by działał tragicznie.
+ Nie, żartuję oczywiście.
+ Zaczynamy, wychodzimy np. tak, jak wyszliśmy z loggera.
+ Mieliśmy loggera rynkowego, ale przyszła nam taka potrzeba, że
+ stwierdziliśmy, że musimy logować bardzo dużo różnych customowych rzeczy i
+ stwierdziliśmy, że łatwiej nam będzie wziąć core, wzorować się oczywiście na PinoJS,
+ bo uważam, że to jest świetny
+ logger w świecie node'a.
+ Zresztą Fastify tak samo, że tam Mateo Colina robi świetną robotę w node'zie i
+ cały w otaczkach wokół niego jest naprawdę fajna.
+ Przyszliśmy do swojego loggera.
+ Mamy dużo logów, dużo metryk, alerty, natomiast co nam robi największą robotę?
+ Mamy trzy środowiska, dev, staging, production.
+ Mamy unit testy, testy integracyjne.
+ W 500% to jest 100% code coverage.
+ U nas nie, ale jest bardzo wysoko, jeśli jest tak, że jeśli coś nie ma testów,
+ nie wejdzie na mastera, nie ma takiej opcji.
+ Więc mamy testy, unit testy, testy integracyjne.
+ One są dla deweloperów i mamy testy, które my
+ nazywamy na bokręcie end-to-end.
+ Nazwa może być taka, że myląca, bo my nie mamy front-endu.
+ Więc end-to-end może być mylone.
+ End-to-end znaczy używamy tego, czego nasi end-userzy,
+ czyli w tym wypadku edytor, używa naszego API i testujemy ten prydmiot.
+ Mamy napisanych testów end-to-end ze 150, które są odpalane na każdym
+ środowisku co trzy minuty, czyli 150 testów leci na devie co trzy minuty,
+ leci na stagingu co trzy minuty i tak samo monitorujemy produkcję.
+ Jeśli cokolwiek pójdzie nie tak, my powodujemy na slack'a.
+ Jakby to nam daje najwięcej roboty, czyli testy end-to-end są odpalane
+ non-stop na produkcji i to daje nam najwięcej feedbacku.
+ I my wiemy, że nas teraz naprawdę działa.
+ I zanim coś wpadnie na produkcję, wpadnie na deva z automatu.
+ Coś my wyszłyśmy do mastera, jest na devie.
+ Na staging jest to przenoszone z automatu po 24 godzina.
+ Jak dev się ustabilizuje, wszystko się tam wygrzeje, przerzucamy na staging i ze
+ stagingu na produkcję przerzucamy manualnie.
+ Mamy slack'a, ja z telefonu mogę sobie
+ zrobić deploy na produkcie każdego serwisu, ale przerzucamy to ręcznie, żeby wiedzieć
+ w którym momencie co przerzucić, a nie jest to idealne pełne CI/CD celowo.
+ Chcemy mieć kontrolę nad tym.
+ I o dziwo nas cloud gdzieś tam się nie kładzie, chyba, że AWS się położy.
+ Więc nie ma w tym problemów.
+ Co więcej cała infrastruktura i architektura jest tak zaprojektowana.
+ To wszystko jest co najmniej zduplikowane.
+ Jest co najmniej w kilku azetach, availability zone'ach.
+ Więc jeśli coś tam pójdzie nie tak, jeden serwis padnie, serwer nam padnie to pada.
+ A mamy jeszcze ten plus, że większość naszych
+ serwerów to spot instances na AWS, więc by default mamy tak przygotowany
+ nasz system, że serwer może zniknąć w każdej chwili.
+ Dokładnie, super fajnie to brzmi, te wysokie HA, monitoring, obserwowalność,
+ nawet ten fakt, że faktycznie nie musisz wychodzić.
+ Podejrzewam, że duża część waszej pracy to jednak jest Slack, jak w jakiejś komunikacji.
+ I my nawet tak zrobiliśmy, że co z tego, że mam te logi, alerty wszędzie indziej.
+ Jak ja i tak większość czasu to będę
+ siedzieć tu na Slacku i wolałbym, żeby mi po prostu tu wszędzie gdzieś wyskakiwało.
+ Tu się coś wywaliło, tu się coś wywaliło.
+ I razu widać, że ludzie reagują.
+ My mamy to podejście typowe chat ops, czyli jeśli na net incident coś się stało na
+ produkcji, czyli jeśli coś się położyło na produkcji, wchodzisz na Slacka i widzisz jaki
+ Wiproj poszedł, kto go zrobił, kiedy, więc to nam dużo daje.
+ Natomiast samo supportowanie to wygląda tak, że oczywiście dostajemy tikety na
+ Zendesku i tam nam zgłaszają, jeśli chodzi o samego Sasa, to jest tam niewiele naszego
+ Clouda. Najwięcej supportu to mamy z, o dziwo, z set-upowaniem on-premisa.
+ Tu się pojawia najwięcej tiketów, że
+ klienci mają różne problemy, bo stawiają na różnych
+ infrastrukturach, różnych, nie wiem, cloudach czy różnych swoich customowych
+ rozwiązania i najwięcej czasu spędza nam na supportowaniu, jak uruchomi się on-premisa.
+ Jak już go uruchomią, to działa, o dziwo.
+ Co jakiś czas tam zgłaszają właśnie takie błędy, że, nie wiem, nagle się aplikacja
+ zawiesza, bo wygląda też, że pula połączy i siedzi tam, skończy czy coś takiego, bo
+ jest dziś bug i pomaga restart kontenera oczywiście.
+ Ale to są najtrudniejsze przypadki do debagowania, czyli on-premis, kolaboracja, bo to
+ jest też ciężkie i na backendzie do debagowania i dla edytora, jeśli coś w
+ kolaboracji pójdzie nie tak, w on-premisie, to nie mamy wjazdu do danych, nie wiemy jakie
+ operacje zostały przesłane, jest to extremalnie ciężko do debagowania, do wysupportowania.
+ Na cloudzie mamy taki tam magiczny
+ pstryczek, że klient może wyrazić zgodę na to, że zapisujemy go operację w logach,
+ możemy sobie to otworzyć, dostarczamy to do do zespołu piątkowego, chłopacy są w stanie
+ przesłanać, co się dzieje. W przypadku on-premisa, no cóż, jest to trudne i mamy
+ takie podejście, że mamy zespół, nasz zespół customer care, który jest pierwszą linią
+ tak jakby supportu, potem mamy QA team, który też supportuje, ale też mamy w obu
+ zespołach, w zespołach różnych wszystkich firmie, podejście tak, że to deweloperzy są
+ na supportzie, mamy support shift. I stosowaliśmy taką zasadę Batmana i Robina,
+ czyli Robin przyjmuje wszystko, bierz na klatę, odpowiada Batman, wiecie, czuwa gdzieś
+ tam i co pomaga i to, o dziwo, na początku się przyjąło tak, że deweloperzy muszą
+ supportować i tak dalej, ale im więcej osób supportuje, tym więcej wartości widzą,
+ bo mają kontakt z realnym użyciem.
+ Widzą jakie są problemy.
+ Widzą. Ten support nie jest perfekcyjny, bo nie każdy ma zdolności do tego, żeby
+ wysupportować, dlatego mamy kilka osób zaangażowanych w to, mamy support shift.
+ Też nie odpowiadamy bezpośrednio, tylko to jest potem dalej procesowane, tak, tak, tak.
+ Zostawiamy takie deweloperskie drafty, QA Team to weryfikuje, czy na przykład tam
+ czy Customer Care i też my na back-endzie mamy taką zasadę, że jeśli coś dotyczy
+ tylko back-endu, czyli ktoś woła res API bezpośrednio, ktoś z integracją bazy
+ danych, coś, to my supportujemy, natomiast jeśli już jest na styku back-end
+ editor, to zostawiamy to osobom, które są kompetentne, czyli u nas to jest nas super
+ QA Team, bo u nas to mamy bardzo złą nazwę dla naszego QA Teamu.
+ Nie wiem, czy znajdziemy idealny.
+ Nie ma też takich, nie wiem, zespół supermenów, czy coś takiego.
+ Są osoby, które nie tylko testują, ale rozwiązują różnego rodzaju inne problemy,
+ co więcej, niektórzy też dewelopują i to jest naprawdę zespół do zajęć specjalnych.
+ I oni tam wchodzą na przykład i patrzą, dobra, tu konfiguracja editora jest ok,
+ szukam na back-endzie, debagują, pomagają w relisowaniu, obsługują też i6 w open
+ source i tak dalej, to jest zespół naprawdę, nie wiem, jak to to, wiesz, nazwa QA Team to jest fatalna.
+ Są wszędzie. Ale są wszędzie, robią wszystko
+ i to jest mega wartościowy zespół i oni pomagają bardzo mocno świadczyć odpowiedniej jakości support.
+ Pozdrawiamy ich, koniecznie tak.
+ Chłopaki, kawał fajnej wiedzy, w tym momencie to jest najdłuższy odcinek.
+ Lecimy na reklamę, dalej.
+ Dlatego myślę, że to jest ten moment, żeby już trochę wyhamować.
+ Jest jeszcze jedno pytanie, które my obowiązkowo musimy tutaj zadać z Andrzejem.
+ Dalej coś tam kodu piszecie, jedni więcej, jedni mniej, Markdown się liczy.
+ Tak, pamiętaj, pytanie nie jest o kod dosłownie, pytanie jest o to.
+ Znaczy ja myślę, że kto jak kto, ale wy to raczej dużo piszecie, bo w końcu macie
+ edytor, w którym trzeba coś napisać, więc ja nie podpowiadam, ale pytanie jest bardzo proste.
+ Taby czy spacje?
+ Cokolwiek byle spójnie.
+ Byle spójnie wziąłem z repozytorium ESLinta i automatycznie mi to robi, więc nie wiem.
+ To widzę, że taki sam cheat, jak my.
+ Nie wiem, nie wiem, co tego używać, do tego, czego wy, edytorze, bo wziąłeś mi od was edytor config.
+ No to taby, taby, umówmy się jedno, poprawne taby.
+ To też było właśnie fenomen, jak my zaczęliśmy projekt cloud service i wszystkie inne.
+ No jest edytor 5, projekt, który już jest
+ wyelopowany, więc bierzemy wszystko od nich, czyli edytor config, ESLint, a wszystkie to, jak kod wygląda,
+ wzięliśmy z piątki i nasz kod by nas okazał.
+ Dlatego też macie spację wewnątrz nawiasów.
+ Tak, oczywiście, bo ESLint jest odległy.
+ Mamy dosyć nietypowy code style, bo
+ zawsze mamy spację w nawiasach i ktokolwiek na to patrzy na dzień do dnia, no ma takie, ale czemu, kod jest oczywiście rozwróczony,
+ ale ja potem nie jestem w stanie czytać innego kodu i to samo też słyszy od ludzi, że naprawdę to wchodzi.
+ Więc jak mam polecieć jakiś code style, to jest spacja.
+ No od was dużo dostosowaliśmy po siebie pod backend. My w pierwci wchodziliśmy w Tape Scripta, więc trochę naciągnęliśmy do Tape Scripta, poprawiliśmy różne rzeczy.
+ My też u nas poprawiliśmy, wiadomo.
+ Zmieniliśmy, dostosowaliśmy.
+ No, zrobiliśmy lepiej.
+ Najważniejsze, żeby było spójnie i myślę, że to jest jedna z takich ważniejszych informacji z dzisiejszego odcinka.
+ Ja wam mega dziękuję za to, że z nami tu jesteście.
+ Widzę, że dalej jesteście uśmiechnięci, jak najbardziej, myślę, że było fajnie.
+ Jeżeli nasi słuchacze mają jakiekolwiek pytania, to jestem pewien, że śmiało mogą uderzać do nas na podcast Małpa TSH.io, na Discord TSH.io/programowanko,
+ ale też standardowo zachęcamy do pisania na LinkedInie.
+ Podejrzewam, że jeżeli będą jakieś pytania związane z technicznością CK Editora, CK Source, to jak najbardziej tutaj do Piotruka i do Bartka można uderzać.
+ Zapraszamy. Jesteśmy dostępni i lubimy kontakt z community.
+ Macie jakieś takie easter eggi w edytorze, że wpisze się "dwukropek, dwukropek, wykrzyknę".
+ Widocznie za mało go używasz.
+ Czyli mamy zadanie, które możemy zrobić.
+ Zadanie domowe na następny raz dla nas.
+ Chłopaki, jeszcze raz wielkie dzięki i co? Myślę, że do usłyszenia.
+ Cześć.
+ Dzięki.

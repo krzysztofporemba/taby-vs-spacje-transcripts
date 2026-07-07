@@ -1,0 +1,278 @@
+ Cześć, słuchasz podcastu taby versus spacje od The Software House.
+ Miejsca, gdzie rozmawiamy o tym, co dzieje się w świecie developmentu i IT.
+ Usiądź wygodnie, zapnij pasy i bądź na bieżąco z tym, co napędza dzisiejszą technologię.
+ Subskrybuj nasz podcast, żeby być na bieżąco z nowymi odcinkami.
+ Witam wszystkich w kolejnym odcinku Taby versus Spacie. Adam Polak, Andrzej Wysoczański.
+ Codziennie pracujemy w The Software House, gdzie pomagamy budować naszym klientom fajne aplikacje.
+ A po godzinach całą tą zdobytą wiedzę staramy się tutaj przelać na naszych słuchaczy.
+ Dzisiaj w sumie to będzie dość ciekawa wiedza, bo jest to taka wiedza z pogranicza, jak robić coś szybciej i lepiej.
+ I nie popłynąć. I nie popłynąć, dokładnie.
+ No bo dzisiaj chcieliśmy porozmawiać z tym takim temacie zwanym prototypowaniem,
+ albo generalnie jak weryfikować od strony i technicznej, ale też może nie technicznej,
+ też bardziej takiej biznesowej swoje pomysły w sposób efektywny, szybki, fajny i przyjemny.
+ No bo tu można sobie zadać oczywiście pierwsze pytanie.
+ Ile razy widzieliście jakiś startup, który miał świetny system, którego niestety nikt nie chciał używać?
+ Jak się trochę zabezpieczyć przed takimi rzeczami? No ale możemy przejść do konkretów.
+ No wiecie, generalnie zazwyczaj jak zaczynamy myśleć o nowym produkcie, w szczególności osoby technicznej,
+ no to mamy taką tendencję, żeby jak najszybciej zacząć kodzić.
+ Zanim w ogóle jeszcze wymyślimy, czy coś ma sens, zanim zrobimy weryfikację.
+ Tak technologiczny to, tamto.
+ Nie no, z tak technologicznej architektury to my mamy zanim w ogóle pomysł powstanie.
+ Pierw to, dopiero potem robimy resztę.
+ Dobierzmy pomysł do technologii.
+ Dokładnie, tak się robi prawidłowo produkt.
+ Gdyby tak było to byłoby to o wiele przyjemniejsze, natomiast realia pokazują, że nie do końca tak jest.
+ Że bardzo często okazuje się, że tak jak Andrzej powiedział, pomysł fajny, niby na papierze wszystko się spina,
+ no ale summa summarum okazuje się, że nie ma klientów.
+ To po prostu się przewija, nie ma, nie wiem, miesiąca, roku, kwartału, czegokolwiek sobie nie wymyślimy,
+ żeby jakaś firma nie miała tego jednego złotego pomysłu, który na pewno zrewolucjonizuje świat.
+ I często jest to robione tak, że ludzie sobie coś wymyślą, prześpią się z tym pomysłem,
+ mają trochę pieniędzy, uważają, że to jest super i po prostu zaczynają to robić.
+ To co wydaje mi się tutaj takie ciekawe, to że bardzo często da się wiele rzeczy sprawdzić bez napisania kodu.
+ Że wcale nie potrzebujemy mieć, nie wiem, wydać na aplikację kilkudziesięciu, kilkuset tysięcy złotych,
+ tylko po to, żeby zweryfikować, że nasz pomysł jest do niczego.
+ Bardzo często da się wykorzystać inne mechanizmy, na pozór dość oczywiste bym powiedział,
+ które już na starcie nam powiedzą albo dadzą nam przynajmniej jakiś sygnał,
+ czy to będzie się sprzedawać w takiej formie, czy nie będzie, czy może trzeba coś zmodyfikować,
+ może w ogóle trzeba zrobić pivot.
+ I to o czym mówię, to tak naprawdę jest swego rodzaju rozmowa.
+ Nie wiem czy wiesz, nie wiem czy zdajesz sobie sprawę, bardzo dużo produktów,
+ zanim w ogóle wejdzie w ten tryb taki wytwarzania, to robi tak zwane customer interviews.
+ Wybacz sobie, jeszcze nie masz klientów, a już robisz interwjusy.
+ W ogóle są zainteresowani danym produktem, dokładnie.
+ Takie to, że robienie taki market fit, czy jeżeli zrobiłbym coś takiego,
+ to czy by to zadziałało, a jeżeli nie, to co by się musiało zadziać, żeby to było dla ciebie interesujące?
+ Zaczynam produkować sobie jakąś aplikację do zamawiania jedzenia.
+ Wiemy, że na rynku jest już tych aplikacji dość sporo, ale robię sobie rozeznanie.
+ Czy korzystali byście z kolejnej aplikacji, a jeśli nie, to co by sprawiło, żebyście z niej zaczęli korzystać?
+ I wtedy możemy sobie budować te feature'y jakieś extra i tak dalej,
+ tą unikalną wartość, która pozwoli nam zdobyć tych klientów.
+ Dokładnie, ale wiesz Basia, to co powiedziałeś, to jest trochę takie zbudowanie,
+ zmodyfikowanie całego tego flow wytwarzania produktu, gdzie my bardzo często widzimy to
+ w trochę, powiedziałbym, zdziwacznej formie, że pojawia się pomysł, od razu dewelopujemy,
+ robimy dużą apkę, zaczynamy marketing, sprzedajemy.
+ I potem się martwimy, czy to się sprzeda.
+ Tak, a potem się dokładnie, a jak się nie sprzedaje, to znaczy, że musimy zatrudnić więcej sprzedaży i więcej marketingu.
+ To tak nie działa. W pierwszej kolejności trzeba zweryfikować, czy pomysł jest dobry,
+ czyli tak naprawdę można powiedzieć w pewnym stopniu go zaprojektować, podejść do niego,
+ zastanowić się w jaki sposób on powinien funkcjonować, jaka tutaj jest wartość tak naprawdę dla klientów.
+ W następnej kolejności wchodzimy dopiero w taki, nazwijmy to, etap zdefiniowania,
+ co my tak naprawdę chcemy dostarczyć, potem dopiero dewelopowania, testowania tego rozwiązania,
+ budowania różnych, czy to prototypów, MVP, POC, różnych tego typu rzeczy,
+ dopiero na samym końcu mamy, jak już wiemy, co tak naprawdę, widzimy, że to się sprawdza,
+ bo takich prototypów to my możemy zrobić kilka.
+ Wybacz sobie, że dla jednego produktu, dla jednego rozwiązania, budujesz trzy aplikacje.
+ I na końcu wybierasz najlepszą.
+ Tak, która będzie przynosiła jakieś tam największe korzyści.
+ Albo nawet robisz ten sam feature trzy razy, testy AB i na końcu wybierasz, który jest najlepszy, zostawiam ten.
+ Wracamy znowu do stołu, do tablicy i budujemy kolejny feature.
+ Takie podejście, to jest nic innego, jak coś, co nazywamy double diamond.
+ Bardzo ciekawe rozwiązanie, rozwiązanie, które w realny sposób pozwala nam weryfikować różne nasze pomysły,
+ pomaga nam tak naprawdę zdefiniować, co chcemy osiągnąć, a dopiero potem przechodzimy właśnie w taki tryb dewelopmentowy.
+ No ale fajnie, Adam, ty powiedziałeś też o tych etapach jakby, albo różnych rodzajach tego prototypowania, MVP, POC i tak dalej.
+ I to by było też dobrze fajnie sobie tutaj rozgraniczyć, czyli to POC, czyli ta część techniczna.
+ I wydaje mi się, że to jest akurat bardzo dobry moment wejścia w ten temat, nie?
+ Bo nawet z naszej perspektywy, jak my na przykład budujemy projekty, budujemy aplikacje naszym klientom,
+ my coraz częściej zaczęliśmy dodawać taką fazę właśnie POC/prototypowanie.
+ Natomiast to, co jest istotne, to są dwie różne rzeczy.
+ Dokładnie.
+ POC to jest tak naprawdę weryfikacja bardzo niskim, tanim kosztem, czy coś w ogóle może działać.
+ Wyobraźcie sobie, że macie zbudować jakiś system przetwarzający pliki według specyficznego algorytmu,
+ albo nie wiem, aplikację, która ma na podstawie głosu decydować, jakie operacje wykonać, nie?
+ Więc zanim tak naprawdę rzucimy się w wir developmentu całego super zbudowanego systemu,
+ to sprawdźmy może pierw te najbardziej core'owe, kluczowe elementy typu, czy w danym języku,
+ bo zazwyczaj mówimy o użytkownikach danego kraju, czy w danym języku jestem w stanie zrozumieć,
+ co do mnie user mówi i uruchomić, nie wiem, jakiś typ aplikacji, albo wykonać jakąś operację, nie?
+ Bardzo niskim kosztem.
+ Zero interfejsu, albo jakoś wiesz, interfejs zrobiony totalnie na kolanie.
+ Tylko po to, żeby zweryfikować pewne hipotezy.
+ Działa, nie działa.
+ Ja bym to jeszcze nawet uprościł, bo fajne, mega fajne przykłady podałeś dość skomplikowanej aplikacji,
+ ale jakbym wrócił do tej mojej aplikacji do zamawiania jedzenia, to pierwsze, co bym chciał sprawdzić,
+ czy w ogóle jestem w stanie po API wysyłać zamówienia do restauracji.
+ Dokładnie.
+ Nie, to jest najprostsza jakaś tam rzecz, nie?
+ Czyli sprawdzam tylko, czy to API działa, czy mamy w ogóle możliwości techniczne, żeby te zamówienia wysyłać.
+ Działa, działa, możemy iść dalej.
+ POC w 99% będzie się skupiać na możliwościach technicznych.
+ Prototyp dla odmiany o wiele częściej skupia się na możliwościach UX-owych i tego,
+ czy coś będzie miało prawo funkcjonować i będzie fajne dla użytkowników od strony takiej bardziej końcowego produktu.
+ I niekoniecznie musi mieć pod spodem jakikolwiek backends, czy cokolwiek działającego.
+ To mogą być nawet prototypy z figmy.
+ Dokładnie, możemy podpiąć figmę, możemy mieć to klikalne, sprawdzać, dać użytkownikom tablet i niech klikają,
+ niech mówią swoją opinię, dają jakiś feedback, czy to działa, czy nie.
+ Dopiero jak połączymy te dwie rzeczy, to dostajemy coś w stylu MVP.
+ MVP nie minimum value product, tylko minimum viable product.
+ Czyli taka wersja, która daje wartość użytkownikom, daje taką absolutnie, nie wiem,
+ posiada absolutnie minimum zestawu funkcjonalności potrzebnych po to, żebyśmy mogli taki produkt sprzedawać, promować,
+ żeby użytkownicy mieli z niego jakąkolwiek wartość.
+ Czyli jesteś w stanie zamówić jedzenie.
+ Tak, jestem w stanie.
+ Ale nie ma jeszcze jakichś zaawansowanych filtrów, nie ma jakichś systemu pieczątek, jakichś dodatkowych feature'ów.
+ Możliwe, że nawet nie musisz mieć na mapie wyświetlane, gdzie w tym momencie jest twój kurier,
+ tylko masz informację, że kurier do ciebie jedzie i tu jest jego numer, jak coś to się zdzwońcie.
+ Są różne sposoby na to, żeby sprawić, żeby MVP było prawdziwym MVP, a nie już takim prawdziwym kombajnem feature'ów.
+ I to jest to, co odróżnia nas od budowania pełni, w pełni takiej naprawdę już rozbudowanej aplikacji,
+ od czegoś, co jest do zrobienia powiedzmy w skończonym czasie małym zespołem, bardzo często już na starcie
+ zakłada pewien poziom długu technologicznego, tylko po to, żeby dowieźć właśnie tą początkową wersję.
+ Tak i często, może nie często, ale zdarza się też, że po prostu od razu wiemy, że ten MVP pójdzie do kosza w tym momencie.
+ Często tak jest, że założenie jest takie.
+ Znaczy ja bym chciał, żeby było często, ale wiemy, a co są nasi klienci, nie tylko nasi, którzy nie chcą wyrzucać do kosza
+ jakieś tam pracy, za którą zapłacili.
+ Dlatego właśnie szukasz takiego balansu, jakie rzeczy powinny być zrobione z myślą o tym, że zostaną przepisane,
+ które są takie, żeby jednak zostały powsze czasy. To jest też tak naprawdę pewne decyzje technologiczne,
+ na przykład jakie rzeczy będziemy wykorzystywać. Bo akurat w tych systemach MVP to bardzo popularne jest
+ korzystanie z wszelkiego rodzaju gotowców, low-cody, no-cody, tego typu tak naprawdę rozwiązania,
+ po to, żeby coś składać z klocków. Natomiast to też jest właśnie taki rachunek za i przeciw,
+ że w którymś momencie może się okazać, że pewna część, którą mamy zrobioną właśnie takim gotowcem,
+ ona nie nadaje się na skalowanie, na większy ruch czy nie wiem, są pewne ograniczenia związane z technologią,
+ którą wykorzystujemy, że nie możemy tak naprawdę tutaj osiągnąć pewnego poziomu. Jeżeli tak jest, no to co?
+ Musimy tą część przepisać. Więc to jest pewne ryzyko MVP. Natomiast żeby nie było, celem MVP bardzo często,
+ to jest ciekawy aspekt. Kiedyś spotkałem się z czymś takim, że wiele startupów w USA celuje,
+ żeby w 100 dni roboczych mieć konkretne MVP zrobione. Konkretną wersję aplikacji pokazującą,
+ jak to będzie działać, żeby mogła być wykorzystana. To jest bardzo ciężkie 100 dni, jak sama nazwa może wskazywać,
+ przynajmniej do niedawna. Myślę, że obecnie to może być trochę inaczej, ale o tym troszkę później.
+ Ale generalnie do niedawna te 100 dni to był tak naprawdę gruba robota.
+ Crunching po nocach?
+ No tak. Po prostu siedzisz, piszesz ten kod, budujesz wszystkie rozwiązania. Każdy jest każdym.
+ Nie ma front-end, back-end, tylko po prostu robisz.
+ Trzeba to dowieźć i tyle.
+ Trzeba dowieźć i tyle. Natomiast efekt jest taki, że dość szybko. 100 dni to jest tam około 3 miesiące,
+ bo nie mówimy, wiecie, dni robocze. Nie ma czegoś takiego jak dzień roboczy.
+ Każdy dzień jest dniem roboczym.
+ Każdy dzień jest dniem roboczym, dokładnie. I po 100 dniach, po 3 miesiącach około masz produkt,
+ który idziesz z nim do inwestorów albo wystawiasz na stronkę, patrzysz, działa, nie działa.
+ Koszt tego na pewno jest niższy niż budowanie pełni prawnego rozwiązania, które jest pełni custom pod Ciebie.
+ I tu nie patrzymy na jakąś jakość, na jakiś tur, bo fajne rozwiązania ma być szybko i działające.
+ Dlatego właśnie gdybyśmy mieli wchodzić obecnie, co teraz byśmy wykorzystywali, bo kiedyś to wiesz,
+ kiedyś to bym powiedział, że N8N, właśnie jakieś takie narzędzia no-code'owo, low-code'owe, korzystać z jakichś tooli
+ typu bibliotek, typu Refine, korzystać nawet z jakichś bardzo no-code'owych rozwiązań typu Bubble, Zeno.
+ To są narzędzia, które są stworzone po to, żeby takie rzeczy robić.
+ Natomiast obecnie szedłbym troszkę głębiej i powiedział, że jeżeli macie chociaż trochę te techniczności w sobie,
+ a wiem, że nasi słuchacze mają.
+ Pewnie tak.
+ To prawdopodobnie kupiłbym lepszą licencję Github Copilot'a albo Kursora.
+ I wierzcie mi, te narzędzia robią cuda.
+ Zgadzam się, zgadzam się w stu procentach.
+ Jeżeli wiecie chociaż trochę jak robić dobre prompty, wiecie co chcecie osiągnąć, bo to jest istotne.
+ Właśnie, bo te prompty wydaje mi się, że jesteś w stanie się szybko nauczyć.
+ Ty musisz mieć tą wiedzę, która pozwoli ci sprecyzować co ty chcesz tak naprawdę zrobić i jakim sposobem.
+ Dokładnie.
+ Wiecie, żyjemy w fajnym czasie, kiedy jeżeli wiesz co chcesz osiągnąć, jak zrobić tą aplikację,
+ że wiecie jak tą aplikację byście zrobili sami, tylko by wam to zajęło dużo czasu,
+ to tak naprawdę idziemy do agenta AI, podpinamy pod niego różne serwery MCP.
+ Ostatnio dużo bawimy się serwerami MCP do np. coś takiego jak Context 7.
+ To jest MCP, który ma na bieżąco zawsze świeże wersje dokumentacji.
+ I wierzcie mi, śmiesznie to brzmi, ale to jest akurat największa bolączka,
+ jedna z większych bolączek LLM-ów obecnie i tych agentów kodowych,
+ że korzystają z wersji, którą mają nauczoną, co powoduje, że często są metody, które już są nieużywane.
+ Natomiast jeżeli macie podpięte Context 7, problem rozwiązany.
+ Podpinacie sobie jeszcze jakieś MCP do generowania UI-ów, są do tego fajne toole.
+ Mając tak naprawdę taką kombinację różnych narzędzi, nagle okazuje się, że możecie zbudować zarówno interfejsy,
+ możecie zbudować zarówno aplikacje natywne, aplikacje backendowe, takie jak chcecie.
+ Jak jeszcze dodacie odpowiednie definicje, code style i w jaki sposób chcecie implementować rzeczy,
+ to okazuje się, że to będzie spójne.
+ Tak, to jest fajne to, co powiedziałeś o tym właśnie, o tym code style jeszcze.
+ Fajnie mieć właśnie swoją jakąś taką architekturę, którą wy znacie i pokazać trochę temu agentowi.
+ Hej, budujemy taką aplikację, ja to robiłem tak.
+ Wtedy dla was jest to o tyle fajne, że siedzicie w swojej aplikacji, w swoim code base, w swojej architekturze.
+ Nic dla was nie jest jakieś tam skomplikowane i po prostu macie pomoc przy tworzeniu feature'ów.
+ On wam wypluje feature, sprawdzacie, hej, napisałbym to tak samo.
+ Albo mówisz, że hej, napisałbym to trochę inaczej, zmien mi to tak.
+ Wiecie, to jest tak, jakbyście delegowali zadania do tony swoich juniorów, których macie obok.
+ I po każdym z nim po prostu sprawdzacie, robicie code review, czy to jest to, co chcecie uzyskać.
+ Dokładnie tak to działa, tylko na większej skali.
+ Jeżeli ktoś chciałby w tym samym momencie na tym samym repo odpalać jeszcze więcej rzeczy,
+ to są pewne triki w gitie, na przykład work tree,
+ które pozwala już naprawdę wtedy zrobić sobie armię po prostu równolegle po 10, 5 feature'ów na raz developować.
+ Nie mówię, że tak trzeba, aczkolwiek powiem, że to działa dobrze.
+ Mamy to zweryfikowane dość mocno.
+ No, ciekawe czasy.
+ Bardzo ciekawe czasy, natomiast to są rozwiązania bardzo techniczne.
+ Zarówno Cloud, zarówno Cloud Code, GitHub Copilot, Cursor, niedawno od AWSa, od Amazona pojawiło się Kiro.
+ Wszystkie te interfejsy są jednak, powiedziałbym, mocno techniczne.
+ Wymagałem jakiejś znajomości kodzenia.
+ Gdybym był produktowcem, prawdopodobnie skorzystałbym właśnie dość często ostatnio wspominanego Lovaboo.
+ Bardzo fajna, kochana aplikacja, ale też są inne odpowiedniki.
+ Jest Bolt, jest Replit, niedawno GitHub uruchomił coś takiego, coś nazywa Spark.
+ O, ale to, co powiedziałeś też wcześniej, że właśnie praca przy kodzie i posiadanie tej armii juniorów,
+ to właśnie tutaj warto pamiętać, że to wy tym kierujecie.
+ Że to wy musicie mieć tę wiedzę tak naprawdę techniczną, co i jak chcecie zrobić.
+ Na dzień dzisiejszy nie zostawiałbym wszystkiego w rękach AI, że tylko powiemy, oj, zrób to.
+ Dokładnie.
+ Tylko, bo właśnie to jest na zasadzie tego juniora.
+ Okej, powiesz juniorowi, zrób mnie autoryzację i on zrobi to tak, jak się nauczy, tak jak se wygoogla i tak sobie to zrobi.
+ Ale jak mu powiesz, jak ma ją zrobić, to ją zrobi trzy razy lepiej.
+ Właśnie dlatego istotne jest zrozumienie, co my chcemy dostarczyć.
+ To właśnie, wiecie, ta faza definiowania produktu, faza definiowania danego feature'a w Double Diamond.
+ Budowanie nawet takiego dokumentu, jest coś, co się nazywa PRD.
+ I to jest w dużym upraszaniu specyfikacja, po prostu.
+ Jeżeli macie specyfikację zarówno tą biznesową, jak i techniczną, że, nie wiem, powinny zostać stworzone takie, takie end pointy.
+ One powinny zwracać takie i takie dane, przyjmować takie i takie dane, mieć takie i takie możliwości.
+ Komunikacja, nie wiem, Websokety, a nie HTTP.
+ Jeżeli to wszystko macie i będziecie to wykorzystywać nad tym, wy będziecie panować,
+ to korzystanie właśnie z tych aspektów takich AI'owych, tylko was będzie przyspieszać.
+ I to tak znacząco przyspieszać.
+ Gorzej, jeżeli będziecie próbowali dać AI'owi wymyślić wszystko.
+ Mówicie, zbuduj mi kolejnego Facebooka.
+ No to zapewniam was, że zbuduję.
+ Natomiast jak to będzie wyglądać, czy będzie potem utrzymywalne i czy rzeczywiście wszystkie rzeczy będą zrobione, nie jestem przekonany.
+ Nie jestem przekonany chociaż z tego powodu, że ostatnimczasem, jak AI'owi powiedziałem, że chcę, żeby udostępnił mi feature uploadowania plików,
+ to gdybym nie spojrzał w kod, to bym dostał z hard codowany upload.
+ Bo po prostu AI sobie wpadło na genialny pomysł, że dopisało komentarz.
+ Myślę, że produkcyjnie to trzeba przepiąć na inną bibliotekę.
+ Na razie na potrzeby szybszego developmentu wrzucę Moki.
+ No.
+ W ogóle testy działały.
+ No, na co miałbym nie działać.
+ Ale to jest świetny przykład.
+ To jest właśnie świetny przykład, dlatego rozróżniłbym trochę te wsparcie tego AI'a w tym naszym codziennym życiu.
+ Dla osób nietechnicznych i osób technicznych, bo te zastosowanie jest zupełnie, zupełnie inne.
+ W sensie finalnie, wiesz, chcemy uzyskać ten sam produkt, ale no przy jednak tej wiedzy technicznej jest to dużo, dużo fajniejsze.
+ Znaczy, wiedza techniczna w tych narzędziach, we wszystkich tych narzędziach, przynajmniej na razie, kiedyś może się to zmieni.
+ Ale wiedza techniczna to jest przewaga.
+ To jest znacząca przewaga, że jeżeli jesteście w stanie powiedzieć, co chcecie uzyskać, a nie tylko, że chcecie mieć produkt, to daje wam pełną kontrolę nad wszystkimi elementami tego procesu.
+ To oczywiście to jest też władza, która może być problematyczna.
+ Jeżeli sami nie wiecie, jak coś zbudować, albo myślicie tylko, że wiecie, to czasami może lepiej skorzystać z kolejnego tam źródła prawdy, wiedzy, żeby wam to trochę odbiło, czy rzeczywiście to jest poprawne rozwiązanie.
+ No ale zakładając, że naprawdę wiecie, że budujecie system, który nie wykracza znacząco poza wasze możliwości, to prawdopodobnie lepiej jest samemu po prostu decydować o tych aspektach technologicznych, a jajowi zostawić klepanie kodu po prostu.
+ No dokładnie.
+ No bo wiadomo, zawsze jak trafimy do jakiegoś projektu, który nie jest naszą specjalizacją, że tak powiem, specjalnością, no to musimy się zawsze gdzieś tam czy to dokształcić, czy poszukać jakichś rozwiązań, które już istnieją na rynku, sprawdzić, jak to jest zbudowane i zdobyć tę wiedzę.
+ I wtedy, wiesz, w jakichś konsultacjach te jajem, tą naszą zebraną wiedzę możemy z nim przeanalizować i podjąć już samodzielnie jakąś decyzję, OK, idziemy w stronę A, a nie w stronę B, bo to będzie dużo lepsze z perspektywy całego kontekstu naszej aplikacji.
+ Dokładnie. Ale właśnie wykorzystanie... A AI sam tego nie zrobi. Tak, AI tego sam nie zrobi. Ale to nie jest problem. Powiem, to jest akurat, to jest OK, jak najbardziej to jest OK, bo wiecie, główny cel to jest tak naprawdę dostarczyć POC, prototyp MVP jak najszybciej, żeby móc właśnie zredukować ten time to market i szybciej móc weryfikować nasze hipotezy.
+ Natomiast tutaj tak od razu może rzucę, żeby uważać z pewnym sposobem myślenia, bo wiele osób teraz pomyśle, no to dobra, to skoro mogę zbudować sobie MVP w ciągu tygodnia, to po co mam robić double diamond, po co mam robić customer interviews, po prostu zaleję rynek tonom produktów, które uważam, że mogą być spoko i potem zobaczę, które działają.
+ To też jest jakaś technika, taki trochę shotgun mode, a nóż się coś przyczepi. Raczej bym tego nie robił, raczej bym naprawdę szedł w kierunku "pierw zaplanuj, zastanów się", właśnie przez to, że teraz nie musisz potem, wiesz, to nie zajmie ci roku czasu, żeby tą aplikację wdrożyć na rynek, to lepiej przemyśleć na początku i ten czas wykorzystać po to, żeby mieć dobrze zweryfikowany biznes,
+ a dopiero potem zacząć w ogóle działać i implementować, bo ta część może się okazać, ku zaskoczeniu wielu, może się okazać, że ta część jest łatwiejsza obecnie niż ta część rozkminienia, jak ten biznes ma działać.
+ O, i to jest bardzo częste, bardzo częste, że jednak ta technologia po prostu staje się małym elementem w całym biznesie i nie jest już problemem, tak jak było to może x lat temu, albo nie jest wyzwaniem, o, może tak, nie tyle problemem, co jakimś takim dużym wyzwaniem z racji tego, ile nawet, nie wiem, mamy developerów dostępnych na rynku i tak dalej, więc zapewnienie sobie tego tworzenia tych aplikacji jest dużo łatwiejsze niż jakiś czas temu.
+ Wiesz, fakt, że żyjemy w świecie, gdzie coraz częściej, nie wiem, czy spotkaliście się kiedyś czymś takim, że jest landing page jakiegoś produktu, który was totalnie interesuje, że jak przeczytaliście ten landing, co tam jest, to mówi, kurde, to jest dokładnie to, co potrzebuje i na samym dole jest taki, wiemy, przycisk typu, jeżeli jesteś, jeżeli chcesz, żebyśmy Ci podesłali info, jak będzie gotowe.
+ Zapisz się na beta testy.
+ Zapisz się na beta testy. Tego produktu nie ma, tak, żeby tutaj zrozumieć. Ten produkt nie istnieje. Jak ja widzę ten landing, to już wiem, że ten produkt jeszcze nie istnieje. To, co tak naprawdę Ci ludzie robią, to jest właśnie sprawdzanie market fitu. Czy będą chętni na to, żeby ten produkt używać w takiej formie, jak my go zareklamowaliśmy na stronie, nie? To jest taki fake door testing tak zwany.
+ Tak, tak. Że to jest coś, jakbyście, nie wiem, poszli do waszego sąsiada i się go zapytali, hej, gdybym przypadkiem miał taką kosiarkę, która sama kosi, byłbyś zainteresowany?
+ Albo postawił sobie pudełko od takiej kosiarki przed drzwiami i twój sąsiad do Ciebie zapytał, hej, hej, super masz kosiarkę, ale pożyczyłbyś mi? On mówi, tak, tak, pożyczę Ci ją za 500 zł, ale za 6 miesięcy.
+ Dokładnie, 6 miesięcy, po czym idziemy, nagle się pojawia zapytanie, że chciałbym zbudować taki produkt.
+ Chciałbym taką kosiarkę zbudować. Tu mam pudełko, tak ma wyglądać.
+ Wiecie, ale to też jest skuteczna metoda. Nawet jednej, dobra, poza landingiem, który mogę wygenerować w jakimś Wixie czy w czymkolwiek innym, to tak naprawdę nie napisałem linijki kodu, a już wiem, czy jest zainteresowanie na rynku.
+ Zainteresowanie na rynku, dokładnie. To jest dokładnie to samo, co wydaje mi się, że na pewnym etapie GitHub Copilota, jak był totalnie na zaproszenia, tylko wybrane osoby mogły wejść, to ja jestem pewien, że wtedy ten produkt na początku pewnie nawet nie istniał do końca,
+ albo istniał, ale na laptopie jednego dewelopera, który potrafił to odpalić, tak jak się robi POC. Produkt istnieje, ale on jest tylko u mnie na kompie, nigdzie się nie odpali nawet.
+ No tak, to jest dobra rzecz właśnie, to o czym powiedziałaś, ale wiem, że zacząłeś też mówić o tym, że to nie tylko landingi, ale też również feature w aplikacjach czy tam na stronach, też mogą być po prostu na razie zwykłą wydłużką tak naprawdę i sprawdzamy, czy ludzie w ogóle będą w to klikać.
+ No na przykład wycie, feature, powiadomień. Czy chciałbyś w ogóle dostawać powiadomienia? Tak, nie. I już masz odpowiedź. Czyli jest to warte budowania. Jeżeli 10 procent użytkowników powie tak, a 90 nie, to trzeba się zastanowić. Wywalamy z backlogu, idziemy dalej.
+ Także to jest bardzo dobre i powinniśmy to robić sobie takie testy, nie tylko właśnie przy samym POC, ale już później nawet przy istniejących aplikacjach. Zastanówmy się, czy chcemy, nie wiem, koszt wdrożenia jakiegoś feature'a będzie miesiąc czasu, dwa miesiące developmentu, razy x tam stawka dewelopera. To pytanie, czy to jest akurat ta rzecz, którą chcemy wdrożyć i czy na to chcemy wydać pieniądze?
+ Stawka dewelopera plus ilość wykorzystanych tokenów. No dobra, ten feature będzie nas kosztował sześćdziesiąt tysięcy i chce z niego korzystać cztery osoby. Zwróci nam się za siedemdziesiąt pięć lat. No i to jest właśnie to pytanie.
+ Natomiast nieważne jak na to będziemy patrzeć, praktycznie w każdym produkcie, który budujemy, my jako TSH obecnie, mamy taką fazę POC'ową POC i widzimy, że to po prostu działa, więc wam też naprawdę mocno polecam weryfikować sobie pewne tezy, hipotezy, zanim w ogóle rzucicie się w developmentu.
+ Też swego czasu, wiecie, miałem świetne pomysły, jak budować pewne systemy, po czym odbiłem się momentalnie od API, z którymi chciałem się integrować, bo one nie istnieją.
+ No.
+ I nagle schodzicie na ziemię i mówicie, aha, dobra, to już wiem, czemu nikt tego nie zbudował. Nabiera to sensu.
+ No dokładnie, to idealny przykład. To jest tak jak właśnie z tą restauracją. Kurcze, no dobra, zrobię sobie apkę do zamawiania jedzenia z tej restauracji. No nie, nie zrobisz.
+ Nie. Generalnie życie pokazuje, że warto weryfikować nasze pomysły, więc to, co myślę warto wyciągnąć z tego odcinka, to jest kilka takich pojęć, które tu padło.
+ Double diamond, customer interviews, fake door testing. Fake door testing. Tak, dokładnie, to jest nasza dewiza.
+ Natomiast też myślę, że warto wyciągnąć sobie kilka narzędzi, którymi warto się pobawić. Jeżeli do tej pory niektóre osoby z was nie bawiły się GitHub Copilotem, to najwyższa pora odkurzyć edytor.
+ Ja akurat polecam Visual Studio Code. Lepiej działa po prostu ta integracja niż w jakimkolwiek stormie. Rozumiem, że mamy fanów JetBrainsa. Przez lata wszyscy używaliśmy JetBrainsa. Sorry, on działa słabo.
+ Tak, no VS Code, Copilot. VS Code, Copilot, Context 7, MCP. Dodatkowo wszystkie MCP, które uważacie, że mogą wam się przydać. Najlepiej poszukać narzędzi, które często korzystacie.
+ Nie wiem, musicie budować SQL, ściągnijcie sobie MCP po zgresa, musicie budować interfejsy. Praktycznie wszystkie design systemy obecnie mają swoje MCP, którymi można się łączyć.
+ Podpinacie te narzędzia, wybieracie model, Sonnet 4.3.7. GPT działa słabiej, to od razu wam takie nasze doświadczenia. Sonnet generalnie działa o wiele przyjemniej.
+ Gemini 2.5 Pro też działa spoko. I buduj ciapki. Po prostu pobawcie się, zobaczcie jak to działa. Będziecie zaskoczeni jak przyjemnie to potrafi funkcjonować.
+ Do tego narzędzia no-code'owe, n8n, znajomość jakiegoś airtable, narzędzi typu Refine, jak najbardziej się przydaje do budowania systemów.
+ A jeżeli chcecie coś takiego do postawienia szybko landinga, jakiejś weryfikowania wizji i nie jesteście techniczni, lovable, github spark, replete, bold, wszystkie te narzędzia na pewno pomogą wam szybko weryfikować pewne hipotezy, aplikacje budować.
+ Gdyby generalnie ktoś miał jakieś pytania jak z takich narzędzi korzystać, śmiało też zachęcam do uderzania do mnie i do Andrzeja na LinkedIn. Na pewno będzie w stanie pomóc.
+ W komentarzach na YouTube nie będziemy mogli wam zawsze jakoś pomóc. Tak jest.
+ Dokładnie. Więc na zakończenie jeszcze raz dzięki wielkie za wysłuchanie i do usłyszenia. Cześć.
+ Zasubskrybuj nasz podcast, żeby nie przegapić kolejnych odcinków, a w komentarzu daj znać co najbardziej ci się podobało. Chcesz się z nami skontaktować? Napisz do nas maila na podcast@tsh.io.

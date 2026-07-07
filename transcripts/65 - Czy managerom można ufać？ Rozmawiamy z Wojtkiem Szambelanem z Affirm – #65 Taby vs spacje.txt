@@ -1,0 +1,944 @@
+ W tym odcinku odpowiemy na pytanie, jak zostać menedżerem.
+ Na początku opowiemy naszej historię dojścia do ścieżki menedżerskiej,
+ a następnie opowiemy o umiejętnościach i cechach, które mogą być pomocne
+ właśnie będąc na tym stanowisku.
+ Następnie przejdziemy przez wszystkie mity oraz najtrudniejsze momenty,
+ z którymi będziecie musieli się zmierzyć już prowadząc jeden z działów,
+ by na samym końcu opowiedzieć o wszystkich jasnych stronach i najfajniejszych momentach
+ i możliwościach, które daje wam właśnie takie stanowisko.
+ Zapraszam.
+ Witam wszystkich w kolejnym odcinku Taby versus Spacie.
+ Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy naszym klientom budować
+ różnego rodzaju aplikacje, a po godzinach prowadzimy ten podcast i dzielimy się
+ całą zebraną wiedzą z naszymi słuchaczami.
+ Dzisiaj wejdziemy w końcu w coś, o czym możemy opowiadać.
+ Wow, wow, nareszcie temat dla nas.
+ Dokładnie, nareszcie temat, na którym możemy coś powiedzieć, o którym możemy się
+ trochę wypowiadać, ale to by było nudne, gdybyśmy tylko my o nim rozmawiali.
+ Nie bylibyśmy sobą.
+ Dokładnie, bo dzisiaj będziemy rozmawiać o tym,
+ co tak naprawdę jest potrzebne, żeby zostać menadżerem.
+ Chciałem tylko zauważyć, że ten tytuł powinien być inny niż jest, ale nazywa się
+ menadżer, to też człowiek.
+ I tak, Andrzej dzisiaj będzie udowadniać, że tak nie jest.
+ Potrzebujemy mieć kogoś, kto udowodni, że jednak tak jest.
+ Dlatego jest z nami Wojtek Szambelan,
+ site leader i senior engineering manager z firmy Affirm.
+ Zgadza się, dzień dobry.
+ Bardzo długie stanowisko, ale...
+ Jestem z ciebie dumny, że to wypowiedziałeś.
+ Ja też jestem z ciebie dumny.
+ I to za pierwszym razem, nie było powtóreń.
+ Faktycznie, miały być, a nie ma.
+ No, to widać, obiecujemy dużo, dajemy mało.
+ Ustawiamy dobry, prawdziwy menadżer, dokładnie.
+ Wojtek, tak, na początek, bo myślę, że większość naszych słuchaczy interesuje
+ w sumie dwie, dwa tematy.
+ Pierwsze, to troszkę o sobie opowiedzieć, a drugie, o firmie.
+ Jasne, bo nawet my z Andrzejem, myślę, że na początku mieliśmy trochę,
+ że zastanawialiśmy się, czym tak na pewno się zajmujecie.
+ Jasne.
+ To tak, ja faktycznie jestem site-leadem w polskim oddziale firmy Affirm.
+ Wcześniej pracowałem w Roszu, czyli w dużej farmie, ponad osiem lat, a jeszcze
+ wcześniej pracowałem w software house, który robił oprogramowanie do banków,
+ teraz się nazywa ConsData.
+ Więc i w ogóle zaczynałem od, pewnie jak część z nas, pewnie wy też,
+ kroków w inżynieringu i pisałem kod, a tam gdzieś do ścieżki mienadżerskiej
+ doszedłem gdzieś tam później, ale o tym sobie dzisiaj pogadamy, pewnie trochę
+ w szczegółach, z czego to wynikało i tak dalej.
+ Jak chodzi o samą firmę, to istnieje już
+ ponad 10 lat, ale działa głównie w Stanach i nasza firma buduje produkt, który
+ pozwala kupować, powiedzmy, nieduże kwoty, no średnie do, średnie do małych kwot,
+ tego rodzaju produkty online i umożliwia spłaty tego w czasie.
+ Przy czym takich produktów oczywiście znami mnóstwo.
+ Ten twist, który my mamy jest taki, że
+ gwarantujemy, że zawsze na wstępie będziesz wiedział dokładnie, ile będziesz musiał
+ płacić dokładnie i w którym momencie i nigdy nie strzegniemy z ciebie żadnych
+ dodatkowych opłat, w tym na przykład jeżeli się spóźnisz z zapłatą jakiejś raty albo
+ generalnie masz problem ze spłatą, to pracujemy z takimi klientami po to, żeby
+ byli w stanie sobie z takim zobowiązaniem poradzić.
+ No ale właśnie, dzisiejszy temat to jest,
+ tak naprawdę mówi głównie o tym, jak tak naprawdę pracuje menedżer, jak zostać
+ menedżerem i tak przed tym podcastem zbieraliśmy różne właśnie opinie, historie i
+ okazuje się, że każdy ma troszkę inną historię, jak tak naprawdę do tego doszło.
+ I jak to wyglądało u Ciebie?
+ Ok.
+ Tak jak wspomniałem, ja zaczynałem jako
+ reweloper i tam w sumie zacząłem dosyć wcześnie, bo na drugim roku studiów
+ zacząłem pracować na części tatu.
+ Chyba znużony częścią zajęć na uczelni i szukając trochę innych wyzwań, czy innego
+ typu.
+ Zacząłem pracować właśnie na części tatu jako inżynier i tak kilka lat minęło i
+ trochę się tam rozwinąłem, zacząłem po prostu być lepszym inżynierem,
+ ale w którymś momencie doszedłem do takiego wniosku, że
+ nie będę wybitnym inżynierem.
+ Mnóstwo kolegów, czy na studiach, czy w
+ pracy, którzy byli w sposób oczywisty ode mnie technicznie po prostu lepsi.
+ I jeżeli ktoś miał z maskiem budować rakiety i wysłać je w kosmos, to byli oni, a nie ja.
+ No i tak minęło te ileś lat i stwierdziłem,
+ no dobra, jakby będąc tym inżynierem i robiąc to, co robię,
+ będę w cudzysłowie dalej klepać te resty przez następne 10 lat.
+ I to nie było coś, co mnie specjalnie jarało, a jednocześnie coś, co zaczęło mnie
+ najbardziej interesować, to jest, to było wtedy taka powiedzmy organizacja pracy dla
+ jakichś mniejszych podgrup ludzi. No wtedy to powiedzmy w takich rolach
+ Scrum Masterowych albo jako lider jakiegoś takiego niedużego projektu.
+ To były takie rzeczy, które faktycznie sprawiały mi dużą przyjemność i
+ sprawiały, że miałem ochotę otwierać compa, a nie tam otwierałem, mówię, boże, kolejny
+ rest na dziś, co tam, co tam dzisiaj napiszemy.
+ Więc to był taki moment, w którym zacząłem
+ dotykać w ogóle tematyki takiej bardziej organizacyjnej niż czysto koderskiej.
+ I później już jak wylądowałem w Roszu, to gdzieś po dwóch latach
+ przeszedłem już tak typowo na taką rolę product czy service managera.
+ To jeszcze nie miało tak naprawdę takich
+ znamion bycia takim people, liderem czy people managerem.
+ Tamte role były trochę inaczej porozdzielane.
+ Głównie zajmowałem się znowu organizacją
+ projektów, czasie, ganty, ryzyka i inne takie rzeczy.
+ Ten moment, w którym zdałem sobie sprawę, że chcę tym managerem być i to wszystko co
+ robiłem wcześniej, no nie porzucić, ale odstąpić od tego na rzecz tego,
+ właśnie być takim liderem dla ludzi, nastąpił wtedy, kiedy
+ zacząłem bliżej pracować z osobami, których miałem na projekcie, też
+ wspierając ich w ich rozwoju i starając się znaleźć takie miejsca, w których oni sami
+ mogliby sobie znaleźć jakieś części tych projektów, czy może inne zupełnie
+ obszary biznesowe, w których mogliby się fajnie rozwijać.
+ Albo też takie miejsca, w których ja już trochę czułem, że się mogę podzielić
+ jakimś doświadczeniem, trochę ich wesprzeć w tym, żeby sobie gdzieś tam
+ odnaleźć ścieżkę. No i na końcu stwierdziłem, że to jest to, co
+ mnie najbardziej jara. No i dlatego gdzieś na końcu.
+ Tak sobie wyobrażam, że Wojtek tak podchodzi tutaj do pokojiku i tutaj
+ chodźcie dzieci tutaj pod ognisko, opowiem wam historię o tym, jak dobrze tworzyć kot.
+ No chodźcie, usiądź sobie tutaj, zaopiekuj się.
+ A nie myślałeś, że wygrać w teatrze?
+ Tak, to nawiązanie do anegdotki, o której opowiadałem w porządku.
+ Ja tylko wytłumaczę widzom czy słuchaczom, że faktycznie grałem kiedyś w teatrze, ale
+ była to, nazwijmy to, epizodyczna rola, która polegała na przejeżdżaniu przez takim
+ wózkiem przez środek sceny i zagryzaniu policzków o środka, żeby się nie śmiać,
+ bo przede mną była scena, znaczy widownia pełna ludzi i to był
+ najtrudniejszy moment. Brzmi jak manager.
+ Mówię, talent się ujawnił wcześniej, tylko nie zidentyfikowano go jeszcze.
+ Dokładnie, wychodzisz na środek, tutaj wszyscy na ciebie patrzą, a tutaj
+ też pokerface musi być, musi zachować powagę, a pewnie po prostu się śmieje.
+ Troszkę tak, ale właściwie, wiesz, twoja droga jest dla mnie
+ o tyle ciekawa, że gdybym ja nałożył mój, tak naprawdę moją historię,
+ to ona jest mocno przeciwna, bo
+ ja tak naprawdę zostałem menedżerem, nie po tym, że po prostu, nie wiem, chciałem tam
+ pomagać komuś bardziej, tylko miałem trochę inny cel, nie?
+ Albo inaczej, inny cel w środę mam postawiono,
+ bo moment, kiedy dostałem tą propozycję, to był moment, kiedy otwieraliśmy
+ nowy dział w firmie i właśnie moja techniczność została wykorzystana do tego,
+ że my chcemy, żebyś to ty otworzył ten dział, ty był, tak jakby trochę twarzą,
+ zbudował ludzi, dobrał, rozpromował całą tą, cały ten dzień dział i w taki
+ sposób zostałem szefem node'a, że właśnie wykorzystano wszystkie te aspekty,
+ które miałem do tej pory, bo wcześniej już dzieliłem się jakąś wiedzą, coś tam
+ lampowałem na różnych naszych meetupach, nie meetupach, pomagałem ludziom w projektach,
+ byłem lidem w projekcie podobnie tak jak ty, nie?
+ Ale na jakimś etapie po prostu padło to, OK, dobra,
+ będziesz, mamy pomysł, żeby otworzyć taki i taki dział, dział w technologii, która
+ kompletnie była, powiedziałbym 90% firmy, raczej nieznana.
+ Moje komercyjne doświadczenie w tej
+ technologii istniało, ale... - Wstrzegało, uff...
+ - Inaczej, miałem komercyjne doświadczenie, robiłem w tym dość dużo,
+ ale od iluś lat praktycznie nie robiłem już tak dużo, ale mimo to, przez to, że miałem
+ to doświadczenie, to stwierdzono, OK, dobra, wykorzystajmy to, nie?
+ I tym oto sposobem jesteśmy tu, gdzie jesteśmy, nie?
+ Więc trochę po prostu inny sposób, tak naprawdę, można też było do tego dojść, nie?
+ - To ja mam jeszcze jedno. - Właśnie ciekawi, bo jest inaczej.
+ - OK, ja też byłem deweloperem,
+ ale ja zawsze lubiałem tą część biznesową
+ projektu. Mnie po prostu kręci biznes, jak to działa od drugiej strony też.
+ No i praca z ludźmi, nie?
+ Więc ja szedłem bardziej w tym kierunku, że tutaj, wiesz, zaopiekować się właśnie tymi
+ ludźmi i pracować z nimi, ale mieć z tyłu głowy zawsze jeszcze gdzieś ten biznes
+ i patrzeć na ten projekt trochę inaczej, nie?
+ Wszyscy chcemy to pokoło dziś, wszyscy chcemy sobie zrobić coś fajnego,
+ ale na końcu to musi zarabiać pieniądze.
+ Czy to pieniądze klienta i wtedy wiadomo, my też zarabiamy pieniądze,
+ ale to bardziej było właśnie od tej strony takiej
+ biznesowo-zarządczej, dokładnie?
+ Wszyscy, wszyscy siedzieli w repo, Andrzej otwierał Excela i "gdzie tu są pieniążki?".
+ Ale znaczy, to ja się śmiałem, bo już czasami to też miałem taką sytuację, że zostałem rzucony
+ na głęboką wodę raz do tonącego projektu, tonącego projektu, gdzie po prostu
+ ja byłem już tak rozwalony i to pierwsze, co zrobiłem, to odpaliłem Excela,
+ dokładałem całą pracę dla ludzi, był prawdziwy manager, bo się nie dało inaczej.
+ Excel i PowerPoint, z czego tu innego korzystać?
+ No, także ja miałem też właśnie rolę tych
+ awansów, bardziej tak jak ty, że ja najpierw byłem team liderem i później dopiero zostałem headem.
+ Adam pominął ten aspekt team lidera, bo wtedy u nas w firmie jeszcze nie było team lidera.
+ Dokładnie, wtedy nie było team liderów, nie było nawet jakichś team managerów.
+ Nie było nic takiego, więc ja zrobiłem taki po prostu jump od razu dalej, duży skok.
+ Ale fajnie, bo to jest wszystkie nasze trzy historie.
+ Mimo tego, że wyszliśmy z tego kodzenia, to jednak gdzieś inaczej to potem było rozwiązywane.
+ Plus ja znam mnóstwo managerów, którzy z kodowaniem
+ praktycznie nie mają nic wspólnego, a działają w IT i ja uważam sobie razem znakomicie.
+ Ja myślę, że dużo zależy od specyfiki firmy albo tego, czy to jest właśnie firma
+ produktowa, czy software house, czy jakieś takie bardziej centrum kompetencyjne.
+ Zależy co budujemy, gdzie jesteśmy wrzuceni.
+ No to ja uważam, że każdy sobie gdzieś to miejsce może znaleźć.
+ I ja też nie uważam, żeby to było tak, że ja w każdym miejscu bym się najlepiej odnalazł.
+ Ja myślę, że twoja rola ta, w której mówisz, że ta część techniczna, ona była taka super ważna.
+ No to u mnie to jest jakieś tło.
+ W sensie ludzie wiedzą, że jak ze mną rozmawiają, to jest tak, że mniej więcej kumam czacze.
+ Ale ja nie jestem, ja nie próbuję udawać
+ przed kimś, że ja lepiej umiem coś zakodzić albo zaprojektować niż oni.
+ Wiesz, to też jest kwestia właśnie zrozumienia, co będzie takim twoim ostatecznym
+ zadaniem, bo manager managerowi nie jest równy.
+ Jeżeli przykładowo w moim przypadku, w naszym
+ przypadku, mimo wszystko dość znacznym, dość istotnym aspektem.
+ Właśnie bardzo często też w software house, w firmach usługowych tak będzie, że
+ osoba, która jest managerem jest tego swego rodzaju twarzą tego działu.
+ I to znaczy, że ta osoba musi być mocna technicznie, bo będzie wystawiona na bardzo
+ wiele rozmów z klientami na różnych na różnych etapach.
+ W przypadku firm produktowych manager raczej nie jest tą główną osobą, która jest
+ wystawiana, żeby sprzedać coś klientom.
+ Więc tak naprawdę musisz znać produkt, ale nie musisz być tą główną osobą, która
+ powie dokładnie jak to jest robione, jakie technologie będą używane, bo klientów tego
+ nie interesuje tak naprawdę u was, nie?
+ Klientów nie, natomiast to jest też tak, że
+ u nas w firmie na przykład
+ właśnie każdy zespół inżynierski pracuje też z innymi zespołami, które też mają
+ jakieś swoje cele, swoje własne roadmapy i tak dalej.
+ No i dogadywanie się w kwestiach tego, co
+ zrobimy, jakie są zależności i tego typu problematyka.
+ To w części jest coś, czym ja się zajmuję, ale ja na takie rozmowy nie chodzę bez mojego
+ technicznego lidera, bo ja wiem, że jak już będzie dyskusja o jakichś szczegółach,
+ no to mam dwie opcje, albo się skompromitować, albo powiedzieć spotkałem się za tydzień.
+ No i ja wolę opcje, dobra, to wezmę ze sobą kogoś, kto się na tym zna.
+ Tutaj wchodzimy na spotkanie, tutaj, no tu jest mój adwokat.
+ Wszystkie pytania do niego. Ale ja uważam, że jakby świadomość tego, w czym się jest
+ mocny, a w czym się nie jest mocny, to jest w ogóle absolutna podstawa, a jeszcze na to,
+ żeby być wiarygodnym, to trzeba się umieć do tego przyznać przed tymi ludźmi i jasno
+ powiedzieć, ja się nie znam na tym i na tym, ale na tym w tym pomogę.
+ Znaczy powiem Ci tak, dla mnie właśnie
+ nawet u nas mamy konkretne typy menedżerów, u nas w firmie, gdzie
+ są obszary, gdzie po prostu posiłkujemy się, nie wiem, czy to architektami, czy
+ osobami, które mają tą specjalizację. Natomiast odpowiedzialnością menedżera w tym
+ momencie jest posiadanie tej wiedzy takiej na tyle szerokiej, żeby wiedzieć, że ok,
+ w tym temacie mam takiego człowieka, w tym temacie mam takiego człowieka.
+ Wiedzieć do kogo do kogo uderzyć, nie? Ja często mówię, nawet jak ktoś do nas
+ uderza wewnętrznie z jakimś pytaniem "Ej Adam, wiesz, jak zrobić to i to?"
+ Ja mówię "No spoko, ja nie wiem, ale ten wie".
+ Czy oni robili to w tamtym i w tamtym projekt, czy to pogadać z nimi?
+ Wiecie, jak ja się czuję czasami? Nie wiem, czy wiecie, jak kiedyś działała taka rozdzielnia?
+ Dokładnie, tak.
+ Tak, ja jestem tą rozdzielnią, tą osobą, która mówi "Ok, proszę poczekać przy słuchawce".
+ Ja mówię "Zróbcie jakiegoś takiego, wiesz, dodatek do slaka, który po prostu, wiesz,
+ będziesz klikał tylko i przekieruj to pytanie do...".
+ Dlatego wszystkie firmy robią własne copiloty.
+ Właśnie po to, żeby zbierać tę całą bazę wiedzy i nie musieć tam mieć tę magię.
+ Ok, potrzebuje tego i tego.
+ Ok, to uderz do Wojtka, uderz do Adama, uderz do Andrzeja, w tym i w tym temacie.
+ Fajne rzeczy to są w przypadku właśnie takiego, bo teraz już mówimy o rzeczach,
+ które musimy robić dodatkowo, ale przejście właśnie na menedżera oznacza też poświęcenie
+ pewnych rzeczy i myślę, że akurat tutaj będziemy mieli dużą spójność,
+ bo wydaje mi się, że taką pierwszą rzeczą, o którą możemy zapytać.
+ Andrzej, ile ostatnio linii kodu napisałeś?
+ W WordPressie się liczy?
+ Mało.
+ Ja...
+ Ostatnie linii kodu, jakie napisałem,
+ były podczas rekrutacji do firmy, w której aktualnie pracuję.
+ I to było chyba po 5 latach przerwy od uprzednio napisanej linii kodu.
+ I muszę powiedzieć, że to było fantastyczne
+ doświadczenie dla mnie, w sensie taki powrót nagle do sytuacji, w której muszę
+ rozwiązać jakiś problem algorytmiczny, co jest w ogóle jakimś, nie jest moim chlebem
+ takim codziennym, ale sprawiło mi to naprawdę dużo frajdy.
+ Ja siedziałem na tym, bo tam na początku mieliśmy po prostu jakieś zadanie do wzięcia do domu.
+ Miałem sobie nad tym i to klepałem i potem jeszcze miałem jakąś tam rozmowę też
+ w taką architekturze, czy o tym, jak zbudowane są systemy.
+ Tam też trochę kodu było do napisania.
+ I dla mnie trochę szokujące było to, że to chyba nie zanika.
+ W sensie taka umiejętność napisania
+ jakichś podstawowych rzeczy, czy świadomość tego, jak to jest skonstruowane.
+ Ona gdzieś tam nadal we mnie siedzi.
+ Nie znam najnowszych frameworków i języków.
+ Też często, ja nic w Pythonie np.
+ nie napisałem, wiem jak można, ale nic w Pythonie napisałem.
+ Tak jak popatrzenie we wszystkim, co teraz się korzysta na co dzień.
+ Nie miałem z tym styczności, ale jednak gdzieś te podstawy siedzą, więc.
+ No tak znać wszystkie najnowsze frameworki to byłoby ciężko, byłoby ciężko.
+ Ale tak jeden, dwa.
+ Właśnie, jak ten to najnowszy next wersja to trzynastka.
+ To zapamiętam, bo w przyszłym miesiącu rozumiem wyjść jakaś kolejna i już będę do tyłu.
+ Dokładnie, dokładnie.
+ W przyszłym miesiącu to tak optymalnie sobie wybrałeś ten termin.
+ Ale wiesz co, zaraz wrzucimy do tego pytania, co poświęciliśmy.
+ To jest fajna rzecz, bo chciałbym pociągnąć ten wątek.
+ Jesteś na bieżąco właśnie z tym, co się dzieje w technologii?
+ Oran, to jest...
+ Odpowiem po menadżersku, że tak, a tak naprawdę to nie.
+ Po menadżersku tak, brzmi, że wiem, że AI się klika i że sztuczna inteligencja i że
+ wpisze gdzieś czad GPT, no to wszyscy zaraz siadają bardziej prosto na siedzeniach.
+ Ale jak ktoś mnie zapyta o, nie wiem,
+ aktualne wersje to wiadomo, że nie będę wiedział.
+ Ale do czego użyjemy tego, a do czego tego?
+ To połowy nazw nowych frameworków ja w ogóle nie będę znać.
+ A potrzebujesz?
+ Właśnie uważam, że ja tego nie potrzebuję w mojej roli.
+ I są od tego inni, którzy się znają na tym dużo lepiej.
+ Ja mówię, ja się na tym nie znam, ty mi powiedz.
+ A ja wchodzę tylko wtedy, no nie wiem, wyobraźmy sobie problem, że jest dwóch super
+ doświadczonych inżynierów i obaj mają rację w jakimś problemie tak naprawdę.
+ Znaczy każdy trochę ma rację i trochę nie ma i nie mogą się dogadać.
+ No to wtedy ja mogę wejść i pomóc, jakby
+ pomóc zrobić tak, żeby na końcu została podjęta decyzja.
+ Takie oktagon po prostu.
+ Troszkę tak, no klatka i...
+ Właśnie jest kilka fajnych opcji, nie?
+ Można zrobić klatkę, tutaj czasami, czasami, wiesz, moneta, rzut.
+ Tak, tak, to też działa. Ten po lewej ma rację, nie pamiętam jak się nazywa, że ty masz rację.
+ O, to jest technika lewej ręki.
+ Ale generalnie, no nie, no ja z trendami tak, żebym był w stanie jakby z każdym
+ porozmawiać o najnowszych trendach w IT tak szczegółowo, to naprawdę
+ myślę, że szybko bym się położył.
+ Wydaje mi się, że powodem, dla których
+ ciągle jestem up to date z technologią, to jest to, że jestem obecnie VP of technology.
+ To może być tak, gdyby nie to, to prawdopodobnie nie byłbym już na bieżąco.
+ Jest ci to trochę potrzebne do pracy?
+ Możliwe, że tak jest.
+ Ale jak ty to robisz? Ty w sensie kodujesz tak na co dzień jako ten...
+ Właśnie dlatego was zapytałem, ile kodicie, bo ja mimo wszystko jednak dość dużo kodzę, co jakiś czas.
+ Adam jest robotem.
+ Ja jestem robotem, dokładnie.
+ A z czego zrezygnowałeś? Z jedzenia, ze snu czy z czasu wolnego?
+ Multitasking, tak to brzmi.
+ Z czasu wolnego.
+ Z czasu wolnego. Ja się odpowiem dla Adama.
+ Znaczy jego to nie męczy, więc wiesz, to jest dla niego relaks i odpoczynek.
+ Brat jest menadżerem, a po pracy sobie kodzi.
+ Ha, widzisz, właśnie po to robimy ten podcast, żebym nie musiał kodzić, tylko wyciągać
+ wszystkie fajne nowinki od ludzi, z których mi gadamy.
+ On nic nie wie.
+ Mogę wyjść, bo jeszcze zamykam.
+ Spokojnie, zaraz do tego dojdzie.
+ Nie, ale właśnie to jest coś, co zauważyłem i to jest coś, co my często
+ widzimy naszym, wiesz, team menadżerom, inżynierom i menadżerom tak naprawdę
+ tłumaczyć, że przejście na to stanowisko na 99% będzie się wiązało z tym, że praktycznie
+ nie będzie szkodzić. Jeżeli coś zakodzisz, to to na pewno tam, nie wiem, raz na jakiś
+ czas może się pojawić sytuacja, że coś się krytycznego wywaliło i naprawdę
+ potrzebujemy twojej pomocy, bo jest dokładnie tak, jak mówiłeś, nie?
+ Że to jest jak z jazdą na rowerze, nie zapominasz tego, nie?
+ Nawet jak myślisz, że zapominasz, to wsiądziesz, napiszesz trzy linijki kodu i
+ nagle o kurczę, ja już pamiętam, nie?
+ Natomiast sam fakt, że po prostu
+ można przychodzić z takim nastawieniem, że hej, zostanę menadżerem, ale dalej będę
+ ten kod coś tam klepać, no to to jest jednak problematyczne dla wielu osób, nie?
+ Drugie najczęściej zadawane pytanie właśnie przez wszystkich menadżerów to jest
+ w jaki sposób zostawać up to date, nie?
+ Z trendami ze wszystkim i czy muszę to tak naprawdę robić, nie?
+ I tu też się zgadzam, nie?
+ Że sposób, w jaki to działa, to wcale nie musisz być up to date, nie?
+ U nas myślę, że troszkę inaczej to wygląda, w tym, wiesz, podział, jaki my mamy
+ szef front-endu, szef nolda, szef PHP, nie?
+ To trochę wymusza, że w tej wąskiej działce powinniśmy być, tak?
+ Powinniśmy, wiesz, ja nie mówię, że ja muszę siąść teraz i kodzić i tak dalej, ale
+ wiedzieć co się dzieje na froncie, jasno, żeby też gdzieś tam, wiesz, z chłopakami
+ porozmawiać i tak dalej, bo ja później, wiesz, jak jestem na spotkaniu z klientem,
+ to on mnie zapyta, a czemu używacie tego, a nie tego?
+ Andrzej, a umiesz w CSS-y?
+ Oczywiście, to znowu jest ten model tego centrum kompetencyjnego, nie?
+ Gdzie jest jakaś jedna technologia i wtedy ja sobie, trudno mi sobie nawet wyobrazić
+ sytuację, że ta osoba, która tym ma kierować i wyznaczać jakiś kierunek, bo to jest jedna
+ z głównych rzeczy, które ten menedżer robi, nie ma bladego pojęcia w czym ona ten
+ kierunek wyznacza, to myślę, że to było bardzo trudne.
+ Dokładnie, nie?
+ Tak, tak.
+ Natomiast to nie oznacza, że, wiesz, że Andrzej jest tam
+ Alfom i Omegą w tym temacie, nie?
+ Jasne, o Boże.
+ Naprawdę Andrzej od tego ma właśnie
+ szereg innych ludzi, którzy są po to, żeby po prostu nas wspomagać, nie?
+ To jest bardzo często powtarzalny pattern wśród wielu firm.
+ I tutaj może taki sygnał do wszystkich osób,
+ które weźle się, wszystkich menedżerów, które się zastanawiają teraz, jak ja mam
+ być na bieżąco z tymi trendami, kiedy, jak ja mam połączyć to skodzenie.
+ No nie musicie tego robić.
+ Musicie mieć do tego odpowiednich ludzi,
+ którymi, w którym tak naprawdę wiesz co tu wchodzi też kwestia zaufania, nie?
+ Zdecydowanie.
+ Zaufanie i magiczne stwierdzenie,
+ że najlepszy menedżer potrafi delegować.
+ Najważniejsza rzecz.
+ Jeżeli możecie coś zrobić kimś, to zróbcie to kimś.
+ Zdecydowanie.
+ Ale jeszcze chciałem wrócić do tego, co
+ trzeba poświęcić, żeby być tym menedżerem, bo wielu osób i o to pyta i też jak ja się
+ zastanawiałem nad zmianą ścieżki, to pytałem innych, jak to wygląda.
+ I pamiętam, że wtedy jeden z menedżerów, z którym rozmawiałem, on mi powiedział, że
+ przygotuj się na to, że będziesz dużo bardziej samotny niż jesteś teraz.
+ I wtedy mnie to bardzo oszokowało.
+ Mówię, brzmi to bardzo smutno i porażająco.
+ Przecież ja będę pracował z ludźmi.
+ Dokładnie, chcę pracować z ludźmi, ale on mi mówi, że samotność.
+ Koniec końców moim zdaniem prawda jest taka, że wcześniej
+ jakby z każdym mogłem porozmawiać o absolutnie wszystkim i
+ jakby nie istniało coś takiego jak bariera.
+ W momencie, w którym zostajesz się menedżerem
+ trochę jest tak jakby ktoś nam na czole napisał.
+ Jestem menedżerem albo słyszałem kiedyś taki podcast, w którym ktoś nawet powiedział,
+ że w tym momencie dostajesz napis na czole "mogę cię zwolnić" i że ludzie
+ zaczynają jakby traktować się trochę mimo wszystko z jakimś tam dystansem.
+ I wtedy dla mnie, jak już tym menedżerem
+ zostałem, kluczowe i takie ratujące to wszystko było to, że okazało się, że dookoła
+ też inni menedżerowie i z nimi można zbudować znowu
+ nie w pewnym sensie, tylko zespół w bardzo podobny sposób jak się było wcześniej
+ w zespole z innymi deweloperami na przykład i stworzyć z nimi w podobną jedność.
+ I wtedy nie ma wtedy tych barier, więc można znowu porozmawiać
+ o wszystkim o tym samym, a jednocześnie to też może nie wiem czy teraz, ale do tego
+ myślę, że też fajnie było, żebyśmy wrócili, że
+ gdzieś taką umiejętnością, która ja też uważam, że jest kluczowa dla menedżera jest
+ bezpieczność balansowania na różnego rodzaju granicach.
+ I ona właśnie pozwala zacieśniać te więzi i odpowiednio kierować różnymi decyzjami.
+ Tak, ale to może tak.
+ Jak najbardziej to też są dość istotne elementy.
+ W ogóle, wiesz, fakt, że
+ bo te granice, te bariery takie one, one są naturalne, one się po prostu tworzą, nie?
+ Bo
+ prosta rzecz, kiedyś mogliśmy rozmawiać z każdym naszym kolegom o wszystkim, bo tak
+ naprawdę, nieważne jakie mieliśmy informacje, to były wszystko informacje publiczne.
+ Praktycznie każdy menedżer
+ wcześniej czy później ma dostęp do informacji, które
+ ty o tym wiesz, inni jeszcze nie mogą o tym wiedzieć.
+ Inni cię o to pytają, ale ty nie możesz o tym powiedzieć.
+ A do tego ja na przykład pierwszy zespół, który objąłem, to byli wcześniej po prostu
+ moi koledzy, z którymi ja byłem w zespole.
+ Dokładnie.
+ I teraz oni mnie o coś pytają.
+ Ja to wiem, chcę im powiedzieć, ale nie mogę.
+ No i jest to generalnie trudne uczucie, wreszcie na początku.
+ I to jest coś, to jest ta krawędź,
+ którą ja widzę, że trzeba się nauczyć na niej trochę balansować, że
+ zgadzam się z tym, co, co, co, co, co, co ci powiedziano, że jako menedżer
+ będziesz się czuć trochę bardziej samotny, bo po prostu
+ nie może, nie będzie już takiego poziomu transparentności.
+ Dodatkowo właśnie ludzie trochę inaczej na ciebie będą patrzeć.
+ Jednak dla wielu jesteś szefem wtedy, nie?
+ To znaczy, że masz pewien inne możliwości i też nie wiadomo na co sobie można
+ pozwolić, pomimo że wcześniej byliśmy najlepszymi kolegami.
+ Tak, ale teraz jesteśmy na trochę innej relacji.
+ I pytanie, czy właśnie to, co powiedziałaś, że zostałeś szefem swoich kolegów,
+ czy jakbyś dalej został ich kolegą, czy byłbyś dobrym menedżerem?
+ Ja nadal jestem w ogóle kolegą z dużą częścią tamtego zespołu.
+ Myślę, że
+ ta komfortowa część akurat tej sytuacji była taka, że tam po prostu ci ludzie robili
+ swoje robotę i myślę, że problem prawdziwy pojawia się wtedy, kiedy twój kolega musi
+ zostać przez ciebie zwolniony, albo że właśnie musisz, nie wiem, jak macie roczny
+ cykl, jakiś tam ocen czy coś, to musisz
+ uczciwie musisz go ocenić gorzej niż innych.
+ I to jest naprawdę, myślę, że wtedy
+ to chyba musi spowodować jakieś zepsucie tej relacji.
+ Nawet jeżeli macie do siebie najlepsze
+ zaufanie, jesteście najlepszymi ziomkami, to bardzo trudno jest to utrzymać w takiej
+ sytuacji. Gdybym miał wskazywać jedną z najtrudniejszych
+ rzeczy, którą trzeba zrobić jako menedżer, to jest właśnie
+ ocenienie bądź pójść do kogoś, kto był twoim, nie wiem, super, najlepszym kolegą
+ w firmie i nagle musisz mu dać jakiś feedback, który nie będzie pozytywny,
+ który to będzie bardzo konstruktywny feedback, ale jednak musisz po prostu z nim
+ mieć tą bardzo poważną rozmowę.
+ Ale to dlatego ja na przykład to, co robiłem, jak kierowałem projektami i jeszcze nie
+ byłem menedżerem, to dużym elementem tej mojej pracy z ludźmi było już wtedy
+ dawanie im tego feedbacku. Jeżeli ktoś słuchający nas się zastanawia,
+ jak można pracować nad tym, żeby zostać menedżerem, jeszcze nim nie będąc,
+ to uważam na przykład, że umiejętność przekazywania takiego feedbacku wprost
+ w kontekście pracy, którą razem wykonujecie, jakakolwiek by ona nie była,
+ to przejście tej bariery, że musisz komuś powiedzieć, słuchaj, to co robisz jest
+ słabe, albo nie wiem, zrób to inaczej następnym razem, bo wygląda to tak czy siak,
+ to jest bardzo dużo pomoc potem przy tym, jak się już z tym menedżerem zostanie.
+ I tutaj standardowo polecamy Foucault.
+ Są fajne techniki dawania feedbacku, które nie będą brzmieć, jak
+ ten kot tą małpa zrobiła, czy
+ ktoś inny.
+ Właśnie tutaj
+ tu też zahaczamy, czy taki temat
+ dlatego, że istnieje mnóstwo takich powiedzmy sprawdzonych, czy ładnie
+ określonych metod tego, jak można działać jako menedżer.
+ Foucault jest jednym z nich.
+ Ja uważam, że ja jestem akurat promotorem takiego podejścia, w którym dużo
+ ważniejsza jest ta warstwa
+ relacyjna, zaufania, przywiązania i wtedy ta metoda, którą na końcu stosujemy,
+ o ile ona oczywiście nie doprowadzi do tego, że właśnie nazwiemy kogoś po prostu
+ górniem, to ona zadziała dużo lepiej i w tym konkretnym przypadku mówię o radical
+ candor, być może nie wiem, czy wy mieliście okazję słyszeć czy nie, ale
+ ta metoda mówi bardziej o tym, żeby w kontekście tego, że chcemy dla kogoś
+ wzrostu i tego, żeby on tam się dalej, czy on, on, czy ona, żeby się dalej rozwijali.
+ To właśnie z tego powodu przekazujemy taki szczery feedback wprost, jednocześnie nie
+ będąc takim zwykłym dupkiem, przekazując tego, tego typu treści.
+ I powiem szczerze, że dla mnie w odbiorze też jak, jak ja uzyskuję feedback od innych,
+ to ja go też wolę uzyskać w takiej trochę nieopieżonej formie.
+ Jak ja słyszę Foucault albo te słynne kanapki i tak dalej, to ja się od razu
+ najeżdżam, mówię nie, no po prostu... - Mów o co chodzi.
+ O co ci chodzi w człowieku, tak?
+ Więc to myślę, że też bardzo zależy od
+ człowieka, ale na początek, jak się w tą rolę wchodzi, to stanowczo bym polecał
+ zapoznać się chociaż z tymi podstawami, tak jak mówicie, Foucault albo coś innego,
+ żeby mieć jakąś bazę albo zapytać kolegów czy koleżanki, którzy pełnią podobne role,
+ jak oni to robią, żeby wiedzieć, w którym miejscu wystartować, a dalej sobie
+ zbudować razem z doświadczeniem jakiejś swojej własnej podejścia.
+ I to akurat jest wartościowa, wartościowa wiedza, którą myślę, że nasi
+ słuchacze docenią i mamy nadzieję, że docenią też nas za to, że właśnie wyciągnęliśmy
+ informację.
+ W tym momencie tutaj dla Wojtka
+ klikamy lajki, klikamy dzwoneczek, suby.
+ To jest właśnie ten moment, który sprawia, że tak naprawdę możemy tutaj fajne, fajne
+ treści robić. Ale.
+ Tak, i teraz idziemy typowym feedbackiem.
+ Było fajnie i teraz ale.
+ Jedziemy w kalabeczkę.
+ Jedziemy w kalabku.
+ Jesteśmy na serku właśnie na godzinie.
+ Nie, nie, nie.
+ To sobie nie będzie tak źle, nie.
+ To, co mnie zawsze ciekawi, nie, że
+ z jednej strony właśnie
+ wychodzi nam teraz, że, że jednym z takich ważniejszych punktów u każdego menedżera to
+ jednak będą właśnie te standardowo kompetencje miękkie i wychodzi na to, że to
+ będą kompetencje, które są o wiele bardziej istotne, nie, niż
+ niż te elementy techniczne.
+ I wiele osób myślę, że wiesz, jak
+ jesteś technicznym, jak jesteś deweloperem, no to masz prostą drogę.
+ Idziesz na jakieś szkolenia, tutaj sobie poczytasz jakąś książkę, tutaj sobie zrobisz
+ jakiś kurs, teraz tylko pełno w internetach, nie.
+ A w najgorszym wypadku to co, jak chcesz się nauczyć Pytona, to bierzesz po prostu,
+ piszesz "hello world" i zaczynasz tam się uczyć Django i tak dalej i tak dalej, nie.
+ Nawet samodzielnie.
+ Jak się uczy menedżer?
+ O rany.
+ I nie mówimy tu o Pytonie, wiemy, że nie piszesz.
+ Pomijamy część techniczną.
+ Na pewno coś, co ja stosowałem bardzo
+ aktywnie, to było właśnie trochę wchodzenie w kolejną rolę przez całą swoją karierę.
+ To znaczy, jak byłem deweloperem, chciałem zarządzać projektami, to szedłem do tego,
+ kto zarządza projektami, mówiłem "daj mi coś" i jakąś część mi tam wydzielali.
+ Potem, jak już chciałem być tym menedżerem, to szedłem i mówiłem "daj mi coś".
+ Dobra, no to weź, rób to i to.
+ Miałem też takie mentoringi,
+ czasami po kilka sesji, czasami dłuższe z osobami, które już na tych stanowiskach
+ były, były dużo bardziej doświadczone i z nimi na przykład robiliśmy takie numery
+ jak odgrywanie scenek przy przekazywaniu końcowo-rocznego feedbacku i
+ na przykład ten menedżer, który mnie szkolił, wcielał się w rolę jakiegoś totalnego
+ szaleńca, który tam po prostu spodziewał się najwyższej ocena, dostaje najniższą,
+ tam totalnie, dostaje szału i musisz to jakoś ogarnąć.
+ Więc polecam takie ćwiczenia, one w pewnym sensie, one chyba nie, znaczy chyba, na
+ pewno nie przygotują na wszystkie sytuacje, ale pokażą jakiś spektrum, bo
+ gdzieś na końcu każdej tej sesji właśnie pytałem tego, wtedy to był
+ taki mój kolega Tomek i go pytałem, czy naprawdę takie rzeczy się dzieją, on tak z
+ takimi oczami tak patrzył na mnie i mówił, że tak, to się dzieje.
+ - Jeszcze nie wiesz, co tu się dzieje. - Jeszcze nie wiesz, to się dobrze zostaje.
+ - Ja widzę, że to się dość często powtarza, bo pamiętam, jak naszych team menedżerów
+ wdrażałem i tak opowiadam im jakieś tam historie, mówię, no tak
+ nie wiem, daję komuś zadanie, że no teraz masz iść tutaj, do tej osoby, pogadać z nią,
+ tylko przygotuj się na to i na to i na to, jak coś może robić to, to, to, to, to.
+ I tak, ale przecież takie coś się nie zdarza.
+ - Dokładnie. - Powodzenia.
+ - Ja bym powiedział, że jeszcze jest cały obszar ten, o którym ty wspomniałeś,
+ który był ważny dla ciebie ścieżce, czyli taka sfera biznesowa.
+ Ja też uważam, że to jest też super ważny element.
+ Ja akurat go u siebie wyszkoliłem kompletnie nieświadomie, bardzo
+ wcześnie, bo próbowałem założyć swój startup gdzieś tam lata temu.
+ Totalna plejta oczywiście, ale jednak musiałem coś przygotować, zrobić jakieś
+ materiały, takie, no jakieś tam plakaty, które po Poznaniu w tramwajach jeździły, pójść do
+ potencjalnego klienta, zrobić jakąś prezentację, usłyszeć od niego, ale, że to
+ w sumie nie ma sensu, bo my na tym nie zarobimy, tylko stracimy.
+ I trochę taką dostać lekcję tego, jak ten biznes funkcjonuje.
+ I mimo, że oczywiście żadnym startuperem
+ na końcu nie zostałem, to ja uważam, że to było bezcende.
+ Więc jeżeli ktoś się jeszcze zastanawia, nie wiem, czy nie spróbować nawet z małym
+ projektem, myślę, że nawet wypuszczenie jakiejś mobilnej apki do AppStora i próba
+ zrobienia tego tak, żeby ktoś tego użył, to już jest jakiś element, który pozwala nam
+ zrozumieć, że okej, to, że my napiszemy coś fajnym kodem albo, że to tam będzie
+ świeciło, nie wiadomo jak, to jest jedna, nie połowa, tylko jedna trzecia albo jedna
+ piąta sukcesu. Cała reszta to jest właśnie taka biznesowa praca, która polega na pracę
+ z tymi użytkownikami, z ludźmi, którzy mają to kupić w wyliczeniu albo próbie
+ zgadnięcia, ile to w ogóle będzie kosztowało i czy to zarobi.
+ Właśnie, wiesz, wszystkie tematy związane z takim plus minus
+ tymowaniem, technikami estimacji, tematy związane nawet z finansami. Ja pamiętam, ile
+ nam zajęło wytłumaczenie, nauczenie tak naprawdę
+ wszystkich naszych, nas w sumie, ja pamiętam, jak ja wchodziłem, jak ja
+ zostawałem menedżerem w TSH, to wiesz, nie mieliśmy żadnych takich, nie wiem,
+ materiałów, programów, które, nie wiem, wezmę sobie, otworzę, tu przeczytam, jak
+ nasza firma tak naprawdę operuje od środka, co jest istotne, co jest takim, wiesz,
+ głównym corem biznesowym, nie?
+ Jak sobie, nie wiem, wyliczamy jakieś rzeczy typu Marża, w ogóle, co to jest Marża, nie?
+ I nagle, wiesz, zostajesz któregoś dnia, nawet, no, zacznijmy u nas ta ścieżka, nie?
+ Wchodzisz od team-managera, nie?
+ Zostajesz team-managerem i ktoś do ciebie przechodzi, head i mówi ci, no, no, od tego
+ momentu to musisz tak, wiesz, bardziej biznesowo do tego podchodzić, nie?
+ I tak, co to znaczy?
+ To facet, który był moim managerem, jak byłem project-managerem, on mi to
+ wytłumaczył tak, że słuchaj, musisz na to spojrzeć tak, jakby ten dział, czy ten
+ zespół, który przejmiesz ten produkt, czy cokolwiek, jakby to była twoja firma i to
+ jest twoja kasa. I teraz ty się zastanów, jak teraz przychodzi do ciebie pracownik i
+ mówi, że on chce nowy tablet, bo mu to pomoże lepiej robić notatki, to ty się
+ zastanówisz, czy jakby to była twoja kasa, to czy byś ją dał, czy nie.
+ Dokładnie.
+ I wiesz, ale to właśnie zarządzanie, takie
+ prace, zarządzanie budżetem na przykład, nie? Czy przychodzi ktoś do ciebie bardzo
+ twój najlepszy kolega, bo zazwyczaj zostajesz team-managerem i no, tutaj twój
+ najlepszy kolega z działu mówi, no, że ja bym chciał takie i takie szkolenie, nie?
+ I teraz, no, koledze nie odmówisz?
+ No, wiesz, teraz chcesz, no to kurczę, no wiadomo, no wiadomo, no przyda ci się.
+ No a nagle się okazuje, że, wiesz, że tutaj
+ trzeba jednak spojrzeć na to bardziej biznesowo, czy to przyniesie nam wartość, nie, jako
+ w firmie, czy to jest, czy to szkolenie rzeczywiście to jest coś, co my potem
+ wykorzystamy, czy to jest tylko, wiesz, taki indywidualny rozwój.
+ Ten indywidualny rozwój też jest istotny, więc teraz pytanie, wiesz, tutaj znowu
+ balansowanie na granicy, czy, czy, które rzeczy są bardziej istotne, nie?
+ I wydaje mi się, że to jest
+ jedna z takich trudnych,
+ jeden z takich trudnych punktów wejścia właśnie do tej roli, nie, że nagle się
+ dowiaduję, że to nie jest tylko takie, że idę sobie do projektu i tutaj organizuję
+ projekt, żeby tam dobrze szło, nie, albo do, do, do, do, że jakąś część tam
+ koordynuje, że dochodzą nagle takie rzeczy stricte biznesowe, finansowe, które
+ zarządzanie budżetami, jakieś aspekty związane z wynagrodzeniami,
+ które stają się ciężkie, nie, i właśnie
+ ja bym powiedział, że jeszcze tak idąc właśnie, co było ciężkim takim aspektem,
+ co jest trudnym moim zdaniem, to jest ta świadomość, że w którymś momencie wielu,
+ wielu firmach, menedżer, team menedżer
+ nagle jest takie, wiesz, odkrycie kurtyny,
+ bo teraz widzisz wynagrodzenia.
+ Tak, o, to jest, to jest ciężki kawał chyba, te wynagrodzenia.
+ I nagle jest tak, o kurde.
+ To ja tu pięć lat i tak.
+ Nie, ale właśnie później, wiesz, odmów koledze, nie?
+ A bo on jest taki fajny, on jest taki fajny.
+ Ty słuchaj, ale tyle mamy pieniędzy i tych fajnych, to jest więcej niż jeden.
+ Ale ten element uważam, że on jest kluczowy przy większości tego typu problemów.
+ To znaczy ja, ja uważam, że pokazywanie tej kuchni jest
+ znakomitym sposobem na to, żeby podnieść świadomość w ogóle w zespole tego, jak to
+ wszystko działa, też jeżeli ktoś się kiedyś będzie zastanawiać swojego własnego
+ zespołu, czy kiedyś zostać menedżerem, czy nie, to już trochę będzie wiedział o tym
+ momencie, ale to, co to przede wszystkim buduje, to taka przejrzystość i myślę, że
+ bardzo duży poziom zaufania potem między menedżerem a zespołem.
+ I teraz na końcu oczywiście,
+ dajmy na to, jak problem jest budżetowy, to zespół, czy ktokolwiek w tym zespole może
+ się nie zgodzi z moją decyzją, bo jasne, ja mogę mieć inny pogląd na ten temat, ale
+ przynajmniej będzie rozumiał, jaki był tok rozumowania, albo będzie wiedział, z czego
+ to może wynikać. Najgorsza sytuacja jest taka, gdzie idziemy do, nie wiem, idziemy do
+ menedżera, mówimy, że chcemy ten tablet, czy tą podwyżkę, czy cokolwiek i zaczniemy
+ po prostu, nie, bo się nie da.
+ No to człowiek tak, no okej, ale dlaczego.
+ To jest złe. Albo jeszcze, jeszcze jakieś, wiesz, wymyślanie, nie wiadomo.
+ Albo wymyślanie, albo właśnie, że, albo
+ najlepiej, jak, że ktoś mi powiedział, że nie mogę, takie zrzucanie odpowiedzialności.
+ To też jest trudny element w byciu menedżerem.
+ Trochę też o tej samotności, o której wspominałem, że wcześniej,
+ znaczy wcześniej, jak jesteśmy elementem jakiegoś zespołu inżynierskiego, to często
+ myślisz się, że zespół podjął decyzję, bo jest tam samoorganizujący się i razem
+ podjęliśmy decyzję, że tak to zrobimy, a nie inaczej.
+ Jak się jest menedżerem, nie ma takiego grania.
+ Jest to twoja decyzja, którą musisz umieć uzasadnić, wybronić i to w sytuacji,
+ w której wielu osób może się z tobą nie zgadzać.
+ Dlatego najważniejsza jest struktura.
+ Zawsze mówisz, że to wina tych na górze.
+ Wiadomo, to jest taka ostateczność.
+ Wiadomo, że pokazywanie tego kontekstu, że na przykład, nie wiem, ktoś, że
+ są trudne warunki finansowe albo, że jest jakiś problem, który jest po prostu poza
+ naszą kontrolą, to jest istotne tak samo, żeby pokazać temu naszemu zespołowi, ale
+ zrzucanie znowu odpowiedzialności za każdym razem na to, że ktoś inny, ktoś wyżej i tak
+ dalej, to z kolei kompletnie, dla mnie to buduje takie wrażenie, że w sumie po co ja
+ jestem, skoro to wszyscy nie podejmują tej decyzji.
+ Jest tak i właśnie, wiesz,
+ to jest, powiedziałbym, kolejny punkt, który wchodzimy, że właśnie
+ menedżer musi brać odpowiedzialność za swoje decyzje i musi je podejmować.
+ I teraz, jeżeli nie jesteśmy na to gotowi,
+ to prawdopodobnie nie jesteśmy gotowi na to, żeby naprawdę zostać w tym momencie
+ menedżerem. To się po prostu wiąże z
+ wieloma, z odpowiedzialnością w wielu obszarach, właśnie te obszary finansowe,
+ odpowiedzialności decyzyjności, odpowiedzialności przekazywania
+ informacji, feedbacku i tak dalej i tak dalej. I to są rzeczy, które, powiedziałbym,
+ wyróżniają. To co powiedziałaś, że właśnie jak ty dochodziłeś do tej
+ ścieżki, to bardzo wcześnie tutaj dawałeś feedback.
+ Każdy feedback, który dajesz, to tak naprawdę
+ jest też podjęcie pewnej, wzięcie pewnej odpowiedzialności.
+ Liczysz się z tym, że ten feedback może troszkę w pewnych sytuacjach robić taki
+ backfire, że się na tobie odbić, ale to robisz, bo robisz, bo wiesz, że to
+ będzie, będzie konstruktywne, wiesz, że to będzie dobre. I analogicznie, bierz
+ odpowiedzialność za dostarczenie jakiegoś projektu, bierz odpowiedzialność za pomoc
+ komuś, żeby, nie wiem, podbić jego umiejętności, dać mu jakąś radę.
+ I summa summarum, jak to zbierasz do kupy, tych punkcików do tej, do tej, do tej
+ saszetki wchodzi, wchodzi, wchodzi i nagle któregoś dnia ktoś to zauważa i mówi,
+ będziesz menedżerem.
+ Ale to też jest dobry punkt, że często, znaczy ja mam taką obserwację, że
+ menedżerem w cudzysłowie najłatwiej zostać pracując po prostu długo w jednej firmie.
+ Myślę, że zostać menedżerem na zasadzie, że a, jestem inżynierem i za aplikuję teraz
+ na rolę menedżerską w jakiejś kompletnie innej firmie będzie bardzo trudno.
+ Bez wcześniejszego jakiegoś doświadczenia tego typu.
+ Ja się zgadzam.
+ Jest to trudne. Znaczy to widać po naszym przykładzie.
+ O wiele łatwiej jest zostać
+ menedżerem bezpośrednio u nas, będąc wychowanym w kulturze.
+ Nie jest to niemożliwe, bo
+ mamy trzech świetnych, czterech świetnych menedżerów, którzy przyszli z innej firmą.
+ No okej, ale oni mieli już doświadczenie?
+ Oni mieli już doświadczenie.
+ No okej, no to wtedy wiadomo.
+ Wtedy to jest, i właśnie to jest ten przypadek, wtedy to jest naturalne.
+ To już wiadomo, że oni umieją i sobie poradzą.
+ I fajnie, bo to jest wiesz też inne spojrzenie, trochę wrzucenie trochę innej
+ kultury w organizację, nie? Natomiast zrobić to samo właśnie tak zmieniając od razu
+ byłem inżynierem i teraz chcę być menedżerem, to jest o wiele trudniejsze.
+ Tak, tak.
+ Także no działajmy w jednej firmie i idźmy do góry.
+ Jest to zawsze jakaś ścieżka rozwoju.
+ U nas na przykład są dwie ścieżki rozwoju.
+ Jestem ciekawy też jak jest u was.
+ U nas deweloperzy jak już idą, są tym seniorem powiedzmy,
+ to potem właśnie mają opcję albo idą w tę część menedżerską,
+ czyli rozwijają się w tym kierunku, żeby zostać tam team menedżerem,
+ albo idą w stronę architekta, gdzie mają rolę stricte techniczną.
+ Okej, jest jeszcze jedna ścieżka, po prostu zostają na...
+ Albo zostają, tak, tak, tak.
+ Idawaj dalej.
+ Mogą zostać dalej deweloperem.
+ Ale tutaj rozmawiamy o tym przejściu na inny typ stanowiska.
+ To u nas jest zasadniczo podobnie.
+ Znaczy, im bardziej doświadczony jest ten inżynier, tym im wyżej
+ idzie jakby ścieżkę tego doświadczenia, no tym jakby większe zakresy odpowiedzialności ma.
+ Czyli powiedzmy do pewnego poziomu to jest tak, że rośnie się w siłę
+ w ramach jednego, jednej części produktu.
+ No później, jak już przeskakujemy na naprawdę takie bardzo seniorskie role,
+ no to zaczynamy być architektem na przykład dla kilku różnych
+ powiązanych obszarów biznesowych, ale jednak jest to kilka, a nie jeden.
+ Ale na każdym etapie, od pewnego poziomu seniority można podjąć decyzję
+ dobra, ja chcę pójść w management i wtedy akurat u nas w firmie jest tak, że
+ właściwie managerem bez doświadczenia technicznego po prostu nie można zostać.
+ Więc wtedy to przejście jest dosyć naturalne, przy czym pojawiają się znowu
+ problemy o tym mój kolega i tak dalej.
+ Ale jest też opcja zostania
+ product managerem i ja mam na przykład zespole teraz
+ jedną, jedną dziewczynę, która o przejściu ze ścieżki inżynierskiej na
+ produktową już nie tyle myśli co ją realizuje, więc jakby możliwości dla
+ każdego, właśnie dla każdego coś, coś miłego, jak w zależności od tego co kto
+ chce i gdzie, w czym czuje mięnte, no to tam się może rozwijać.
+ No i znowu tu bym powiedział to jest ten
+ ciekawe miejsce dla menedżera, żeby właśnie wyłapać w którymś momencie kto się
+ czuje, kto tak naprawdę pasuje do którejś ścieżki albo w którym kierunku chce się
+ rozwijać i tak naprawdę właśnie to jest ta odpowiedzialność znowu za rozwój, żeby
+ wesprzeć osoby, OK, chcę żyć w tym kierunku to znaczy, że takie i takie, takie
+ na takimi rzeczami powinniśmy popracować i przygotować taki pewien, nazwijmy to
+ kierunek, jak to tak naprawdę do tego dojść.
+ Ja bym powiedział, że kierunek i duża część pracy menedżera to jest też
+ znaleźć miejsce, w którym ta osoba może zacząć to realizować, bo wiadomo, że
+ praktyka czyni mistrza i w ten sposób najłatwiej się tego nauczyć.
+ No i wtedy właśnie wchodzą w grę to, że ja tu znam Henia, a tam Anię, a tam Krzysia
+ gdzieś w organizacji, którzy szukali na przykład trzy miesiące temu jakiś produkt
+ menedżera, dajmy na to na czwiercie tatu, no i wtedy dzwonię do Henia i pytam czy
+ nadal to otwarte albo inne tego typu historie.
+ Nogadamy się.
+ Kontakty, kontakty, wszystko przez kontakty.
+ I tak się żyje w świecie menedżera.
+ No ale wiesz Andrzej, to jest dokładnie jak u nas.
+ Ty, mam kogoś kto się chce nauczyć frontu, masz tam coś.
+ Trochę tak.
+ No tak to wygląda.
+ Chłopaki,
+ kawał wiedzy w tym momencie widzę, w szczególności właśnie dla tych osób,
+ które będą chciały wchodzić w tą ścieżkę, wydaje mi się, że
+ pomimo pokazania również tych takich, nazwijmy to trochę ciemniejszych albo bardziej
+ odpowiedzialnych elementów bycia team menedżerem, menedżerem,
+ inżynierik, menedżerem, bądź w ogóle, ogólnie menedżerem,
+ pokazaliśmy też szereg takich jasnych stron, bo jednak ostatecznie to z jednej strony
+ mamy dużą odpowiedzialność, ale z drugiej pomagamy produktom, pomagamy naszym ludziom
+ dążyć właśnie rozwijać się w konkretnym kierunku, co jest fajne, to jest bardzo
+ motywujące, mimo wszystko to jest prawdopodobnie największa wartość z tego co
+ jest w naszej pracy, gdybyście mieli teraz, nie wiem,
+ wiecie, to jest trudne pytanie, nie?
+ Czy zamienili, czy chcielibyście wrócić do momentu, kiedy tylko kodziliście?
+ Absolutnie nie.
+ Nie. No ja również nie, że to jednak to, co teraz robię to jest coś, co mnie bardzo
+ motywuje, natomiast przyznaję, że początki były trudne.
+ I jestem w stanie uwierzyć, że mogą być
+ ludzie, którzy jednak by chcieli wrócić na ścieżkę deweloperską.
+ Ja nawet znam takich ludzi, którzy tak dokładnie zrobili i myślę, że to też jest
+ fajne, że pewnie to zależy od firmy, ale że są miejsca, gdzie można w to pójść,
+ spróbować tego, nie wiem, w zależności od formy jaką dana firma realizuje.
+ No ale z czasem, jak sobie zdamy sprawę, że to w sumie jednak nie dla nas, to nasze
+ doświadczenie, które mamy na przykład techniczne czy biznesowe, ono nadal gdzieś
+ indziej będzie bezcenne, więc zawsze można wrócić.
+ To jest właśnie to, żeby nie zapomina się tego, nie?
+ To nie jest nagle, bo to można sobie wyobrażać.
+ Zostajesz mnie na menedżera i nagle usuń i rejs, nie?
+ Nie ma nic, biała karta.
+ Format memory.
+ Umiałem chodzić w tej skrypcie, już nie potrafię, nie?
+ Z następnego dnia.
+ Dzięki Bogu tak nie ma, są backupy, można odtworzyć.
+ Tak i ta praca "Bądź co bądź" naprawdę ma też dużo plusów i jakiejś tam przyjemności,
+ daje to bardzo dużo fanu.
+ Ja wiem, że trochę pomarudziliśmy w tym odcinku.
+ Ale to może ja na koniec, bo ja bym...
+ Właśnie też takie, jak zacząłeś o tym mówić, miałem wrażenie, kurczę, powiedzieliśmy
+ jednak dużo o tym, co trudne.
+ No ale dużo fanu jest w tej pracy.
+ Chciałem powiedzieć, że chyba jeden z
+ takich najpiękniejszych momentów, jakie miałem w mojej pracy, był kilka lat temu,
+ jak odchodzi...
+ Kilka lat temu, półtora roku temu, jak odchodziłem z poprzedniej pracy.
+ Jedna z osób, z którą pracowałem
+ dosłownie dwa lata wcześniej, ale potem już przestałem, bo zmieniła zespół,
+ postanowiła napisać mi taki pożegnalny list.
+ I w tym liście było bardzo dużo o tym,
+ jak bardzo on mi właśnie dziękował za tą pomoc, którą
+ będąc menadżerem,
+ jemu udzieliłem i jakie możliwości mu otworzyłem.
+ Tam była też kwestia zmiany trochę ścieżki technicznej i właściwie otwarcia
+ jakiegoś nowego działu technologicznego w firmie,
+ opierając go na tej osobie.
+ No i dla...
+ Dla niego to było jakby otwarcie trochę nowego takiego świata możliwości, gdzie
+ przeszedłem ze stanu, w którym zastanawia się, czy o firmę opuścić, do budowania w niej
+ jakiegoś tam nowego pionu technicznego i muszę powiedzieć, że takie momenty,
+ chociaż one oczywiście, to nie jest tak, że one są co tydzień.
+ Myślę, że do tego sobie też trzeba zdawać sprawę.
+ Takie naprawdę piękne momenty w tej prace one się zdarzają i jak się zdarzają,
+ to zostają w pamięci i w emocjach na bardzo długi czas.
+ Więc jakby tych pozytywnych aspektów bycia menedżerem, albo tego, że
+ właśnie wyznaczamy jakąś wizję, kierujemy jakimś zespołem do tego, żeby on w tę
+ jakąś stronę szedł i widzimy, że to działa i przynaje się jakiejś korzyści.
+ To jest naprawdę mega jarające dla mnie.
+ Trzeba się umieć cieszyć szczęściem innych, że tak powiem.
+ Bo my budujemy ten zespół, który osiąga jakiś sukces.
+ Wiadomo, lider jest gdzieś tam, ten menedżer on gdzieś tam jest zawsze z boku,
+ ale to my musimy patrzeć, że okej i mieć tą świadomość, że te nasze działania,
+ które gdzieś tam robiliśmy doprowadziły do tego, że te osoby mogły się rozwinąć
+ w jakiś sposób, czy nawet dowie się jakiś projekt.
+ One mają z tego fan i my powinniśmy być fan z tego, że te osoby się realizują.
+ Wiecie, bo to bycie menedżerem daje też
+ niesamowitą szansę na to, żeby w wielu aspektach zbudować, wprowadzić coś
+ większego, na większą skalę, czy to w organizacji, czy w firmie, czy w produkcie.
+ To jest coś,
+ co jest o wiele trudniejsze, po prostu będąc deweloperem.
+ Będziesz odpowiadać za jakiś tam mały element, ale jednak
+ w momencie, kiedy zostajesz menedżerem, nagle możesz coś naprawdę zmienić.
+ I spojrzenie na to potem z dystansu, nie wiem, te rzeczy często to nie są rzeczy,
+ które zajmują tydzień, dwa. Czasami to są rzeczy, które tak patrzysz na nie przez rok.
+ Jak teraz patrzę, nie wiem, tam po pięciu, sześciu
+ latach, jak zaczynaliśmy budować Node i gdzie jesteśmy teraz,
+ to dla mnie to jest jednak, tak patrzę na to po prostu z łaską w oku.
+ Zrobiliśmy kawał, przeszliśmy kawał drogi, jesteśmy tu, gdzie jesteśmy, jak to wygląda.
+ Idąc dalej, tak patrząc.
+ Andrzej, gdybyśmy nie byli menedżerami, prawdopodobnie byśmy nie nagrywali tego
+ podcastu. No pewnie nie.
+ A teraz jednak patrzymy, wiesz, sześćdziesiąt parę odcinków za nami, nie?
+ To też jest pewna rzecz, którą po prostu udało nam się zrobić właśnie dzięki temu.
+ Bo mamy moc sprawczą. Bo mamy moc sprawczą, dokładnie.
+ I to jest coś, co na pewno jest i to jest
+ moc sprawcza, żeby coś stworzyć, ale też żeby sprawić, że ktoś inny osiągnie coś
+ więcej. I to jest pozytywny sygnał.
+ Pamiętać jest wielką mocą, wiąże się wielką odpowiedzialność.
+ Udało się.
+ Ale to nie jest ostatnie pytanie, które dzisiaj mamy, bo cała ta rozmowa teraz to
+ było tak naprawdę tylko rozgrzewka.
+ Preludium, wiadomo.
+ Dokładnie.
+ Jesteś gotowy?
+ Tak, cały w blokach.
+ Mam nadzieję.
+ To ostatnie pytanie dotyczy tabów i spacji.
+ Taby vs. spacje. Odwieczna walka.
+ Odwieczna, dokładnie. Dlatego dlatego to pytamy.
+ Na samym końcu zrobimy taką wielką kompilację i będziemy badać kto co wybrał.
+ Odpowiem na koniec roku, co ostatecznie wygrywa.
+ Taby vs. spacje odpowiadają.
+ To jak to jest Wojtka?
+ Ja muszę przyznać, że mam uraz do spacji i mam z tym powiązaną,
+ mam powiązanych kilka historii, ale one były bardzo podobne, więc opowiem tylko jedną.
+ I
+ pamiętam, jak przyszedłem do nowego zespołu, był tam,
+ jako inżynier jeszcze, był bardzo duży problem, bo nasz jakiś wtedy,
+ jeszcze tego tak nie nazywaliśmy, na jakiś mikroservis, który miał generować jakiś
+ PDF, po prostu klękał co godzinę.
+ Nikt nie wiedział o co chodzi.
+ Wszyscy lataliśmy jak dziki szukając tam w tym kodzie,
+ gdzie, na czym polega problem i z czego wynika błąd.
+ Rekompilowaliśmy ten kod po tysiąc razy tam i z powrotem.
+ W co chyba osiem osób było zaangażowanych.
+ Ty tam naprawdę jesteś taki bardzo senior deweloperzy.
+ I trwało to myślę, że dwa tygodnie.
+ To były pierwsze moje dwa tygodnie, jak przyszedłem do nowej firmy i tak już mi
+ chodziło po głowie, mówię Boże, co za koszmar, gdzie wylądowałem, tu nic nie działa,
+ nikt nie wie o co chodzi, tu dziesięć osób nikt nie jest w stanie rozwiązać problemu.
+ Pamiętam, że
+ wtedy chyba zobaczyłem, co to znaczy taka prawdziwa ekspertyza u dewelopera, bo nasz
+ komputer w którymś momencie stwierdził, nie, dosyć tego.
+ Odciął się od tego wszystkiego, wyszedł z tego pokoju, wziął swój komputer,
+ zaszły się w jakiejś salce na chyba cztery dni i siedział tam i siedział i w końcu
+ wyszedł i mówił, że działa i wszyscy mówili, nie, no jak to, jak to jest możliwe, że to
+ działa? No i on na to powiedział, że wziął jeden pik konfiguracyjny i wziął drugi pik
+ konfiguracyjny i porównywał jednocześnie bit po bitie szukając, gdzie jest różnica i
+ się ostatecznie okazało, że na jednej ze ścieżce tam dojście do jakiegoś miejsca na
+ jednoku była spacja, której oczywiście nikt nie zauważył w tych graficznych
+ porównywarkach i ona wszystko psuła.
+ System się przez to wywalał i nagle się okazało, że straciliśmy ponad dwa tygodnie
+ życia, a ja byłem bliski rzucenia papierami w pierwszym miesiącu w nowej pracy przez jedną
+ spację, także ja za spację dziękuję.
+ Andrzej i dlatego cieszymy się, że mamy pretiera.
+ To jest nasze ultimate solution.
+ Ale to jest naprawdę to się powtórzyło w mojej karierze za trzy razy.
+ Pamiętam jak dziś, że trzeci razy to było jeszcze tak.
+ No wiem, to nie przyszedł do głowy, niczego się nie uczyłem po prostu.
+ Ale wyobraźcie sobie jakby to brzmiało, nie tak przechodzisz do tego, patrzysz ten.
+ Spacja, gdzieś jest spacja.
+ What the fuck.
+ Nie.
+ Jest spacja, wiesz?
+ Teraz już wiem, że jak nie działa, to gdzieś jest ta spacja, więc unikam.
+ To jest zaawansowane debagowanie.
+ Lista pytań.
+ Nie działa.
+ Sprawdziliście spację?
+ Trochę jak te zielone lampki w Neustradzie były, jak się dzwoniły na serwis.
+ Pali się lampka? Pali się, panie, druga.
+ Proszę wyłączyć wolno.
+ Używacie tabby czy spację?
+ A sprawdzaliście, czy nie ma gdzieś spacji?
+ No właśnie.
+ Ale to jest, wiesz, historia, prawdziwa historia z życia.
+ Jest za tym powód, żeby korzystać z tabów.
+ Jest, zdecydowanie.
+ Polecam tabby stanowczo, spacji mówimy nie.
+ Wojtek Szambelan, polecam tabby.
+ Co to takie powinno być z uśmiechem szerokim?
+ Montażysta, proszę to wykadrować.
+ Wojtek, dzięki wielkie za
+ to spotkanie.
+ Widzę, że dalej uśmiechnięty.
+ Trochę mniej, niż zaczyna Bozi od uśmiechania.
+ No super, 10 na 10. Spokojnie, to nie zmuszaliśmy.
+ Dobra, dobra, już możesz nie kopać.
+ Za nami, za nami tylko tam poukrywane 10 osób, które tak stoją.
+ Nie, nie, nie, nic nie zmuszaliśmy.
+ Dzięki wielkie za to, że z nami tutaj
+ byliśmy, mieliśmy okazję porozmawiać na ten, a nie inny temat.
+ Andrzej, myślę, że możemy kończyć ten odcinek.
+ Tak, zdecydowanie.
+ Standardowo, jeżeli są jakiekolwiek pytania, to śmiało uderzać
+ na nasze LinkedIny, mój, Andrzeja, Wojtka.
+ Wojtek powiedział, że możecie do niego pisać.
+ Jak ktoś by chciał mu wysłać jakiś kurs w pejtonie?
+ Tak, ja się chętnie nauczę.
+ Najnowsze trendy w IT i tak dalej, ja jestem gotów.
+ Ale widzisz, to jest sposób, jak się uczyć, nie?
+ Po prostu powiedzieć wszystkim, wysyłajcie mi najnowsze trendy.
+ Ale to wtedy chodzi o budowanie wrażenia, że ja je znam, czy że ja je naprawdę poznam, bo nie
+ wiem, jak jest na końcu efekt.
+ Potem wchodzisz w AI.
+ Potem wchodzimy w wykorzystanie AI, żeby to tam zagregowało, robiło ci taką notatkę raz na tydzień.
+ Weź mi to skróć.
+ Dokładnie, dokładnie.
+ Summarize.
+ I co tydzień sobie czytasz na zakończenie dnia i tak.
+ I możesz prezentację z tego zrobić i zrobić wiesz.
+ To są moje rejony. Powerpoint i wysłać mailem.
+ Idealnie, hej chłopaki, przejrzyjcie.
+ Tutaj macie skrót, przejrzyjcie i zróbcie z tego skrót.
+ Odpytam was.
+ Super, super tematy tutaj.
+ Można też wpisać wejrzeczego do nas na podcast.
+ Na maila. Na maila, przepraszam.
+ Podcast@tsh.io.
+ I oczywiście jesteśmy na dyskordze.
+ tsh.io/programowanko również śmiało.
+ Dzięki wielkie wszystkim, że zostajesz z nami do samego końca tego odcinka.
+ I co? Do usłyszenia.
+ - Cześć. - Ja dziękuję i cześć.

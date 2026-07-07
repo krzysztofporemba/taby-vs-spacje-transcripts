@@ -1,0 +1,296 @@
+ Witam Cię w podcaście "Tabby vs. Spacje".
+ Miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim.
+ Dzielimy się wiedzą i rozmawiamy o tym bez czego nie ruszysz dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacje".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef dział front-end w The Software House.
+ Andrzej, myślę, że w końcu nastał ten moment, kiedy musimy pogadać o tym najbardziej gorącym temacie,
+ który od iluś tam, już prawie lat pojawił się w IT, mianowicie blockchain i szeroko pojęte Web 3.0.
+ Tak jest. Web 3.0, czasami też zwane Web 3.
+ Wszyscy wiemy o co chodzi.
+ No właśnie ja nie wiem.
+ No to sobie dzisiaj porozmawiamy o czymś, o czym nie mamy zielonego pojęcia.
+ Wiesz, mój świat zatrzymał się trochę na Web 2.0, nie?
+ Czyli te parę lat temu, kiedy odeszliśmy od tych typowo statycznych stronek, HTML i te sprawy.
+ I weszliśmy w Web 2.0, gdzie wszystko się samo fajnie odświeża.
+ Mamy Ajaxa, mamy różne inne udogodnienia.
+ Ludzie piszą posty na Facebooku, na Twitterze i tak dalej.
+ I mamy problemy z SEO.
+ I mamy problemy z SEO, tak.
+ No ale wyobraź sobie teraz na przykład, nie wiem, niby taka mała rzecz, odświeżanie w czasie rzeczywistym.
+ Ale wyobraź sobie, nie wiem, chociażby jakieś mapy Google,
+ albo coś, gdzie za każdym przesunięciem musicie przeładować stronę.
+ Mapy Google'a. Wyobraź sobie wszystkie giełdy, walut, albo giełdy kryptowalut,
+ gdzie za każdą zmianą, tak naprawdę...
+ Musisz odświeleć...
+ Co jakiś czas, tak, tak, tak.
+ I to nie robi się z automatu, nie? Tylko sam klikasz, odśwież, odśwież, odśwież, odśwież.
+ Także tak, no to był duży krok.
+ No dobra, no ale ten Web3, czyli tak naprawdę te nasze blockchainy, smart-kontrakty.
+ Niektórzy jeszcze podciągają metawers.
+ Jednak ja bym tutaj się nie skłaniał ku temu, bo to jest raczej UI do tego wszystkiego,
+ aniżeli sama technologia, czyli to, o czym chcemy dzisiaj porozmawiać.
+ Czyli co? Czyli Web3 zakładamy, że to tak naprawdę są wszystkie te systemy,
+ które już są w sumie bardziej zdecentralizowane, oparte o blockchain, tak?
+ Pozwalają... Zresztą taka najprostsza definicja chyba tego, to jest to, że ten Web3,
+ czyli ten blockchain, pozwala ci posiadać przedmioty w internecie, tak?
+ Jakieś prawo własności do czegoś, tak?
+ Które będzie... No, najlepszym przykładem tego są nasze niechlubne NFT, nie?
+ Czyli te wszystkie małpki, tak?
+ Te wszystkie małpki, za które ludzie płacą miliony dolarów i masz do tego jakieś tam prawo własności.
+ Fakt, że ktoś sobie może to skopiować, podobną rzecz, ale jednak ta pierwotna, oryginalna,
+ potwierdzona kontraktem jest przypisana do ciebie, nie?
+ No plus wszystkie oczywiście kryptowaluty, bitcoiny, niebitcoiny i tak dalej.
+ No tak, no wszystkie transakcje, wszystkie te operacje.
+ Wszystko, co tak naprawdę wymaga swego rodzaju podpisu, albo co?
+ Bo tutaj tak naprawdę podpisem takim cyfrowym jest jakaś tam transakcja,
+ którą wykonujesz w obrębie blockchainu po to, żeby to pojawiło się na blockchainie
+ i było już tam powsze czasy, co nie?
+ Dokładnie.
+ No więc wszystkie portfele internetowe.
+ Teraz chyba niedawno też przeglądarki niektóre zaczęto wbudować,
+ że już to automatycznie jest wbudowane, już chyba nie trzeba wgrywać metamaska wszędzie.
+ Wydaje mi się, że to już zaczyna wchodzić powoli w taki rynek.
+ No ale dobra, to NFT, decentralized app, to są wszystko takie skróty, nazwy,
+ które są oczywiste, smart kontrakty, to jak najbardziej, nie?
+ Natomiast to są nieciekawi, nie?
+ Jak to się ma tak realnie do takiej typowej struktury aplikacji, nie?
+ Bo teraz, wiesz, jak spojrzymy na taką appkę Web 2.0, mamy backend, mamy frontend, nie?
+ Backend, to w tamtych czasach to był raczej albo jakiś PHP, albo jakaś Java, albo .NET,
+ teraz tam trochę idziemy w kierunku już jakiejś golangi, node, JavaScript, w takim stylu, nie?
+ Frontend, to co?
+ Kiedyś mieliśmy jQuery, teraz mamy Reacty, Nereacty, no to okej, to ewoluowało trochę, nie?
+ No właśnie.
+ Mamy większe możliwości działania, ale mimo wszystko zasada działania tego wszystkiego
+ dalej jest taka sama, nie?
+ Jeśli chodzi o Web 2.0.
+ No tak, Web 2.0, ale jak to się ma do Web 3.0, nie?
+ Czy to dalej funkcjonuje, czy frontend i backend dalej działają tak samo,
+ czy jednak tutaj jest pewna modyfikacja?
+ Okej, dobra, to tutaj bym chyba bardziej poszedł w tą stronę.
+ Jeśli chodzi o, musielibyśmy to podzielić na te smart kontrakty,
+ plus ten UI, o którym wcześniej też już wspominałem, tak?
+ Czyli UI możesz mieć normalnie zrobiony w JavaScriptie i tak dalej,
+ ale jednak potrzebujesz te smart kontrakty, potrzebujesz ten blockchain, tak?
+ Gdzieś, gdzie będziesz miał to wszystko zapisywane.
+ Czyli tu schodzimy już level niżej, gdzie mamy jakieś tam solidity, mamy Rasta
+ i to jest zupełnie inna para kaloszy, czy tak to nazwę.
+ No bo z tego, co ja się orientowałem swego czasu,
+ jak właśnie budowaliśmy tego typu aplikacje, to jednak to backend
+ przestaje być takim typowym backendem.
+ Jasne, możemy mieć też normalne API takie w naszym rozumieniu, nie?
+ Postawione w Java, które tam komunikuje się dalej z jakimś blockchainem,
+ ale jednak duża część takich istotnych biznesowo operacji,
+ na przykład te operacje przekazania własności albo utworzenia własności,
+ one są robione bezpośrednio na blockchainie, nie?
+ To jest tak naprawdę nasz backend i to znaczy, że ten frontend też wtedy komunikuje się,
+ na przykład, nie wiem, Ethers, JS, albo Web-3 Client, nie?
+ Wszystko to tak naprawdę są rozwiązania, które pozwalają bezpośrednio z frontendu,
+ z takiej apki reactowej na przykład, komunikować się z blockchainem,
+ z wykorzystaniem właśnie często podpinamy sobie portfel, jakiś metamask
+ i tam dostajemy informację, że "Hej, chcesz odpalić taką metodę na tym blockchainie,
+ na taki kontrakt, klikasz tak, yes, trzeba za to zapłacić", nie?
+ - Tak. - Niestety.
+ - Dzień dobry, poruszymy Pana pieniądze. - Na dzień dobry prosimy o hajs.
+ - Tak. No tak, tak to działa i teraz właśnie to jest chyba ta największa zmiana,
+ bo dla mnie ten blockchain, jakbyśmy to mieli właśnie przyrównać do tych aplikacji Web2.0,
+ to jest tak, jakbyś za każdym razem robił bank, nie?
+ To jest chyba takie najprostsze porównanie, gdzie faktycznie każdy twój błąd może się kosztować.
+ Dużo pieniędzy. To nie jest już zwykła aplikacja, gdzie jak ktoś się wysypie,
+ no spoko, no to najwyżej nie wyświetli ci się, nie wiem, obrazek na stronie,
+ albo ktoś się nie będzie mógł zalogować, nie? Tutaj błędy mogą być bardzo kosztowne.
+ - Problemem tej kosztowności blockchainu niestety jest to, że duża część tych operacji,
+ jeżeli są inicjowane od strony użytkownika, to użytkownik ponosi koszty tej operacji, nie?
+ Wiesz, żeby jakiś kontrakt, żeby kolejny element był wzięty, dołączony do blockchaina,
+ no to jednak, zazwyczaj musimy dać jakąś nagrodę, to musi zostać wykopane.
+ Żeby mogło być wykopane, no to musi być opłacalne. Jeżeli nie będzie opłacalne, to pewnie nigdy.
+ - Nikt tego nie będzie opłacalny.
+ - Oczywiście to jest tak długo, jak mówimy o blockchainie publicznym, nie?
+ - Tak.
+ - No, ale załóżmy, że na razie o tym mówimy. I teraz, jeżeli wedrze się jakiś błąd,
+ no to użytkownik będzie musiał zapłacić. I teraz to od nas trochę zależy, czy to będzie duża kwota, czy mała.
+ Natomiast przez to, jak kryptowaluty jednak lecą góra, dół, góra, dół, jak ta wartość często się zmienia dynamicznie,
+ to może się okazać, że w przeciągu, nie wiem, minuty ktoś zapłacił za jakąś operację 2 zł,
+ a potem za tą samą operację ktoś już zapłacił 10, nie?
+ - Tak.
+ - I to może powodować, to może powodować problemy, nie?
+ Dlatego ja się zgadzam z tym, co mówisz, że to jest jak budowanie banku,
+ albo bardziej jak operowanie na dowolnych finansach, nie?
+ Aplikacji, która bardzo mocno operuje na finansach, gdzie każda twój, każdy twój,
+ każda twoja decyzja, każda, każda twoja implementacja może mieć ogromny wpływ na to,
+ no, co tak naprawdę, jaki będzie koszt całkowity tej operacji i jak to wpłynie tak na pewno na użytkowników końcowych.
+ Natomiast, żeby nie, żeby nie mówić, no, blockchain ma, technologicznie jest bardzo dobrze przygotowany do, do, do, do działania.
+ Czemu? Mamy możliwość testowania. Są całe frameworki, które to pozwalają.
+ Kiedyś używaliśmy, pamiętam coś jak truffle.js, obecnie bardzo popularne jest hardhat, nie?
+ Wszystko to są rozwiązania, które są wręcz sprawdzone, w boju przetestowane.
+ Natomiast wydaje mi się, że brakuje nam coś, czegoś innego.
+ Nie technologii, nie rozwiązań technicznych, tylko chyba bardziej takiego w tym momencie jednak
+ głębszego doświadczenia życiowego bądź nawet ludzi, którzy to doświadczenie mogą przekazać.
+ Tak, też się zgadzam. No, programistów takich, tak zwanych Web3 jest dość mało,
+ czyli właśnie tych, którzy potrafią budować te, te, te blockchainy.
+ Jest duże, duże zapotrzebowanie na takie osoby.
+ No, to jest, wiesz, możesz siadać do tego pociągu i, i, i przekształcać się w takiego dewelopera,
+ uczyć się tego wszystkiego. Wiem, że co, tam możesz stracić trochę czasu,
+ trochę pieniędzy i albo się uda, albo się nie uda.
+ No, jest to początek, moim zdaniem jeszcze, tej technologii takiej, żeby ona była powszechnie,
+ powszechnie znajdowana. Tutaj też chwilę, żeśmy rozmawiali wcześniej.
+ Nie widzę takiego codziennego zastosowania jeszcze, nie?
+ Że robię aplikację, wow, i chcę ją na pewno zrobić w blockchainie, nie?
+ To, tak, brakuje mi takiej niszy, że tak jak, nie wiem, jeżeli budujemy jakieś systemy wyszukiwania,
+ to pierwszą naszą myślą jest, że o, prawdopodobnie to musi być albo jakiś Elastic, albo jakiś Solar,
+ albo jakaś Algolia, nie?
+ Natomiast jeżeli, przynajmniej na razie, nie, jeżeli myślę o systemie, że o, będziemy zabierać jakieś umowy,
+ to jednak nie myślę w pierwszej kolejności, że to powinien być blockchain, nie?
+ No, dokładnie, bo wiesz, to jest spoko, wiesz, patrząc na ten metawers, którego nie jestem w ogóle fanem,
+ ale podejrzewam, że coś tak będzie rozwijać i tak dalej, w końcu ludzie zaczną z tego korzystać
+ i faktycznie, zamiast siedzieć na Facebooku czy Instagramie, czy czymkolwiek innym,
+ będą sobie odpadać jakiś metawers, gdzie będą mieli swoje rzeczy, tak jak teraz, nie wiem,
+ moje dzieci grają w jakiejś gry online i mają, właśnie mi wczoraj przychodzi i mówi, że ma w GTA jakiś super samolot,
+ super, ekstra, nie? I wiesz, i bardziej do tego się to chyba posuwa, że ta własność w internecie
+ jest coraz bardziej ludziom potrzebna, nie?
+ - Czyli ciekawe, czy ja się zgadzam, to widziałem ciekawe przykłady wykorzystania NFT,
+ właśnie na przykład w kontekście, że można było tak naprawdę otrzymać własność,
+ kupić jakąś tam konkretną piosenkę konkretnego artysty i wtedy tylko ty jesteś właścicielem.
+ Technicznie, gdyby to było respektowane na całym świecie, to to jest taki zaiks, tak naprawdę, nie?
+ - Tak, no i tak, ale też jak robiłem research pod ten odcinek, no to faktycznie ludzie gdzieś tam mają
+ wypłacane pierwsze tam TM-y z czyichś utworów, nie? Zainwestowali jak sztąpnione i dostają z tego jakieś benefity.
+ No i to jest kolejna rzecz, która gdzieś tam ten cały wiesz Web3 pokazuje jak działa,
+ czyli osoby płacą za to, żeby jakaś tam aplikacja działała, mają z tego jakieś zyski, jeżeli się udaje,
+ jeżeli nie, to nie. Plus właśnie ta decentralizacja, to, że nie ma jednego właściciela danych i tak dalej,
+ tylko jest to rozproszone. - No to jest ogromna zaleta, nie?
+ Że jednak nie ma takiej opcji, że ktoś sobie wejdzie do bazy, coś zmodyfikuje i to tak będzie zmienione.
+ Jeżeli nie mamy wtedy dobrego audytowania, to nie ma opcji, nie?
+ Natomiast to się bardziej tyczy, moim zdaniem, właśnie technologii, a nie, żeby nie myśleć,
+ że to jest związane tylko, nie wiem, że kryptowaluty i tak dalej, nie?
+ Bo blockchain jako technologię można w sumie zaimplementować na MongoDB i Postgresie
+ z kilkoma walidatorami wykorzystanie odpowiednich algorytmów i voila, masz w sumie taki system, nie?
+ - Tak, dokładnie. To jest bardziej chyba chodzi o to, jak to zostało wdrożone, że to po prostu działa.
+ I świat zaczął z tego korzystać, akurat z tego rozwiązania, a nie z jakiegoś innego.
+ - To też dobrze, fajnie jest chyba powiedzieć o tym, że my słyszymy jednak głównie o blockchainie
+ w kontekście kryptowalut, nie? I to też przez to słyszymy o pewnych ryzykach, jak nie wiem.
+ - No tutaj wiesz, to jest bardzo zły PR mają kryptowaluty.
+ - No tu jakaś padnie, tu jakaś została złamana albo coś wykradzione, nie? To jest problematyczne.
+ Natomiast, zabawa pojechała na tym, że dużo rzeczy w blockchainie dzieje się poza naszymi oczami,
+ poza tym mainstreamem, tak to nazwijmy, nie? Hyperledger Fabric, nie?
+ To jest chyba twór IBM-owski, który pozwala po prostu budować aplikacje woparte o blockchain
+ bez konieczności korzystania właśnie z publicznych blockchainów, nie?
+ Swego czasu spotkaliśmy się z firmami, które tak naprawdę sprzedawały duże korporacje
+ zajmujące się dystrybucją energii. Jeżeli miały nadwyżki, to potrafiły sprzedawać je między sobą.
+ Nie sprzedawały ich w oparciu o jakieś skomplikowane umowy papierowe czy coś takiego.
+ Oni po prostu mieli swój własny blockchain postawiony. Każda z tych firm miała swojego jakiegoś tam walidę elitora, nie?
+ I zawierali umowy, nie? Banki też swego czasu, bodajże Ripple, to była kryptowaluta,
+ która była robiona z myślą o transferach międzybankowych i chyba dalej jest.
+ Różnica jest taka, że banki raczej nie siedzą na publicznym blockchainie, tylko sobie zrobiły po prostu swój własny,
+ a ten publiczny jest tak trochę side-effectem, nie?
+ No, czyli to działa, tak? Widzimy, że to się dzieje cały czas wokół nas.
+ No, dokładnie, to cały czas się dzieje. Natomiast mówię, dużo z tych rozwiązań, o których my wiemy,
+ nie jest podawane tak, nie jest dostępne szerokiej opinii publicznej, nie?
+ Nie jest on po prostu, nie jest tutaj, nie jest o tym mówione, nie przeczytasz o tym w gazecie.
+ Natomiast w gazecie przeczytasz o tym, że luna padła.
+ I że ludzie stracili pieniądze.
+ Tak, i że Bitcoin leci w dół, nie? To jest to, o czym przeczytam.
+ No właśnie, ale tutaj też kolejna rzecz, te kryptowaluty.
+ No, wiadomo, że to jest ryzykowne, na przykład. Nie wyobrażam sobie trzymać tam oszczędności życia itd.
+ Natomiast to mnie interesuje w kontekście właśnie tego niedoboru programistów, nie?
+ Czy właśnie fakt, że na razie to wygląda na taki trochę ryzykowny biznes, czy to nie powoduje, że mało osób jednak...
+ Czy to nie jest jeden z czynników, który powoduje, że mniej osób to naprawdę idzie w tym kierunku, nie?
+ Bo wiesz, spójrzmy na to tak szeroko, nie?
+ JavaScript, PHP, Java, .NET. Znajdziesz bez problemu bootcamp, który cię nauczy pracować.
+ Tak, i znajdziesz pracę.
+ I znajdziesz pracę, nie?
+ Teraz wchodzimy w blockchain, nie?
+ Widziałeś gdzieś bootcamp blockchainowy?
+ Nie.
+ Ja też nie.
+ Może są. Jeżeli są, to prosimy, żeby ktoś do nas się odezwał, bo z chęcią się zainteresujemy.
+ Tak. No, ale dobra, teraz wyobraź sobie.
+ Stajesz przed wyborem swojej ścieżki rozwoju, jesteś młodym programistą.
+ Co robić? Iść wtedy uczyć się tego jakoś, poświęcać ten czas.
+ Wydaje mi się, że to jest to samo wyzwanie, co z tematami związanymi z no-code, low-code, nie?
+ Że też musisz zdecydować, czy to jest coś dla ciebie, bo nasze pokolenie jest prawdopodobnie…
+ nie jest wystarczająco mocno wyeksponowane na właśnie na blockchain jeszcze.
+ Natomiast podejrzewam, że pokolenie naszych dzieci już będzie.
+ Dla nich te rzeczy metawersowe, blockchainowe, NFT, to będzie taki standardik, nie?
+ I możliwe właśnie, że to pokolenie to jest tak naprawdę dopiero taka grupa docelowa, kiedy to wszystko już powinno być.
+ Że my jednak, wiesz, my chyba nie jesteśmy boomerami, nie?
+ Ale możemy powiedzieć, że w kontekście młodszego pokolenia już jesteśmy.
+ Że jednak po prostu tego troszkę tutaj nie rozumiemy.
+ Natomiast widzimy potencjał, nie? Bo potencjał tego jest.
+ Dla mnie tak naprawdę jedyne, co mi brakuje w tym momencie, to jest naprawdę, żeby był ten aspekt honorowalności, nie?
+ Że jeżeli coś, nie wiem, zamiast iść do notariusza…
+ To mogę ci, wiesz, zrobić smart contract.
+ Tak, to zrobimy smart contract, podpiszemy.
+ Bo same smart contracty technicznie są bardzo mocno ustandaryzowane, mają konkretne schematy, szablony, nie?
+ To wszystko już jest.
+ To jest jak dokument, nie?
+ To jest jak dokument, nie?
+ No ale to co? Poradziłbyś młodym ludziom, żebyś tego uczyli? Czy nie?
+ Ja bym powiedział, że muszę się zastanowić, co chcą budować, jaki typ aplikacji, nie?
+ Bo to będzie kompletnie inny odłam, nie?
+ Tak, mi się wydaje, właśnie ten mindset tych pieniędzy w tle tego wszystkiego, dla mnie to jest trochę ryzykowne, nie?
+ To jest interesujące i natomiast ja bym się zastanowił, bo jeżeli ktoś chce…
+ To stara, wiesz, jak chcesz budować gry, to nie uczysz się…
+ Dobra, teraz chciałem powiedzieć dotnetów, o czym się skapuję, że Unity jest w dotnecie.
+ Dobra, w C#. Ale generalnie po prostu jak chcesz budować gry, to się uczysz trochę innych rzeczy, niż jak chcesz budować aplikacje webowe,
+ niż jak chcesz budować aplikacje no-code, niż jak chcesz budować aplikacje oparte o blockchain.
+ To będzie kompletnie inna ścieżka i moim zdaniem trzeba się po prostu zastanowić, czy jeżeli chcesz to robić, to się tego ucz i ucz się od razu.
+ Nie ma sensu po prostu kombinować uczenia się czegoś innego, bo narzędzia i paterny są kompletnie inne.
+ Inaczej się będzie trochę deployować aplikacje oparte o blockchain. Inaczej deployuje się aplikacje oparte jak native, nie?
+ To na pewno będzie ścieżka, która z nami pozostanie na długo, tak powiem.
+ No, ale też tak uważam. Zresztą nawet gdyby to gdzieś tam się potknęło, to w jakiej jest to obecnie w formie,
+ to i tak uważam, że dało to bardzo dużo dobrego, zupełnie innego spojrzenia na to, co możemy robić w tym świecie internetowym.
+ Że nawet na tych doświadczeniach, które teraz zdobywamy, po prostu może powstać blockchain 2.0. Wiesz, o co chodzi?
+ Tak może być. Tak prawdopodobnie będzie. To nie będzie bardzo znacząca zmiana, żeby nie było, bo to jest tak, jak ewoluowała chmura, nie?
+ Powoli, powoli, nie? A ludzie, którzy zaczęli ją od samego początku, dalej byli mocni, bo po prostu śledzili ten temat, nie?
+ Śledzili ten trend, nie? I to też widać, że tematy blockchainowe wyewoluowały troszkę już, nie?
+ Bo ja pamiętam parę lat temu, z 5-6 lat temu to był bardzo duży hype, że wszędzie musiał być blockchain. Nawet tam, gdzie nie był potrzebny, to musiał być blockchain.
+ Inwestorzy dawali po prostu kosmiczny hajs. Teraz już inwestorzy to lepiej rozumieją i mają świadomość, kiedy to ma sens, kiedy to nie ma sensu.
+ Albo przynajmniej powoli zaczynają mieć, mieć tą iluzję, że także wiemy, o co come on, nie?
+ I to powoduje, że już na przykład nie widzimy aż tylu projektów, że obowiązkowo blockchain jest i będzie w nich, nie?
+ A to też powoduje, że prawdopodobnie moim zdaniem za chwilę pojawią się takie projekty, które w sytuacji, kiedy będziemy mówili wprost, tu powinien być blockchain, nie?
+ Jak to się pojawi, to to będzie tak naprawdę ogromna rewolucja na rynku.
+ Tak. I wtedy się zacznie dopiero.
+ Tak. I wtedy tak naprawdę potrzebni są ludzie. I to znaczy, że jeżeli teraz ktoś zacznie się uczyć blockchainu, to blockchaina, to prawdopodobnie,
+ kurde, jak to się odmienia? Blockchain, blockchaina, blockchainu, chyba blockchaina. Chyba tak. Albo block... Spytamy polonistów.
+ Tak.
+ No, to jeżeli tylko tak naprawdę pojawią się takie potrzeby, to ludzie, którzy teraz się nauczą, będą potrzebni na 100%.
+ I zresztą to, no sam powiedziałeś, tak jak mówiłeś, nie? To już nie jest hype, nie?
+ Co jakiś czas pojawiają się jakieś takie gorące tematy typu NFT i tak dalej, które są wykorzystywane, no nie ukrywajmy, bardzo często,
+ żeby to był po prostu scam, nie? Dla wielu przypadkach, nie? Szybko zarobić hajs i tak dalej, nie?
+ Tak, no ale właśnie, no tutaj, właśnie ciągle jest ten ten jeszcze taki, te ryzyko, że trafimy na jakieś takie kiepskie rozwiązania w tym blockchainie.
+ I może to też trochę stopuje rozwój tej technologii, w sensie, żeby ona była jeszcze bardziej gdzieś tam rozpowszechniana,
+ bo w dalszym ciągu każdy, to znaczy może nie każdy, ale większość ludzi, którzy słyszą blockchain, słyszą krypto, to słyszą, o nie, krypto scam, nie?
+ No na tego mówię, nie? To jest to, co gadaliśmy, PR. PR jest tutaj trochę problematyczne. Natomiast tak long term, na długofalowo,
+ to blockchain się na stałe zagości już w branży AT. I teraz ciężko jest powiedzieć, który z tych blockchainów warto tak naprawdę tutaj się zapoznawać.
+ Jest Solana, która ostatnio zdobywa popularność i jednocześnie...
+ Ale oni mieli coś tam ostatnio, jakieś wtopy?
+ Tak, mieli wtopy, ale jednocześnie zdobywa popularność właśnie ze względu na wydajność, nie?
+ I teraz wiesz, to jest takie, że ciężko zdecydować, co trzeba, co tutaj wybrać. Natomiast bardzo często jest tak, że jeżeli rozumiesz jeden blockchain,
+ to pozostałe to jest zmiana języka. To jest tak, jak wiesz, jeżeli rozumiesz backend, to w sumie nie ma znaczenia, w czym będzie szkodzić.
+ Jeżeli rozumiesz frontend, to też nie ma znaczenia, w czym będzie szkodzić.
+ Natomiast mówię, to jest pewna nisza. Na pewno warto się w niej zainteresować, jeżeli ktoś chce tego typu tematy robić i czuje, że chce je robić.
+ Czyli probsujemy.
+ Tak, tak, jak najbardziej. Ja uważam, że to jest fajny kierunek, natomiast bardzo specyficzny dla wymagających konkretnego takiego obszaru, nie? Wiedzy i zainteresowań.
+ Dobra.
+ Super.
+ Ja, znaczy ja generalnie tak z mojej strony powiem tylko, że jeżeli chcecie się bawić AWS, blockchainem, to na AWS można sobie postawić prywatny i wtedy nie będzie się płacić aż tyle.
+ Linki tam Adam podlinkuje gdzieś.
+ Tak. Linki na www.aws.com.
+ No dobra, super. Czyli co? Ja ze swojej strony też polecam, że ludzie młodzi i nie tylko młodzi, bo to też jest taki trochę, nie nazwam tego przebranżowieniem, bardziej taka zmiana podejścia do tego, co robimy.
+ Jak najbardziej polecam, też widzę w tym przyszłość. Nie wierzę, że ona będzie wyglądać tak, jak to teraz wygląda.
+ Prawdopodobnie się coś zmieni.
+ Że będzie jakaś tam mała ewolucja lub może i nawet rewolucja, ale tak wszystko zmierza ku temu, żeby to się stało, w naszym web trzy na co dzień.
+ Dokładnie. To co? Dzięki wielkie za wysłuchanie nas przez te ostatnie dwadzieścia parę minut.
+ Standardowo zachęcamy do wysyłania wiadomości na podcast Małpa TSHIO, propozycji tematów, dodawanie komentarzy, lajków, donate'ów.
+ Tak, teraz Bitcoiny nam wyślijcie.
+ Tak, dokładnie. Bo trzymając się w temacie, gdzieś tam podrzucimy adres, pod który mają trafić.
+ Musimy coś przetestować, bo potrzebujemy hajsów.
+ Dokładnie. Natomiast też zachęcamy do dołączenia. Jeżeli interesują was właśnie tematy krypto, chcielibyście o tym z nami pogadać, to dołączenia na nasz Discord TSHIO/programowanko.
+ Dzięki czemu będziemy mogli po prostu jeszcze bardziej zgłębić te tematy i też pogadać z innymi specjalistami, którzy blockchainem się interesują między innymi.
+ Zawsze to w większym gronie raźniej.
+ Tak, więcej wiedzy w jednym miejscu.
+ Dokładnie. Więc dzięki wielkie i do usłyszenia.
+ Cześć.

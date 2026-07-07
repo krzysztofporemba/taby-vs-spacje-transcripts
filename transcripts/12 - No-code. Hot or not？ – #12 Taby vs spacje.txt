@@ -1,0 +1,425 @@
+ Witam Cię w podcaście "Tabby vs. Spacie".
+ Miejscu, gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef dział Frontends w The Software House.
+ Andrzej, dzisiaj mamy naprawdę gorący temat.
+ Na pewno jest bardzo gorący.
+ To low-code, no-code vs. custom development.
+ Dokładnie. Temat, który prawdopodobnie obróci nam branżę do góry nogami.
+ Czuję, że dzisiaj tu będzie prawdziwy ogień, wojna i może nawet łzy na zakończenie.
+ Nie, no myślę, że tak, że nie będzie, bo mamy dzisiaj super wsparcie.
+ Tak, dokładnie.
+ Dzisiaj zapraszamy tutaj wsparcie techniczno-biznesowe naszego CTO Marka Gajde.
+ Cześć chłopaki, witam wszystkich.
+ No, Marek, czy wiesz co to jest no-code i low-code?
+ To są rzeczy, które właściwie istnieją na rynku od wielu, wielu lat, ale nie wiedziałem, że one się tak nazywają.
+ Ja jeszcze pamiętam, jak ja byłem w liceum, to się bawiłem takim czymś, to się nazywało chyba Borland Delphi,
+ ale tych rozwiązań było dużo, tam był jakiś Visual Basic Studio.
+ No, ale to już zahaczasz trochę o programistów.
+ Dokładnie, dokładnie. Ja tutaj pamiętam inne rozwiązania, jak jeszcze w gimnazjum rysowałem moim ulubionym żółwiem, logo Comeniusz.
+ Tak, to też było, więc te rozwiązania, one się cały czas gdzieś tam przewijały.
+ To były takie rozwiązania mniej lub bardziej technicznie zaawansowane, gdzie można było coś sobie po prostu wyklikać.
+ No i tak sobie żyłem w błogie nieświadomości, sobie klikałem różne rzeczy, aż nagle chyba w zeszłym roku dopiero dowiedziałem się, że to ma swoją nazwę.
+ Jak wiadomo, jak coś ma swoją nazwę, to znaczy, że już jest na jakimś poziomie.
+ No właśnie. I z jednej strony mamy no-code, z drugą dowiedziałem się, że to są rozwiązania, które może łatwiej zrozumieć jako zero-code.
+ To jest tak naprawdę nazwa zastępcza.
+ To też ciekawe.
+ I low-code. I teraz jak one się mają do siebie, nie?
+ Bo tak z nazwy, to ja bym powiedział, że w zero-code w ogóle nie kodzimy, nie klapiemy żadnych tam linii, a w low-code coś tam jednak będziemy potrzebować.
+ I czym to się tak naprawdę będzie tutaj różnić?
+ Mi się wydaje, że low-code to przede wszystkim jest rozwiązanie jednak dla programistów, czyli tam jednak ma być programista, tylko ma nie wymyślać koła na nowo,
+ tylko jak najmniejszym effortem właściwie zbudować coś.
+ No ale jednak z założenia, że gdzieś tam pod spodem jest kod i że można to rozwijać jak tylko się chce.
+ Tymczasem no-code, wydaje mi się, że jest trochę inny target, to jest jednak target dla nieprogramistów.
+ Prawie co myślicie o tym?
+ Przez nieprogramistów rozumiemy, że nie wiem, na przykład mógłbym pojechać do mojej babci, otworzyć jej taką aplikację.
+ Powiedzieć babciu, zrobić sobie stronkę.
+ Ja myślę, że to trochę za daleko pojechało, że jednak to musi być osoba chociaż trochę techniczna,
+ czyli taki bardziej zaawansowany użytkownik tego komputera niż osoba, która kompletnie nie ma żadnego pojęcia,
+ czyli osoba trochę techniczna z dobrym mindsetem, ale nie potrafiąca oprogramować.
+ Wtedy to no-code ma jakieś tam powodzenie.
+ Natomiast ten low-code ja bym jeszcze dodał, że tak jak Marku powiedziałaś, to jest narzędzie, ale tutaj już musimy coś programować.
+ Czyli możemy customować te rozwiązanie, które dostaliśmy od dostawcy tego narzędzia, tego low-code'u.
+ No właśnie dostawcy, bo może trochę nam się odświeży ta dyskusja, jeżeli dodamy ten aspekt narzędzi.
+ Co z takich popularnych systemów jest np. low-code'em?
+ Bo wydaje mi się, że lepiej zacząć od low-code'u i potem przejść do tych bardziej abstrakcyjnych rozwiązań.
+ Co to może być? Np. to może być Amplify.
+ Dokładnie.
+ Retool.
+ O, tak będziemy sobie strzelać teraz po jednym.
+ Po Adam, twoja kolega.
+ Właśnie moje wszystkie wyeliminowaliście.
+ Nie, ale jest Amplify, jest Retool.
+ Wiele rozwiązań typu, takich jak Hasura, to też jest low-code.
+ Bo w większości wypadków tak naprawdę nie trzeba nawet nic setupować, to po prostu działa.
+ Jeżeli potrzebujecie, to można to zmodyfikować.
+ Ale tutaj też dobrym przykładem mogą być spreadsheet'y od Google'a, gdzie też możemy dodawać swoje skrypty.
+ No, tak, dokładnie.
+ Czy to już jest low-code? Gdzie jest ta granica?
+ Bo tak naprawdę to wszystko w tym momencie można nazwać low-code'em.
+ A WordPress np.?
+ No, w sumie...
+ Mam na to swoje określenia, ale...
+ Ja bym tutaj powiedział inaczej, że skoro WordPress jest low-code'em, to znaczy, że Notion też by było low-code'em, a Notion jest jednak uznawane za no-code.
+ Tak.
+ Znaczy, w momencie, jeżeli mamy miejsce, gdzie możemy dodawać skrypty, które modyfikują działanie tej aplikacji, którą robimy, możemy tam po prostu coś własnego zaprogramować.
+ Nie jesteśmy ograniczeni dostarczonymi, nie wiem, szablonami, kontrolkami przez wytwórcę tego rozwiązania.
+ To w tym momencie to już chyba będzie ten low-code, nie?
+ Tak naprawdę dla mnie wszystko, co...
+ Fajnym przykładem może być moim zdaniem retool, bo retool technicznie ma kontrolki, nie?
+ To jest narzędzie, dzięki któremu możemy budować właśnie takie aplikacje wewnętrzne, jakieś takie proste panele administracyjne i tak dalej.
+ I mamy dostępną pełną, pełny zestaw kontroler, na przykład do budowania tabelek, paginacji, wyszukiwania, jakieś inputy, formularze i tak dalej, i tak dalej.
+ Natomiast komunikacja między nimi w dużym stopniu, po pierwsze opiera się na budowaniu jakiegoś tam customowego SQL-a, co już samo w sobie wymaga jakiegoś tam aspektu wiedzy.
+ A po drugie, żeby zrobić bardziej zaawansowane rzeczy, to nie dość, że mamy taką możliwość, to raczej jest to zalecane znajomość JS-a.
+ Bo tak naprawdę wszystko, co tam mamy pod spodem, to dalej jest typowy JS, którego możemy wykorzystać, żeby tę aplikację połączyć.
+ Więc tak naprawdę te narzędzia low-codeowe, to one mają za zadanie sprawić, żebyśmy, tak jak Maria powiedziała,
+ żebyśmy nie wymyślali po raz kolejny tego samego, tylko tak naprawdę bardziej robili za ten klej pomiędzy nimi, żeby to połączyć w jedną wielką całość.
+ A nie, żeby znowu spędzać czas na to, żeby po raz kolejny budować ten widok tabelki, paginacji, scrollowania i tak dalej, i tak dalej.
+ Tak, tak jak tutaj rozmawialiśmy też przed wejściem na antenę, my jesteśmy trochę, mamy takie spaczenie zawodowe, bo my jesteśmy programistami.
+ Więc my prawdopodobnie preferujemy widzieć gdzieś kod, a nawet jak go nie ma, to my czujemy ten kod pod maską.
+ Ja w zeszłym tygodniu się trochę bawiłem takim rozwiązaniem Bubble, bardzo popularne, i nie umiałem wyjść z tego myślenia, że tam pod spodem jest jakiś kod.
+ Jak tylko coś klikałem, to myślałem, o, a tutaj SQL-ka się wstawia, o, a tu kontroler coś tam serwuje, tak?
+ I wydaje mi się, że dlatego właśnie to są narzędzia dla programistów, te low-code'owe, że one jednak pokazują, że tam jest jakiś kod i w tym programiscie czuje się bezpiecznie.
+ OK, tu jest kod.
+ Masz nad tym trochę kontroler.
+ Tak, a ten no-code to jednak jest właśnie coś takiego, że nawet może lepiej jest nie wiedzieć o tym, co się tam pod maską dzieje i że istnieje coś takiego jak kod.
+ Dokładnie.
+ Tak, żeby teraz to nie zabrzmiało bardzo źle, mam chrześnicę i ileś razy przeszła do mnie właśnie z jakimiś takimi aplikacjami, gdzie coś tam z bloczków sobie budowała.
+ Ma wujka, który programuje i o tym wie, więc wykorzystuje to tam na stu procentach.
+ Przychodzi do mnie wujek, wujek popatrz, tutaj nie działa, zrób mi coś.
+ Teraz wyobraźcie sobie mój problem, jak przychodzi do mnie siedmiolatka w programie, w którym ona wymiata i wie, że ja jestem programistą, czyli takie rzeczy to dla mnie chylę powszedni.
+ Dostaje system i tak patrzę na niego i mówię, gdzie to jest kod.
+ I zostałeś pokonany przez Scratcha lub cokolwiek innego.
+ Nie, zostałem pokonany przez Scratcha albo inne aplikacje właśnie takie pozwalające budować, tylko przez to, że jednak tym mindsetem trochę inaczej patrzyłem na to.
+ Czyli chcesz powiedzieć, że no code nie jest dla programistów?
+ Powiedziałbym, że nie dla wszystkich, bo są osoby, dla których to będzie super fajne.
+ Natomiast co by nie mówić, to też jest, to jest trochę inny poziom.
+ To jest poziom, gdzie bardziej skupiasz się na tym, co chcesz osiągnąć, niż na tym, jak to osiągniesz.
+ Dobra, ale czy to też nie jest takie właśnie trochę spaczenie Marka, który sobie uruchamia aplikację no code'ową do budowania aplikacji?
+ I ja się założę, że Marek nie zrobił żadnych instrukcji, tutoriali i tak dalej, tylko ja tego nie ogarnę?
+ Kto normalny czyta instrukcje? Jak składasz meble z Ikei, to nie też? Przeczytam. Dokładnie.
+ Programiści nie czytają instrukcji. Programiści działają. Dokładnie. Prawdziwy programista patrzy na wymagania.
+ I klika w no code'zie. I klika w bablu.
+ Ja oglądałem filmiki tam instruktażowe, które były na stronie. Problem w filmiku jest taki, że nie można zrobić kopii w klej.
+ Zresztą właśnie to mi bardzo brakowało, że w no code'zie nie da się zrobić kopii w klej, ponieważ nie ma czego skopiować.
+ No to w sumie racja. Stack Overflow nie będzie działać.
+ To musi być specjalny Stack Overflow dla no code'a.
+ Czyli w tym momencie mamy niszę.
+ Ale to jest też coś, czego mi brakowało, ponieważ tam jest taki mini marketplace, gdzie można teoretycznie sobie jakiś taki moduł ściągnąć,
+ ale w porównaniu z tym, co oferuje GitHub na przykład, te wszystkie rozwiązania, które jednak są w normalnym codzie nazwijmy to.
+ No to one niestety odpadają. To trzeba jednak mieć na uwadze.
+ No tak. No tutaj każde te rozwiązanie no code'owe narzuca nam pewnego rodzaju ograniczenia,
+ których musimy być świadomi podejmując decyzję, że będziemy robić w tym aplikację.
+ Znaczy właśnie te ograniczenia moim zdaniem można też wykorzystać trochę na swoją korzyść.
+ No bo też rozmawiamy pewno raczej o tworzeniu jakiejś wersji MVP, jakichś z tych prototypów.
+ O tym pewnie za chwilę sobie jeszcze porozmawiamy, do czego to się nadaje, do czego nie.
+ Ale ograniczenia tego rodzaju, one często bywają dobre.
+ Ja kojarzę też z przeszłości kilka projektów, które robiliśmy na mniej lub bardziej customowych rozwiązaniach
+ i też pewno wiecie jak to wygląda. Jak się buduje coś od podstaw na przykład jakiś sklep.
+ No i teraz na przykład jakiś klient mówi no a moglibyście tutaj jakby zrobić tak,
+ że nie wiem, a się konfiguruje jednak tą paczkę tam względem rozmiaru.
+ Coś tak myślę, a to jest trudne. Dobra, dobra, zrobię ci to. Dobra.
+ Dwa dni. Dwa dni później po co ja to powiedziałem.
+ Kurde trzeba by powiedzieć, że się nie da, nie. A jednak jak jest na przykład gotowe rozwiązanie,
+ na przykład takie e-commerce'owe, to często jest tak, że mówimy no nie tutaj nie ma takiej opcji.
+ Tutaj po prostu nie ma takiej opcji i skończy dyskusji.
+ Aha, dobra, nie ma takiej opcji, to musimy wymyślić coś innego.
+ I to nas posuwa do przodu z projektem po prostu, bo tak to możemy spędzić bardzo dużo czasu
+ na jakiejś głupocie, która nie jest wcale aż taka ważna.
+ Zamiast po prostu postawić przed faktem dokonanym, że tego się po prostu tutaj nie da zrobić i jedźmy dalej.
+ No, ale ja się zgadzam, to jest dokładnie, to nawet współpraca wewnątrz zespołu wygląda trochę inaczej,
+ kiedy używamy narzędzi, które narzucają ograniczenia.
+ Bo wtedy po prostu powiemy, ok, to musi wyglądać tak i tak, możemy mieć tylko, nie wiem, taki typ paginacji,
+ te tabelki muszą działać tak i tak i nie ma innej opcji i musimy się dostosować do tego.
+ To jest taki koszt, który musimy zapłacić za to, że prawdopodobnie te aplikacje zrobimy szybciej.
+ No, taka jest prawda.
+ Ale poruszyłeś tutaj też fajny aspekt, Adam, temat zespołu.
+ Jak to się ma w takim przypadku takiego no-code'u, żeby pracować tam zespołowo?
+ Robiliśmy też jakiś research i dla mnie to nie wygląda jakoś tak obiecująco, że możemy posadzić 5 osób
+ i które nam wyklikają tą aplikację.
+ No właśnie jak tak przeglądam, to wychodzi na to, że to jednak jest narzędzie dla samotnych wilków,
+ co wcale nie musi być złe.
+ Tak, ja nie mów, że to jest złe, tylko…
+ Tylko natomiast trzeba być świadomym, że jeżeli będziemy chcieli budować jakieś właśnie narzędzie,
+ jakieś rozwiązanie w oparciu o no-code, bo low-code to jest troszkę inna historia, nie?
+ Tak, to zupełnie normalne.
+ No-code to prawdopodobnie to będzie jedna osoba, która będzie odpowiedzialna za dany projekt,
+ za jego tam wyklikanie, poustawianie, konfigurację i tak dalej.
+ Natomiast można powiedzieć, że to taki trochę full stack w tym momencie.
+ Taki full stack.
+ No tak, tutaj problem jest też prawdopodobnie z mergowaniem tego w razie czego.
+ Tak, w kodzie mamy dosyć mocno rozbudowane mechanizmy repozytoriów kodu,
+ które jak sobie teraz myślę, dają nie tylko możliwość kolaboracji, ale też patrzenia w przeszłość,
+ co też się często zdarza, tak? Blamy, a ogólnie całą historię…
+ No tutaj blamiś tylko siebie.
+ Ale spadz na to, ze wszystkich możliwych rzeczy, które dają repozytoria,
+ na raz wysągnął blame.
+ Bo to jest oczywiście po to, żeby zobaczyć kto pisał dany fragment i móc iść do tej osoby,
+ się spytać co autor miał na myśli w danym przestrzeni.
+ To nie ja nazwałem to blame, ale tutaj nie mamy rozumiem takiego systemu repozytorium,
+ który w ogóle jest w stanie nam prześledzić historię tego, w jaki sposób to było budowane,
+ a to często też jest istotne jednak, jak my na przykład przejmujemy kod od innej firmy,
+ to nie patrzymy tylko na stan faktyczny kodu w tej sekundzie,
+ tylko też patrzymy na komity, jak to wyglądało na przykład w przeciągu roku
+ i na przykład patrzymy, że o, a ten moduł to od dwóch lat nikt tutaj nawet jednego komita nie zrobił.
+ To jednak jest ważna informacja.
+ No wydaje mi się, że właśnie w tym, w no code'ach na pewno tego nie ma.
+ Zresztą to jest też powód, dla którego w przypadku tworzenia infrastruktury,
+ wszyscy albo duża część firm odchodzi od tego, żeby klikać na rzecz właśnie infrastructure as code,
+ bo wtedy możemy to wrzucić sobie do repozytorium i mieć dokładną historię, co kiedy, jak było zmieniane.
+ Poza tym to jest tylko po prostu panel, który niestety, no ale nie zobaczymy, co tam było zmienione.
+ Po tym względem te spreadsheet'y są fajne, bo jednak tam historia jest.
+ Ale tam jest historia, wiesz, pracy, nie, a nie historia pisania skryptu, nie?
+ Także tego by nie było.
+ Dokładnie, bo to jest to samo, nie wiem, jak weźmiesz jakiegoś klikapa, notion itd.
+ i możesz sobie pobudować te formularze, wszystko poustawiać, ale nie masz tam historii budowania tych formularzy, nie?
+ Nie masz tych zmian, masz, okej, jak ktoś na tym pracował, nie?
+ Dobra, a tu sobie trochę ponaczekaliśmy tak na start.
+ A jakie są zalety? Czy to w końcu warto, nie warto? Wiem Andrzej, że ty jesteś wielkim fanem.
+ Czy to od razu takim wielkim, znaczy ja uważam, że to jest spoko.
+ Tak żebyście wiedzieli, Andrzej nam powiedział, że zaraz po tym nagraniu będzie budować aplikację w Bablu.
+ Tak powiedziałem.
+ Bo przejrzał tutorial.
+ Znaczy nie przejrzałem tutoriala, ale Marek.
+ A to ty też nie.
+ [śmiech]
+ Nie no, inaczej. Uważam, że to jest super rozwiązanie do prototypowania, do robienia MVP,
+ do sprawdzania pomysłów, czy w ogóle nasz biznes ma sens.
+ Także do takich rozwiązań ekstra, nie?
+ Dopóki to się odpowiednio skaluje, dopóki nie wydajemy na to milionów, bo pewnie w pewnym momencie,
+ jak dojdzie wszystkie integracje itd., setki tysięcy użytkowników, to te koszty mogą być po prostu ogromne.
+ Do takiego czegoś uważam, że rewelacyjne rozwiązanie.
+ Ale nie wiem właśnie, czy można by było z tego coś wyciągnąć w późniejszym etapie rozwoju naszego produktu.
+ Okej, mamy MVP i w idealnym świecie oczywiście zawsze oramy MVP i budujemy aplikację już nie popełniając tych wszystkich pierwotnych błędów.
+ Nigdy tak się nie dzieje.
+ [śmiech]
+ Więc do takich rozwiązań jak najbardziej.
+ Wydaje mi się, że bazę danych na pewno można wyciągnąć.
+ Wydaje mi się, że tak.
+ I to jednak jest najważniejsza taka rzecz. No i know-how właściwie.
+ Tak.
+ To programowanie w małej części skupia się na tworzeniu linii kodu.
+ Chociaż znam też ludzi, którzy taką właśnie metrykę wprowadzają.
+ Ile linii kodu tak wydajne jest programista.
+ Ale tak naprawdę to najczęściej jest to jednak kwestia wymyślania, obczajania, uczenia się w jaki sposób coś zrobić.
+ Niż potem tego końcowego wklepania tego w klawiaturę.
+ Ale wydaje mi się, że gdybyśmy jednak w większości projektów zgubili cały kod,
+ to moglibyśmy go bardzo szybko odtworzyć właściwie z głów ludzi, którzy to pisali.
+ Chyba, że jest to jakiś tam, nie wiem, bug, jak skomplikowany algorytm.
+ To takie rzeczy jest ciężej odtworzać.
+ Natomiast, no nie ukrywajmy, 90% aplikacji, które tworzymy to są jakieś krudy ostatecznie.
+ Jakieś zwyczajne API, że strzel, tu zapisz do bazy i tak dalej.
+ W większości aplikacji można coś takiego sprowadzić, przynajmniej w tym podstawowym, początkowym etapie.
+ Potem, jak się skalują, to pojawia się ten aspekt architektury bardziej zaawansowane i tak dalej, i tak dalej.
+ I ja bym tutaj trochę rozdzielił te tematy no-code, co z tego można wyciągnąć i low-code.
+ Nie wszystkie no-cody, jasne, wyciągniemy bazę, nie?
+ Natomiast ich największą wartością jednak jest to, że będziemy mogli coś pokazać.
+ Taki, no siedzimy tutaj, wiemy, jak wygląda typowy development.
+ Taki najbardziej podstawowy, najmniejszy możliwy zespół, jakim się buduje jakąkolwiek apkę, to zazwyczaj jest back-end 1, front-end 1.
+ Jakiś designer, jakiś QA, często project manager, nie?
+ Do tego, jeżeli nie mamy umiejętności DevOpsowych, skili, to potrzebujemy chociaż częściowo jakiegoś DevOpsa, nie?
+ I to już jest sześć osób.
+ Teraz, no, wiemy, jakie są stawki średnie w IT.
+ I teraz, jak ktoś to policzy, że chce zbudować prosty panel administracyjny, naprawdę prosty,
+ który prawdopodobnie zajmie takiemu teamowi zaprojektowaniem i tak dalej, 2-3 miesiące 6 osób, kontra, no, zbudowanie tego z gotowych klocków, nawet 2 miesiące jednej osoby,
+ no to na tym etapie prawdopodobnie nawet ja bym się na to zdecydował, nie?
+ Że to może mieć sens, po to, żeby zweryfikować wizję biznesową na przykład.
+ Tak, dokładnie, bo to najważniejsze, chyba pierwsze i najważniejsze pytanie.
+ Jaki problem my chcemy tą aplikacją rozwiązać, nie?
+ Jeżeli ten no-code czy low-code nam zapewni rozwiązanie tego problemu, chociażby w tych 80-90%, żebyśmy mogli sprawdzić to, to czemu nie?
+ Natomiast właśnie low-code to jest moim zdaniem trochę inna historia, bo są narzędzia typu low-code jak retool, które bardziej skupiają się na kontrolkach,
+ a są narzędzia typu low-code jak Amplify, które, powiedziałbym, że są o wiele bliżej kodu mimo wszystko niż tak naprawdę tworzenia kontrolek.
+ To pomimo, że Amplify ma te świetne feature, że z figmy konwertuje ci na komponenty, ale to dalej wygeneruje ci na końcu kod, który możesz zmieniać.
+ Tak, tak.
+ I to są tak naprawdę, to jest taka dość duża różnica, że te narzędzia low-code one mają w sumie sprawić, żeby nie musieć klepać tego kodu,
+ który, Marek, powiedziałeś, że łatwo jest stworzyć, no bo taka jest prawda, jeżeli coś się da zautomatyzować, to czemu tego nie automatyzować, nie?
+ Natomiast ostateczne połączenie i tak będziemy musieli my zrobić. Co innego z no-code?
+ Tak jak powiedziałeś o tym teamie, to właśnie prawdopodobnie taki team, pytanie czy musiałby zostać, tak?
+ No bo project manager może jednak powinien być dalej, tak, designer, w sumie też, QA, no warto, żeby jednak ktoś może to przetestował,
+ więc właściwie team mógłby być bardzo podobny, zbliżony, tylko zrobiliby to po prostu o wiele, wiele szybciej.
+ Tak, prawdopodobnie to by było, team prawdopodobnie wyglądałby podobnie, jasne, w szczególności te supportujące elementy,
+ natomiast, no, patrząc na to, że mamy gotowe elementy, to...
+ Tak, i bardzo, bardzo mocno ograniczone, czyli designer nie poszaleje, bo on będzie bardziej takim UI/UX ekspertem,
+ który nam poukłada te wszystkie elementy, tak, żeby to miało ręce i nogi.
+ QA nie będzie musiał testować każdej kontrolki z osobą, bo one są gotowe i przetestowane, nie?
+ Więc ta praca powinna być dużo łatwiejsza w tym momencie dla nich, albo i trudniejsza, na przykład dla takiego designera,
+ gdzie nagle dostanie masę ograniczeń i nie będzie mógł, wiesz, rozwinąć skrzydeł i pokazać skumst swoich umiejętności i wiedzy,
+ tylko będzie musiał się dostosować do danego rozwiązania.
+ Coś w tym jest, bo pamiętam, jak mieliśmy projekt z XJS, ile czasu zajęło nam w wytłumaczeniu, a jakie są ograniczenia.
+ Tak, więc jeżeli budujemy takie MVP na początku, to to jest zaleta, tak, z czasem może stać się to wada,
+ jeżeli rzeczywiście potrzebujemy gdzieś wzbić się na wyższy poziom, to może się okazać, że to będzie za mało,
+ ale do takiej walidacji rynku wydaje mi się, że te rozwiązania są idealne.
+ Zwłaszcza, że rynek najczęściej nas zeskakuje, to jest coś, co ja próbuję wszystkim moim klientom tłumaczyć
+ i oni do końca nie chcą wierzyć, a potem jakby sami się muszą niestety przekonać, czyli że jak wejdziemy z tym projektem na rynek,
+ to sami się zaskoczymy, czego ludzie oczekują, czego ludzie potrzebują i ten system bardzo często zmienia się kompletnie.
+ Po kilku latach nawet, my wracamy czasami do jakiś tam ustaleń z kontraktu, patrzymy, jaka była pierwotna specyfikacja
+ i to zawsze jest dla mnie tak, jakbym patrzył na swoje zdjęcie sprzed szkola trochę, czyli tak, a to naprawdę jestem ja.
+ I to naprawdę projekty IT ewoluują strasznie szybko i w taki rynek, w którym bardzo, bardzo jest ciężko go przewidzieć,
+ więc ten pierwszy system najlepiej jest jak najszybciej wypuścić tak naprawdę, nie pastwić się nad nim za bardzo, czy tak, a może siak,
+ tylko po prostu zacząć robić i wtedy sami zobaczymy, że właściwie za chwilę musimy to wszystko zmieniać,
+ bo jednak ludzie oczekują czegoś innego i to jest ten taki podejście Lean Development się nazywa
+ i te narzędzia no code są do tego idealne.
+ I to co jest fajne, to praktycznie na każdej warstwie jest jakaś opcja no code.
+ Bubble to są głównie aplikacje webowe, coś tam mobilka, ale mamy też narzędzia stricte do apek natywnych mobilek.
+ Jest na przykład coś takiego jak draft bit, co dosłownie pozwala budować nam apkę mobilną.
+ Również właśnie z takich klocków poskładać sobie na iPhone'y, na iOS, na Android'y też.
+ Windows Phone jeszcze jest? Nie, chyba już nie ma.
+ Ale to tak na pewno te dwie główne platformy bez problemu możemy budować.
+ Analogicznie jak w Bablu poskładać sobie po prostu flow i wypuścić czasową wersję apki.
+ Nie wiem czy wiesz Adam, ale w Bablu na przykład można też zrobić samą API na backendzie.
+ Jest tam taka opcja, nie korzystałem, ale widziałem tam w wielu checkboxach, które są dostępne, że można sobie wyklikać samo API, a front zbudować.
+ Czyli jednak node nie będzie bezpieczny.
+ Czyli teoretycznie można by sobie zbudować tam aplikację całą, później zostawić tylko API, dorobić porządny front
+ i potem może kiedyś zmienić to API na coś innego.
+ To może zróbmy porządne API, a wymieńmy sobie potem front.
+ Tak, a to właśnie jest moje przewrotne pytanie do Was.
+ Czy uważacie, że łatwiej jest wyklikać sobie backend, czy łatwiej wyklikać sobie frontend?
+ Wiadomo, że to zależy.
+ Szczerze, jeżeli większość tych systemów bazuje na prostej zasadzie, klikamy sobie model bazy danych.
+ Jeżeli mamy bazę danych, to naprawdę są świetne narzędzia do tego pod warunkiem, że nie będziemy chcieli robić czegoś mega skomplikowanego, zaawansowanego, skalowalnego,
+ które od razu robią z bazy danych API taki pełnek rudowe.
+ To co prawda będzie miało pewne ograniczenia w przypadku frontendu na przykład, że w inny sposób musicie się do niektórych danych dobierać,
+ bo nie będzie wyspecjalizowanych endpoints i tak dalej.
+ Natomiast szczerze podejrzewam, że łatwiej jest wyklikać backend dla takiej aplikacji rudowej niż frontend.
+ Tak, bo jeszcze potem pamiętnie, że te frontowe aplikacje, znaczy ta część frontowa tych aplikacji no code, ona ma bardzo dużo ograniczeń.
+ Ilość, mnogość rozwiązań takich low code dla backendu, hasura, postgres, postgraph, QL, wszystkie te narzędzia tak naprawdę na podstawie bazy wystawiają ci API.
+ A teraz ile mamy narzędzi, które na podstawie figmy tworzy ci UI? Ja znam jedno.
+ No, tak myślę, czy oprócz tego Amplify'a coś by się jeszcze znalazło. No pewnie coś by się znalazło, ale...
+ Pewnie jest, ale to nie jest, widać, że nie jest aż tak popularne, gdzie wszystkie te backendowe są popularne.
+ Więc to raczej pokazuje, że będzie łatwiej stworzyć nam backend.
+ No, czyli front jest bardziej bezpieczny.
+ Właśnie, kto tak naprawdę jest bezpieczny? Czy deweloperzy mogą się przygotowywać na to, że już za chwilę nie będą potrzebni?
+ To jest bardzo dobre pytanie. Nie, ja myślę, że nie. Ja to nie wiem, czy może kiedyś tak się stanie, ale na dzień dzisiejszy nie jesteśmy w stanie
+ low codem czy no codem zastąpić wszystkich customowych rozwiązań. To nie jest jeszcze na tyle elastyczne rozwiązanie, żeby nas już ratowało.
+ Te ograniczenia, które tam są, jednak mogą szybko nas sprowadzić na ziemię w przypadku jakichś dużych aplikacji itd.
+ Wydaje mi się, że to też zależy od właśnie poziomu umiejętności i gdzie to bardziej w stronę tego, że programista to jednak jest wysoko wykwalifikowany inżynier.
+ Tak, mamy tutaj taki podział. Jeszcze 10 lat temu było pełno firm, które robiły na przykład stronki na WordPressie.
+ Tam też siedzieli programiści i trzaskali jednego WordPressa za drugim albo na jakichkolwiek innych, takich CMS-owych rozwiązaniach.
+ Robiło się po prostu, stronki były też firmy, które właściwie tylko w tym się specjalizowały i jechały jak z fabryką.
+ Teraz te rozwiązania, nie tylko WordPress, VIX, One on One i te wszystkie inne rzeczy, one są tak proste w klikaniu.
+ To są takie no-cody, takie właśnie tylko do stron, że ludzie sami to robią. Dział marketingu to wyklikuje,
+ albo designer, moja koleżanka ostatnio sama sobie wyklikała coś takiego.
+ Dlatego już nie ma potrzeby programistów, więc w związku z tym ludzie, którzy się trudnili tym, już musieli sobie poszukać czegoś innego.
+ Albo iść wyżej albo zmienić branżę, więc ten rynek jest zawsze odcinany trochę od dołu.
+ Czyli te wszystkie takie mniej kwalifikowane czynności, które trzeba wykonywać, one po prostu odpadają, zostają zamieniane na automaty.
+ Więc nie mówimy tutaj o tym, że na pewno w ogóle zawód programisty przestanie istnieć, tylko możliwe, że zostanie on gdzieś tam od dołu przycięty.
+ Po prostu te proste rzeczy zostaną przenioszone do innej grupy.
+ No co, prawda, jest taka, ktoś musi te no-code'owe rzeczy zbudować. Tak, na samej górze mamy tych ludzi, którzy budują te rozwiązania no-code,
+ a to jednak wymaga dosyć dużej wiedzy, bo to jest już kompletny abstrakt, to już jest tworzenie właściwie takiego framework'a.
+ Czyli to jest tak naprawdę wykminienie, że musisz wiedzieć jak to zakodzić od strony takiej programistycznej, bo pod spodem, pod tymi bloczkami jednak jest dość rozbudowany kod,
+ a z drugiej strony to musisz teraz to przekształcić w jakąś serię komponentów, które będą na tyle intuicyjne i które jeszcze się będą jakieś procesy, workflow i tak dalej.
+ Więc wydaje mi się, że duża część osób, duża część developerów może w którymś momencie iść w tym kierunku.
+ Natomiast tak jak powiedziałeś, też im bardziej się specjalizujemy, im bardziej tak naprawdę idziemy w taki software engineer, a nie software developer, tym bardziej tak naprawdę
+ tak trochę odchodzimy od tego kodu, bo duża część naszej pracy w którymś momencie to już jest taka praca koncepcyjna, wymyślanie jakich rozwiązań, jakie rozwiązania wykorzystać.
+ To między innymi ktoś będzie musiał na jakimś etapie zdecydować, czy bardziej wartościowe dla danego projektu jest użycie no-code'u albo no-code'u, czy jednak zrobienie custom'a.
+ I ja widzę, że to tak naprawdę będzie moim zdaniem taka odpowiedzialność właśnie tych mocniejszych developerów, którzy zostaną, a zawsze część z nas będzie mogła się przekwalifikować na no-code.
+ No właśnie na pewno, bo rozmawialiśmy o tym, że jak to już jest spadczone programowanie.
+ Ten mindset można zawsze zmienić.
+ Ale a pytanie jeszcze, myślicie, że będzie coś takiego jak takie hybrydowe połączenie tych no-code'ów z custom'owym...
+ A czy to nie jest właśnie no-code?
+ Ale nie, okej, ten no-code to jest jedna rzecz, ale właśnie na zasadzie, nie wiem, wyklikałem sobie tu formularz, tu mam jakiś kawałek czegoś,
+ ale na przykład duża część panelu będzie możliwa, żeby nie wiem, osadzić tam swoją aplikację, albo w drugą stronę swoje aplikacje osadzić tą aplikację no-code'ową.
+ Moim zdaniem to będzie możliwe.
+ Patrząc na to, jak działają teraz nie wiem, jakieś micro front-end'y, nie zdziwię się, że jest możliwość osadzenia na przykład Bubla w aplikacji.
+ W swojej aplikacji, nie? Jako jeden, dwa widoki, nie?
+ Mieliśmy do czynienia z takim pomysłem, żeby na przykład panele Power BI'owe osadzać w aplikacji front-end'owej.
+ I to też się da zrobić, a Power BI też jest swego rodzaju takim trochę pomiędzy no-code, low-code, coś w tym stylu, nie?
+ Na stronie Hasury jest szereg świetnych artykułów o tym, jak ze wszystkimi no-codami Hasura się łączy.
+ I budując właśnie takie rozwiązanie hybrydowe, gdzie całe API, cały back-end pochodzi właśnie z zewnętrznego źródła.
+ Ta aplikacja jest bardziej odbiorcą danych i ma jakiś taki, nazwijmy to, swój własny stan i tam przetwarza sobie te dane.
+ Więc moim zdaniem taki fajny kierunek to będzie trochę budowanie aplikacji dosłownie z klocków,
+ ale przez klocki mam na myśli nie pojedyncze komponenty, tylko takie klocki całościowe, nie?
+ Że tutaj do API używamy na przykład Hasury, tutaj używamy Bubla do tej części front-end'u, do panelu administracyjnego bierzemy retoola.
+ Nie składamy sobie to w całość tak, żeby zaoszczędzić dużo czasu, a te najbardziej takie kluczowe, domenowe aspekty po prostu chodzimy customem.
+ Czy to jest dla mnie takie już programowanie na wyższym poziomie?
+ Jeżeli spojrzymy na normalne programowanie, to właściwie też się sprowadza do tego, jakich użyjemy bibliotek.
+ Właściwie czym polega doświadczenie programisty? Głównie na tym, że wie, że są pewne rzeczy dostępne i wie jakie mają ograniczenia, a jakieś nie mają ograniczenia.
+ I potem dobiera tak naprawdę sobie rozwiązania, które gdzieś tam inkluduje w projekt, potem próbuje jakoś skleić, a to czego brakuje dopisuje customem.
+ Więc tutaj właściwie robimy dokładnie to samo, tylko na trochę wyższym poziomie.
+ Dokładnie, ale to prawdopodobnie jest przyszłość.
+ To jest coś, co zauważyliśmy tutaj nawet u nas wśród bardziej doświadczonych deweloperów.
+ Kiedyś był taki mega hate na używanie tych no-codeowych, no-codeowych rozwiązań, a nagle po paru latach sami przechodzą i pytają się, co możemy zrobić, żeby wyciąć ten czas,
+ który tracimy po raz dziesiąty na dwudziesty na robienie tego samego, tylko wykorzystać jakiegoś gotowca, którym jest zazwyczaj no-code.
+ To prawda. Mi się też wydaje, jeżeli to się da tak szybko wyklikać, że też warto jest, może nawet zrobić taką hybrydę, w sensie najpierw pokazać sobie lub klientowi taki prototyp przed zakładzeniem tego.
+ Wydaje mi się, że to nawet może być duże, bo to, na czym my tracimy najwięcej czasu najczęściej, to jest naprawianie czy zmienianie tego, czego dzisiaj nie zrozumieliśmy wcześniej.
+ To jest jakby druga część, że my pokazujemy coś klientowi, mimo że nawet były designy, nawet były jakieś dokumentacje mniejsze, lepsze.
+ To i tak koniec końców, jak odpalamy coś live, to się okazuje, że to jednak nie do końca jest to, co miało być i trzeba to zmieniać jeszcze raz.
+ Więc pytanie, czy nie lepiej jest w takim razie na początku, uważaj, na najszybki prototypik w no-code pokazać, to będzie coś takiego, OK?
+ No, właśnie, bo wiesz, czy ten no-code to nie mogą być takie wireframy, wiesz, programy.
+ Interaktywne wireframy.
+ Dokładnie, wiesz, teraz designerzy robią wireframy, zatwierdzamy, robimy design.
+ Mamy też jakieś cepliny, ale to dalej jest wszystko tak, wiesz, taki positive path, tak zrobione, że klikasz sobie bardziej jak slajdy, to działa tylko tak trochę zwirtualizowane.
+ A tutaj nagle można by było mieć całą aplikację.
+ Więc od razu pojawia się pytanie, kto tak naprawdę powinien te rzeczy, te prototypowe no-codeowe, kto waszym zdaniem powinien to budować?
+ Tech designer.
+ Więc w internecie krąży takie ciekawe określenie, które się nazywa citizen developer.
+ Tak.
+ I to możecie sobie wszyscy poguglać, rzeczywiście coś takiego jest i to jest właśnie taki w prawie jest taka osoba, która się nazywa paralegal, czyli osoba, która zna się na prawie, ale nie ma dyplomu.
+ Też oglądałem suits, więc.
+ I czy tu właśnie jest taki para technical, czyli ktoś taki, kto tak naprawdę ma taką smykałkę technologiczną, ale nie do końca chce siedzieć w kodzie.
+ No właśnie dla mnie to by była idealna osoba, ktoś, kto ok, chciałbym budować aplikację, ale nie mam takiej smykałki, żeby po prostu przez całą tą algorytmikę mieć tak naprawdę tutaj opanowaną te wszystkie składnie językowe i tak dalej.
+ Tylko chcę po prostu mieć taki wyklikać szybki efekt, zobaczyć jak to działa i tyle.
+ No to idealnie by było tak, żeby to był trochę designer, trochę BA i trochę programista.
+ Dokładnie. To teraz Andrzej, kiedy już ten, kiedy już zebrałeś wymagania, to teraz musimy stworzyć ofertę.
+ No i właśnie.
+ No code developer.
+ I pytanie, czy nie trzeba w tym ogłoszeniu napisać, że mile widziany brak doświadczenia w kodowaniu, tak?
+ Tak.
+ Żeby czegoś nie zepsuł.
+ Tak, to by było bardzo, no to w sumie ma sens, żeby było śmieszniej, nie?
+ Dobra, to tak, żeby to może spiąć w taką jedną klamrę.
+ To czy, musimy sobie odpowiedzieć na to pytanie, czy te rozwiązania low code, no code nas przekonują, nie?
+ Nas jako osoby, które na co dzień pracują w software house, które budują ogrom, customowego kodu.
+ Rozwiązania, które technicznie są trochę, stoją w przeciwności do tego, czym my się zajmujemy.
+ Ja jestem na tak, ale żebyśmy używali ich z głową, czyli właśnie do tego prototypowania, MVP i tak dalej, sprawdzania pomysłów.
+ Jak najbardziej, propsuje bardzo.
+ Tak, tak jak rozmawialiśmy przed anteną też, rola architekta na przykład, sprowadza się właśnie nie tylko do wymyślenia architektury, aplikacji,
+ żeby ona była najbardziej fancy i najbardziej skolowała na świecie, tylko też zrozumienia, jakie kompromisy mogą być w danym rozwiązaniu
+ i podjęcie naprawdę czasami trudnych decyzji na temat tego, co robić, a czego nie robić.
+ I tutaj również bardzo ważna może być taka decyzja, czy robimy to na non-code, czy na custom, bo obie te opcje wyglądają bardzo interesująco,
+ zwłaszcza w kontekście tego, że te rozwiązania, one stają się coraz lepsze i pewnie będą coraz lepsze.
+ Tak jak powiedziałem, ja jak byłem nastolatkiem, to już podobne rzeczy były, tylko one były jeszcze bardzo siermiężne.
+ To przez lata co chwilę ktoś wychodzi, że ma jakieś idealne rozwiązanie, one po prostu stają się jednak coraz lepsze
+ i te rozwiązania, które w tej chwili są na rynku, to już są naprawdę zaawansowane tule, które deklasyfikują te, które były jeszcze kilka lat temu.
+ Więc też trzeba mieć cały czas oko na to, jak to się rozwija.
+ No coś w tym jest, to jest prawda. Ja pamiętam, że siedem lat temu, jak przychodziłem do TSH, to również śmialiśmy się,
+ że chyba mobilki będzie można wyklikać i w tamtym czasie były jakieś narzędzia, ale one nie były aż tak zaawansowane.
+ Teraz siedem lat później okazuje się, że można wyklikać wszystko.
+ Jak dołożymy do tego jeszcze sztuczną inteligencję, która tak naprawdę też zaczyna się rozpychać na polu developmentu,
+ mamy już pewne rozwiązania, które tworzą nam kod.
+ Teraz chyba na największym hajpie jest Co-Pilot z GHB.
+ Polecamy, jak ktoś jeszcze nie próbował, mimo że chyba jest miesiąc bezpłatny, potem trzeba płacić.
+ Tak, chyba że ktoś jest studentem, to wtedy ma łatwiej.
+ Ale to, co wyczynia ten Co-Pilot, to też jest magia.
+ To jest postrach mojej rekrutacji, że w końcu ktoś kiedyś na LiveCode'zie wpisze ten komentarz i dostanie odpowiedź od razu.
+ Ale tak, te rozwiązania, te właśnie AI, wszelkiego rodzaju, to też jest piękny kierunek, który pokazuje nam, w którą stronę to będzie szło.
+ Prawdopodobnie coraz mniej będziemy budować takiego prostego, typowego kodu, raczej będziemy szukać rozwiązań, które eliminują tę konieczność,
+ ale bardziej w celu, żeby móc zająć się tymi częściami bardziej zaawansowanymi.
+ Bo to tak naprawdę jest sobie kupienie dodatkowego czasu na to, żeby skupić się na rzeczach, które są jeszcze ważniejsze.
+ Jest to całkiem możliwe, że twoja siostrzenica, która w tej chwili programuje na bloczkach, jak dorośnie, to nawet nie będzie musiała dużo więcej niż te bloczki rozumieć.
+ Zacząłem teraz tak myśleć, że możliwe, że właśnie sobie kształcę przyszłą no-code developerkę.
+ Może tak być.
+ Zapraszamy.
+ Za parę lat podeślę jej odcinek.
+ Dobra chłopaki, to ostateczna decyzja, ostateczny werdykt jest taki, że wszyscy widzimy, że no-code to jest coś, czym warto się już interesować,
+ że to jest coś, co widzimy w tym przyszłość i jest to temat, który już teraz warto tak naprawdę zgłębić, pointeresować się, co jest możliwe, jakie są narzędzia.
+ My tutaj kilka rozwiązań podaliśmy.
+ Bubble, najpopularniejsze rozwiązanie.
+ Draft bit, popularne w mobilkach.
+ Amplify w przypadku rozwiązań low-code'owych.
+ No i oczywiście też retool.
+ Wszystkie te narzędzia polecamy pobawić się nimi, zobaczyć co można zrobić, tak żeby tak naprawdę rozszerzyć swój pas Batman'a, pas narzędzi
+ i mieć tak naprawdę jeszcze więcej możliwości do wyboru.
+ Także propsujemy.
+ Wielkie dzięki Marku za dołączenie do nas.
+ A was wszystkich, co zachęcamy do pozostawiania komentarzy, subskrypcji, donatów, tak, lajków, tak, wszystko to tak naprawdę u nas na pod podcastem.
+ Też zachęcamy do dołączenia do naszego kanału discordowego, programowanko, dostępnego pod adresem tsch.io/programowanko.
+ No i oczywiście jeżeli macie jakieś fajne pomysły, to również śmiało wysyłajcie na adres podcast@tsh.io.
+ To wszystko na dzisiaj i do usłyszenia.
+ Dzięki, cześć.
+ [MUZYKA]

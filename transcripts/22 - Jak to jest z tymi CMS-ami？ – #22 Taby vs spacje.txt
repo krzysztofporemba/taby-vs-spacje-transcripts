@@ -1,0 +1,269 @@
+ Witam Cię w podcastie "Tabby vs. Spacie",
+ miejscu, gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wisaczański, szef dział frontend w The Software House.
+ Andrzej, ostatnim razem, tak w sumie,
+ ostatni weekend musiałem postawić w końcu stronkę.
+ O!
+ I tak stwierdziłem, że może to jest dobry temat,
+ żeby pogadać o tym, jak w ogóle obecnie ten proces wygląda, nie?
+ Czyli tak naprawdę pogadać o CMS-ach.
+ O, bardzo wdzięczny temat.
+ Tak, ja jestem jak najbardziej gotów podjąć tą dyskusję.
+ Tak, CMS-y to zazwyczaj bardziej frontend.
+ Jestem pewien, że jest to ciekawy temat z Waszej strony.
+ O, jak najbardziej, ja mam bardzo dużo doświadczenia z CMS-ami.
+ Kiedyś tu była Joomla, później tu były WordPressy,
+ a potem się zaczęły już jakieś headless CMS-y.
+ No, ale właśnie, to czym właściwie jest CMS, tak, na sam początek?
+ Content Management System, czyli system do zarządzania contentem, treścią, nie?
+ Czyli co, w sumie mówisz taki panelik, tak?
+ Bierzesz sobie stronkę albo jakąś treść, wrzucasz i ją modyfikujesz i co?
+ Kiedyś to były blogi, później pojawiło się na stronach,
+ tak, żeby pani Krysia mogła dodać artykuł albo newsa,
+ że w przychodni jest, nie wiem, dostępne są nowe szczepionki albo coś.
+ No i kiedyś tak wyglądało i bardzo mocno to ewoluowało w dzisiejszych czasach.
+ No, ale wydaje mi się, że tu właśnie ta ewolucja jest dość krytyczna, nie?
+ Bo ja pamiętam czasy WordPressowe, kiedy praktycznie każdy popularny hosting
+ w ogóle miał gotowcę, postaw sobie WordPressa.
+ Ale powiem ci, że dalej tak jest, bo ja akurat jestem w trakcie stawiania
+ jakiejś tam stronki na WordPressie, mam ku temu swojej powody,
+ ale to później pewnie już do tego dojdziemy, kiedy wybrać WordPressa, a kiedy nie.
+ I do dzisiaj oferty usług hostingowych mają, wiesz, hostingi typowo pod WordPressa,
+ które gdzieś tam mają keszowanie, niekeszowanie, mają plug-iny swoje,
+ te hostingi porobione do WordPressa, żeby można było tym sobie też zarządzać
+ z poziomu samej aplikacji.
+ Także tak, jak najbardziej WordPress dalej żyje i jest wspierany i ciągle rozwijany.
+ - No, ale właśnie, bo tu jest pewna, wydaje mi się, diametralna różnica
+ pomiędzy WordPressem, a takim, albo przynajmniej dawnym WordPressem,
+ bo to może tak odseparujmy, odseparujmy dawny WordPress od obecnego, nie?
+ Dawnym WordPressem, a obecnym, że dawniej ten serwer, ten tak naprawdę
+ content management system, on nie zajmował się tylko i wyłącznie zarządzaniem
+ contentem, ale tak naprawdę również jego prezentacją i wyświetlaniem, nie?
+ Wydaje mi się, że z tego właśnie wynikła ta, nazwijmy to, hegemonia,
+ ta potęga WordPressa, że w sumie to było takie narzędzie all-in-one, co nie?
+ - Tak, i powiem ci, WordPress był też wykorzystywany do bardzo różnych,
+ nie tylko zwykłych stron. Ja osobiście brałem kiedyś udział w projekcie,
+ gdzie budowaliśmy WordPressa w oparciu jeszcze o multisite,
+ gdzie, wiesz, dla całego jakiegoś województwa robiliśmy strony dla urzędów,
+ jak się to, BIP-y, nie BIP-y i tak dalej, ale wszystko było zarządzane
+ z jednostki centralnej, że tak powiem, która przydzielała nowe, nowe strony,
+ pod strony, tak jakby, urzędom, przedszkolom i tak dalej.
+ I użytkownicy, logując się do tych swoich, wiesz, końcówek WordPressowych,
+ mogli zarządzać tylko swoją stroną. I uważam, że to rozwiązanie było całkiem spoko
+ i działało i dało się zrobić w miarę szybko. - Ja ci wiesz, ja się zgadzam, nie,
+ że WordPress ma na pewno bardzo dużo zastosowań, o których, myślę,
+ że początkowo jego twórcy nawet, o których nawet nie myśleli, nie?
+ - Dokładnie. - Sklepy można postawić na WordPressie,
+ bodajże WooCommerce to jest... - WooCommerce, dokładnie.
+ - Tak, to jest to rozszerzenie, które modyfikuje WordPressa do tego stopnia,
+ że tak naprawdę budujemy sklep, a nie system zarządzania treścią.
+ - Tak, i otwartość aplikacji z kolei powoduje to, że wszyscy dostawcy jakichś usług
+ budują swoje plug-iny do tego właśnie, czy do obsługi płatności,
+ czy do content marketingu i tak dalej, i tak dalej, nie?
+ Także tutaj możliwość rozszerzania tego WordPressa jest nieograniczona tak naprawdę.
+ - A teraz w którymś momencie wydaje mi się, że tutaj przeszła taka ogromna zmiana, nie?
+ Bo nasz, powstała taka ogromna zmiana, bo WordPress, a może nawet nie WordPress,
+ bo wątpię, żeby to WordPress zaczął, zaczęły pojawiać się na rynku rozwiązania,
+ które skupiły się głównie nad zarządzaniem treścią, ale kompletnie nie zajmowały się
+ jej prezentacją, co nie? To są te słynne już headless CMS, nie?
+ - Dokładnie, świetne rozwiązanie. Lepsze niż WordPress.
+ Lepsze niż WordPress, jeżeli masz na to czas i pieniądze, jak najbardziej,
+ nie ogranicza cię tam kompletnie nic, czyli możesz sobie postawić swój portal,
+ swoją stronę, nie wiem, stronę banku, stronę czegokolwiek.
+ Jest łatwiej zadbać o bezpieczeństwo, które w WordPressie jednak jest dość kulawe.
+ - No tak, no pamiętam, jak często musiałem wchodzić na serwer i coś tam sprzątać,
+ bądź nawet go resetować tylko dlatego, że ktoś się włamał.
+ - Tak, no to są właśnie plusy i minusy otwartości rozwiązania, jakie nam dostarcza
+ WordPress, nie? Ale tak, no tutaj połączenie czy Nexta, czy jakiegoś Nuxta i tak dalej,
+ gdzie możemy stworzyć sobie naprawdę świetną stronę bez żadnych ograniczeń
+ i podłączyć do zarządzania treścią jakiegoś headless CMSa, który nam wystawi wszystko
+ poprzez GraphQLa, czy Resta, to już tam bez znaczenia, to już sobie możemy
+ skonfigurować sami. No to jest mega, mega krok w dzisiejszy świat.
+ - No właśnie, ja kojarzę, niedawno robiliśmy taki projekt, gdzie w oparciu właśnie
+ o headless CMSa, my akurat używaliśmy Strapiego, który, powiedziałbym,
+ z tej całej grupy wszystkich headless CMSów jest najbardziej toporny.
+ - Tak, też tak uważam. - Nie ukrywajmy, nie?
+ Ma swoje zalety, ale ma też całą rzeszę wad. Ale właśnie z pomocą Strapiego,
+ wykorzystując go jako to miejsce przechowywania tych treści, generowaliśmy dynamicznie
+ statyczne strony z pomocą Gatsbiego, takie landing page'e per dane wydarzenie,
+ per dany event. Po prostu team contentowy, marketing po prostu wchodził sobie w ten
+ panelik, wpisywał coś, klikał save i nagle voila, stronka się generowała w ciągu
+ chwili, nie? To był tam jakiś job w tle, który coś tam procesował i pyk, nagle
+ deployment na E3, na CloudFront'a, wszystko skeshowane, dostępne dla
+ użytkownika działa, nie? I rozwiązanie, które jest superskalowalne, działa fajnie,
+ wraz z czego do tych treści mamy też dostęp z dowolnego miejsca w aplikacji,
+ nie? Bo możemy to z jakiegoś API też sobie tam wyciągnąć dane. I wydaje mi się,
+ że to był główny problem Wordpress'a w tej starej postaci, nie? Że jeżeli byśmy
+ chcieli wyciągać te dane, to jedynym sposobem w tamtym okresie to było podłączyć
+ się do bazy danych. - Tak, tak. No dzisiaj już Wordpress umożliwia, wiesz,
+ zrobienie z niego też headless CMS'a i bycie tylko takim panelem do zarządzania
+ treścią na stronie i wystawić te dane czy tam przez GraphQL'a, czy przez Resta, ale no
+ niestety tracisz bardzo dużo funkcjonalności Wordpress'a wtedy, nie? Czyli pluginie
+ na przykład tego nie obsługują out of the box, trzeba sobie samemu to dopisać,
+ więc nie jest to takie idealne i proste rozwiązanie. Ja nie wiem,
+ czym się zdecydował na Wordpress'a z headless CMS'em jako headless CMS,
+ bo uważam, że są dużo lepsze rozwiązania na rynku. - No właśnie, to jakie
+ rozwiązania? Co tak, jak byś w ogóle brał pod uwagę? - Ja jestem ogromnym fanem
+ StoryBlocka, z którym też już firmy mieliśmy trochę do czynienia.
+ Fajny jest też Contentful, ale on jest piekielnie drogi jak dla mnie,
+ więc stawianie na nim czegoś, to faktycznie, jak nie jesteś dużą firmą, nie potrzebujesz
+ czegoś dużego postawić, to może być finansowo nieopłacalne.
+ StoryBlock jeszcze do dzisiaj ma jakieś tam tanie, tańsze rozwiązania dla właśnie
+ jakichś małych firm, małych użytkowników, więc tak, jak najbardziej StoryBlock
+ i Contentful dla mnie to są 2 i 1 gracze na rynku. - My jeszcze parę razy
+ wykorzystywaliśmy Strapiego, natomiast ja bym tutaj dał taką grubą granicę pomiędzy
+ Contentful'em i StoryBlockiem, a Strapi, bo to są tak naprawdę dwie różne ligi, nie?
+ Strapi może być postawiony lokalnie, jest wersja open source,
+ którą możecie sobie ściągnąć, postawić na jakimś kontenerze i tak dalej, nie?
+ Ale to jest bardziej panel administracyjny, bym powiedział, coś, co może nam zastąpić,
+ pewien panel administracyjny, zresztą sposób, jaki to jest zbudowane, że tam sobie budujecie
+ wręcz szablon bazy danych, to właśnie nastawia nas na to, że okej, to raczej będzie
+ właśnie panel taki administracyjny, coś w tym stylu, niż typowy CMS.
+ - To tutaj już się można wtedy pokusić czy nie iść w jakieś, wiesz, baby lają i sobie nie
+ zbudować tam wszystkiego, nie? - No, dokładnie, nie? Więc prawda jest taka,
+ że Strapi jest fajne może jako taki do bardzo prostych systemów, kiedy chcemy mieć
+ kontrolę nad całością systemu, deploymentem i tak dalej, natomiast jeżeli tego nie
+ potrzebujecie, a w wielu przypadkach nie potrzebujemy, to prawdopodobnie właśnie
+ Contentful i StoryBlock. Ja pamiętam, że kiedyś robiliśmy takie ogromne zestawienie
+ CMS-ów, w ogóle chyba na rynku przeanalizowaliśmy 10-15 różnych, nie?
+ Jakieś data, data CMS, właśnie Contentful, StoryBlock, WordPress.
+ - No tak, tak, pamiętam, pamiętam zestawienie. - Strapi i tak dalej i wyszło nam,
+ że naprawdę takie najwięcej gotowych rzeczy, problemów, to rozwiązuje tak naprawdę
+ Contentful i Strapi, Contentful i StoryBlock. - Tak, tak, tak. No i tam potem wchodziliśmy
+ już, pamiętam też kwestie cenowe. Powiem szczerze, nie wiem, jak to teraz wygląda,
+ jeśli chodzi o płatności za dodatkowe funkcjonalności w Contentful, bo to była tam
+ dość duża, duży przeskok. No a StoryBlock dawał ci dużo out of the box w jakiejś
+ rozsądnej cenie. Oni oczywiście też mają ceny typu tam, wiesz, 2000 dolarów za miesiąc
+ dla jakichś dużych firm albo Enterprise w ogóle za worki złota. I pracowaliśmy z nimi
+ w takim trybie Enterprise i to też było bardzo ciekawe doświadczenie, gdzie ten support
+ nam wszystko pomagał, dostosowali nam albo pokazywali nam, jak dostosować tego StoryBlocka
+ pod jakieś nieszablonowe rozwiązania, które potrzebowaliśmy zrobić. Także no tutaj...
+ - To, Andrzej, jak to wygląda w ogóle w praktyce, nie? Bo wiesz, na WordPressie jak tworzę
+ content, to w sumie od razu mogę go podejrzeć, nie? Dla mnie, wiesz, headless CMS i myślę,
+ że dla wielu to jest takie pudełko, gdzie ja w sumie jedyne co widzę, to widzę dane i...
+ A jednocześnie budujemy content, który ma być prezentowany, nie?
+ - To tak, to tutaj w StoryBlocku, tutaj mogę się wypowiedzieć na temat StoryBlocka,
+ bo z nim pracowałem. Tam też jest taka opcja, że możesz sobie to robić live, masz nawet taki
+ wygląd, wiesz, całej strony i sobie klikasz. - I tak naprawdę nie tracimy nic względem
+ tego... Jedyne co to, dobra, to nie zostanie wyrenderowane na tej aplikacji, że, nie wiem,
+ że jak sobie klik... Weźmiemy, czy to Contentfula, bo wiem, że Contentful też ma ten feature.
+ Czy to Contentfula, czy StoryBlocka i kliknę sobie zapisz, to jedyne co stracę to, że okej,
+ to nie będzie zdeployowane gdzieś tam na jakiś... z out of the box, nie? Nie będzie
+ zdeployowane na jakichś stronkach z Contentfulowych bądź StoryBlockowych, tylko tak naprawdę
+ muszę to pod coś podpiąć, pod jakiś deployment, proces gdzieś zdefiniować, nie?
+ Żeby to się tak naprawdę pojawił, nie? - Dokładnie tak działa. No to, to, czego tutaj nie ma
+ tak out of the box, ale myślę, że z biegiem czasu to też się będzie zmieniać,
+ czyli jakieś takie rozszerzenia tworzone przez zewnętrznych dostawców, nie? To jest jeszcze
+ taka, moim zdaniem, gdzieś tam bolączka, aczkolwiek nie wiem, czy to jest aż tak bardzo
+ potrzebne przy takim, przy takim StoryBlocku. - Czyli właśnie wydaje mi się, że moment,
+ kiedy masz kontrolę nad kodem wewnętrznie u siebie, nad tym, co zostanie tak naprawdę
+ w szablonie wyrzucone, no to tak naprawdę te pluginy możesz sobie zainstalować po tej
+ stronie. - Dokładnie. - Po stronie kodu, a nie po stronie narzędzia, no chyba, że są to
+ takie pluginy, które potrzebuję, żeby właśnie były customizowane. - Tak, tutaj jak mówiłem
+ tam Pani Krysia, żeby mogła sobie coś tam też podejrzeć, jakieś wyniki z jakiegoś pluginu.
+ No ale myślę, że to jest naprawdę kwestia, kwestia czasu.
+ - Myślę, że tutaj jednak największą taką wartością jest to, że w porównaniu do typowego
+ WordPressa mamy troszkę więcej możliwości potem, jak to tak naprawdę, większą elastyczność
+ od strony takiej modyfikacji szablonów. Jasne, szablony WordPressa też są bardzo
+ modyfikowalne. - Tak, jak najbardziej możesz sobie zrobić sam, co chcesz. - Tak, natomiast no to
+ dalej pod spodem większości tych szablonów jest ph z domieszką JS-a, a nie JS z domieszką
+ stuprocentowego JS-a. - I teraz znajdź frontów, którzy chcą robić super fajne, ładne strony
+ w PHP. - No, dokładnie. - To jest największy problem. - Tak, właśnie wydaje mi się, że to jest
+ to wyzwanie, gdzie tutaj w przypadku headlessów tak naprawdę tracisz ten problem, że musisz tak
+ naprawdę robić w technologii, która już nie jest stricte frontendowa, a jednocześnie
+ uzyskujesz wszystkie te możliwości server-side renderingu, server-side generation, tak naprawdę
+ wszystkie aspekty, wszystkie SSG, SSR-y i inne narzędzie, które nam tak naprawdę ułatwiają
+ i polepszają tak naprawdę działanie tych stron. Sam możesz zdecydować, czy coś będzie
+ ostatecznie stronką statyczną, na jakimś Gatsbym, czy coś będzie stronką renderowaną na jakimś
+ neckście, nookście, tak jak powiedziałeś, bo tak naprawdę tym narzędzie można wybrać
+ dowolne, a hosting też sobie sam zdefiniuje, czy to ma być Versal, czy jakieś Amazonowe,
+ jakaś chmura dowolna. - Tak, nie masz tutaj żadnych ograniczeń. To wiesz, tutaj ten headless CMS
+ jest twoim API tak naprawdę. - No, dokładnie. Dokładnie tak to działa, że tak naprawdę ten headless,
+ że zamiast budować osobnego API możemy wykorzystać po prostu takiego headless CMS-a.
+ - Dokładnie. - No ale właśnie, to czy w takim razie jest sens obecnie w ogóle budować CMS-a?
+ Kiedy ostatni raz budowałeś CMS-a? - Wiesz co, jak, nie wiem, nie chcę mówić, jak stary jestem,
+ bo jak bym powiedział, ile lat temu to budowałem, to ludzie by się mnie już pytali, czy jestem na emeryturze
+ albo na range chociaż. - Ale spokojnie to, że Andrzej zna niektóre dinozaury, to myślę,
+ że wszyscy wiemy. - Wiesz co, dawno temu, dawno temu, ale to było, to nie było podyktowane żadnym sensownym
+ wyborem. Po prostu to była ciekawość i chęć zrobienia czegoś z czegoś samemu. Na dzień dzisiejszy
+ nie znajduję żadnego momentu, gdzie by mi się przydał custom CMS taki pisany od zera,
+ chyba że jestem wielką korporacją, mam na to pieniądze i chcę mieć naprawdę bardzo
+ customowe związanie. - No tak, bo CMS-y są drogie. - Tak. - To jest mega popularne, wszyscy mówią,
+ że ok, przez to, że to jest popularne, to myślą, że to jest tanie, ale tak naprawdę to jest cała osobna aplikacja,
+ która wymaga osobnego flow-uzera, osobnego zarządzania, bardzo często jakiś work flow-ów i tak dalej.
+ Coś, co ktoś inny zrobił, to lepiej i się na tym skupia. Trochę inaczej bym podszedł do tego,
+ jeżeli to, co nazywamy CMS-em, to jest tak naprawdę, nie wiem, wypełnienie jednego pola w jakimś panelu
+ admina, który i tak musimy zrobić, nie? A nawet to w sumie nie jest pewne, bo mieliśmy przypadek,
+ gdzie za panel admina robił nam content full. - No, dokładnie. - Albo właśnie strapi i nagle się okazuje,
+ że nie ma sensu robić panelu admina, że da się tamtym tak naprawdę zarządzać. Więc okazuje się,
+ że takie budowanie tych rzeczy administracyjnych, o ile one nie potrzebują jakichś fancy dashboardów
+ i tak dalej, no to przestaje mieć coraz bardziej sens. - Tak, i budowanie, wiesz, całej tej jakiejś macierzy
+ uprawnień, zatwierdzenia treści do publikacji, wiesz, obróbki zdjęć nawet, nie? To wszystko masz,
+ wiesz, w tych gotowych rozwiązaniach out of the box. Uploadujesz sobie zdjęcie, możesz sobie wykropować,
+ obrócić... - Tak, to od razu generuje ci miniaturki w pięciu różnych wersjach. - Dokładnie, nie? I wiesz,
+ i to są kolejne rzeczy, które trzeba przerobić, zrobić, poprawić, przygotować... - Chociaż to się tak mówi,
+ że to jest szybkie, nie? Bo są gotowe biblioteki, nie? Ale nawet przetestowanie tego, zaimplementowanie,
+ to i tak zajmie parę dni, nie? - Tak, i wtedy, wiesz, ciągle musisz to utrzymywać, nie? Jakieś security issues.
+ Wiesz, wsparcie tego cały czas, to musisz mieć cały team, który cię będzie technicznie wspierał twojego CMS-a.
+ - No, dokładnie. - Gdzie możesz to kupić za jakieś rozsądne pieniądze, płacić tam jakiś fi co miesiąc i masz to
+ zapewnione, nie? - To jest ciekawe, bo właśnie może dla osób, które nas słuchają, to może być interesujące,
+ jak coś takiego sprzedać, nie? Jak sprzedać klientowi, że lepiej jest wykorzystać CMS-a, bo bardzo często, wiesz,
+ jak ja bym zobaczył tą cenę, że coś kosztuje tam, nie wiem, 400 dolców miesięcznie, to wszyscy tak mówimy,
+ o kurde, ale dużo, nie? Natomiast zastanówcie się kiedyś, ile realnie kosztuje ten development,
+ miesiąc developmentu takiego CMS-a, którego sami byście zrobili, potem jego utrzymanie, nie?
+ Bo każe się, że te, wątpię, żeby ktoś z nas pracował za 400 dolarów miesięcznie.
+ - No, dokładnie. - I jestem pewien, że po prostu te ceny, jak sobie tak policzycie, to wyjdzie,
+ że za koszt zbudowania takiego CMS-a, to prawdopodobnie mamy paroletnią subskrypcję gotowego rozwiązania.
+ - Ale powiem ci, to nawet nie jest tylko w CMS-ach, bo żyjemy w takich czasach, że ktoś, kto nie używa gotowych rozwiązań,
+ przetestowanych, sprawdzonych i czy to są nawet jakieś biblioteki, tylko chce pisać wszystko sam od zera,
+ jest dla mnie na straconej pozycji. - No, na pewno tak jest, nie? Ale jest tak jak mówisz, nie?
+ To się tyczy wielu obszarów, nie wiem, jakiegoś uwierzytelniania, nie? I generalnie ten temat autoryzacji.
+ Można używać jakiś Cognito, można używać Auth0. Nie pamiętam jeszcze, jakie były systemy, nie?
+ Ale generalnie tego jest multum, nie? Tak samo w różnych obszarach. Mamy CMS-y, mamy jakieś gotowe rozwiązania
+ do setupowania wewnątrz takich BFF-ów, API, nie? To wszystko tak naprawdę można wykorzystać,
+ więc gotowe rozwiązania są jak najbardziej fajne do zastosowania. I może to jest też temat, o którym powinniśmy
+ kiedyś pogadać swoją drogą, nie? Bo to jest coś, co teraz tak mi właśnie naszło, że fajnie by było o tym poruszyć, nie?
+ Natomiast żyjemy teraz w świecie CMS-ów i pytanie, czy w tym świecie CMS-ów jest miejsce dla WordPressa dalej?
+ Jak najbardziej. Ja z całym sercem jestem za WordPressem. Nie, żebym był jakimś fanem czy coś,
+ ale uważam, że dalej jest miejsce w momencie, jak potrzebujesz stronę zwykłą dla jakiejś małej firmy czy coś takiego.
+ Nie musisz, wiesz, możesz sobie kupić gotowy szablon, pozmieniać treść i lekko go tam dostosować i masz tę stronę zrobioną raz, dwa.
+ Ale fakt faktem, jak potrzebujesz customowego rozwiązania i idziesz w headless CMS-y, Nexta, Nuxta i możesz sobie szaleć, nie?
+ Ale mówię dla, nie wiem, zakładu fryzjerskiego, dla kogoś innego. Oni nie mają na to pieniędzy, oni tego nie potrzebują, nie?
+ Dla mnie tutaj chyba takim głównym wykładnikiem jest po prostu ogólnodostępność WordPressa. Bierzesz hosting za 10 zł miesięcznie.
+ Dokładnie. On ma preinstalowanego WordPressa prawdopodobnie. Klikasz, że chcesz mieć WordPressa, bierzesz szablon, który masz, wrzucasz go i zaczynasz i masz stronkę, zaczynasz zawiązać treść.
+ Tak. Niestety obecne rozwiązania, te headlessowe, o których mówimy nie mają takiej bazy, takiego market place wręcz, jaki ma WordPress.
+ I to powoduje, że dopóki to nie będzie takie, wiecie, wsparcie, że idziesz na takiego StoryBlocka, wybierasz sobie szablon, klikasz, pyk, pyk, pyk, działa, mogę zarządzać treścią, i że od razu to jest połączone z hostingiem, bo to jest istotne, nie?
+ Że pamiętajcie, że koszt dla takiego małego zakładu fryzjerskiego, nie? StoryBlock to jest tam, jest jakiś poziom free, ale zakładamy, że po pewnym czasie się kończy i trzeba już normalnie coś tam płacić.
+ No, najtańszy StoryBlock na dzień dzisiejszy chyba kosztuje około 90 dolarów na miesiąc.
+ No właśnie, to już jest dużo, nie? 90 dolarów za miesiąc bez hostingu.
+ Tak.
+ Nie? Teraz do tego trzeba dorzucić hosting. Oczywiście hosting może być na AWS, więc tak naprawdę zapłacimy nic, bo free tier i S3 i te sprawy to tak naprawdę, jeżeli nie będziemy mieli ruchu ogromnego, a zakład fryzjerski lokalny chyba nie ma takiego ruchu, to nie będzie problemem.
+ Natomiast 99 dolców miesięcznie to jest dużo dla takich zakładów, nie?
+ Tak, to jest kupa kasy, no powiedzcie sobie szczerze, nie?
+ Tak naprawdę na takim typowym serwerze dostępnym gdzieś tam w necie to 120 rocznie kosztuje, nie? Mniej więcej kontra 99 dolców miesięcznie.
+ No, tak że ciągle to będzie, nie wiem, no wydaje mi się, że ten WordPress zostanie z nami jeszcze lata, lata. On jest ciągle rozwijany, weźmy to pod uwagę, nie?
+ To nie jest tak, że on się zatrzymał parę lat temu i ludzie dalej z niego korzystają, tylko on co chwilę jest rozwijany, zmieniany, update'owany, więc to raczej powinno, powinno żyć.
+ Natomiast ewidentnie, jeżeli myślimy o aplikacjach, takich systemach rozbudowanych, to raczej powinniśmy myśleć o headlessach.
+ Dokładnie. No i te koszty wtedy, to jest kropla po prostu w morzu kosztów.
+ Tak naprawdę może się okazać jeszcze, że klienci się ucieszą, jak usłyszą, że no tu możemy wam tego CMSa zrobić za milion, dwieście.
+ Albo za dwa tysiące dolarów miesięcznie, nie?
+ I nagle okazuje się, hmm, okej, to jednak ma sens, nie?
+ Także to wszystko zależy od skali, na którą budujemy i rozwiązania, które jest nam potrzebne w danym momencie.
+ Zgadzam się. Dobra, więc myślę, że na tym możemy zakończyć odcinek.
+ Jeszcze raz dzięki wielkim wszystkim za wysłuchanie nas do samego końca.
+ Standardowo zachęcamy was do wysyłania propozycji kolejnych tematów.
+ Tak jak dzisiaj, gdybyśmy wpadli już na jeden, to wy możecie wpaść na inny, słuchając nas.
+ Tak, ten temat też chciałbym podkreślić, to nie jest nasz temat, to jest temat, który pojawił się właśnie od naszych słuchaczy, więc tu bardzo dziękujemy.
+ Natomiast standardowo możecie nas złapać na naszym Discordzie, tschio/programowanko.
+ Możecie też pisać na maila podcast@tschio.
+ Jesteśmy też na LinkedInie, także bezpośrednio do Adama albo do mnie możecie pisać.
+ No i standardowo prosimy właśnie suby, lajki, komentarze, tak, wszystko to jest to dla nas istotne, jest to dla nas wartościowe i na pewno będziemy analizować i odpowiadać na wszystkie pytania, które się pojawią.
+ Dzięki wielkie i do usłyszenia.
+ Cześć.
+ [muzyka]

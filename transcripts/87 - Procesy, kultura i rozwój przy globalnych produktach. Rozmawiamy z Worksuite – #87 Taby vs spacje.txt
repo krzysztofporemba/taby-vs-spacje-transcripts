@@ -1,0 +1,418 @@
+ - Robiliśmy sobie jakąś taką dłuższą sesję, żeby się... - Czyli daily raz na tydzień, słyszałem o czymś takim.
+ - Maciej, maciej, maciej... - To się nazywa wiki.
+ - Maciej, maciej, maciej, maciej, maciej, maciej, maciej... - My, deweloperzy, nazywali to daily, ale co tydzień.
+ - Andrzej, córki nie zwolnić, ale możesz wydziedziczyć.
+ - Więc są sposoby, spokojnie. - A, też to trudne jest, ponieważ jest podważalne.
+ - A nie powalczysz, bo już cię nie...
+ - Nie wydziedziczam cię, Maja, jakby co, absolutnie.
+ - Mam nadzieję, że córka nie słucha podcastu. - Na pewno będzie słuchać, a mam nadzieję...
+ - To pozdrawiamy. - Po tym poznamy, przysłuchamy.
+ - Ciekawe, czy twoja córka wie, co jest w życiu najważniejsze? - Na pewno, szacunek ludzi w ulicy.
+ - Ja uważam, że w Europie nie ma skillu product managementowego, może się buduje.
+ - Nie jesteś pierwszy, który tak mówi. - No, ale mam też rację, to pozdrawiam osoby, która też miała rację.
+ [muzyka]
+ - Witam wszystkich w kolejnym odcinku Taby vs Spacie. Adam Polak. - Andrzej Wysoczański.
+ - Na co dzień pracujemy w The Software House, gdzie budujemy fajne appki webowe, a po godzinach zapraszamy fajnych gości, żeby podzielić się wiedzą właśnie w tym podcastie.
+ - Andrzej, dzisiaj będzie coś ciekawego. - O, słucham, zaskocz mnie.
+ - Oj, tak, bardzo cię zaskoczę, bo nie będziemy mówili jakoś, wiesz, mega mocno o najnowszych trendach technologicznych.
+ - OK. - Ale będziemy mówili o tym, jak budować soft, który jest dostępny we wszystkich strefach czasowych.
+ - Czyli wszędzie, wszędzie, wszędzie. - 24 na 7.
+ - No, brzmi ciekawie. - No, na pewno lepiej niż niektóre polskie aplikacje.
+ - Przekonałem się. No, ale żeby móc o tym pogadać, no jasne, my jako firma, wiesz, usługowa, to coś tam o tym wiemy.
+ No, ale nie mamy jakiejś takiej wiedzy produktowej, dlatego zaprosiliśmy sobie tutaj dzisiaj gościa.
+ Jest z nami Darek Dwornikowski, człowiek wielu twarzy, bym powiedział, i wielu talentów, ale między innymi CTO w WorkSuit.
+ Darek, miło nam cię gościć. - Miło mi tutaj być.
+ - Na razie jeszcze uśmiechnięty, zobaczymy, czy tak samo będzie za 40 minut.
+ - Nie, Darek się ciągle uśmiechał. - Ja się ciągle uśmiechał.
+ - Z żart za żartem leciał, więc będzie ciekawie.
+ - Dokładnie, rozgrzewka była dobra, gorąca, dobrze weszło, teraz zobaczymy, czy przejdzie również na odcinek.
+ Darek, ale zanim tak naprawdę przejdziemy, wiesz, do tego głównego tematu, do tego mięsa, to myślę, że fajnie, żebyś też trochę przedstawił się, powiedział coś o sobie, czym się zajmujesz, czym się zajmowałeś, bo twoja historia to jest dla mnie coś niesamowitego.
+ Ok, ja jestem Darek Wornikowski, aktualnie jestem między innymi CTO w WorkSuit, to jest firma, gdzie robimy produkty, produkt tak naprawdę, o trzech liniach do zarządzania pracownikami i przede wszystkim freelancerami.
+ Naszymi klientami są głównie duże firmy mediowe, tak jak Netflix, Disney.
+ - Takie małe firmki. - Takie małe firmki, które mają po 11 tysięcy freelancerów, to jest w ogóle bardzo ciekawe, że wiele contentu, który widzimy na przykład w Disney'u powstaje na bazie pracy właśnie freelancerów, które jest ad hoc zlecane jako projekt w naszym systemie,
+ ale także firmy gamingowe, czy wszystkie, które bazują na pracy freelancerów, kontraktorów, ludzi z branży creative i tak dalej, mogą w firmie też płacić z tym freelancerom przez naszą platformę.
+ - Albo po prostu nie płacić. - Albo nie płacić.
+ Ale więc jakby to jest jeden z takich głównych naszych powiedzmy pionów, ale mamy też usługi związane z Employer of Record, czyli jak chcesz zatrudnić kogoś na umowę o pracę w jakimś tam kraju, to my jesteśmy w stanie to zrobić przez siebie lub przez naszych partnerów w taki sposób, że nie musisz otwierać spółek w GAN-ie, a masz tam trzech pracowników.
+ I możemy to zrobić też wraz z Compliance Checkiem, czyli na przykład jesteśmy w stanie sprawdzić, że ta osoba faktycznie istnieje, bo to jest duży problem w Szczegóły Inwazji, że faktycznie jest zatrudnialna, że ma działalność lub w ogóle, że istnieje, że nie była karalna i tak dalej.
+ I to są też rzeczy z tak zwanego EOR w naszych granży, to się nazywa Employer of Record.
+ Wcześniej byłem założycielem Nord Cloud w Polsce i w Europie Środkowej, to była firma cloudowa, jak dołączałem było 80 osób, jak wychodziłem było 2600, nie wiem ile.
+ I byłem też powiedzmy ojcem założycielem ich linii biznesowej, software'owej SAS, która się przystąpiła tak naprawdę z R&D jednoosobowego do setek osób, które były rozrzucone wszędzie. Potem firma została sprzedana IBM-owi i poszedłem na inne plastwiska.
+ Ale moja origin jest z różnych miejsc, bo wszystko mnie interesuje w IT, to jest moja absolutna pasja i jestem pracoholikiem, choć nie lubię tego określenia, bo jest negatywne.
+ - Po prostu lubisz całą pracę i się jej poświęcasz. - Tak, i się jej poświęcam i pracowałem też na uczelni, jako naukowiec przez 10 lat, ale równolegle miałem swoje firmy, takie podobne małe micro Nord Cloudy, usługowe firmy z cloudem, one nadal istnieją, zresztą TNS-y pozdrawiam.
+ Jeszcze wcześniej też byłem adminem, więc ja się wywodzę z Linuxowego świata bardzo, Linux always i Unixy. - Tak jak mówiłem, człowiek wielu talentów. Dlatego właśnie mówiłem, że ta historia dla mnie, wiesz, to jest mega interesująca, ilość takich różnych miejsc, różnych ciekawych osiągnięć.
+ - Byłem programistą. - Wszystko przed tobą. - Wszystko przed tobą, dokładnie. - Mówiłem programować już w językach, ale zawsze w Nord Cloudzie mi proszono, żebym pracownicy mówili "Darek, proszę Ciebie, nie kontrybuj".
+ - Darek, możesz rodnić jako freelancer w Disneyu albo w Netflixie i już. - Darek, możesz robić wszystko, tylko nie koń.
+ - No mniej więcej taki, taki message dostałem, ale małe rzeczy zawsze lubię sobie, sobie popisać. Szczególnie właśnie, lubiłem golanga, który mi daje dużą, jakby duże szczęście, jeśli chodzi o programowanie.
+ Właśnie wiesz, kodzenie to powiedziałbym jest tylko jakiś tam wycinek tego całego procesu budowania softu, który będzie dostępny 24/7 i wiesz, obsługujecie Netflixa, obsługujecie Disneya. Firmy, które bez wątpienia są dostępne wszędzie, a to znaczy, że prawdopodobnie również osoby pracujące dla nich są nie tylko tam z regionu Stanów Zjednoczonych, tylko prawdopodobnie są z całego świata.
+ I ciekawi mnie właśnie, wiesz, takie wyzwania. Co tak naprawdę jest istotne w tego, albo jakie, czy możemy się, jakimi problemami możemy się spotkać budując takie tego typu systemy?
+ - To jest, to potwierdzam, że klienci naszych klientów, a to jest jakby podstawa dobrej jakości usług, to jest sprawić, żeby klienci naszych klientów byli szczęśliwi.
+ Oni są naprawdę absolutnie z każdego możliwego miejsca na ziemi, od Grymlandii po, no po prostu absolutnie każdego, nie wiem. W sumie to jest ciekawy pomysł, żebyśmy zrobili mapę czegoś takiego, ale co ciekawe, Disney i Netflix nie są naszymi największymi klientami, są o wiele, wiele więksi.
+ Na przykład Home Depot, który na przykład celuje w College Students jako swoich, buduje bazy też dodatkowe, które odsprzedaje tych ludzi jako, że możesz sobie, nie wiem, tak jak wykupić, nie wiem, jakieś kupić płytki w Home Depot, a potem znaleźć kogoś z puli freelancerów, kto może ci położyć te płytki.
+ Teraz robią to na Stany, mają tego dziesiątki tysięcy tych ludzi, do dwóch milionów chcą w tym roku mieć w naszej bazie, ale pewnie pójdą dalej i największym wyzwaniem jest to, żeby ci ludzie wszyscy mieli w miarę dostęp do systemu slow latency,
+ żeby operacje na dużej puli freelancerów były dość szybkie i chyba też, żeby jak najlepiej dostawali powiadomienia o tym, że mają zapłacone i ogólnie, żeby przechodziły płatności.
+ Mamy płatności w każdej możliwej walucie na świecie, chyba oprócz rubli i ogólnie krajów objętych embargo przez rząd amerykański i generalnie moralność naszą, co nie znaczy, że nie mamy na przykład freelancerów w Rosji i Białorusi, którzy robią dla innych, więc obsługujemy płatności absolutnie na wszystkie możliwe sposoby i każdą możliwą walutą z rewalutowaniami.
+ To jest też jedno z największych wyzwań, ponieważ nasi partnerzy do przelewów niekoniecznie są rozproszeni tak.
+ Właśnie o to chciałem zapytać, jak sobie z tym radzicie?
+ Wiecie, bo to się tak wydaje dla wielu osób, dobię chmury, co to za problem zbudować taką aplikację, która, nie wiem, ja siedzę w Seulu, odpala mapkę w Polsce, przecież chmura będzie działać.
+ Ale naprawdę dopiero jak wyjechałem na dłużej poza granicę to odkryłem, jak wiele naszych systemów w Polsce totalnie nie działa za granicą albo właśnie przez latensji, że coś działa za wolno i mnie wycina, albo w ogóle DNS-y, IP-ki są powycinane, że nie mogę się połączyć z Polski do niektórych rzeczy.
+ Specjalnie musiałem sobie kołować VPN-a.
+ My na razie mamy typowe podejście, powiedzmy chmurowe, mamy region amerykański, region europejski i to nam na razie starcza do obsługi klientów na przykład z regionu APAC, czyli Azja, Pacykli i tak dalej.
+ Gdyby coś było wolno z tamtych rejonów, byśmy wiedzieli, bo jeden z założycieli, zresztą Polak Martin, pozdrawiam, mieszka na co dzień w Sydney, więc jeden z moich head of front-end, Konrad, pozdrawiam, też mieszka w Sydney.
+ Więc oni by widzieli, że jest jakiś problem, a więc nie mamy jeszcze regionu azjatyckiego odpalonego, bo nie mamy aż tak dużo klientów.
+ Ale właśnie to jest ciekawe, bo jakiś czas temu coraz częściej nawet AWS zaczął bardzo promować te podejście, że są w stanie na Edge'u pewne rzeczy wrzucać, że dalej twój główny hosting jest w Europie.
+ Ale właśnie na krawędziach masz kopię tego, co hostujesz, właśnie po to, żeby to było bardziej dostępne dla użytkowników z tego regionu.
+ Tak się dzieje, to oczywiście używamy CDN-ów tych geo-rozproszonych CloudFronta, nawet z przetwarzaniem na Edge'u jakimś tam bazowym.
+ Tak szczerze nie pamiętam, co my tam przetwarzamy, ale pewne przetwarzanie już jest tam robione.
+ Więc pod tym względem content dla ludzi jest blisko ich, gdzie by nie byli.
+ My też ze względu na compliance, czy zgodność z prawem i znaczy zasada jest taka, im bardziej większy klient, tym większe obostrzenia on narzuca na nas, więc pod tym względem my też musimy dbać o data locality.
+ O GDPR jesteśmy certyfikowani ISO, SOC, w tym roku kolejnym SOC 1, więc te rzeczy też niosą ogromne decyzje na technologię, na wybór third party vendorów, którzy też muszą mieć data locality zapewnione, albo jakąś zgodność z GDPR-em.
+ Ostatnio między innymi takim casem, z którym sobie staramy poradzić, albo poprzez kontraktowe rozwiązania, czyli po prostu zawarcie w kontrakcie pewnych obostrzeń, albo poprzez zmuszenie ich do tego, żeby faktycznie byli 100% w Europie lub w Stanach.
+ To jest nasz provider podpisów elektronicznych, który po prostu używamy tego, miliony podpisów rocznie u nas ludzie robią, bo kontrakty generowane w naszym systemie dla freelancera naturalnie trzeba podpisać elektronicznie.
+ I zauważyliśmy, że pewne przetwarzanie tych podpisów jest robione nadal w Stanach, mimo że na przykład klienci są w Europie, mimo że storage tych już podpisanych dokumentów ten nasz provider ma gwarancję, że jest adres w Unii Europejskiej.
+ Ale dlatego trzeba zawsze czytać też Data Processing Agreement, czyli co ten vendor mówi, bo on może mówić takim bardzo zawiłym, legalnym językiem, że na przykład "tak jesteśmy zgodni z GDPR-em oprócz tego case'u, gdzie my tam wysyłamy, ale to, że mówimy to już jesteśmy zgodni".
+ Niekoniecznie, ale ryzyka się albo akceptuje, albo się mityguje.
+ To jest mega ciekawy temat akurat, że wiele osób sobie nie zdaje sprawy, w szczególności jak projektujemy jakieś systemy, często nawet to pytanie nie pada, dopiero potem w jakimś etapie, jak oddajemy system i się okazuje, że wszystkie dane na przykład muszą obowiązkowo znajdywać się na terenie kraju, z którego jest dany klient.
+ Tu sobie projektujesz super system, cały ten region Irlandia, wszystko w Irlandii, super się cieszysz, a tu nagle ktoś ci mówi "no i my teraz potrzebujemy, żeby to obowiązkowo było w Portugalii".
+ Niemieckie enterprise'y mają bardzo często, nawet jeśli mają oddziały w innych krajach, to trzeba zapewnić im w pewnych przypadkach, że dane oddziału niemieckiego nie wychodzi poza granicę Niemiec.
+ To jest proste do zrobienia w dostawcach chmurowych w miarę, oprócz niektórych, którzy do dziś nie mają gwarancji na data locality, gdy się używa ich globalnych usług sieciowych, na przykład przy kolejkach pewne dane wychodzą poza region i nawet nie są w stanie powiedzieć poza który.
+ Wiesz, tak przykładowo gdybyś do niedawna, do niedawna nie dało się na stu procent, nawet teraz nie da się w stu procentach zapewnić, żeby wszystkie usługi AWSA znajdowały się w Polsce przykładowo.
+ Tak samo nie da się zrobić, żeby znajdowały się na przykład w Arabii Saudyjskiej, nie? To wiemy z pierwszej ręki, bo potrzebowaliśmy to kiedyś wybadać, więc w którymś momencie tak naprawdę wchodzisz w taki myk, że musisz w ogóle wybadać,
+ czy twój system na tej konkretnej chmurze będzie w tym konkretnej lokalizacji działać, albo czy nawet, to jest w ogóle ciekawe, czy usługi, które są dostępne, bo wiesz, my na przykład, my na przykład wiesz, kiedyś myśleliśmy, że nie no spoko, przecież używamy taką główną usługę, jakieś tam coś chyba związanego albo za planerem, albo coś, mówimy, no u nas w Europie to jest dostępne, po czym nagle przepinamy się w którymś momencie na jakiś właśnie azjatycki rynek, patrzymy.
+ No to będzie ciekawie. To jest bardzo często, w ogóle kraje arabskie mają bardzo duże inwestycje od hyperskejlerów Microsoftu itd. w takie lokalne, w lokalne takie odnóżki, które można tam postawić, więc to się w ten sposób robi.
+ Kiedyś rozmawialiśmy z bankiem Abu Zabi, oni właśnie po to, żeby móc używać pewnych usług cloudowych, akurat z puli Microsoftu zdaje się wtedy, to używali tego Azure, nie pamiętam jak to się nazywa ta usługa, że praktycznie taki mały klon.
+ To samo słyszałem właśnie, że w kontekście AWS, jedna firma robiła sobie outposta, specjalnie po prostu klona, ale wiesz jak to świetnie wygląda? Dostajesz pudełko praktycznie, takie gotowe, pudełka, takiego raka, stawiasz tego w piwnicy, nie w piwnicy, na pierwszym piętrze, albo na trzecim, żeby było odporne na zadanie, stawiasz sobie tam, podpinasz do kontaktu i masz.
+ Ale control plane jest nadal w AWS i to jest jedna z powiedzmy głównych rzeczy, których ludzie niezbyt rozumieją, jeśli mówimy o chmurze hybrydowej, która moim zdaniem teraz będzie coraz więcej tego, że będziemy mieli coraz więcej przetwarzania w Edge Cloud,
+ czy jesteśmy w domu, w cudzłowie mówiąc, lub w własnym datacenter, szczególnie z tym boomem na AI, gdzie modele są zbyt duże i nie jesteśmy w stanie zagwarantować gdzie latają nasze dane, większość dużych firm będzie chciała mieć część hostingu u siebie, więc to jest bardzo ciekawe.
+ No to może być taki duży powrót do takiego.
+ Tak, tak, to będzie, ja tak przynajmniej przewiduję.
+ Ty coś wiesz.
+ Tak, Darek powiedział, tak.
+ Tak ma być.
+ Za trzy lata zobaczymy, obejrzę sobie ten podcast, czy będę mówił, że trafiłem albo będę mówił, zobaczcie, warto się mylić.
+ Tak, to jest właśnie powód, dzięki temu możemy za parę lat znowu nagrać odcinek i teraz będziemy robili, weryfikujemy czy Darek miał rację.
+ Ale wystarczy, że Darek powie akcję, której firmy mamy kupić.
+ Myślę, że życie na parking, jak będzie Bugatti, to tak.
+ Jedno to jest ta techniczność, sprawić, żeby twoje rozwiązanie po prostu działało, nie wiem, łączę się z Seulu, mam serwery w Polsce, godzina 10 w Korei, to jest coś koło 3 i 4 rano w Polsce i że to dalej działa.
+ I nie działało. No właśnie, że to działa, a jak coś się stanie, to jeszcze ten support to ogarnie.
+ Powiem wam, że największym wyzwaniem nie jest wcale architektura, bo architektury rozproszone geograficznie są zdane od dawna.
+ I jak budować takie systemy rozproszone, jak zrobić DNS i tak dalej, chmura załatwia to.
+ Duże rzeczy to są już takie pewne standardy, które, nie wiem, jak dobrze poszukać, czy to w dobrych praktykach, nie wiem, budowania aplikacji, to to znajdziesz, otwierasz książkę, pyk, pyk, w stronach 30.
+ Ale to nie jest rzecz, która działa od 8 do 16. Nie no, to działa cały czas.
+ Jak zrobić, żeby, nie wiem, wchodząc na tą samą domenę, jak jestem w Stanach, to trafiam na amerykańskie tenanty i tak dalej.
+ To bardziej u nas wyzwaniem i to jest coś, co nasza, nasz dział infrastruktury, który jest absolutnie, absolutnie topowy, to muszę ich pochwalić.
+ Chłopaków.
+ Jest to, my mamy, mamy taką architekturę, gdzie każdy klient ma swojego tenanta.
+ Więc to nie jest tak, że my mamy po prostu SAS, to jest SAS taki mocno B2B.
+ To nie jest tak, że oni dostają osobne zupełnie konto i tak dalej.
+ To jest trochę tak, że logicznie, logicznie wielu klientów może być na tym klastrze, tym samym klastrze Kubernetes, bo używamy Kubernetesa do tego.
+ Ale jak zrobić, że na przykład, gdy powstaje nowy klient, nowy tenant automatycznie, on się od razu odtworzy.
+ My mamy to absolutnie zautomatyzowane, dzięki właśnie temu, że chłopacy bardzo dużo w infrastrukturze też programują takich powiedzmy platform engineeringowych rozwiązań, które też potem służą dla deweloperów.
+ To jest świetne, że nasz, jak to się mówi, we drink our own champagne, czyli jak budujemy coś dla deweloperów, tak na przykład, żeby mogli on-demand tworzyć tak zwane EOD,
+ czyli environment on-demand do testowania na przykład, to używamy dokładnie tych samych mechanizmów do tworzenia nowych tenantów.
+ Kiedy on stworzy nowego tenanta dla klienta powiedzmy, nie wiem, TVP, gdyby się zgłosiło, to jest tylko jeden klik i on się tworzy odpowiednio w odpowiednim regionie ze wszystkimi rzeczami,
+ ze swoją bazą danych, może mieć prepopulowane jakieś dane z takich fejkowych.
+ Pewnie też jakiś własny monitoring, tak?
+ Tak, wszystko to jest od razu, to się podłączamy, nawet nie musimy wiedzieć, że są ci tenanci, bo mamy ich setki.
+ I jedna z lepszych rzeczy, które zrobili chłopacy, to jest przejście właśnie na multi cluster, gdzie balansujemy już nie tylko, mamy load balancing na wielu poziomach,
+ od poziomu samej infrastruktury, gdzie klustry się skalują, dodając nowe node, po oczywiście skalowanie wewnątrz klustra, czyli tak zwany horizontal pod autoscaler,
+ czyli pody, kontenery się skalują, po też balansowanie samymi tenantami na różne klustry.
+ Czyli na przykład tenanci, którzy mają bardzo duże obciążenie generują, mogliby w ramach swojego klustra, czyli tej domeny wydajnościowej coś zepsuć innym, potencjalnie.
+ Więc oni na przykład patrzymy, których można by wyrzucić na osobne klustry, więc mamy takiego powiedzmy problematycznego w cudzysłowie klienta z Europy akurat,
+ który generuje 70% ruchu całej firmy naszej na oba kontynenty, więc on ma na przykład swój cluster dedykowany, on o tym nie wie.
+ - Nie musi. - Nie ma działać.
+ - Ale też sprzedajemy enterprise'owe klustry dedykowane dla klientów, którzy tego wymagają i to też teraz się dzieje jednym kliknięciem,
+ więc nasi sejci mogą to po prostu nie muszą myśleć, mogą obiecywać takie rzeczy, ponieważ my to mamy.
+ - To co mówisz, na przykład to dla mnie jest super sprawa, bo to też tak naprawdę oznacza, że wy pewne rzeczy na bieżąco musicie monitorować, śledzić,
+ pewnie jakieś metryki prowadzić właśnie po to, żeby wyłapać, że ten generuje 70% ruchu, a ten nie wiem tylko 5.
+ - Tak, no to my mamy, tradycyjnie nie jesteśmy bardzo odbieżni od standardów, monitorujemy normalne, performansowe rzeczy całej platformy,
+ bo datadoga używamy do tego, który wiadomo wysysa dużo rzeczy z klustrów, ale też bez AWS'a i tam mamy porobione tzw. monitory.
+ - No dokładnie, czary mary. - Z dashboard sobie patrzę, a jeśli w ogóle patrzę, ale mamy też logi, z których też bardzo dużo możemy statystyk wyciągnąć,
+ czyli na przykład ruchu platformy, to nie jest tak out of the box, ale jak chcemy wiedzieć, że na przykład ten klient generuje bardzo dużo i pójść do account managerów
+ i powiedzieć im, hej, może tutaj jest potencjał upsellu klustra dedykowanego dla tego klienta, bo to są duże pieniądze i fajne pieniądze,
+ a dla nas to jest bardzo proste do zrobienia po stronie infry, to może to zrobić.
+ Poza tym, jak ktoś kupuje klustr dedykowany, to wiem, że ona lokuje commitment na rok, więc ja wtedy też mogę zrobić commitment po stronie AWS'u
+ i jeszcze dodatkowo skuizować trochę marginu na na przykład erajach czy tam rzeczach związanych właśnie z saving planami.
+ - To wiesz, to od razu mnie zastanawia jeszcze jedna rzecz związana z monitoringiem i to jest chyba to, o co tak naprawdę Andrzej na początku uderzał,
+ bo wszystko fajnie jak sobie monitorujemy, jak to działa, co jak przestaje działać i 24 na 7.
+ - My mamy dwa poziomy on-call'u, znaczy powiedzmy tak, mamy support, który jest support'em takim typu, o nie wiem jak tu coś zrobić
+ i do tego support'u też nieraz spływa tak zwany potencjał na production on fire, jak my to nazywamy.
+ - Potencjał na production on fire. - Tak, nie zawsze to jest production on fire, nigdy nie mamy outage'u, że nie działa nam wszystko, nie było nigdy w tej historii,
+ dlatego że jesteśmy bardzo granularni, może nie działać jeden cluster, może się zapchać system kolejkowania, bo tam jeden klient coś odwalił dziwnego.
+ - Czyli mówisz, że jak padała Virginia w Stanach to nie było tak, że wszystko wam padło?
+ - Virginia pada tylko, nie, to wtedy nam, Virginia jak pada to jest problem, bo tam są hostowane API, AWS i nawet status page'a.
+ Dziś nie umiałem się z tym ogarnąć, ale tak, wtedy możemy mieć outage, ale to jest first party problem i dlatego zrzucamy co na providera cloud'owego,
+ ale nigdy nie padnie nam, nie wiem, wszystko, bo zawsze to jest jeden klient, dlatego to jest plus i minus, znaczy oczywiście, że to jest plus,
+ więc jest taki, że inwestigacja tego, mówiąc brzydko jakimś takim anglicyzmem, czy dojście do tego, dlaczego tak jest zawsze zabiera czas, nieraz nawet dewelopera,
+ bo to może nie być, bo problem może istnieć między klawiaturą a krzesłem u klienta zwyczajnie, a nie wcale u nas,
+ ale to przeważnie jest tak, że to jeden klient ma problem, więc nasz status page nawet jest o tyle kłamliwy,
+ że jak u nas coś w jednym regionie jednemu klientowi nie działa, to na status page'u jest, że mamy pewne problemy w Europie,
+ to znaczy, że tak naprawdę w 99,9% nawet więcej dziewiątek przypadków to jest po prostu jeden klient ma problem,
+ ale automat z monitorów data dog'a po prostu status page'u układa.
+ No to dobrze, bo jak się wywalił następnego to przynajmniej będzie miał.
+ Tak, tak.
+ No dokładnie tak jest, więc to może być tak, że na przykład jeden klient problematyczny może coś sprawić,
+ że nie wiem, 10 innych klientów na tym samym klastrze ma problem, ale nie ma opcji, że jest to, że nie wiem, całe US ma problem.
+ Ale właśnie, wiesz, jak to wygląda od strony takiej operacyjnej, bo jedno to jest, że mamy poziomy supportu,
+ ale macie też tak, że nie wiem, w różnych strefach czasowych macie jakieś zespoły dostępne.
+ Nie, to ciekawe, że nie mamy, mamy dwupoziomowy on-call, większość inżynierii jest powiedzmy w Europie
+ i ten dwupoziomowy on-call działa tak, że po prostu najpierw jest ktoś z infry
+ no i potem jest jeszcze rotowany deweloper, zawsze jakiś i to są ludzie, którzy są chętni do tego, żeby być na tym on-callu,
+ mają płacone za to dodatkowo, nie wolno nie płacić za on-call, to jest w ogóle kołchoźnicza praktyka.
+ To była z tym akcja chyba, wydaje mi się, że Twilio swego czasu miało, miało pewną akcję z tym, że…
+ To jest z dawnej kultury build it, you build it, you run it, Amazon mają bardzo mocno, tam tylko tam odpowiednio pensje są takie,
+ że też ludzie chętnie są na tym on-callu, ale tam zespoły są odpowiedzialne 100%, przynajmniej mogą je tu z Amazona poprawić,
+ ale z tego co wiem, oni mają tak, że wszystko jest na tym.
+ I to pokazuje, że fajna kultura tak naprawdę jest kluczem do tego, albo inaczej dobrze…
+ Jeżeli to jest dobrze zorganizowane, to ludzie też chcą to robić.
+ Tak, tak, to poczucie onershipu też, bo to jest ktoś, kto zbudował, to chce, żeby to działało,
+ a to poczucie onershipu, no nie ukrywam, nieraz jest mocniejsze, nieraz jest słabsze u ludzi.
+ Warto budować w ten sposób, że ja uważam, że każdy, nawet najpoczątkująca osoba w IT,
+ mimo że wydaje się, że ona tam, nie wiem, pisze jakąś linkę kodu niepotrzebną nikomu,
+ ona powinna wiedzieć, jak jest podlinkowana do celów biznesowych,
+ czyli na przykład, nie wiem, raz na jakiś czas pójść na spotkanie, na demo z klientem, albo na spotkanie salesowe,
+ żeby zobaczyć, że tam jest żywa osoba, że ta osoba to nie jest gościu po 20 latach IT,
+ przecież to nie problem odpalić 5 skryptów na Linuxie i podłączyć 3 routery,
+ tak tylko to jest jakiś pan Jack, który po prostu chce spokojnie wykonywać swoją pracę
+ i nie mieć problemów i może nie rozumie wszystkiego, bo on się zna na czymś innym.
+ I to tworzy to połączenie między tym, że deweloper, po prostu dla mnie deweloper,
+ ja nie płacę za pisanie kodu, tylko za dodawanie wartości do produktu,
+ a nie za pisanie kodu, to ja mógłbym płacić freelancerom przez nasz system.
+ - Wydawanie wartości i też zrozumienie, co jest tak naprawdę potrzebą klientów,
+ a klienci są różni, nie każdy z nich będzie rozumiał techniczny żar,
+ on powie więcej, prawdopodobnie większość to nawet w ogóle nie będzie rozumiała.
+ - Mówi tu usługówka przez ciebie, my produkt się rządzi na roadmapu,
+ więc my wiemy dokładnie po co to budujemy, ale ja chcę, żeby oni jeszcze wiedzieli,
+ że tam ktoś tego używa lub nie używa i po co.
+ - W usługówce, ja pracowałem też w usługówkach, więc wiem jak jest i też jest fajnie.
+ - To jest ciekawe, bo uważam, że nawet w usługówkach już się to zmienia,
+ że my też musimy zacząć rozumieć końcowego klienta, a nie tylko klienta naszego.
+ - Tak, tak, to jest właśnie bardziej tak, że jak robimy produkty dla tego klienta,
+ ale jakbyśmy mieli faktycznie taką typową...
+ - Projekt, jeden projekt, czach i zapomnieliśmy.
+ - To wtedy można patrzeć, okej, odklepane, możemy iść dalej,
+ tylko raczej my się w tym nie specjalizujemy i my akurat takich usług...
+ - Dlatego trochę można też mówić o takiej typowej usługówce, usługówce, po prostu.
+ - To jest ważne, gdzie decyzja produktowa ma miejsce, co wchodzi do roadmapu,
+ u nas jest to in-house i tym się de facto różnimy.
+ I to połączenie między produktem, inżynierią to musi być bardzo mocny link
+ i to nie może być oni my, jak często jest szczególnie w polskich firmach,
+ gdzie ja uważam, że w Europie nie ma skillu product managementowego, może się buduje.
+ - Nie jesteś pierwszy, który tak mówił.
+ - Ale mam też rację, to pozdrawiam osoby, która też miała rację.
+ To się bierze z historycznych powodów, dlatego że amerykańskie firmy,
+ które outsourcowały produkty do tanich lokacji i szczególnie w Polsce i w centralnej Europie,
+ one nigdy nie outsourcowały core'u, którym był product management
+ i ta decyzja, dlaczego ten produkt tak wygląda, roadmap, rozmowy z klientami.
+ To dopiero zaczynamy się sami tego trochę uczyć, ale nadal to nie jest ten level,
+ który można spotkać rzucając losowym kamieniem w kogokolwiek w San Francisco
+ i biorąc go na product managera, to jest niewyobrażalne.
+ Oni mają to we krwi i zupełnie inaczej do tego podchodzą.
+ Nie mówię, że nie, bo znam dobrych product managerów, takich prawdziwych.
+ - Mieliśmy jakiś czas temu odcinek właśnie na ten temat i wychodziło,
+ że bardzo dużo firm w Polsce, które szukały produkt managerów,
+ to ostatecznie i tak musiało zatrudniać kogoś.
+ - Tak, albo wyuczyć od zera, ale jest prościej wyuczyć od zera.
+ Ja miałem szczęście w Nord Cloudie mieć super product managerów,
+ nawet która tak naprawdę weszła w to i pozdrawiam Kasię.
+ I mam szczęście takie, że w Ursyjcie też mamy takich ludzi, więc pozdrawiam Basię.
+ - Ale tu padło jedno takie stwierdzenie przypadkiem,
+ że większość waszego developmentu to jest Europa.
+ Wydaje mi się, że jednym z takich wyzwań potencjalnych też dla budowania platformy,
+ to jest właśnie ta kwestia synchronizacyjna.
+ Co jeżeli twój team jest rozrzucony po całym świecie?
+ - Tak, miałem w poprzedniej pracy. Miałem teamy rozrzucone absolutnie wszędzie.
+ Od Azji po Stany nawet i tak dalej.
+ - No i wtedy jak ta synchronizacja, jakieś takie sprawdzone sposoby?
+ - To bym musiał head of engineering wtedy zaprosić,
+ ale dawaliśmy radę przez to, że wtedy też tam była trochę inna charakterystyka.
+ Jak budowaliśmy produkty, były bardzo...
+ Teamy miały bardzo zarysowane,
+ nienachodzące absolutnie nigdzie indziej kompetencje lub kawałki systemu,
+ bo byliśmy 100% serverless, nie mieliśmy jednego serwera.
+ Miliony, miliony invokacji Lambdy miesięcznie, nie wiem czy nie była to druga największa po licie platforma serwerlessowa w Europie.
+ I bardzo szliśmy w tym kierunku takich nanoservisów,
+ więc oni jak mieliśmy wymagania jakieś bardzo dobrze przez product ownerów, product managerów zarysowane,
+ to po prostu team na przykład w Indiach dostawał to, czy team w Chinach dostawał to i robił to od A do Z.
+ Więc synchronizacje były poprzez produkt tak naprawdę.
+ I to się stały de facto ze sobą rozmawiać.
+ Rzeczywiście ich synchronizacja była na poziomie architektury czy DevOpsa.
+ Powiedziałbym takie książkowe podejście, że tutaj wystawiamy wam kontrakt i to dostaniecie i się z nami połączycie.
+ Dużym właśnie wtedy takim boosterem do tego rozmawiania,
+ synchronizowania się na kontrakcie API było przejście na GraphQL, który pomógł w tym przejściu.
+ Bo rozmawiali tylko o tym, jakie wystawią mutatory i kwerendy,
+ a czy to było z tyłu napisane w Golangu, Pythonie, na Silverlessie, w Kubernetesie.
+ Nikogo to nie interesowało tak bardzo, może mnie, żeby nie było po prostu milionów tych staków,
+ ale i tak to było pewnie napisane w miarę w naszym tych staku.
+ To wszystko było też ustalane poprzez engineering guidebooki, które mówią co można, co nie można.
+ Znaczy deweloper musi mieć wolność, ale nie może widzieć tych granic klatki, ale musi ta klatka być.
+ Zasady muszą być po prostu ustalone i tyle.
+ Natomiast wiecie, to jest powiedziałbym taki bardzo optymistyczny przypadek,
+ bo najmniej optymistyczny to jest jednak, wiecie, jednego deva masz w Stanach,
+ jednego w Europie, jednego w Azji.
+ I jeszcze muszą ze sobą pogadać właśnie.
+ No my mamy tak, że mamy deweloperów na przykład front-endu mamy w Europie,
+ to jest w Sydney, Konrad, a teraz to de facto jest w Japonii.
+ Tą stronę to jeszcze jest ok?
+ Tak średnio. Znaczy on na szczęście jest też powiedzmy takim pozytywnym pracoholikiem,
+ więc jest zawsze online, a teraz jest w Japonii chyba, nie wiem.
+ Gdzieś jest.
+ Ja nie wiem co dla ciebie jest ok, ale ja pamiętam jak byłem w Korei,
+ to żeby to było ok w twoim rozumieniu, to znaczy, że deweloperzy są w domu.
+ No bo to było dziesiąte i on nie wiadomo.
+ Wasza dziesiąta to u mnie była osiemnasta bądź siedemnasta w zależności od tego, który moment.
+ Będziesz zmuszał deweloperów, żeby wstawali o czwartej nad ranem.
+ Jest ok ta ósma.
+ Najgorsze są rozmowy między Sydney, Polska, Ameryka o West Coast.
+ To jest dramat.
+ Miałem, przeżyłem. Ja byłem tym, który siedział o pierwszej w nocy, pierwszej, drugiej, coś koło tego.
+ No u nas, u nas mamy bardzo ciekawą kulturę, nie można nikogo zmusić do niczego,
+ żeby na przykład poświęcił czas rodziny na cokolwiek,
+ więc to staramy się jakoś to też ansochronicznie roz...
+ My nie mamy inżynierii w San Francisco.
+ Stany też są rozrzucone i mają ten sam problem, my mamy od East Coast po West Coast,
+ więc głównie biznesowe funkcje są tam, więc nie musimy aż tak dużo...
+ To oni muszą się naginać, więc jak to do nas, a nie my do nich.
+ Bo jeśli chodzi o product management, product ownership też mamy w Polsce,
+ plus jeden z powiedzmy co-founderów, Martin, który też w produkcie działa, jest w Sydney,
+ lub w Japonii, lub w Polsce, zależy gdzie jest.
+ Obywatel świata.
+ Ja pamiętam, że my właśnie na takich projektach, gdzie ta różnica strefy była ogromna,
+ to w jakiś moment wypracowaliśmy sobie już taki model,
+ że wcale nie potrzebowaliśmy się dzwaniać na daily codziennie,
+ tylko robiliśmy sobie synka raz na tydzień, raz na dwa tygodnie,
+ robiliśmy sobie jakąś taką dłuższą sesję, żeby się...
+ Daily raz na tydzień, słyszałem o czymś takim.
+ A ci developerzy nazywali to daily, ale co tydzień.
+ Żeby było śmieszniej, daily normalne mieliśmy też,
+ ale bardziej powiedziałbym synk taki szeroki,
+ po prostu mieliśmy rzadziej.
+ U nas też takie wyglądają alignmenty różne, na przykład road mapowy,
+ o priorytetach road mapy jest no w poniedziałki dość późno,
+ ale to ja uważam, że im wyżej ktoś jest bliżej biznesu, w manażmencie,
+ musisz się naginać, to nie ma marzenia.
+ Jak trzeba coś w weekend zrobić, to się robi.
+ Albo po prostu zostań indywidual kontributorem i tyle.
+ A więc przynajmniej ja mam taką zasadę.
+ Ja od siebie tego wymagam, od ludzi w leadershipie też.
+ Myślę, że leadership to jest trochę inna bajka.
+ Zresztą leadership działa tak, że masz jednak troszkę wyższą,
+ powiedziałbym, swobodę zarządzania swoim czasem w wielu aspektach.
+ Nawet nie wiesz gdzie oni są stary, czy są w Sydney i w Japonii,
+ nie wiesz w jakiej strefie czasowej pracują.
+ Wiecie jak to śmiga, że poświęcasz się jednego dnia,
+ ale długiego sobie to wersję czego odbijesz.
+ Więc to nie jest też tak, że co chwilę coś tracisz.
+ Tak naprawdę ta elastyczność akurat jest spoko.
+ Natomiast to co ja chciałem bardziej powiedzieć,
+ że są różne sposoby na ogarnięcie tego aspektu chociażby synchronizacyjnego.
+ Znaczy to jest firma, która na przykład całe daily robiła sobie takim specjalnym softem w pełni asynchronicznym.
+ Daily botem na start.
+ Tak, daily botem, dokładnie. Wszystko było 100% async.
+ To u nas team solution team tak robi, widziałem na ich kanałach.
+ Oni są bardzo rozrzuceni po Stanach.
+ Plus my mamy, tak jak mówiłem, nasze wartości family first,
+ to znaczy, że absolutnie no questions asked.
+ Jak masz coś z rodziną, to cię nie ma, nieważne.
+ Klient nie jest numerem jeden, firma nie jest numerem jeden.
+ Masz zająć się sobą, bo wtedy będziesz najlepiej pracował dla klientów.
+ No tak, jeżeli nie masz problemów, nie myślisz cały czas z tyłu głowy o rodzinie, że coś tam się dzieje złego.
+ U nas to jest bardzo przestrzegane i często może kogoś nie być, bo zwyczajnie, nie wiem, czuje się gorzej.
+ Nie wiem, psychicznie, zdrowotnie, cokolwiek lub poszedł z synem na judo.
+ Ok, nie wiem, strzelam. Poszedł z synem na judo i syn mu wklepał.
+ Poszedł z synem na judo tydzień temu, więc się nie wrócili.
+ Więc, no mamy takie zasady, więc my jesteśmy bardzo już od początku nauczeni.
+ Nawet już zanim doszedłem do tej firmy, bo nie byłem od założenia, ja nie lubię startupów, lubię scale upy.
+ I to jest bardzo silne, to nie są tylko napisy na stronie, tak żyjemy.
+ Więc jesteśmy nauczeni takiego on off, że kogoś może nie być, ale też wymagamy, że ma powiedzieć.
+ Wiadomo, jak coś się dzieje, emergency, tak jak ja miałem w piątek, musiałem zniknąć, bo coś z córką było, na szczęście nic już z nią nie jest.
+ Dla słuchaczy powiem, że jest poniedziałek, żeby mieli odniesienie.
+ No to nie musiałem nic robić, po prostu zniknąłem, napisałem na "dżurnalu", mamy na Slacku tzw. "Dżurnalek", gdzie każdy pisze co chce.
+ Ludzie śledzą się na wzajem, to jest można powiedzieć taki wewnętrzny Twitter Slackowy.
+ Polecam wszystko od prywatnych rzeczy, bo nie wiem, dziś rozmawiałem z Basią i było super, ustaliśmy to i to ekstra.
+ To jest bardzo fajne.
+ To są takie, powiedziałbym, aspekty otwartości, komunikacji, ale żeby coś takiego stworzyć, to naprawdę trzeba stworzyć taką kulturę mindset.
+ Ja wiem, gdzie to jest cel, oni po prostu chcą, żeby ta firma była jak rodzina, a skoro rodzina jest najważniejsza.
+ Jak rodzina?
+ Właśnie nigdy nie jest rodziną, choćby nie wiem, jak to mówiła, ponieważ zawsze żyje w realiach komercyjnych.
+ I tak naprawdę w firmie, żeby ochronić resztę rodziny, nieraz trzeba część rodziny, gdy się źle dzieje.
+ No tak, no córki nie zwolnisz.
+ Tak, dlatego firma nigdy nie będzie rodziną, ale może stawiać na rodzinę naszą poza.
+ Córki nie zwolnisz, ale możesz wydziedziczyć.
+ Więc są sposoby, spokojnie.
+ No też to trudne jest, ponieważ jest podważalne.
+ A nie powalczysz, bo już cię nie no.
+ Nie wydziedziczam cię Maja, jakby co.
+ Absolutnie.
+ Mam nadzieję, że córka nie słucha podcastu.
+ Na pewno będzie słuchać, a mam nadzieję, że po tym poznamy, że słuchamy.
+ Ciekawa, że twoja córka wie, co jest w życiu najważniejsze.
+ Na pewno, że są jak ludzie w ulicy.
+ Córka jest dorosła, więc myślę, że będzie słuchać podcastu.
+ Nie no, wiecie, generalnie to, co właśnie na samym początku tu padło, że technikalia związane z budowaniem właśnie takiego softu używanego w wielu strefach, wcale nie są tym najtrudniejsze.
+ Ja bym powiedział, że one są wręcz jedną z łatwiejszych.
+ Mamy po prostu gotowe patterny, mamy wszystko przemyślane.
+ Ludzie już to zbudowali.
+ Zazdrowia się mądrych ludzi po to, żeby to przynieśli.
+ Albo się bierze wzorce i jak już to robi.
+ Ale ten właśnie aspekt procesowy, ten jak to zrobić, żeby nie zajmowało tydzień wstawianie klastra tylko jednym klikiem.
+ No my używamy np. podejścia takiego, że mamy backstage, nie wiem czy słyszeliście.
+ I nasza infrastruktura rozwija plug-iny do backstage.
+ Czyli np. deweloperzy mogą sobie wejść do backstage'a, stworzyć środowisko z fejkowymi danymi, zrobić jego klon.
+ QA'y mają swoje autotesty czy tam milion tych stage'y, które sobie tam odpalają.
+ Sales'i mogą sobie stworzyć np. on-demand klon tenanta produkcyjnego w danym regionie, tak żeby mogli coś przetestować.
+ Nie sales'i, tylko np. customer success.
+ Jak klient poprosi i pozwoli, mogą sobie tam coś pozmieniać, a nie muszą grzebać na produkcji klientowi, pomagać.
+ Więc to jest genialna rzecz, którą właśnie od nas Adam cały czas rozwija.
+ On był kiedyś programistą, więc to jest najlepsi, ludzie od Infry byli kiedyś programistami.
+ I mamy tam wiele rzeczy, cały czas dodajemy właśnie tego typu metryki, kto jest na on-call'u.
+ Wszystko jest w backstage'u.
+ Tetyzacja procesów, pełna taka transparentność.
+ No i infrastruktura jest cała kodem zarządzana. Nie ma nic, co nie jest robione kodem, oprócz nieraz ja szybko coś zrobię i potem trzeba poprawiać, bo kliknę, ale...
+ Ale o tym, że Darek jest proszony o to, żeby nie kodić, to już wiemy.
+ Darek jest od klikania.
+ Ja nieraz domenę do weryfikacji dodaję do jakoś produktu, ale to potem i tak zniknie, ta weryfikacja nie jest potrzebna, bo w kolejnym przemieleje.
+ To jest element kultury firmy, tutaj ktoś widzi albo słyszy, że Darek będzie coś kodzić i nagle "czekaj Darek, nie, nie, nie, ja to zrobię".
+ Aż tak nie jest, tutaj nie staram się nic kodzić, jedynie biblioteki jakieś podbijałem, ale tak naprawdę to nie mała bajka.
+ Procesy, kultura, powiedziałbym, że to jest właśnie to, na czym najbardziej warto się skupić, chcąc zbudować tego typu system.
+ Darek, mega dzięki za tą wiedzę, którą tutaj mamy, natomiast to jeszcze nie jest ostatnie pytanie, bo jest jeszcze jedno.
+ Kodzisz, nie kodzisz, ale jednak.
+ Kodzisz, nie kodzisz, ale jednak to używasz, więc tym bardziej możemy zaatakować naszym ulubionym pytaniem, taby czy spacie.
+ O Jezu, ta i tom to spacie, to ja jestem spacjowy chyba.
+ Ale to w sumie to tak jak my.
+ Muszę sobie przypomnieć ustawienia w moim vimie.
+ A tu trafisz być?
+ Ja jestem turbo power userem.
+ Także vim, nie emacs.
+ Czyli w razie czego, gdybyście potrzebowali szkolenia jak wyjść z vima, to tutaj do Darka.
+ Nie ma po co wychodzić, ale tak spacie.
+ Nie ma po co wychodzić, czyli on jeszcze z niego nie wyszedł.
+ Tylko spacie.
+ Ale to jeszcze nie spotkaliśmy kogoś, kto vima używa, więc.
+ Jak to?
+ No jesteś pierwszy, możesz się cieszyć.
+ Nie używam już na co dzień, ale kiedyś bardzo dużo.
+ Jesteś pierwszą osobą w tym podcastie.
+ A byli z emacsem ludzie?
+ Nie, nie, to teraz.
+ Aha, byli ludzie z IDE.
+ No teraz też IDE używam, ale generalnie, jak mam coś w terminalu zrobić, to naturalnym moim odruchem jest pisać vim.
+ Ale ty jesteś linuksiarzem.
+ Tak, jestem starym linuksiarzem.
+ Andrzej, to teraz prosimy, żeby ktoś z naszych słuchaczy, kto używa emacsa się zgłosił, bo potrzebujemy tak naprawdę tutaj, żeby mieć komplet.
+ Tak, to jest operacyjne, a Max z bardzo fatalnym edytorem tekstu.
+ A ludzi z vimem odpalonym po prostu wiedzcie, że nie trzeba z tego vima wychodzić.
+ Dokładnie, to znaczy, że będą bardzo oddani programiści, bo osoby zajmujące się.
+ Komputer będzie jej służyć do tego, do czego został stworzony.
+ Zawsze jesteś gotowy do pracy.
+ Wiecie, jaki to był problem przejść dla mnie np. na VS Code, gdzie non stop wciskałem escape i wpisywałem 2.2 w koordytorze i potem mi się coś nie kompletowało.
+ A nie ma tam jakiegoś pluginu do tego?
+ Znaczy jest vim mode też, ale on działa dramat, więc nie to samo.
+ Łaki, myślę, że tym miłym akcentem naprawdę możemy zakończyć ten odcinek.
+ Jeszcze raz dzięki wielkie Darek za to, że tutaj do nas wpadłeś.
+ A naszych słuchaczy myślę, że to zachęcam do zadawania pytań, jeżeli jakiekolwiek by się pojawiły.
+ Można pisać do nas, można pisać na maila podkaz@tsh.io, można również pisać do nas na LinkedIna, na YouTubie, po komentarze.
+ Jeżeli ktoś będzie miał jakieś pytania dotyczące vima, to można uderzyć do Dareka.
+ Albo będzie potrzebało zatrudnić kilku tysięcy freelancerów, to skorzystam z tego.
+ Też klientów do Dareka też zachęcamy.
+ Myślę, że powoli możemy domykać, więc dzięki wielkie jeszcze raz i do usłyszenia.
+ Cześć.

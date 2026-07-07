@@ -1,0 +1,195 @@
+ Witam Cię w podcaście "Tabby vs. Spacie"
+ miejscu gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki.
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef dział frontend w The Software House.
+ Andrzej, co automatyzujesz?
+ Uuu, co ja automatyzuję?
+ Tylko nie liczą się pralki.
+ No właśnie, myślałem o zmywarce, myślałem o pralce, wiesz, wkładasz, naciskasz i robi się samo, nie?
+ Też mam, też się cieszę, najlepsza inwestycja w tym roku.
+ Tyle czasu, ile mi zaoszczędziła, to nic innego mi nie zaoszczędziło.
+ Możesz włożyć naczynia do zmywarki i pójść programować na pralce.
+ Dokładnie, dokładnie.
+ Pierw robię, pierw zmywarka, potem zaprogramowanie pralki, a potem w końcu można siąść i oglądać filmy.
+ Co więcej, mogę tak to zaprogramować, że moment, kiedy usiądę przed telewizorem,
+ to od razu się włącza konkretny film i od razu tam wszystko się ładnie uruchamia.
+ I to jest automatyzacja.
+ I to jest właśnie automatyzacja, czyli tak naprawdę oszczędność czasu.
+ Okej, a co automatyzujemy w codziennej pracy i w projektach?
+ No, to ja bym tak strzelił na pewno CICD, jako taki jeden z pierwszych punktów.
+ Co jeszcze możemy automatyzować?
+ Ja też uważam, że praktycznie wszystkie rzeczy, nie wiem, na przykład z tworzeniem infrastruktury, nie?
+ Że zamiast za każdym razem wchodzić i wyklikiwać, no to możesz sobie zainwestować trochę czasu, napisać jakiś skrypt
+ i potem za każdym razem odpalać po prostu, okej, stwórz mi taką infrę, nie?
+ No i to ma dla mnie jak największy sens.
+ Właśnie ja uwielbiam robić takie rzeczy, które można zrobić raz, a później wykorzystywać wiele razy,
+ a jak się da to zrobić jeszcze w automatyczny sposób, to już jest...
+ No dokładnie, nie?
+ I idąc dalej, mamy też co? Testy automatyczne, nie?
+ O, bardzo dobra rzecz, na froncie Cypress albo Playwright do pisania testów automatycznych.
+ Dokładnie, nie? Robisz sobie po prostu pewne flow, wybierasz, testujesz, nie musisz potem tego klikać za każdym razem, nie?
+ Ale z takich ciekawszych rzeczy, które można automatyzować, to słyszałeś o automatyzacji Code Review?
+ Słyszałem od ciebie, ale bardzo mnie to zaskoczyło, bo w pierwszym takim, wiesz, zderzeniu z tym,
+ co mi AI sprawdzi, czy nie zostawiłem konsol logów w kodzie?
+ No, od tego jest linter, ale to też jest automatyzacja.
+ Tak, ale to też jest automatyzacja, nie? I wiesz, i tak, ale potem zacząłeś przekonywać, że to faktycznie może mieć sens.
+ Bo okazuje się, że są sposoby, żeby tak naprawdę, mając bazę wiedzy wszystkich projektów open source'owych,
+ na podstawie twojego kodu wyłapywać tak naprawdę problemy, czy to wydajnościowe, jakieś potencjalne problemy,
+ które ktoś już miał podobne w innym projekcie, nie?
+ Więc okazuje się, że nawet takie rzeczy, które potencja… ja bym zakładał, kiedyś przynajmniej zakładałem,
+ że to musi robić człowiek, że to musi być naprawdę robione przez kogoś konkretnego, że to też się da automatyzować, nie?
+ Wręcz wydaje mi się, że idziemy trochę w kierunku, że można też automatyzować całe tworzenie aplikacji.
+ Tak, myślę, że idziemy w tym kierunku. Może nie będą to jakieś, wiesz, wyrafinowane aplikacje na dzień dobry, wiesz,
+ jakieś innowacyjne rzeczy i tak dalej, które jeszcze nie zostały wcześniej zrobione, ale tak, świat składa się z bardzo dużej ilości aplikacji,
+ które są do Ciebie bardzo podobne. Wiesz, parę lat temu, jak potrzebowałeś wygenerować jakiś panel administracyjny,
+ no to musiałeś po prostu klapać każdą operację samemu. Obecnie to tak naprawdę to automatyzujesz, po prostu klikasz,
+ wygeneruj panel, są do tego systemy, są do tego narzędzia i w sumie tyle, nie? Po prostu to jest zrobione, nie?
+ Koniec, masz wszystkie endpointy, masz wszystkie dane, masz tabelki, bardzo często nawet od razu masz jakiś ładny use, UI, nie?
+ Logowanie, nielogowanie, wszystko jest.
+ No tak, no bo to jest to, co powiedzieliśmy dosłownie 2 minuty wcześniej, czyli robienie sobie takich szablonów powtarzalnych do generowania tych samych rzeczy.
+ Tutaj nawet powiem dalej, mówimy o rzeczach, które, że to po prostu już jest, to już po prostu działa i to już po prostu funkcjonuje.
+ Ktoś inny za nas to dosił.
+ Ktoś inny zrobi te przygotowania, nie?
+ Wiesz, scaffolding, w większości aplikacji, na przykład, nie wiem, pamiętam, że jak chodziłem w PHP, w Symfony, albo nawet w tu innym frameworku Cake PHP,
+ był cały ten naprawdę system, który, jeżeli nie potrzebowałeś tegoś mega fancy, to automatycznie generowało ci całe wszystkie możliwe,
+ całe zarządzanie NC-ami bazodanowymi na zawołanie, nie? Teraz czymś takim może być na przykład Strapi, nie? Takim czymś do generowania bardzo szybko,
+ właśnie jakichś endpointów może być Hasura, nie?
+ O, to tak, no. Dobry przykład.
+ Natomiast to pokazuje taki ciekawy aspekt, że nawet w naszej pracy ten poziom automatyzacji może być ogromny, nie?
+ Że bardzo dużo rzeczy, na które możemy poświęcamy czas, można zautomatyzować, nie?
+ Tak, ale wiesz, bo tu jest... Ja bym tutaj rozdzielił właśnie te dwie automatyzacje.
+ Jedną taką, którą my przygotowujemy, nie? Czyli, nie wiem, na przykład w firmie mamy nawet zrobiony swój jakiś tam boilerplate do Reacta,
+ już mamy ograne jakieś rzeczy związane z autoryzacją, z komunikacją z API, czy to GraphQL, czy restowe API.
+ I to wszystko mamy zautomatyzowane, tak? Żeby nie tracić czasu za każdym razem przy odpalaniu każdego kolejnego projektu,
+ to te wszystkie rzeczy mamy. A druga rzecz, no to właśnie te generowane rzeczy przez AI, nie? Czyli tu wspieranie... Ty nie musisz robić nic, tak?
+ A AI za ciebie wyszukuje odpowiedniego rozwiązania albo ci podpowiada, co może być najlepszą opcją, nie?
+ To w szczególności fajnie widać, bo w sumie nie powiedzieliśmy jeszcze o jednej automatyzacji. Automatyzacja pisania, tworzenia kodu.
+ CoPilot.
+ CoPilot, Tab9, wszystkie te narzędzia. Dalej jestem pod wrażeniem, jak bardzo to oszczędza czas.
+ Ostatnim, chyba parę dni temu, tak naprawdę, jak implementowałem parę rzeczy, to zauważyłem po prostu, że już przeszedłem w taki tryb,
+ gdzie dosłownie wierzę temu, co mi podpowiada, czy to CoPilot, czy Tab9. I po prostu klikam Tab w ciemno i to działa.
+ Okazuje się, że to działa i to jest dobre.
+ Tak, jeżeli masz jakiekolwiek powtarzalne rzeczy albo twój kod jest dalej twoim kodem wzięty z innej części aplikacji, to jest rewelacja po prostu.
+ I to przyspieszenie pracy jest ogromne. A teraz pytanie, bo to jest taka trochę bezmyślna automatyzacja, nie?
+ To jest automatyzacja, którą dostajemy za darmo. Mnie bardziej zastanawia, co z tą automatyzacją, którą ty właśnie nazywałeś,
+ że musimy sami coś zrobić, czyli np. automatyzacja testów end-to-end, automatyzacja nawet normalnych testów jednostkowych, automatyzacja infrastruktury,
+ czy setupowanie jakiś CI/CD, nie? Kiedy tak naprawdę to ma sens? Czy zawsze powinniśmy na siłę iść w automatyzację?
+ Nie, nie. O, tutaj wiesz co? Każda automatyzacja w moim oczuciu ponosi jakieś koszty czasu, żeby ją zaimplementować.
+ To zawsze musimy to zapłacić. I czasami ta automatyzacja może być niekoniecznie potrzebna np. przy krótkotrwałych projektach.
+ Jakieś POC właśnie, czy coś tego typu. Mamy coś krótkiego do przetestowania. Jeżeli mam projekt na miesiąc albo na dwa, to szkoda mi czasu spędzać teraz, wiesz,
+ na zautomatyzowanie wszystkiego i nie odzyskam tego czasu po prostu w tak krótkim projekcie.
+ Wyobrażasz sobie pisanie testów, robienie pełnej automatyzacji, właśnie jakiś test eventuend na hackathonie?
+ No nie ma totalnie sensu. Dla mnie to jest taki główny wyznacznik. Czy gdybym poszedł na hackathon, gdybym miał tam 48 godzin na zrobienie czegoś,
+ to jaka jest pierwsza rzecz, z której zrezygnuję? No z testów.
+ Właśnie pierwsza rzecz jest taka, to tak, to zrezygnuję z testów. I to jest moim zdaniem bardzo dobry temat, bo okazuje się, że testy mają niesamowitą wartość. Natomiast dopiero w którymś momencie
+ z developmentu na tym początkowym etapie, to to jest straszna, bardzo duża inwestycja. Jeżeli wiemy, że robimy jakiś próbow koncept, który za chwilę pójdzie do śmietnika i będziemy implementować coś w inny sposób.
+ To po co to testować? To po co to testować? To jest strata czasu. Tak samo lepiej przeklikać to manualnie pewnie.
+ Lepiej infra wyklikać niż budować terraforma albo jakiegoś tam helma albo jakieś polumi. No jak najbardziej.
+ No więc okazuje się, że ta estymacja, przepraszam nie estymacja, że ta automatyzacja, to akurat też jest możliwe. To też dobry temat.
+ Ostatnio też się przekonaliśmy, że są do tego narzędzia. Okazuje się, że ta automatyzacja to też musi być taka decyzja świadoma.
+ Co innego, jeżeli tą automatyzację dostajemy tak za darmo. Out of the box, gratis. Po prostu, że coś podpinamy, jakiegoś plug-ina i działa.
+ Przykładowo, gdybym miał na hackathonie szybko wygenerować UI, które ma jakoś ładnie wyglądać, to bym się zastanowił naprawdę, czy nie użyć tej magicznej automatyzacji z AWS-a.
+ Tak. Wiesz co, jakby to przetestować sobie wcześniej, co to wypluwa i nauczyć się tego codebase'u, którą wypluwa, jak najbardziej. Nie widzę tej przeszkód.
+ Rysujesz bloczki w figmie i dostajesz tak naprawdę gotowe komponenty. Ogromna inwestycja, ogromne zaoszczędzenie czasu. Pod warunkiem, że godzisz się na pewne kompromisy, które to dają.
+ No dobra, a powiedz mi jeszcze, jeśli chodzi o infrastrukturę, jak to automatyzować? Czy da się to jakoś automatyzować, żeby wiesz, ja w sobie wchodzę, powiedzmy, nie mam zatrudnionego DevOps'a i tak dalej.
+ Chciałbym to w jakiś, przy pomocy AI'a coś sobie zrobić. Niestety nie znalazłem narzędzi, które z pomocą AI'a setupują ci infrastrukturę. Natomiast tu jest inny poziom automatyzacji, o którym warto pamiętać.
+ Jeżeli nie mamy zespołu, który jest w stanie nam tą infrę postawić tak, wiecie, naprawdę top notch na wysoki poziom, to prawdopodobnie używamy i mówimy, że nie jesteśmy w stanie samemu jej zrobić, to prawdopodobnie używamy złego poziomu chmury.
+ Chmura dzieli się na kilka poziomów. Nie wiem, czy kiedyś o tym słyszałeś, że jest Infrastructure as a Service, Platform as a Service i gdzieś tam jest Function as a Service i jeszcze jest SAS.
+ Im bardziej idziesz w prawo, tym większy poziom automatyzacji ten naprawdę dostajesz, out of the box. Zaczynasz zapominać o tym, co musi być pod spodem.
+ I przykładowo, gdybym miał kod i nie miał DevOps'a, to szedłbym w Platform as a Service, bo bym po prostu powiedział "Hej, to jest mój kod, ty wykmiń, co masz mi postawić" i to postawisz.
+ Dokładnie. Znaczy, wiesz, ja już to parę razy mówiłem. Ja jestem fanem, jeśli chodzi o front, to ja jestem fanem, wiesz, Cite'a na przykład, gdzie ja sobie jednym, wiesz, kliknięciem tak naprawdę deploy'uję apkę.
+ Wiem, że to nie jest najtańsze rozwiązanie, ale totalnie nic mi nie obchodzi, co tam się dzieje, a ona po prostu działa.
+ Ale, wiesz, podobnie, podobnie działają rozwiązania typu, nie wiem, uprunner na AWS'ie. Wyklikasz sobie jedną rzecz raz, a potem wrzucasz tylko kontener dokerowy i automatycznie to ci podnosi wersję.
+ I to się dzieje.
+ Magicznie, nie? Nie interesuje się, co się dzieje pod spodem, nie? A możesz też użyć Elastic Beanstalka, który wrzucasz dosłownie kod i on w sumie sam setupuje ci pełne środowisko, które jest potrzebne.
+ To nie jest do skomplikowanych aplikacji oczywiście. Gdybym miał... Generalnie, jeżeli ktoś ma mikroserwisy, to prawdopodobnie ma zespół, który jest w stanie postawić infra w normalny sposób.
+ Tam, nie wiem, Terraformem, Kubernetesem, czymkolwiek, nie? Natomiast jeżeli nie masz takiej skomplikowanej aplikacji, to nawet Heroku to jest platforma as a service, nie? Wrzucasz, dajesz, okej, działa, nie?
+ To chyba wywalili w ogóle darmowe te...
+ Tak, te rezygnują z darmowych wersji, więc to też widać, że chcą to zacząć bardzo monetyzować.
+ Natomiast mają po prostu... To nie jest kwestia tego, że Heroku chce się monetyzować. Po prostu zobaczyli, że to działa, nie?
+ U innych prywajderów chmury. Każdy Azure, GCP czy AWS mają w swojej ofercie usługę, która jest stworzona właśnie z myślą o tym, żeby nie myśleć o infrze, tylko po prostu, żeby tworzyć kod i zespoły mogły tak w prosty sposób deployować cokolwiek, nie?
+ Okej, no a jak to wygląda, jeśli chodzi o optymalizację obciążenia i tak dalej, skalowalność tego?
+ Upraner ma wbudowany autoscaling. Od zera do nieskończoności, jeżeli potrzebujesz. Tak samo...
+ Znaczy, że skończoność jest w twoim portfelu, pewnie?
+ No i myślę, że też w ilości dostępnych serwisów. Ostatnio, jak rozmawialiśmy za WSM, to unlimited też jest limited.
+ Natomiast da się dogadać.
+ Ale wiesz, to nie jest tak, że te usługi, które mówimy właśnie PAS-y albo FAS-y, że one nie mają skalowania, one mają skalowanie wbudowane, tylko po prostu nie będziesz miał nad nim aż takiej z kontroli.
+ Przykładowo Elastic Beanstalk i Upraner normalnie mają load balancer, mają autoscaling. Wszystko można zdefiniować, nie?
+ Natomiast na przykład nie zdefiniujesz do końca bardzo szczegółowych reguł, kiedy co się ma skalować. To będzie trochę oddane w ręce AWS-a, żeby sam zdecydował, kiedy to obciążenie jest takie, że warto dokładać kolejną instancję albo warto ją ściągać.
+ Natomiast jest to wbudowane. Nie musisz o tym myśleć.
+ No to mnie to przekonuje. Rozumiem, że to będzie trochę droższe i tak dalej niż jak bym sobie sam to wziął i wyklikał, ale podejrzewam, że jak poprzeliczam to na czas, który spędzę nad tym, żeby się tego nauczyć i ogarnąć samemu, to może nie być.
+ Z tego co wiem, to Upraner jest droższy niż ECS, ale to jest związane ze specyfiką jak to działa po prostu. Pewnych organiciń, które ma. Najtaniej to oczywiście jak kupisz sobie serwerek i jeżeli sam to wyklikasz na serwerku, postawisz sobie, poskładasz kompa, to tak będzie najtaniej.
+ Natomiast czy to jest inwestycja spoko, czy to jest wartościowe, to już jest inny temat.
+ No, ale dobra, rozmawiamy o automatyzacji. Automatycznie mi się ten serwer pod biurkiem nie poskłada.
+ No tak, dokładnie. To jest czas, który musisz poświęcić. Pewnie potem jak się rozrośnie, to osoba, która będzie się tym zajmować, to też jest koszt, który trzeba ponieść.
+ Koszt energii, koszt internetu i tak dalej. Także to wypychajmy wszystko w chmurę, to na pewno.
+ Natomiast ciekaw jestem i to jeżeli ktoś zna taką usługę, to fajnie, gdyby nam napisał na maila tak szczerze, takie budowanie infrastruktury w oparciu, tak naprawdę w oparciu o jakieś AI, nie?
+ Że, bo teraz jeżeli na przykład setupujemy infrę do jakiegoś projektu, to jednak musimy wiedzieć, że tam będzie taka baza, że tak trzeba to zabezpieczyć i tak dalej.
+ A moim marzeniem to jest jednak coś na zasadzie, że... Hej, mam to, to, to i to, co mam zrobić?
+ Tak, będę potrzebować to, to, to i to i niech to się stanie. Taki DevOps, ale zautomatyzowany.
+ O nie, czyli AI to nie tylko będzie nam figmy przelawiał na fronty, ale jeszcze nam zabierze DevOpsów.
+ Andrzej, myślę, że muszę Ci to powiedzieć. Ja wiem, że to jest skrzętnie skrywana tajemnica, ale to, co budujemy z AI prawdopodobnie zabierze nam wszystkim pracę.
+ Tak może być. Ale właśnie, o, to jest dobry temat, nie? Czy AI nas gdzieś, wiesz, pogrzebie kiedyś? My już jesteśmy stała żada, więc zanim AI się, wiesz, dorobi tego poziomu, o którym my się martwimy, to może już będziemy na emeryturze.
+ Ale czy to AI zabierze pracę programistą?
+ Generalnie moim zdaniem przyszłość automatyzacji leży w tym, że klient przychodzi i opisuje co chce, jaką aplikację i po chwili dostaje tą mapkę.
+ Opisuje po prostu reguły biznesowe, potrzeby, jakie ma, ilu ma userów. Wiecie, takie rzeczy, które, które, o które normalnie pytamy na warsztatach, nie? Tylko zamiast potem musieć to klepać, to po prostu ta aplikacja sama się buduje, nie?
+ No dobra, tylko teraz pytanie, czy ta aplikacja, która się sama zbuduje, będzie, wiesz, wysokiej jakości i tak dalej, czy to będzie trochę tak jak masz no code, low code, gdzie możesz coś wyklikać, pyk, pyk, pyk i masz, ale niekoniecznie jest to, wiesz, super jakości, a możesz to wyklikać też tam w odpowiedni sposób i będzie lepsze.
+ Czyli to jest, tylko jest pewna różnica między low code a no code. Low code i no code pisze kod w sposób taki, ten kod musi być wysokiej jakości albo, dobra, wróćmy do początku. Nasz kod musi być wysokiej jakości, bo potem my go utrzymujemy.
+ Gdybyśmy go nie musieli utrzymywać, to by nas nie interesowało, jaki to jest kod.
+ No tak.
+ No, tylko ma działać i ma działać wydajnie, nie? Jeżeli przez jakość rozumiemy wydajność, to ja jako programista na pewno nie znam wszystkich sztuczek innych programistów, żeby było coś wydajne.
+ Dla odmiany AI, które będzie miało dostęp do tej wiedzy z całego świata, będzie mogło to się samo ze sobą skonsultować, czy to co robi jest wydajne. Nie, bo w dziesięciu innych projektach to było o 20% razy szybsze, 20 razy szybsze, nie? Albo 20%, cokolwiek, a w innych to było tam, nie wiem, 5 razy wolniejsze, czyli rachunek wychodzi na to, że okej, dobra, czyli warto to wykorzystać. Ja tego nie zrobię, bo nie znam tego kodu.
+ Ok, próbuję nas uratować, ale widzę, że jesteśmy skończeni. Nie, my jesteśmy skończeni.
+ Dobra, ale jest jeszcze jedna rzecz, jeśli chodzi o innowacyjność rozwiązania. Czy AI zapewni nam innowacyjność, czy raczej będzie właśnie opierało się już na stworzonych rzeczach i to będzie tylko miks tych stworzonych rzeczy. Czy będziemy mieć taki poziom AI, które zacznie wymyślać za nas po prostu jakieś nowe, nowe, nowe rzeczy, nie stworzone, wiesz?
+ Myślę, że to jest ciekawy temat, nie? Bo, znaczy nie wiem, czy w tym momencie AI bazuje na...
+ Na tym, co już powstało wcześniej.
+ Na tym, co już powstało.
+ I się uczy, jak składasz te klocki dalej, nie?
+ Natomiast też tworzy rzeczy oryginalne. Z tego, co wiem, to Dolly na przykład działa tak, że mówisz, co chcesz, żeby cię narysowało i cię to narysuje. I to są rzeczy oryginalne, to nie jest kopia czegoś, to będzie wzorowane na czymś.
+ Ale to jest coś nowego. Czyli prawdopodobnie gdzieś w przyszłości to AI będzie mogło odpowiadać za jakieś, nie wiem, kształtowanie trendów. Na jakiejś podstawie próbować to robić. Myślę, że nawet im to będzie trochę łatwiej, bo wiesz...
+ Ja się przekonuję coraz bardziej do tego właśnie, co mówisz. To sam już widzę. Po prostu, wiesz, ja widzę w swojej głowie aplikacje do podawania koment do AI, w sensie wymagań biznesowych, które nam te wymagania będzie, wiesz, wypluwało, nie?
+ Ale ja naprawdę to widzę, nie? Skoro teraz mamy narzędzie, w którym mówię "Hej, narysuj mi człowieczka, który pije wodę i jednocześnie nagrywa podcast".
+ Rozumiem, że byłem twoją inspiracją.
+ Tak, dokładnie. I jest w okularach, nie? To w takim razie, to czemu nie powiedzieć temu samemu AI albo jego lepszej wersji "Hej, narysuj mi aplikację, która jest podobna do takiego i takiego UI, ma takie i takie funkcjonalności,
+ userzy będą patrzeć na to i na to, mają takie potrzeby, nie? To jest najbardziej istotne w tej domenie, nie? I teraz, wiesz, to, czego my nie, to, co my zazwyczaj wtedy robimy, to co?
+ Bierzemy cały sztab designerów, którzy robią research, nie? Konkurencji, badają, co jest fajne, co nie, ale nie mają wszystkich danych, na przykład, co dobrze konwertowało, co nie.
+ Robimy jakieś potem testy AB na użytkownikach i tak dalej, nie? Super. AI zrobi testy AZ, nie?
+ No, dokładnie. Mając dostęp, wiesz, do codebase'u wszystkich aplikacji, do baz danych i tak dalej, to jest masakra, nie?
+ Jeszcze, jeżeli masz dostęp do danych dotyczących konwersji danych rozwiązań, na przykład, nie wiem, z Google'a czy coś w tym stylu, to wyjdzie na to, że po prostu nawet ci powie, że konkurencja, która ma takie feature'y,
+ sprzedaje o 30% więcej produktów niż taka, nie? My, żeby tą wiedzę mieć, to musimy pierwpoznać tą konkurencję, nie?
+ A AI, jeżeli będzie ciekawie i dobrze zrobione, prawdopodobnie, to będzie miało to po prostu na wyciągnięcie ręki.
+ I w praktyce my po prostu nie mamy szans, nie? Natomiast, żeby nie było, nie? Ja dalej wierzę w coś takiego, że tak jak, pomimo, że masz ubrania z sieciówek,
+ to dalej są specjaliści, którzy robią naprawdę coś szyte na miarę, nie? To dalej będą, zostaną specjaliści, którzy są właśnie do robienia takich rzeczy nieszablonowych, nie?
+ Bardziej innowacyjnych może i tak dalej. Bo automatyzacja generalnie wejdzie bardzo mocno w naszą branżę, pewnie nie tylko w naszą branżę, w dowolną branżę. Tak, to się zgadzą w 100%. Kasy w biedronce, tak?
+ Kasy w biedronce, które są słabe, ja jestem wielkim fanem Kaz w Decathlonie, gdzie po prostu wrzucasz wszystko do koszyka i wyciągasz i już jest policzyne, nie?
+ Bo te żabka, te sklepy z żabki... Żabka Nano, tak, dokładnie, mój ulubiony sklep. Traktuję go obecnie jak tą, jak zewnętrzną lodówkę.
+ Jak trzeba sobie kupić picie, to idę do lodówki, tylko że nie jest u mnie w domu, tylko tam 2, 4 piętra niżej i troszkę tam 100 metrów trzeba przejść, nie?
+ Bierzesz, wychodzisz. Dlatego masz lodówkę. Mam nadzieję, że ktoś z żabki nasz słucha, jestem wielkim fanem, żeby żabka Nano była na każdym osiedlu i naprawdę była nazywana lodówką.
+ O, no to by było całkiem spoko, to by było całkiem spoko. Ale tak, no i właśnie tą automatyzację widać na każdym kroku i to, czy tego chcemy, czy nie, naprawdę jest przyszłość.
+ To widać też w potrzebach klientów, którzy coraz bardziej chcą inwestować właśnie w automatyzację, a nie w manualność, bo są limity, które my jako ludzie jesteśmy w stanie...
+ To jest pewien limit rzeczy, którymi się jesteśmy w stanie zająć w skończonym czasie, gdzie automatyzację można zrównoleglać. I jasne, na naszą pracę też, ale to wymaga kolejnego, kolejnej osoby.
+ Tak, tak. A jak dobrze wiemy, ciągle jest niedobór programistów. Cały czas słyszymy o tym, że jest niedobór programistów i tak po prostu jest.
+ Zapotrzebowanie na świecie, na moce przerobowe ludzkie jest przeogromne.
+ Dlatego Andrzej, na razie, jeżeli chciałbyś coś robić ciekawego, to przez parę lat pewnie bezpiecznie będzie być tym, który zajmuje się tworzeniem AI.
+ Bo potem dojdziemy do etapu, że AI tworzy AI. I wtedy już jesteśmy na pewno skończeni. Ale wtedy już jest koniec. Tak, tak. Ale to może będziemy po prostu robić coś innego.
+ Natomiast to, z czym dzisiaj wychodzimy, to na 100% takie stwierdzenie, że na razie naprawdę warto uważać z tym, co automatyzujemy i kiedy automatyzujemy.
+ Nie, automatyzacja jest fajna, ale są momenty, jakieś POC, jakieś wczesne wersje projektów, kiedy naprawdę nie warto w nią inwestować.
+ Co najwyżej warto jakiś tam minimalny poziom automatyzacji zastosować, natomiast nie warto pakować się we wszystkie testy automatyczne, super rozbudowane środowiska,
+ zautomatyzowane, bo okaże się, że nakład czasu, który ponosimy jest o wiele większy niż ta naprawdę wartość, którą to przynosi.
+ Zresztą ja też bym się głupio czuł, tak szczerze, gdyby moja praca została wyrzucona do kosza po miesiącu odkąd coś zrobiłem.
+ No a jak zaczniesz jeszcze do tego dodawać automatyzację, to tej pracy będzie po prostu mniej. Tak, no to jest dobre podsumowanie.
+ Warto zawsze pamiętać, że ta automatyzacja to jest koszt, który ponosimy największy na początku wprowadzenia całej automatyzacji i to się zwraca z biegiem czasu.
+ To o tym warto pamiętać. Wiemy, że ludzie lubią automatyzację, ale tu mówię, zawsze trzeba wyważyć, kiedy, policzyć sobie jaki to jest koszt i czy to faktycznie nam się zwróci.
+ No a przyszłość jest nieubłagana dla nas i ja uważam, że na pewno to AI bardzo mocno wejdzie w nasz świat.
+ No a dla tych, którzy chcą naprawdę zobaczyć ciekawy sposób przeprowadzenia Code Review, polecam Amazon Code Guru. To jest właśnie AI, które robi Code Review za was.
+ Ty, ale czy programiści nie będą teraz tego używać jako wiesz "Ej, zrób mi Code Review". Dobra, już ci robię i wrzucasz na Amazon Code Guru. Zrobiłem.
+ Jak dla mnie, jeżeli ktoś mi zrobi Code Review w ciągu minuty i to nie będę musiał w końcu walczyć z tym, że perka musi być mała, lekka, tylko tak naprawdę wrzucasz "2000 plików, zrób Code Review".
+ To jest najważniejszą rzecz. AI nie marudzi. Dokładnie. I myślę, że tym ciekawym punktem zakończymy tę rozmowę. Dzięki wszystkim za wysłuchanie nas.
+ Tak, automatycznie możecie kliknąć tam suby, lajki, skomentujcie. Możecie podpiąć wasze boty pod suby, lajki. Tylko proszę, żeby nie dawały komentarzy. Komentarze jednak prosimy od was. Tak samo prosimy, żeby to robiliście. Wy wysyłali maile na naszą skrzynkę podcast@tshio lub pisali na naszym Discordzie tshio/programowanko.
+ Możecie też nas łapać na LinkedInie i Adama i mnie, tylko błagam też bez automatycznych wiadomości rekruterskich. Tak, dokładnie. Bez jakiejś automatyzacji jesteśmy wielkimi fanami prawdziwej, ludzkiej konwersacji. Dzięki wielkie i do usłyszenia. Cześć.
+ [muzyka]

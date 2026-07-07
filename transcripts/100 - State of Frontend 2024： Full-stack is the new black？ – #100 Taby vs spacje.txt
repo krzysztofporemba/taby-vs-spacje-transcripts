@@ -1,0 +1,656 @@
+ [muzyka]
+ Witam wszystkich w kolejnym odcinku Taby vs. Spacie. Adam Polak.
+ Andrzej Wysoczański.
+ Na co dzień programujemy The Software House, gdzie pomagamy budować fajne appki,
+ a po godzinach dzielimy się tutaj ciekawą wiedzą, ale również różnymi spostrzeżeniami,
+ bo dzisiaj bardziej o tym.
+ O, chcesz mi powiedzieć, że znowu porozmawiamy o rzeczach frontendowych?
+ W sumie niestety tak. Tak się składa, że zakończyliśmy w końcu analizowanie wyników
+ tego rocznego State of Frontend. Tak, dokładnie.
+ Gratulacje dla całego teamu, który nad tym pracował, bo nie mało osób tam było.
+ Dokładnie. Wszyscy tutaj się cieszymy. W końcu udało się pozbierać informacje.
+ Można je też porównać z wynikami z 2002 roku, bo robimy tak naprawdę...
+ 2022 roku.
+ 2022 roku, racja, bo robimy to badanie raz na dwa lata, więc następnego możemy się spodziewać
+ w 2026. O ile będziemy jeszcze żyć?
+ Nie no Andrzej, nie bądź taki pesymistyczny. Nie no, my będziemy na pewno.
+ Ja bardziej bym powiedział, że może frontend zniknie do 2026.
+ No chłopcze, my jak już się do czegoś przyczepiliśmy, to już się nie odczepimy.
+ To badanie pokazuje, że za dwa lata nie będzie frontendu i backendu,
+ tylko będzie fullend. Tak, będzie... To dobrze to brzmi.
+ Ale to dalej możemy to nazywać SOF-e. State of fullend.
+ Marketing mi podziękuję za tę piękną nazwę. Tutaj pamiętajcie, trademark już zastrzężony.
+ No ale właśnie, dzisiaj będziemy rozmawiać o wszystkich postrzeżeniach,
+ które udało nam się wyciągnąć z tego badania, dlatego i ja, i Andrzej mocno wpatrzeni w monitory.
+ Tak, tak że jak nie będziemy patrzeć na siebie lub na was, a patrzili w dół,
+ to dzisiaj opieramy się na liczbach i faktach. Tak, dzisiaj będziemy gadać o faktach.
+ Tylko i wyłącznie. Ach, ten stół.
+ W końcu zarościemy.
+ No ale właśnie, ja... Tak jak powiedziałaś, to będzie głównie frontend,
+ więc głównie wnioski z tych obszarów będziemy przegadywać.
+ No i myślę, że jako że frontend, to na dzień dobry możemy zacząć od sytuacji
+ frame'u rockowej.
+ Ja mam tu taki piękny po prostu spodsumowanie napis "Dobinacja Reacta".
+ Coś w tym jest. Znaczy, tutaj trzeba przyznać, wiecie, wyszło nam, że 70% osób,
+ które tak naprawdę tutaj prowadziło, zgłaszało nam odpowiedzi.
+ Mieliśmy to tylko tak dla uproszczenia. 6 tysięcy? Tak, coś koło 6-7 tysięcy.
+ Tak, 6-7 tysięcy respondentów odpowiedziało.
+ 70% z tych osób używało i lubiło pracę z Reactem. To jest kosmos po prostu,
+ jak na to spojrzysz, bo różnica pomiędzy pierwszym a drugim wynikiem to jest jakieś 25%.
+ Na drugim miejscu jest view z wynikiem 45%.
+ Tak, to jest kosmos, dlatego słowo dominacja jest tutaj jak React Guru,
+ tak by powiedział Mariusz Pudzianowski.
+ No tak by było, natomiast z mojej strony powiem ci tak, nie jestem zaskoczony.
+ Bardziej jestem zaskoczony tym, że pominąłem ten moment, kiedy view stało się
+ bardziej popularne niż angular.
+ To jest bardzo ciekawe spostrzeżenie, ale jest jeszcze jedno ciekawsze.
+ A już na pewno pominąłem ten moment, kiedy sfeld się stał bardziej popularny niż angular.
+ To jest po prostu jedno z największych zaskoczeń dla mnie w tej ankiecie.
+ No, ile jest? 43%, to ile dobrze pamiętam?
+ 44% to view, 26% to sfeld, 22% to angular.
+ To jest po prostu masakra.
+ To jest wiesz, takie odwrócenie w ogóle, przewrócenie całego status quo, które było.
+ Wielka trójca, React, view, angular.
+ Nagle okazuje się, że ta wielka trójca w takim mniemaniu deweloperów może się za chwilę zmienić,
+ bo jeżeli spojrzymy na wyniki, co jest wykorzystywane w projektach, to jeszcze, jeszcze podkreślam,
+ jest ta kombinacja React, view, angular.
+ Angular ma 15%, ale sfeld ma już 10%.
+ I to jest, to jest moment, nie? Ja obstawiam, no po prostu następny state of frontend to...
+ Moim zdaniem 100%. Wiecie, mamy też taką ciekawą metrykę, bo tak jak powiedziałem,
+ mierzymy używałem i lubiłem, używałem i nie lubiłem i mam zamiar się nauczyć z przyszłości.
+ Tak, a tutaj jeszcze właśnie tego używałem i nie lubiłem, przy angularze jest 19%,
+ przy angularze 12%, prawie 13%, przy Reactie 15%,
+ przy sfeld jest tylko 3,5%, ta ludzi tego nie polubiło.
+ Tak, używałem, nie polubiłem, to znaczy, że, wiesz, tutaj jest bardzo duży potencjał.
+ Wiesz, ta liczba to jest coś, co też pokazuje, powiedziałbym, pewną sytuację na Reactie,
+ bo wiecie, liczba, która tutaj wychodzi, to na 7 tysięcy osób z około,
+ bo to, wiecie, jak zsumujemy te liczby, 70% i 15%, to tak naprawdę dostajemy 85% ludzi używało Reacta.
+ Tak, tak.
+ Ale jednocześnie aż 15% powiedziało, że mi się nie podobało, nie?
+ I to jest pewien sygnał moim zdaniem, pokazuje pewne możliwe kierunki rozwoju tego trendu,
+ bo mamy jeszcze jedną ciekawą kolumnę, która mówi, chce się nauczyć tego frameworka w przyszłości.
+ Reacta z tej grupy 85% potrafi, ale z tych pozostałych wychodzi tak 7%, że chciałoby w ogóle,
+ natomiast sfeld 44% prawie.
+ To jest kosmos, nie? To jest kosmos dla mnie.
+ Jeżeli za dwa lata sfeld nie będzie na trzecim miejscu w popularności, to naprawdę bardzo się zdziwię.
+ Tak, tak. No 43% z 7 tysięcy, to jest ile, 3 tysiące ludzi, coś około?
+ Chce się tego nauczyć, nie? To jest po prostu masakra, nie?
+ Ale za to jeszcze mamy taką pozycję jak not interested, ludzi, którzy nie są zainteresowani.
+ I tutaj bym popatrzył na Reacta, tu jest bardzo niski procent, bo to jest tylko 5%, nie jest zainteresowany w ogóle Reactem.
+ No ale to było oczywiste, skoro mamy 85%, które tego używały, nie?
+ Tak, ale też bądźmy szczerzy, nie? Rynnek jest jaki jest, pokazuje, że jeżeli ma zamiar wejść we frontend,
+ to najbezpieczniejszą opcją w tym momencie jest React. Są różne powody ku temu, setki bibliotek, gotowców.
+ Najważniejsze frameworky SSR-owe są oparte o Reacta, to cały ten ekosystem...
+ No i dalej to jest top 1, nie? No tak.
+ To jest dalej top 1, no musisz to znać, no stary, musisz to znać.
+ No tak, no obecnie jesteśmy w sytuacji, gdzie raczej, jeżeli chcesz być frontendowcem, to musisz znać Reacta, nie?
+ Tak, tak. Nie ma takiego dobrego podziału, wiesz, nie wiem, 30-30-30% albo nie wiem, 40-20%, że to jest tak blisko.
+ Tu po prostu jest przepaść. 70% projektów React, 30% View.
+ No, dokładnie, dokładnie. Tu jest jeszcze jedna fajna rzecz, w tym łąd, że chcemy się tego nauczyć w przyszłości.
+ Coś, o czym już rozmawialiśmy w tym podcaście, bo to zajmuje drugie miejsce tutaj.
+ Tak. HTMX.
+ HTMX, piękne rozwiązanie, które pokazuje, że pomimo, że w obecnej sytuacji tylko 7% miało okazji używać i wykorzystywać,
+ 2,5% używało, nie polubiło, to 37% rozważa, prawie 37% rozważa, żeby pouczyć się tego rozwiązania, chociażby pod przyszłość, nie?
+ Tu powinna być jakaś kolaboracja HTMX-a ze Sveldem i...
+ Tak, to jest odpowiedź na to, jak zawojować świat. Natomiast, wiesz, dla mnie fajną informacją jest to, że konsekwentnie popularność zdobywa View, nie?
+ Nieważne, jak na to patrzysz, to wychodzi po prostu, że View rok do roku, co dwa lata zdobywa...
+ Idzie w górę, no.
+ No idzie w górę, nie? I to widać, że, wiesz, takie ogólne zadowolenie, no, jest raczej wysokie, nie? Że ludzie raczej są...
+ Podoba im się to i nawet i teraz, co jest istotne, jest bardzo duża grupa, jak na te badanie, to jest około 1500 osób, prawie 2000, prawie 25% osób, które chce się nauczyć View.
+ I szczerze, trochę się nie dziwię, bo patrząc nawet po naszych projektach, jak to wygląda, to te View coraz częściej się jednak pojawia.
+ Jest taki sygnał, o, że to jest w View, nie?
+ No ale też nawet, wiesz, patrząc, no powiedzmy sobie szczerze, nie tylko my robimy takie raporty, więc podejrzewam, że to ułożenie tych frameworków na liście światowej jest wszędzie podobne.
+ Więc masz do wyboru React, potem View, potem Angular. No tak zawsze było.
+ Tak, tak, tak.
+ Albo Angular i View i to się tam zamieniało.
+ I powiedzmy, testujesz i React ci nie siadł. No co robisz?
+ No w Ember'a idę. Ember, prawdziwy faworyt, 50% niezainteresowanych.
+ Ale stary, Angular.js, depczą, bo jest 49%.
+ Coś w tym jest, coś w tym jest. Rzeczywiście widać tutaj pewien pattern, pewną kombinację.
+ No ale powiedziałbym, że wiesz, że największa zmiana w tym świecie frameworkowym to jednak jest ten znaczący, bardzo znaczący wzrost felt.
+ Ja tutaj zacytuję jedną z osób u nas w firmie, która powiedziała, to to jeszcze żyje?
+ [śmiech]
+ Najwyraźniej tak i najwyraźniej ma się dobrze.
+ Tak jest. I właśnie od tej stronie świata deweloperskiego, nie biznesowego, ja co chwilę o tym sfeld gdzieś słyszę.
+ I nawet deweloperzy nas pytają, a mamy jakiś projekt sfeld, a mamy jakiś projekt sfeld?
+ Bo chciałbym się tego nauczyć, bo chciałbym to zrobić, nie?
+ Chciałabym tylko zaznaczyć, że robiliśmy sfeld zanim to było modne.
+ Tak, jest.
+ Na mid.jsie.
+ Tak się nazywał, Type Runner?
+ Type Runner, tak.
+ I co ciągle działa?
+ Zrobiliśmy grę, która ciągle działa od chyba 6 lat czy tam 5 lat w ogóle nie jest aktualizowana, śmiga.
+ Tak jest.
+ Tak się buduje soft.
+ Tak jest. Działa, działa.
+ Działa, to nie tykaj.
+ No, Type Runner całkiem spoko.
+ No ale dobra, nie tylko tym SPA człowiek żyje.
+ Dokładnie, jest też ta część serwerowa, którą nazywamy back-endem.
+ A nie, sorry, to nie ten raport.
+ Co za człowiek, z kim ja pracuję po prostu.
+ Porozmawialiśmy o czymś ciekawszym i bardzo trendującym w ostatnich czasach,
+ tak jak już rozmawialiśmy w poprzednich odcinkach, server-side rendering.
+ Tak, i tutaj jestem w stanie od razu powiedzieć jedną ciekawą rzecz.
+ Najwyraźniej połączenie, zakupienie Gatsby przez Netlify nic nie dało.
+ Oj.
+ Gatsby dalej jest bardzo nisko.
+ Co więcej, przewodzi w konkurencji niezainteresowany.
+ Tak jest, no, biedne chłopaki.
+ Widać, że to nie zadziała, natomiast ewidentnie widać, że...
+ Jest tutaj też dominacja.
+ Dominacja Next, tak.
+ Dokładnie, jeżeli ktoś w obecnej sytuacji...
+ Tu widać bardzo ciekawą kombinację, tak jak to było w frameworkach SPA React-View,
+ tak tutaj mamy odpowiedniki Next, Nuxt.
+ Dokładnie, 53% na Nextie i Nuxt 26,5% i 27%.
+ No, technicznie, jeżeli macie uczyć któregoś z tych frameworków, któregoś z głównych frameworków typu View, Next,
+ View React, to od razu warto myśleć o tym odpowiedniku SSR.
+ I trzecie miejsce.
+ Trzecie miejsce jest, no może nie trzecie, przepraszam, czwarte akurat.
+ W sumie, w sumie trzecie i czwarte są.
+ I trzecie i czwarte jest bardzo ciekawe, tak.
+ Teraz dopiero to zauważyłem, bo jakiś czas temu, pamiętam, wspomnieliśmy o czymś takim,
+ co się nazywa Astro i mówiliśmy, że kurde, to wygląda ciekawie i prawdopodobnie będzie fajne.
+ No i jest.
+ I jest, bo zajmuje trzecie miejsce i mocne 25%, ponad 25%.
+ Wiesz, to moim zdaniem to świadczy właśnie...
+ To świadczy o nas, że jesteśmy super i po prostu wiemy, co się dzieje na ręku, bo żeśmy to przewidzieli.
+ Wróżbita Adam, wróżbita Andrzej, ale moim zdaniem to też był gwóźdź do trumny albo jest gwóźdź do trumny Gatsby.
+ Tak jest.
+ Jednak widać, że Astro tak naprawdę to jest lepsze Gatsby, o wiele lepsze Gatsby.
+ I ludzie się już przekonali, to widać po prostu, widać po kosmicznie niskiej liczbie osób,
+ które użyły i nie są zadowolone.
+ To jest, słuchajcie, 2%, to jest nic, nie?
+ Jest tylko jeden, jedno narzędzie, które to przebiło, o którym za chwilę powiemy,
+ ale 2% to jest praktycznie tutaj nic, nie?
+ I jednocześnie ta liczba, że prawie 30% chce pobawić się Astro,
+ to pokazuje, że to będzie nowe Gatsby już teraz.
+ Jeżeli będziecie szukać jakiegoś rozwiązania SSG, to prawdopodobnie Astro będzie takim głównym wyborem.
+ No dobra, i teraz 4 miejsce.
+ Tak, tu...
+ Wielkie zaskoczenie.
+ Myślę, że to akurat jest zaskoczenie znowu powiązane ze słynnym stwierdzeniem "to jeszcze żyje".
+ Tak, i tutaj mamy Sveldkit, 17,5%, to jest też niesamowity wynik, aczkolwiek jak już popatrzymy na to,
+ że Sveld zają trzecie miejsce w frameworkach, to już jest mniejsze zaskoczenie.
+ Tu widać po prostu pewne takie powiązanie, że jeżeli coś ma swój odpowiednik SSR-owy,
+ to widać po prostu, że nagle będzie wysoko.
+ Stary, pomyśl teraz, co by było, jakby Astro wypuścił SPI-kę.
+ Oj, to by mogło być bardzo ciekawe, bardzo ciekawe doświadczenie.
+ Chłopaki, nie zachęcamy, nie mówimy, że macie to zrobić, ale jest potencjał.
+ Jest potencjał. No i tak jak właśnie powiedziałeś, Sveldkit przebił Astro w bibliotekach,
+ których używałem i nie lubię i jest tu tylko 1,9%.
+ 1,9% i jednocześnie największa liczba osób, które chcą się pobawić z Sveldkitem, 35%.
+ Niesamowite, to jest niesamowite dla mnie.
+ Moim zdaniem to pokazuje naprawdę świetne, tam świetlaną przyszłość przed tym ekosystemem Sveld.
+ Jeżeli wszystko dobrze pójdzie, to za dwa lata może się okazać, że te siły będą o wiele bardziej zrównane.
+ Wątpię, żeby Vue nagle, nie wiem, osiągnęło 50%, ale moim zdaniem Vue będzie atakować 40%.
+ Moim zdaniem Vue będzie atakować 40%, Sveld będzie atakować okolice 20%.
+ I to będzie kosztem czegoś. Nie wiemy czego, ale kosztem czegoś.
+ Ja myślę, że będą obydwoje podgryzać trochę Angulara, Reacta.
+ Moim zdaniem trochę tak będzie. Moim zdaniem to jest ten czas, kiedy React...
+ Cały czas mamy przyzwyczajenie, że Angular, że to jest standard, że podgryza się Angulara.
+ Cały czas tak było. Wszyscy go gryźli, aż go zjedli.
+ Widzisz, jakie zmiany przed nami.
+ Czyli co? React nowym Angularem?
+ Nie mów tego. Nie mów tego, bo nas tutaj wszyscy będą gonić i będziemy musieli w domu ochronę załatwić.
+ Dokładnie. Nie powiem, że React jest nowym Angularem, natomiast uważam, że konkurencja powoli będzie doganiać Reacta
+ i aktualna pozycja Reacta nie będzie zagrożona. React dalej będzie głównym frameworkiem,
+ ale moim zdaniem ta różnica w popularności stopniowo będzie topnieć.
+ Reacta tak naprawdę najbardziej, moim zdaniem, zjada Next. Ludzie uciekający z Reacta uciekają do Nexta
+ i na pewno jakiś tam procent będzie uciekał do innych frameworków, bo a skoro już idę do czegoś nowego,
+ to może się nauczę w ogóle czegoś nowego. Więc to będzie trochę w tym kierunku szło pewnie.
+ Wiesz, największą wartością właśnie, znaczy jest powód, dla którego ludzie uciekają do Nexta, moim zdaniem, to jest ekosystem.
+ I to widać, to widać. Wiecie, tak statystycznie pytając ludzi, czego używacie do hostowania aplikacji front-endowych,
+ 36% to Versel. I to samo mówi, to mówi samo za siebie po prostu.
+ Jeżeli zbudowałeś ekosystem, który ma jednocześnie dobry hosting, ma dobry framework, który bazuje na innym dobrym frameworku, to...
+ Stary, masz całe rozwiązanie out of the box.
+ Tak. I w dodatku masz framework, który w wielu rozwiązaniach jest traktowany jako rozwiązanie full stackowe,
+ bo wystarczy, że wyjdziecie trochę poza wykorzystywanie Nexta na Verselu,
+ tylko zaczniemy je hostować jako normalny kontener, nie wiem, na jakimś railway, na jakimś AWS, apranerze, gdziekolwiek.
+ I nagle zyskujecie narzędzie, które technicznie może być jednocześnie waszym głównym API, bez problemu, możecie tam postawić websokety,
+ wszystko z zero, tak naprawdę granic i będzie się dobrze skalować.
+ Tak. No i to właśnie pokazuje... Ale tu jeszcze do tego Nexta, bo wiesz, możesz zrobić sobie całe rozwiązanie out of the box,
+ tylko kurde, ten Next nie ma się czego wstydzić.
+ No nie ma, nie ma.
+ To jest naprawdę top rozwiązanie. I te rzeczy, które są już tam gotowe do optymalizacji performansu i tak dalej, to jest bajka, nie?
+ I do tego masz hosting, kurczę, wszystko działa, tak się to robi, no.
+ I jest tak, że widać, że ten development experience dla cały DX, jak wykorzystuje właśnie ten ekosystem nextowy,
+ on się dobrze spina, nie?
+ Tak.
+ Dobrze się spina, bo nie musisz się bardzo męczyć, jest przygotowany na skalę i w razie czego, jak trzeba, to jest efektywnie dobry fallback,
+ bo na drugim miejscu w hostingu masz AWS-a, więc w razie czego, jeżeli wersal okaże się zbyt kosztowny albo nie będzie w stanie obsłużyć już naszych tam potrzeb,
+ ewakuacja na AWS-a, wszystko dalej będzie tak samo działać, a będzie mieli większą elastyczność, nie?
+ No dla mnie to jest, wiesz, to pokazuje pewien trend, który kiedyś, pamiętam, dyskutowaliśmy, czy przyszłością dewelopowania frontu jest podejście next-first
+ i im bardziej po prostu patrzę na te wyniki, tym bardziej dochodzę do wniosku, że tak, nie?
+ Że za chwilę pewnie zamiast mieć takie stricte bootcampów reactowych, to pojawią się bootcampy nextowe.
+ Tak, tak, no to jest, szczerze, tak jak patrzę teraz po wszystkich projektach, które gdzieś tam startowaliśmy na przestrzeni ostatnich miesięcy,
+ nie wiem, czy startowaliśmy jakiegoś gołego reacta.
+ Nie, nawet jak robiliśmy jakieś, chyba jedyne projekty, które były stricte reactowe, to może był jakiś totalnie prosty backoffice i to jest...
+ A tak, to wszystko leciło już next time, nie?
+ Tak, to wszystko next time, nie? W którymś momencie przestaje to mieć znaczenie po prostu, nie?
+ Tak, no dobra, wracając do tego hostingu jeszcze, no to tak jak już wspominałeś, Versal pierwsze miejsce 36%, drugie miejsce AWS 32%.
+ Powiem ci, ja jestem tutaj zaskoczony jedną rzeczą, bo pamiętam, że parę lat temu, jak wchodziły właśnie cloudflare'owy walkery,
+ te cloudflare'owe pages, to wiesz, to było tak hajpowane, że to będzie mega popularne, że to jest rzecz, która ubije funkcje, lambdy i tak dalej, nie?
+ No i nie.
+ No najwyraźniej nie, 10%, to...
+ Ale to i tak więcej niż Giecep, który...
+ To dalej więcej niż Giecep. Tak, tutaj można wyciągnąć ciekawe wnioski, że Giecep i Azure są tak popularne jak cloudflare.
+ Nie wiem, czy to prawda, ale ewidentnie... Znaczy, powiem ci, może coś być w tym świecie frontendowym, że właśnie tak to się rozkłada,
+ bo...
+ To znaczy, wiesz co, ja bym tutaj, właśnie z tych hostingowych wniosków, bym nie wysuwał aż tak dalekich, bo też mamy takie odpowiedzi.
+ Trzecie miejsce to jest myown albo client-server, a piąte miejsce, I don't know, not my responsibility.
+ Tak.
+ I obstawiam, że te dwie odpowiedzi, jakby je nawet połączyć razem, to wiesz, to by zajęło pierwsze miejsce, bo to też pokazuje, że jeszcze nie jesteśmy do końca w tym etapie,
+ gdzie byśmy chcieli być, jeśli chodzi o tę odpowiedzialność za deploymenty po stronie frontu.
+ No, wydaje mi się, że tak może być właśnie, że jeszcze ta, taka kultura DevOps, ta świadomość, to jeszcze nie jest tu.
+ I to wiesz, trochę tak widzę z naszego podwórka tak szczerze, nie, że zazwyczaj jak się pytam o, nie wiem, koszty na AWS-ie, to albo uderzam do back-enda albo DevOps-a.
+ Dokładnie.
+ A jak zapytam fronta, to jednak mnie przekieruje do któregoś z chłopaków i powie, no, że to prawdopodobnie tam back-end będzie.
+ Tak, tak.
+ Jeszcze to nie jest ten mindset, powoli widać, że w to idziemy, bo to...
+ Idziemy, ale ja widzę jeden trend, nie? To jest kierunek Versel, nie?
+ Kierunek Versel, a jak mamy z niego już wyjść, to idziemy się pytać o pomoc.
+ Generalnie Versel to jest ewidentnie first choice obecnie i tyle, nie?
+ No, ale powiem ci też, w trendach są ciekawe, ciekawe, ciekawe rzeczy, jak sobie tak analizowałem,
+ bo oczywiście wiecie, dużo mówimy o tym, że takie rzeczy jak responsywność, UX, performance, to są istotne elementy i one oczywiście się tutaj znalazły,
+ dlatego ja nie chcę się skupiać, wiecie, bezpośrednio na tych takich najbardziej popularnych punktach.
+ Tak, to sobie przejrzycie w raporcie, jak już będzie dostępny.
+ Tak, dokładnie wiecie, DX i te sprawy, o tym wszyscy gadamy, to nie ma znaczenia.
+ Ale dla mnie taką chyba, dla mnie tutaj są takie dwie najbardziej ciekawe informacje.
+ Pierwsza to jest to, o czym trąbimy od dawna, że ta większa odpowiedzialność, full stackowość, to jest trend i trend, który będzie rosnąć, 72% uważa, że tak będzie.
+ Że full stackowe frameworki, podejście full stackowe, że to jest coś, co już teraz jest zauważalne, a będzie jeszcze mocniej.
+ I to widać, m.in. po różnych innych informacjach, które tutaj mamy, np. o tym, jak wygląda twój zespół, tam jest full stack chyba na drugim miejscu,
+ a o tym, jakie rzeczy wykorzystujemy, jakie są odpowiedzialności, widać po prostu ten kierunek taki, żeby się zastanowić, OK, że nie tylko klepiemy front-end.
+ To co powiedziałeś, performance, accessibility, developer experience, cross-platformowe aplikacje, bla, bla, bla, bla, to jest taka topka, ale jest tu jedna bomba.
+ Jest jedna bomba, którą powiem, szczerze to nie spodziewałem się na początku, w sensie myślałem, że jednak front-endowcy...
+ Ja myślałem na początku, że to jest błąd.
+ Ja myślałem, że front-endowcy po prostu kochają to narzędzie.
+ A jednak nie.
+ A jednak nie, bo okazuje się, że prawie 50%, w sumie 50%, to jest błąd statystyczny wręcz, wróży, że GraphQL będzie nam odchodzić.
+ Tak, tak.
+ I to moim zdaniem jest kompletne zaskoczenie, w sensie, dobra, ja nigdy nie byłem wielkim fanem GraphQL, a Andrzej tutaj zna moją opinię,
+ że gdybym miał setupować API na rest vs. GraphQL, to jestem pewien, że szybciej bym zrobił wysokiej jakości skalowalne,
+ pełni monitorowalne, bezbłędne API w reście niż w GraphQL-u i nie byłbym zaskoczony tym, że nagle API wywala, bo za dużo danych ktoś zaciągnął.
+ Natomiast byłem święcie przekonany i takie było moje doświadczenie, jak sobie tutaj zawsze chodziłem po firmach i po różnych konferencjach,
+ także frontendowcy kochają GraphQL-a.
+ Było takie przeświadczenie, ja też to odczuwałem, aczkolwiek ja już jestem na tyle stary, że tego GraphQL-a to tam za dużo projektów nie miałem,
+ tak jak teraz chłopaki gdzieś tam zaczkają na bieżąco, więc dla mnie GraphQL był ok, są rozwiązania gdzieś super, typu jakieś headless CMS i tak dalej, nie?
+ Właśnie headlessy, takie nie wiem, systemy, gdzie potrzebujesz wyszukać jakieś informacje, wyciągnąć i nie chcesz się przejmować z kimom, tylko chcesz po prostu wyciągnąć dane, to jest super.
+ Ale nie uważam, że to jest rozwiązanie do wszystkiego.
+ No jest tak i mam wrażenie, że duża część z tych osób, które wróży utratę popularności, to są właśnie osoby, które odbiły się od pewnego muru w którymś momencie,
+ bo mają jakieś problemów o tym, że to wcale nie jest takie, tak jak to wszyscy myśleli, że podpinasz sobie magicznie GraphQL-a pod bazę danych i nie musisz nic zrobić,
+ tylko pod spodem jest kawał klepania kodu i utrzymywania pewnych rzeczy.
+ Ok, że tam generujemy to po jednej stronie, po drugiej i tak dalej, że to będzie się dalej...
+ Nagle w którymś momencie dochodzimy do wniosku, że szybciej to zrobiłbym po prostu wyrzuć dane z bazy, wrzuć je na response, daj frontom,
+ że jest mniej więcej taka schema i koniec.
+ Ja ci dam mniej więcej, ona ma być taka.
+ No.
+ No.
+ I ona się nie zmieni, sorry, taka będzie.
+ Tak, ale wiesz, to czasami szybciej jest obrobić sobie te dane już po swojej stronie pod taki format, jak potrzebujemy, niż brać to wszystko po GraphQL-u.
+ Więc mówię, no to jest... to jest zaskoczenie dla mnie. Tu mało rzeczy mnie zaskoczyło tutaj.
+ Myślę, że jeszcze jedną ciekawą rzeczą, która mnie zainteresowała, to jest jak bardzo zrównane są wyniki dotyczące mikrofrontendów w trendach.
+ Bo wiecie, jeszcze parę lat temu to mikrofrontendy, super rzecz, wszyscy chcą robić.
+ Obecnie 37% mówi, że ten trend będzie rosnąć, ale już 32% mówi, że będzie spadać, nie?
+ Więc nagle wyrobił się takie... ciężko określić, w którym kierunku to pójdzie.
+ I prawdopodobnie można stąd wysnuć ciekawy wniosek, który też na back-endzie wysnuliśmy, nie?
+ Że mikroserwisy są fajne, jeżeli masz ogromny zespół. Tak samo mikrofrontendy są fajne, jak masz ogromny zespół, bo...
+ Tak, i bardzo duże aplikacje, które musisz współdzielić, jakieś elementy z nich i tak dalej.
+ Tak, ale gorzej, jeżeli ten zespół ci się skurczy i musisz to wszystkie rzeczy utrzymywać mniejszym zespołem.
+ I nagle okazuje się, że to już nie jest takie fajne. Tak.
+ Że wprowadzenie, jeżeli to jest źle zrobione, to wprowadzenie prostych zmian, to jest tak naprawdę 10 różnych miejsc,
+ gdzie musisz coś zrobić w odpowiedniej kolejności. No i nagle to jest bolesne, nie?
+ Żeby nie było, sama idea mikrofrontendów, to jak to działa i tak dalej? Ja uważam, że to jest dalej super.
+ Idea jest spoko, ale czasy, moim zdaniem obecne, trochę to negują, nie? Tak, tak, tak.
+ No jest jeszcze jedna rzecz tutaj, o której bym powiedział. To jest dla mnie ciągle, ciągle zagadka. PWA.
+ O, tak. Nie, bo 44% mówi, że to urośnie, 36% mówi, że to spadnie, bo 20 nie ma głosu. Stary, ja nie wiem.
+ Moje zaufanie do PWA bardzo zmalało po tym, jak była cała akcja z Apple'em i dosłownie obecnie nie wiem,
+ czy jestem gotów zaufać po raz kolejny, żeby zaproponować komuś budowanie appki PWA.
+ Mamy jednego klienta, który w oparciu, może nawet więcej niż jednego, gdzie PWA robimy i nawet ma to sens.
+ W sensie działa to, natomiast... Czy to zje mobilne aplikacje? W życiu, moim zdaniem.
+ W życiu. To, moim zdaniem, to jest taki low-costowy, low-costowa opcja do zrobienia na szybko
+ jakiejś tam wersji mobilnej trochę, po to, żeby ją przetestować i ostatecznie pewnie podmienić na nativa.
+ Tak. Lub wersja druga. Ta mobilka wcale nie jest istotna z punktu widzenia naszego biznesu
+ i nie chcemy na nią wydawać kupy hajsu i wolimy po prostu zrobić coś, co...
+ Jak są użytkownicy, którzy tego potrzebują, to spoko. To niech mają.
+ Ale jak nie, to miejmy dobre RWD po prostu. Ale nie będziemy po prostu inwestować w fortuny.
+ Dobra. Patrzę, czy coś tu jeszcze mieliśmy z takich rzeczy. Jest jedna rzecz.
+ Dla której warto żyć. Nie wiem, czy warto żyć dla tej rzeczy akurat, ale jest taki ciekawy trend,
+ który pokazuje, że coraz częściej, możliwe, że coraz mniej stronek będziemy budować.
+ Nie, nie, nie. Nawet w co nie chodźmy, nawet w co nie chodźmy. Online page builders.
+ No, 40% ludzi uważa, że... Ale dziwi się szczerze, jakbym miał postawić jakiś landing
+ czy jakąś prostą stronkę, to ja sobie wolę wejść właśnie na jakiegoś VIX-a czy coś
+ i po prostu wyklikać. Gdybym miał tak naprawdę dobrego headless CMS-a,
+ w którym mógłbym w łatwy sposób przekonwertować firmę do widoku i po prostu połączyć to z danymi,
+ to ja zobrałbym to w ciemno. Tak, zgadzam się. Taki lepszy WordPress, no.
+ No, zgadzam się. 40% to jest całkiem sporo. 27% tylko powiedziało, że to straci na popularności,
+ a 32,5% się wstrzymało od głosu. Patrząc tak z analizy rynku i tego, jak istotne
+ ostatnio jest time to market, to moim zdaniem te 40% jest bliższe prawdy niż to 27%.
+ No, nawet to mówią procenty. To mamy, dobra, spoko, lecimy dalej.
+ Ja bym przeszedł tutaj jednak właśnie do tych mikrofrontendów, bo mieliśmy całą sekcję
+ poświęconą temu tematowi, szczególnie że dwa lata temu też to badaliśmy.
+ Pamiętam dwa lata temu było takie parcie, że no 24%, 25% wykorzystywało
+ mikrofrontendy u siebie. W tym roku mały, bo mały spadek, ale jest zauważalny 23-24%,
+ czyli tak naprawdę koło 2%, tak naprawdę straciliśmy na tym. No i trochę to pokazuje,
+ że ten trend może się odwracać. Ale tak, bo ja też bardzo lubiłem mikrofrontendy,
+ też byłem osobą, która gdzieś tam to pompowała w naprawdę dużej aplikacji,
+ ale wydaje mi się, że to trochę nawiązuje do tego, o czym już rozmawialiśmy parę razy
+ w poprzednich odcinkach, o tym, że jednak idziemy teraz w upraszczanie tych aplikacji,
+ że ten czas dowożenia, że ten biznes musi się spinać. Jak się nie trzeba,
+ to nie kombinujmy z tym kodem.
+ Było takie stwierdzenie, że obecny czas to jest czas używania nudnych technologii.
+ I te nudne technologie to właśnie zamiast mikroservisów modularny monolit,
+ zamiast mikrofrontów dobrze zrobiony SSR bądź SPA, tego typu podejścia.
+ To nie chodzi o to, żeby nie używać nagle Reacta i przejść na czystego HTML-a.
+ Bo?
+ Bo co? Nie da się? Nie da? Nie chodzi o tego typu rzeczy.
+ Jakbyśmy przeszli na wspomnianego wcześniej HTMLX-a, to ma sens.
+ Mamy to.
+ Czyli się da, czyli się da. Ale wiesz, tu tak naprawdę przejść na te nudne technologie
+ to jest nic innego jak uproszczenie właśnie developmentu pod kątem takiego,
+ że mniej osób będzie w niego zaangażowane. Po prostu statystycznie projekty są trochę mniejsze,
+ stają się mniejsze i mniejsze zespoły muszą utrzymywać potem te rozbudowane projekty.
+ No i wyobraźcie sobie, że macie na głowę sześć mikrofrontendów
+ i macie zrobić tą samą zmianę we wszystkich tych mikrofrontendach.
+ Jasne, jeżeli macie design system, to to może być proste,
+ ale dalej będziemy robić sześć osobnych deploymentów na końcu.
+ Ale jeżeli nie mamy, to powodzenia. Siedzimy i klikamy dokładnie to samo.
+ No, znaczy te mikrofrontendy mają sens naprawdę przy dużych aplikacjach.
+ Przy dużych aplikacjach, przy dużych zespołach. W tym wtedy, tym się łatwiej zarządza.
+ Możesz mieć nawet zespół koordynujący całe to rozwiązanie i wtedy to ma sens.
+ W mniejszych aplikacjach nie widzę tego zastosowania.
+ Natomiast jest tu taki ciekawy aspekt związany właśnie z mikrofrontami.
+ To powiedziałbym, narzędzia, bo jeżeli już wykorzystujemy mikrofrontendy,
+ to obecnie idziemy bardziej w module federation.
+ O wiele mocniej idziemy w module federation, niż dawniej to miało miejsce.
+ Bo to urosło, to się zrobiło dojrzałe, to po prostu zaczęło dobrze działać.
+ My też robiliśmy, jak już robiliśmy module federation, to pamiętam, robiliśmy...
+ Boże, jak robiliśmy mikrofrontendy, to od razu użyliśmy tego module federation.
+ Wiesz, to jest... Wydaje mi się, że to po prostu jest też takie wchodzenie w dojrzałość.
+ Kiedyś był taki duży hype na mikrofrontendy.
+ Zazwyczaj, jak jest hype, to wszyscy chcą używać, wszyscy używają.
+ Potem w którymś momencie jest ten etap, kiedy przekonujemy się, że a, może to jednak nie jest to.
+ I wydaje mi się, że właśnie w tym momencie są mikrofrontendy.
+ Są już dojrzałe narzędzia, jest zrozumienie, kiedy to wykorzystywać, kiedy tego nie ma sensu.
+ Jest większa, taka globalna wiedza o tym, jak to funkcjonuje.
+ Więc naturalnie wycofujemy się z pewnych decyzji, że a, mikrofrontendy to jednak nie jest dla nas.
+ Coś powiedzieć, że mikrofrontendy to jest blockchain frontu?
+ Nie, broń Boże. Właśnie uważam, że blockchain dalej jest w tym etapie hypu, albo już po prostu...
+ Ale już nie ma hypu. No racja, teraz już nie ma.
+ No ale wydaje mi się, że blockchain i mikrofrontendy w trochę inną stronę poszły.
+ Moim zdaniem, bo w blockchainie ja dalej nie czuję dojrzałości na przykład.
+ Dalej nie wiem, gdzie to wykorzystywać, gdzie w przypadku mikrofrontendów to uważam, że jest dojrzałość.
+ Uważam, że frontend dorósł do tak rozbudowanej technologii i w końcu wie, jak to wykorzystywać efektywnie.
+ To jest to samo, co na back-endzie też to zajęło tonę lat, żeby zrozumieć,
+ kiedy mikrosawisy mają sens i kiedy tego nie wykorzystywać.
+ No i wiesz, to właśnie fakt, że pojawiły się te tematy mikrofrontendów,
+ moim zdaniem też bardzo mocno tutaj stymulował strukturę zespołu frontendowego.
+ W sensie strukturę zespołu deweloperskiego, jak pracujemy.
+ Projektowego ogólnie.
+ Tak, tak, tak, bo wiesz, standardowe połączenie frontend-backend to ono dalej jest.
+ Tak.
+ Nie mówmy, że tak nie jest, ale fakt, że na trzecim miejscu wśród większości tak naprawdę tutaj ankietowanych
+ ponad 3700 odpowiedzi jest full stack, to moim zdaniem jest bardzo ciekawy trend.
+ Bardzo, bardzo. To tak jeszcze, żeby powiedzieć, to są inne role niż frontend w projekcie.
+ No i na trzecim miejscu jest full stack. Na pierwszym oczywiście jest back-end,
+ na drugim jest project manager, no to było raczej do przewidzenia,
+ ale ten full stack i chciałbym powiedzieć, że depczą mu po piętach UI/UX designer,
+ bo tam jest tylko jeden ma 62%, drugi ma 61%, więc tam nawet wiesz.
+ No ale wiesz, jak spojrzymy właśnie na te tematy accessibility, responsiveness, UX/UI,
+ jak bardzo to jest istotne, to nie jestem zaskoczony tego, nie?
+ Natomiast fakt dla mnie, wiesz, fakt, że idziemy coraz bardziej w tą full stackową stronę
+ i że widać, że jest taki shift odpowiedzialności, taki shift lab, że robimy więcej
+ i jak połączymy te wyniki z innym punktem, który jest, czym jeszcze zajmujesz się...
+ To zaraz do tego dojdziemy.
+ I zaraz do tego dojdziemy, to naprawdę niszczy psychę.
+ Ja bym chciał tylko zauważyć jeszcze jedną rzecz, która mnie mocno zaciekawiła,
+ a to jest QA specialist.
+ To znaczy generalnie z tej ankiety wynika, że teraz to jest ciekawa informacja,
+ bo to nie znaczy, że w tych... bo 38% projektów ma QA'ów.
+ Tak.
+ Natomiast to nie znaczy, że tylko w 38% projektów się testuje.
+ Tak.
+ Bo właśnie jak zrobimy pełne przecięcie i to jest między innymi to, o czym powiedziałem,
+ właśnie miałem na myśli w tym shift left, to okazuje się, że w dużej części projektów
+ taką odpowiedzialność za testowanie albo biorą developerzy i QA'ie,
+ albo sami developerzy, albo dopiero gdzieś tam niżej są tylko i wyłącznie QA'ie, nie?
+ I teraz oczywiście tutaj mamy pewien błąd poznawczy, to z Andrzejem sobie wcześniej
+ dyskutowaliśmy, że prawdopodobnie w wielu aspektach możemy brać pod uwagę,
+ że wliczane są w to testy jednostkowe, które są domeną developerów zazwyczaj.
+ Natomiast widzimy pewien taki trend, że coraz bardziej tą odpowiedzialność za jakość
+ w aplikacji przesuwa się właśnie na developerów, żeby to oni testowali.
+ QA'ie bardzo często odpowiadają już za bardziej budowanie platformy, testowanie.
+ Tak jak wiecie, jest taki trend platform inżynieringu wśród DevOps,
+ że budują platformy, narzędzi, ale to developerzy odpowiadają za stricte DevOps.
+ Tak tutaj jest taki trend, gdzie mamy bardziej taki platform QA i ostatecznie tak naprawdę
+ za samo testowanie, tworzenie testów end-to-end, nie end-to-end, manualnych, nie manualnych,
+ za jakość aplikacji odpowiada development.
+ No dobra, to ja bym tu jeszcze przybliżył właśnie tę odpowiedzialność za testy,
+ jak to się rozkładało. I teraz tak, na pierwszym miejscu jest właśnie połączenie
+ developerzy i QA, to jest 44, prawie 45%, mostly developers 22,5% tak naprawdę,
+ only developers 20%, a mostly QA to jest dopiero 10% i only QA to jest 2%.
+ To mi rozwaliło głowę po prostu, nie?
+ Znaczy jest tak. Znaczy moim zdaniem akurat to było bardzo zaskakujące, nie?
+ W sensie nie spodziewałem się aż takiego wyniku. Natomiast mam przeczucie,
+ że gdybyśmy, niestety nie mamy podobnego pytania dwa lata temu, więc nie jesteśmy
+ w stanie tego porównąć, ale mam pewne przeczucie, że dwa lata temu te liczby
+ byłyby odwrócone.
+ Ale to jest, wiesz co, no kurczę jakbyśmy posłuchali nawet, wiesz, naszych odcinków
+ z ostatnich dwóch lat, to sami zauważyliśmy ten trend i zmianę tego nastawienia.
+ Mieliśmy parę odcinków nawet, gdzie poruszaliśmy tą odpowiedzialność developerów
+ i faktycznie to o czym rozmawialiśmy, to jak rynek się kształtował, to jak my to
+ analizowaliśmy w przeszłogu tych dwóch lat, to ta ankieta mi to tylko po prostu
+ potwierdziła.
+ Tak, ona bardzo dobrze odzwierciedla pewne trendy, o których rynek mówi już od mniej więcej
+ dwóch lat, nie, że ta odpowiedzialność musi się zmienić. Nie może być tak, że są pewne
+ zamknięte silosy, które robią tylko tą jedną rzecz i potem, wiesz, przekazywanie
+ pałeczki, bo to po prostu nie działa, nie, to jest nieefektywne, nie da się dobrze
+ budować rozwiązań, kiedy jedna osoba musi coś zrobić, druga musi poczekać na tą
+ poprzednią, żeby coś skończyła, jednocześnie jak zrobią obie te rzeczy, to ktoś musi
+ to spiąć, trzeba znowu wrócić i potem ktoś musi to przetestować, znajdzie błędy,
+ wróci to z powrotem do tej oryginalnej osoby, okazuje się, że to po prostu rozbija
+ całe planowanie dostarczania, nie.
+ Web developerzy.
+ Tak, dokładnie, web developer to przyszłość.
+ Bang, powrót do przeszłości.
+ Web developer ewentualnie, tak jak powiedziałem...
+ A, już nie pamiętam.
+ Full-end.
+ Full-end, tak.
+ Full-end developer.
+ Ale, ale jest rzecz, która potwierdza to i jest dobrym światełkiem w tunelu,
+ bo jak zapytaliśmy ludzi z front-endu, w jakich rolach, oprócz front-endu,
+ czują się dobrze, no to na pierwszym miejscu z wynikiem dość mocnym,
+ bo to jest 71%, 4200 ankietowanych, odpowiedziało, że czują się dobrze,
+ że wy back-endzie.
+ I wiesz, dla mnie to jest... Z jednej strony to nie jest zaskoczenie,
+ z drugiej strony uważam, że tutaj też może być mały błąd poznawczy.
+ Mam taką teorię, że tam może być po prostu dużo full-stacków w tym...
+ Ale to tak czy siak pokazuje stary, że, wiesz, idziemy w tym kierunku, nie?
+ Tak, że idziemy w tym kierunku, więc to jest super.
+ Natomiast to, co mnie zasmuca i to, co też tutaj kilka razy mówiłem,
+ moim zdaniem w obecnej sytuacji łatwiej jest przejść front-endowi na back-end,
+ bo back-end się prawie w ogóle nie zmienia. My pewne podejścia...
+ Nuda.
+ Dokładnie, u nas jest nuda. Pewne podejścia są utarte od "ho, ho, ho" lat temu.
+ Można wziąć książkę z lat dziewięćdziesiątych i ona będzie zawierała wszystkie aktualne
+ paterny, które są wykorzystywane.
+ W latach dziewięćdziesiątych były już książki.
+ Żażdże.
+ Natomiast w przypadku front-endu myślę, że będę musiał czekać na takie książki
+ do lat dziewięćdziesiątych dwutysięcznego roku.
+ Tak. Takie książki. Książki są do sprawy.
+ Niestety, ale w tej ankiecie tutaj akurat od strony deweloperskiej nie mamy tej informacji,
+ ale od strony biznesowej mamy taki trend, że back-end nie czuje się komfortowo z front-endem.
+ I powiem szczerze, nie dziwię się, bo uważam, że...
+ No taki mały disclaimer Adam ostatnio patrzył na kod front-endowy.
+ Tak, ostatnio patrzyłem na różny kod front-endowy i nie dziwię się,
+ bo widzę po prostu, jak bardzo to się zmieniło w czasach, kiedy ja pamiętam,
+ jak robiliśmy front-end versus jak to teraz wygląda.
+ I próg wejścia moim zdaniem jest o wiele większy.
+ Zapraszam jeszcze do React Native.
+ I to jest ciekawe, bo kiedyś właśnie robiłem apkin React Native bardzo dawno temu,
+ jeszcze jak expo dopiero się tam startowało.
+ I w tamtych czasach czułem się pewnie i było spoko, natomiast mam podejrzenie,
+ że gdybym teraz poszedł, to już by nie było tak fajnie, nie?
+ Pozmieniało się dużo. No to ciągle żyję, nie? To ciągle żyję.
+ Tak, więc moim zdaniem brakuje to, gdzie widzę taką nadzieję, to jest jednak next,
+ bo moim zdaniem właśnie te takie full-stakiż frameworki mogą to znowu wyrównać.
+ To plus naprawdę ludzie, którzy zostaną full-stakami i będą musieli ogarniać
+ i front-end i back-end, nie będą mieli w głowie aż takiej fantazji,
+ żeby aż tak kombinować na tym front-endzie, nie?
+ Tak będzie, żeby robić coś po prostu prosto, wydajnie, efektywnie, nie?
+ I w miarę podobnie z tymi samymi zasadami po jednej i po drugiej stronie.
+ Tak, wiecie, jeżeli zrobicie, że po jednej stronie macie generować tonę plików
+ i separację, ustawienie katalogu w inny sposób, a po drugiej macie, wiecie,
+ po jednej stronie sobie dzielicie katalogi domenowo, że jeżeli macie, nie wiem,
+ jakiś tam element związany z użytkownikami, to wszystkie rzeczy macie w jednym miejscu,
+ a po drugim będziecie sobie dzielić osobno, że tu macie akcję, tu macie repozytoria,
+ tu macie coś, bo to się pogubicie, więc uspłynicie to, nie?
+ I jestem pewien, że dojdziecie do takiego elementu, w którym powiecie,
+ że za dużo plików tworzymy.
+ Może tak być.
+ I to wyrównamy. Więc mówię, to jest, dla mnie to jest dobra, dobra zmiana,
+ która tutaj nam, która tutaj idzie i nie jest, nie obawiam się tej sytuacji,
+ natomiast nie zaskakuje mnie obecnie to, że back-end prawdopodobnie w takiej
+ najprostszej postaci jest łatwiejszy niż front-end.
+ I to moim zdaniem jest największe zaskoczenie, które mówi, wiesz, osoba,
+ która siedziała i tu, i tu, przez hohoho czasu, nie?
+ Nie spodziewałem się, że to się wydarzy, że to powiem, nie?
+ Sukces, chłopaki.
+ Ja nie wiem, czy to jest...
+ To jeszcze mamy jeszcze następny projekt.
+ Ja nie wiem, czy to jest sukces.
+ Będę wam mówić, jak Adam nadchodzi.
+ Nie wiem, czy to jest sukces.
+ Złamaliśmy Adama. Yeah.
+ Teraz, wiesz, moja nadzieja jest w AI-u.
+ Apple Intelligence, tak? O tym już.
+ Tak, tak, tak, dokładnie, Apple Intelligence.
+ To jest jedyna nadzieja, która jest w stanie mi pomóc.
+ Natomiast tutaj ankietowani mówią, że jednak nadzieja jest w czacie GPT i copilocie.
+ Tak, czyli szukam tych wyników.
+ To w ogóle jest ciekawe.
+ Już teraz wśród 6 tysięcy ankietowanych wyszło nam, że ponad 75% na co dzień wykorzystuje AI-a.
+ I moim zdaniem to jest fajna liczba.
+ Ewidentnie widać, że te narzędzia stały się takim trochę już standardem dla nas, nie?
+ Żeby je jednak w jakiś sposób wykorzystywać, czy to właśnie czad GPT jako jakaś baza wiedzy,
+ czy copilot jako taki code assistant. Tu ewidentnie widać, że główne zastosowania AI-a
+ to jednak jest wydajność, wytwarzanie kodu, nie?
+ No i podkreślam jeszcze, że ci dwaj graczy to po prostu zdominowali rynek.
+ Czad GPT 90% i copilot prawie 60%, tam 57,5%.
+ Ale ty wiesz, to w ogóle jest zgodne z tym, co niedawno czytałem na Pragmatic Inżynierze,
+ że większość deweloperów, tam chyba była liczba 70-80% uważa, że jedyne narzędzie,
+ które działa na rynku, jeżeli chodzi o taki development, o taki AI, code assistant,
+ to copilot. Że cała reszta to jest spoko, ale nie działa.
+ No, ja jeszcze się zastanawiam, bo tu jest, to też gdzieś tam może nie wybrzmiewasz tak mocno,
+ ale jest tylko 7%, 315 osób. V0, albo V0 od Versela do generowania całych widoków,
+ komponentów i tak dalej, nie? Zastanawiam się, czy to urośnie i jak to będzie potem
+ integrowane z Nextem, Verselem i tak dalej, nie?
+ To jest dobre pytanie, bo wydaje mi się, że patrząc na...
+ W sumie teraz już nie jestem pewien jednej rzeczy, bo wyprowadź mnie z błędu,
+ czy Turbo repo też było Verselowe albo było jakoś połączone z Verselem?
+ O, nie pamiętam, ale chyba nie.
+ OK, bo wiem, że na przykład to rozwiązanie straciło na popularności, pomimo że był taki hype,
+ natomiast generalnie rzeczy Verselowe rosną, nie? Czyli widać, że jest pewne takie,
+ że jeżeli Versel coś powie, że będzie ciekawe, to to raczej rośnie, nie?
+ Że jest takie wsparcie, jeżeli jest takie założenie, że to działa spoko, to to rośnie.
+ Więc o ile to pokaże, że jest realny wzrost wydajności, produktywności,
+ to moim zdaniem to wyjdzie, może się stać takim elementem, standardowym elementem
+ temu, deweloperskiego DX front-endowego. Natomiast wydaje mi się, że to jest jeszcze za wcześnie.
+ Za dwa lata zobaczymy, gdzie tak naprawdę jesteśmy, czy to zniknie, czy jednak nie.
+ Wątpię, żeby nagle nam zniknął GitHub Copilot.
+ No to na pewno nie zniknie. Część GPT też nie zniknie. Bardzo Gemini, to zostanie.
+ I oni teraz to integrują w telefonach wszędzie. To będzie po prostu.
+ Wiesz, w ogóle Copilot to niedawno wypuścił sobie wersję, że czat może być używany
+ w GitHub Mobile, więc tak naprawdę tam widać ciekawe zmiany.
+ To, co mnie zaskoczyło, to, że aż 13% wykorzystuje Microsoft Copilot.
+ Domyślam się, że tutaj Office i tego typu sprawy ewentualnie na jakimś Azurze.
+ Nie, wiesz co, a czy ten Microsoft Copilot nie ma też tam generowania obrazków czasami?
+ Możliwe, że ma.
+ Tak, tam jest chyba też na tym, nie?
+ Możliwe, że ma. Natomiast to mnie trochę zaskoczyło, ale w sumie racja,
+ tu widać, że mid-journey też jest wysoko, więc no ma to sens.
+ Ciekawe, ciekawe.
+ Ma to sens. Natomiast nieważne jak na to patrzeć, to jednak główne zastosowanie
+ wszystkich AI-ów, no to jest mocno techniczne, nie?
+ Wiesz, asystent kodu, code review, no to są rzeczy, które...
+ Asystent kodowania to w ogóle 90%, nie?
+ Tak.
+ To pokazuje, jak bardzo jesteśmy już przyzwyczajeni do tych narzędzi.
+ I to widać, wiesz, wszystkie IDE. JetBrains ma swój własny zbudowany...
+ Copilota można obecnie podpiąć gdzieś do JetBrainsu, VS Code'a,
+ więc no tak naprawdę widać, że ten rynek już zaczyna nieźle funkcjonować.
+ Code review wydaje mi się, że jest trochę bardziej skomplikowane, bo obecnie,
+ żeby podpiąć Copilota do code review, to chyba trzeba mieć wersję Enterprise,
+ albo nawet wyżej.
+ Więc to jeszcze moim zdaniem nie jest pełnia możliwości, które możemy zobaczyć, nie?
+ Wszystko przed nami.
+ W następnym odcinku.
+ Tak, dokładnie, już za dwa lata.
+ Już za dwa lata będziemy mogli zobaczyć prawdziwą twarz...
+ AI w świecie developmentu.
+ Tak, dokładnie, tu spodziewam się ciekawych zmian.
+ Natomiast, co by nie mówić, jednak jestem, byłem troszkę zaskoczony,
+ że aż 75% już teraz wykorzystuje AI.
+ Myślałem, że jest to o wiele mniej.
+ Biorąc pod uwagę, jak często firmy są trochę przerażone,
+ albo obawiają się wykorzystywania tych narzędzi, a tutaj jednak, jednak nie.
+ Także, no, to jest bardzo, bardzo ciekawe.
+ Na zakończenie tak patrzę jeszcze na te wyniki biznesowe z AI-a,
+ bo tutaj też pytaliśmy o implementację AI-a na front-endzie,
+ a jak wiemy, no to jest takie trochę naciągane.
+ Do czego gdzieś tam to z punktu biznesowego było używane,
+ no to wiadomo, ten code assistance, code generating, bla, bla, bla,
+ ale też właśnie te czaty się pojawiły.
+ Jakieś analizy biznesowe, jakieś takie rzeczy, degenerowanie contentu,
+ no to też się gdzieś tam ciągle, ciągle pojawia od tej strony biznesowej, nie?
+ Ale tu nie ma jakiś niespodzianek, nie?
+ Tu nie ma niespodzianek, no.
+ Czyli do wszystkiego po trochę tego wykorzystywaliśmy, nie?
+ Myślę, że czaty bardzo mocno urosły w sensie wykorzystywanie AI-a do czatów.
+ Obecnie, do niedawna mówiłbym językiem, że to jest bez sensu,
+ bo to jest najdroższe wykorzystanie AI-a.
+ Natomiast szczerze, po ostatnich zmianach w cenniku
+ i wyprowadzeniu nowych modeli z OpenAI-a to się zrobiło strasznie tanie.
+ No, ok. Że już teraz obecny model GPT-4 o mini,
+ który jest lepszy niż 3,5, dawne 3,5, kosztuje chyba 10 czy 20 razy mniej...
+ Ok. ... niż tamten model.
+ To są, obecnie wchodzimy w punkt, kiedy to są grosze, nie?
+ I to tak naprawdę może nam mocniej uruchomić ten,
+ rozkręcić cały ten biznes wykorzystywania AI-a,
+ bo to już nie będzie kosztowne.
+ To nigdy nie było aż tak kosztowne, jeżeli porównamy to
+ z realną pracą albo osób, które potrzebowaliśmy.
+ Natomiast teraz to jest o wiele tańsze.
+ Do takiego poziomu, że myślę, że nie da się...
+ Że to już jest niemożliwe, żeby cenowo w ogóle mogło konkurować,
+ żeby taka siła ludzka mogła konkurować po prostu z tym.
+ Ok, ma to sens.
+ Natomiast wiesz, my tutaj tylko przeszliśmy przez jakiś wycinek
+ tak naprawdę tego raportu, tych rzeczy, które najbardziej nas interesowały.
+ Natomiast cały raport jest ogromny i zachęcamy wszystkich do przejrzenia,
+ spojrzenia sobie po prostu tam na stronę, wpisać w Google State of Front-End 2024,
+ zobaczyć wyniki, bo naprawdę można zobaczyć ciekawe informacje.
+ Nie? Rzeczy, których myślę, że...
+ Może też porównać z poprzednimi raportami.
+ Dokładnie, dokładnie.
+ Bardzo fajne możliwości, bardzo fajne wyniki po prostu tutaj,
+ które nam się udało pozbierać.
+ Tutaj dziękujemy tym siedmiu tysiącom osób, które nam to uzupełniły.
+ Mamy nadzieję, że za dwa lata ta wartość będzie...
+ Zrobimy 10k.
+ Tak, za dwa lata 10k.
+ Wtedy musimy ten odpowiednio wcześnie w podcastie zacząć informować o wypełnieniu.
+ Ale w ogóle na pewno słuchałem też ludzi, którzy śledzą trendy rynkowe i tak dalej,
+ to mogą też sobie sprawdzić, czy ich przewidywania się sprawdziły.
+ Dokładnie, dlatego zachęcamy jeszcze raz wszystkich do spojrzenia.
+ Jeżeli jest coś, co was zaskoczyło, to śmiało wrzucajcie komentarze,
+ piszcie do nas na podcast@tsh.io i na pewno z chęcią podyskutujemy właśnie o tym,
+ co wyciągnęliście sami z tego raportu.
+ Dokładnie i dajcie suby czy coś tam.
+ Dokładnie, dajcie suby, dzwoneczki, gwiazdki i tak dalej, i tak dalej.
+ Dzięki wielkie i do usłyszenia.
+ Cześć.

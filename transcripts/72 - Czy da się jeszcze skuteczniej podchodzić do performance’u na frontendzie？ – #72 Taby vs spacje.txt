@@ -1,0 +1,302 @@
+ Ja wiem co Ci najczęściej pojawia. Ta strona jest przeznaczona dla osób dorosłych. Czy masz więcej niż 18 lat?
+ Nie, tak nie ma. Aczkolwiek tak, żeby się ha ha hihi, ale prawdopodobnie te strony mają najlepiej zoptymalizowaną wydajność efekt. Żeby było śmiesznie, nie?
+ Zróbmy taką limkę.
+ Podepniemy OpenAI, żeby tam strzelać. Ej, czy dwójka jest parzysta, czy nie?
+ Tak, to jest idealne. W konfiguracji polecimy klucz API i tak dalej, żebyś płacił za każdy strzał jeszcze.
+ I zrobimy takie super. Ej, to będzie genialne.
+ Nagle się okaże, że musicie przebrać 3/4 aplikacji tylko dlatego, że macie za dużo DW w domu powrzucane, bo jest zaśmiecony.
+ To brzmi, mam za dużo DW w domu. Wyprowadzać.
+ Wypadł. Nie robić mi tu meliny.
+ [muzyka]
+ Witam wszystkich w kolejnym odcinku Tab vs. Pacje. Adam Polak.
+ Andrzej Wysoczański.
+ Codziennie pracujemy w The Software House, gdzie pomagamy naszym klientom budować fajne aplikacje webowe, ale również cloudowe.
+ A po godzinach całą tą wiedzą dzielimy się właśnie z wami.
+ Jest taki temat, który dla mnie jest zawsze bardzo interesujący, mianowicie wydajność.
+ O, idealnie. Co tam z wydajnością na back-endzie?
+ Nie no, wiesz, na back-endzie nigdy nie mamy problemu z wydajnością.
+ A, nigdy nie macie wydajności?
+ Nie no, staramy się, żeby był dobry balans. Musi być coś szybko, coś wolno. To się musi być, wyrównywać.
+ Nie może być tak, że wszystko...
+ Że wszystko jest wolno.
+ Nie, nie może być tak, że wszystko tak super szybko chodzi.
+ Nie, u nas chodzi wszystko super szybko. Jak masz odpowiedni komputer.
+ Dokładnie. Wiesz, ja tam lubię patrzeć sobie w ten, jak to się nazywa, menadżer systemowy, czy menadżer wydajności, coś w tym stylu.
+ I po co?
+ Tam jest taka fajna zakładka, która pozwala pokazywać, ile RAMu zżera ci dana aplikacja, albo ile procesora potrzebuje.
+ W Chrome'ie też możesz sobie odpalić menadżer zadań w Chrome'ie i możesz zobaczyć, która karta ci zbiera, ile zada pamięci.
+ A nie, nie, tego nie muszę na to patrzeć. Ja to widzę w inny sposób, że jak wchodzę na jakąś kartę, to nagrywam takie okienko, czy chcesz poczekać, aż się załaduje, czy po prostu wyłączyć.
+ To jest mój sposób badania wydajności aplikacji.
+ Myślę, że właśnie o tym chcielibyśmy dzisiaj pogadać, nie o tej części back-endowej, bo tam wszystko jest ok, chcemy porozmawiać o tej części front-endowej.
+ No i super, bardzo dobrze się składa. Możemy porozmawiać o części front-endowej i o wydajności, czyli tzw. performansie.
+ Wiesz, ja myślę, że tutaj wcale nie trzeba jakoś mocno mówić, dlaczego to jest ważne, bo użytkownik, który musi czekać na załadowanie się strony, to użytkownik wkurzony.
+ No tak, wiesz co, ten performance ma takie, nie bym powiedział, dwie części. Jedna to jest ten user experience, czyli to, żeby tobie się wszystko szybko wyświetliło jako użytkownikowi.
+ No a druga część to jest tak naprawdę SEO, czyli umożliwienie też wyszukiwarkom na zindeksowanie na dobrej pozycji, bo mimo wszystko ten performance ma bardzo duże znaczenie w indeksowaniu.
+ Wydaje mi się, że nawet nie bardzo duże, tylko ogromne bym powiedział, bo swego czasu pamiętam, że wiesz, jak zaczął się ten boom na SPI key, że wszystko tutaj ładnie renderowane,
+ że cała aplikacja, cała logika biznesowa miała być przeniesiona tak naprawdę na front-end, ładowane dynamicznie, super, ekstra fajnie i nagle się okazało,
+ że te roboty od wyszukiwarek mówią "sprawdzam". Tak, no i wchodzą i tam "o, masz tylko JavaScript, jeden plik z JavaScriptem, który nie zdążył się doładować, bo już stąd poszedłem".
+ No i masz taką białą, pustą stronę, nie? Super. I tam napisane, że ten, jeżeli masz wyłączony JavaScript, to ta strona nie będzie działać.
+ Ale potem Google mówił, że jak będziecie używać Angulara, to roboty Googlea znają Angulara, więc w Angularze można.
+ To samo mówili o Flashu i okazało się, że to nie działa. Więc tutaj trzeba mieć trochę takiej dawki dystansu jednak, że to, co mówią, a to, co się naprawdę dzieje, polecam eksperymentowanie.
+ Tak, ale no powiedzmy sobie szczerze, już jest teraz trochę lepiej, nie? Już to działa trochę lepiej, już te boty, crawlery tak naprawdę gdzieś tam sczytują te SPI key.
+ No i na co to się jeszcze przekłada? Na pewno to się przekłada później na konwersje, jak sobie wzięmy te dwie rzeczy, te user experience i te SEO, to się później przekłada na konwersje i na przykład sprzedaż w jakichś e-commerce'ach itd.
+ Były gdzieś takie badania, że każde 100 milisekund szybszego ładowania strony, nie pamiętam o ile dokładnie, ale o ileś zwiększało tak naprawdę potencjalne revenue, które możesz sprzerwać ze stroną.
+ I w szczególności, jeżeli to jest e-commerce, to taka jest prawda, użytkownicy bardzo często są wkurzeni, że jeżeli muszą czekać aż na smartfonie, albo gdzieś załaduje im się strona, to jest pewna granica, po której jak to się nie załaduje, to idziesz dalej.
+ No dobra, no i mamy te dwie gałęzie, tak można to nazwać. No i ten performance aplikacji powinniśmy sobie jakoś mierzyć i zwrócić uwagę na kilka ważnych elementów.
+ Tych elementów jest dość sporo tak naprawdę, ale to co moglibyśmy powiedzieć to te wszystkie rzeczy, które dodajemy do naszej aplikacji, czyli fonty, obrazki, jakieś zewnętrzne skrypty, nawet CSS-y tak naprawdę też powinny być gdzieś tam zawsze optymalizowane.
+ Buildy, które robimy też powinniśmy sobie optymalizować. Tych rzeczy tak naprawdę jest bardzo dużo. I wiesz, moglibyśmy o każdej z tych rzeczy zrobić osobny odcinek, ale możemy gdzieś tam po trochę o tym opowiedzieć.
+ Wiesz, myślę, że dla większości osób taka ogólna reguła, że im mniej twoja strona zajmuje, tym szybciej się ładuje.
+ Tak, no ale wiesz jak to jest, to nie zawsze jest możliwe. To nie zawsze jest możliwe.
+ Dlatego mam na myśli, że raczej trzeba szukać takiego dobrego balansu i rzeczy, które da się. Wiesz, nie bez powodu, to na froncie najczęściej są stosowane pewne zabiegi typu minifikacja, typu słynne CDN-y, kaszowanie.
+ Kaszowanie, wiesz, czankowanie tych naszych buildów i tak dalej, dzielenie tego na mniejsze paczki.
+ Tak, nawet pamiętam, że specjalnie pod frontend wykorzystywało się specjalne typy, specjalne rozszerzenia obrazków, bo na ekranie komputera nie było sensu, żeby coś było.
+ To się używało. Dalej się używa, przepraszam, dalej się używa. Teraz dochodzą nam takie rzeczy, jak nie dość, że format tego obrazku, czyli powinniśmy używać tych najnowszych formatów, czyli tam będzie WebP lub ten JPEG 2000, czy jakąś tam nazywa, to mamy to.
+ Do tego powinniśmy zawsze robić obrazki dostosowane do wielkości, używać tam source setów, innych takich rzeczy, żeby... Ale przecież to ma sens, żeby obrazek 8K dać pod aplikację, która będzie odpalana tylko na tam, nie wiem.
+ Oczywiście, że tak. No oczywiście, że to ma sens. Przecież będzie ładnie wyglądać na komórce, nie? No tak.
+ No i wiesz, tam jest dużo takich myków, wiesz, używanie na przykład nawet tych już jakbyśmy robili w Reakcie, czy jakiś tam tagów picture itd., czy tam w Nextie. Next ma w ogóle bardzo fajną obsługę obrazków out of the box, gdzie sam ci robi też odpowiednie wersje, odpowiednie to wyświetla.
+ No ale tak, przygotowanie tych obrazków jest dość istotną rzeczą. Są jeszcze takie rzeczy, jak preloading, się robi tych obrazków wcześniej, to też jest czasami taki must have tak naprawdę.
+ Preloading to jedno, ale też bardzo popularne i jest obecnie, w szczególności w jakichś takich stronkach, gdzie tych zdjęć jest bardzo dużo. Lazy loading na zasadzie, że tak naprawdę to nie jest tak, że pobierasz wszystkie obrazki od razu, tylko jak wyrazyłem ze scrollowaniem, one dynamicznie się doładują.
+ I je można tam w osobnym wątku sobie też pobierać w tle, żeby one już wiesz, jak już tam scrollujesz, no to one już tam będą, ale tak naprawdę nie blokują ci tego pierwszego contentu dla użytkownika, bo to jest ta najważniejsza rzecz.
+ No właśnie, bo jest kilka takich metry, które są istotne, mega istotne, typu właśnie, jak to się nazywało, first meaningful content, coś w stylu.
+ No to metryk sobie pewnie zaraz jeszcze przejdziemy, ale tak, tych metryk jest tam kilka i warto je zawsze mierzyć, nawet chociażby używając samego Lighthouse'a, patrzeć jak to wygląda.
+ Jednym takich narzędzi, jak powiedziałaś, jest Lighthouse, ale są też różne inne narzędzia, które możemy stosować. Nawet wcześniej wspomniałeś, już DevTools'y zawierają już tak naprawdę elementów, które pozwalają nam wybadać pewne tematy związane z wydajnością.
+ Tam jest też, są serwisy zewnętrzne typu GT Matrix.
+ Tak, GT Matrix bardzo fajne, no. No i tak, powinniśmy z tego korzystać. To, co jeszcze, na co warto zwrócić uwagę, to też wcześniej o tym wspominałeś, przy obrazkach bardzo ważne jest na przykład używanie CDN-ów i kaszowanie tych obrazków.
+ To też bardzo, bardzo tam boostuje, czy jakiś Cloudflare, czy jakieś inne tam, wiesz, rozwiązania.
+ Cloudflare, Cloudfront, praktycznie każda chmura publiczna ma swoje rozwiązanie i to jest dość, wydaje mi się, że to jest dość popularny błąd, bo wiele osób tak naprawdę próbuje renderować tę stronę bezpośrednio,
+ za każdym razem z instancji, czy to z jakiegoś serwerka, no a to jednak zabija bardzo wydajność. Szczególności, że pamiętajcie, że jeżeli renderujecie stronkę, jeżeli macie serwer w Polsce i ktoś próbuje się dostać do waszej appki z Francji,
+ to on już dostaje po tyłku samym tym, że jest taka odległość pomiędzy wami. Gdzie CDN-y mają specjalnie te słynne Edge Locations, że tak naprawdę kaszują bliżej klienta,
+ więc tak naprawdę jest pewna kopia, wersja tej strony bezpośrednio we Francji, w Paryżu, więc nie strzelasz do Polski, tylko strzelasz tylko i wyłącznie do Paryża.
+ No tak, i to bardzo pomaga. Ogólnie kaszowanie jest tutaj bardzo ważnym elementem, ale tu też fajną rzecz powiedziałem, że tam serwowanie tych stron, no to jest kolejny element, nad którym warto się zawsze pochylić.
+ Jakiego rozwiązania powinniśmy użyć do stworzenia naszej aplikacji? Czy powinniśmy zrobić jakiś server site rendering? Czy może po prostu wygenerować te strony jakimś tam SSG?
+ Czy jednak potrzebujemy SPA-ke? Czy może jakąś hybrydę? Czy jeszcze teraz też popularny jest ISR, gdzie jak np. mamy nie wiem, tysiące stron, to użytkownik wchodząc na stronę powoduje, że one się gdzieś tam renderują wtedy w tle na serwerze, już następnie użytkownicy mają to wygenerować.
+ Nie mogę powiedzieć, że na back-end'zie takie coś mieliśmy od lat. Templatki w twig'u od zawsze robiły swojego cache'a w momencie, kiedy po raz pierwszy były renderowane. Podobnie we wszystkich innych frameworkach. Tak, to już było.
+ Tak, to już było. No powiedzmy szczerze, kiedyś rozmawialiśmy o samym SSR, więc ja myślę, że nie będziemy się w niego mocno zagłębiać, odsyłamy was do...
+ Z SSR-ze może nie. Natomiast wiesz, mimo wszystko rozwinąłbym trochę te skróty, bo pierwsza wersja, o której powiedziałeś, to jest po prostu wiesz, że app-ka renderowała po stronie klienta, czyli słynne już SPA, które no właśnie to jest powód, dla którego tu dzisiaj jesteśmy.
+ SPA-ki są fajne, ale gdybym miał powiedzieć, że są megawydajne, no to to wszystko zależy, ale na pewno nie są robione tak naprawdę z myślą o SEO.
+ I teraz powiedz mi, gdybyś miał robić sklep na przykład internetowy, zrobiłbyś go jako SPA-ke?
+ No nie, wiadomo, że nie.
+ No właśnie wiesz, to jest takie, dla nas to jest oczywiste, wiadomo, że nie, ale dlaczego byśmy tego nie zrobili?
+ Znaczy wiesz co, teraz tak, no trzeba się zawsze zastanowić, co ta nasza aplikacja ma robić, jakie są wymagania i wybrać odpowiednie narzędzie do odpowiedniej, żeby rozwiązać nasz tak naprawdę problem.
+ Jeżeli potrzebujemy właśnie to SEO, performance i nie mamy na przykład dynamicznego contentu, czyli to będzie nie wiem, jakiś blog, jakaś strona nawet produktowa i tak dalej.
+ Jakieś landing page.
+ Landing page, idziemy po prostu w SSG, tam nie potrzebujemy odświeżyć tego contentu cały czas, nie, to jest rzecz, która jest stroną statyczną tak naprawdę, więc.
+ Dokładnie, dokładnie, i to jest wiesz, tak naprawdę idziemy w kierunku, gdzie dalej kodzimy sobie to pięknie w Reaktie, w Ewangularze, w Viewsfeld, czymkolwiek, nie, ale summa summarum na samym końcu to generuje nam piękny, stary HTML.
+ Tak, to jest wiesz, to jest strona, która jest wygenerowana, możemy sobie ją wrzucić gdzie chcemy tak naprawdę, nie, tam się nic już nie dzieje, ona jest statyczna i tak już zostaje.
+ Tak, teraz też żeby tutaj rozumieć, statyczna to nie znaczy, że tam w ogóle nie może być JS-a, który robi jakieś animacje czy coś, nie.
+ A tak, tak, tak, statyczna pod względem contentu.
+ Tak, że to znaczy, że po prostu nie będziemy tam nagle robić, wiecie, jakiejś magii, nie, ją po prostu, jeżeli chcecie zmienić content, to będziecie ją ponownie tak naprawdę generować, nie, to jest jedyna różnica, nie.
+ Czyli to jest ten nasz po prostu SSG, to jest taki skrót Static Site Generator.
+ Jeżeli chcecie z narzędzi jakiś korzystać, no to chyba najpopularniejszy obecnie jest Next.js, do niedawna był Gatsby, ale teraz tam były różne kontrowersje, że już niechętnie.
+ Niedawno z ciekawych narzędzi, na które trafiliśmy, o którym może coś tam spróbujemy powiedzieć, to jest Astro, ale to jest mega świeża rzecz, nie.
+ Tak, powiedzmy sobie szczerze, że nie zrobiliśmy na tym jeszcze nic, zrobiliśmy jakiś tam mały research, ale nie, nie stworzyliśmy na tym żadnej jeszcze aplikacji produkcyjnej, więc no nie chcemy gdzieś tam jeszcze wyrokować, czy to jest super, czy to nie jest super, bo to zawsze wtedy można się dopiero zderzyć z prawdziwymi problemami.
+ Dokładnie, natomiast jak chcecie robić jakieś eksperymenty, to zachęcamy pobawić się do Astro.
+ Tak, ja jak sobie zrobiłem ten research szybki, to na pewno na tym Astro coś postawię, żeby zobaczyć, bo wygląda to po prostu świetnie.
+ No ale to jest ten pierwszy etap, nie, powiedzmy drugi, nie, bo SPA-ki to wszyscy znają, nie, potem mamy SSG, no a takim, takim kolejnym punktem, no to jest SSR.
+ Tak jest, no czyli ten SSR, czyli Server Site Rendering, czyli tak naprawdę serwer odpowiada za wygenerowanie tych stron, które będą serwowane użytkownikowi.
+ Tam już może być dynamiczny content, czyli możemy sobie pobierać te dane w czasie rzeczywistym.
+ No i jakbym szedł w e-commerce, no to na pewno szedłbym właśnie w SSR, bo jednak ten content może być tam dość dynamiczny.
+ Pobieranie produktów, stanów magazynowych, co chwile coś się tam dzieje, składa niezamówień i tak dalej, więc jest cały czas ta interakcja,
+ ja bym to nazwał, użytkownika z bazą danych, nie, więc tutaj ten content na tej stronie na pewno nam się będzie zmieniał,
+ ale poszedłbym jeszcze o krok dalej i te rzeczy statyczne po prostu robiłbym w SSG, rzeczy, części aplikacji, które mają być dynamiczne robiłbym w SSR,
+ więc w tym momencie użyłbym całego dobrodziejstwa Nexta, który jest tak naprawdę frameworkiem hybrydowym, bo ma w sobie i jedną, jeden sposób działania i drugi,
+ więc można to sobie połączyć, bo po co nam na przykład SSR, nie wiem, na stronie FAQ, albo na stronie kontaktu, albo na stronie pomocy,
+ albo czegokolwiek innego, gdzie masz statyczny content, nie, czy nawet jakiś stron promocyjnych, które się nie zmieniają za częstym,
+ nie wiem, robisz sobie jakąś promocję, gdzie opisujesz jakiś regulamin albo wrzucasz jakieś tam, wiesz, obrazki, o, super, kup trzy buty, dostaniesz czwartego gratis, nie?
+ Dokładnie nie, wiesz, podpinasz sobie pod to jakiegoś story bloka, headless CMS-a, w nim tak naprawdę masz te treści, klikasz tam, nie wiem, publish,
+ w tym momencie odpala ci się generowanie SSG przez czy to Nexta, czy jakiegoś sfeldkita, cokolwiek tak naprawdę, czy nawet Astro, nie?
+ I summa summarum kończysz po prostu ze stronką, która jest tylko pod to, a całą resztę, na przykład strony produktowe, strony listy dostępnych produktów,
+ no, pobierasz dynamicznie za każdym razem, jak na nie wchodzisz, nie? Bo jednak wyobraźcie sobie, że macie listę, która jest wygenerowana statycznie
+ i zawsze wam pokazuje, że jest dostępne pięć produktów, a już jest zero.
+ No to trochę średnio, no trochę średnio.
+ No słabe, nie?
+ Także tutaj, tutaj ten SSR będzie potrzebny. No, a później jeszcze, no ten, jeszcze zostaje nam ten, ta ostatnia rzecz, ten ISR, czyli incremental static regeneration i to jest fajne,
+ jak masz, wiesz, nie wiem, tysiąc, dziesięć tysięcy stron, nie wiem, artykułów na blogu czy coś. No wyobraź sobie teraz tak, że robisz SSG i za każdym razem, jak robisz builda,
+ to musisz wygenerować te strony, nie? No to by była jakaś tragedia.
+ No, no, wiesz, taki tygodniowy deploy.
+ No, tygodniowy deploy. O kurczę, literówka.
+ To będzie za tydzień.
+ No, także, także to też jest fajne i to też jest fajne właśnie, gdzie jest bardzo ważne Toseo, gdzie mamy bardzo dużo tych stron i one są częściowo dynamiczne, nie?
+ Czyli co jakiś czas się zmieniają, bo tam też sobie możesz ustawić interwał, że na przykład, nie wiem, co dziesięć minut przerenderuj tą stronę, nie?
+ I, wiesz, jeden użytkownik wejdzie, pyk, ona się przerenderuje, ale następny użytkownik wchodzi i to już ma wyrenderowaną podstawę, nie?
+ Tak, wiesz, co jest ciekawe? Jest taka trochę zapomniana technika w, na back-endzie, znaczy trochę zapomniana, po prostu przez to, że przeniesiliśmy się coraz częściej na Nexta,
+ na tego typu rozwiązania. Technika, która polega na tym, która nazywa się Edge Site Include, ESC. I ona w praktyce robi mniej więcej to, co teraz opisałeś, nie?
+ Tylko tamto bardziej dzielisz sobie na jakieś takie części stronki, że, wiesz, na przykład header, jak tutaj część główna. Każda z tych części pochodzi z innego źródła.
+ To mogą być właśnie jakieś URL, tak zwane fragmenty. I każdy z nich może mieć osobno ustawiony caching, to znaczy, że możesz zrobić tak, że, nie wiem, raz na minutę się przeładuje całość, nie?
+ I to było, to jest, jak robiliśmy to dawniej. Obecnie można to, wiele wskazuje na to, że to właśnie może być częściowo wykorzystane ISR-em. To jest to właśnie powód, dla którego w sumie,
+ przed tym odcinkiem na szybko robiliśmy taki research astro, bo to jest to, co nas zafascynowało, że tam technicznie właśnie można sobie definiować takie wyspy,
+ które każde z nich, część będzie statyczna, czyli skraszowana, część będzie dynamiczna. I w ogóle to, co najbardziej mi się spodobało, to te mikrofronty w tym od razu budowane, nie?
+ Tak, że właśnie, wiesz, część, że header zrobisz w wangularze, a już content będzie reaktowy, nie? A gdzieś tam jeszcze walniesz z felta, bo będzie fajnie, nie?
+ Ja rozumiem, że to dopóki to nie jest dynamiczny content, to teoretycznie może być napisane, w czym chcesz, bo on i tak z tego wygeneruje statycznego HTML-a,
+ więc finalnie nie obchodzicie, co tam jest pod spodem, a nie będzie tego angulara tam ładował, nie?
+ Dokładnie, też to tak rozumiem, dlatego jestem ciekaw, jak to działa. Na pewno będziemy się tym bawić i eksperymentować, żeby właśnie zobaczyć, czy rzeczywiście te nasze teorie się pokrywają.
+ Jeżeli ktoś z was używał już astro, to śmiało nam od razu napiszcie, czy rzeczywiście to tak działa, albo jakieś takie, wiecie, doświadczenia.
+ Tak, może ktoś produkcyjnie coś na tym zrobił.
+ Na przykład, bo mega nas to interesuje, jak tak naprawdę to funkcjonuje ostatecznie, no ale to pokazuje właściwie, w jakim ciekawym kierunku to wszystko idzie, nie?
+ Że coraz bardziej idziemy w takim kierunku, powiedziałbym, elastyczności rozwiązań, może to spowoduje, że skończą się wojny frontendowe.
+ O, to by było całkiem spoko, ale nie, wydaje mi się.
+ To raczej będzie trudne.
+ Tak, bo w ogóle powinien powstać jakiś taki jeden, wiesz, król frameworków i, wiesz, zaorać wszystkie inne i tylko w nim będziemy.
+ Kiedyś to miało być angular.
+ No, ja wiem, ale...
+ Ale chyba coś nie pykło.
+ No, nie pykło.
+ No, no, dobra, no to wiesz, z tych rzeczy, z tego SSR i tak dalej, na pewno szeroki temat, nie pamiętam, w którym odcinku, podlinkujemy go w opisie,
+ ale rozmawialiśmy, mieliśmy cały odcinek na temat tego SSR gdzieś tam rok temu bodajże.
+ Co z takich rzeczy jeszcze jest ważne?
+ Właśnie te wszystkie rzeczy zewnętrzne, o których też mówiłem, czyli odpowiednie ładowanie jakichś fontów, odpowiednie ładowanie styli nawet, nie?
+ Żeby nie blokować sobie czy skryptów zewnętrznych, wiecie, to jeszcze taka dobra zasada, jak mamy, nie wiem, jakiś skrypt zewnętrzny,
+ który mamy gdzieś załadować, skądś, to jeżeli jest opcja, żeby go pobrać do siebie i serwować go od siebie, to też jest często, często lepsze niż serwowanie go z nieznanego źródła na przykład, nie?
+ No, bo co się stanie, jeżeli to źródło padnie?
+ No, dokładnie, dokładnie.
+ To temu zauważyłem, że wiele osób na przykład, bo jedno to jest serwować od siebie, a dość popularnym jest serwowanie pewnych bibliotek bezpośrednio z CDN-ów, nie?
+ Że jest takie założenie, że CDN-y są raczej nieśmiertelne dopóki padną.
+ Była chyba taka sytuacja, że Cloudflare, Cloudflare chyba miał problem z zoną amerykańską w którymś momencie, pół internetu leżało, więc uważajcie na to, to jest taka, powiedziałbym, dobra rada, nie?
+ Że jeżeli macie na coś uważać, to prawdopodobnie właśnie na biblioteki, które wykorzystujecie zewnętrznie, lepiej przenieść to do siebie, lepiej to dać albo na jakiegoś Cloudflare, albo na jakiegoś Cloudfronta.
+ Znaczy, wiesz, to jest właśnie to, że mając to u siebie, to ty panujesz nad keszowaniem tego, tylko dobra, jeżeli nie masz keszowania, nie masz CDN-a u siebie, no to to jest głupi pomysł, powiedzmy sobie szczerze, nie?
+ Ale jak ustawisz tego CDN-a, sobie ustawisz to keszowanie po swojej stronie, to to może być bardzo dobre.
+ No i o ile masz bardzo stabilne serwery, jeżeli macie niestabilne serwery, to lepiej używajcie zewnętrzne, jeżeli macie stabilne, to używajcie tak naprawdę swoich rzeczy, to to na pewno bardzo pomaga, bo najgłupszą rzeczą, bo jest jeszcze jedna rzecz, ciekawsza, która zawsze mnie, która może popsuć wam wydajność strony i to może popsuć każdej strony, jest takie magiczne narzędzie, czy literowe, Google Tag Manager GT, moje ulubione.
+ Tak, tak, tak. To też jest dość istotne, jak on w ogóle będzie ładowany na stronie, w którym miejscu go dodacie i tak dalej i co on tam tak naprawdę robił.
+ Dokładnie, najważniejsze jest, co jest ładowane, miałem piękną historię, to teraz pamiętam, jak wszyscy narzekali, dlaczego ta strona ładuje się tak wolno, my patrzymy na środowisku lokalnym, na środowisku dev, kurde, działa super szybko, tam te czasy to jest tak klikasz i jest.
+ Okazało się, że ktoś tam w GTM-ie dodał pewien kod, jakąś lipkę, coś do mierzenia, trakowania użytkowników czy coś, było to źle dodane, no i okazało się, że tam spędzało parę sekund na tym, żeby się w ogóle załadować.
+ No tak, dla tych, co nie wiedzą, no to właśnie w GTM-ie możemy sobie dodawać te takie dodatkowe skrypty, które nam się odpadają automatycznie gdzieś tam na stronie.
+ To jest takie magiczne narzędzie, bardzo często stosowane przez działy marketingu, żeby nie musieli latać do developerów i prosić, żeby wrzucili coś.
+ My dodajemy GTM-a, oni się logują do panelu i w tym GTM-ie dodajemy sobie co chcą.
+ Tak, a potem my odbieramy tikety.
+ Tak, no co z takich, wiesz, z takich jeszcze rzeczy, o których warto pamiętać, to jakieś te asynki, deferie, żeby ładować te skrypty, żeby nam nie blokowały tego contentu dla użytkownika.
+ Warto też się pochylić nad web-workerami, żeby dodać sobie tą wielowątkowość wtedy i te skrypty niektóre sobie ładować po prostu gdzieś w tle.
+ Niech sobie działają, jeżeli one, jeżeli mogą. No i co jeszcze, no najważniejsze to zminimalizować potrzebę tych zewnętrznych bibliotek, jak się tylko da.
+ I zostając przy tym JavaScriptie, też zawsze warto pamiętać, żeby korzystać z API przeglądarkowego, nie?
+ Że jeżeli coś się da zrobić API przeglądarkowym, nie wiem, typu jakieś tam INTL na przykład do zarządzania, formatem daty, na podstawie języka.
+ Nie potrzebujemy do tego paczki, przeglądarka ma to wbudowane, nie? I to jest rzecz, która będzie działać najszybciej, nie?
+ Teraz też ciekawym trendem, który ostatnio zauważyłem jest, mówisz, przeszliśmy z CSS-ami, przeszliśmy pewną drogę, powiedziałbym, nie?
+ Był moment, kiedy po prostu robiliśmy CSS-y, potem był SAS, LESS, nie? I który ostatecznie się konwertował na CSS-y.
+ Potem w którymś momencie weszliśmy w CSS in JS, tak naprawdę, nie? I powiedziałbym, że teraz to jest dość popularne mimo wszystko rozwiązanie, gdzie...
+ A, a nie zawsze dobre.
+ A nie zawsze dobre, bo właśnie to wpływa na wydajność. I teraz jest najnowszy trend, to jest Zero Runtime CSS in JS, nie?
+ Czyli libki, które lepiej jeszcze dalej w JS-ie, ale ostatecznie na etapie builda wyciągają cały ten CSS, który masz,
+ konwertują na CSS-a normalnego w takiej formie plaku, właśnie po to, żeby to działało jeszcze wydajniej, lepiej i żeby nie było tego narzutu,
+ że za każdym razem, jak, nie wiem, renderujemy coś, to musimy też ten JS jednak odpalić, pomimo, że JS przeszedł niesamowitą drogę wydajności, nie?
+ To, co się teraz dzieje w tych najnowszych przeglądach, te silniki, jak szybko one potrafią, ile operacji potrafią wykonywać, to jest kosmos, nie?
+ Ja pamiętam IE8, to... sorry, przepraszam, IE7, to są moje czasy. No, IE7, coś w tym stylu, nawet chyba IE6 i...
+ Zapamiętam Netscape'a. Wygraj z tyłu, Stan.
+ No nie, aż tak mocny nie jestem. Myślę, że najniżej bym szedł do Internet Explorer 5, dalej już nie ma opcji, no, ale pamiętam po prostu, jak to wolno wtedy działało
+ i pamiętam ten moment, kiedy nagle, wiesz, okazało się, że możemy coraz więcej rzeczy robić w JS-ie, nie? Nie tylko tam jakieś skrypty liczące ilość osób na tym.
+ W księdze gości, czy coś. Księga gości, nie?
+ Kto to pamięta?
+ Albo ile tam jesteś, nie wiem, na stronce albo jakieś kalkulatorki, tylko nagle przeszliśmy do etapu, kiedy po prostu wszystko praktycznie robimy w JS-ie, nie?
+ No i to jest taka trochę skrajność, nie? Że przechodzimy, mówimy, że JS jest szybki, więc robimy wszystko w JS-ie, ale jednocześnie przez to zapychamy sobie ten wątek główny.
+ Jasne, pojawiły się WebRockery, możemy pewne rzeczy przekazywać właśnie do nich, tak odpalać więcej wątków jednocześnie, no, ale to dalej potrafi być takim dość uporczywym miejscem utraty tej wydajności, nie?
+ No tak, ja się zgadzam z tym jak najbardziej, nie? I to jest, wiesz, nie zwracamy na to uwagi często. Nie zwracamy na to uwagi w ogóle na początku.
+ Gdzieś tam drogi z naszym projektem, z naszą aplikacją i to uderza w developerów zawsze później, nie? Jak ktoś jednak zmierzy czy to działa.
+ I tu jest też taka uwaga dla wszystkich, żeby jednak już na początku projektu ustawić sobie jakieś wymagania, jeśli chodzi o wydajność. Można to nazwać, nie wiem, spotkałem się z takim określeniem jak budżetowanie wydajności.
+ Czyli do którego poziomu jest okej i powyżej którego poziomu już po prostu nas to nie obchodzi. Może by sobie tu na przykład na raid house'ie ustalamy 85 punktów, super, nie?
+ Wszystko poniżej, musimy to poprawić, nie? Wszystko powyżej już jest okej. To jest dość istotne, jeśli chodzi o user experience.
+ Czyli co mówisz, że warto sobie to w ogóle wyrzucić w jakiś taki proces dostarczania, że nie wiem, po każdym deploy'u odpalamy tam, nie wiem, light house'a, zapisujemy wynik, robimy tego z tego czarta, nawet w jakimś excelu czy coś, widzimy, czy utrzymuje się na tym samym poziomie, czy jednak trend jest w górę.
+ Jak najbardziej, jak najbardziej. To jest bardzo ważna rzecz, bo dużo łatwiej nad tym panować w trakcie dewelopowania aplikacji niż dostać w twarz na samym końcu i musieć przeorać, wiesz, połowę projektu.
+ Dla mnie to ma mega sens, nie? Budujesz sobie w excelu dashboard, dajesz tabelkę, gdzie, nie wiem, wpisujesz właśnie te najważniejsze wartości, nie wiem, overall score w light house'ie, wpisujesz, nie wiem, czas do pierwszego wyrenderowania strony i tak dalej, i tak dalej.
+ Po każdym deploymencie robisz po prostu jedną, prostą rzecz i nagle widzisz, czy jest tak, że jesteście na tym limicie, czy jednak okazuje się, że wydajność wam tak mocno spadła, że zaraz przyjdzie do was biznes i powie, hej, ta strona działa tragicznie, nie?
+ Tak, tak. Wiesz, ważne, żeby te wartości też ustawić jakoś tam racjonalnie, bo powiedzmy sobie szczerze, że ten score w light house'ie, on ciągle też się zmienia zgodnie z algorytmami Google'a i tak dalej.
+ Ja też to rozumiem, racjonalne, czyli 99%, bo setki się nie da osiągnąć, nie?
+ Mieliśmy jakiś taki przypadek, gdzie klient chciał tam po prostu zapisać w umowie jakiś bardzo wysoki score z light house'a, że ta aplikacja zawsze miała taki score, nie?
+ No będzie miała, dopóki ją dewelopujemy, to jesteśmy w stanie to zapewnić, ale jak Google zmieni jakiekolwiek algorytmy, no to będzie ciężkie.
+ Mieliśmy też przypadek właśnie to, o czym tutaj wspomniałeś, o tych CSS in JS, gdzie musieliśmy przeorać całą aplikację i zmienić CSS in JS na CSS modules,
+ bo po prostu dobijało to nasz właśnie e-commerce, który miał bardzo dużo wpisów, bardzo dużo pozycji na liście i renderowanie tego CSS-a trwało zbyt długo i się odbijało na użytkownicach.
+ Właśnie wydaje mi się, że wiesz, że jeżeli masz dużo elementów na stronie, to to jest moment, w którym naprawdę warto się zastanowić, czy naprawdę chcesz iść w CSS in JS.
+ Bo każdy z tych elementów będzie odpalać te metody stylujące, to będzie się, w sumie w tym momencie dojdziemy do takiego wzrostu wykładniczego,
+ że dodajemy niby jeden prosty komponencik, a tak naprawdę to powoduje, że to rośnie znacząco.
+ I to jest wiesz, a tu jest kolejna zasada, o której moglibyśmy porozmawiać, czyli dbanie tak naprawdę o cały dom w aplikacji, żeby te elementy były też dobrze poukładane
+ i żeby jak już musimy robić jakiś rerender, to róbmy rerender wszystkiego, czego się da, żeby tych rerenderów było jak najmniej, bo one z kolei obciążają wydajność strony, jeżeli lecą sobie tam osobno.
+ To jest też dla mnie bardzo ciekawy temat, że kiedyś, jak po raz pierwszy wchodził React, po raz pierwszy wchodził Angular, to pamiętam, że właśnie były konkretne podejścia,
+ że był jakiś jeden komponent, który organizował ten dostęp do danych, tak naprawdę jak w nim się coś zmieniało, to dopiero to było potem propagowane w dół.
+ Raczej celowało się, żeby tej propagacji było jak najmniej, czyli żeby to były pewne takie drzewko, żeby nie było nieskończone.
+ Teraz coraz częściej idziemy w kierunku naprawdę takiej dużej reaktywności, coraz częściej widać, że odkąd tak naprawdę hooki odblokowały nam możliwość,
+ że w sumie w każdym komponencie mogę się podpiąć pod wszystko, to czasami jesteśmy nieświadomi, jak bardzo to może nas uderzyć.
+ Tak, no i jak już jesteśmy przy samym Reactie, to tu też jest trochę takich rzeczy, o których warto pamiętać. Jakieś memoizacja, właśnie referencje itd.
+ Z głową używać tych hooków typu useMemo, useRef, useCallback, to jest jedna rzecz. To, co warto jeszcze pamiętać, o, to jest dobra rzecz, fragmenty w Reactie.
+ My akurat zawsze z nich korzystamy, gdzie się tylko da, ale wiem, że nie każdy z tego korzysta. Fragmenty, czyli tak naprawdę ten fragment Reactowy, to jest pusty element.
+ I często jeszcze ludzie robią zamiast fragmentu, używają diva w miejscu, gdzie nie jest w ogóle potrzebny.
+ Tak, bo wiesz, dla wielu to jest tak, ok, jeżeli potrzebuję opakować kilka elementów w coś, to zrobię se diva, tylko że to trafi do doma,
+ co będzie tak naprawdę miało odpowiedni narzut, że znowu...
+ I teraz wyobrażam sobie, że to jest lista, która ma 100 elementów i masz po prostu, wiesz, 200 dodatkowych divów, nie?
+ No tak, no i teraz wiesz, musisz, czy to z racją, czy czymś, zmienić tam jeden wygląd i teraz jak przeglądarka to renderuje, to leci po kolei po tym.
+ Każdy element po kolei i nagle jest tak króte.
+ I się zbierają te milisekundy, nie? Także to warto używać tych fragmentów. Mówię, no fragment użyjesz, opakujesz sobie to w kodzie, a do domu nie leci tak naprawdę.
+ Już wtedy nic, nie? Na co jeszcze zwracać uwagę, prefetchować komponenty, tutaj też możemy w ogóle pójść w jakiś service worker itd.
+ To, co też można by było powiedzieć, że ważne, o, to jest dobry temat, przy tabelach z dużą ilości danych, tej, powiesz, tysiące wierszy,
+ bardzo ważna jest wirtualizacja, nie? I używanie tego, skonfigurowanie tego w dobry sposób, no i używanie jakichś zewnętrznych paczek tak naprawdę do tego, nie?
+ Tych paczek jest cała masa, tak że każdy sobie gdzieś tam jest w stanie dobrać to pod siebie, tak żeby działało to w twojej aplikacji poprawnie, nie?
+ Mówię, bo to, wyobraź sobie teraz, że musisz wyrenderować tabelkę, która ma 20 tysięcy wpisów, nie? I nie ma tam paginacji, bo jest jakiś lazy loading itd.
+ I okej, i on sobie będzie doczytywał, doczytywał, doczytywał, doczytywał, ale ty, te 20 elementów, 20 tysięcy jest ciągle, wiesz, scrollu później, nie?
+ Jest taka biblioteka, której wiele osób nienawidzi, taki framework, który wiele osób nie widzi, nazywa się XJS, ale jest jedna rzecz, którą to miało, która była naprawdę kosmiczna, to było właśnie obsługa tabelek na nie tysiąc wpisów, tylko dziesiątki tysięcy wpisów.
+ I łącznie z tym, to jest ten magiczny feature, który ja zawsze kocham, nie? Widzisz to, co jest aktualnie wyrenderowane, ale też scrolla masz tak naprawdę na wszystkie możliwe elementy.
+ W dowolnym momencie mogę sobie przesunąć do innego i oni się dopiero wtedy załadują te dane, nie? Wtedy się wyrenderują, to nie będzie wyglądać tak jak dawniej, to było, że próbujemy renderować te 10 tysięcy elementów, no wtedy właśnie widzicie, jak jest szybki wzrost ilości wykorzystanego ramu i po chwili, że strona nie odpowiada, nie?
+ Właśnie to jest potem ta wirtualizacja, nie? Co jeszcze z takich ważnych rzeczy? To, co jest nagminne, czyli używanie jakichś third party paczek do jakichś trywialnych rzeczy, nie?
+ Ej, uważam, że używanie isEvent i isOdd jest niesamowicie potrzebne, bo jak inaczej mogę sprawdzić w prosty sposób, czy liczba jest parzysta, czy nie?
+ No, możesz napisać do czata GPT. Można by go tam podpiąć, ty słuchaj, podpiąć. Zróbmy taką lipkę.
+ Podepniemy OpenAI, żeby tam strzelać, ej, czy 2 jest parzysta, czy nie.
+ Idealnie, w konfiguracji podaj swój klucz API i tak dalej, żebyś płacił za każdy strzał jeszcze.
+ I zrobimy takie super, ej, to będzie genialne, patrz, zrobimy to jeszcze tak fajnie, nie? Że na samym końcu tak zbudujemy prompta, żeby zwracało JSONa, wszyscy będą myśleli, że to API.
+ No, to jest dobre, to jest dobre. Abo zróbmy taką lipkę w ogóle, powiedzmy, że tam jest AI, bo tak naprawdę nie będzie tam AI, i weźmy, wiesz, centa za strzał do nas.
+ O.
+ I wiesz, wypromujmy to, wy nie słuchajcie, wypróbujmy to i będziemy milionami stać, pół roku.
+ A teraz patrz, żeby zredukować czas odpowiedzi, to po prostu zrobimy taką.
+ W tej lipce będą wszystkie odpowiedzi stary.
+ No ładnie, tak. Albo nawet, wiesz, żeby symulować strzał, to postawimy tam jakiś taki, wiesz, cash, nie? Odpalimy to na tym, na Cloudflare, bo można gdzieś tam odpalać.
+ No, mamy to, panie.
+ Kurczę, genialny pomysł na biznes, na pewno ktoś się złapie.
+ Kup 100 tokenów dzisiaj w promocyjnej cenie, 50% taniej, przy płatności 0 z góry.
+ Od teraz będziesz mógł łatwo sprawdzić, czy dowolna liczba jest parzysta.
+ Dowolna.
+ Nie tylko, nie tylko do miliona, dowolna.
+ Dowolna. No, ja myślę, że to jest, to jest, to jest dobra rzecz.
+ No okej, co jeszcze z takich rzeczy, na co warto zwrócić uwagę?
+ O tych CSS-ach trochę pogadaliśmy, o obrazkach pogadaliśmy, SSG, SSR pogadaliśmy, Google Tag Managera nawet, żeśmy ruszyli, JavaScript ruszyliśmy.
+ Wydaje mi się, że daliśmy tak naprawdę bardzo dużo już takiego materiału, materiału, które wydaje mi się, że z mojej perspektywy jest megawartościowe, nie?
+ I to jest taki koncert, którego myślę, że Andrzej możesz być teraz dumny.
+ Dlatego prośba do wszystkich słuchających, żeby tutaj Andrzejowi dać okejkę, dać lajka, dać dzwoneczek, bo na pewno będzie go to motywować, żeby więcej takiego contentu robić.
+ A ja od siebie na pewno jeszcze dam chłopakom, którzy będą publikować ten odcinek linki do fajnych materiałów dla osób chcących zgłębić ten temat.
+ Mamy fajne artykuły nawet na naszym blogu, fajne prezentacje też robiliśmy, może gdzieś są nagrane na YouTubie, także spróbuję to podlinkować.
+ Trochę linków do paczek zewnętrznych, z czego korzystać tak naprawdę przy tych wszystkich rzeczach związanych z performancem na froncie.
+ No bo z tego, co tak naprawdę mówimy, to bardzo istotnym punktem jest, żeby tą wydajnością tak naprawdę zajmować się już na etapie developmentu, a nie później.
+ Bo im później to zrobicie, tym bardziej będzie to dla was bolesne. Nagle się okaże, że musicie przerobiać 3/4 aplikacji tylko dlatego, że macie za dużo divów w domu powrzucane, bo jest zaśmiecony.
+ To brzmi, mam za dużo divów w domu. Wyprowadzać. Wypad. Nie robić mi to meliny.
+ Tutaj masz te, tutaj masz torby, wyprowadzasz się na swoje.
+ Wszystkie te dodatkowe divy nadmiarowe, wszystkie tematy związane właśnie z jakąś taką optymalizacją, wiecie.
+ To się tak mówi, że optymalizacja obrazków, no super, tylko my na przykład byliśmy w przypadku, gdzie mieliśmy dziesiątki, jak nie setki tysięcy obrazków,
+ które trzeba było nagle zoptymalizować do konkretnej postaci. To nie jest robota, którą, nawet jak macie skrypt, to ten skrypt tego nie odpali w ciągu minuty, dwóch.
+ To zajmie kupę czasu, a co, jak jeszcze na jakimś etapie, wiecie, się pomylicie, okaże, że to nie jest optymalne i musicie to pójść od nowa.
+ Także tak, ja bym to tak podsumował takim zdaniem, że ta wydajność, to powinien być proces tak naprawdę w developemencie, a nie dodatek.
+ I to się, wiesz co, tak patrząc na te odcinki gdzieś tam, które nagrywamy i tak dalej, to wszystko się zawsze ze sobą gdzieś wiąże, czyli ten performance.
+ Nagrywaliśmy ostatni odcinek z Kasią o accessibility. Mamy gdzieś tam w planach jeszcze nagranie coś o CSS-ach. Także te wszystkie rzeczy pokazują,
+ że tak naprawdę nie powinniśmy tych rzeczy zostawiać zawsze gdzieś tam na potem. Jednak ten front-end, ja wiem, że wszyscy śmieją, że to tylko kolorowanie i tak dalej,
+ ale potem robi się z tego dość złożona rzecz, gdzie musimy zwracać uwagę na bardzo dużo elementów w tej aplikacji, nie? No, to tak mogę podsumować sobie.
+ A Andrzej w końcu mógł swoje żale wypowiedzieć na głos. Nie będę tutaj kontrować, żeby nie było. Ja bardzo lubię, jeżeli stronki renderują się szybko i działają wydajnie.
+ Moim prawdziwym nemezis jest, jeżeli stronka się renderuje dłużej niż 5-6 sekund. To już się tam nie ma. No nie, wtedy już mnie nie ma.
+ To jak już widzę, że ten, wiesz, ten progressik tak się ładuje i to nawet jak już są dwie sekundy czasami, jak widzę, że się nie pojawia nic...
+ Ja robię refresh, ja robię refresh. Tak, robię refresh. Jak się nic nie pojawia, to refresh. Jak się znowu nic nie pojawia, wyłącza i idę dalej.
+ Musi być coś na ekranie dla mnie pojawić się. W moment, kiedy wejdę na stronę, to musi się coś pojawić. Nawet, jeżeli to będzie biała strona z jednym obrazkiem.
+ Ja wiem, co Ci najczęściej pojawia. Ta strona jest przeznaczona dla osób dorosłych. Czy masz więcej niż 18 lat?
+ Nie, tak nie ma. Aczkolwiek tak, żeby się... haha, hihi, ale prawdopodobnie te strony mają najlepiej zoptymalizowaną wydajność efekt. Żeby było śmiesznie.
+ Tak, tak, tak. Że prawdopodobnie... Pamiętam kiedyś chyba PornHub miał cały swój...
+ Nie znam tej strony. Cały swój, no to jest taki YouTube dla dorosłych.
+ A, okej. A to w synach zapytam.
+ Lepiej nie pytaj syna. Ale PornHub miał cały swój blog deweloperski, gdzie naprawdę opisywali właśnie wszystkie rzeczy związane z optymalizacją wydajności ich strony.
+ Jak sprawiać, żeby to się ładowało tak naprawdę w milisekundach. Wszystko to tak naprawdę dzielili się tym.
+ Ale wiesz, to jest właśnie efekt tego, że każda milisekunda to jest tak naprawdę... Albo ktoś zostaje na tej stronie, albo nie.
+ Gdzie w przypadku e-komersy... Weź sobie, nie wiem, Amazona, który ładuje się 5 sekund.
+ Nie, no nie ma takiej opcji. Inaczej, samo to, że to się ładuje 5 sekund, w mojej głowie już się rodzi takie kurde, ja nie wiem, czy to zamówienie przejdzie.
+ Nie wiem, czy chcę zostawić tutaj swoje pieniądze. Jak już jest problem z załadowaniem strony, to jak oni obsługują płatność, nie?
+ No dokładnie, nie? Wiesz, a płatność zazwyczaj będzie zajmować dłużej niż wyrenderowanie strony, nie?
+ I to samo, wiesz, nie będę tutaj robić czarnej reklamy, no ale kupujesz bilety kolejowe i jak stronka wyszukiwanie działa ci strasznie wolno,
+ że musisz czekać ileś tam naście sekund tylko po to, żeby kliknąć w coś i potem to się wywala, no to sorry, nie?
+ Po czym dostajesz linka w mailu, żeby wejść z powrotem na tę samą stronę.
+ O tak, to jest genialne, nie? Więc naprawdę traktujcie wydajność swoich stron, nawet tych najmniejszych, naprawdę tak, że jest to priorytet,
+ a nie coś, co fajnie potem poprawić, bo potem tego, żeby to naprawić potem, jak już urośniecie, to nie będzie takie proste, to będzie ogromny koszt.
+ I wiele firm, wiele osób potem się dziwi, jak dostają wyceny, które przekraczają tak naprawdę często development samej aplikacji oryginalnej, nie?
+ Tak, więc do procesu, do deploymentu, check wydajności aplikacji.
+ I tym akcentem myślę, że możemy zakończyć dzisiejszy odcinek.
+ Standardowo, jeżeli jakiekolwiek pytania się pojawiają, to uderzaj do nas na LinkedIna, uderzaj na maila podcast@tsh.io, można też na Discorda.
+ TSHIO/programowanko, tam jesteśmy, odpowiadamy, jeżeli nie odpowiadamy, to wystarczy nas pingnąć i ja i Andrzej jesteśmy tak naprawdę dostępni.
+ I co Andrzej? Myślę, że tym akcentem kończymy. Dzięki wielkie za ten odcinek i do usłyszenia.
+ Cześć.

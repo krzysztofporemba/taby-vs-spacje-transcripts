@@ -1,0 +1,762 @@
+ Zawsze blokowało mnie to, że musiałbym teraz stworzyć, wytrenować model.
+ Potrzebuję na to dwa lata, albo i więcej.
+ Teraz bank.
+ Ok, wrzucę ci to, to, to i to, a ty mi to rozkmin.
+ To jest niesamowite, to jest niesamowite.
+ Jak ostatnio do mnie rodzice przyszli, żebym im wgrał Windowsa, to powiedziałem, że ja
+ w sumie to już nie wiem, jak się wgrywa Windows.
+ Sorry.
+ Dobra, Andrzej, to gdzie w tym wszystkim jest blockchain?
+ Czekaj, to jest to... blockchain to...
+ Witam wszystkich w kolejnym odcinku Tab vs Spacie, Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy budować fajne aplikacje, a po godzinach
+ będziemy się dzielić całą wiedzą, natomiast dzisiaj nie dzielimy się wiedzą.
+ Dzisiaj jest odcinek specjalny, w końcu wiesz, nowy rok, nowy ja.
+ Ach, no tak, czyli zrobimy sobie po prostu podsumowanie roku poprzedniego, tak jak
+ wszyscy, nawet ostatnio z Rosmana dostałem podsumowanie roku i powiedzieli mi ile
+ wydałem pieniędzy i w jakim sklepie.
+ To jest słabe podsumowanie.
+ I dowiedziałem się, że najczęściej zakupy robię w środę.
+ Ja nie wiem, czy chciałbym zobaczyć takie podsumowanie, ile wydawałem w tym konkretnym
+ sklepie, bo ja też nie chciałem.
+ Wiesz, mnie by to skłoniło do czegoś innego niż chyba oni myślą, że skłoni.
+ Ale też mi napisali, ile zaoszczędziłem pieniędzy kupując tam u nich przez apkę.
+ A to co połączyli?
+ Bo tam wiesz, tam jest teraz tak, że kupujesz przez apkę, to masz jeszcze jakiś rabat, że
+ robisz self checkout.
+ Sorry, myślałem, że wiesz, ile zaoszczędziłeś względem konkurencji.
+ To by było dobre.
+ To akurat by było ciekawe, tylko nie wiem, czy mają do tego, wiesz.
+ Bo tego trzeba było zaprząć z jakiejś AI.
+ Nie wiem, czy to jest w pełni legalne.
+ Ale dobra, kto by się przejmował?
+ Dokładnie.
+ No ale właśnie, wiesz, 2023, ciekawy rok.
+ W sumie co, pierwszy taki prawdziwy popandemiczny rok.
+ Tak, bardzo przełomowy, moim zdaniem.
+ I bardzo przełomowy, tak.
+ Jest kilka takich tematów, które mocno dały nam się znać w tym roku.
+ Na przykład zapaść startupowa.
+ Tak, to był pierwszy cios dla branży IT.
+ Ale to wiesz, to jest ciekawe.
+ Budzimy się po tym, po COVID-zie i tutaj na dzień dobry, pyk!
+ Ale wiesz, to było jeszcze takie, kurde,
+ uśpienie czujności, bo jednak ten COVID dla branży IT był okresem żniw.
+ No w sumie racja, tu wszyscy przechodziliśmy nagle na...
+ nagle wszyscy musieli iść w remote, to znaczy, że właśnie każdy potrzebował
+ tam modernizacji, przejścia w stronę takiej cyfryzacji.
+ I raczej tak było takie, a spoko, czyli IT będzie rosło.
+ Tak, a tu nagle bank, no i nie do końca.
+ Tu nagle budzimy się w rzeczywistości, gdzie startupy się zamykają, startupy
+ padają, startupy nie mają finansowania.
+ No i okazuje się, że jest to jednak jakiś taki cios.
+ Można powiedzieć, że od tego czasu IT trochę się zmieniło.
+ No tak, patrząc nawet wiesz, po liczbie CV na gdzieś tam, które przychodzą na rekrutacji itd.
+ Moim zdaniem było bardzo duże zatrzęsienie
+ na rynku, jeśli chodzi o pieniądze w IT bym tak powiedział.
+ Myślę, że dalej jest, że dalej tu widać taką różnicę, jak kiedyś było trudno znaleźć
+ specjalistów, jak teraz, na początku roku to wygląda.
+ Jest ogromna różnica.
+ I no jednak, co by nie mówić, no jest to spowodowane
+ jednak tą, pierw tym wzrostem covidowym, a potem takim bardzo dynamicznym spadkiem.
+ Wszyscy się trochę zachłysnęli tym sukcesem covidowym moim zdaniem.
+ A teraz tak naprawdę jest spadek, ale chyba to będzie taka nasza nowa rzeczywistość, a nie to,
+ że to jest chwilowa przerwa w dostawie.
+ Dokładnie, to może być takie trochę new normal.
+ W ogóle to jest ciekawe to, co powiedziałaś, że się zachłysnęli tym
+ takim sukcesem covidowym, to fajnie widać po akcjach Zooma.
+ Jest tak, tak widać, wiesz, taką super górkę i nagle taki spadek.
+ Teraz gratuluję wszystkim, którzy trafili akurat na górkę.
+ I wtedy sprzedali. I wtedy sprzedali, tak.
+ Mnie tam nie było. Mnie też.
+ Niestety, ale mamy szansę być na górce z czymś innym.
+ Tak, bo to jest to, co nas gdzieś zabolało w tym roku, ale jest też druga strona medalu,
+ która gdzieś nas niesie w górę.
+ Która bym powiedział, że trochę przyczyniła się do tego pierwszego problemu.
+ Bo nagle w momencie, kiedy tutaj wszyscy
+ mówią więcej IT, więcej do digitalizacji ludzi potrzebnych,
+ to nagle mówimy, a to po co ludzie, zróbmy to komputerem.
+ No dokładnie, no i wjechało AI na pełnej, że tak powiem kolokwialnie.
+ Powiedziałbym, że nawet nie tylko AI, tylko
+ generalnie ten rok, gdybym miał nazwać jakimś rokiem, to jest rok data i AI.
+ Tak. Po prostu tak.
+ Ilość tych narzędzi, które nagle zaczęły się pojawiać, ilość rozwiązań,
+ obszarów, które zaczęło to tak naprawdę dotykać i tempo rozwoju tych rzeczy
+ to jest masakra po prostu. To jest niesamowite, serio.
+ I to jest dla mnie to jest przełom, jak nie wiem, nie chcę tutaj porównywać do jakiejś
+ elektryczności, ale bardziej do powstania gdzieś tam internetu i takiego szerszego
+ propagowania internetu, nie? Wiesz, dla mnie
+ moment, kiedy, bo żeby nie było, zaczęło się od Open AI'a.
+ Natomiast chwilę później te rękawice
+ ubrał Google, Bardem, obecnie też Gemini, AWS swoim Bedrockiem.
+ Nagle zaczęły pojawiać się inne modele, chociażby od Meta, Lama, która jest taką
+ odpowiedzią bardziej on-premisową i obecnie to jest ciekawy kierunek, że
+ kiedyś, jak mówiliśmy, że nie wiem, trzeba w jakiejś aplikacji wdrożyć e-maila AI'a,
+ to wszyscy, wiesz, od razu mieli z tyłu głowy sztab ludzi, który do tego będzie
+ potrzebny, nie? Multum, osobny zespół, który będzie to budować.
+ Obecnie patrzymy na to z takiej perspektywy,
+ no dobra, to połączymy ileś z tych różnych
+ narzędzi, wykorzystamy to do rozkminiania i w sumie to będzie tak, nie wiem,
+ dwóch deweloperów.
+ To od razu mi się przypomina odcinek, który nagrywaliśmy z Olkiem, tak że jak ktoś
+ będzie chciał, to zapraszamy do tego odcinka, gdzieś tą podlinkujemy, tam jest
+ świetnie to opisane właśnie, jak to dzisiaj wygląda.
+ Ten mindset, ten sposób, tak naprawdę, to co się, ta rewolucja, która to się
+ wydarzyła, to jest naprawdę kosmos, nie? Kiedyś, ja pamiętam, że właśnie
+ miałem ileś pomysłów takich, gdzie można w ciekawy sposób wykorzystać, czy to AI'a,
+ czy coś innego, ale zawsze blokowało mnie to, że
+ musiałbym teraz stworzyć, wytrenować model, potrzebuję na to dwa lata, albo i więcej.
+ A teraz bank.
+ Ok, wrzucę ci to, to, to i to, a ty mi to rozkmin.
+ To jest niesamowite, to jest niesamowite.
+ Ale właśnie ten AI dotknął nie tylko branży IT, to się pojawiło po prostu wszędzie,
+ to się pojawiło wszędzie, czy u prawników, nie wiem, czy już lekarze z tego korzystają
+ w jakimś zakresie, pewnie tak. Mieliśmy gościa, pamiętasz, N-Lawyer, AI dla prawników.
+ Ale to nie tylko tam, wiesz, Figma idzie w AI'a.
+ Ostatnio Marek, nasz CTO podesłał mi
+ coś jak builder.io, w praktyce dajesz UI, a to ci zamienia w pełni funkcjonalny kod
+ reaktowy albo, nie wiem, jakichś cokolwiek innego.
+ To może być Vue, to może być Svelte, co tam tylko chciałeś tak naprawdę.
+ No dokładnie. Dobra, powiedzmy sobie szczerze, może to
+ nie będzie jakiś super high-tech i tak dalej, ale stary, masz tą bazę, od której możesz
+ wyjść i zacząć i tak dalej. Czy to musi być high-tech?
+ Nie, nie musisz, bo ma działać.
+ Wiesz, ja dalej będę się upierać przy tym, co kiedyś powiedziałem.
+ High-tech to to musi być, że ja to będę musiał utrzymywać, ale jeżeli jestem w stanie
+ napisać do właśnie jakiegoś builder.io, ok, to teraz dodaj tutaj kolejny przycisk i on
+ mi wygeneruje totalnie od zera, stuprocentowo od zera, całą aplikację powiedzmy.
+ To mnie nie będzie interesować, czy ona jest wygenerowana w stuprocentach od zera, czy ktoś zmienił jeden plik tak długo,
+ że to będzie działać i to będzie, wiesz, ktoś inny to za mnie zrobił, to super.
+ W grudniu, nie, sorry, w grudniu i w listopadzie miał miejsce re-invent AWS-owy.
+ Wiesz, co tam pokazali?
+ AI dla dżowowców,
+ które Amazon wykorzystał do modernizacji wszystkich aplikacji do najnowszej wersji
+ javy, które mają. Oni mieli appki, które były jeszcze w javie 8.
+ Ok, czyli zrobiło sam, podniosło wersję i zrobiło refactor, jeżeli był konieczny.
+ Wszystkich zależności, tak. I teraz,
+ oczywiście mogą kłamać, ale w sumie powiedzieli, że mieli plus, minus tysiąc
+ aplikacji mniejszych lub większych i potrzebowali
+ kilka dni, kilku deweloperów, żeby to podbić wszystko. Po prostu, wiesz,
+ przepuścili to przez maszynkę AI, pyk, pyk, pyk, działa, działa.
+ Tak, bo wiesz, to jest i to jest ta rzecz, która się będzie, moim zdaniem, też pojawiać,
+ bo pewnie zaraz do tego dojdziemy, jakie są nasze przewidywania itd., ale
+ uczenie tych modeli pod specyficzne zadania, nie?
+ Bo ok, powiedzmy sobie szczerze, jeżeli byś to wrzucił do czata GPT z OpenAI'a, to by
+ sobie nie poradziło. Nie, nie ma opcji. Ale jak masz AI'a, który jest przystosowany głównie pod to,
+ ma, wiesz, miliony gdzieś tam już rozkmin, co się może zadziać przy podnoszeniu tej wersji,
+ to ja tu nie widzę żadnego problemu, wiesz. Fakt, że narzędzia typu Copilot czy Code
+ Whisperer od Amazona
+ stają się coraz bardziej popularne, pokazuje, że jednak te takie mocne, mocna
+ specjalizacja w jakiejś tam wąskiej dziedzinie, w uczeniu ich
+ czymś konkretnym, naprawdę będzie miało fajną wartość, nie?
+ I teraz, jeżeli zrobisz sobie AI'a, które główną specjalizacją nie jest tworzenie super
+ dotyczesnego kodu, tylko eliminacja kodu legacy, nie?
+ I podbijaniu go do nowej wersji, nie?
+ Tam ta modernizacja generalnie aplikacji,
+ to jest ogromny rynek.
+ To jest rynek wart tak naprawdę, wiesz, dziesiątki, jak nie setki milionów, nie?
+ Bo...
+ Trzeba patrzeć, kto będzie robił, kupić akcję teraz, bo za rok można się na tym zgodacić.
+ Bądźmy szczerzy, każda appka, którą teraz budujemy, za jakiś czas będzie
+ przestarzała, trzeba będzie ją... Tak, to znaczy dzisiaj budujesz, a aż jutro się
+ zaczyna robić przestarzała, nie? No, w przypadku, tak jest w przypadku AI'a.
+ To co, wczoraj zbudowałem, już jest stare.
+ Tak, tak, to już jest trzy inne modele, które zrobią to lepiej.
+ No niestety tak jest.
+ Ale to właśnie pokazuje... AI nowym front-endem.
+ Tak, AI nowym front-endem, hasztag.
+ Ale tak trochę jest, no, bądźmy szczerzy.
+ Przez to, że te zmiany są tak dynamiczne, tak często się coś nowego pojawia,
+ praktycznie co chwilę na jakiejś konferencji widać coś nowego, nie?
+ Wszystkie chmury zaczęły inwestować,
+ wszystkie publiczne chmury zaczęły inwestować w jakieś usługi.
+ Microsoft zaczął inwestować, żeby w swoich
+ własnych narzędziach, w 365, żeby mieć copilota pod te narzędzia.
+ Podpalać teraz PowerPointa i pierwsze co, to
+ się ciebie pyta, ok, jaką prezentację chcesz zrobić i mówisz ten, chcesz
+ zrobić podsumowanie roczne, taby versus spacje i pyk.
+ No i masz. Gotowe.
+ Ten odcinek mógł powstać w taki sposób.
+ Dokładnie, z Panem Spinaczem.
+ Z Panem Spinaciem, tak, tutaj obok, wiesz?
+ Nie, ale wiesz, jak
+ jak oglądałem re-invent, to większość rzeczy, które tam były, to nie były, wiesz, jakieś tam
+ nowe serwerowe rzeczy, nie.
+ Główna rzecz, którą pokazywali, to jest właśnie jakieś AI do modernizacji.
+ Bedrock, czyli Generative AI, ich nie.
+ Amazon Q, czyli tak naprawdę system, ich asystent, który tam podpowiada,
+ co można robić na AWSie, a jednocześnie chwilę później pokazują Amazon Q jako
+ serwis, gdzie możesz sobie zbudować po prostu własnego knowledgebota pod swoją
+ filmy, wyklikujesz, wrzucasz rzeczy i nagle odpowiadacie na pytania.
+ I to działa, nie.
+ I nagle widzisz, że wiesz, wszystkie te firmy OpenAI, nie OpenAI, Google i tak dalej,
+ idą właśnie w tym samym kierunku, nie, żeby sprawić, żeby to było takie
+ wyklikiwalne, nie.
+ Coś, co kiedyś wymagało, że musisz zaprzęgnąć tonę
+ inżynierów po to, żeby ci wyuczyli model i potem jeszcze zbudowali system, nie.
+ No dokładnie, właśnie
+ wszystkie te jaja, jak dla mnie, idą w kierunku asystowania
+ deweloperom, inżynierom i tak dalej, nie, bo patrzenie na to, że to zastąpi ludzi,
+ to jeszcze nie ten etap, nie,
+ ale jako asystenci to się robi po prostu mega, mega rozbudowane.
+ Wiesz, moment, kiedy nie musisz za każdym razem, nie wiem, wchodzić na Google, szukać,
+ wchodzić po tych 30 stronach, tylko masz jakiś problem, to
+ albo zapytasz, bo obecnie jesteśmy na etapie, gdzie pytamy, ja ja, OK, mam taki
+ problem, co mi zrobisz, nie, ewolucja Copilota, którą też na konferencji
+ pokazali niedawno, to jednak jest kierunek, gdzie ty piszesz
+ jedną linię, a on wyłapuje nie co będzie w następnej linii, tylko co będzie tam 10
+ linii poniżej, że od razu ci na przykład wyłapie, że OK, skoro teraz robisz import
+ z IOS-a, to znaczy, że w tych i w tych miejscach prawdopodobnie będziesz chciał
+ robić requesty albo będziesz potrzebować taką funkcję.
+ I tak jak teraz, wiesz, Copilot można
+ powiedzieć, operuje na kilku liniach, ale podpowiada ci zawsze następną linię.
+ Tak w przyszłości już pokazują, że
+ będzie tak naprawdę patrzeć na cały plik i w dziesięciu różnych miejscach
+ oddalonych od siebie, wiesz, o ileś linii, będzie ci od razu dokładać konkretne
+ elementy, które będziesz potrzebować, nie.
+ I wiesz, to jest takie, to jest ogromna różnica między AI, które
+ odpowiada na twoje pytania, a AI, które zawsze wyprzedza ciebie o jeden, dwa, trzy,
+ pięć kroków, nie, i tak naprawdę już
+ uzupełnia to, co ty tak naprawdę chcesz stworzyć.
+ Ty już to masz w głowie, ty wiesz co chcesz zrobić.
+ AI wie też.
+ A AI już wie do przodu, OK, to będziesz potrzebować to, to, to i to.
+ Tak, i ty wtedy musisz być, OK, ty, super, tak, to potrzebuję.
+ Przyglądasz to, mówisz OK, to jest to, dobra, to teraz robimy następny krok, idziemy tu, nie.
+ Jestem ciekawy jeszcze właśnie, bo tu fajną rzecz poruszyłeś,
+ że ludzie przestają teraz już googlować i tak dalej.
+ Jestem ciekawy, czy właśnie ten AI miał
+ jakikolwiek wpływ, czy są jakieś statystyki na liczbę wyszukiwań w Google'u
+ na jakimś staku i tak dalej.
+ Nie powiem ci, czy są takie staty, bo jeszcze tego nie widziałem, natomiast fakt, że Google
+ wprost powiedział, że to ich najnowsze AI, nie BART, tylko Gemini, będzie wpięte
+ do Google Searcha, pokazuje, że prawdopodobnie czeka nas ciekawa rewolucja w
+ sposobie wyszukiwania rzeczy i to widać, chociażby wiesz, jeden z takich innych
+ ciekawych rzeczy, które ma miejsce, zaczął mieć miejsce w zeszłym roku,
+ a w tym będzie kontynuowany, nie, czyli wiesz, rozpoczął się w 2023, będziemy teraz mniej,
+ podejrzewam, że duży boom w 2024, to powrót do tej wizji
+ wearables i tak naprawdę, wiesz, posiadania asystenta zaraz obok siebie, ale nie w
+ telefonie, nie tak jak wiesz, do tej pory, nie, że wiesz, otwierasz telefon i mówisz
+ OK Google, nie, tylko, tylko jednak w taki sposób naturalny, że sobie po prostu idziesz,
+ nie wiem, masz jakieś, on ma sygnały z zewnątrz tego, co ty aktualnie robisz, że
+ od razu bierze ten kontekst, nie, i meta, która wydała kolejną wersję swoich
+ okularów z Ray-Banem, nie, na razie totalnie głupie okulary, jedyne, co mogą
+ robić, to streamować, nie wiem, jak chcesz tam na Facebooku coś sobie postreamować,
+ to to mogą robić i chyba mają podpięcie do asystenta, nic mega fancy, ale już teraz
+ są plany, żeby w przyszłości to było podpięte właśnie z jakąś wersją Lamy,
+ która momentalnie będzie w stanie, wiesz, ci doradzać albo pomagać,
+ rozwiązywać jakieś problemy, nie, typu, nie wiem, uciek ci pociąg i mówisz OK,
+ zrób mi rezerwację na
+ najbliższy możliwy pociąg stąd, do tego i tego miejsca, nie, i nagle mieli.
+ Ej, słuchaj, wiesz co, to pojedź na tamten drugi dworzec, zamówiłem ci Ubera, czeka pod
+ tym, pod wejściem i stamtąd będziesz miał kolejny pociąg, kurczę, gdzie dojedziesz na czas, nie?
+ To jest fajne, takie coś, jak to będzie miało miejsce, to to jest akurat fajny asystent, nie?
+ W końcu coś, co nie wymaga twojej takiej pełnej uwagi, żeby coś załatwić, tylko
+ tak naprawdę coś, co, no, to akurat bym powiedział, w pewnych przypadkach zastępuje
+ ludzi, nie, bo normalnie, wiesz, niektórzy mieli tam, nie wiem, swoich asystentów,
+ ich koncierży, nie, i, wiesz, dzwonili, że taką akcję mają i nagle wszyscy im ustawiali, no to...
+ To się zadzieje. To się zadzieje, nie?
+ No, to by było spoko, tak, ale właśnie te wearables, o których mówisz,
+ no to tak, to ja też obstawiam, że ten przyszły rok to będzie, to będzie, to będzie rok
+ wearables, ze względu na jedną prostą rzecz, nie?
+ Ludzie potrzebują czegoś namacalnego, żeby w to uwierzyć, zainwestować i tak dalej, nie?
+ I tu mi się wydaje, że jeszcze jest ciągle gdzieś tam czy to u inwestorów, czy u
+ zwykłych ludzi, wiesz,
+ to takie niedowierzanie tego AI, wiesz, to jest ciągle jakaś magia, że co, a, pewnie nas
+ oszukują, a coś tam się dzieje, nie? Coś w tym jest, coś w tym jest.
+ Ale jak będą mieli pudełko, które będzie, wiesz, robią dokładnie to samo, tylko będzie
+ namacalne, ok, to działa. Ale będzie ten wyścig niesamowicie widać, nie?
+ Że właśnie, wiesz, meta eksperymentuje. Google znowu powiedziało, że chyba będziemy
+ wracać do wizji Google Glasses, nie? Apple troszkę w innym obszarze próbuje, nie?
+ Bo to Vision Pro, no ale podejrzewam, że to też może być tylko taki przedsmak.
+ Nawet Xiaomi zaczęło bawić się właśnie już tą wizją okularków, nie?
+ Więc też Google Glasses super rzecz, ale to po prostu wyprzedziło swoje czasy, nie?
+ Prawdopodobnie tak, no taka jest prawda, wiesz.
+ Nawet te wspomniane przeze mnie dzisiaj okularki z RayBana, nie?
+ Przed tym odcinkiem o tym nawet gadaliśmy, nie?
+ Że te okularki to już były chyba z 3 lata temu i wtedy YouTuberzy je zjechali, że są
+ słabe. Teraz zmieniła się trochę generacja i nagle wszyscy mówią, o kurde, jakie fajne okularki.
+ Nie pomimo, że mają dokładnie ten sam zestaw funkcjonalności, chyba tam z minimalnie
+ dodanym, że jest ten AI podpięty w razie czego, nie?
+ Nic się więcej nie zmieniło od strony funkcjonalności, ale da się, nie?
+ Tak, no tak to wygląda w tej technologii, nie?
+ Czasami ktoś wyskoczy przed szereg i świat nie jest na to gotowy, a myślę, że to AI
+ otworzy nam furtkę do wielu, wielu jeszcze.
+ Ja dalej jestem na etapie, że czekam, aż
+ będę jak Tom Cruise w raporcie mniejszości, że będę se okienko otwierać, tutaj przenosić.
+ Ale wiesz, to jest właśnie to, bo to co powiedziałeś, nie?
+ Wiesz, w raporcie mniejszości tam badali te przestępstwa, że ktoś
+ popełni przestępstwo za chwilę. Tego nie chcę, tego nie chcę.
+ Tego aresztuję, ale to o czym mówię jest tym pociągiem, nie?
+ To ja sobie wyobrażam, że to AI ci powie, hej, nie wyszedłeś z domu, spóźnisz się na ten
+ pociąg, więc zamówiłem ci już, zrobiłem ci rezerwację na kolejny, na innym dworcu, żebyś na pewno zdążył, nie?
+ Wiesz, chodzi o to, żeby to nie było reaktywne, tylko tak naprawdę, wiesz,
+ rozwiązywało twój problem jeszcze zanim on tak naprawdę się pojawi, nie?
+ No dokładnie, rapor mniejszości.
+ No tak, no tylko nie w tym obszarze, nie?
+ Chodzi o trochę inny obszar, nie?
+ I to wiesz, to już teraz powoli widzimy, że kierunek, w którym zmierzasz jako pilot, to
+ jest właśnie ten kierunek, że jeszcze nie masz tego problemu, a to już ci mówi, że
+ będziesz miał, już ci znajduje rozwiązanie i okej, zrobimy to tak i tak.
+ I to samo tak naprawdę w tym momencie
+ w e-komersie to było widać od dawien dawna.
+ Teraz myślę, że będzie nas czekać jeszcze większy boom, bo wiesz, to że, nie wiem,
+ kończy ci się papier toaletowy i nagle dostajesz maila, no to to jest nic innego jak
+ pewne rozkminka, okej? Ktoś mniej więcej wyczaił twój schemat robienia zakupów.
+ To jest dokładnie to, co w tym przykład z Rossmannem, że hej, tutaj
+ dosłownie wczoraj dostałem maila, że powinien mi się kończyć antyperspirant,
+ pasta do zębów i coś jeszcze i faktycznie mi się kończyło i pójdę do tego Rossman'a i zrobię zakupy.
+ Tylko teraz to jest taki, wiesz, prosty algorytm na bazie.
+ Mniej więcej tyle czasu to się zużyło. No mniej więcej, nie? Natomiast jeżeli nakarmisz
+ AI tymi danymi, to podejrzewam, że byliby w stanie wyciągnąć o wiele ciekawsze
+ informacje, nie? I teraz nasza przyszłość albo przyszłość tego,
+ tych asystentów, takich narzędzi, które mają Cię wspomagać,
+ no to prawdopodobnie będzie coś w stylu, że zamiast ty, zamiast tracić, wiesz, kupę
+ czasu, żeby rozkminiać, co potrzebujesz kupić, to nagle będziesz miał, wiesz,
+ w czasie rzeczywistym aktualizowaną listę zakupów, że jak przypadkiem akurat jesteś
+ w biedronce, to wiesz, a ja ci powiem "Ej, Andrzej, bo akurat jesteś w biedrze,
+ a kończy ci się woda, to weź kup".
+ Ale tu się w ogóle zastanawiam, czy biedra też nie wprowadziła jakiegoś AI do
+ swoich kas, albo jakiegoś rozpoznawania, bo to na nas już jest tak, że jak, wiesz,
+ położysz cytrynę na wadze,
+ tak, to od razu ci mówisz, że to jest cytryna, "Ej, mordo, to jest cytryna".
+ Tak, ale też to zauważyłem ostatnio i to właśnie dla mnie był, wiesz, kolejny taki
+ ciekawy aspekt, że kasy z biedronki zaczynają być prawie tak samo dobre jak
+ kasy w Decathlonie. Oczywiście Decathlon jest bezkonkurencyjny.
+ Fakt, że możesz wrzucić wszystko do tego pojemniczka i ci od razu policzy, sorry.
+ Jak biedra tak będzie działać, że kładę koszyczek i od razu jest policzone,
+ to to będzie mój ulubiony sklep.
+ Dokładnie, wtedy to będzie mój ulubiony sklep.
+ Jeżeli ktoś słucha nas z biedronki, to wiecie, co powinniście mieć w najbliższych
+ pintach tam ustawione.
+ Wtedy nawet Andrzejem, wiesz, zrobimy odcinek specjalny.
+ Zrobimy odcinek specjalny, będziemy w tym nagrywać prosto z biedry.
+ O, patrzcie tu teraz, wrzucam cytrynę i jest policzone.
+ Magia.
+ Ale, wiesz, właśnie VR, AR,
+ data, to są takie ciekawe, wiesz, obszary, gdzie ewidentnie widać, że,
+ no, ten rok i poprzedni rok naprawdę dużo nam dały.
+ Wiesz, ja bym chciał się tu odnieść trochę do tych naszych technologicznych, tych rzeczy,
+ wiesz, na froncie trochę Next się gdzieś tam podniosły się wersje, ale nie są to takie
+ przełomy, że chciałbym na to poświęcać odcinek i powiem ci,
+ to jak AI zdetronizowało nawet front-end, na którym się sytuacja w miarę uspokoiła.
+ Andrzej nie myśli o niczym innym tylko w końcu nie będzie gadany o froncie.
+ Ale nie, wiesz, na prawdę sytuacja się mocno uspokoiła, wiesz, nie ma jakichś takich,
+ nie wiadomo, jakich rzeczy, chociaż ostatnio Facebook właśnie zapowiedział, że, albo już
+ nawet wypuścili jakiś swój UIKit, coś typu Tailwind.
+ Ja bym powiedział, że na froncie
+ teraz niewiele dzieje się w frameworkach, dużo dzieje się, jak już to właśnie w tych
+ CSS-owych i UIKit'owych rzeczach. I tu chciałem do tego przynieść, że tu bardziej będzie atak
+ na te rzeczy generowane typu Figma do CSS-a, do komponentów React-owych, bo to już się
+ dzieje i ten AI tak naprawdę teraz mocno moim zdaniem podkręci jeszcze te wszystkie
+ no-cody, low-cody i tak dalej, że to są złote czasy dla tych technologii
+ teraz, nie? Że to będzie się pompowało, nie?
+ Ja się stuprocentowo zgadzam, nie?
+ Natomiast, wiesz, to, to co właśnie teraz powiedziałaś, że pojawiają się kolejne
+ biblioteki, kolejne rozwiązania open source, to jest też gorący temat,
+ w szczególności w zeszłym roku.
+ My używaliśmy i dalej używamy mocno
+ ta forma, no a jednak zeszły rok trochę nam minął pod tym takim chmurom
+ zmian licencji w niektórych open source'ach. Zmian licencji, które no jak
+ pamiętamy front-endowo są problematyczne, React i te sprawy.
+ Oj tam zaraz problematyczne.
+ A wiesz, bo wiesz dlaczego się teraz zadziało z licencjami?
+ Po prostu ktoś puścił AI, żeby przeczytało i przeanalizowało te licencje, bo
+ nikomu się nie chciało tego częściej robić.
+ Znaczy wiesz, ja nie ukrywam, żyjemy teraz w czasie, gdzie prawdopodobnie dużo open
+ source'ów będzie chciało w końcu wyjść na swoje, będzie chciało zarabiać.
+ Prawdopodobnie, dla wielu z nich okazało się, że ten model taki, że będziemy żyć
+ z supportu i z enterprise'ów wcale nie działa.
+ Wielu z nich miało jakieś swoje własne usługi cloudowe,
+ za które okazało się, że ludzie po prostu nie chcą płacić.
+ No i teraz
+ całą zabawę zaczął Terraform, HashiCorp.
+ Powstała alternatywa open source'owa, inna open tofu.
+ Zresztą mieliśmy okazję
+ z Wojtkiem o tym rozmawiać.
+ Natomiast...
+ Ciekawe, czy o open tofu nie podzieli losów Terraforma za dwa lata?
+ Wiesz, różne rzeczy są możliwe.
+ Analogiczne możemy o każdym frameworku tak powiedzieć.
+ Czy on nagle nie podzieli swoich losów.
+ Inny przykład, serverless framework też
+ planuje na przyszły rok, przepraszam, w tym roku planuje zmianę licencji.
+ Prawdopodobnie będzie płatny i znowu to
+ prawdopodobnie podzieli mocno świat i znowu rozgrzeje tą całą dyskusję,
+ czy open source rzeczywiście jest dobre.
+ Tak, zgadzam się.
+ Wiesz co, były takie próby też na front-endzie.
+ Nie wiem czy pamiętasz, że Remix na początku, jak się pojawił,
+ też miał płatną licencję. 50 dolarów czy coś takiego.
+ Czemu się nie udało i przeszli w końcu na open source, nie?
+ Ale uważam, że kurczę, te koszty są tak nieduże potem
+ w stosunku do tego, ile ci te narzędzie daje,
+ że jeżeli te ceny będą rozsądne, to chyba jesteśmy już na to gotowi, żeby
+ płacić za te rozwiązania. Tak, ja się zgadzam.
+ Myślę, że to jest trochę taki, wiesz, trochę mindset
+ i to niestety, ale w dużej mierze też jest, wiesz, trochę będzie na nas
+ do wyjdzialności, żeby to rozkminić, bo taki ciekawy przykład.
+ Postawienie sobie hostingu
+ appki Nextowej na Werselu, to są grosze.
+ Dobra, grosze. Wydaje się, że to jest, jak tak słyszymy na początku te ceny,
+ że tam 10 dolarów od każdego użytkownika, który ma dostęp do pipeline'ów itd.
+ I wiesz, klient sobie jednak je to dodaje, że to będzie tam, nie wiem, 120-150 dolarów
+ miesięcznie, bo team 15 osób będzie potrzebował dostęp.
+ I to wszyscy tak myślą, o kurde, 150 dolarów miesięcznie, nie?
+ Natomiast, wiesz, jak wyjdziesz do tego samego z klienta z rozliczeniem, okej, dobra,
+ to możemy to sami zrobić, będziemy potrzebować takiego serwera, za który
+ będziesz płacić tyle i tyle miesięcznie, będzie potrzebna praca DevOps'a
+ przez tyle i tyle tygodni, nie? I nagle, wiesz, jak to sobie dodasz, to okazuje się,
+ że w dwa, trzy tygodnie to wydaś tyle, ile na ten zespół, który pewnie będzie
+ mniejszy po jakimś tam okresie, bo nie będzie poczuwać całego dostępu,
+ to wydaś mniej więcej
+ tyle, ile na jakieś 10, może nawet lat hostingu WeSale'a.
+ Tak, tak, tak, dokładnie, dokładnie.
+ Także to jest ten mindset, nie?
+ Bo to "O, dobra, ja tu zapłacę raz i to
+ będzie moje, a nie u kogoś", nie?
+ Ale powiem Ci, mieliśmy wiele właśnie teraz w ostatnio takich klientów, gdzie
+ naprawdę musieliśmy prowadzić tę dyskusję, że
+ zamiast...
+ Znaczy wiecie, dla nas to jest spoko, my zarobimy, nie?
+ Żeby nie było, nie?
+ No my jesteśmy z wami.
+ Totalnie się zgadzamy, jeżeli chcecie robić custom, nie ma problemu, nie?
+ Zrobimy tak, że po prostu umucha nie siada, ale no...
+ Natomiast, wiesz, też jesteśmy szczerzy i to się opłaca naprawdę.
+ Możesz dostać coś, co jest na twoje wymagania idealnie ścięte, albo możesz dostać
+ customa, który będziemy go tworzyć, na pewno, no nieważne jak bardzo fajnego
+ customa zrobimy, to jeżeli jest firma, która się specjalizuje w tworzeniu narzędzia
+ do tego konkretnego czegoś i naprawdę potrzebujesz 1 do 1 te funkcjonalności, to
+ prawdopodobnie nigdy nie zrobimy tak dobrego narzędzia jak ta firma.
+ Tak, która ma zespół, który się zajmuje tylko i wyłącznie tymi.
+ Tak, tak. No to jest prawdopodobnie niemożliwe, nie?
+ A jeżeli jest możliwe, no to pochłonie to tyle kasy, że będziesz mógł tworzyć swój
+ własny startup, będący konkurencją dla tamtej firmy, nie?
+ I wiesz,
+ więc to jest taki ciekawy kierunek, właśnie ten, powiedziałbym,
+ to jest trochę inna, trochę ewolucja pasów, nie?
+ Bo dawniej pamiętałem, że wszyscy myśleli, Heroku i te sprawy, nie?
+ Ale obecnie idziemy w takie pasy wyspecjalizowane, nie?
+ Które wersal tylko pod frontend, nie wiem.
+ Coś innego tylko pod coś, zanim długo pójdziemy w kierunku, gdzie będą pewnie
+ pasy do hostowania konkretnych jakichś tam, nie wiem, modeli AI-owych, coś w tym stylu, nie?
+ I tylko pod to, to będzie miało konkretną cenę, to będzie, nie wiem,
+ płatne tam kilkadziesiąt dolarów miesięcznie,
+ ale jak sobie policzycie to, ile byście normalnie płacili za infrę, żeby coś
+ takiego mieć, albo ile byście płacili za development, to wyjdzie wam, że ten
+ miesięczny koszt to jest tak, nie wiem, parę godzin pracy, albo nawet mniej
+ developmentu.
+ No tak, tak, ja się zgadzam jak najbardziej i to na pewno będzie w tym kierunku szło.
+ Te wszystkie rzeczy, które teraz mamy za darmo,
+ zaczną być płatne, ale podoba mi się ten kierunek,
+ że te koszty są rozsądne, nie?
+ Że to naprawdę nie są jakieś tam, wiesz, turbo pieniądze właśnie z tym przeliczeniem.
+ Gdybym miał płacić tysiąc dolców miesięcznie za coś takiego, to pewnie sam bym się zaczął zastanawiać.
+ To już jest, wiesz, to już jest jakaś ta bariera, nie?
+ Właśnie to jest ta inna granica, nie?
+ Większość tych narzędzi to,
+ przynajmniej w tej podstawowej formie jest stworzona po to, żebyś jednak mógł je
+ wykorzystywać, mógł urosnąć, a dopiero potem na jakimś etapie się zastanawiać,
+ czy potrzebujesz coś, nie wiem, customowego, czy nie.
+ Dokładnie, ale startować możesz właśnie na tych tanich wersjach i sobie z tym działać, nie?
+ No i to działa bardzo fajnie, to, co jakby tutaj nie mówisz, nie?
+ To jest
+ trochę w opozycji do tego, co właśnie mówimy, że będzie ta obawa właśnie o te
+ pensorsy. To, co mówimy, to jeżeli ta cena będzie
+ sensowna, jeżeli te
+ cenniki będą sensowne, a nie, że nagrywasz i płacisz kilka tysięcy dolców za coś,
+ co w sumie nie jesteś pewien, czy będziesz używać, czy nie będziesz używać,
+ no to wtedy to jest ok, nie?
+ Tak, tak, no.
+ Natomiast, no,
+ mamy technologie, które bardzo fajnie urosły w tym roku.
+ Mamy też takie, których dalej czekamy, żeby urosły.
+ Tak, no słucham, na co czekasz, Adam?
+ Znaczy, ja dalej czekam
+ na rok Linuxa.
+ Pozdrawiamy Linuxarzy.
+ Będąc szczerym,
+ wiem, że wszystkie serwery dalej stoją na Linuxach, no ale patrząc na to, że idziemy
+ teraz bardziej w taki kierunek, gdzie to nie my zajmujemy się serwerami, tak naprawdę.
+ Ale to będzie trochę rok Linuxa, Steam Deck ma w środku jest na Linuxie.
+ No racja, dobra, dobra, racja, przepraszam, to będzie prawdziwy rok Linuxa.
+ Może nie tak, jak sobie to wyobrażaliśmy, ale uważam, że Steam naprawdę
+ przysporzy tutaj propagacji tego.
+ Ale to w sumie racja, w sumie tak może być, nie?
+ Tylko, wiecie, właśnie to jest pytanie, czy to jest tak grupa odbiorców, nie?
+ Totalnie nie, dokładnie.
+ To są raczej, wiesz, osoby, które mają
+ to totalnie obojętne, co na tym Steam Decku będzie, ważne, żeby te działały.
+ Ale, wiesz, może zaczną, może dzięki temu
+ PeCety będą części z Dinuksami i tak dalej.
+ I ktoś będzie odpalał tylko, zamówi sobie, wiesz, apkę Steama i tyle.
+ Dobra, to zadam jedno małe pytanie.
+ Nie wiem.
+ Czy będzie działać Word?
+ No oczywiście, ten onlineowy.
+ Okej.
+ Masz doksys, góra, kto dzisiaj korzysta z Worda, proszę Cię.
+ Albo masz tego online'owego Worda, nie?
+ Tak, ale nawet jak masz online'owego to
+ sobie potem wgrywasz apkę na lokalnym, bo działa lepiej niż ten online'owy.
+ Więcej feature'ów jest, a to nie wiedziałeś, że o tym widzę.
+ Ja nie używam Worda.
+ Właśnie widzisz, ja nie używałem Worda zawsze, bo był mega drogi.
+ Jak musiałeś płacić tam, kurde, sześć, siedem stów, ale odkąd się płaci miesięcznie.
+ Powiem Ci, płacę od trzech lat i nigdy nie używałem.
+ Nigdy nie użyłem.
+ Ale to widzisz, to
+ to jest ten słynny
+ Netflix model, tak?
+ Nie, bo ja to potrzebuję gdzieś tam jeszcze akurat do jakichś generowania innych rzeczy.
+ Potrzebowałem po prostu Excela,
+ który ma wersję tą desktopową.
+ A to czemu nie używasz spręć shitów google'owskich?
+ Bo to jest to samo.
+ Nie, bo aplikacja, która generuje te raporty po prostu potrzebowała wersji
+ zwykłej, więc wymusili na mnie to, no niestety.
+ Nie, ale Właśnie wiesz,
+ dalej czekam na te prawdziwe boom Linuxowe.
+ Będąc szczere, uważam, że ono nie nastąpi.
+ Uważam, że ono nie nastąpi, w szczególności, że kolejne lata pokazują, że ludzie się
+ przyzwyczają coraz bardziej do Windowsa, takiego normalnego Windowsa.
+ Powiem Ci, ten Windows staje się dobry, po prostu.
+ Tak, ale coraz bardziej ludzie, nawet też po moich dzieciach, nie?
+ Oni tam sobie wszystko odpalą, gierki i tak dalej, poinstalują, wszystko im działa,
+ ale oni się nie zagłębiają, jaki to jest system.
+ Oni to mają w nosie, po prostu mają działać ich rzeczy, nie?
+ To jest właśnie ciekawe, wiesz, i to znowu wracamy trochę do przyszłości.
+ 223, taki UX, tak bym to trochę nazwał, nie?
+ Ja pamiętam, wiesz, czasy, kiedy wchodził tam, nie wiem, Windows 95, kiedy musiałem dosłownie
+ pamiętać, cały panel sterowania, jak działa, bo co chwilę musiałem tam wchodzić i coś
+ zmieniać, nie? Teraz, jak siedzę na, chyba na Windows 11 teraz jest, coś tak mi się wydaje.
+ Windows 11 albo na tym nowym Macu, w zależności od tego, co tak naprawdę się
+ używa, to szczerze, nawet
+ nawet nie wiem teraz, gdzie jest panel sterowania, bo nie potrzebuje go używać,
+ bo wszystko się dzieje trochę tak bezwiednie, nie?
+ Po prostu się dzieje i teraz, im bardziej będziemy szli w kierunku właśnie
+ przestawania przy różnych rodzajach AI i tak dalej, tym bardziej będziemy...
+ Ta automatyzacja będzie jeszcze większa. Automatyzacja, UX, wszystko się pozmienia, nie?
+ I właśnie kierunek jest raczej taki, żebyśmy nie musieli o tych rzeczach wiedzieć, a jeżeli
+ trzeba coś o tych rzeczach wiedzieć, no to żeby był ktoś, kto ci to po ludzku wytłumaczy.
+ No jak to kto? AI.
+ No to miałem na myśli, nie? Ktoś, kto ci po ludzku wytłumaczy, bo na pewno nie
+ pan serwisant.
+ Jak ostatnio do mnie rodzice przyszli, żebym im wgrał Windowsa, to powiedziałem, że ja
+ w sumie to już nie wiem, jak się wgrywa. Ja też nie wiem, stary.
+ To już nie ten poziom, nie?
+ Ale wiesz, kierunek po prostu, w którym to idzie, takie naprawdę usprawnienia
+ w większości takich procesów, to będzie niesamowite.
+ No i niestety, ale wiesz, Linux to jest trochę takie narzędzie stworzone dla...
+ Piwniczaków.
+ No nie mówmy tak brzydko, ale... Dla ludzi, którzy siedzą w piwnicy.
+ Dla osób, które jednak chcą się bawić i mieć większą kontrolę, gdzie większość
+ społeczeństwa widać, że totalnie ma to gdzieś.
+ Tak, ale też ich jakoś tam rozumiem.
+ Wiesz, kiedyś komputer to było faktycznie takie narzędzie, narzędzie, narzędzie.
+ Teraz to jest po prostu element życia, to jest większy telefon.
+ No tak, teraz mam lepszy komputer w
+ telefonie niż miałem tam z 8 lat temu w domu, więc
+ trochę to zmieniło postać rzeczy, nie?
+ A za niedługo co? Będziemy w okularkach, w oprawkach mieli lepszego kompa.
+ No, niesamowite to jest.
+ Przerażające. Będę tak na ciebie patrzeć.
+ Andrzej, a ty od razu będziesz skanować wszystkie moje błędy dostawać z AI, a które
+ wiesz, a ja będę to skręcał w ogóle też, nie? Ja nie wiesz, w ogóle o tym wiedział, nie?
+ Ty, to jest dobre, tak wiesz, patrzę ci prosto w oczy, nie?
+ I tutaj "Dobre, fajne, fajne, hohohoho".
+ Andrzej, co ty robisz?
+ Słucham, słucham, słucham, słucham.
+ No dobra, Andrzej, to gdzie w tym wszystkim jest blockchain?
+ Czekaj, to jest to, blockchain to...
+ Znaczy ja nie wsiadłem do tego pociągu
+ blockchainowego i już chyba do niego nie wsiadłem.
+ A to AI ci nie powiedziało, że was za 15 minut podjeżdża pociąg blockchain tam, Andrzej?
+ Ja chyba nie zdążyłem.
+ I mówisz, że nie ma kolejnego?
+ No nie wiem właśnie co z tym blockchainem, trochę gdzieś tam się zagotował, trochę był boom.
+ Powiem tak, wiesz, ja myślałem, że ten boom może wystrzelił właśnie jak wchodziły NFT.
+ Myślałem, tak rozmawialiśmy o tym nawet.
+ W Diablo dalej nie ma NFT, więc nie udało nam się.
+ Nie przewidzieliśmy tego prawidłowo.
+ Jednak po prostu nie posłuchali naszego pomysłu.
+ Tak, jakby posłuchali to na back by było.
+ Dokładnie, ewentualnie to jest związane z tym, że zostali kupieni przez
+ Microsoft, a oni mieli w topę ze zezwoleniem, żeby płacić bitcoinami na
+ Xbok Store, więc pewnie są niechętni.
+ Gdyby nie to, to na pewno byli na bankie było.
+ Ale tak szczerze powiedziawszy, dalej po prostu nie widzę jakiegoś takiego
+ naprawdę fajnego zastosowania blockchaina, które by mnie zwaliło z nóg, tak jak
+ wykorzystanie AI-a LLM-ów. To są te dwa światy.
+ Blockchain, o którym dużo się mówiło, ale bardzo dużo też w takim kontekście
+ negatywnym, kontra AI, gdzie jest też ten kontekst negatywny, że zabierze mi pracę,
+ ale jednocześnie jest ten pokazanie tego mega pozytywnego kontekstu.
+ Jednocześnie usprawni, że twoja praca będzie mniej wyczerpująca.
+ I łatwość wejścia w ten AI
+ to też dużo robi. Nie słyszałem nigdy o łatwości wejścia
+ w blockchain. No coś w tym jest, coś w tym jest, że rzeczywiście widać taki
+ dysonans pomiędzy tymi dwoma tematami.
+ Może się doczekamy. Może tak, może będzie jakiś blockchain 5.0 w końcu.
+ Natomiast problem dla mnie jest taki, że po prostu nie słychać nic o tym, żeby
+ naprawdę coś dużego się miało dziać. I jednak tak z małym takim umiarem bym
+ podchodził do tego, czy następny rok to będzie prawdziwy rok blockchainowy.
+ Wiele wskazuje na to, że jednak nie.
+ A na co czekasz, jeśli chodzi o ten rok? Na święta.
+ Znowu? Dopiero co były.
+ Ja co roku czekam na święta.
+ Bo czekam na święta, bo przed świętami jest re-invent, jeszcze wcześniej są
+ konferencje OpenAI, a wtedy się zawsze fajne rzeczy dzielą, a nie jakieś tam.
+ Święta to są prawdziwe prezenty dla IT.
+ Tak, to się zgodzę, to się zgodzę.
+ Fajną rzecz niedawno przeczytałem,
+ związaną właśnie z tym, w jaki sposób Korea ma zamiar zwiększyć
+ ilość turystów w Seulu i ogólnie w Korei.
+ Z wykorzystaniem AI.
+ Praktycznie chcą, już teraz zrobili ciekawą rzecz.
+ Nad Seulem latają.
+ To jest nie związane do końca z turystyką.
+ Ja wiem, że to latają nad Seulem, ale chyba.
+ Drony.
+ Na Seule latają drony.
+ Kim twierdzi co innego, ale dobre.
+ Tylko drony latają, ale te drony one
+ monitorują tak naprawdę miasto i optymalizują korki.
+ Po prostu na bieżąco dają info, gdzie, jak
+ można zjechać, jak to zoptymalizować.
+ Wykorzystują tak naprawdę pewne przetwarzanie obrazów AI do tych tematów.
+ Jednocześnie idą w kierunku, gdzie
+ praktycznie wszystkie usługi, które mają z pomocą właśnie jakichś LLM-ów, nie LLM-ów
+ będą bardziej przystępne dla obcokrajowców niemówiących po koreańsku.
+ Czyli właśnie, żeby to było wiesz, jeszcze bardziej przyjemne.
+ No tak, coś w tym stylu.
+ To znaczy, że nawet jeżeli ty nie znasz języka i osoba, z którą rozmawiasz nie zna
+ angielskiego, to po prostu w jakiś magiczny sposób się dogadacie.
+ I to ciekawy case, to widać.
+ Jest taka appka zrobiona przez takiego
+ koreańskiego Google'a, Naver.
+ Nazywa się Papago.
+ Papago?
+ Tak, Papago.
+ I ona ma wbudowany taki tryb
+ conversation mode.
+ Odpalać ten tryb i to jest dwustronny tłumacz.
+ Ustawiasz, z jakiego języka na jaki, wiesz, koreański na angielski.
+ No, czyli mówię, że to ten.
+ Tak, dokładnie, start reg, nie?
+ Ja z tobą gadam, tylko ja mówię po polsku na przykład.
+ Ja też mówię po polsku, a on tłumaczył na polski.
+ No powiem, ty mówisz po koreańsku.
+ I wiesz, to automatycznie tłumaczy w dwie strony.
+ I o dziwo, to nieśle działa.
+ I coś takiego będą chcieli inwestować.
+ I dla mnie w ogóle wykorzystanie takiej chyba się wearables i AI w turystyce, to jest coś,
+ co mnie naprawdę, wiesz, mocno wciąga.
+ Bo chciałbym mieć coś takiego, wiesz, coś jak mówiliśmy,
+ właśnie takie piękne okularki albo coś, że
+ na bazie moich dotychczasowych, wiesz, zainteresowań,
+ tego co, gdzie byłem, tego co lubię, automatycznie, wiesz, prowadzi mnie trochę.
+ Ok, musisz na pewno zobaczyć to, bo właśnie tutaj, nie wiem, pojawiła się jakaś tam
+ ekipa, taki, nie wiem, grają jakiś taki basking na jakimś placu i oni tam będą
+ tylko przez 30 minut idź tam, żebym nie omijał rzeczy, które są fajne.
+ No, to jest spoko, to jest spoko.
+ No, to jest fajne.
+ Ja przed tym bym się tylko zastanawiał właśnie, czy to nie spowoduje tej takiej
+ właśnie globalizacji wszystkiego, że tak naprawdę z tej różnorodności językowo-kulturowej
+ będziemy wchodzić właśnie w taką wielką globalną wioskę, zwaną ziemią.
+ Wszyscy przejdziemy w końcu na Esperanto.
+ Tak, dokładnie.
+ I tłumacze nie będą potrzebne.
+ Dokładnie.
+ Szkoda tłumaczy, ale...
+ Sorry, nie, ejaj was do palu.
+ Ale Esperanto w końcu będzie miało swoją przyszłość.
+ No tak.
+ Ta turystyka to jest super rzecz, ale
+ właśnie tu bym patrzył na tę taką globalizację też, nie.
+ To
+ mnie mocno też zastanawia te wearables i właśnie te
+ stworzenie tych użytkowych rzeczy, które będą namacalne i będą miały AI, żeby to
+ było bardziej przyswajalne dla ludzi.
+ To jest jedna rzecz, a druga właśnie te
+ jeszcze większe wsparcie, jeśli chodzi o development, nie.
+ I połączenie tych wszystkich low code'ów, no code'ów z generowaniem czegokolwiek.
+ To gdzie jesteśmy teraz z Copilotem to jest nic, nie.
+ Ja podejrzewam, że kolejne lata pokażą nam, że
+ da się zrobić o wiele fajniejsze narzędzia dla deweloperów.
+ Teraz pytanie w którym kierunku to pójdzie, nie, bo są dwie strony tego medalu.
+ Z jednej strony możemy iść, że równamy dół do góry, a w drugiej strony możemy iść, żeby
+ zrobimy narzędzia, które sprawią, że ci, którzy są na samej górze będą jeszcze
+ dłużej, a ci, którzy są na dole, jeżeli nie będą potrafili ich wykorzystywać, to
+ będą jeszcze bardziej na dole, nie.
+ I to jest takie coś, czego jeszcze nie wiemy, w którym momencie to pójdzie.
+ Po Copilocie widać trochę, że osoby, które
+ słabo go używają albo nie wiedzą jak go używać, to tak naprawdę mogą
+ mieć gorzej, a ci, którzy potrafią go efektywnie używać i wiedzą, jak z nim pracować,
+ będą o wiele wyżej, nie, taki ten wzrost wydajności jest naprawdę diametralny, nie.
+ Ale z tymi wearables.
+ Ciekawi mnie jedna rzecz, czy miałeś okazję
+ oglądać jednego TEDx-a, gdzie pokazali tego takiego magicznego pina,
+ którego sobie zapinasz, gdzie tak naprawdę wyświetla ci na ręce, wiesz, twoje SMSy.
+ Widziałem jakieś skróty z tego, tak.
+ To jest ciekawe, bo to jest właśnie jedno z tych narzędzi, które ma w pewnym stopniu
+ eliminować to, że, nie wiem, potrzebujesz wyciągać w ogóle telefon.
+ Ej, ale ja ci powiem, no ja jestem, wiem, że ty nie jesteś, ale ja jestem fanem Apple Watcha.
+ I naprawdę ja telefon, wiesz, przychodzi mi wiadomość, ja to szybko na zegarku sprawdzam.
+ Dobra, dopiero jak jest coś konkretnego, ważnego i tak dalej, muszę tam odpowiedzieć.
+ To ja się cieszę, że w końcu doszedłeś do tego etapu, bo wiesz, ja
+ miałem hybrydę przez dwa lata noszoną, gdzie miałem wszystkie wiadomości.
+ No tak, ja też tak miałem zawsze.
+ I wtedy, jak miałem tą, jak nosiłem jeszcze tą hybrydę, to to miałem.
+ Natomiast ostatecznie zaczęło mnie wkurzać coś innego, że ilość informacji, która się
+ na tym pojawia, po prostu... A to też to miałem, ale po prostu wyłączam te
+ informacje, których nie chcę, nie, więc mam ten najważniejszy.
+ Przez te informacje mnie wkurzył i stwierdziłem, że wolę mieć normalny
+ zegarek, nie żadne smartfony i tak dalej, nie.
+ Natomiast, no wrócę do mojej szczęśnicy,
+ która jeszcze nie wchodzi w no-code, ale już za niedługo, jestem pewien.
+ Ostatnio się dowiedziałem, że młodzież obecnie to
+ nie gada przez telefon, tylko halobaza przez zegarek.
+ Więc Andrzej... Ja też tak rozmawiam z kolegami, jak jesteśmy na imprezie, to
+ włączamy sobie po prostu walkie-talkie na zegarek i działa wybornie.
+ Natomiast pytanie, po ilu to jest?
+ Po ilu... Jeszcze wtedy jesteście trzeźwiczy?
+ To jest od razu.
+ To ten, to jeszcze czekam, żeby tam wprowadzono taki, wiesz, modulator głosu,
+ żebyś brzmiał jak gościu ze Star Trek'a.
+ No o, to by było spoko.
+ Wtedy, wiesz, ubierzecie wszyscy kostiumy i będziecie mieli łatwiejszy cosplay.
+ Nie, to nie takie impreza.
+ No myślę, że możemy się zgodzić, że 2/24 to będzie ciekawy rok właśnie od strony
+ takich mocno AI-owo, UX-owych i narzędziowych.
+ Ten pociąg jedzie dalej i ja obstawiam, że dużo, dużo rzeczy się nowych pojawi.
+ Nas jeszcze zaskoczy ten 2024 rok.
+ Natomiast mam nadzieję, że nasi słuchacze z nami zostaną również przez kolejny rok.
+ Tak, uuuu, pozdrawiamy.
+ Łapki, lajki.
+ Dzięki wam wszystkim za komentarze, za wszystkie odsłuchania, no co by nie mówić.
+ Fajny rok, udało nam się zrobić bardzo duży wzrost, zarówno pod względem ilości
+ stworzonych odcinków, ale również pod względem ilości odsłuchań, które miały i
+ takich pozytywnego odbioru, które mieliśmy.
+ To wielkie dzięki, bo to bez was by tego nie było.
+ Dokładnie, bez naszych słuchaczy by to nie było.
+ No i dalej, tak jak zwykle będziemy
+ zachęcać do tego, że jeżeli macie jakiś temat, który chcielibyście, żebyśmy
+ poruszyli, to śmiało dalej będziemy tak naprawdę w tym samym sposobie funkcjonować.
+ Tak, możecie do nas pisać.
+ Chciałem powiedzieć zdzwonić, ale to może lepiej nie.
+ Andrzej, ja nie wiedziałem, że masz,
+ że twój numer telefonu jest gdzieś dostępny dla naszych słuchaczy.
+ Wiem, że jestem kiepski w tych social media, więc podejrzewam, że jakby ktoś dobrze
+ opowiadał, to pewnie jest.
+ A to musimy sprawdzić, czy jak zapytamy, że ten chat GPT.
+ Czy Andrzej wie, gdzie jest, jaki jest numer telefonu do Andrzeja Wysoczańskiego, to czy znajdzie?
+ 0 7 7.
+ A to ten to byłby drogi.
+ To lepiej nie próbujcie.
+ Jak się będzie zaczynać od siódemki, to nie dzwońcie do Andrzeja.
+ No i już i mamy problem z głowy.
+ Myślę, że tym miłym akcentem możemy kończyć.
+ To co? Do usłyszenia i
+ fajnego kolejnego roku.
+ Cześć.

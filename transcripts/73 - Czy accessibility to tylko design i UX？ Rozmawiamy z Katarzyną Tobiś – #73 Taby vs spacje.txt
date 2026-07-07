@@ -1,0 +1,596 @@
+ To będzie jak z rodo po prostu, nagle miesiąc przed wszystkim zaczęło się palić.
+ Tak, zrobimy sobie taki zespół, że mniej więcej w przyszłym roku od stycznia zaczniemy wchodzić po różnych stronkach,
+ będziemy robić audyt, powiemy, że to, to, to, to wam nie działa i tutaj będzie taki pozew.
+ Czyli frameworki mają w ogóle jakikolwiek na to wpływ?
+ Teraz macie moją uwagę.
+ Nie ma.
+ Nie powiedziałabym, żeby mają jakiś wpływ, tak.
+ Myślałem, że będzie jakaś wojna.
+ Wystarczy nauczyć się paru skrótów klawiszowych i jesteś w stanie tak mniej więcej doświadczyć tego, co użytkownik robi.
+ Do jakich skrót klawiszowy?
+ Nie wiem, command u, to też zależy jak sobie ustawisz.
+ Andrzej, nie klikaj teraz przypadkiem.
+ [muzyka]
+ Witam wszystkich w kolejnym odcinku TAB vs. Pacje.
+ Adam Polak.
+ Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy naszym klientom budować fajne aplikacje,
+ no a po godzinach razem z Andrzejem dzielimy się wiedzą, którą zdobywamy w tych projektach.
+ Andrzej, dzisiaj będzie temat, który w końcu będzie dla ciebie.
+ O, ciekawe co to będzie.
+ Porozmawiamy o CSS-ach?
+ Nie, nie będzie dzisiaj o tapecie. Dzisiaj będą tematy poważne.
+ Tak, dzisiaj będziemy rozmawiać o dostępności zwanej również Accessibility i ogólnym podejściu, jak tak naprawdę tutaj wymaga.
+ Temat ważny, bo ostatnio dużo się o nim mówi, m.in. też na arenie prawnej, bo są odpowiednie wymagania, które należy wdrażyć w różnych aplikacjach.
+ Dlatego fajnie o tym pogadać.
+ No tak, Accessibility - temat duży i szeroki. Nie dotyka back-endów. Całe szczęście, bo na markby nie działało.
+ Ale spokojnie, zrobiłem sobie notatki, przygotowałem się. Merytorycznie jestem gotowy, żeby odpierać wszystkie ataki i bronić back-endu.
+ Jak bardzo się da pokazywać tutaj, że chłopaki na back-endzie też rozumieją tego typu tematy. Mam nadzieję, że będą ze mnie dumni.
+ Super. Ale ja coś tam wiem o tym Accessibility, jednak nie jestem ekspertem w tym temacie. Więc no, mamy posiłki.
+ Tak, słyszałem, że musieliśmy tutaj wezwać drużynę A. Jest z nami Katarzyna Tobisz, front-end inżynier specjalizujący się właśnie w temacie Accessibility.
+ Kasia, bardzo miło nam się tutaj gościć.
+ Cześć wszystkim, dzięki wielkie za zaproszenie.
+ Na razie jeszcze uśmiechnięta. Zobaczymy, czy tak będzie do samego końca.
+ Ja myślę, że tak.
+ Ja też mam nadzieję, że dokładnie tak będzie.
+ Zazwyczaj się uśmiecham, nawet ze stresu.
+ No to fronty tak mają.
+ Idealnie do podcastu.
+ Idealnie.
+ Kasia, trochę o sobie, czym się zajmujesz, skąd w ogóle wiesz taka pasja tym tematem. Myślę, że to wszystko zainteresuje naszych słuchaczy.
+ No więc tak jak zostało powiedziane, jestem frontem, typowym frontem i to, co przyświeca mojej pracy, to jest to, żeby rzeczy, które robię były użyteczne dla użytkowników.
+ To usability, a dużą częścią usability jest samo Accessibility.
+ Andrzej, widzisz? Użyteczne, nie tylko kolorowe.
+ No tak, ja wiem.
+ Widzisz, nasze jest i użyteczne, i ładne wasze jest tylko użyteczne.
+ No bo kolorowe na pewno jest.
+ Ale ładność też wpływa na użyteczność.
+ O. Ale Kasia, dobra, a co z tym Accessibility? Skąd się to wzięło? Ja rozumiem, że lubisz robić rzeczy, które są użyteczne itd.
+ Ale jednak temat Accessibility to nie jest taka typowa rzecz, którą wszyscy gdzieś tam starają się wdrażać i rozumieją do końca jak to działa.
+ No to jest temat często traktowany po macoszemu, niestety.
+ A jest bardzo związany tak naprawdę z postawami frontendu, bo żeby robić dobrze Accessibility, trzeba dobrze znać HTML, a tego ludzie nie chcą.
+ Dokładnie.
+ No to już wiem z czego to wynika, już wiem, że ten temat jest trudny. Andrzej przez całą drogę mówił Adam, to będzie bardzo trudny temat.
+ Ale znaczy możemy się śmiać, ale ja też zauważam taki trend, że młodzi adepci programowania często omijają w ogóle ten aspekt HTML-a i od razu idą, czy to w Reacta, czy w Angulara, czy w Vue itd.
+ Tak, to często jest właśnie, że idą od razu w Reacta i pomijają i HTML, i CSS, i czystego JS-a.
+ Tak, tak. I potem się robią z tego problemy. I faktycznie ten HTML jest tutaj bardzo potrzebny, jeżeli chcemy robić porządno Accessibility.
+ Tak, bo dużo osób, kiedy słyszy w ogóle o semantycznym HTML-u, to sobie myśli, nie wiem, o dobrych headingach, o używaniu batonów, a do reszty używa divów.
+ No dokładnie.
+ I tu się zaczyna problem.
+ Myślałem, że powiesz tabelek.
+ No dobra.
+ Tabelki są już pasy.
+ On jest jeszcze w iframe'ach.
+ My tu jesteśmy stara szkoła, wiemy jak się naprawdę kodzi i znamy HTML-a.
+ No właśnie, kiedyś się robiło tylko w HTML-u.
+ Ale dobra, bo my już tu wchodzimy troszeczkę w rzeczy, które są nam potrzebne do tego robienia tego Accessibility.
+ A czym to Accessibility tak naprawdę jest, jakbyśmy mieli to przedstawić osobom, które niekoniecznie są zapoznane z tym tematem?
+ Takim mi.
+ O.
+ Możecie mi wytłumaczyć, o co chodzi.
+ To Accessibility dla mnie to jest coś po prostu o niewykluczaniu użytkowników w najzwyczajniej świecie.
+ Kiedy myślimy o naszych użytkownikach, często myślimy o kimś, kto jest w dość takim sterylnym środowisku,
+ może używać obu rąk, nie ma problemu ze wzrokiem, nie ma problemu ze słuchem.
+ A później się okazuje, że na przykład nasi użytkownicy to uczniowie,
+ którzy z aplikacji korzystają na bardzo zatłoczonym, głośnym korytarzu
+ i w sumie nie usłyszą tego głosu, który jest w naszym filmiku.
+ To też może być ktoś, komu zepsuła się myszka i może używać tylko klawiatury.
+ Jesteśmy deweloperami, używamy głównie klawiatury, taka jest prawda.
+ Ale to może być też osoba z niepełnosprawnością w najzwyczajniej świecie.
+ To może być ktoś niedowidzący albo po prostu niewidzący, to może być ktoś głuchy.
+ Wydaje mi się też, że to było, że w przypadku takich kwestii wizualnych,
+ to to jest osoby też z wadami wzroku, nie rozróżniające niektórych kolorów.
+ Wydaje mi się, że to jest chyba ten poziom accessibility,
+ który na przykład często ostatnio widzę zaimplementowany w grach,
+ że można wejść na prawdę i tam zmienić po prostu sposób reprezentacji kolorów
+ właśnie po to, żeby był bardziej dostępny dla innych osób.
+ Tak, ale to też się teraz, jeśli chodzi o kolory, to często pojawia w kontekście sprzedaży,
+ bo tak standardowo mamy podejście, że zielony służy do sprzedaży, a czerwony do kancelowania,
+ a potem się okazuje, że jeśli ktoś niedowidzi kolorów, to tak naprawdę oba kolory są dla niego żółte
+ i on tak naprawdę nie wie, co się dzieje.
+ I się okazuje, że te podstawowe kolory, które tutaj mamy jakoś tak powiązane z tymi akcjami,
+ no nie zawsze działają.
+ No, działaś, a u was?
+ U nas? U nas wszystko działa.
+ Ale tak, ja się zgadzam, to fajne aspekty poruszyłaś, właśnie ta dostępność.
+ Nie tylko dla osób z jakimiś, nie powiem, z pewnościami, ale też dla osób,
+ które w danej chwili mają trudność z korzystaniem z naszej strony.
+ Wiesz, prosty przykład, łamiesz rękę i tak naprawdę w tym momencie masz tylko jedną dostępną przykładową.
+ Chciałem tutaj z tego miejsca pozdrowić Rafała.
+ Pozdrawiamy Rafała.
+ Tak, ale z takich na przykład ciekawych sposobów na używanie tych feature'ów accessibility
+ jest to, że na przykład, nie wiem, gotujesz obiad, a chciałbyś przeczytać jakiś artykuł.
+ No i nie jesteś w stanie podzielić swojego wzroku tu i tu, no to możesz sobie odpalić jakieś narzędzie,
+ które ci przeczyta po prostu ten artykuł, kiedy ty gotujesz obiad.
+ Albo po prostu ten, żeby nie artykuł, tylko przepis jednocześnie.
+ Albo na przykład.
+ Albo żeby ugotowało obiad za ciebie.
+ To się nazywa Thermomix.
+ Albo Glovo.
+ Albo odpadasz smart TV.
+ No i nie chcecie, wiecie, wystukiwać tych wszystkich literek na tych trudnych smartowych klawiaturach.
+ Tylko mówisz, że pilota.
+ Tylko mówisz, że pilota.
+ Cały czas to robię.
+ To jest totalnie accessibility.
+ Ja jestem ostatnio wielkim fanem grania na konsoli i razem z naszym CEO pozdrawiam Mateusza tym razem.
+ Ostatnio odkryliśmy, że na PlayStation możemy mówić, dopada.
+ I tam jest mikrofon.
+ To jest feature.
+ Jest tak, jest tak.
+ No okej, czyli co?
+ Do accessibility to jest takie ułatwianie korzystania z naszej aplikacji
+ z szerokiemu gronu użytkowników.
+ Nieodbieranie im możliwości korzystania.
+ No okej, to teraz tak.
+ A jakie korzyści to jeszcze możemy dać?
+ Oprócz tego, że ci użytkownicy...
+ Pójdą do konkurencji?
+ No bo w momencie, kiedy osobom typowo z niepełnosprawnościami nie udostępnimy tych dodatkowych rzeczy,
+ no to oni po prostu pójdą do konkurencji.
+ Taka jest prawda.
+ Kiedy rozmawia się na przykład z takimi osobami o wyborze banku,
+ no to oni bardzo dużo zwracają uwagę pod względem bankowości mobilei.
+ Co jest dla nich łatwiejsze do używania.
+ Nie, ta aplikacja nie musi być jakaś super ładna.
+ Ona ma być po prostu możliwa dla nich do używania.
+ Najzwyczajniej w świecie.
+ Ale z jednej strony, z drugiej strony coś, co już było poruszone, czyli prawo.
+ Prawo jest i staje się coraz bardziej istotne w tej kwestii.
+ Generalnie to wygląda w Polsce tak w tym momencie,
+ że tylko instytucje publiczne są z aplikowane, żeby ich strony były dostępne w tym momencie.
+ Natomiast to się zmienia, bo powstał coś takiego jak European Accessibility Act,
+ czyli akt stworzony przez Unię Europejską
+ i za dwa lata wszystkie firmy prywatne też będą pod niego podlegać.
+ A co to oznacza dla firm prywatnych?
+ Że muszą po prostu wdrożyć te feature d'accessibility,
+ muszą o tym pamiętać, bo inaczej na zwyczajnie świecie mogą płacić kary.
+ Brzmi jak dobry pomysł na biznes.
+ Czyli mówisz, że 2025 to jest taki deadline.
+ Dokładnie tak, dokładnie tak. To jest coś, co już istnieje w Stanach,
+ bo w Stanach to prawo działa już prawie od 30 lat.
+ No i to nie dotyczy tylko oczywiście web accessibility,
+ ale to też dotyczy wielkości miejsc parkingowych, chociażby.
+ Albo możliwości wejścia z przewodnikiem do sklepu, żeby tego nie zabraniać.
+ Więc te prawa są bardzo, bardzo szerokie, ale skupiają się też na webie.
+ Też po prostu na software'ze, bo nie mówimy tylko o webie, ale też mówimy o aplikacjach.
+ Tak, właśnie mówimy, że to jest jeszcze szersze,
+ bo tu mówimy tak naprawdę z tego, co rozumie, o wszystkich obszarach naszego życia,
+ że nie można być wykluczonym w żaden sposób.
+ Czyli web, webem, ale to też są jakieś tam aplikacje mobilne,
+ jakieś aplikacje na...
+ Są same systemy po prostu na zwyczajnej świecie.
+ Cały Android, Windows czy OS, to wszystko musi być dostępne.
+ Od tego trzeba zacząć w ogóle.
+ - Też powiedziałem właśnie o tym, że mamy Divozę, nie znamy tego HTML-a,
+ ale coraz częściej, przynajmniej z tego, co ja wiem,
+ to jednak developując aplikacje, wykorzystujemy pewne gotowe narzędzia.
+ Np. są gotowe frameworki z komponentami, czy to do Reacta, czy do Angulara.
+ Jestem ciekaw po prostu, jak to wygląda takie, wiecie, material UI.
+ Czy ono jest już np. przystosowane do tego, czy ma jakieś poziomy accessibility w sobie wbudowane,
+ czy tak naprawdę wszystko będziemy musieli przebudować,
+ czy będziemy musieli czekać na kolejną wersję, która w końcu będzie gotowa pod to.
+ - Część tych dużych frameworków bierze już accessibility pod uwagę.
+ Nawet powiedziałabym, że bardzo duża z nich.
+ To jest nie tylko material, ale Ant Design też to bierze pod uwagę.
+ I oni najzwyczajniej w świecie, przy dokumentacji komponentów,
+ mają osobne sekcje dotyczące accessibility, gdzie możemy sobie sprawdzić, co jest zrobione.
+ Często jest tam też powiedziane, co np. nie jest zrobione i musimy sobie sami dorobić.
+ Także część tych rzeczy jest zrobiona, ale to się oczywiście tyczy tych dużych.
+ - Tak, ale ja bym tutaj chciał zauważyć jedną rzecz, bo często te rzeczy z accessibility
+ nie do końca się np. podobają developerom.
+ Czy to będzie jakieś obramowanie linków, czy wielkość fonta i tak dalej,
+ które faktycznie te frameworki już nam zapewniają.
+ Czy to designerzy, czy front-endzi zmieniają te już stworzone elementy
+ i dostosowują je pod swój design, pod swoje wdrożenie.
+ Więc żebyśmy nie poszli, nie zagubili się trochę w tym, że jeżeli używamy materiala
+ i totalnie go przeoramy i sobie po przebudowujemy, to pamiętajmy,
+ że to accessibility powinniśmy zachować i przerabiać to tak, żeby to accessibility zostało,
+ żebyśmy go sobie sami nie wyrzucili, bo wtedy nam się robi problem.
+ - To jest dla mnie przynajmniej naturalne, bo jeżeli dostaję design,
+ który zmieni standardowy kontrast w komponentach, to oczywistym jest,
+ że możliwe, że popsułem accessibility i prawdopodobnie powinienem znowu
+ wykorzystać jakieś inne narzędzie, które mi to zweryfikuje.
+ - Tak, ale tutaj też poruszyliście temat, że właśnie dostajemy design,
+ bo według mnie też dużym problemem accessibility jest to, że to siedzi na developerach,
+ a to nie powinno siedzieć na developerach, to jest sprawa całego teamu
+ i to powinno w ogóle wyjść do designu.
+ Accessibility to jest w ogóle user experience po prostu, najzwyczajniej w świecie
+ i to powinno zostać zaprojektowane.
+ - Brawo, ja to sobie wytnę ten kawałek i będę puszczał nas w firmie, ale nie żartuję,
+ bo my w firmie też mamy dość mocny nacisk na accessibility i właśnie cały team
+ z accessibility to są osoby z designu i z frontu, także współpracujemy razem.
+ - Zgadzam się, jest tak, że tak naprawdę jak najbardziej widzę po prostu tutaj
+ szersze pole do współpracy takiej ogólnofirmowej, bo tak jak mówisz,
+ że nie wyobrażam sobie, wyobrażam sobie 20 lat temu mniej więcej, może nie 20,
+ 15 lat temu, jestem pewien, że z Andrzejem byliśmy niezłymi designerami.
+ Photoshop i te sprawy, dobrze nam to szło, Andrzej...
+ - Cały czas.
+ - My webmasterzy prawdziwi z krwi i kości, więc zrobiliśmy wszystko.
+ Nawet kiedyś robiłem rzeczy pod accessibility.
+ - Jeszcze zanim to było sławne.
+ - Zanim to było sławne, ale akurat pracowałem w firmie, która miała bardzo dużo
+ kontraktów z instytucjami państwowymi, więc tam to było wymagane, więc musiałem
+ się tego nauczyć i to wdrażać.
+ - Ale wiecie, prawda jest taka, że odchodzimy od tego, że to frontendowiec tak naprawdę
+ kreuje, jak to będzie wyglądać, tylko tak naprawdę coraz więcej i automatyzacja,
+ i coraz więcej narzędzi, tak naprawdę.
+ Figma wydaje mi się, że stara się takim bardzo mocnym standardem, gdzie tak naprawdę
+ sama w sobie już daje wręcz, może nie do końca gotowe, ale w dużej części gotowe,
+ czy to stylowanie, czy pewne dane, które pozwalają nam budować tak naprawdę
+ aplikacje, więc my naturalnie będziemy myśleli o tym, żeby ustawiać jakieś tam
+ okrąglenia rogów czy coś, to tak naprawdę wszystko wychodzi z designu, który dostajemy,
+ który tak naprawdę jest gotowy, więc jeżeli ten design sam w sobie nie jest
+ przygotowany pod accessibility, to moim zdaniem, powiedziałbym, że odpowiedzialnością
+ frontendowca może jest próbować wskazać, że hej, to i to jest ryzykowne, dlatego na
+ pewno fajnie, żeby tak naprawdę deweloperzy rozumieli, jakie są zasady, co się kryje,
+ a teraz ostateczne, prawda jest taka, że ostateczne takie zaimplementowanie tego,
+ że w stanie, przynajmniej tych aspektów są aspekty stricte techniczne do accessibility,
+ ale są takie aspekty, które jednak będą wymagały zmian wizualnych, no i te zmiany
+ wizualne i tak muszą zostać zaakceptowane przez, czy to design, czy jeżeli pracujemy
+ dla zewnętrznych klientów przez klienta i tak dalej, więc to jest taki bardzo
+ szeroki temat w tym momencie.
+ - To jest w ogóle ciężko wymagać od dewelopera, żeby poprawiał design designera,
+ to trochę trącił samowolką.
+ - Jeszcze jeden etap, który my też u siebie wprowadziliśmy, to jest ten w momencie,
+ jak QA już testuje, testuje jakiś tam user story, zadanie zwał jak zwał,
+ to też jednym z etapów jest sprawdzenie tego accessibility, czy to jest wykonane
+ zgodnie ze standardami accessibility i on w tym momencie sprawdza i designera,
+ i dewelopera i to jest taka ostatnia deska ratunku, żeby to sprawdzić.
+ - I tak jak wspomniałeś wcześniej Adam, że Figma udostępnia nam dużo rzeczy,
+ jeśli chodzi o accessibility, no to Figma nam udostępnia nie tylko wtyczki,
+ które sprawdzają kontrast kolorów, ale jest też sporo dostępnych pluginów,
+ które umożliwiają nam dodawanie adnotacji do designu.
+ Opisywanie właśnie, jak to od strony accessibility ma działać i w tym momencie,
+ kiedy designer nam coś takiego przygotuje, to dla dewelopera to jest dużo jaśniejsze,
+ co ma zaimplementować, a tester od razu wie, co ma testować z strony accessibility.
+ - Właśnie, a są jakieś narzędzia takie, wiesz, które mogą zrobić pewne,
+ nie wiem, biorą aktualnie swoją stronkę i robią jakieś bardziej złożone review
+ pod kątem właśnie accessibility?
+ - Generalnie, tak. Są narzędzia, które nam to ułatwiają.
+ Trzeba mieć jednak pod uwagę to, że one nie są w stanie zrobić wszystkiego,
+ bo accessibility jest też o kontencie, czyli mogą sprawdzić, czy dany obrazek ma alta,
+ ale już nie sprawdzą, czy ten alt jest sensowny.
+ - Ale przecież lorem ipsum zawsze jest sensowne, nie ma bardziej sensownego contentu.
+ [śmiech]
+ Bierzesz, wiesz, obrazek tutaj, nie wyświetla się i nagle odtwarza się dźwięk.
+ Tam klikasz tab, lorem ipsum.
+ [śmiech]
+ - Tak, ale no generalnie są takie narzędzia. Są zwykłe plug-iny po prostu do przeglądarek.
+ To jest na przykład Axe, to jest Wave. Dużo ich jest.
+ Taka najzwyczajniej w świecie czasem też się przydaje wtyczka,
+ która po prostu listuje nam wszystkie headings na stronie na przykład.
+ Tak ją nam daje z pis treści strony.
+ Co ciekawe, ta wtyczka Axe, o której powiedziałam, ona w ogóle stoi na Axe Corre,
+ czyli bibliotece JS-owej, która może zostać zaimplementowana naprawdę w wiele sposobów.
+ Może być część to na przykład Jesta, możemy ją dodać do Jesta
+ i po prostu pisać sobie unit testy accessibility.
+ A możemy ją też dodać do Cypressa i w tym momencie sprawdzać accessibility
+ podczas różnych już testów end-to-end.
+ Czyli to może zostać częściowo zautomatyzowane.
+ - I to mi brzmi jak super fajny materiał dla naszych słuchaczy,
+ dlatego w tym momencie, jeżeli uważacie, że to jest dla was wartościowe,
+ to naprawdę polecam like, dzwoneczek, specjalnie dla Kasi,
+ za to, że się podzieliła z wami wiedzą tajemną.
+ - No widzicie, możecie sobie zautomatyzować wasze testy accessibility.
+ - Prawda jest taka, że pewnie się akurat tego nie spodziewałem.
+ Domyśliłem się, że są narzędzia, ale że nagle to pójdzie w kierunku,
+ że można to zautomatyzować, to nie do końca się spodziewałem,
+ więc tu bardzo ci dziękuję.
+ - Lighthouse jest też fajny. - Tak, właśnie Lighthouse kojarzę.
+ - Lighthouse jest fajny pod tym względem, że on z jednej strony nam pokazuje,
+ jakie błędy mamy na stronie, ale też daje nam listę rzeczy,
+ które musimy sprawdzić manualnie. Większość z tych innych wtyczek tego nam nie robi.
+ Tutaj Lighthouse nam daje jeszcze podpowiedź, co trzeba właśnie manualnie sprawdzić
+ i tutaj są właśnie te podpowiedzi właśnie z względem kontekstu,
+ z względem tej treści, czy ta treść jest sensowna na przykład.
+ - Takich ludzi nam potrzeba w tej treście.
+ - Ale to nie jest koniec tematu. - Nie, blon boże.
+ - To nie jest koniec tematu. - Ale właśnie, bo tutaj już padł Lighthouse,
+ ja chciałem właśnie o niego dopytać, a jak accessibility wpływa jeszcze
+ na te nasze bardzo popularne SEO?
+ - Jest na pewno wartością dodaną. Accessibility jest dużą częścią SEO,
+ bo kiedy myślimy o SEO, to myślimy właśnie o poprawnych nagłówkach chociażby,
+ które nam dają spis treści, a to też jest część accessibility.
+ - To jest poprawne nazywanie linków na przykład.
+ - Wiesz, nawet jeżeli... - To też jest część accessibility.
+ - Tak, ale nawet jak powiedziałaś, poprawnie semantyczny HTML, to...
+ - Tak. - HTML, SEO, OK.
+ - Wracamy do podstaw, dokładnie tak.
+ - No dobra, a przy tym HTML-u już jesteśmy, OK, wiemy, że on ma być poprawny,
+ semantyczny. Czy jeszcze jakieś takie techniczne rzeczy, na które warto zwrócić uwagę,
+ jak piszemy tą aplikację oprócz tego HTML-a, czy coś tam jeszcze jest takiego?
+ - No z tym semantycznym HTML-em wiążą się też interakcje użytkownika.
+ To jest coś, co z jednej strony, jeśli właśnie używamy tego semantycznego HTML-a,
+ to często mamy to już out of the box. Kiedy używamy batona, no to wiemy,
+ że on nam zadziała na klika, ale nam też zadziała na przykład na enter.
+ W momencie, kiedy decydujemy się, że ten nasz baton będzie zaimplementowany
+ za pomocą DIVA, to nie tylko tracimy tę semantykę, ale tracimy też tą interakcję,
+ na przykład z enterem, bo często nie zapominamy i dodajemy tylko zwykłego klika do DIVA.
+ - A, to już teraz wiem, na co narzekać, jak mam jakiś ten input do wyszukiwania,
+ klikam enter i nie działa. OK. - To nie ma butona.
+ - OK, to nabiera sensu. Zapiszę sobie.
+ [śmiech]
+ - Ten buton nie jest wymyślony od tak, żeby był, tylko on ma swoją funkcję.
+ - Tak, tak. Z ciekawostek, to właśnie w środowisku accessibility jest cały taki nurt w ogóle.
+ - Butony, please. [śmiech]
+ - Nie, nie róbmy customowych selektów. [śmiech]
+ Bo customowy selekt jest naprawdę trudny do zaimplementowania pod względem interakcji.
+ - I obstawiam, że te, że nie do końca działa w pełni poprawnie na urządzeniach mobilnych,
+ bo domyślne selekt, domyślne te wszystkie drop-downy, jak klikniesz, to one mają specjalny sposób.
+ Inaczej to działa na iOSie, a nie inaczej na Androidzie.
+ - Ono zajmuje się plusosystemem. - Tak.
+ - No, dużo fajnych rzeczy. Dobra, a ja bym chciał jeszcze zapytać o taką rzecz,
+ to już też Adam wspomniał, chociaż albo ty, o tych altach, o tych podpisach.
+ - Jak to z tym jest? Bo ja już się spotkałem z dwiema opiniami.
+ Jedni mówią opisywać wszystko, a inni mówią, i to właśnie ludzie z niepełnosprawnościami,
+ że czasami lepiej by było, jak połowa rzeczy byłaby nieopisana,
+ bo jak ktoś odsłuchuje tej strony jakimś tam riderem, no to musi słuchać logo,
+ strzałka w prawo, strzałka w lewo, podkreślenie i tak dalej. Każdy obrazek ma swojego alta,
+ który ma opis i ten reader to po prostu zaczyna wszystko czytać.
+ - No to zacznijmy od tego, że te alty to muszą mieć sens. To, że gdzieś np. mamy ikonka ołówka,
+ to ten ołówek cel nie znaczy, że to jest ołówek, tylko że tam powinno być "edytuj".
+ I zacznijmy od tego, że te alty muszą mieć sens.
+ Więc jeśli dany obrazek ma jakąś funkcję, to to musi zostać opisane,
+ ale musi zostać opisana funkcja, a nie co na tym obrazku jest w najzwyczajniej świecie.
+ Z drugiej strony mamy też takie typowe obrazki, które gdzieś dodajemy do tekstu
+ i one niosą ze sobą jakąś informację. Czasami to jest informacja, bo po prostu to jest
+ obrazek pełen tekstu. No i ten tekst musi się gdzieś dodatkowo pojawić w najzwyczajniej świecie.
+ Czasem są to jakieś grafy, które też trzeba opisać. To jest skomplikowane, trudne,
+ ale trzeba, bo podaje nam dodatkową informację. Ale czasem tą informacją to jest po prostu
+ zwykłe zdjęcie, na przykład ludzi. Bo pomyślmy sobie o stronie, którą robimy
+ dla naszych przyszłych pracowników, gdzie wystawiamy oferty pracy.
+ I zazwyczaj robienie takiej strony wiąże się z tym, że robimy sobie sesję w biurze.
+ Jacy my to my wszyscy jesteśmy szczęśliwi, zadowoleni, jak nam się fajnie pracuje itd.
+ Dobrze, że nasi słuchacze nie widzą dookoła zdjęć. Nie no, wszyscy szczęśliwi.
+ Dlaczego to robimy? Właśnie żeby pokazać tą atmosferę w biurze, że tu jest fajnie,
+ że nam się fajnie razem pracuje. No i w tym momencie, kiedy my nie dodamy altów
+ do tych zdjęć, to ten użytkownik, który używa po prostu Screen Reader'a, on tej informacji
+ nie dostaje. On po prostu dostaje czyste punkciki, jakie są benefity u nas w robocie
+ i na jaką pensję może liczyć. I całkowicie jest pomijalny ten taki poziom personalny
+ w tym momencie.
+ I z tym się zgodzę, ale wyobraźmy sobie teraz przypadek, że będziemy mieć listę
+ no i ktoś przed każdym elementem na liście dodał sobie opis, że strzałka wskazująca
+ na element na liście.
+ No to to już jest w ogóle źle zrobione.
+ No właśnie, ale nikt tego... Powiedzmy sobie jeszcze, że takie strony istnieją.
+ Tak. I jakieś testy Accessibility będą nam wyskakiwały "Hej, nie masz alta w obrazku",
+ więc standardowo poleci tam jakiś alt strzałka w prawo. Co z takimi rzeczami robić?
+ Robimy pustego alta po prostu. To rozwiązuje problem.
+ Czyli nie opisujemy zbędnych elementów na stronie?
+ Tak, tak, tak. Zdecydowanie tak.
+ Idealnie.
+ Andrzej, powiem ci, że teraz mam jedną taką myśl. Jak wrócimy do biura, musimy
+ prawdopodobnie przejrzeć wszystkie opisy naszych emoji.
+ [śmiech]
+ Prawdopodobnie są błędne.
+ [śmiech]
+ Okej, no to to mamy. Technicznie wiemy, jak się za to zabrać, wiemy, że potrzebujemy
+ dobry design, wiemy, że potrzebujemy to sprawdzać, przetestować itd.
+ Ale czy jeżeli tworzymy aplikację od zera i wiemy, że będzie tam do accessibility,
+ czy to może wpłynąć w jakiś sposób na czas wytwarzania takiej aplikacji?
+ Czy musimy bardzo myśleć o tym przy estymowaniu projektu zadań?
+ To może wpłynąć. Jak bardzo, no to to oczywiście zależy, ale na pewno wpłynie.
+ Bo w momencie, kiedy np. dobieramy kolory do tej aplikacji, często dużo więcej nam
+ zajdzie czasu, kiedy będziemy chcieli, żeby te kolory miały odpowiednie kontrasty,
+ a nie tylko takie, które nam się podobają w tym zestawieniu.
+ Czasem trzeba po prostu poklikać z tymi słowaczkami w prawo, w lewo,
+ o jakieś ułamki procentów, żeby te kontrasty nam wskoczyły.
+ Więc to zajmuje czas. Zajmuje czas też poznanie w ogóle, znalezienie tej wiedzy,
+ co musimy zrobić. No i później, w zależności od tego, jak deweloper sobie wymarzy,
+ wymyśli implementację dla takich rzeczy, czyli tego np. nieszczęsnego batona,
+ czy on zdecyduje, że używa batona, czy zdecyduje, że użyje DIVA
+ i w tym momencie musi dodatkowe interakcje sam jeszcze dodatkowo zaimplementować.
+ Ok, czyli tak czy siak, estymacje do góry.
+ Tak, zdecydowanie tak.
+ To brzmi właśnie tak, że dodajemy coś potrzebnego, natomiast to będzie,
+ wymaga jakiś dodatkowych, nawet od strony testowania, to doda trochę złożoności,
+ trochę złożoności zarówno czasowej, jak i takiej technicznej.
+ To potrafi być dużym kosztem podczas implementacji, ale musimy pamiętać,
+ że to potem jest zysk dla użytkownika i to może być duży zysk dla firmy, naprawdę.
+ Ja patrzę na, akurat dla mnie moim zdaniem ten benefit jest wartościowy,
+ bo to jest inwestycja, którą ponosisz teraz, natomiast ta inwestycja przyciągnie ci
+ kompletnie inne grono użytkowników niż do tej pory, jeżeli tego nie miałeś.
+ Tak.
+ Bo to jest tak naprawdę kompletnie nowy rynek dla ciebie, który też będzie generować
+ przychody z...
+ Ale tak.
+ Suma sumarom to się zwróci.
+ Tak.
+ No a inna sprawa, ten przynajmniej nie dostaniesz pozwów za chwilę.
+ [śmiech]
+ Prawnicy są drodzy, raczej staramy się unikać.
+ Ale biorąc taki przykład z życia na przykład, większość z nas ogląda
+ storieski na Instagramie.
+ Ja nie.
+ Tik-toki różnego rodzaju.
+ Ja te shorty oglądam tylko na YouTube.
+ Na przykład.
+ No i są już spore badania marketingowe na ten temat, że te filmy, które mają napisy,
+ dużo lepiej się sprzedają.
+ Zgadzam się, bo ja na przykład oglądam shorty bez dźwięku.
+ Ja też tak robię, dokładnie tak robię.
+ Andrzej, dlatego wszystkie nasze shorty mają napisy.
+ Ale nie, no bo wiesz, leci sobie film w telewizji, który jest, na przykład ma nudny kawałek,
+ więc odpalam sobie telefon.
+ Tak.
+ No i nie będę włączał dźwięku, tylko sobie czytam napisy na shortach.
+ Dobra. Mój sposób pracy.
+ Komputer, nie? Na komputerze leci Spotify
+ i muszę mieć też tego rozpraszacza w postaci YouTube'a na drugim ekranie.
+ I tam lecą shorty, tak po prostu non stop.
+ O, coś fajnego. I teraz najgorszą rzeczą, która może się stać,
+ to, że trzeba wyłączyć pioseneczkę i przełączyć się na tą, albo polecić jakiś dźwięk z tych shortów.
+ Nie. Napisy, fajna rzecz, przeczytasz sobie.
+ Tu się kątem oka widzisz, co tam fajnego jest. Same plusy.
+ Bardzo dobrze.
+ Tak, ale to jest też kwestia, nie wiem, nudzisz się w tramwaju, chcesz pooglądać,
+ no trochę ci jest głupio puścić se na maksa.
+ No, jest tak.
+ Podpisujcie shorty i krótkie filmiki na, co tam jest na Instagramie?
+ Rolki?
+ Storysy.
+ Storysy? Ja nie wiem. Ja też nie wiem.
+ Ja jestem stary i nie używam Instagrama.
+ Ja znam tylko tak. Są shorty na YouTube'ie i chyba reelsy na Facebook'u.
+ Tak.
+ I to są jedyne dwa, bo wiesz, my tutaj starzy ludzie, to tylko YouTube i Facebook.
+ No, ale no, wszystko przed nami.
+ Niedawno się dowiedzieliśmy, że młodsze pokolenie to teraz używa Instagrama jako komunikator.
+ Ja się z miesiąc temu dowiedziałem, że na Instagramie jest osobny komunikator.
+ To ja korzystam regularnie.
+ To widać.
+ To już wiemy, różnica pokoleniowa, okej.
+ Okej, a jak tam successivity właśnie w takich aplikacjach?
+ Różnie, jak to zwykle, jak to zwykle bywa.
+ To accessibility często zależy od samych użytkowników, bo te aplikacje polegają na treściach, które my wrzucamy.
+ Więc jeśli wrzucamy zdjęcie, no to fajnie by było, gdybyśmy mieli też ten opis tutaj.
+ Jest już bardzo, bardzo dużo stron na Facebooku czy kont na Instagramie, które po prostu dodaje opis konkretny do zdjęcia.
+ Są też narzędzia w ogóle na samym Facebooku na przykład do dodawania opisu, żeby nie dodawać tego w komentarzu.
+ Ale zauważyłam, że takie strony, które się już specjalizują w accessibility z jakiegoś powodu wolą to dodać jako komentarz.
+ Tak, no to jest, myślę, że to jest kwestia tego, że ten content jest tworzony przez użytkowników.
+ Musimy wprowadzić jakiś hashtag #GreatAccessibility albo #MakeAccessibilityGreatAgain.
+ Będziemy wiesz, tagować wszystkie wpisy, które są ok.
+ To jest prośba do naszego marketingu. Jak będziemy robić posty, to dodajemy nowego hashtaga.
+ Ale jak chcecie sprawdzić w ogóle, czy coś jest dostępne, to najprostsze narzędzie to jest tab, przeklikać tabem stronę, czy się w ogóle da.
+ Tak jest.
+ I w tym momencie wiemy, czy oni w ogóle myślą accessibility czy nie.
+ Zgadzam się jak najbardziej. O tym proszę pamiętać. Ja często zadaję to pytanie na rozmowach rekrutacyjnych, że takie macie protip.
+ Jak w HTML-u właśnie ustawić kolejność skakania tabem po elementach na stronę.
+ Podejrzewałem, że do tego pijesz.
+ I o dziwo, bardzo dużo ludzi w ogóle nie ma o tym żadnego pojęcia.
+ Myślę, że to nie jest wcale taka... Myślę, że to tylko te stare dziady będą wiedziały.
+ No może.
+ Rozumiem, że też jesteś starym dziadem razem z nami teraz.
+ Ewentualnie osoby, które znają się na accessibility.
+ No dziękujemy za sprostowanie.
+ Ja wiem jak to zrobić, ale tego nie robię, bo dobre praktyku mi mówią, żeby tego nie robić.
+ I widzisz Andrzej, i teraz będziesz miał problemy na rekrutacji.
+ Nie, muszą wiedzieć jak to zrobić. Nie każdym tego robi.
+ Mówisz, że za to będzie dodatkowy punkt. Jak powiedzą, że tego nie należy, to już dwa punkty.
+ Niech poukładają tak jak powinno być, niech samo dobrze skacze.
+ Ok. A czy jesteśmy w stanie... Bo już wspomniałeś wcześniej, że możemy sobie podpiąć tam automatyzacje, pod testy itd.
+ A czy są jeszcze jakieś inne narzędzia wspierające development takich aplikacji?
+ W sensie, chodzi mi o ustawienie jakichś linterów, jakichś takich rzeczy?
+ Tutaj możemy coś się posiłkować?
+ Są lintery do IDE. One różnie działają. To zależności od frameworka oczywiście.
+ Bo tu jest dodatkowy narząd właśnie na zrumienie tego pliku, ale jest możliwość użycia takich linterów.
+ Trzeba się ich po prostu w pewnym momencie nauczyć. Czasem gadają głupoty.
+ Ok. I tu mam oczywiście ważne pytanie. Czy jest jakiś framework, który bardzo mocno stawia accessibility na pierwszym miejscu?
+ Czy np. nie wiem, używamy Reacta, to wiadomo, że accessibility będzie lepszy.
+ Używamy Angulara, accessibility będzie lepszy. Czyli frameworki mają w ogóle jakikolwiek na to wpływ?
+ Teraz macie moją uwagę. Nie mają. Nie powiedziałabym, żeby mają jakiś wpływ.
+ Myślałem, że będzie jakaś wojna.
+ Ale tu mamy miejsce do tego, do stworzenia nowego frameworka, który będzie accessibility first i nie będzie w ogóle puszczał błędnego kodu.
+ No na przykład. Dogadamy się po trunku.
+ To jest ciekawy pomysł.
+ I za dwa lata zawołujemy całą Europę.
+ No, mamy to.
+ W sumie dwa lata dużo czasu na development.
+ Stary frameworky wychodzą codziennie.
+ No właśnie.
+ Tu wiesz, jakiś czas temu Dana Bramow odszedł, więc możesz zrekrutować też. Będziesz miał...
+ Zrobimy coś.
+ Martwe się nazwać.
+ No, damy radę, damy radę.
+ Ok. No i jeszcze o tym testowaniu już rozmawialiśmy.
+ Rozmawiam te trzy nasze wątki.
+ Tutaj już chyba no nic więcej nie możemy dodać tak naprawdę.
+ No, jesteśmy w stanie przetestować to tymi pluginami w przeglądarce.
+ Jesteśmy w stanie sobie podpiąć te testy pod automatyzację jakieś nasze.
+ Testy manualne.
+ No, to też jest ważne testy manualne.
+ Tak, to jest bardzo ważne.
+ To jest bardzo ważne.
+ To jest ważniejsze niż te testy akurat w tym przypadku.
+ Tak, tak.
+ No większość z nas używa Maca.
+ No to na Macu już mamy voiceovera.
+ Wystarczy go włączyć.
+ I on nam zaczyna wszystko czytać.
+ Wystarczy nauczyć się paru skrótów klawiszowych.
+ I jesteśmy w stanie tak mniej więcej doświadczyć tego, co użytkownik robi.
+ Do jakich skrót klawiszowych?
+ Nie wiem, command u, to też zależy jak sobie ustawisz.
+ Andrzej, nie klikaj teraz przypadkiem.
+ Ale to musi być najpierw voiceovera włączonego.
+ Tak, no tylko trzeba pamiętać o tym.
+ My nie jesteśmy natywnymi użytkownikami niestety tego oprogramowania w żaden sposób.
+ Więc warto sobie chociażby wejść na YouTube'a, pooglądać.
+ Jak na przykład ludzie niewidomi korzystają z Android'a.
+ Albo jest taki wspaniały speech też na YouTube'ie.
+ Robiony przez dewelopera z Microsoftu.
+ Niewizącego dewelopera z Microsoftu.
+ Pokazuje jak on chodzi.
+ W jakim tempie obsługuje ideę.
+ To jest niesamowite, polecam.
+ O, to brzmi...
+ To na pewno zobaczę.
+ Myślę, że powoli możemy tak naprawdę tutaj domykać ten temat.
+ Natomiast jest jedno pytanie, na które mam wrażenie, że usłyszałem odpowiedź.
+ No to się okaże.
+ To się okaże, ale mam podejrzenie, że usłyszałem odpowiedź.
+ Taby czy spacje?
+ No, taby.
+ Ale myślę, że już nie muszę kontynuować.
+ No właśnie tak, słuchaj mi, tak myślałem w głowie.
+ Ale by było ciekawie, jak byś teraz powiedziała spacje.
+ Tak naprawdę.
+ Bo bym taką kontrę rzucił.
+ Powiedz spacje. Wytniemy to, złączymy.
+ Wrzucę kontrę.
+ Nie mam argumentu za spacjami. Ciężko mi będzie.
+ Coś wymyślmy.
+ Tak podejrzewałem właśnie, że taby, patrząc na to tak naprawdę, jak to wygląda od strony accessibility,
+ że prawdopodobnie będą właśnie tym głównym, najbardziej istotnym przyciskiem, akurat w tym temacie.
+ Powiedziałbym, że to jest po raz pierwszy, aż tak merytoryczne uzasadnienie w historii tego podcastu.
+ Bo były różne uzasadnienia, ale to przynajmniej mam merytoryczny podkład.
+ Więc jak najbardziej sensowne.
+ Dobra.
+ Kasia, ja bardzo chciałbym Cię podziękować za wsparcie nas w tym temacie.
+ Mamy ogromna wiedza, którą tak naprawdę tutaj przekazałam.
+ Mam nadzieję, że będzie fajnie użyta przez wszystkich deweloperów i designerów.
+ Ogólnie wszystkie osoby, które nas słuchają.
+ Bo to nie tylko tak naprawdę nie zamykajmy tego tematu, tylko do tej grupy osób.
+ To, co wydajesz na początku, że jako frontendowiec ciągle się uśmiechasz, ale jest prawdziwe.
+ Miejmy nadzieję, że teraz już nie ze stresem.
+ Tak, bardzo przyjemne. Polecam.
+ Tak, my tu zbieramy niezły NPS.
+ Ostatnio zauważyliśmy, że wszyscy nas polecają, co jest bardzo dobre.
+ Buduje nam niezłą markę i pozwalać...
+ Dziś napisy z rekomendacji? Nie wiem.
+ O, tak. Musimy sobie zrobić taką sekcję, wiesz, testimonial na strące.
+ Katarzyna Tobisz poleca.
+ Możemy dalej kontynuować. Jeszcze mam parę pytań, jak chcecie, ale nie ma problemu.
+ Nie, na spokojnie. Zostawmy na kolejne możliwości.
+ Natomiast to, co standardowo przypominamy naszym słuchaczom,
+ że jeżeli pojawiłyby się jakiekolwiek pytania, to śmiało można uderzać oczywiście do nas,
+ ale to nie my jesteśmy najmocniejszymi osobami tutaj w tym temacie,
+ tylko prosto można uderzać do Kasi.
+ Do nas to na pewno można pisać zarówno na LinkedInie.
+ Myślę, że do Kasi chyba też najłatwiej. Tak, zdecydowanie.
+ Tak. Są również tak naprawdę dwa inne sposoby komunikowania się z nami.
+ Można śmiało pisać na podcast@tshio.
+ Ale można też wejść do nas na discord@tshio/programowanko.
+ I tam tak naprawdę, jeżeli pojawi się jakieś pytanie, to jesteśmy pewni,
+ że będziemy robić redirect.
+ Dobra, będę czekać.
+ Mam nadzieję, że temat bardzo zainteresował i że będą pytania.
+ Ja myślę, że to jest temat, który stopniowo będzie jeszcze mocniej tak naprawdę wychodzić.
+ Tutaj właśnie, chociażby z tego powodu, o którym powiedziałaś, nie?
+ Nawet jeżeli ktoś teraz tego nie zauważy, to w przyszłym roku może się okazać,
+ że nagle w waszym backlogu pojawi się setka zadań, które powiedzą,
+ "Ej, jeżeli nie chcemy być pozwani..."
+ Firmy jeszcze tego nie czują.
+ No, to będziemy musieli po prostu z Kasią za rok się spotkać jeszcze raz
+ i zaktualizujemy sobie obecny stan.
+ To będzie jak z rodo po prostu, nagle miesiąc przed wszystkim zaczęło się palić.
+ Tak, zrobimy sobie taki zespół, że mniej więcej w przyszłym roku, od stycznia,
+ zaczniemy wchodzić po różnych stronkach, będziemy robić audyt, powiemy,
+ że to, to, to, to wam nie działa i tutaj będzie taki pozew.
+ Da się zrobić, to jest pomysł na biznes.
+ Podejrzewałem, że potrwa tak z rok, dwa, na początku będzie bum.
+ Dogadamy się po odcinku.
+ Dobra, dobra, nie ma problemu.
+ W takim razie, dzięki wielkie wszystkim i co, i do usłyszenia.
+ Dzięki, cześć.

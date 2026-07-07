@@ -1,0 +1,577 @@
+ Jaka będzie wartość z tego, że to przepiszemy?
+ Zespoły próbują przepychać w to bardzo techniczny sposób.
+ Kod jest słaby, tutaj coś nam się nie podoba.
+ Gdybyśmy przejść na nowy framework, to by było lepiej.
+ A, bo security, albo wydajność, albo coś. Standard.
+ To jest ten moment, gdzie tych aplikacji na rynku jest tak dużo, że te modernizacje
+ zdarzają się, w moim zdaniem, częściej niż nowe aplikacje.
+ W większości światów istnieją tylko dwa sposoby na modernizację. Albo refactor,
+ albo kompletne przepisanie. Czyli tak naprawdę, jak byśmy sobie
+ spojrzeli na te literki R, to mamy tylko rewrite i refactor.
+ Wiecie, że tych literek jest sześć?
+ Hej. Adam i Andrzej, poza podcastem, prowadzą newsletter Effective Delivery,
+ w którym pokazują, jak dzięki sprawdzonym praktykom
+ engineering menadżerowie mogą zwiększyć efektywność zespołów od 20 do 40 procent.
+ Sprawdź wydanie Don't let engineers waste time on pointless work
+ i zasubskrybuj newsletter, żeby nie przegapić kolejnych edycji.
+ Link do newslettera w opisie odcinka.
+ Słuchasz podcastu Tabby vs Pacje od The Software House.
+ Miejsca, gdzie rozmawiamy o tym, co dzieje się w świecie developmentu i IT.
+ Usiądź wygodnie, zapnij pasy i bądź na bieżąco z tym, co napędza dzisiejszą technologię.
+ Witam wszystkich w kolejnym odcinku Tabby vs Pacje.
+ Adam Polak, Andrzej Wysoczański. Na co dzień wpracujemy w The Software House, gdzie
+ pomagamy naszym klientom budować fajne aplikacje, a po godzinach całą tą zdobytą
+ wiedzę przekazujemy na naszych słuchaczy. I to tą dobrą i tą złą, w sensie trudną.
+ Tą złą mówimy, żeby nie robić.
+ Tak, właśnie w tę stronę, żeby nie było.
+ Bo zaraz będzie, że tutaj sprzedajemy wszystkie najgorsze praktyki, a nie najlepsze.
+ Nie, nie Andrzej, Andrzej, ja wiem, że...
+ Jak wykosić konkurencję 2025?
+ Andrzej, nie gramy w Among Us, nie jesteś impostorem tu.
+ Tutaj dajemy tylko...
+ Jest ktoś, kto jeszcze gra?
+ Ale są ludzie.
+ Aczkolwiek widziałem, że teraz jest ta nowa
+ gierka, że się tym razem idzie na bezludną wyspę i trzeba tam przejść z punktu A do B,
+ żeby pomagać sobie taki fajny koop, polecam.
+ Zapomniałem tytułu, ale widziałem
+ ostatnio dużo filmików, właśnie ludzie, że grają w taką...
+ To jest, wiesz, taki team building.
+ Brzmi świetnie.
+ Ale dzisiaj właśnie będzie taki temat, który
+ uważam, że wymaga bardzo dużego team buildingu, tak naprawdę, żeby móc przejść.
+ Z drogowego podejścia.
+ Oj, bardzo drogowego podejścia i też powiedziałbym takiego osiągnięcia zen, żeby być,
+ cechować się dużym poziomem spokoju.
+ Kurcze, team building, ale wydaje mi się, że tam też będą małe wojenki.
+ Oj, będą wojny, bo to...
+ Żeby dojść do tego momentu, to trzeba naprawdę przeprawić się przez dość głębokie bajoro.
+ Bo to, o czym dzisiaj będziemy rozmawiać, to szeroko pojęta modernizacja aplikacji.
+ A dokładnie, jak dojść do tego momentu, żeby właściwie móc to robić?
+ No, no dawaj, hit me.
+ No właśnie, Andrzej, jak sprzedajesz modernizację?
+ Wiesz co, przypomina mi się to, jak podchodziliśmy właśnie do tego jeszcze
+ parę lat temu, jak dostawaliśmy kod od klienta i patrzyliśmy na ten kod i jak
+ deweloperzy go oceniali to pierwsze, co "nie, nie, nie, to nie będziemy w tym pracować, to trzeba przepisać".
+ Znaczy, bo ten odcinek jest bardzo prosty, albo coś przepisujesz, albo nie lubisz.
+ Niestety właśnie to, bym powiedział, że to jest takie spojrzenie bez zrozumienia
+ potrzeb biznesowych i o co tak naprawdę chodzi w modernizacji, spojrzenie takie
+ bardzo technicznie, bo wiesz, mój taki... Ja też to zauważyłem w nasze podejście do
+ modernizacji, tak parę lat temu kontra teraz.
+ Kiedyś patrzyliśmy na to bardzo technicznie, tak bardzo, bardzo technicznie,
+ że kod musi ładnie wyglądać, kod musi być utrzymywalny, musi być ciekawy, napisana
+ ta aplikacja, deweloper musi być zadowolony.
+ Najlepiej, żeby jeszcze były jakieś sexy biblioteki wykorzystywane, było to up-to-date
+ w miarę, wszystko to, żeby się zgadzało i dopiero wtedy ten kod jest zdatny do pracy.
+ A teraz okazuje się, że teraz jak patrzymy na modernizację, to jest kompletnie inny
+ mindset, bo coraz częściej przychodzą do nas klienci z tego typu projektami.
+ Nauczyliśmy się też przez ostatnie lata dość
+ dobrze pracować zarówno z systemami legacy, jak i właśnie z systemami, które
+ takimi legacy nie są, ale trzeba je zmodernizować, żeby odblokować jakieś
+ dodatkowe możliwości. I mam tutaj do dołu jeszcze jedną rzecz taką, że my jesteśmy
+ teraz, tak mi się wydaje, przynajmniej w tym momencie
+ już na tyle długo po tym boomie takim
+ startupowym, po wypływaniu na szerokie wody różnych aplikacji,
+ że to jest ten moment, gdzie tych aplikacji na rynku jest tak dużo,
+ że te modernizacje zdarzają się w moim
+ zdaniem częściej niż nowe aplikacje.
+ Coś w tym jest.
+ To znaczy coś w tym jest, że tak patrzę na nasz lejek, to rzeczywiście to się zgadza.
+ Osobiście uważam, że o wiele więcej
+ w najbliższym czasie tego typu projektów będzie, w szczególności kiedyś nawet
+ robiliśmy sobie takie badania i wychodziło, że praktycznie 90%
+ systemów, które obecnie jest na rynku w ciągu najbliższych tam chyba pięciu czy trzech
+ lat na pewno będzie robiło jakąś większą modernizację.
+ Tak, właśnie czym jest ta modernizacja, bo o tym powinniśmy powiedzieć, bo tutaj
+ deweloperzy, którzy słuchają, o pewnie będą przepisywać wszystko od nowa.
+ No i właśnie, wróćmy może do takiego sedna, do takiego głównego punktu.
+ Dlaczego w ogóle ta modernizacja się pierw bierze?
+ Bo dla nas najczęściej, to jak ja na przykład dawniej patrzyłem jako deweloper,
+ to właśnie kod był kijowy, trzeba przepisać.
+ No więc, gdybyście do mnie przyszli z taką
+ postawą, że "Ej Adam, ten kod jest kijowy, musimy to przepisać", to prawdopodobnie bym
+ wam powiedział "Nie".
+ Albo "Ale po co?".
+ A działa?
+ Działa? Działa.
+ To po co?
+ Jaka będzie wartość z tego, że to przepiszemy?
+ Wiecie, pierwszy punkt, który każdy, każda modernizacja musi mieć,
+ to jest takie odpowiedzenie sobie na bardzo proste pytanie.
+ Jaki jest jej cel?
+ I ten cel, to nie chodzi o to, żeby to było właśnie, kod będzie ładniejszy.
+ To chodzi o coś, co jest namacalne, wartościowe dla biznesu.
+ Nie wiem.
+ Podbijemy konwersję o 1%.
+ Nie wiem, będziemy dostarczać 10 razy szybciej.
+ Nie?
+ Będziemy, nie wiem, zredukujemy albo umożliwimy jakąś nową integrację, która
+ teraz była niemożliwa ze względu właśnie na dług technologiczny.
+ Albo jakieś trade-offy, które zrobiliśmy.
+ Dopiero mając ten cel i dopiero w momencie, kiedy widzimy, o co walczymy,
+ to wchodzimy do kolejnych pytań.
+ I te pytania to są te, które najczęściej czuję, że widzę, że najczęściej klienci
+ przychodzą do nas z tym, żebyśmy odpowiedzieli im właśnie na to.
+ Tak, już na tym drugim etapie.
+ Tak. Jak to zrobimy?
+ Czyli wiecie, cały plan modernizacji.
+ Nie, że OK, to trzeba przepisać, tylko plan dosłownie, etapy, jak to będzie
+ wykonane, krok po kroku, gdzie zaczynamy, gdzie kończymy, jak w ogóle to rozplanować,
+ żeby to miało sens.
+ Jaki zespół będzie potrzebny, jakie kompetencje, czy będą zmiany biznesowe.
+ To jest masa, masa rzecznych, które trzeba odpowiedzieć.
+ Ile to zajmie.
+ I ile będzie kosztować.
+ I ile to będzie kosztować.
+ Dopiero jak macie te cztery odpowiedzi, cel, jak, koszt i długość,
+ to jesteście gotowi na to, żeby myśleć o modernizacji.
+ Bo dopiero wtedy możecie iść do waszych stakeholderów, do waszego
+ product managera i powiedzieć, hej, mamy taki zajebisty pomysł.
+ Zrobimy to, da nam to to, zrobimy to tak, potrzebujemy na to tyle czasu.
+ Co ty na to?
+ Dokładnie.
+ Znaczy, musimy patrzeć też właśnie od tej strony takiej biznesowej.
+ Wiecie, każda, każda modernizacja, każde wasze zaangażowanie w rzeczy, które nie
+ rozwijają, powiedzmy, aplikacja, bo nie przynoszą jakichś nowych feature'ów,
+ które przynoszą kasę i tak dalej, nie są w planie uwzględnione.
+ No to powiedzmy, nie wiem, koszt modernizacji to jest, strzelam teraz, milion dolarów.
+ To jest oczywiście wymyślona kwota, ale jak wydamy ten milion dolarów,
+ to w ciągu roku albo dwóch będziemy w stanie do firmy przynosić o
+ 300 tysięcy dolarów więcej miesięcznie.
+ To jest prosta kalkulacja wtedy i biznes na to patrzy, okej, wydadzą tyle,
+ przynoszą tyle, inwestycja zwróci się po takim i takim czasie.
+ Dokładnie, i wiecie,
+ to nie wy musicie policzyć ten return of investment, to wam pomoże
+ prawdopodobnie wasz product manager, product owner, oni to wiedzą.
+ Wy musicie tak naprawdę iść do nich z konkretnym planem, wizją, co można
+ poprawić, że widzicie, że to mogłoby usprawnić cały proces.
+ Swego czasu na jednym z webinarów chłopaków z AI Product Heroes
+ super przykłady właśnie podawali o tym, jak zespół wrzucił do sprinta jakieś rzeczy
+ z refaktoryzacją, nie potrafił ich wytłumaczyć, co to są, ale
+ PM był na tyle dobry, że tak się "hola, hola, ale wytłumaczcie mi, co wy tam chcecie
+ zrobić". Wiesz, oni nagle zaczęli tak pokrętnie tłumaczyć, no bo to CI tak
+ kijowo działało ostatnio, więc pomyśleliśmy, że gdybyśmy tak posiedzieli tam
+ pięć dni plus minus, tak nam wyszło, to byśmy je przyspieszyli o jakieś pięć razy.
+ Wiesz, goście tak
+ patrzy na nich, po czym wiesz, oni
+ ale to możemy to na razie odsunąć, to nie jest potrzebne, po czym wiesz, goście tak se liczy w głowie.
+ Ty, pięć razy szybciej działające CI/CD,
+ pięć razy więcej deploymentów na produkcję,
+ pięć razy więcej feature'ów prawdopodobnie.
+ Mamy taką kolejkę rzeczy do zdeployowania i czekamy przez to zrąbane CI/CD.
+ Pięć dni jednej osoby, inwestycja, ile to jest?
+ Robimy. No dokładnie.
+ Szybka matematyka, policzyć pyk, okej opłacalne, jedziemy.
+ Tak, to jest easy, koszt, zysk, tyle, tam nie ma filozofii, nie?
+ Tak, natomiast to, co my najczęściej właśnie widzimy, to zespoły próbują
+ przepychać taką, w to bardzo techniczny sposób, nie?
+ Kod jest słaby, tutaj coś nam się nie podoba.
+ Gdybyśmy przeszli na nowy framework, to by było lepiej.
+ O, albo security, albo wydajność, albo coś, standard.
+ Dopóki to nie będzie przelane na papier w formie właśnie jakichś
+ konkretnych KPI'ów, metryk biznesowych, to wierzcie mi, to nie przejdzie.
+ Po prostu to nie przejdzie.
+ Nieważne, jak bardzo się lubicie z waszym liderem technicznym, PM-em, to
+ po prostu nie łyknie tego, bo nie brzmi to wiarygodnie, nie ma tutaj po prostu żadnej wartości.
+ Tak, bo tu jest taka ważna rzecz, że właśnie to, co dewelować, bo Kod jest stary.
+ To, że on jest stary, to nie znaczy, że on jest zły.
+ No i właśnie, teraz wydaje mi się, że to jest też niezły punkt, zaczepienia właśnie, że
+ dość często jest takie przeświadczenie, że właśnie Kod musi być nowy.
+ Że praktycznie cały czas powinniśmy coś robić.
+ Sprzedam wam dwie ciekawe historie, bardzo podobne.
+ W bankach bardzo często jest Kod, który widział kobola, perla i działa.
+ I nikt tego Kodu nie tyka. Czemu nie tyka?
+ Bo od pięciu lat nie musieli go tykać, bo ten Kod po prostu działa, robi jakąś taką
+ rzecz, która jest w takiej izolacji, że nie ma potrzeby.
+ Jeżeli kiedykolwiek się wywali, no to może
+ będzie tragicznie, natomiast jest to wliczone w ryzyka.
+ My jako firma, jako TSH, mamy taki piękny Kod, który odpowiada za
+ synchronizację wszystkich statusów zapłaconych faktor.
+ Dzięki temu wiemy, kto zapłacił, kto nie zapłacił, jak bardzo się spóźnia, czy wysyłać
+ powiadomienia. Tak naprawdę cała ta koordynacja tych działań przez nasze
+ szanse odbywa się właśnie przez tą funkcję.
+ Ostatni raz ten Kod tej funkcji, tak żeby zobaczyć, to chyba tam
+ miesiąc, dwa temu musiałem na to spojrzeć, nic tam nie musiałem tykać, tylko spojrzeć,
+ żeby się upewnić, że tak, ten błąd, który macie, to nie jest wina Kodu,
+ bo to jest Kod, którego realnie nie modyfikowaliśmy od pięciu, sześciu lat.
+ Jedyne modyfikacje jakie robimy, to podniesienie wersji node'a w lambdzie,
+ w runtime'ie, żeby nam AWS nie zablokował kompletnie w razie czego modyfikacji tej lambdy.
+ Tyle. Poza tym nikt tam nic nie tyka, działa, działa.
+ Kod prawdopodobnie widział jeszcze czasy jakiegoś ES2020, czy coś w tym stylu.
+ Nikt nie zamierza go modyfikować.
+ No tak i działa.
+ Zresztą też żyjemy w takich czasach, że
+ wszędzie są w pełno aktualizacji itd.
+ I OK, jeżeli nie wiem, robisz aktualizację systemu w telefonie.
+ OK, jeżeli robisz, nie wiem, aktualizację w telewizorze swojego smart TV.
+ No ale wyobraź sobie, że nie wiem,
+ potrzebujesz robić aktualizację wyświetlacza w windzie.
+ Albo czegokolwiek innego.
+ To są rzeczy, które po prostu działają, spełniają swoją funkcję i tak długo jak
+ spełniają wszystkie normy, wszystkie zasady bezpieczeństwa itd.
+ Nie muszą być aktualizowane.
+ No powiem ci, że jak gdyby do mojej
+ wspólnoty mieszkaniowej co miesiąc, co dwa przychodziłby ktoś, że trzeba w windzie
+ postawić nowy monitor, jak nie mam za to zapłacić.
+ No dokładnie.
+ Ale byłoby ciekawie.
+ Ale właśnie to jest dobra analogia, nie?
+ Bo właśnie to czasami robią deweloperzy.
+ Ale co chodzi, gdybyśmy chcieli to
+ zaktualizować, bo to jest stare i nam się już to nie podoba.
+ Tylko zapominają o tym aspekcie, że ta praca kogoś kosztuje.
+ Ktoś musi za to zapłacić.
+ I wydaje mi się, że to jest też ciekawy punkt, żeby przejść do następnego myku,
+ o którym trochę już wspomnieliśmy.
+ W większości światów takich poglądowych
+ istnieją tylko dwa sposoby na modernizację.
+ Albo refactor.
+ Albo kompletne przepisanie.
+ Czyli tak naprawdę jakbyśmy sobie spójrzali na te literki R, to mamy tylko rewrite
+ i refactor. Wiecie, że tych literek jest sześć?
+ Że tak naprawdę tych opcji, to nie jest tylko dwie, jest o wiele więcej.
+ Bo taka najbardziej hardkorowa wersja, którą
+ myślę, że niektórych może zaskoczyć, jest coś takiego, coś się nazywa retain.
+ Czyli zatrzymajmy, nie tykajmy. Niech będzie jak jest, jest ok.
+ To jest właśnie ten kobol, retain.
+ Działa, nie ruszaj.
+ Jest też inna bardzo hardkorowa opcja, którą kilka razy klientom podrzuciliśmy.
+ Retire.
+ Czyli macie feature, który jest drogi w utrzymaniu na przykład, ale nikt go nie korzysta.
+ Wywalamy.
+ Po co nam on? Cały kod, out.
+ Spędziliśmy nad nim pół roku, ale już po...
+ Nie przynosi żadnych wartości biznesowych, nikt z tego nie korzysta.
+ Albo korzysta z tego, wiesz, dwie osoby na milion użytkowników.
+ Dokładnie, papa, nara.
+ Następne, to było słynne w czasach chmury.
+ Teraz troszkę mniej, rzadziej się to robi, to jest rehost.
+ Że ok, zamiast siedzieć na przykład na on-premisie, to idźmy na chmurę.
+ Jest też opcja druga, zamiast siedzieć na chmurze, chodźmy na on-premis.
+ To działa w dwóch kierunkach.
+ Tak jak mówię, ta opcja jest troszkę rzadziej stosowana, jest bardzo specyficzna, bo to
+ jest raczej opcja, jak potrzebujemy na przykład mieć albo większą kontrolę nad
+ nimi danymi, albo potrzebujemy mieć większą skalowalność.
+ To zazwyczaj myśli się, ok, idziemy na chmurę, albo schodzimy z chmury i idziemy na on-premis.
+ I tak naprawdę dopiero od tego momentu dochodzimy do rzeczy, które naprawdę
+ wpływają na to, że będziemy klepać kod.
+ Czyli mamy trzy takie, które w ogóle tego nie robią, a teraz wchodzimy w rzeczy, które
+ będą to robić. Pierwsze, to jest refactor.
+ Czyli tak naprawdę, ok, zostawiamy jak jest,
+ ale coś tam w kodzie pozmieniamy, żeby było lepiej, żeby coś odblokować, coś
+ pomodyfikować. To jest takie stopniowe, bardzo stopniowe, bym powiedział, przepisywanie.
+ Potem jest taka opcja, która brzmi re-architect.
+ I to jest bardzo ciekawa rzecz, bo to jest, dla mnie to jest po prostu bomba.
+ To jest rzecz, która mówi, patrzymy na całą architektura obecnego systemu
+ i zastanawiamy się, jak byśmy to poukładali
+ bez zmiany, bez przepisania całego kodu, tylko pomodyfikowania trochę inaczej.
+ Na przykład rozdzielenia serwisu na dwa,
+ zastąpienia jakiejś części jakimś SaaSem, wywalenia czegoś.
+ Tak naprawdę re-architect to jest połączenie retain, retire, refactor i jeszcze
+ replatform, czy jakichś innych takich modyfikacji, tylko po to, żeby uzyskać
+ system, który jest przeprojektowany, ale on nie jest realnie przepisywany tak
+ w 100 procentach. Staramy się jak najbardziej tego kodu wykorzystać troszkę inaczej.
+ Nie wiem, na przykład re-architecture to będzie też dodanie kolejki przed jakimś
+ istotnym endpointem, który ma taki ruch, że inaczej nie byłby w stanie go przejąć.
+ To jest re-architecture też.
+ I dopiero na samym końcu mamy podejście, robimy pełne przepisanie, czyli oramy to,
+ co mamy teraz, mamy tylko wiedzę, jak to wyglądało kiedyś, czyli wiedzę
+ interesową, domenową. Dodajemy teraz nową wiedzę, prawdopodobnie przy okazji re-writu
+ zazwyczaj dodajemy nowe feature i suma sumarą przechodzimy dopiero na ten etap.
+ I teraz, jak sobie to poukładacie od 1 do 6, to wierzcie mi, 6 jest najgorsza do sprzedania.
+ Zgadzam się.
+ Im niżej schodzisz, tym gorzej.
+ No ale nie niemożliwe.
+ To też trzeba wejść pod uwagę.
+ Żeby nie było, bardzo często obecnie robimy albo re-architecture, albo re-write.
+ Jedno z dwóch.
+ Robiliśmy też właśnie taki duży kiedyś re-write, bardzo dużego systemu dla klienta,
+ gdzie musieliśmy właśnie wytrażać mikrofronty, bo część musiała być stara, część już była
+ nowa i tak dalej, i tak dalej. Tam wywalaliśmy stare view i przechodziliśmy na Reacta.
+ No to był proces
+ chyba dwuletni.
+ To jest też powód, dla którego klienci generalnie nie chcą robić re-writów.
+ Dlatego właśnie szukają pewnego innych sposobów, innych technik.
+ Bo wyobraźcie sobie, że ktoś wam mówi "macie
+ istniejący system, budujemy obok nowy, za dwa lata go dostaniesz".
+ To jest to, gdzie musielibyśmy się wrócić do tego wcześniejszego punktu,
+ gdzie my musieliśmy mieć to tak rozplanowane, bo a) system nie może się zatrzymać,
+ b) system składał się z wielu małych podsystemów
+ i one ciągle musiały wszystkie działać, komunikować się ze sobą.
+ Musieliśmy implementować właśnie te mikrofronty, gdzie jedną część jednego
+ systemu umieszczaliśmy w drugim systemie, tak dalej, tak dalej.
+ Więc ten okres przejściowy to była naprawdę bardzo duża praca
+ tęgich głów, gdzie trzeba było to zaplanować w taki sposób, że tam się nic nie przewróciło.
+ No ale finalnie klient był bardzo zadowolony, a developerzy też.
+ I to było podyktowane tym, że musieliśmy to też zrobić.
+ Musieliśmy to zrobić, tam by kończyło się wsparcie dla VJS itd.
+ A projekty były po prostu takie, że musiały spełniać wszystkie jakieś tam standardy itd.
+ Właśnie wtedy warto sobie przemyśleć, co tak naprawdę taki rewrite oznacza.
+ Bo jest wiele technik.
+ Najczęściej klienci, to musicie, myślę, że rozumieć, patrzą na to z perspektywy,
+ na system działający, chce mieć obok system, który się buduje.
+ Ale to nie znaczy, że wam przestaną dodawać nowe feature'y w istniejącym systemie.
+ Wy wiecie, mi nie przestaną, będą cały czas dodawać.
+ I w którymś momencie dochodzicie do momentu, kiedy zbudowaliście wersję, która już jest
+ przestarzała, bo nie macie tych obecnych systemów i będziecie musieli znowu
+ nadganiać i to jest dość popularny case, mimo wszystko.
+ On nie jest najlepszy, powiedziałbym, że on ze wszystkich możliwych opcji jest najgorszy.
+ Najczęściej staramy się klientom to wybić z głowy, że to będzie tragiczne ostatecznie.
+ Natomiast czasami to jest jedyna opcja.
+ Kwestia po prostu zrozumienia takich wymagań.
+ Bo najlepszą opcją, którą można zrobić, to jest właśnie coś, co Andrzej tutaj
+ powiedział w wersji front-endowej, w wersji back-endowej.
+ To wygląda troszkę inaczej, ale podobnie.
+ To jest generalnie taki strangler fit pattern.
+ Czyli w dużym upieszczeniu robicie coś takiego, że chcecie, żeby nowa wersja
+ w aplikacji przejmowała już część ruchu w czasie, kiedy jest robiona.
+ Czyli wyobraźcie sobie, że macie puste pudełko, macie pełne pudełko z obecną
+ aplikacją, puste pudełko z nową i przenosicie jednego pudełka do drugiego rzeczy,
+ a jednocześnie gdzieś przed tymi pudełkami macie coś, co decyduje, czy ruch powinien
+ iść na prawo czy na lewo, do nowego czy do starego.
+ I dopiero na tym etapie budujecie, tak jakby stopniowo przenosicie sobie rzeczy,
+ jedna po drugich, na przykład możecie front-end podzielić na moduły i mówicie,
+ że ten moduł już będzie w reakcji, a ten jeszcze jest w view i w którymś momencie
+ kończycie z takim momentem, że w tym starym pudełku już nie ma niczego.
+ Nie ma żadnych cukierków, wszystkie są w nowym.
+ Więc zamykacie stare pudełko, koniec.
+ To jest najlepsza możliwa opcja, jaką możecie uzyskać.
+ Jeżeli coś takiego wam jest możliwe w systemach, a bardzo często jest możliwe,
+ w szczególności w tych, których nie zamierzacie bardzo mocno modyfikować bazy,
+ bo to też właśnie o to chodzi.
+ Jeżeli zaczynacie mocno modyfikować strukturę bazy, to jest ryzykownie.
+ Ale tu też są techniki.
+ Można wykorzystywać jakieś synchronizacje pomiędzy nową i starą.
+ Jakieś ciągła synchronizacja, schema.
+ Są rozwiązania typu Debezium, są rozwiązania na AWS, które pozwalają real time
+ modyfikować strukturę dwukierunkowo, nawet jeżeli nowy rekord pojawia się w nowej
+ bazie, to pojawia się w starej i tak dalej.
+ Natomiast to wszystko wymaga bardzo dobrego rozplanowania.
+ I to są wiecie, to nie mówimy o rozplanowaniu, które trwa jeden dzień, tylko mówimy o
+ całych procesach, które czasami trwają miesiącami, jeżeli mówimy o czymś ogromnym.
+ Tak i przygotowywanie tych narzędzi pod tą
+ architekturę właśnie, żeby to mogło działać równocześnie, to też zabiera dużo czasu.
+ To nie są takie rzeczy, że o tutaj, to tu, to tu, nie, nie, nie, nie, no to w sensie inaczej.
+ Pewnie by się dało jakoś to zrobić szybko, ale to niesie też ze sobą bardzo duże ryzyko,
+ że jednak tu coś przestanie działać, tam coś przestanie działać, a jeszcze jak mówisz
+ o tych bazach danych dwóch różnych, to ryzyko wzrasta z każdym elementem,
+ który jest w dwóch miejscach.
+ Dokładnie tak jest, jakiś element desynchronizacji, to jest coś, czego my na
+ się baliśmy, jak przepisywaliśmy jeden z największych, chyba największych platform
+ marketplace'owych w UK związanych ze zwierzętami, z branżą taką hodowlaną, to
+ co się stanie, jeżeli w trakcie synchronizacji pewne rekordy zostaną nam tylko
+ w starym systemie i nie będzie ich w nowym i wiesz, niezadowolenie użytkowników,
+ nagle spadające oceny, wszystko to masz przed oczami.
+ A pamiętam jak ten proces wyglądał. Była masakra. I pamiętam jak wyglądało
+ potem prostowanie po go live, a to był właśnie taki krejs, gdzie robiliśmy pełne
+ przełączenie, że wiecie w nocy robisz switch.
+ No to było, to było, ja to pamiętam po prostu, jakby to było wczoraj.
+ Ja też pamiętam, byłem na Warlopie wtedy i telefon miałem non stop pod ręką.
+ To była masakra, masakra.
+ W sensie inaczej, to nie było coś, że było źle zrobione,
+ ale stres z tym związany. Rzeczy, które mogły się wysypać,
+ to było po prostu nie do przeskoczenia, a finalnie
+ tam są setki, tysięcy, nawet miliony klientów, którzy korzystają z tej platformy.
+ Oni się budzą rano, wchodzą i mają zupełnie coś innego.
+ O i tak, największy szok, to myślę, dla tych klientów to było jak, wiesz,
+ pamiętają starie design, a nagle wchodzono i tutaj wygląda coś kompletnie innego.
+ Bez jakiegoś takiego, chyba tego zabrakło trochę w tym planie, że ci ludzie nie dostali tego
+ ostrzeżenia. Od strony biznesowej nie było tego, że "hej, jutro będzie nowa platforma",
+ tylko było nagle "budzisz się i puk, puk". Gdzie jest moja stara platforma?
+ I to było straszne. Wiesz, nagle wtedy dowiaduje się,
+ z tego właśnie wyszła ciekawa rzecz, że trochę nam zabrakło po stronie też takiego
+ biznesu do gadania, wybadania, które feature'y dla klientów rzeczywiście są istotne, bo
+ wyszło nam np. wtedy, że usunęliśmy rzeczy, które były dla klientów ważne.
+ A dla nas to były jakieś takie błahe, po prostu takie pierdolety,
+ przecież kto z tego korzysta? A się okazywało, że tak, że to są rzeczy, które to były
+ killer feature'y dla nich. Więc wiecie, to co tak naprawdę robicie na tym etapie takim
+ warsztatowym, to jest szereg różnych takich matryc, które określają, które właśnie rzeczy,
+ wiecie, retain, retire, re-host, refactor, re-architect, re-write, ale dodatkowo macie
+ jeszcze inną macież, która mówi, ok, które rzeczy w ogóle chcemy w jakikolwiek sposób
+ tykać, bo to jest bardzo proste do zrobienia.
+ Budujecie sobie tabelkę, która ma tylko cztery obszary, nie więcej.
+ Niska wartość, wysoka wartość.
+ Niski koszt wdrożenia, wysoki koszt wdrożenia.
+ I patrzysz, jeżeli coś ma niską wartość i niski koszt zrobienia, to to jest takie,
+ czy jest w ogóle sens to tykać?
+ Jeżeli będziemy mieli czas, to zróbmy, takie opcjonalne.
+ Jeżeli coś ma nisoki koszt wdrożenia i wysoką wartość, to to jest no-brainer.
+ Pany, lecimy, momentalnie robimy, bo to wartość z tego będzie ogromna, a wychodzi na to,
+ że nie musimy się napracować, super.
+ Jeżeli coś ma niską wartość, a mega wysoki koszt wdrożenia,
+ to wierzcie mi, jeżeli coś takiego będziecie próbowali sprzedać, to zapomnijcie, że to
+ przejdzie. To jest wywalanie tego gobolla w banku.
+ Tak, dokładnie, co więcej, powiem wam, że to jest taka rzecz, że jakbyście mi
+ powiedzieli, że coś takiego jest, to ja bym rozważał to tylko w dwóch punktach.
+ Albo zostawiamy, albo w ogóle wydupiamy, bo po co nam takie coś?
+ To tylko zajmuje czas w takim razie.
+ I ostatnia rzecz, to są te rzeczy, które mają wysoką wartość, ale też wysoki koszt.
+ I to są te rzeczy, które właśnie jest najgorzej podjąć decyzję, bo wiemy, że to
+ będzie kupa roboty, wiemy, że to będzie ogromna wartość i trzeba to dobrze
+ przemyśleć. Natomiast to też są bardzo często rzeczy, które ukrywają pod sobą
+ właśnie jakąś tam zmianę architektury, przepisanie, może nawet wywalenie pewnych
+ rzeczy do zewnętrznych serwisów. Ja mam taki mój ulubiony przykład,
+ że związany z CMS-ami, że jest to na firm, jak np.
+ patrzymy, jak dostajemy jakieś RFP, to was może zdziwić, ale to nie RFP,
+ jest powiedziane wprost, że chcieliby, żeby CMS był zrobiony custom pod nich.
+ Pomimo, że firma zajmuje się sprzedażą
+ coinów, to chcieliby mieć swojego własnego CMS-a, żeby
+ zarządzać tam blogiem i jakimiś stronami informacyjnymi.
+ Za każdym razem, jak to czytam, że jakaś firma chce, której ten content nie jest
+ głównym produktem, chce budować swojego własnego CMS-a,
+ to patrzę na to po prostu z takim politowaniem.
+ Znaczy, ja mam trochę swoją teorię, taką skąd się to bierze.
+ To też już się spotkaliśmy z tym u klientów, jak przekonywaliśmy,
+ że jednak można zrobić tego CMS-a dobrze, bo często wdrożenia tych CMS-ów, które oni
+ mieli wcześniej, to była jakaś tragedia i teraz pani Krysia, która ma dodać wpis
+ gdzieś albo zmienić jakieś jedno ustawienie, musi 14 razy coś kliknąć
+ i ją po prostu krew zalewa, ale programista, który to robił, przecież się da.
+ Ale w sumie racja, w sumie coś w tym może być, bo jednak większość z nas jeszcze żyje
+ na przykład w świecie, jak wygląda WordPress. Teraz już jest o wiele więcej tych możliwości,
+ zarówno takich w wersji typowo SaaSowej, jak i w wersji bardziej headlessowej.
+ Natomiast widać po prostu, że nie ma jeszcze tego rozeznania obecnie w branży,
+ co tak naprawdę, kiedy warto robić. Natomiast bardzo często właśnie to, co ja
+ bardziej chcę powiedzieć, że widzę, że budujemy rzeczy, które tak naprawdę nie są
+ problemem tego biznesu, budujemy je custom, co powoduje, że tak naprawdę generujemy
+ kod, który będzie trzeba utrzymywać, co właśnie jest tą wysokim kosztem, niską
+ wartością biznesową, że dodajemy sobie to zamiast po prostu powiedzieć, a i dobra,
+ to wywalamy do jakiegoś tam...
+ No właśnie, firmy sobie też nie zdają sprawy z kosztu utrzymania później tych
+ rozwiązań, jakiejś aktualizacji, dostosowywania tego, nie wiem, do jakichś nowych norm
+ prawnych itd., itd. To jest koszmar, to jest potem koszmar, to jest ogromny koszm,
+ żeby takie coś utrzymywać. My byśmy mogli sobie napisać swojego CMS-a i sobie go
+ utrzymywać, żaden problem. Ale jednak też wybieramy gotowe rozwiązanie,
+ które kosztuje tam parę dolarów na miesiąc. I mamy to w nosie tak naprawdę, nie musimy
+ trzymać człowieka, nie musimy trzymać, wiesz, ręki na pulsie, żeby dostosowywać to
+ wszystko, ciągle robić jakieś zabezpieczeń itd., itd. Zlecamy to po prostu firmie,
+ która się w tym stricte specjalizuje.
+ Prawdopodobnie zrobi to lepiej, przy takim
+ budżecie, jaki my mamy, zrobią to lepiej niż my byśmy kiedykolwiek zrobili.
+ I wiecie, takich rzeczy jest więcej. Tutaj warto po prostu znać ten świat pewnych
+ gotowców, z których można komponować pewne rzeczy, bo właśnie przy modernizacji
+ chodzi, ok, które z tych rzeczy warto wykorzystać, nie wiem, budujecie jakiś
+ panel back-office'owy, to refine, musicie jakimiś stronkami zarządzać, to nie wiem,
+ storyblock, payload, strappy, nie? Potrzebujecie zbudować jakiś prosty
+ sklep, ale to nie jest wasz core business, to jest taki, nie wiem, sklep z
+ voucherami, coś w tym stylu, nie? Nie wiem, macie Shopify, macie Sailora, macie Meduze,
+ jest, no dobra, Commerce Tools'a nie rekomenduję do zrobienia prostego sklepu,
+ ale gdybyście mieli większy... A może chcielibyście zrobić mały Marketplace.
+ Ale gdybyście chcieli zrobić większy sklep albo Marketplace, to polecam, tak,
+ Commerce Tools, jest coś takiego jak Mercure, nie? Są, jest szereg fajnych gotowców do
+ konkretnych rzeczy, które warto znać właśnie po to, żeby nie musieć tego budować.
+ Moim takim super przykładem, słynny kejc ze wszystkich projektów z branży np.
+ arabskiej, to jest analityka.
+ Musi być dashboard analityczny, nie? Praktycznie w każdym projekcie jest mówione,
+ że ten dashboard musi być zrobiony custom, nie? W jednym projekcie sprzeciwiliśmy się
+ i powiedzieliśmy, ale wiecie, że możemy wam ten dashboard postawić w ciągu jednego
+ dnia i go w ogóle konfigurować bardziej niż... I nie będziecie musieli nawet nas
+ prosić o to, żeby go skonfigurować, sami sobie go skonfigurujecie.
+ Postawimy wam Metabase'a, nie?
+ Pokazaliśmy jak działa Metabase i nagle było...
+ To da się, jednak się da.
+ Ok. I nagle, wiesz, zmiana mindsetu, nie?
+ Ok, dobra, to jednak te third party są fajne.
+ No tak, no.
+ Ok, nie możemy tak mówić, że to jest zawsze ekstra rozwiązanie,
+ bo jak każde gotowe rozwiązanie, to na pewno niesie ze sobą jakieś pewne ograniczenia
+ i my ze swojej strony czasami musimy iść na jakieś ustępstwa.
+ Tak, to jest istotne, żeby rozumieć, że te narzędzia, jak bierzesz pudełko, to nie możesz
+ zmienić tego pudełka w jakimś tam bardzo zaawansowanym kształcie.
+ To dalej jest pudełko, nie?
+ Więc musi być zrozumienie od strony klienta, musicie wiedzieć, co sprzedajecie, to jest
+ istotne, czyli wy musicie znać to narzędzie, żeby je proponować, żeby powiedzieć, jakie
+ będą ograniczenia, ale jednocześnie bardzo często klienci, jak rozumieją te ograniczenia,
+ to są na ok z tym. Szczególnie jak sobie zrobiłem rachunek koszt
+ developmentu kontra koszt licencji miesięcznej.
+ Dokładnie, bo to wtedy się przelicza, to jest też bardzo prosto liczenie.
+ Dobra, zrobienie tego feature'a, żeby mi się
+ wyświetlał w taki sposób, jak ja bym chciał, to będzie mnie kosztować x tam dolarów.
+ Ale tu mam w sumie te same dane, tylko
+ się wyświetlają trochę inaczej i muszę tam kliknąć w innym miejscu,
+ ale mam to out of the box, jeżeli skorzystamy z tego rozwiązania.
+ I często, często klienci idą na te ustępstwa i są w stanie
+ przyzwyczaić się do tych po prostu rzeczy, które są gotowe.
+ Bądźmy realistami, jak sobie połączycie koszt developmentu czasami, nie wiem,
+ trzy miesięcznego zespołu, skontra ten koszt subskrypcji, to wyjdzie wam, że za koszt
+ pracy tego zespołu, co trzy miesiące tam będzie siedzieć i potem
+ potencjalnie jeszcze robić jakiś maintenance w stylu, nie?
+ To wiecie, macie 5, nawet czasami 10 lat subskrypcji tego systemu, nie?
+ Za 5 lat to ja nie wiem, gdzie będzie ten produkt.
+ No, dokładnie, dokładnie.
+ Tu naprawdę to jest czasami po prostu
+ rejebanie, jak się po prostu tak pomyśli, jak się doda te wszystkie cyferki, jak to
+ realnie wygląda, nie? Nagle zaczynasz inaczej patrzeć po prostu na te aspekty.
+ Dlatego ja ostatnio z architektami to w ogóle sobie zrobiłem listę wszystkich
+ fartpartii, które lubimy. To nie chodzi o to, żeby po prostu coś tam mieć,
+ tylko to są rzeczy, które lubimy, które wiemy, kiedy używać, jak używać, kiedy
+ oponować i wciskamy je po prostu, znaczy wciskamy, proponujemy je na
+ prawo i lewo, po prostu jeżeli widzimy, że gdzieś jest przestrzeń, tylko po to, żeby
+ znacząco ściąć estimacje, time to market, wszystkie te rzeczy, nie?
+ I to jeszcze zanim wykorzystamy, wiesz,
+ najnowszy hit roku 2025.
+ AI.
+ Bo co by nie mówić, kolejny poziom to jest, wiecie,
+ polecam odpalić sobie kursor, akopilota, tryb agent i razem z nim
+ przemęczyć się na początku trochę, ale przejść przez refaktoryzację albo
+ przepisanie jakiegoś feature'u. Jest to ciekawe doświadczenie.
+ Bardzo ciekawe, powiedział i zmienia perspektywę i
+ spojrzenie na to, co robimy na co dzień.
+ No mam kilka ciekawych doświadczeń, gdzie
+ przy dobrze skonfigurowanym kopilocie do aplikacji, która
+ ma event sourcing, DDD, security, wszystkie fajne, takie rozbudowane rzeczy na back-end'ie.
+ Wpisywałem tam dziesięciolinikowego prompta, żeby mi feature dodało.
+ Oczywiście potem musiałem coś tam pozmieniać jeszcze, coś tam musiałem
+ czasami wskoczyć, ale feature, którego mi estimowało na
+ zespołem, które estimowaliśmy na dość długo, no to tak
+ z jeden dzień potrzebowałem, żeby to zrobić z AI'em.
+ Ciekawe doświadczenie.
+ Także bierzcie i czerpcie z tego wszyscy.
+ Tak, bo to, co ja przewiduję, to właśnie taki proces modernizacyjny,
+ w szczególności przepisania moim zdaniem za niedługo staną się jeszcze łatwiejsze niż
+ są obecnie, bo to, co jest fajne, to jeżeli mamy obok kod istniejący, działający,
+ który wiemy, jak wygląda i wiemy, dokąd chcemy zmierzać, to mając tą wiedzę, łącząc waszą wizję
+ produktu, łącząc obecny stan kodu, czyli wszystkie takie reguły biznesowe tak naprawdę,
+ wrzucamy we jaja, który stopniowo moduł po module według jakiegoś planu, który wy
+ nadzorujecie, będzie wam to przepisywał. Czy to działa w tym momencie?
+ Powiedziałbym częściowo. Nie jest to idealne.
+ Natomiast zrobiliśmy u nas we wnętrze kilka takich eksperymentów
+ i zaskakująco dobrze to działa.
+ Wbrew temu, co się może wydawać zaskakująco dobrze do takiego poziomu, że nie będę
+ rzucać tutaj liczbami o ile szybciej, ale było szybciej i było znacząco szybciej.
+ To generalnie modernizacja to jest taki temat, gdzie ja naprawdę polecam
+ eksperymentować z różnymi podejściami, bo
+ pamiętajcie, to są systemy, które
+ zazwyczaj są ogromne, nie przepisuje się czegoś małego. Wbrew temu, co wszyscy mogą
+ myśleć, przepisanie małego prototypu czy MVP zazwyczaj w ogóle nie ma wartości.
+ Działa, działa, testuje, zarabia, zarabia, ok.
+ Jak osiągniemy poziom tam iluś set tysięcy klientów, to przepiszemy.
+ Albo nie wiem, nie będziemy w stanie jakiegoś ruchu już obsługiwać, to wtedy
+ przepiszemy. Dlatego zazwyczaj, jak już dochodzi do
+ przepisania, to to jest dość znacząca ilość roboty.
+ Więc wszystko, co sprawia, że to zajmie krócej, jest tak naprawdę opłacalne.
+ No ja bym tutaj dodał szczerze, że właśnie przy tej modernizacji
+ zawsze, zawsze jako pierwsze pytanie to powinno być właśnie, jaki jest cel, po co w ogóle to robimy.
+ Jak już to będziecie wiedzieć, to potem
+ odpowiedzcie sobie na te kolejne pytania, jak chcecie to zrobić, w ile czasu, co wam
+ jest potrzebne, bla, bla, bla, bla, bla, ale najważniejszy jest ten cel.
+ Dokładnie, wiecie, jak macie ten cel, to potem pod ten cel budujecie tą matrycę
+ wartości, żeby zdecydować, co zostawiamy, co wywalamy, co przepisujemy, co...
+ W jaki sposób do tego podchodzimy.
+ Robimy sobie 4R czy 6R, w zależności od tego, jak bardzo chcemy, czyli albo z retain
+ i retire, albo bez i po prostu tak naprawdę lecimy tymi punktami, planujemy, jak to będzie
+ zrobione, budujemy timeline, budujemy road mapę i dopiero jak to mamy,
+ to idziemy to sprzedawać i jeżeli, jeżeli to jesteście w stanie zrobić,
+ to wierzcie mi wasz taki prawdopodobny czas
+ albo prawdopodobny, powiedziałbym, współczynnik konwersji,
+ czyli ilość sukcesów wdrażania, modernizacji albo sprzedawania tego
+ znacząco wzrośnie, naprawdę znacząco wzrośnie.
+ Więc to, co polecam, mówmy językiem biznesu przy modernizacji, a nie językiem
+ technologicznym. Ta technologia musi się tam pojawić jako wynik po prostu tego, co
+ chcecie zrobić, ale najpierw jest ten biznes, to musi przynieść wam wartość.
+ I myślę, że to jest najlepszy punkt, żeby zakończyć dzisiejszy odcinek.
+ Mamy nadzieję, że te słowa okażą się, te pomysły okażą się tutaj pomocne dla was
+ i że już w najbliższym czasie będziecie w stanie to wykorzystać, a jak nie,
+ jak dalej będzie dla was to jakiś problem, to zawsze możecie do nas się odesłać.
+ W komentarzu, LinkedIny, blablabla. Dokładnie, dokładnie.
+ W takim razie jeszcze to.
+ Dzięki wielkie i do usłyszenia. Cześć.

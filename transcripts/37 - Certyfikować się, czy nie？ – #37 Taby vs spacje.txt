@@ -1,0 +1,198 @@
+ Witam Cię w podcaście "Tabby vs. Spacie",
+ miejscu, gdzie rozstrzygamy najważniejsze spory związane z branżą IT.
+ Świat technologii ciągle się uczy, a my razem z nim dzielimy się wiedzą
+ i rozmawiamy o tym bez czego nie ruszyć dalej.
+ Podziel się z nami swoją opinią i daj nam znać co Ci się podobało.
+ Dzięki!
+ Witam wszystkich w kolejnym odcinku "Tabby vs. Spacie".
+ Adam Polak, VP of Technology w The Software House.
+ Andrzej Wysoczański, szef działu frontend w The Software House.
+ Jakiś czas temu, nie wiem czy zauważyłeś,
+ ale na mailu pojawił się takie ciekawe pytanie.
+ Może nie temat, ale pytanie.
+ Czy warto robić certyfikację? Czy warto się certyfikować w naszej branży?
+ O, fajne. Pamiętam tego maila.
+ Czyli mamy odcinek certyfikować się czy się nie certyfikować?
+ Adam, czy Ty masz jakieś certyfikaty?
+ Tak się składa, że mam, ale podzieliby mnie na dwie grupy.
+ Te, które są wartościowe dla mnie i te, które są tak długofalowo,
+ bym powiedział, jednak są totalnie bezwartościowe.
+ No, brzmi fajnie.
+ Bo każdy certyfikat dla mnie, w momencie, kiedy go robiłem,
+ to miał jakąś wartość, miał jakiś cel.
+ Pierwszy certyfikat, który zdawałem, to był Zen Certified Engineer.
+ Wtedy jeszcze programowałem bardzo mocno w PHP.
+ I akurat tuż przed tym, jak zmieniałem pracę, to stwierdziłem,
+ że tak dla ciekawości sprawdzę swoją wiedzę.
+ OK, dobra.
+ Ja traktuję certyfikację jako takie miejsce na sprawdzenie się,
+ ale też jako miejsce do nauczenia się, o czym mogę powiedzieć właśnie
+ przy drugim certyfikacie, dlaczego go robiłem.
+ Ale ten pierwszy to naprawdę był test.
+ No właśnie. Jak to wyglądało?
+ Wiesz, certy to jest ciekawa akcja, bo same egzaminy zazwyczaj...
+ To w ogóle teraz jest ciekawe, bo teraz już są praktyczne też egzaminy na certyfikacji.
+ Już nie tylko testy ABCD i coś w tym stylu.
+ Natomiast nawet te testy ABCD potrafią być fajne,
+ bo kwestia po prostu jakie pytania są zadawane.
+ W przypadku certyfikatów takich bardziej architektonicznych
+ bardzo często pytania są otwarte.
+ Co byś zaproponował?
+ Dobra, one są zamknięte, ale bardziej chodzi o to, że masz problem przedstawiony
+ i musisz znaleźć rozwiązanie do konkretnego problemu.
+ I to są fajne pytania, bo trzeba trochę pogłówkować,
+ trzeba trochę się zastanowić, co jest spoko.
+ Trzeba wykazać się znajomością pewnych usług.
+ Natomiast Zend niestety należy do takiej grupy certy,
+ gdzie pytania są w stylu "Masz metodę X, jaki jest trzeci parametr tej metody i co on robi?"
+ Czyli typowy sprawdzian w szkole.
+ Tak, typowe coś, co niedawno słyszałem, że teraz piszemy na chat GPT,
+ żeby dał nam dokumentację tej metody i dostajemy.
+ Dokładnie. Nie wiem czy wiecie, ale niedawno był test.
+ Chat GPT zdawał certyfikację na AWS.
+ Nawet mu nieźle poszło.
+ Entry level certy dał radę zdać.
+ Jest trochę takie zaskoczenie.
+ No tak, dokładnie.
+ Jest tak, jak mówisz, że w sumie pokazuje to, że ta sztuczna inteligencja może być pomocna.
+ Ja już miałem nawet przykład. Jeszcze dodam tylko z chatem GPT podczas rekrutacji.
+ Miałem jednego kandydata podczas live codingu.
+ Zapytał jawnie, czy może skorzystać z chatu GPT.
+ I powiem ci szczerze, z ciekawością pozwolkiliśmy.
+ Jaki był efekt?
+ Efekt był super, ci powiem, efekt był super.
+ Ale też kandydat zadawał fajne pytania, bo nie zadawał pytań o konkretne rozwiązanie.
+ Tylko na przykład pytał o jakieś tam wzorce, jak użyć wzorca takiego w komponencie funkcyjnym itd.
+ I wiesz, miałeś faktycznie wycinek z dokumentacji, z przykładem.
+ Więc naprowadziło go to na rozwiązanie i mógł to po prostu zaimplementować.
+ Ale ja właśnie widzę, że chat GPT może być taką pomocą.
+ Ale to jest właśnie powód, dla którego te certyfikacje, te sprawdzające stricte wiedzę dokumentacyjną,
+ to chat GPT zdaje bez problemu.
+ I jestem pewien, że większość naszych słuchaczy to zda bez problemu.
+ Tak, zgadzam się, bo to jest tak naprawdę nauczenie się teorii na pamięć.
+ Tak i wiecie, to są certy, które uważam, że są bezwartościowe.
+ I dlatego na przykład nie lubię tego certu z PHP-owego z ECE.
+ Nie podoba mi się certyfikacja node/JS-owa, tam jest chyba OpenJS Foundation czy coś w tym stylu.
+ Bo ona dokładnie sprawdza tego typu rzeczy, znajomość dokumentacji.
+ Temu też na przykład nie jestem wielkim fanem certyfikacji scramowej, tej PSM 1.2, bo tak naprawdę bierzesz książkę, masz ją przeczytać.
+ I to tania, które tam padają, to są, tu masz książkę, przeczytaj.
+ Dokładnie, dokładnie robiłem to kiedyś. To jest w ogóle nie wiem na co to komu potem.
+ W sensie ok, masz tę książkę zawsze pod ręką potem, możesz z niej korzystać.
+ No ale właśnie, skoro masz ją pod ręką, to po co to pamiętać, po co się tego uczyć.
+ Z drugiej strony, skoro dokumentacje też masz pod ręką, to po co się uczyć wszystkiego.
+ Natomiast z drugiej strony są, powiedziałbym, certyfikacje, które są o wiele bardziej wartościowe.
+ Wydaje mi się, że będą o wiele wartościowe, bo przykład tego Scram Mastera to jest certyfikacja, która może dla nas jest niewartościowa.
+ Ale bardzo często okaże się, że dla firmy, w której pracujemy, ona będzie megawartościowa.
+ Bo klienci lubią słuchać, że mamy certyfikowanych Scram Masterów, bla, bla, bla.
+ Tak, zgadzam się. I mimo wszystko coś ci z tej dokumentacji zostanie w tej głowie. Chcesz czy nie chcesz.
+ No tak, coś tam ci zostanie. Natomiast z drugiej strony są certyfikacje, które moim zdaniem są megawartościowe i dla nas i dla firmy.
+ Bardzo często są to wszelkiego rodzaju certyfikacje cloudowe, certyfikacje security.
+ Prawdopodobnie certyfikacje związane z tematami data science, jakimiś tematami związanymi z machine learningiem.
+ Bo to są zazwyczaj certy, które uczą cię nie tylko teorii, ale też pewnych podejść, pewnych wzorców.
+ Przykładowo, jest taka certyfikacja AWS Solutions Architect na dwóch poziomach - Associate i Professional.
+ Ale np. Google też ma swoją certyfikację Google Cloud Engineer Associate i Professional, o ile dobrze kojarzę.
+ Ewentualnie też ma wersję architektoniczną.
+ To są bardzo często certy, które nie tylko wymagają od ciebie znajomości, tych usług, ale też pełnej wiedzy, co kiedy wykorzystać, bo jakie problemy potrafi rozwiązywać.
+ I to jest wiedza, która np. jak robiłem swój cert Solutions Architect, to ja bardzo dużo rzeczy nauczyłem się właśnie podczas przygotowywania do tej certyfikacji.
+ No i to ma sens, bo to jest rzecz, którą wykorzystasz tak naprawdę.
+ Bo wiesz, bo ilość obszarów, które trzeba poznać jest tak ogromna, że po prostu musisz się do nich przygotować, musisz się tego nauczyć.
+ I to są wartościowe certyfikacje, które potem można przyjść do kogoś, bo one potwierdzają rzeczywiście kompetencje.
+ I przykładowo to są certy, z którymi ma problem chat GPT, bo pytania są zbyt otwarte i nie są takie...
+ Tak, nie wyczytasz tego w samej dokumentacji.
+ Musisz pokombinować, musisz wymyśleć, jakie rozwiązanie tu, jakie tam, masa zmiennych, które mogą się pojawić.
+ I w tym momencie tak, to nie jest zwykła nauka dokumentacji.
+ Tu trzeba rozumiem mieć wiedzę wykraczającą poza tą dokumentacją.
+ To jest właśnie to miejsce, gdzie bym powiedział, że trochę się po prostu różnimy jeszcze, że to AI jeszcze nie jest aż tak rozbudowane.
+ Bo nawet jeżeli zapytam AI jaką architekturę, infrastrukturę zaproponujesz dla takiego przypadku, to ja na przykład i tak będę musiał to zweryfikować, czy to ma sens.
+ Bo będę się bać, że to, co zostanie zaproponowane to jest jakaś podręcznikowa rozpiska, która w tym konkretnym przypadku nie będzie miała sensu.
+ Nie będzie miało względne jakiejś tam jednej zmiennej. Tak, tu się zgadzam z tym zupełnie.
+ I wiesz, i to też pokazuje rynek, bo rynek pokazuje, że są takie rankingi najbardziej wartościowych certyfikacji.
+ Nie wiem, czy widziałeś coś takiego kiedyś.
+ Nie.
+ To polecam wpisać wam w Google'u top ten most valuable certification w takim stylu.
+ I zobaczycie, że w tej dziesiątce prawdopodobnie większość certów to są albo certyfikacje cloudowe, albo certyfikacje security, ewentualnie jakieś certyfikacje enterprise potwierdzające umiejętność korzystania z bardzo specyficznego narzędzia.
+ Tam nie będzie certyfikatu typu C# Developer, certyfikacji typu OpenJS Foundation czy Zen Certified Engineer.
+ Tak, bo to wtedy nie ma sensu. Dobra, a jakie bonusy dla dewelopera dają takie certyfikaty?
+ W sumie są pewne bonusy. Żeby było śmieszniejsze, są. Natomiast to nie są bonusy, które bym powiedział, że spowodowałyby, że bym poszedł w ten certyfikat na 100%.
+ I że kolejki zaraz się to będą ustawiać.
+ Są pewne bonusy. Prawda jest taka, że jeżeli ktoś ma certyfikat Solution Architect Professional to jak ja bym przeglądał jego CV to szybciej bym go zaprosił na rozmowę niż osoby, która tego nie ma.
+ O tak, czyli przy rekrutacji to jest zawsze jakiś dodatkowy plus. A pamiętajcie, im więcej plusów tym łatwiej wygrać taki pojedynek.
+ Bo czasami jest tak, że jest po prostu dwóch bardzo podobnych kandydatów i decydują o naprawdę niuanse. Więc wtedy ten certyfikat może być ok.
+ Znaczy dokładnie tak jest. Ale są też jakieś takie bonusy, nazwijmy to materialne. Przykładowo przez to, że zdałem Zenda to w tamtych czasach miałem dostęp do Zen Studio za dawno.
+ Takiego IDE, które wtedy konkurowało albo próbowało konkurować z JetBrainsem.
+ Jak zdajesz certyfikację AWS to zazwyczaj masz drugi certyfikat za połowę ceny. Czyli masz ten voucher na 50% zniżki.
+ I to za każdym razem jak zdajesz jakikolwiek cert to dostajesz 50% zniżki na następny. I dostajesz jakieś tam bonusy w stylu, że możesz sobie za darmo wykupić testowy egzamin.
+ Więc technicznie wiesz potem wchodzisz w taką ekonomię, że skoro pierwszy Cię zdałeś pierwszy to potem bierzesz następny, następny, następny, następny, następny.
+ Ok, ma to sens.
+ Trochę takie uzależnienie.
+ O kurczę ten voucher 50% muszę go wykorzystać. Znam ten kolejny certyfikat żeby mi nie przepadło. O właśnie jest tam jakaś data ważności jeśli chodzi o te vouchery na przykład.
+ Powiem Ci teraz ci nie powiem. Wydaje mi się, że to jest około roku. Wydaje mi się rok, dwa coś w tym stylu. To nie jest parę miesięcy. Spokojnie można się przygotować do następnej certyfikacji.
+ Natomiast generalnie ujmując bardzo często zdanie certa daje Ci co najwyżej jakiś taki fame, że masz dostęp do jakiejś zamkniętej grupy coś w tym stylu.
+ Nie ma jakichś takich rzeczy, które spowodują, że jak zdaś certa to nagle twoje życie się zmieni.
+ Ale ja bym tu dodał jeszcze jedną rzecz, bo to jest taka rzecz oczywista, ale warto wydaje mi się o niej też powiedzieć.
+ Jednak te certyfikaty i podejście do tego egzaminu powodują to, że sami poszerzamy swoją wiedzę o jakieś tam rzeczy.
+ Ja bym to wyciągnął jako właśnie największy benefit tego. Bo to nie jest tak, że nawet osoby, które są pewne tego, że zdadzą to i tak zauważyłem, że poświęcają trochę czasu żeby pewne tam rzeczy sobie przećwiczyć, coś sobie poklikać, czegoś nowego poznać.
+ Często jest tak, że jak czytamy pytanie, jakieś takie testowe czy chociażby zakres, to pojawia się tam nazwa, której w życiu nie użyliśmy, jakiś serwis, którego w życiu nie korzystaliśmy i nagle jest tak, że to kurczę, może ja go odpalę.
+ W taki sposób poznałem AWS Personalize i nie wiedziałem co to jest. Odpaliłem, pobawiłem się, fajne.
+ I tak naprawdę certyfikacje to jest taki, powiedziałbym, inwestycja w to, taki motywator do poszerzenia swojej wiedzy, który kończy się z tym, że dodatkowo dostajemy jeszcze tego budża harcerskiego.
+ I wziąłeś się, masz w nagrodę. Dokładnie. Potem sobie budujesz taki pasek, taką stęgę tutaj, przyklejasz kolejne te, kolejne odznaki jak w Pokemonach.
+ Czyli już wszystkie masz. A to wiesz o tym, że bodajże za zdanie wszystkich certyfikacji AWS. Dostajesz złoto, kurtki, widziałem to.
+ Dokładnie. Więc jest jakiś bonus. Super, to jest takie wyróżnienie, że takiej kurtki nie ma potem prawie nikt.
+ No ale to akurat jest prawda, że wydaje mi się, że właśnie te AWS-owe zdać wszystkie, to myślę, że nie ma aż tylu osób na świecie.
+ No to jest ciekawe. OK, dobra, no to mamy te certyfikaty dla nas tak naprawdę, czy dla developerów, dla was. A co to daje firmie?
+ Bo powiedzmy sobie szczerze, w dzisiejszych czasach często firma wysyła cię na certyfikacje, firma upłaca ci certyfikaty.
+ Czyli taka jest prawda, że zazwyczaj to chowamy sobie te certy za jakimiś budżetami, coś w tym stylu.
+ Więc technicznie to jedyne, co ja jako osoba muszę zainwestować, no to to jest trochę czasu, żeby się poduczyć, pójść, zdać ten certy, sobie biorę pod siebie.
+ A teraz to ma wymierne korzyści, nie ma co ukrywać. I to też zależy od rodzaju certyfikacji, bo są certy, które zbiera się po to, żeby my jako firma mogliśmy stać się wejść w wyższy poziom partnerstwa z Daną, na przykład Chmurą.
+ Public Cloudy typu Azure, GCP, AWS zawsze mają programy, które bazują na tym, że trzeba potwierdzić jakoś swoją tą wiedzę.
+ I to nie jest potwierdzenie w taki sposób, że "hej, robiliśmy projekt", tylko to jest potwierdzenie, że "hej, mamy taką i taką ilość certyfikowanych osób na tym i tym poziomie".
+ Mamy tego typu certyfikacje i trzeba to zdobyć. I bardzo często to jest wymierna korzyść dla firmy, żeby tym partnerem na wyższym poziomie zostawać.
+ Bo wtedy to dla odmiany pozwala tej firmie robić fajniejsze szkolenia, mieć dostęp do fajniejszych rzeczy związanych z tą Chmurą.
+ I to nie tylko Chmura, ale takie same programy ma całe grono innych programów.
+ Jeżeli chcesz być certyfikowaną firmą tam ISO, to też musisz spełnić pewne aspekty, które będą się wiązać z tym, że też musisz mieć ludzi wykwalifikowanych, którzy mają potwierdzone kompetencje, które najłatwiej potwierdzić jakimś certem.
+ No właśnie, teraz widzisz, to też nam pokazuje to, że jeżeli ktoś certyfikuje deweloperów czy kogokolwiek innego, teraz mówię od strony AWS, Azure i GCP, i daje za to jakieś bonusy, to wydaje mi się, że ta certyfikacja jest wtedy przeprowadzona w taki sposób, żeby faktycznie tę wiedzę weryfikować, a nie jest to nauka dokumentacji na pamięć.
+ Bo każdy czerpie z tego jakąś korzyść i faktycznie ten egzamin ma potwierdzić twoją wiedzę, a nie tego, czy się na pamięć nauczyłeś dokumentacji.
+ Znaczy, dlatego mówię, że im bardziej rozbudowany, bardzo często im bardziej rozbudowany program tego, bo żeby certyfikacja miała sens, to naprawdę musi być synergia pomiędzy pracownikiem i firmą. Nie ma sensu certyfikacja, która będzie dawać coś tylko jednej ze stron.
+ To jest praktycznie, bo to się przenika. Żeby firma mogła dostać jakieś poziomy, to ja muszę też się certyfikować, czy ja muszę też z tego coś mieć.
+ Prawda jest taka, że większość firm obecnie rozumie, jak to funkcjonuje i stara się tak naprawdę mocno inwestować w to, żeby te certyfikacje zdobywać. Żeby wręcz nawet, powiedziałbym, motywować swoich pracowników, dawać im możliwości.
+ I szczerze to, jeżeli macie taką szansę, żeby jakąś certyfikację zdobyć, pracujecie w firmie, która mocno orientuje się na Clouda, to moim zdaniem powinniście po prostu śmiało uderzać i próbować zdać, czy to jakiś entry-level certyfikat, czy jeżeli czujecie się pewni na wyższym poziomie, to wam tylko da tak naprawdę dodatkowe bonusy summa summarum i na pewno pogłębi waszą wiedzę.
+ I może otworzy jakieś nowe ścieżki, nowe możliwości, bo często to się może z tym wiąże.
+ Ale tak to zachwalasz, to może... Przetestujmy to Adam. Ja podejmę tę rękawicę, bo ja nie robiłem żadnego certa CWS-a tak naprawdę. I podejmę właśnie to, co powiedziałeś, czyli możesz mi rzucić wyzwanie, żebym zrobił certyfikat CWS-a i zobaczymy, czy to jest naprawdę takie...
+ No, to my w tym momencie potrzebujemy ludzi z AWS Professional Solutions Architect, więc Andrzej, myślę, że od razu możesz podać do tej certyfikacji.
+ Ja bardzo z tym myślałem, o tym entry-level i tych wszystkich certach, które może zdać Chatbot, GPT.
+ Gory będzie, jak nie znam. Ale taka jest prawda, raczej zgadzam się z tobą. Czasami fajnie jest zacząć od tych prostych, w szczególności jeżeli ktoś nie miał nigdy doświadczenia ze sposobem zdawania tych egzaminów, to fajnie sobie zrobić ten pierwszy, żeby chociaż zobaczyć jak to wygląda, bo teraz to jest robione online w pełni, żeby nie było.
+ Natomiast wymaga to pewnego przygotowania, czy to miejsca, gdzie tę certyfikację robimy, czy takiego po prostu komputera połączeń, pewnej świadomości, no i też sposób przeprowadzania tych egzaminów, jak ten system działa, warto sobie wcześniej poznać.
+ Bo im bardziej skomplikowana certyfikacja, tym mniej czasu technicznie mamy na jedno pytanie. Więc jak nie znasz narzędzia, to może być słabo.
+ Dobra Adam, no to jak już idziemy w tym kierunku, to daj mi jakąś jedną wskazówkę, co na pewno powinienem zrobić, żeby było mi łatwiej przygotować się do tego certyfikatu.
+ To ja jednak jestem fanem tego, że w pierwszej kolejności dostać voucher, bądź kupić voucher na zdanie, to jest najlepszy motywator. On jest ważny jeden rok, więc na pewno nie będzie chciał stracić kasy.
+ Ok, dobra, no to to już mnie przekonało.
+ Bierzesz sobie, kupujesz voucher na AWS Cloud Practitioner i próbujesz tak naprawdę ten egzamin zdać.
+ Natomiast ja mogę tylko polecić, jest kilka fajnych platform. Część z nich pewnie wiele osób już kojarzy. Są platformy typu Weaselab, są platformy typu A Cloud Guru,
+ które są, jeżeli właśnie chcecie zdawać te certyfikacje cloudowe, ale nie tylko. Generalnie one są bardzo mocno rozszerzone na różne inne platformy.
+ Z tego co wiem, to w ogóle A Cloud Guru chyba zostało kupione przez plural sajta, więc technicznie to jest teraz to samo, albo będzie za niedługo tym samym.
+ Ale tam są świetne kursy i naprawdę warto się wspierać tymi kursami, warto rozwiązywać wszelkiego rodzaju pytania testowe, egzaminy, bawić się trochę chmurą.
+ Te entry-level certificates zazwyczaj są na tyle proste, że osoba, która ma jakieś doświadczenie z chmurą albo z konkretną technologią, która jest sprawdzana nie musi być ekspertem. Wystarczy, że coś tam robiliśmy i to już jest wystarczające,
+ ale można sprawdzać bardziej pewne koncepty, sposób myślenia, umiejętność rozmawiania o tym temacie w większym gronie, a nie umiejętność zaawansowanego proponowania usług, rozwiązań biznesowych.
+ To są takie dwie różnice. Więc gdybym miał ci coś polecić, to serio, A Cloud Guru, Weaselab, rozwiązywanie testów. No i naprawdę ten najlepszy motywator to jest ta świadomość, że wręcz datę zdania tego egzaminu mamy ustalony.
+ Ok, dobra, czyli kupię voucher przed następnym odcinkiem, przejrzę trochę tych A Cloud Guru i tych innych rzeczy i zobaczymy, czy to będzie wystarczające.
+ Andrzej, ja w ciebie wierzę, moim zdaniem jesteś w stanie zdać to w ciągu miesiąca, może dwóch.
+ W ciągu co? Ok, ja muszę mieć zaplanowane to codziennie 45 minut, godzina lekcyjna na ćwiczenie zagadnień do egzaminu i w ciągu maksymalnie dwóch do ośmiu miesięcy to zdaję.
+ Widzę taka estymacja typowo deweloperska. Ile zajmie ten projekt? No tak dwa do pięciu lat.
+ Ok, możemy podejść do tego realnie, czyli krekowskim targiem trzy miesiące to jest maks. Mamy luty, dobrze patrzę w kalendarz, więc myślę, że do czerwca, dobrze liczenie, do końca czerwca.
+ Niech będzie, niech będzie. Teraz już wszyscy to usłyszą, nie ma odwrotu, więc na tym etapie możemy zakończyć odcinek.
+ Wprowadzimy teraz status update co odcinek jak mi idzie i zobaczymy, czy to jest takie proste i łatwe jak Adam nam tu zachwalał.
+ Sorry, ja nigdy nie powiedziałem, że jest to łatwe. Powiedziałem, że fajnie to zdaje. To się rozumie samo przez się. O kurcze, co ja zrobiłem.
+ To jest gorsze niż śpiewanie na tysiąc subów. Dokładnie, natomiast będziesz miał z tego benefit, tak jak powiedziałem, że akurat te chmurowe są wartościowe.
+ Gdybym cię nakłonił do zdawania Open, JS, Foundation, JavaScript... Szczerze, to mogłeś nawet tego Zenda zdać, nie? Muszę zobaczyć, czy jeszcze można to zdawać.
+ Dobra, ale co? Myślę, że na tym możemy zamknąć odcinek. Napiszcie nam wy jakie macie certyfikaty, bo to jest najważniejsze tak naprawdę dla nas.
+ I czy jesteście szczęśliwi z tego, że je zdawaliście? Czy uważacie je za wartościowe? Bo samo to, że mamy certy, ok, ale pytanie, czy znaleźliście w nim...
+ Czy coś wam dał summa summarum? I zrobimy sobie taką listę, taką macie. O, znowu będziemy mieć dane do analizy.
+ Tak, wartościowe od bezwartościowe. Dokładnie. W tym roku widać, że całko myślimy o danych. To jest kierunek. Ale dobra, zamykając, dzięki wielkie za bycie z nami w kolejnym odcinku.
+ Standardowo zachęcamy do dołączenia na naszego Discord'a uszanowanko@tsh.io/programowanko.
+ Natomiast też standardowo można wysyłać jakieś pomysły, chociażby na przykład to info o tej certyfikacji możecie też wysyłać do nas na podcast@tsh.io.
+ Z chęcią sobie to pozbieramy. No i oczywiście komentarze LinkedIn również są do waszej dyspozycji. Staramy się odpisywać, staramy się odpowiadać na bieżąco.
+ Jak nie my to Tomek, który też nas tutaj mocno wspiera w organizacji tego podcastu. Pozdrowienia dla Tomeka. Tak, a do mnie możecie pisać jakieś wiadomości motywacyjne, żebym jednak zdał ten certyfikat. Albo demotywacyjne. Zobaczymy kto wygra.
+ Dokładnie. Tak powinniśmy prowadzić taki wykres na żywo. Ludzie mogą klikać. Andrzej zda… o musimy zrobić ankietę. Czy Andrzej zda certyfikację?
+ O nie. Czuję tam falę hejtu po prostu. Nie będę tego przeglądał.
+ Ja wierzę, że nasi słuchacze będą cię wspierać. Ale dzięki wielkie w takim razie za ten kolejny odcinek. I co? Cześć. Do usłyszenia.
+ [MUZYKA]

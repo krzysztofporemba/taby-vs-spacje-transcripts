@@ -1,0 +1,488 @@
+ Każdy będzie miał wtedy swojego własnego koncierża dostępnego w telefonie non-stop,
+ który zrobi tak naprawdę wszystko.
+ Ja chcę być tym Tomem Kruzem, który tutaj macha rękoma i wiesz, wszystko się dzieje.
+ Ja trochę nie wierzę, że tak długo jak jesteśmy na telefonach albo na komputerach,
+ to odejdziemy od przeglądarki albo jakichś innych narzędzi tylko po to, żeby sobie gadać z czatem.
+ To, co moim zdaniem to zmieni, to są tylko dwie rzeczy.
+ Hej, Adam i Andrzej, poza podcastem, prowadzą newsletter Effective Delivery,
+ w którym pokazują, jak dzięki sprawdzonym praktykom engineering menadżerowie
+ mogą zwiększyć efektywność zespołów od 20 do 40%.
+ Sprawdź wydanie "Don't let engineers waste time on pointless work"
+ i zasubskrybuj newsletter, żeby nie przegapić kolejnych edycji.
+ Link do newslettera w opisie odcinka.
+ Słuchasz podcastu Tabby vs. Pacje od The Software House,
+ miejsca, gdzie rozmawiamy o tym, co dzieje się w świecie developmentu i IT.
+ Usiądź wygodnie, zapnij pasy i bądź na bieżąco z tym, co napędza dzisiejszą technologię.
+ Witam wszystkich w kolejnym odcinku Tabby vs. Pacje.
+ Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy naszym klientom budować fajne aplikacje.
+ No a po godzinach, jak zwykle, całą tą zdobytą wiedzą
+ dzielimy się właśnie z wami w tym podcastie.
+ Dawno nas nie było.
+ No przerwa świąteczna, trzeba było trochę odpocząć.
+ Nie można ciągle pracować albo ciągle nagrywać, więc...
+ Dokładnie, z jednej strony przerwa, z drugiej strony nowy rok.
+ Trzeba zrobić pewne przemyślenia, zastanowić się.
+ No zdecydowanie, bo wiesz jak co roku rzucamy jakieś tezy, teorie,
+ co to się będzie działo w danym roku kalendarzowym.
+ No i warto by nas też trochę zweryfikować.
+ Dokładnie, dlatego po raz pierwszy w tym roku naprawdę obejrzałem cały poprzedni odcinek.
+ Pierwszy odcinek z zeszłego roku tylko po to, żeby wiedzieć o czym my właściwie gadaliśmy.
+ W tym roku zrobimy sobie notatki i nie będziemy musieli za rok tego oglądać.
+ Korzystamy AI.
+ Bo dokładnie tak to zrobiłem, puściłem sobie odcinek na YouTubie.
+ Powiedziałem, żebym mi zrobił Samary i wyciągnął rzeczy, o których gadaliśmy jako te.
+ Jako co wydarzy się w 2025.
+ No i co by takiego żeśmy Adamie powiedzieli?
+ A czy powiedziałbym, że mówiliśmy bardzo fajne rzeczy.
+ Między innymi powiedzieliśmy coś takiego, że Team Topologies zawładnie światem developmentu.
+ Czy zawładnęło?
+ Znaczy pojawiło się to na pewno bardzo, bardzo często spotykana zasada, że to Team Topologies jest, mamy, używamy.
+ Aczkolwiek powiedziałbym, że część z firm mówi, że mają Team Topologies.
+ Potem znajduje się dwie, trzy osoby i robią projekt przez pół roku.
+ Dokładnie, ewentualnie okazuje się, że w sumie niektórzy mają, a nawet nie wiedzą, że mają.
+ Takie opcje też widzieliśmy.
+ Natomiast nie powiedziałbym, że stało się to takim standardem.
+ Wszystko zależy jednak od firmy. Wszystko zależy od tego, kto co robi.
+ No ja naprawdę spodziewałem się, że patrząc na to, że idziemy coraz bardziej w takim stricte produktowym mindset.
+ Tutaj mówię ogólnie wszystkie firmy.
+ Zaczynamy po prostu patrzeć w takim kierunku, że ważniejsze jest dowożenie takiej wartości produktowej niż jakiegoś tam technical experience itd.
+ Więc zakładałem, że rzeczywiście te zespoły zaczną, przejdą pewną ewolucję.
+ Szczególnie też, że, no nie ukrywajmy, większość świata IET coraz bardziej hejtuje te piękne literki na S.
+ Oj tam zaraz hejtuje.
+ [śmiech]
+ No ale jest, widać trochę takie odejście od skrama coraz bardziej, więc ten team Topologis było swego rodzaju takim...
+ Oczwieżeniem.
+ Oczwieżeniem. Ja dalej w to wierzę, żeby nie było.
+ Znaczy też w to wierzę, natomiast to będzie trochę ewoluowało.
+ Tak jak było w tym roku, w sensie to nie były jakieś takie pisane reguły, do których wszyscy się stosowali.
+ Jednak jakieś wyznaczniki, trochę tak jak ze Scramem, który wiesz niby jest spisany, niby wszystko jest poukładane, ale każdy dostosowuje to potem pod siebie.
+ Wydaje mi się właśnie, że to team Topologis działa dokładnie tak samo i pewnie dalej też tak będzie działać.
+ Prawdopodobnie tak będzie. Ma to taki sens. Nie wierzę, że w obrębie jednej firmy wszystkie zespoły będą naprawdę takim fokusowane na jeden stream.
+ Na pewno będą jakieś odstępstwa i trzeba być po prostu na to gotowy.
+ No i też projekt musi na to pozwalać tak naprawdę. No to jest dużo zmiennych.
+ No dokładnie. Natomiast z jednej rzeczy jestem szczęśliwy. To była jedyna rzecz, której bardzo nie trafiliśmy w zeszłym roku, więc teraz wchodzimy w te bardziej przyjemne.
+ Bo pamiętam, na początku zeszłego roku mówiliśmy, żeby wszyscy się przygotowali na to, że kodzenie z AI-em tak w ramie w ramie to będzie standard.
+ Wszyscy się zdarzbrali i mówili, że nie.
+ Ja pamiętam, jak wiele osób mówiło, że to nie będzie działać, bo AI nie jest w stanie kodzić tak ładnie jak ja i tak dalej.
+ Minęło pół roku. Okazuje się, że narzędzia. Wyszedł tam model Sonnet 4.5. Cloud Code zrewolucjonizował dosłownie rynek.
+ Zaczął pozwalać setupować swoich własnych agentów, tu jakiś sub-reagentów. Dodał szereg nowych możliwości. Copilot razem z innymi tak naprawdę narzędziami wszedł tak mocno w nasze środowiska deweloperskie, w nasze edytory.
+ Nauczyliśmy się konfigurować AI pod konkretne projekty. Z końcem roku teraz wiem, że skillsy z Cloud Coda znowu stały się bardziej popularne, czyli takie reużywalne jakby patterny, w jaki sposób AI powinno działać rozwiązując pewnego rodzaju zadania.
+ No i generalnie wychodzi na to, że ten kierunek działa i jest bardzo mocno efektywnie wykorzystywany do tego stopnia, że już pod koniec roku widziałem kilka ofert, które wprost mówiły, że szukamy deweloperów, którzy potrafią używać AI.
+ Ja się z tym jak najbardziej zgadzam, ale żeby dodać troszeczkę takiego jeszcze wiesz, zabrać trochę tego optymizmu, bo uważam, że akurat idzie to ok. Jest to super wdrażane przez deweloperów, ale mam obawy też takie, że na rynku pojawiają się też ludzie, którzy nie do końca potrafią z tego korzystać prawidłowo.
+ I mogą zrobić sobie lub gdzieś tam projektowi więcej krzywdy niż pożytku. Wiesz, pojawiają się potem takie rzeczy typu kod wygenerowany w 100% przez AI, już nawet niesprawdzony przez dewelopera i tylko to leci.
+ Ktoś to pyta, jak to działa i no w sumie AI to zrobiło, ja nie wiem jak to działa. I nie mówię, że tu jest dwina AI-a, tylko obawiam się właśnie czasami tych takich leniuszkowych deweloperów, że to ich może zapędzić w koziróg, jak przestaną trochę to monitorować i pracować z tym jako wsparciem, a zrzucą to po prostu na barki tego rozwiązania.
+ Wiesz, ja nigdy nie byłem fanem takiego typowego vibe-kodingu, tak bym to nazwał, że po prostu nawet nie masz przemyślanego tego, co chcesz zrobić, tylko po prostu nawalasz na ślepo kodem.
+ Może to jest fajne nawet jeżeli robisz jakiś prototyp, ale już taki gotowy produkt jest o wiele trudniej w taki sposób dowieźć, więc jak najbardziej się zgadzam.
+ Dlatego z jednej strony cieszy mnie to, że ilościowo zaczęło to rosnąć, czyli coraz więcej osób wykorzystuje.
+ Z drugiej strony, że ta jakość też znacząco się poprawia praktycznie z każdym modelem, z każdą jakąś tam modyfikacją, sposobu w jakim pracujemy z tymi narzędziami.
+ Natomiast mnie dalej widzę i to w szczególności czy to naszych klientach, czy ogólnie ludźmi z branży, z którymi rozmawiamy, że taka świadomość w jaki sposób dobrze to jaj wykorzystywać w organizacji,
+ w swoim takim SDOC, w takim procesie developmentu, to jest raczej znikoma. I większość firm, z którymi do tej pory w zeszłym roku spotkaliśmy się, bo oczywiście na początku roku to nikt nie chciał używać AI.
+ W połowie roku zaczęły pojawiać się firmy, które zaczęły chcieć używać AI, ale większość z nich te, które zaczęło właśnie tak od połowy roku, no to po prostu rzuciła swoim developerom wszystkie możliwe narzędzia,
+ które są na rynku i powiedzieli, tu macie narzędzia, używajcie co chcecie, robicie.
+ I ma być szybciej i taniej.
+ No dokładnie, ma być szybciej i taniej. Nie musi być lepiej, ale żeby było szybciej.
+ To niestety w wielu przypadkach ten eksperyment tak naprawdę nie daje nic poza większym rachunkiem dla finansów, dla działów developmentu.
+ Więc myślę, że to jest trochę koszt pewnej takiej ewolucji, przynajmniej na razie, że to uporządkowanie przyjdzie później.
+ Natomiast sam fakt, że powiedziałbym, mentalnie wszyscy zaczęli się otwierać na wykorzystywanie tych narzędzi, bo ja jednak, wiesz, pamiętam początek roku, kiedy był totalny hate na to, że AI nie, nie, nie.
+ Po co mi to? Ja tego nie wykorzystuję. Gdzie teraz jesteśmy AI Assisted? No jasne, że używam.
+ Tak, tak, tak. No ja się zgadzam jak najbardziej. No to jest właśnie to, co też mówiłeś i to, co rozmawialiśmy też przed odcinkiem, że no na początku roku klienci to w ogóle nie chcieli, nie chcieli o tym słyszeć.
+ Przecież 95% naszych klientów nie chciało pozwolić nam wykorzystywać AI w projektach, gdzie obecnie to jest na odwrót.
+ Dokładnie, to jest 5% miejsc.
+ Nie pozwala nam, a 95% to wręcz mówi "Hej, pokażcie nam jak to używać".
+ Dokładnie, dokładnie.
+ I więc ta zmiana jest naprawdę ogromna.
+ No dobra, co następne?
+ Dużo tu gadaliśmy o automatyzacji, pamiętam, właśnie o jakichś takich tematach, że coraz więcej takich narzędzi, low-code, no-code, prawdopodobnie będzie wykorzystywane w procesach, żeby, nie wiem, pewne rzeczy odciążyć.
+ Tam wiem, że my tutaj bardzo często ta nazwa N8N pojawiała się.
+ No i widzę, że to narzędzie, przynajmniej po takich naszych zapytaniach, które do nas trafiają, po pierwsze pojawia się coraz częściej wśród takiego staku klientów, a po drugie nawet nasi obecni klienci zaczęli się zastanawiać, czy ma to sens.
+ I widzę po prostu taki pewien trend, te narzędzia, właśnie workflow automation i tak dalej, znalazły sobie pewną ciekawą niszę, też powiązaną z AI-em, żeby właśnie być takim orkiestratorem, nie tyle dla jakichś tam procesów typu "Pobierz coś za Rokusza i wrzuć do bazy", tylko tak naprawdę procesów całych budowania swego rodzaju wyspecjalizowanych agentów do konkretnego zadania,
+ albo może sobie po prostu bloczkami powiedzieć "Tu zrób to, tu zrób to, tu zrób to", do tego stopnia, że widzę, że to, co zrobiło N8N zaczęły kopiować wszystkie inne firmy zajmujące się AI-em, na przykład ten słynny pod koniec roku wydany Agent Builder od OpenAI-a, który w sumie jest N8N-em.
+ Tak, zgadzam się. Ja też trochę się bawiłem tym N8N-em, bawiłem się dużo też make-iem. Te rozwiązania do takich rzeczy nawet już, powiedziałbym, biurowych, to jest po prostu game changer.
+ Widziałem u jednego z naszych klientów całe MCP, czyli tak naprawdę API, z którym komunikuje się, normalnie wystawiony endpoint i tak dalej, całe MCP postawione na N8N, które działa na poziomie enterprise, naprawdę na poziomie enterprise, z dużym ruchem, z ciągłymi zapytaniami i radzi sobie bardzo spoko.
+ Oczywiście nie mówię, że to jest tak, że pełne rozwiązanie jest postawione na N8N, bo dużą część rzeczy robimy magicznymi bloczkami, tu jest bloczek, ale odpal kod w naszym API, natomiast cała reszta.
+ Dużo jest też takich rzeczy, które po prostu out of the box, jak zapytania do OpenAI, zapytania jakieś tam orkiestracje związane z KYC, jakieś integracje, praktycznie z automatu jesteśmy w stanie zrobić przez to narzędzie o wiele szybciej niż do tej pory byliśmy w stanie.
+ No i tak, i zaczynasz sobie wiesz, budować rzeczy z N8N, żeby mieć mniej pracy, a finalnie po prostu kończysz z monitorowaniem pracy N8N, żeby sprawdzić, czy wszystko dobrze działa.
+ Natomiast żeby nie było, mieliśmy też parę wyzwań, chociażby związane ze skalowalnością, w którymś momencie potrzebowaliśmy dosłownie swoją własną instancję N8N setupować, wykupić licencję enterprise, żeby mieć tam wyższe możliwości.
+ No bo nie jest to wcale takie sto procentowo kolorowe, jeżeli chodzi o wykorzystanie na naprawdę dużą skalę. Więc tu trzeba po prostu pewne świadomości, takich ograniczeń, wydajności mieć i rozumieć w jaki sposób można to obejść.
+ Więc tych, którzy by chcieli zbudować ogromny silnik płatności na N8N, to tak uważajcie, da się, ale wymaga niezłego rozplanowania, natomiast jeżeli chcecie zbudować po prostu jakiś prosty silnik przetwarzania, jakiś danych, zbudować jakiegoś prostego agenta AI-owego, to naprawdę może fajnie działać.
+ W szczególności patrząc na to, jakie mechanizmy zaczęli po prostu dodawać, dla mnie tam cały nacisk, jaki położyli właśnie na możliwość budowania takich agentic workflows, to jest niesamowita rzecz, bo oni byli jednym z pierwszych systemów, gdzie w obrębie ich własnego ekosystemu mogłeś sobie testować prompty, mogłeś sobie weryfikować różne wersje swoich agentów.
+ Miałeś tak naprawdę taki pełny development lifecycle AI-owego agenta, AI-owego workflow, coś, co wtedy wcale nie było takie oczywiste.
+ Pamiętam, my w jednym projekcie to musieliśmy setupować od zera promptwu albo jakieś inne narzędzia właśnie po to, żeby mieć te mechanizmy porównywania jednego prompta na wielu modelach na przykład.
+ Więc znaleźli sobie niszę.
+ No i bardzo dobrze mi to wychodzi także obsługa tego, nie? To jest super.
+ Natomiast zaczęliśmy temat agentów, o tym też gadaliśmy w zeszłym roku, że będzie taki pewien shift z typowych czatów na agentów.
+ Czyli zamiast po prostu wykorzystywać AI jako bardziej rozbudowaną bazę wiedzy, to AI po prostu będzie dostawać coraz więcej takich konkretnych, wyspecjalizowanych zadań.
+ Mikrosawisy takie.
+ No trochę tak, trochę tak.
+ I już wtedy mówiliśmy, że właśnie ten agentik AI to zacznie być takim coraz większym trendem.
+ No i nie ukrywam, w zeszłym roku to praktycznie wszyscy klienci, którzy do nas przychodzili z pytaniem o AI, no to właśnie chcieli mieć konkretnego agenta.
+ Nie, po prostu nie budujmy tutaj raga, nie budujmy asystenta, który odpowiada na jakieś konkretne pytania.
+ 30 stron na prompt, żeby wiesz, żeby tylko to obsłużyć, tylko jednak małe, małe zadania.
+ Tak, tylko właśnie bardzo wyspecjalizowany obszar, nie wiem. To jest agent, który będzie pozwalał nam robić analizę finansową dla takiego i takiego przypadku.
+ To jest agent, który będzie pozwalał nam weryfikować, czy dane firmy, które do nas trafiają rzeczywiście są walidne, czy taka firma istnieje i tak dalej.
+ I po prostu zaczęliśmy wirtualizować pewne role do tego stopnia, przecież, że obecnym takim sercem AI Assisted Coding to przecież są agenci.
+ Że masz wyspecjalizowanego, nie wiem, agenta do planowania, agenta do analityki biznesowej, agenta do robienia architektury, agenta do implementacji.
+ Każdy z nich ma troszkę inny mindset, ma inne reguły, sposoby pracy, tylko po to, żeby to było bardziej zoptymalizowane i efektywne.
+ No tak, ale to jest dokładnie to, o czym rozmawialiśmy, żeby korzystać z tego AI jak z narzędzi.
+ I to jest nic innego jak właśnie wyspecjalizowanie tego narzędzia, nie wiem, śrubokrętem nie będziesz wbijał gwoździa, nie?
+ Ale dokładnie tak jest, do niedawna tak naprawdę AI dla nas to był po prostu młotek, młotek był fajny.
+ I robiliśmy wszystko młotkiem, nie?
+ Tak, robiliśmy wszystko młotkiem. Tutaj, nie wiem, chcesz placek sobie tam rozwalczyć, to co robisz? Młotkiem.
+ Da się, da się. Czy jest to efektywne? Nie. Czy działa? Trochę.
+ Natomiast widzimy coraz bardziej ten kierunek tej zmiany. I to myślę, że jest bardzo dobry punkt zaczepny, żeby przejść do tematu, co nas czeka w tym roku tak naprawdę.
+ Myślę, że ten rok to będzie bardzo ciekawy rok z pod względem właśnie takim AI-owym, bo jak dla mnie zeszły rok to był wielki test hype'u, testowania różnych rozwiązań, różnych możliwości.
+ A powoli w tym roku będziemy wchodzić w taki stabilizację, już określanie, ok, AI tu się sprawdzi, tu się nie sprawdzi.
+ Tak, używanie tego z głową, nie? W sensie no przetestowaliśmy, tu wiemy, tu nie wiemy, ok, to jest spoko, na tym można mieć kasę, na tym trochę średnio i tak dalej.
+ No tak, ten rok faktycznie będzie bardzo ciekawy dla nas, ale powinien być też dużo spokojniejszy.
+ Myślę, że będzie dużo spokojniejszy, nie? No są pewne rzeczy, na które pewnie warto zwracać uwagę, pewne takie trendy, które już teraz możemy zauważać.
+ Przykładowo to, co wspomnieliśmy, powiązane z AI Assisted Coding, nie? Że w zeszłym roku no to te narzędzia zaczęły bardzo szybko ewoluować, coraz więcej osób zaczęło je wykorzystywać.
+ No i to do tego stopnia, że ja się bardzo zdziwię, jeżeli w tym roku praktycznie, nie wiem, w 60-70% ofert pracy jednym z wymagań nie będzie umiejętność korzystania,
+ czy to z Cloda, czy, nie wiem, z Anti-Gravity, czy z Copilota, generalnie z jakichś takich umiejętności wykorzystywania AI w developemencie, nie?
+ Zgadzam się jak najbardziej. I w ogóle znajomość rozwiązań AI, bo to, w którym kierunku to wszystko idzie, to też mi się wydaje, że każda z tych firm, które robią AI,
+ będą się specjalizowała po prostu w swojej bajce, nie? I wiesz, i ta świadomość, kto z czego albo który model AI-owy najlepiej w jakim rozwiązaniu wykorzystać,
+ to będzie rzecz, która będzie bardzo, bardzo ważna.
+ To już teraz, wiesz, to jest właśnie taki drugi trend, który bym powiedział, nie? Że właśnie te specjalizacje, bo jedno to oczekiwanie od ludzi, że będą mieli po prostu doświadczenie,
+ ale drugie to właśnie, że te duże firmy OpenAI, Google, Anthropic, no, gdybym, gdybym, myślę, że gdybym przeszedł po losowych developerach
+ i się zapytał, która firma najbardziej kojarzy ci się z wykorzystywaniem AI w software developemencie, to większość powie Cloud, czyli Anthropic, nie?
+ I widać po prostu, że Anthropic swoimi działaniami, wszystkimi, inwestycjami właśnie w ten obszar, oni o wiele mniej inwestują w, na przykład, w Clouda jako chat obecnie, nie?
+ Tak, tak, tak.
+ Niby to mają, nie? Ale tam nie ma jakichś dużych inwestycji. O wiele większe inwestycje widzę właśnie w takie, w Cloud, Code jako CLI.
+ Niedawno pojawił się nowy agent, który jest właśnie do takich rzeczy ogólnych, czyli typu, nie wiem, może ci pomóc ze schedule'owaniem maili itd.
+ Ale to jest tak naprawdę Cloud Code dla nie-developerów, nie?
+ Tak, tak.
+ To nie jest podpięcie, nie wiem, sprawienie, że wszyscy powinni siedzieć na Cloud chacie czy tam Cloud desktopie, tylko, że właśnie dalej są bardziej wyspecjalizowane pewne obszary.
+ I teraz, moim zdaniem, idziemy w kierunku, gdzie Anthropic po prostu będzie znany jako ta firma, która automatyzuje procesy biznesowe, takie codzienną pracę, czy to development, czy właśnie inne rzeczy.
+ A dla odmiany OpenAI widać, że idzie bardziej w komercjalizację rozwiązań, nie? Ten ich agent e-commerce, czyli tak naprawdę jak sprzedawać z poziomu czata GPT, albo słyszałem, że niedawno zaczęli reklamy wprowadzać do czata.
+ Więc tutaj widzimy trochę zamach na Googla. Ale to widać po prostu troszkę ten kierunek, nie? Google analogicznie, wiem, że ma szereg różnych rozwiązań, czy to właśnie standardy pod płatności z pomocą AI,
+ standardy pod te e-commerce'owe, produktowe rozwiązania. Ale to widać, że zarówno OpenAI, jak i Google bardziej idą w kierunku product, biznes, niż dawaniu narzędzi do kodzenia.
+ Jasne, wiem, że Google dało anti-gravity, ale wierzcie mi, jak dobrze poszukacie, to Google ma już trzy podobne rozwiązania do kodzenia, z czego dwóch to prawdopodobnie większość z nas nawet nie kojarzy,
+ bo mieli już edytor do kodzenia, co więcej Firebase Studio było też stworzone właśnie jako edytor w AI First.
+ No tak, no i właśnie wydaje mi się, że też od czy to developerów, czy to product ownerów itd. też będzie wymagana ta wiedza właśnie, nie?
+ Już nawet nie mówię o samym de-developmencie, tylko z których rozwiązań AI-owych powinniśmy korzystać w naszym projekcie, produkcie, albo czy to jest możliwe do wykonania, nie?
+ To się będzie pojawiać, nie? Nie wiem, teraz developer musi wybrać jaką bazę danych chce używać, nie wiem, do finansów, do jakichś eventów itd.
+ A tutaj jeszcze dojdzie ta warstwa taka, dobra, ale żeby zrobić to rozwiązanie, to najlepszym tutaj, nie wiem, modelem będzie to i to, nie?
+ To jest jedno, a drugie to też wydaje mi się, że developerzy będą coraz mocniej musieli śledzić te standardy, które wchodzą do AI.
+ I to właśnie będzie moim zdaniem miało miejsce w tym roku, bo do niedawna to wiesz, nie dało się zrobić niczego na czacie GPT, albo na clod czacie, nie dało.
+ Po prostu jedyne co mogłeś zrobić, to połączyć swoje API tak, żeby ci tam, nie wiem, w czacie coś proponowało, nie?
+ Wchodzimy teraz w rynek, że po pierwsze MCP się ustandaryzowały, krótkie słówko.
+ Albo ustandaryzowuje.
+ Tak, widzę, że Andrzej tutaj bardzo ćwiczył.
+ Z tu z powyłanymi nogami człowieku.
+ Ewidentnie widzę, że to jest ta lekcja, którą powinienem odrobić przed każdym odcinkiem podcastu.
+ No ale właśnie te standardy zaczęły tutaj się pojawiać.
+ I jak dawniej tego MCP nie było i nie można było zbudować czegoś, co tak naprawdę ten, nazwijmy to domyślny agent będzie zawsze mógł wykorzystywać, tak teraz to już jest.
+ I typy projektów, które coraz częściej u nas się pojawiają, to jest na przykład zbudowanie MCP.
+ To nie jest budowanie API, to jest kompletnie inna odnoga.
+ Pomimo, że to dalej jest back-end, no to sorry, ale ta różnica jest dość istotna w sposobie, jak to powinno działać, jak architektonicznie to powinno wyglądać.
+ I w świecie, który myślę, że będzie powoli nadchodzić, to właśnie te MCP-ki to będzie dość istotna karta.
+ Do tego stopnia, że już teraz pojawiło się kolejne tam, pewien nazwijmy to, spin-off MCP, MCP UI, czyli tak naprawdę ten myk, że chat GPT czy cloud chat mogą pełnoprawne aplikacje front-endowe odpalać w ramach swoich czatów.
+ I to moim zdaniem będzie kolejny krok. To jest kompletnie inny typ aplikacji, które budujemy.
+ Tak, no i tu jest takie właśnie już podejrzenie. Czy zbliżamy się do tego momentu, gdzie jednak przerzucimy się z tej przeglądarki bardziej na interfejs czata? Czy to jeszcze jest...
+ Wiesz co, wydaje mi się, że jeszcze brakuje nam medium, które to pozwoli zrobić. To jest trochę hipotetyczne, ale ja trochę nie wierzę, że tak długo jak jesteśmy na telefonach albo na komputerach, to odejdziemy od przeglądarki albo jakichś innych narzędzi tylko po to, żeby sobie gadać z czatem.
+ To, co moim zdaniem to zmieni, to są tylko dwie rzeczy. Po pierwsze, albo musielibyśmy zmienić też interfejs i ja wierzę w to, że w którymś momencie, nie wiem czy to będą te magiczne okulary, które w końcu ktoś coś zbuduje, czy to będzie jakiś inny mechanizm, który pozwoli nam odejść od przeglądarki jako takiej.
+ W zamian za to będziemy mogli sobie wyświetlać konkretne rzeczy na zawołanie, które potrzebujemy w tym danym momencie, nie wiem, coś w stylu właśnie tych widgetów z MCP. Albo, że przejdziemy na interfejs, jak przejdziemy na interfejs bardzo głosowy, bo wierzę, że na komputerze moglibyśmy takie fajne rzeczy robić, ale wtedy bardziej bym oczekiwał, że mam interfejs głosowy, żeby nie musieć klikać, bo jak mogę klikać, to ja szybciej... Wcale nie jest tak, że szybciej coś powiem niż napiszę, bo...
+ Piszę w wersji skróconej, nie, pyk, pyk, pyk, koniec, nie, a mówię w wersji bardzo rozbudowanej zawsze, nie.
+ Tak, no tu jeszcze dochodzi ten aspekt tego, że jak już przechodzimy na ten interfejs umówiony, bo ja się przyznam, że ja często korzystam z tego interfejsu umówionego z czatem, czy to jadąc autem, czy gdzieś tam wiesz...
+ Ale właśnie widzisz, mówisz w specyficzne sytuacje, nie?
+ Tak, tylko wtedy właśnie odpowiedź dostaje też głosowo, nie, albo jak się z dzieckiem o coś sprzeczam, no to wtedy wołamy czata na pomoc i żeby wiesz, nie trzeba było czytać, no to pytamy się i tak dalej.
+ Ale właśnie ta odpowiedź, to jest klucz, nie, że ja bym się nie chciało trochę mówić do czata, a potem czytać, wiesz...
+ Tak, ale dokładnie o tym i chodzi, wiesz, dla mnie to, co ja miałem na myśli, to, że żeby to miało sens, w sensie, żebyśmy zaczęli naprawdę omijać czat, to po pierwsze musi być ta sytuacja.
+ Sytuacja, kiedy mówisz, bo nie wiem, masz ręce zajęte albo nie chcecie się czegoś robić i teraz ta odpowiedź znowu musi być też głosowa i jedyne co, to zakładam, że wersja jest wizualizowana i właśnie to uważam, że to jest fajne w MCP,
+ że mogą do tego, co jest mówione, dodawać pewne aspekty, które na przykład "hej, tu masz tą wizualizację tego i tego".
+ Tylko żeby to działało, to nie wiem, na przykład w samochodach to raczej wątpię, że nie może ci się wyświetlać na tym ekranie po prawej stronie, tylko musiałbyś to mieć gdzieś przed sobą, nie wiem, na masce czy coś.
+ To jest właśnie, wiesz, dyskusyjne, bo nie możesz korzystać z telefonu, ale masz w aucie wielki tablet, po którym klikasz, żeby zmienić temperatury.
+ Dokładnie, ale dlatego mówię, że obecnie to jak... nasze obecne standardy i mechanizmy działania są stworzone pod kompletnie inny tryb pracy niż to, co nam teraz to daje.
+ I dopóki to się nie zmieni, to uważam, że dalej będziemy korzystać z tych rzeczy dokładnie tak samo.
+ Tak, tylko właśnie tu pytanie jest, czy to nie jest ten moment, no bo teraz zobaczmy do czego wykorzystujemy przeglądarkę. Nie mów już tam o specyficznych aplikacjach itd., ale nie wiem, szukamy czegoś w Google itd., który tak już AI podpowiada.
+ Potem przychodzimy na jakąś stronę, zbieramy te informacje, czy nawet do czytania jakichś newsów, czegokolwiek.
+ I pytanie właśnie, czy albo ile rynku ten interfejs czatowy zabierze, wyświetlając też różne rozwiązania już od razu u siebie z jakimś tam UI-em.
+ Znaczy ja mogę wskazać taki rynek, który uważam, że będzie... Mam taką teorię, że w ciągu najbliższych dwóch lat bardzo znacząco zmieni się rynek OTA, czyli Online Travel Agencies.
+ I moim zdaniem to będą jedni z pierwszych klientów albo Chata GPT, albo Cloda, od strony takiej, że będą chcieli, żeby ich usługi pojawiały się tam, bo już teraz ja coraz częściej nie wchodzę...
+ Prawdopodobnie gdybym mógł, to szukałbym lotów już teraz na czacie GPT, a nie na iSkyju, czy jakimś tam Skyscannerze, bo to jest po prostu upierdliwe.
+ Takie rzeczy właśnie typu... Znajdź mi Ubera z punktu A do B. Im bardziej będę mógł to robić, po prostu kliknąć w słuchawkę i powiedzieć "hej, potrzebuję Ubera do rodziców" na przykład.
+ To by było super.
+ I nagle tutaj magia już opłacone wszystko. Twój Uber taki i taki numer tutaj.
+ No to zobaczymy, bo teraz Gemini się połączyło z Apple'em i Gemini będzie jak asystent głosowy na iPhone'ach, więc jestem ciekawy, czy ponoć ma być bardzo głęboka integracja.
+ Moim zdaniem jesteśmy bardzo blisko od tego biorąc pod uwagę, że Charge GPT ma bardzo dużo integracji. Już teraz ma integrację z Booking.com'em. To znaczy, że jestem w stanie powiedzieć "znajdź mi hotel do Paryża" w takim terminie i automatycznie to się podzieje.
+ Myślę, że teraz brakuje nam tylko tego elementu płatności, który też już jest na tapiecie, więc jeżeli to wejdzie, to jesteśmy bardzo blisko od tego, co ja sobie wyobrażam, że może w ciągu najbliższych dwóch lat mieć miejsce.
+ I nie zdziwię się, jeżeli to będzie miało już w tym roku miejsce. To jest taki long shot, naprawdę long shot, ale jeżeli za rok się spotkamy i to wejdzie, to naprawdę sobie spiszę w CV, że jestem tym, wróżbitą.
+ Ja mam pomysł na kolejny biznes, że powinni mieć wszyscy jeden zintegrowany system urlopów i wtedy jak sobie wrzucasz tylko urlop w tym, w pracy, to od razu Charge GPT do Ciebie pisze "hej, masz urlop w tym i w tym terminie", a mówisz, że chciałbyś jechać do Paryża. Znalazłem Ci hotel w super cenie.
+ I mówię, wszystko jest przed nami, natomiast właśnie to jest to, żeby to działało, to muszą też być odpowiednie aspekty spełnione, bo ja na przykład, jak byłem w Korei, to tam w autobusach, w mecze wszyscy używali dosłownie czata GPT.
+ Mieli na telefonie i naprawdę używali, nie używali Google'a. Tylko nikt z nich, nie wyobrażam sobie, żeby wykorzystywali to w taki sam sposób, gdyby mieli mówić.
+ Ja na przykład sobie bardzo cenię prywatność i ostatnią rzeczą, którą chciałbym, żeby miała miejsce, to mówię "Chan GPT weź mi tam sprawdź".
+ Możesz mu nadać jakieś imię, nie musisz mówić "Chan GPT, hej Marek".
+ Marek weź sprawdź mi to i to.
+ I mnie było przypadkowe, chciałem to mówić.
+ Ale sam ten aspekt mówienia, dlatego ja trochę nie wierzę w wielu aspektach w Interface mówiony, natomiast jednocześnie widzę, że coraz bardziej idziemy w tym kierunku,
+ głównie przez to, że zmienia się nasz sposób wykorzystywania właśnie, czy to telefonów, czy wchodzą nowe rozwiązania, które kiedyś byśmy wszyscy zhejtowali,
+ jak na przykład te raybany od mety, kiedyś wszyscy by to hejtowali, jak to jest prywatne i tak dalej.
+ A teraz tych okularów jest po prostu tyle, że to jest masakra.
+ A teraz już chyba 5 firm to robi, nie?
+ No właśnie widziałem ostatnio z targów tych, co są w Las Vegas, że tam jest po prostu kilka firm, które to robią i tylko brandują innymi tymi.
+ Tak.
+ No to jest masakra, nie?
+ No bo tak naprawdę to jest tylko i wyłącznie urządzenie, nie?
+ Tak.
+ Trzeba do niego zrobić sobie software już samemu, ale ty masz urządzenie, które ma tylko wyświetlać obraz, nie?
+ Dokładnie, ale im lepsze to urządzenie będzie, tym więcej prawdopodobnie właśnie tych aspektów zmiany sposobu działania z AI-em,
+ czyli właśnie mówienie, czyli właśnie mcpy i tak dalej, wyświetlanie pewnych rzeczy, to zacznie wchodzić jako mainstream, nie?
+ Kwestia po prostu, jaka będzie cena tych urządzeń, jak bardzo one się rozpropagują i jak bardzo będą odpowiadać grupie takiej docelowej, nie?
+ Bo to, co kiedyś w zeszłym roku to tam pokazywali jakieś takie pierdółki, że tutaj ci zawieszka, która ci na ręce coś wyświetla.
+ No sorry, no to nie jest to, nie?
+ Ja żyję w świecie raportu mniejszości.
+ Ja chcę być tym Tomem Kruzem, który tutaj macha rękoma i wiesz, wszystko się dzieje, nie?
+ To albo w drugą stronę i wszyscy będziemy się wczepiać, wiesz, w mózgu, czipy od rona.
+ To cyberpunka nie wierzę. Ja jestem na etapie okularki, są spoko, ale czipy już nie.
+ No ale wiesz, dużo właśnie o tym AI-u, nie? Ale on też ma swoje negatywne trochę strony.
+ Tutaj zapewne wielu z nas słyszało słynną historię Tailwinda.
+ O, świeć Panie nad jego duszą.
+ No bo jednak ten rozwój AI-a coraz bardziej zaczyna uderzać w przeróżne rozwiązania open source'owe.
+ Z jednej strony niektórzy na tym dużo wygrywają, na przykład Ban, który został kupiony przez Anthropica.
+ No ale Ban od założenia nie był, nie wiem, firmą, która celowała w zyski. To był prawdziwy open source, nie?
+ Natomiast Tailwind jednak był firmą, która...
+ Tak, tak. Oni mają tą wersję płatną swoich komponentów i tak dalej, które tak naprawdę są już teraz nikomu niepotrzebne, bo AI je zrobi just like that, nie?
+ No dokładnie. I wiesz, coraz częściej mam takie wyrażenie, że AI coraz bardziej będzie uderzać właśnie w te modele biznesowe open source'ów.
+ I nie zdziwię się, jeżeli w tym roku będzie jakaś rewolucja, jeżeli chodzi o sposoby działania tych systemów.
+ Już w zeszłym roku dużo się mówiło o tym, jak działają publishersy, czyli tam firmy specjalizujące się w kontencie, w newsach i tak dalej.
+ To nie jest przypadek, że te firmy zaczęły wszystkie wdrażać na potęgę paywall i coraz więcej zaczęło korzystać.
+ Jest taki magiczny feature Cloudflera, anty-AI bot.
+ I tak się sprawdza, jakby chciało, nie wiem, czasami, no ale...
+ Tak. To będzie wojna, w to w ogóle będzie ciekawy rynek rodem z deepfake'a 2.0, nie?
+ Natomiast firmy będą chciały bronić swojej wiedzy coraz mocniej i będą chciały, że ok, jeżeli nie mogą bronić, to chociaż dostawajmy za to kasę.
+ I już teraz wielu publisherów próbuje się dogadywać z tymi właśnie dużymi korporacjami, że skoro chcecie nasze dane, to spoko, my wam je damy, ale tutaj rachuneczek.
+ Nie zdziwię się, jeżeli ten model coraz bardziej będzie wchodzić w open source.
+ Że firmy, które w szczególności, które oferują consulting, jeżeli dalej będą chciały go oferować, to będą chciały się zabezpieczyć.
+ I na przykład to może oznaczać, że dokumentacja jest dostępna tylko za opłatą.
+ Tak. To, ale tu bym jeszcze popatrzył na drugą stronę medalu, że też mi się wydaje właśnie ten przykład tego bana, o którym powiedziałeś i Antropica.
+ Nie wiem, czy dopiero teraz, wiesz, 2025 rok i big techy stwierdziły, hej, hej, połowa naszych rozwiązań jest oparta o open source'y, nad którymi nikt nie panuje.
+ To może jednak połóżmy na tym trochę łapę, nie?
+ Pytanie, czy to jest, wiesz, czy to w tą stronę też nie uderzy, że jednak te big techy będą chciały trochę te open source'y właśnie kupić,
+ kontrolować, skoro opierają na tym, wiesz, połowę swojego biznesu?
+ No dokładnie, bo tutaj taki kontekst dla naszych słuchaczy.
+ Ban został kupiony, czyli ban taki konkurencyjny runtime dla node'a, który jest kompatybilny z node'em.
+ Został kupiony przez Antropica, głównie przez to został kupiony przez Antropica, bo duża część biznesu Antropica bazuje właśnie na banie,
+ a to oznacza, że w razie, gdyby robi jakieś grube zmiany albo coś tam się posypało, no to to zagraża istnieniu ciągłości cloda.
+ Więc co robimy? Zabezpieczamy się.
+ Tak, tak. No i panujemy nad rozwojem, panujemy nad jakimiś wyczerami, które są nam potrzebne i tak dalej.
+ No dokładnie. I wiesz, to było fajne dopóki, nie wiem, Meta miała Reacta, Google ma Angulara.
+ Tam każda z tych firm miała jakieś swoje rzeczy, nad którymi panowała i jak większość ludzi używa tych rozwiązań, to jest spoko.
+ Po czym okazuje się, że te mniejsze firmy, mniejsze libki też są bardzo często wykorzystywane.
+ No i okazuje się, że to już nie jest takie spoko, jeżeli tam nie mamy swoich macek odpowiedzi daleko.
+ Więc ja się nie zdziwię też, jeżeli właśnie tych akwizycji będzie więcej.
+ No to będzie ciekawy rok dla open source'ów na pewno.
+ Raz utrata przychodów gdzieś tam właśnie ze sponsoringów i jakiejś konsultacji, a druga właśnie big techy, które będą patrzeć na te firmy.
+ To jest właśnie to, że duża część tych open source'ów jednak bazowała na tym, że
+ w zamian za to, że dajemy wam wersję open source, to jeszcze dajemy wam wersję płatną, która ma jakieś lepsze komponenty i tak dalej.
+ Ale co jeżeli zbudowanie tych lepszych komponentów zajmuje teraz dwie godziny,
+ zamiast tam tygodni pracy i może ci to zrobić AI w tle, jak sobie tam popijasz kawkę i odpisujesz na maile,
+ to znacząco zmienia tak naprawdę podejście.
+ A niech ktoś jeszcze te, wiesz, płatne komponenty użył gdzieś, leżą sobie na publicznym repo,
+ no to po prostu będą zrobione nawet 1 do 1 przez tego AI'a, nie?
+ No niestety tak może być, nie? I tutaj jest dużo takich właśnie obszarów.
+ To jest też właśnie związane myślę, że z kolejnym trendem, którym możemy zauważyć,
+ że coraz bardziej firmy będą pchać w AI w takiej kierunku brania odpowiedzialności za to, co AI robi, nie?
+ Bo na razie byliśmy trochę na takim etapie, że no to zrobiło AI, zawsze jest ta parafka, to zrobiło AI, nie?
+ Ale myślę, że z tym albo już nawet w przyszłym roku to totalnie przestanie mieć znaczenie.
+ Nikt z nas nie będzie patrzeć na to, albo nie będzie nas interesowało, czy to zrobiło AI czy nie.
+ Zostało to zrobione, nie?
+ No to się pojawią logi wszystkich agentów i tak dalej.
+ Jak wiesz, zawsze musieliśmy mieć logi z API i tak dalej, żeby wiedzieć, co tam się działo,
+ no to tu też powinno powstać jakiś standard i ułożenie tego, żeby mieć te logi z AI'a, nie?
+ W Europie technicznie mamy ten AI Act, który m.in. coś takiego mówi, nie?
+ Że w konkretnych zastosowaniach muszą być konkretne rzeczy spełnione.
+ Im bliżej to jest medtechów, intechów, tym bardziej jest to restrykcyjne.
+ Jeżeli to są jakieś proste czaty, to tam w ogóle jest powiedziane, że musimy wiedzieć, że gadamy z AI'em od samego początku, nie?
+ Zobaczymy, jak firmy będą to wdrażać, bo tak naprawdę pod koniec chyba zeszłego roku już niektórzy musieli to zacząć,
+ a chyba ten rok to jest właśnie moment, kiedy praktycznie wszystkie rozwiązania AI'owe europejskie muszą spełniać te konkretne wytyczne.
+ No i tam m.in. są rzeczy typu, że musi być pełny log promptów, które zostały odpalone.
+ Musimy tak naprawdę bardzo dobry taki governance, żeby potrafić odpowiadać na wszystkie pytania
+ w związku z jakimiś tam problemami związanymi z użyciem tego narzędzia, nie?
+ Tak, 2.25, no to AI zrobiło i tyle, nie? To tak wyglądało, no teraz trzeba będzie jednak się z tym wytłumaczyć.
+ My nie pilnujemy tego, co to AI odpowiedziało, bo to AI.
+ Idźcie do OpenAI.
+ Teraz niestety już tak nie będzie, nie?
+ No ale fajnie to jest skalowało, nie? Bo właśnie ten 2.25 to jeszcze był taki...
+ Czy możemy to w ogóle, możemy tu w ogóle użyć AI'a, czy możemy to przepuścić przez OpenAI, przez czatę GPT itd.
+ Do tego, że w tym roku już raczej będzie takie no... A macie jakiś audyt do tego, żeby to integracji z naszym systemem?
+ Tak, znaczy moim zdaniem to pójdzie w tym kierunku i to biorąc pod uwagę właśnie wszystkie jakieś takie statystyki,
+ które jeszcze tutaj przed odcinkiem zbieraliśmy parę na bazie Gartnera,
+ że w przyszłym roku, znaczy w tym roku jest tak naprawdę zakładane, że około 40% enterprise'ów
+ będzie miało jakieś tam agentowe AI'owe wspomaganie swoich procesów.
+ I że to jest dość duży wzrost, bo...
+ No tak, ja tu mam gdzieś to nawet spisane, no 2.25 poziom to było poniżej 5%.
+ Ja dokładnie.
+ No więc to jest olbrzymi, olbrzymi skok, nie?
+ Wiecie, 35% więcej na poziomie enterprise'ów, jeżeli spojrzymy na startupy, to to pewnie jest jeszcze większe,
+ bo to najtrudniej właśnie wdrażać w tych większych firmach.
+ Oczywiście większość tych projektów pewnie padnie bardzo szybko,
+ bo się okazuje, że jest nieapropialne, że nie spełnia jakichś tam reguł jakości,
+ natomiast to pokazuje kierunek, w którym będziemy szli, nie?
+ Tych projektów AI'owych, takich właśnie, i to żeby fajnie to zobrazować.
+ Mówimy tutaj zarówno o projektach takich ML, czyli takim nazwijmy ten starego typu AI,
+ oraz projekty związane z LLM-ami, czyli tego nowego,
+ i jedne i drugie tak naprawdę bardzo mocno na tym zyskają i zobaczymy dokąd dojdziemy, nie?
+ Bo na pewno będzie tego więcej, widać po prostu ten ruch taki nawet u nas w biznesie,
+ jak praktycznie pamiętam na początku roku mało które zapytanie miało te magiczne literki AI.
+ Teraz jak nie ma to się dziwię.
+ Tak, tak, tak.
+ No i tutaj właśnie też jeszcze z tych raportów wynika to już od OpenAI'a,
+ że faktycznie te duże organizacje łatwiej im się wdraża nawet tego AI'a,
+ bo jakoś mają to ustrukturyzowane i tak dalej.
+ No i w zeszłym roku to 88% dużych organizacji zaczęło stosować AI'a
+ w co najmniej jakiejś jednej funkcji biznesowej, nie?
+ Oczywiście, że to potem wywalają i tak dalej,
+ ale większość firm po prostu to przetestowała chociażby, nie?
+ I sprawdziła czy w ich biznesie to będzie miało ręce i nogi.
+ I z takich fajnych statystyk jeszcze, które myślę Adam, że możemy potwierdzić,
+ te AI, które przynosi takie mierzalne korzyści w pracy, nie?
+ No to tutaj 75% pracowników raportuje, że faktycznie to AI poprawiło jakość lub tempo ich pracy, nie?
+ Często oszczędzając tam, nie wiem, 40 do 60 minut dziennie,
+ a u takich heavy userów nawet do 10 godzin tygodniowo, nie?
+ I jestem w stanie zaryzykować, że te statystyki mają sens,
+ patrząc po tym, jak u nas jest wdrożona AI w niektórych projektach.
+ Jestem w stanie powiedzieć, że tak jest.
+ Myślę, że nawet czasami może to być więcej,
+ tylko to zależy od tego, kto z tym działa.
+ Tak i od rodzaju użycia tego AI.
+ I jak został wdrożony, nie?
+ Bo to jest ten myl, o którym trochę wcześniej gadaliśmy też, nie?
+ Że większość na bazie naszych klientów, jak rzucamy ten temat wykorzystania AI,
+ no to większość powie "tak, wykorzystujemy",
+ ale jak zapytamy, co dokładnie robią, albo damy im pewne takie ramy, nie?
+ Gdzie poziom zero to jest pojedyncze osoby bawią się z AI,
+ a poziom cztery na przykład to jest, że ogólnie cało firmowo mamy przemyślany
+ cały software development life cycle od discovery po wszystko, nie?
+ To większość powie, że jest na takim poziomie 1-2 maksymalnie, nie?
+ Bo jednak mało kto ma przemyślany, naprawdę dobrze przemyślany ten proces,
+ jak takie AI wdrożyć, nie?
+ I nie mówię tutaj tylko o wdrożeniu tego w software development'cie,
+ ale ogólnie, nie? Że to nie jest tylko...
+ Jeszcze w zeszłym roku większość firm mam wrażenie, że zakładało,
+ że to jest taki win button, dajesz dostęp i plus 30%.
+ Pod koniec roku już widziałem, że większość zaczęła odkrywać,
+ że to nie jest takie rozwiązanie, że tam jednak dajesz te narzędzie,
+ ale to się też wiąże z odpowiednim przeszkoleniem, przygotowaniem procesów,
+ pokazaniem jak to robić, nadzorem, taką codzienną pomocą, nie?
+ My przecież jesteśmy świetnym przykładem.
+ Na początku jeszcze w kwietniu zrobiliśmy ten test copilotowy,
+ daliśmy ludziom copilota i w ogóle nie było widać, że to działa, nie?
+ Potem z metric wyszło, że mało kto w ogóle wykorzystywał.
+ Dopiero gdzieś tak od sierpnia, jak zaczęliśmy w to cisnąć, to zaczęliśmy...
+ Trzeba było z batem trochę nad ludźmi postać.
+ Ale dokładnie tak było, z batem tutaj jakieś pokazywać, jak to wykorzystywać,
+ promować pewnego rozwiązania, to był kawał robotyk, która musiała zostać wykonana,
+ tylko po to, żeby ostatecznie zobaczyć, że ludzie wiedzą, jak to używać,
+ wiedzą, jak z tym działać, nie?
+ Bo ten sposób wykorzystywania jest najbardziej istotny, a nie to, że masz narzędzie.
+ Tak, tak. I widzę po prostu, że firmy, w szczególności właśnie enterprise,
+ no to ta skala jest o tyle większa, że dla nich rozumieją, że te procesy są potrzebne,
+ ale często nie potrafią ich przeprowadzić na tym poziomie.
+ I to jest coś, co myślę, że w tym roku coraz więcej firm będzie chciało właśnie
+ być zewnętrzny consulting, pomocy wdrażania o uajowienie organizacji.
+ Tak, mi też się wydaje, że coraz więcej padają pytania, wiesz, jak się pojawia jakiś nowy,
+ nie wiem, CTO, CFO, ktokolwiek inny w firmie i robi sobie jakiś audyt wewnętrzny,
+ no to wiesz, jeszcze kiedyś to było pytanie, czy w ogóle używają AI-a,
+ a teraz są bardziej pytania typu, w ilu procesach już użyliście tego AI-a
+ i dlaczego tak mało, nie? Gdzie możemy to jeszcze zrobić, gdzie możemy jeszcze zaoszczędzić,
+ gdzie możemy przyśpieszyć pracę, zwiększyć jakość i tak dalej.
+ I to otwiera tak naprawdę taki wachlarz możliwości, gdzie właśnie te zapytania się będą pojawiać, nie?
+ Ale to też jest, wiesz, myślę, że dobre miejsce, żeby wspomnieć o pewnych wpadkach, nie?
+ Bo niedawno pojawił się taki fajny post chyba CEO albo CTO Salesforce'a.
+ Oni w którymś momencie bardzo mocno rzucili się na to, że zwalniamy całe call center.
+ Dajemy AI. No i niedawno pojawiły się przemyślenia po tej zmianie.
+ I między innymi wytłumaczenie, dlaczego w dużej części chyba tam 50 czy nawet 60% wrócili z powrotem do normalnego call center.
+ Bo są pewne rzeczy, pewne niuanse, których AI nawet jeżeli jest dobrze wyszkolone, to nie do końca spełni.
+ Natomiast jest świetnym doradcą osób, które w tym momencie rozmawiają.
+ I wiesz, dla mnie na przykład ten use case, gdzie, nie wiem, masz klienta, gadasz z nim, masz płynną rozmowę,
+ a jednocześnie po prawej stronie na żywo AI ci wyciąga konkretne informacje z kontekstu.
+ I mówi ci, nie wiem, ktoś wspomniał, że mam problem z taką i taką fakturą, to masz tą fakturę.
+ Nie musisz jej szukać, tylko już ją masz. Taki typu rzeczy. To potrafię uwierzyć, że to ma sens.
+ Natomiast jednocześnie widzę jak działają na razie te systemy takie AI mówionego.
+ Jeżeli to jest źle wdrożone, to to jest zabójstwo twojego biznesu po prostu.
+ Nie będę mówić nazwy mojego banku, ale próbowałem użyć chatu AI raz do rozwiązania problemu.
+ Tak mi ci się nie wskoczyło, że od tego momentu jedyny sposób komunikacji z moim bankiem, jaki jest, to telefoniczny.
+ Zgadzam się, też to przerabiałem. Już nawet pisałem do tego chata, połącz mnie z obsługą i tak dalej.
+ Generalnie wykorzystywanie AI w enterprise'ach to jest coś, co myślę, że teraz właśnie będzie rosło,
+ ale głównie przez to, że też regulacje zaczęły się pojawiać.
+ Enterprise bardzo mocno czekało na zielone światło od regulatorów, że to jest ok, że to jest bezpieczne.
+ W szczególności ten enterprise, taki, który znamy my, bo my jednak bardzo mocno pracujemy z organizacjami finansowymi, health techami.
+ Oni są dość specyficzni jeżeli chodzi o to, co mogą, czego nie mogą wykorzystywać.
+ Więc dopóki tak naprawdę nie ma jakichś takich ram, to jest ok, to nie jest, to jest dla nich trudne do tego stopnia, że często nawet nas się pytali.
+ Ok, to wykorzystujecie AI, tak, to jak dbacie o bezpieczeństwo?
+ Dokładnie.
+ I to były takie dwa powiązane ze sobą pytania i to dalej jest najpopularniejsza pytanie-odpowiedź.
+ Przypomniało mi się, co chciałem powiedzieć właśnie o tym, jak mówiłeś, o tym Salesforce'ie.
+ No jednak wydaje mi się, że my w świecie IT żyjemy w bardzo dużej bańce tego AI, nie?
+ A zapominamy też o tej reszcie społeczeństwa, które jednak w tej bańce jeszcze nie do końca siedzi.
+ I wdrażanie tych rozwiązań czasami dla osób, które są po prostu totalnie spoza bańki.
+ Bo taki Salesforce może, wiesz, Salesforce to jest tylko przykład.
+ Oni mają akurat klientów biznesowych i tak dalej, gdzie może myślą, że technologicznie też jest wszystko ok.
+ Ale jednak później i finalnie to jest weryfikowane przez to, że korzystają z tego też ludzie, którzy...
+ Dla nich ten AI to jest, wiesz, czarna magia, nie? Oni nie wiedzą, co tam się dzieje.
+ Nie mają pojęcia, jak z tym rozmawiać, jak z tego korzystać.
+ I wydaje mi się, że to też będzie taka duża praca tak naprawdę do włożenia właśnie po stronie tych dużych enterprise'ów,
+ które mają największy wpływ na kreowanie tego, jak tacy zwykli ludzie spoza technologii korzystają z rzeczy, które im oferujemy.
+ No, dlatego mówię. To będzie bardzo ciekawy rok. Ja w szczególności jestem ciekaw właśnie od tej strony takiej użytkowej.
+ Właśnie nazwijmy to mainstreamowania tych wykorzystania AI, bo to będzie, to może mieć bardzo duży wpływ na wiele biznesów.
+ Tutaj wspomniałem te OTA-y, ale oczywiście jest ich o wiele, wiele więcej.
+ I im więcej rzeczy będzie można i naprawdę będziemy robić przez Wasie narzędzia typu wykorzystujące AI,
+ no to może się okazać, że wiele biznesów skończy tak jak Stack Overflow. Ten wykres już jest słynny.
+ I powoli dochodzimy do momentu, kiedy pewnie Stack Overflow to w ogóle nie będzie miał sensu i przestanie istnieć.
+ No smutne. Natomiast jest to pewnego rodzaju ewolucja.
+ Tak, tak. Wychowani na Stack Overflow jeszcze są w 17.
+ No dokładnie. Za chwilę będziemy mówili, że wszyscy jesteśmy wychowani na czacie GPT.
+ Wiesz, ja jestem na etapie, na którym bycie w top 10 wyników Google przestaje mieć dla mnie znaczenie,
+ bo i tak klikam ten AI Samary na samej górze.
+ Dokładnie, dokładnie. To jest z pieniądzem wrzucone w błoto.
+ Więc no jest to ciekawy kierunek. Zresztą, no nie zdziwię się jak właśnie ta pogoń za tą komercjalizacją AI-a
+ nie doprowadzi nas do tego, że zmieni się cały, czy to rynek właśnie pozycjonowania, czy rynek...
+ To już się zmienia.
+ A to też słyszałem właśnie.
+ To już się zmienia, że już się robi te artykuły specjalnie pod AI-a, żeby były lepiej tam odczytywane i tak dalej.
+ Mają odpowiednią strukturę, bla, bla, bla.
+ I właśnie dlatego się nie będę zaskoczony, jeżeli coraz więcej rozwiązań technicznych będzie robione
+ też pod to, żeby osobny flow dla ludzi, osobny flow dla AI-a.
+ Żeby było coś dostosowane pod AI-a, żeby lepiej to funkcjonowało, tylko żeby to było odpłatne.
+ Czyli właśnie, nie wiem, taki onet, żeby dostawał kasę za to, że na ich artykułach, nie wiem, uczy się Gemini.
+ Więc moim zdaniem to będzie taki temat tego roku.
+ To albo mogą zrobić też tak, że ten chart GPT wyświetlić tylko część, a później będzie paywall,
+ dla który musieli zapłacić i ta kasa poleci do onetu.
+ Albo po prostu będzie można z poziomu chatu GPT w końcu robić te subskrypcje do newsów i będą to...
+ To w sumie byłoby ciekawy mechanizm.
+ Chętnie mi cię odpowiedział na to pytanie.
+ Jednak dane, które posiadam, pochodzą z płatnej wersji z serwisu onet na przykład.
+ Czy poszukać ci innej?
+ A to też był.
+ Czy mogli zapłacić 45 groszy za przeczytanie tego artykułu?
+ To też jest dobry myk.
+ W sumie tu napisz do Sama Altmana, że masz fajny powietrz na biznes.
+ I pyk. I wiesz, w karta podpięta, 50 groszy ściągnięte z artykułu, 5 groszy do onetu, 45 to Sama.
+ Ale to wymaga, żeby AI weszło w ten tryb, że potrafi płacić.
+ Im bliżej jesteśmy tego...
+ Tu będzie bariera psychologiczna moim zdaniem.
+ Będzie bardzo duża bariera psychologiczna, ale im bardziej wyjdziemy w to, im bardziej to zabezpieczymy,
+ to jest tak naprawdę odblokowanie kompletnie innego świata, jeżeli chodzi o możliwości AI.
+ Że to już nie jest research, tylko to jest tak naprawdę twój własny prawdziwy asystent.
+ Każdy będzie miał wtedy swojego własnego concierge'a, dostępnego w telefonie non stop, który zrobi tak naprawdę wszystko.
+ Niektóre może już oczywiście za to zapłacić.
+ No tak, ale wiesz, concierge'a za tam 20 zł, czy ile tam chart GPT kosztuje miesięcznie...
+ Nie, nie, właśnie mówię, że jeszcze on wiesz, doda ci tyle takich usług, które by normalnie mógł robić za darmo,
+ że będziesz właśnie jeszcze za nie ekstra płacił.
+ No dobra, coś w tym jest, rozumiem, rozumiem.
+ Natomiast nie powiem, to jest taki trochę element, na który coraz bardziej czekam i mam nadzieję, że w końcu w tym roku się doczekam.
+ Jest w tym hajs.
+ Natomiast co, myślę, że tym akcentem możemy ten odcinek zakończyć.
+ To jest też oficjalny start nowego sezonu, co by nie było.
+ Mam nadzieję, że w tym roku również nasze przewidywania będą tak dokładne, tak zgodne z rzeczywistością jak w zeszłym.
+ Musimy sobie zrobić takie podsumowanie kiedyś, jak zaczynaliśmy ten podcast.
+ Bo ja pamiętam, jak rozmawialiśmy o rzeczach technologicznych typu, wiesz, tu oloria, gdzie tu o czymś, tu o czymś.
+ Ale wydaje mi się, że świat IT tak bardzo przeleciał przez ten AI.
+ To jest naprawdę bardzo, bardzo duża zmiana, gdzie pochłonęło to dużą część tego, jak my tak naprawdę pracujemy na co dzień.
+ A w związku z tym, jak ten podcast po prostu wygląda teraz.
+ To jest bardzo ciekawe takie porównanie.
+ Na pewno myślę, że wszyscy mogą być pewni, że w tym roku również będzie dużo AI.
+ Tak, i tym optymistycznym akcentem.
+ Myślę, że możemy zakończyć ten odcinek.
+ Dzięki wielkie i do usłyszenia następnym razem.
+ Cześć.

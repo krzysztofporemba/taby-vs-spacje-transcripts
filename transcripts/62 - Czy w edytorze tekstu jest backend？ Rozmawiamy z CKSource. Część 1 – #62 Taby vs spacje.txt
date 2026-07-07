@@ -1,0 +1,320 @@
+ W tym odcinku porozmawiamy o tym, jak działa edytor tekstowy,
+ a dokładniej, w jaki sposób funkcjonuje zarówno strony front-endowej, jak i back-endowej.
+ Na początku powiemy o tym, jak działa kolaboracja w czasie rzeczywistym w takim edytorze
+ i jakie wiążą się z tym wyzwania,
+ a następnie opowiemy o tym, kiedy warto zastanowić się nad wykorzystaniem gotowych bibliotek,
+ a kiedy lepiej zastosować coś skrojonego na miarę.
+ Zapraszam.
+ - Witam wszystkich w kolejnym odcinku Tab Wyrstospatie. Adam Polak.
+ - Andrzej Wysoczański.
+ - Na co dzień pracujemy w The Software House, gdzie budujemy aplikacje Cloud Native.
+ No i przy okazji zdobywamy szereg fajnych doświadczeń, którymi następnie dzielimy się w tym podcastie.
+ Andrzej, dzisiaj porozmawiamy o czymś niezwykle interesującym.
+ Zapewne wcześniej czy później musiałeś w aplikacji stworzyć tu jakiś edytor,
+ zarządzać jakąś treścią, coś tam modyfikować.
+ - Znaczy, stworzyć edytor to jest chyba za dużo powiedziane, raczej wykorzystać coś, co już jest na rynku dostępne.
+ - No tak, ja wiem, żeby tam zawsze po prostu biblioteczki, wziąć gotowca.
+ - Nie, my po prostu mamy zaufanie do firm trzecich.
+ - No, zaufanie najważniejsze, aczkolwiek, wiesz, pamiętać, tu z ostatnim razem, jak byliśmy w Secure,
+ mówiono nam, że zero trust.
+ - A, to tak, to tak, to na pewno, no ale jednak wiesz, edytor, jeśli ktoś ma wprawę, robi takie rzeczy od A do Z
+ i zna się na tym i to jest jego główny gdzieś tam biznes, no to zrobi to lepiej niż my.
+ - Dokładnie tak jest, dlatego dzisiaj będziemy się posiłkować specjalistami.
+ Prawdopodobnie nie ma lepszej ekipy od tworzenia edytorów, więc będziemy mieli tutaj pełne informacje.
+ Jest z nami Piotr Koszuliński i Bartek Czerwonka z firmy CK Source, the Director of Engineering w tejże firmie.
+ Piotrek, Bartek, miło nam tutaj was powitać.
+ - Cześć, miło was poznać.
+ - Mam nadzieję, że tak samo uśmiechnięci będziecie nawet na końcu, nie?
+ - My zawsze jesteśmy uśmiechnięci.
+ - To będzie prawdopodobnie najlepszy okres w waszym życiu, albo najgorszy.
+ - Najlepsza godzina.
+ - Albo i dłużej.
+ - To się okaże.
+ No właśnie chłopaki, na dzień dobry, trochę o was i trochę o CK Source.
+ - Dobra, to moja przygoda z CK Source zaczęła się trochę ponad 11 lat temu.
+ Dołączyłem, CK Source to firma, która stoi za CK Edytorem.
+ CK Edytor ma jeszcze dłuższą historię, bo CK Source gdzieś tam 15-17 lat teraz na rynku w Polsce.
+ CK Edytoro świętowaliśmy w tym roku 20 lat.
+ To projekt, który powstał w innej ejerze tak naprawdę dla mnie, nie wiem czy miałem internet wtedy w ogóle.
+ - Ja właśnie się zastanawiam, czy tutaj 20 lat wtedy miałem 16 lat, no chyba już miałem internet.
+ - Mieliście, mieliście internet na pewno. Nie było tak dawno, panowie.
+ - Właśnie było. No ale tak, nie ja zaczynałem firmę i projekt zaczął Federico Caldeira Knaben.
+ Stąd też pierwsza nazwa edytora, FCK Edytor, która po kilku latach, FCK nie jest fortunnym skrótem,
+ ale jako non-native, nie wyłapał tego Fred. Trzeba było zmienić nazwę, ucieli "F".
+ Śmiejemy się, że zaraz ucinamy z "C" będzie "K" Edytor, a potem stajemy "D" Edytor.
+ - "D" Edytor lubię nazwę. - My cenimy dobre nazwy.
+ - Nazwy, które same się tłumaczą, wiesz. - Dokładnie. Jest jeszcze "Editor.js" niestety, ale to już zarezerwowane.
+ No i zaczął to 20 lat temu. Projekt open-source'owy rozkręcił community, a potem powstał właśnie CK Source od razu w Polsce.
+ No i tak to się kręci. Ja dołączyłem w momencie, kiedy budowaliśmy wersję czwartą,
+ a to było takie iteracyjne rozwinięcie wersji trzeciej, kilka lat w tej wersji czwartej.
+ Nad nią pracowaliśmy. Wtedy mały był team, bo był tak naprawdę Fred.
+ Był jeszcze Gary "Skin" pracował. W ogóle zaczynaliśmy zdalnie, od samego początku ja pracowałem zdalnie.
+ Kiedy powstał temat pracy zdalnej, to dla mnie był totalnie już oklepany i to już było nudne.
+ No, dołączyłem gdzieś właśnie do tej dwójki, a firma miała gdzieś około 10 osób, rozwijaliśmy wtedy jeszcze z tego taki asset manager CK Finder chyba się nazywał.
+ No i później gdzieś tak w okolicy z 2015 roku było jasne, że trzeba iść pod coś nowego już i poszliśmy w kolaborację.
+ Wtedy już Google Docs istniał, było jasne, że to działa, przydaje się workflow, tak naprawdę nie było żadnych rozwiązań takich, które można zintegrować w swoje aplikacje.
+ No mamy Google Docs, tylko Google Docs to jest gdzieś na zewnątrz, ma jakiś dziwny format danych, do Kix można z tego wygenerować, ale z do Kixami nikt nie lubi pracować.
+ No a firma jednak chce ointegrować gdzieś ten obieg dokumentów u nich w systemach, potrzebują możliwości customizacji, dobudowywania feature'ów i tak dalej i tak dalej, tych use cases są miliony.
+ No i w okolicy właśnie z 2015 roku zainwestowaliśmy w zupełnie nową wersję, zupełnie od zera zaczynaliśmy pisać, czyli tak naprawdę po 12 latach developmentu CK Editora zaczęliśmy od zera.
+ No i to była niesamowita przygoda, bo to był moment, kiedy nie było specjalnie dużo materiałów do tego jak podejść do real time collaboration, do tego 2-10 osób naraz pracuje na jednym modelu danych.
+ Więc dużo researchu, niesamowita ekipa jaką mieliśmy wtedy, 3 lata developmentu tak naprawdę do wersji 1.0, więc tak też dla skali i to nie jest tak, że to nie wiadomo ile linii kodu, tak dużo pary idzie w każdą jedną linię kodu.
+ Wersja pierwsza, teraz wersja 40 czy któraś, CK Editora 5, a tak naprawdę jest to zupełnie nowy produkt, wtedy też tu wprowadzając Bartka zaczęliśmy przygodę z naszym cloudem, żeby wesprzeć real time collaboration, a wszystkie te kolaboracyjne rzeczy musiał powstać cloud.
+ Cloud powstał około 7 lat temu, kiedy zacząłem swoją przygodę w CK Source, na początku zdalnie, przypadkowo, wcześniej pracowałem w software house, ale nie w te software house, ale w innym software house, i rzuciła się oferta, że Node.js teba senior czy coś takiego, mówię, ciekawości, wtedy jeszcze Node.js nie był tak popularny w Polsce, mówię, byłem zaskoczony wtedy, że jest CK Editor w ogóle w Polsce, więc wysłałem TV,
+ gdzieś tam po różnych przebojach, decyzjach i tak dalej, udało się tu przejść i w końcu pojęcie, że tak zaczynamy, pierwszy rok całkowicie zdalnie z Poznania i potem stwierdziliśmy, że trzeba zatrudnić kolejne osoby, najłatwiej się zatrudniło po znajomości na początku, więc zatrudniliśmy osoby z Poznania i otworzyliśmy biuro w Poznaniu, takie back-endowe, back-endowe, no i powstał nasz crowd i na początku sama nazwa narzuciła nam to, że to będzie faktycznie crowd, bo nazwa projektu była...
+ cloud services, więc wszyscy poszliśmy od razu w clouda, w mikroserwisy, wszystko co było, wiecie, hot, trendy i tak dalej, a z czasem musieliśmy podjąć decyzję, że ten cloud jednak idzie też w monolid, bo klienci są w monolid i to też historia, którą dzisiaj poruszymy, opowiemy trochę dłużej, ale tak, cały dział back-endowy na początku był w Poznaniu, to się mocno to rozproszyło w Polsce, w różnych miastach, w Poznaniu tak naprawdę, w biurze się spotkamy, że dwie, trzy osoby tak każdego dnia,
+ Mamy więcej osób z Poznania, ale tak żeby w jednym momencie w Poznaniu były osoby w biurze, tak 2, 3, czasami 4, żeby w piłkarzeki pograć.
+ I tak, ja głównie się zajmuję wszystkimi projektami w firmie poza CK Editorem 5.
+ Czyli Piotrek jest odpowiedzialny za wszystko, co związane z CK Editorem 5, bo to jest największy zespół.
+ A ja mam wszystko, co nie związane z CK Editorem 5, czyli właśnie i 4, i cały back-end, i CKBox, nasz nowy projekt do zarządzania właśnie asetami i obrazkami.
+ I wszystkie sejs, ekosystemy, wszystkie te rzeczy. No i tak się podzieliliśmy, jakby powiedzieć, naszą pracą w CK Source.
+ A właśnie to my się nie podzieliliśmy, tylko zostało nam to przywielone.
+ I tak funkcjonujemy.
+ Dobrze, że nas nie zamienili miejscami.
+ Tak.
+ Przyspieszony kurs, czym został.
+ To jest taki ten, że ja totalnie nie dotykam front-endu, jakby JavaScript front-endowy jest dla mnie mocnym zaskoczeniem.
+ Ja się zatrzymałem na jQuery i je uwielbiam, bo działa.
+ I trochę trolluję front-endowców.
+ Idealnie.
+ Jest nas więcej.
+ Czuję, że to będzie najlepszy odcinek.
+ Tak, więc robię trollować trochę z jQuery i tak dalej, ale tak obcubliwie mówiąc to siedem lat temu zakończyłem swój development front-endowy na angularze 1. coś.
+ I typowy teraz back-end.
+ Czyli tym lepszym angularze.
+ Przerosło cię to po prostu.
+ Tak, przerosło cię to.
+ Ja się poddawałem, jakby jak zobaczyłem, jak często jQuery musi nadrabiać i być coraz lepszy, wyznaczać ten trend dla innych frameworków,
+ powiedziałem, nie, nie, to już pójdę w inną stronę.
+ To masz dużo do keczupowania się.
+ Zrobiłeś po prostu dużo dla front-endu, odchodząc z niego.
+ Właśnie tak chciałem to zrobić, to był mój cel.
+ Ja to widzę inaczej.
+ Bartek po prostu postanowił, ok, to jest ten moment, kiedy muszę przekazać pałeczkę komuś innemu, ktoś musi się zajmować tym frontem.
+ Ja już nie dam rady dłużej.
+ Są ważniejsze rzeczy w tej filmie.
+ Tak, tak, można tak powiedzieć, a tak naprawdę to zawsze było to oddzielone, że
+ seek editor sam na front-endzie jest tak skomplikowany, że nie jesteś w stanie ogarnąć tej części front-endowej.
+ Back-end jest również skomplikowany, więc jeśli ktoś by chciał ogarnąć całościowo,
+ to po prostu fizycznie nie jesteśmy w stanie.
+ I zawsze była ta separacja taka, że zespół od edytora, zespół back-endowy, my się dogadujemy,
+ natomiast wiedza domenowej tu i tu jest tak duża, obszerna, że to jest ciężko pogodzić.
+ Wiecie, mamy fullstacków na rynku i to działa w fajnych, małych projektach.
+ Wiadomo, można to wystartować, jest w stanie to wszystko gdzieś tam nadganiać, robić.
+ My mamy też fullstacków na kwestii keyboxa, czyli to jest jakby wycinek.
+ Teraz skupia się na jednej domenie w momencie, kiedy i projekt front-endowy jest bardzo duży,
+ i back-endowy to, żeby ogarniać od infrastruktury, przez bazy danych,
+ przez frameworki back-endowe, po wszystkie rzeczy, które są na front-endzie, nie jesteś w stanie po prostu to zrobić.
+ Ale jest tak, zgadzam mnie, albo będzie, to jest właśnie to, że w którejś momencie i tak się specjalizuje.
+ Jasne, możesz być back-endowcem, który coś tam potrafi robić na froncie,
+ ale summa summarum będziesz miał prawdopodobnie to jeden obszar swiego, jesteś taki wyspecjalizowany.
+ Kiedyś z Andrzejem nawet o tym gadaliśmy, że technicznie, chyba ja mogę siąść do Reacta,
+ mniej więcej rozumiem, jak działają hooki, konteksy i tak dalej, napiszę coś,
+ jak mi ktoś powie, że nie wiem, mam stworzyć komponent, ja go stworzę,
+ ale na pewno to nie jest coś, że gdybym miał zrobić coś skomplikowanego, to już nie jestem w stanie.
+ Może coś tam wyklepiesz, ale potem czy to będzie fajnie?
+ Fajnie jest mieć wiedzę obszerną, czyli wiedzieć, jak to mniej więcej działa,
+ że musicie komunikować z osobami na back-endzie, na front-endzie, tak żeby się rozumieli wzajemnie.
+ To jest tak samo, jak wzorami projektowymi, nie musisz ich i znać na pamięć,
+ ważne, że wiesz, jak się komunikować z nazwiskami, skróty, slogan.
+ Ale wiesz co, tutaj fajną rzecz też powiedziałaś o tym front-endzie, że on jest bardzo skomplikowany,
+ bo faktycznie editor to nie jest taka zwykła appka, która...
+ To nie jest tekst Aria, ale o tym może Piotrek powiedzieć więcej.
+ Tak, tutaj rozmawiamy o frameworkach, jak zatrudniamy ludzi to jest zawsze ten problem,
+ że tworzymy własny framework, ktoś dołącza i nie jesteśmy w stanie zatrudnić sobie,
+ które ma jakiekolwiek właśnie wiedzę domenową, jakąkolwiek...
+ Ale to jak to nie robicie w reakcję?
+ Nie, bo część mamy w reakcji, żeby nie było też mać część w angularze, te wszystkie integracje.
+ Andrzej, czemu my je zaprosiliśmy?
+ Nie, ja wyrodę. Ale jQuery ciągle robią.
+ Też pamiętacie jeszcze, że jeśli chodzi o frameworki, to w ogóle frameworki front-endowe,
+ takie typowe wizualne, jeszcze był jQuery Mobile, nie wiem czy mieliście...
+ Okej, to było coś pięknego, miałem kiedyś CRM, a w tym robiłem ten panel admin, super przygoda.
+ Myślę, że już rozumiecie, dlaczego nie jestem na front-endzie.
+ No, sparzyłeś się na początku, dlatego.
+ No ale właśnie, wiecie, to jest akurat ciekawe, bo ja osobiście, jakbym miał określić, wiecie,
+ jak działa Secret Editor, albo jak jest zrobiony, to ja bym mega zaskoczony,
+ jak odleżyłem do siebie Bartek, że "hej, że może zrobilibyśmy odcinek", a tu nagle się dowiaduję,
+ no wiesz co, ja jestem tylko od back-endu, ale tak...
+ To tam jest back-end?
+ Po co?
+ Okej, dobra, będzie interesująco, nie?
+ No ale właśnie, najczęściej, tak myślę, że większość osób, wiesz, jak patrzy na Wasz Editor,
+ to na pierwszy rzut oka, to myśli "okej, to jest na pewno 100% front-end", nie?
+ I teraz wychodzi na to, że właśnie od środka to nie jest do końca to, co wszystkim może się wydawać,
+ czy jakiś konkretny framework i tak dalej, tylko jednak macie kompletnie inne problemy i tak naprawdę potrzeby, nie?
+ Więc jak to wygląda tak naprawdę?
+ No u Was można zacząć od tego, że przede wszystkim budujemy komponent część składowo większych aplikacji,
+ którą potem tworzą nasi klienci, a te use-cases, które mają, to jest wszystko naprawdę od takiego typowego content management,
+ gdzieś od blogów, jesteśmy w Drupalu chociażby, po jakieś naprawdę odjechane aplikacje dla lekarzy,
+ dla jakichś, do tworzenia ogromnych dokumentacji, statków kosmicznych, NASA też jest, nie wiem, jakim klientem chociażby,
+ tych CKEditor jest też użyty w Microsoft Teams, chociażby do Chatboxa, od niedawna zastąpili swój editor tam CKEditorem,
+ no ale właśnie każdy używa inaczej CKEditora, bo poszliśmy w tę stronę i to nam się dobrze sprawdza,
+ gdzie budujemy framework z małych klocków tak naprawdę się składających,
+ i na bazie tego potem kolejne, kolejne, kolejne feature'y, tych feature'ów tam mamy, nie wiem, ponad 100 spokojnie,
+ no i teraz przychodzi Microsoft, chcemy mieć w Chatboxie, tam tych feature'ów specjalnie dużo nie mamy, nie wiem,
+ czy nawet Bolda mają czy coś, ale potrzebują obsługę tekstu, obsługę jakieś tam selekcji, linków jakąś podstawową i tak dalej,
+ ale biorą tylko takie naprawdę podstawę tego naszego framework'a,
+ no a potem są gdzieś tam klienci na całej tej skali i ostatecznie są też tacy, którzy po prostu szukają rozwiązania takiego,
+ że ściągnę, zainstaluje, działa i nawet przypomina to CKEditora, ale tak naprawdę ostatnio dopiero poszliśmy w tę stronę,
+ zdaliśmy sobie sprawę, że Editor jest użyty, no jest open source'owy, jest ściągany gdzieś tam setki, setki tysięcy razy,
+ i no my nie wiemy gdzie on jest używany, to jest zawsze naszym problemem, nie wiem, nie znamy naszych użytkowników tak blisko,
+ albo w ogóle nie mamy kontaktu nawet z tymi konsumerami samego Edytora, bo to jest open source'owy community,
+ albo są to nasi klienci, ale oni mają dopiero jakichś swoich użytkowników, więc jesteśmy od tego wszystkiego daleko.
+ Ostatnio poszliśmy w taką stronę, żeby w ogóle trochę dać ludziom znać tym, którzy używają na licencji open source'owej Editor,
+ że używają CKEditora, zdaliśmy malutkie logo gdzieś tam, takie umiarkowanie popularna powiedzmy rzecz,
+ ale no jest to gdzieś tam do nas istotne też, do tej właśnie, tej składowej open source tutaj, żeby ten brand awareness też był.
+ No a wracając do tych staku, no tak, przede wszystkim projekt JS'owy, od niedawna TypeScript'owy zrobiliśmy ogromną migrację,
+ zajęło nam to 7-8 miesięcy, kupa zabawy, zaczynaliśmy, a propos framework'u, bo to też jest ciekawe,
+ ja zawsze mówię, że jak zaczynaliśmy w 2015 roku, gdybyśmy wybrali te najpopularniejszy framework, to jeszcze chyba byłby to Backbone.
+ Kto słyszał teraz o Backbone'ie.
+ Ja sprzętę do jQuery, wiesz.
+ No dokładnie.
+ O, ty byłeś do przodu, to wiesz.
+ Tak samo nie zdecydowaliśmy się pójść w TypeScript, bo też baliśmy się, no, zyskiwał popularność, nie za tym Microsofta,
+ ale niestety nigdy nie wiadomo, te duże firmy też potrafią porzucać swoje projekty, Google Domains.
+ Google z tego słynie.
+ Google z tego słynie.
+ Microsoft może nie, no ale nie poszliśmy, na React'a też się nie zdecydowaliśmy.
+ Drugi powód, dlaczego nie korzystamy z żadnego framework'a jest tak naprawdę, że większa część kodu to nie jest u nas UI,
+ to jest to wszystko, co dzieje się pod spodem. To jest to, jak obsługujemy zmiany danych, jak renderujemy,
+ to cała ta rozszerzalność tego systemu, nowe feature'y i to jest, nie wiem, 80% kodu i do tego jest UI.
+ A do tego UI'a też mamy specyficzną dosyć potrzeby, chociażby bardzo głęboko wbudowane accessibility,
+ bo dla dużych klientów w tej skali accessibility jest must have, a żeby mieć pełną kontrolę nad tym,
+ jak działa Focus chociażby, jak obsługujemy klawiatury i tak dalej, musimy mieć naprawdę kontrolę nad wszystkim,
+ bo tu powstają problemy typu jest selekcja w edytorze, jest selekcja w UI'u na tym edytorze,
+ czyli na przykład najpierw piszę tekst, potem chcę zrobić linka, przechodzę tak naprawdę w inne pole, potem z powrotem,
+ tam jest bardzo dużo zależności i idąc w jakikolwiek framework, byśmy jednak odsyparowywali się od tego takiego.
+ No tak.
+ O, wy tu poczucie, poczucie być praktycznie pełną kontrolą tak naprawdę, nie możecie się ograniczać jakimiś tam framework'ami.
+ A powiedz mi z tych feature'ów, mówisz, że tam jest około 100 feature'ów, jakiś taki co wam sprawił taki największy problem?
+ Cała kolaboracja, bo tak naprawdę musieliśmy zacząć editor naprawdę od zera, absolutnie od zera
+ i powinniśmy nazwać te projekty inaczej, ale nie było takiej odwagi, żeby wyjść z nową nazwą,
+ dlatego że chcieliśmy mieć w kolaborację, żeby obsługiwać możliwość współtworzenia contentu przez wielu osób w tym samym czasie.
+ Trzeba mieć dobraną do tego architekturę, no i tu poszliśmy w taki powiedzmy standard w miarę MVC,
+ mamy customowy data model, który jest dostosowany jakby do rich textu, czyli textu, który ma strukturę i też formatowanie.
+ To jest istotne, że jest i ta struktura, jest i formatowanie takie inline'owe, jak na przykład bold czy link.
+ I w dodatku ten model musiał, w momencie kiedy zaczynaliśmy była tylko jedna taka tak naprawdę znana technologia rozwiązywania konfliktów właśnie w systemach
+ z wieloma klientami, było to tak zwane, znaczy jest dalej, operational transformation, czyli OT w skrócie.
+ To była technologia, która istniała już chyba dosyć długo, było wiadomo, że Google używa tego w Google Wave chociażby,
+ tak który, a propos nie istnieje już, coś, które już dzisiaj będziemy odchaczać wszystkie, które już...
+ Co tam jeszcze, używali to w Google Docs, Google Docs tak naprawdę było kupione, bo nie pamiętam z czego to się zaczęło,
+ ale zdaje się było, że kupili, ale było wiadomo, że używają tam.
+ Tylko to wszystko z closed source, nie było praktycznie nic open source na ten temat, szczególnie nie w tej skali.
+ Były jakieś prace naukowe na ten temat, na przykład po francusku też nie ułatwiało,
+ ale było tego naprawdę, naprawdę nie dużo, bo dopiero firmy zaczynały, a te, które to miały, to były na palcach jednej ręki, można było policzyć.
+ I nie było też innych technologii, w związku z tym było, że idziemy w OT, było potwierdzone, że działa to dla Google Docs chociażby.
+ Czyli mieliśmy takie świetlku w tunelu, że da się dojść do końca, że te wszystkie konflikty, że to będzie stabilne i jakoś...
+ - Że może się uda. - Tak, że może się uda.
+ Cokolwiek, wtedy na Wikipedii chyba w artykule OT był cytat z jakiegoś dewelopera z Google, który pisał, że robią to od wielu lat i dalej to stabilizują.
+ To dawało nam poczucie problemu, skali problemu, z którego się podejmujemy.
+ Zachęcające.
+ Używamy tego od iluś lat, super, ale dalej stabilizujemy, więc tak uważajcie.
+ No i to też dlaczego nam to zajęło 3 lata, naprawdę było dużo roboty.
+ - Zestabilizacja. - Zestabilizacja cały czas, a dalej.
+ My moglibyśmy dopisać też tam swój cytat, że my ciągle stabilizujemy to.
+ Poszliśmy w inną stronę, dosyć wcześnie stworzyliśmy Watchdog'a do edytora, który jak tylko wyłapał jakiś błąd, był w stanie ubić i zrestartować ten sam stanie od zera.
+ - Czyni cuda. - Tak, to jest ten samy pattern i na Bakędzie, i na Flotendzie, jak coś przestaje dziać, zrestartuj.
+ - Włącz, wyłącz. - Na Bakędzie jest pattern taki typowy, że co 24 godziny dobrze jest zrestartować kontenery.
+ Ja też mam inny pattern, że jeżeli coś jest z komputerem, to wyłącz, włącz.
+ Tak, to ze wszystkich tak działa.
+ To jest ogólno życiowy. Myślę, że w dowolnym tym, wiesz, obszarze życia możemy wykorzystać ten pattern.
+ Polecamy.
+ Ale dobrze, jak powiedzieli właśnie o tej kolaboracji, rozumiem, że tam pojawił się też back-end taki, bardzo skomplikowany.
+ I to wam przysporzyło tak naprawdę problemów, prawda?
+ No i tak nie, bardzo dużo tu zasługi tej kolaboracyjnej jest nadal, bo w części CKD Tora, tam głównie Szymon nasz,
+ mógłbym powiedzieć guru, ekspert od kolaboracji, rzeźbi, różne rzeczy, różne czkejsy tam rozwiązuje.
+ Całe rozwiązywanie konfliktów jest po stronie edytora.
+ Back-end, można mi powiedzieć, że teraz takie MVP, to jest dosłownie napisanie 10 linii kodu, żeby zrobić back-end do kolaboracji.
+ Przecież Andrzej, w skrócie, w skrócie, a tak naprawdę to nie jest.
+ Znowu, oni tam nic nie robią po prostu.
+ Od tego moglibyśmy zacząć tą wiedzą, którą mamy teraz.
+ Natomiast to wszystko, wiadomo, cała otoczka, rozwiązywanie konfliktów, stabilizacja, to wszystko tam dużo robi.
+ Sam back-end stricto zajmuje się rozsyłaniem wiadomości.
+ Czyli jeśli ktoś napisze literkę "A", to z tego jest operacja w edytorze, to leci do back-endu.
+ My się zajmujemy rozsyłaniem tego do wszystkich podłączonych użytkowników.
+ Natomiast my jeszcze zajmujemy się sprawdzaniem, czy ta wersja faktycznie jest poprawna.
+ Jakby serwer jest źródłem wiedzy, tak że wersja jest poprawna, to wtedy mogę przyjąć się twoją operację, rozysłać ją dalej.
+ Natomiast jeśli jest rozjazd pomiędzy wersjami, no to serwer zwraca operację brakującą u tego klienta.
+ Edytor rozwiązuje konflikty, wysyła znowu operację.
+ Więc tak naprawdę może się pojawić tak, że tych requestów do back-endu leci bardzo, bardzo dużo.
+ Bo ty próbujesz wysłać swoje zmiany, serwer ci odpowiada "Nie, nie, najpierw za aplikuj te zmiany".
+ Więc ty aplikujesz te zmiany, znowu odsyłasz i próbujesz.
+ Natomiast jeśli jest dużo osób podłączonych do kolaboracji, to jest request-response, request-response, request-response.
+ Więc więcej użytkowników, szybciej pisących, tych requestów leci naprawdę dużo.
+ Więc my najwięcej mieliśmy problemów z znalezieniem dobrego algorytmu, który fajny sposób przyjmuje te requesty i odpowiada jeśli coś jest nie tak.
+ Do tego doszło też dużo rzeczy, wiadomo, związanych z biznesem, czyli statystyki różnego rodzaju, billingi, nie-billingi.
+ Poza samą kolaboracją też mamy wszystkie usługi back-endowe do feature'ów, które są w edytorze, o których wspomnieliśmy,
+ czyli komentarze, track changes, revision history, wszystkie plug-in, które jakkolwiek potrzebują zapisu danych, są na back-endzie.
+ Więc tych usług naprawdę mamy bardzo, bardzo dużo i tam się dzieje naprawdę te rzeczy bardzo szybko, szczególnie w kolaboracji.
+ Bo jak się dodaje komentarz, to wiadomo, request, response, natomiast my ten komentarz musimy znowu rozesłać do wszystkich,
+ bo komentarze te są real-time'owe, tak samo sugestie, tak samo revision history.
+ Te wszystkie dane, które są w edytorze w tym trybie real-time collaboration, to wszystko jest real-time,
+ czyli jak ktoś dodaje komentarz, idzie broadcast do wszystkich. Ktoś dodaje komentarz do komentarza, idzie broadcast, tak samo z literkami.
+ Ktoś pisze, wysyła. A są też takie momenty, które są rozwiązane właśnie po stronie front-end'u w edytorze, w silniku,
+ że ty piszesz w danym paragrafie, a ktoś się usuwa ten paragraf i wtedy rozwiązywanie tych konfliktów jest bardzo fajne w edytorze.
+ Ten model jest dość ciekawy zrobiony, ale w skrócie sam back-end, tak, problemem, największy problem, z którym musieliśmy się zmierzyć,
+ to jest rozsyłanie dużej ilości danych dość szybkim czasie. Tam deal'e jest dość istotne,
+ bo jeśli za długo byśmy wysyłali informacje do podążonych użytkowników, to oni by zdążyli wprowadzić swoje zmiany
+ i to ciągle by się nie aplikowało, byśmy nie widzieli tych zmian.
+ Pojawia się takie pytanie, bo na razie wiemy, że to real-time, ale od strony takiej technologii, na front-end'zie budujemy tak naprawdę własny framework.
+ Jak to jest na back-end'zie?
+ Na back-end'zie było tak, że jak ja się tu zatrudniłem, to ten projekt startował, startowaliśmy go od zera.
+ Jak się przechodzi do firmy, to się bierze pewne ustalenia z innych projektów, jako chce się być jak najbliżej firmy, w której się pracuje.
+ Więc jeśli edytor odchodził od różnych zależności zewnętrznych, to my też jakby podjęliśmy decyzję, że OK,
+ startujemy z standardowymi bibliotekami, czyli projekt startowy, właśnie testowaliśmy eXpressa i socket.io i te wszystkie frameworky,
+ testowaliśmy o remy różne. Natomiast biegiem czasu różne rzeczy nam po prostu wyleciały, typu nie korzystamy żadnego framework'a do API,
+ bo wydajnościowo nie dawały rady, a potrzebowaliśmy tylko malutki wycinek, czyli my stawiamy endpoint, przychodzi request, coś robimy, leci.
+ Natomiast cała architektura back-end'owa jest tak stworzona, że my mamy gateways, które przyjmują ruch na przykład po socketach czy po rest API,
+ a cały środek leci pod TCP/IP wykorzystując zero MQ lub architekturę opartą o eventy, czyli lecą po prostu eventy.
+ Więc nie było sensu jakby i chcieliśmy stworzyć tak, żeby każdy komponent w systemie, każdy serwis był pisany w taki sam sposób,
+ nieważne czy on obsługuje eventy, czy sokety, czy rest API, czy cokolwiek. Więc stwierdziliśmy, że zrobimy najpierw wrapper,
+ zrobiliśmy wrapper najpierw na chyba właśnie expressa, potem stwierdziliśmy, że ten express nie jest potrzebny, a tylko nam generuje koszty związane z utrzymywaniem, z update'owaniem itd.
+ Zrobiliśmy testy wydajnościowe pod Easy Image, bo tam zależało na, żeby dość szybko obsługiwać upload obrazków.
+ I stwierdziliśmy, że najszybszy jest HTTP server z Node'a, więc tylko dołożyliśmy router do tego, który był bardzo prosty,
+ bo router jeśli chodzi w Node'ie dla prostych aplikacji, gdzie masz serwis z pięciomenetami, to wystarczy zrobić switcha, if'a, cokolwiek.
+ Oczywiście to nie jest tak, że mamy if'a i switcha, ale w skrócie, żeby zrobić prostą aplikację w Node'ie, stawiasz Node'a i masz aplikację.
+ Tak, nie potrzebujesz żadnych tam expressów, nestów, fastifajów, czy wszystkich innych framework'ów na sam początek.
+ My na back-endzie też nie mamy framework'ów, nie mamy nesta, nie mamy expressa. Mamy socket.io, o dziwo jeszcze,
+ ale socket.io miał taki moment, że nie było developmentu, stanął w wersji dwa coś. Był tak, że socket.io stanął w wersji dwa coś i stało po prostu i koniec.
+ Ale o dziwo teraz się pojawił, kolejny ruch się zrobił w socket.io, jest development, są kolejne wersje wypuszczane,
+ więc zostawiliśmy socket.io, bo coś tam się dzieje, jednak pisanie swojego framework'u do socket'ów jest możliwe w Node'ie,
+ ale jakby nam to jeszcze roi z tego jest niskie po prostu i zostawiliśmy socket.io. Natomiast wszędzie indziej nie mamy framework'ów jako takich.
+ Staramy się nie używać zewnętrznych zależności ze względu na to, że nasz cloud, który jest rozproszony,
+ jest też pakowany do on-premisa i słany jako jeden obraz dokerowy do klientów i ten obraz często jest skanowany.
+ Wszystkiego rodzaju podatności, wiemy, że ekosystem w JavaScriptie jest, jest jaki jest, nie jest idealny.
+ Wrzucasz coś do node modules'ów, to potem instaluje 50 innych rzeczy, te 50 rzeczy instalują 50 rzeczy.
+ Tak, więc załóżmy, że u nas staramy się unikać bibliotek typu liczba jest fażysta czy nie fażysta.
+ Oczywiście mamy drivery do baz danych, mamy AWS SDK i tak dalej, te wszystkie rzeczy oczywiście korzystamy z nich, natomiast mocno uważamy na to, jakie moduły bierzemy.
+ Jeśli coś, załóżmy, jest do napisania, nie wiem, nawet w tydzień, typu do SQS-a, czyli do systemu kolejek na AWS-ie, są biblioteki.
+ Nawet BBC jest fajny konsumer do tego, mogliśmy go użyć oczywiście, ale stwierdziliśmy, że napisamy w tydzień obsługę dla całego SQS-a z SNS-em i tak dalej,
+ który będzie wpasowywał się w ten pattern, żeby nasz code of love wyglądał dokładnie tak samo dla resta, dla eventów i tak dalej.
+ Więc napisaliśmy i nie mamy problemu z tym, że jakaś podatność się dzieje i tak dalej.
+ Więc patrzymy, jakie jest stroje, jakie są koszty, co zyskamy i kierujemy się tym, żeby starać się ograniczać ilość zewnętrznych bibliotek,
+ bo potem dostajemy raporty, że security team w dużej korporacji przeskanował i mamy tu podatność, tu podatność, to trzeba zupdejtować.
+ A często jest tak, że nie możesz zupdejtować, bo główny developer danej biblioteki ci mówi, ja już tam nie pracuję, w sumie zrobiłem to 5 lat temu i mam w sumie to...
+ No właśnie budowanie takich systemów, gdzie musicie mieć bardzo mało zależności albo macie jakieś wymogi, to jest mega wymagające.
+ Ja pamiętam, jak my potrzebowaliśmy w jednym projekcie spełniać, czy to jakieś wymogi licencyjne, czy nawet jakieś wymogi związane z legal team'em
+ i pilnowanie nawet, że ludzie, nastawienie mindsetu developerów na to, że "hej, zanim coś wygracie to musicie tak naprawdę się zastanowić, musicie przegadać".
+ Nawet nie mówię wiesz o tej najbardziej hardcore'owej sytuacji, gdzie tych zależności ma być zero, bo znam takie firmy, gdzie jest powiedziane, że wszystko dosłownie budujemy od zera,
+ tylko nawet zbudowanie tego "okej, to są zależności bezpieczne", a potem jeszcze co jakiś czas sprawdzanie, czy one dalej są bezpieczne,
+ bo co to za problem dorzucić kolejną lipkę do lipki, która jest zależnością w jakimś tam lodaszu czy innego tego typu bibliotece.
+ I to mnie ciekawi, jak tak naprawdę u Was, jak zbudowaliście troszkę taki mindset i też fakt, że macie tak naprawdę czas na to, żeby zainwestować, żeby zbudować pewne takie rozwiązania wręcz od podstaw.
+ Wiesz co, to też jest taka trochę nasza charakterystka, że my się skupiamy na własnym produkcie, produktach.
+ Więc my jako takich deadline'ów takich, że jak klient powiedział, że do tego czasu ma być projekt, nie mamy.
+ Mamy oczywiście ustalone terminy, natomiast patrzymy tak long termowo, czyli co się stanie w przyszłym roku, co się stanie za 3 lata, czy łatwo będzie utrzymywać nam ten projekt.
+ I jak my startowaliśmy cały nas back-end, to my startowaliśmy go dość w małym zespole.
+ Jakby do pierwszych klientów, do pierwszej produkcji back-end powstawał może w 5 osób, może 6. Był taki moment, że nam się trochę posypały tam osoby i wystartowaliśmy Sticky Boxa.
+ To na przykład na całym tym korze kolaboracyjnym były 2,5 osoby, tak, i cały co developowaliśmy.
+ Więc na początku jak my startowaliśmy tak jakby core zespołu, to mieliśmy różne ustalenia, mieliśmy różne przygody i podejmowaliśmy różne decyzje, tak.
+ Mówię, startowaliśmy z różnymi frameworkami, startowaliśmy też z ORM-em, żeby też nie było, i też poszliśmy w Type ORM-a,
+ który jest jednym z najbardziej chyba popularnych ORM-ów, jeśli chodzi o świat nodowy teraz.
+ Ale my startowaliśmy z dawno, dawno temu i wydawało nam się, że jest bardzo sensowne.
+ Wszystkie inne ORM-y mi bardzo nie odpowiadały na zasadzie API podejścia, bo ja się wywodzę z zauchom świata dotnetowego, gdzie jest Sticky Framework, albo drzewowego.
+ I w dotnetie na przykład jest framework od Stack Overflow dapper, czyli masz po prostu SQL connection i robisz tam, piszesz SQL i on ci to mapuje.
+ I całe podejście w Node'ie do tych wszystkich frameworków jak Next, Next jest SQL Builderem, to jest zły przykład, ale wiecie, te wszystkie ORM-y w Node'ie to są takie, że one narzucają ci bardzo dużo w kodzie od siebie.
+ I mnie to zawsze bardzo bolało, że nie można było zrobić takiej separacji pomiędzy twoim kodem, a ORM-em.
+ Type ORM to zapewniam, bo tam było to użycie, to podejście z repozytory pattern.
+ Wielkie dzięki za wysłuchanie tego odcinka. Jest on odcinkiem specjalnym, ponieważ ze względu na ilość materiału, którą udało nam się zebrać postanowiliśmy go podzielić na dwie części.
+ Pierwsza jest już za wami, natomiast kolejna będzie dostępna już za tydzień.
+ I właśnie w niej opowiemy o tym, jak wykorzystanie wzorców architektonicznych i projektowych może pomóc wam tworzyć wysoce utrzymywalną aplikację, która będzie wykorzystywana przez setki największych firm na świecie.
+ Do usłyszenia!

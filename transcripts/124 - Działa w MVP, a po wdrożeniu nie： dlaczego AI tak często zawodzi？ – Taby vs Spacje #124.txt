@@ -1,0 +1,509 @@
+ Ale potem, jak chcemy to zaimplementować w naszej aplikacji, no to jest troszeczkę takie, czasami zderzenie ze ścianą, że to nie jest tak łatwo przenieść jeden do jeden, że w ChatGPT działa, to chciałbym to samo, ale taniej u siebie w aplikacji.
+ Mieliśmy kilka ciekawych projektów, gdzie próbowaliśmy już na starcie rzucić się na głęboką wodę i okazuje się, że bardzo łatwo jest utonąć.
+ To jest taka, wiecie, bomba, którą lubię, czasami wrzuci na spotkanie. Macie ugadane z legalem, że wszystko jest ok.
+ A to trzeba?
+ I zapada niezręczna cisza.
+ Hej. Adam i Andrzej, poza podcastem, prowadzą newsletter Effective Delivery, w którym pokazują, jak dzięki sprawdzonym praktykom engineering-managerowie mogą zwiększyć efektywność zespołów od 20% do 40%.
+ Sprawdź wydanie "Don't let engineers waste time on pointless work" i zasubskrybuj newsletter, żeby nie przegapić kolejnych edycji. Link do newslettera w opisie odcinka.
+ Słuchasz podcastu Tabby vs Pacje od The Software House, miejsca, gdzie rozmawiamy o tym, co dzieje się w świecie developmentu i IT.
+ Usiądź wygodnie, zapnij pasy i bądź na bieżąco z tym, co napędza dzisiejszą technologię.
+ Witam wszystkich w kolejnym odcinku Tabby vs Pacje. Adam Polak.
+ Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie budujemy fajne aplikacje, a po godzinach całą tę wiedzę przekazujemy Wam właśnie w tym podcastie.
+ Ostatnio jest taki temat, który powiedziałbym jest bardzo chodliwy. Myślę, że jak otwierasz lodówkę, to pierwsze co, to pojawiają się te dwie literki.
+ AI.
+ AI, dokładnie. Słyszałem, że bardzo fajnie wykorzystujesz go w rozmowach mailowych ze sklepami.
+ O, no i widzisz, powiesz coś człowiekowi i zaraz Ci to wyciągnie.
+ Bo wiesz, no dokładnie tak jest. My tutaj działamy bardzo dynamicznie, wyciągamy najświeższe możliwe use case.
+ Tak, napuściłem swojego czata na czata po drugiej stronie.
+ Ale widzisz, właśnie powiedziałbym, że ten use case jest bardzo popularny, bo to jest nic innego jak tłumaczenia.
+ Dokładnie.
+ Trochę inny typ tłumaczenia, ale również z takiego mojego na Twoje.
+ W sensie każdy wie co chcesz przekazać wtedy, że coś Cię zdenerwowało, że w jakiś specyficzny sposób o kimś myślisz, ale musisz to napisać grzecznie.
+ Dokładnie. Myślę, że każdy był w tej sytuacji, każdy to rozumie, ale co by nie mówić jest to jakoś powiązane z dzisiejszym odcinkiem.
+ Bo to o czym dzisiaj chcielibyśmy porozmawiać to właśnie o tym jak w praktyce wygląda tworzenie aplikacji wykorzystujących AI.
+ Czyli między innymi o tym jakiego typu aplikacji w ogóle się tworzy.
+ Tak i dlaczego każdy chce mieć AI, a nie każdy powinien.
+ Oj, to widzę, że Andrzej tutaj już otwiera bardzo ciekawą, bardzo ciekawe drzwi.
+ A przez te drzwi wchodzi do nas Olek Paczek.
+ Trochę tak jest. Jest na mnie również właśnie Olek, którego myślę, że już możecie znać, co jakiś czas się pojawia.
+ I zazwyczaj w temacie jajowym.
+ Tak, dokładnie. Ewentualnie dość dawno temu pamiętam w tematach mobilnych jak native i tak dalej.
+ Człowiek wielu talentów.
+ Staram się jak mogę.
+ Artysta developmentów. Bloger.
+ Artysta spawać cieśla.
+ Uu, to widzę takie przyszłościowe kierunki teraz już wybrałeś.
+ Jak już napiszemy te wszystkie aplikacje, w których AI jest, no to coś trzeba robić.
+ Rozumiem, rozumiem, rozumiem. Jest tak.
+ No ale właśnie chłopaki, tworzenie aplikacji wykorzystujących AI to jest takie coś, co powiedziałbym dawniej bym to rozumiał troszkę inaczej niż obecnie.
+ Bo kiedyś to, nie wiem, kojarzyło mi się właśnie z grubimi rzeczami typu machine learning, trenowanie modeli, dość rozbudowane use cases.
+ Obecnie, co tak naprawdę budujemy najczęściej? Albo jakiego typu aplikacje do nas przychodzą?
+ Najczęściej to jest właściwie jakieś operowanie na danych.
+ Właśnie ten case tłumaczeń jest dosyć szeroki, bo możemy to rozumieć albo właśnie jako takie stricte tłumaczenia z jednego języka na drugi,
+ ale też tak naprawdę tłumaczenia, nie wiem, dokumentu na jakieś formę bardziej taką ustrukturyzowaną i potem zadawanie pytań.
+ Naprawdę myślę, że 90% takiego głównego aplikacji takich AI-owych jest oparte o jakieś właśnie przetwarzanie dokumentów
+ i potem operowania danych pomiędzy tymi dokumentami.
+ No to ja się zgadzam, nie? Bo z tego co ja widzę, właśnie takie najczęściej, najpopularniejsze use cases, które w sumie do nas przychodzą,
+ no to jest albo, że mam jakieś informacje w formie nieustrukturyzowanej i chciałbym, żeby były ustrukturyzowane,
+ i wykorzystywanie jaja właśnie do procesowania dokumentów, obrazów, czegokolwiek.
+ To pojęcie dokumentu jest tutaj bardzo szeroki.
+ Ono jest mega szerokie, nie? Bo tak naprawdę suma sumerum chodzi o to, żeby mieć to potem w takiej postaci,
+ żeby móc tego wyciągać jakieś insajty bądź po prostu móc to odpytywać.
+ Takie "trochę rag, trochę nie rag", nie? Bo to kwestia po prostu, jak to potem jest wykorzystywane.
+ Bardzo często wygląda to też trochę jak opakowanie tej wiedzy jakiegoś asystenta, który ma mi odpowiadać,
+ hej, co jest najlepszą możliwą opcją, albo co jest najlepszym wyborem,
+ albo najlepiej dopasowywuje się do jakiegoś tam konkretnego use case.
+ Na przykład tak wykorzystujemy wewnętrzne FTSH, że wszystkie projekty mamy w sumie opakowane w jedno wielkie AI,
+ które potem potrafi mi dobierać pewne rzeczy.
+ No tak, ale też nie możemy zapominać o tym, że jest duża masa projektów, które przychodzą i po prostu chcą mieć AI.
+ Oni jeszcze nie wiedzą po co. Oni po prostu mają ochotę, jest ten hype.
+ I znajdźcie mi coś, gdzie byśmy mogli tego AI'a u nas użyć w naszym projekcie.
+ Teraz już jest troszeczkę tego mniej. Tego było najwięcej zaraz po tym, jak wyszedł ten Charge GPT.
+ To faktycznie klienci potrafili przyjść i powiedzieć, słyszeliśmy, że AI jest fajny,
+ chcielibyśmy gdzieś tutaj mieć AI'a. Zróbcie AI'a.
+ I to był problem dosyć, bo to nie jest takie proste.
+ Charge GPT fajnie, bo spopularyzował w ogóle całą AI'ową część, że ludzie się dowiedzieli o tym,
+ że zobaczyli, jakie są możliwości. Ale potem, jak chcemy to zaimplementować w naszej aplikacji,
+ no to jest troszeczkę takie czasami zderzenie ze ścianą, że to nie jest takie proste, jak się wydaje,
+ że Charge GPT to nie tylko sam model, ale tak naprawdę cała infrastruktura pod tym.
+ I to nie jest tak łatwo przenieść jeden do jeden, że w Charge GPT działa, to chciałbym to samo,
+ ale taniej u siebie w aplikacji.
+ Dokładnie tak jest. No bo pamiętajmy, że pod spodem Charge GPT, to tak naprawdę tam jest szereg innych rzeczy.
+ Charge GPT był już prawie od samego początku swego rodzaju agentem.
+ Jak teraz na przykład widzicie, jak tam wyskakują Wam kolejne operacje typu jakiś rezoning, sprawdzanie czegoś,
+ to tak widać po prostu, jak ten czat pracuje, to tak naprawdę to jest jakiś mechanizm,
+ który przechodzi przez... decyduje, że teraz muszę zrobić to, teraz muszę zrobić to.
+ No i takie przypadki takich aplikacji też często się pojawiają.
+ Że ktoś do nas wprost przychodzi i mówi "Hej, chcę zbudować agenta AI"
+ na przykład do projektów, do branży ubezpieczeń albo do branży finansowej,
+ czy na podstawie dokumentów albo danych, które mam na swoim koncie bankowym,
+ powie mi co zrobić, żeby w ciągu trzech lat postawić dom.
+ Natomiast jest jeszcze jeden, właśnie bo tutaj padło ten temat hajpu i podążania za nim,
+ jest jeszcze jeden bardzo ciekawy use case AI'a, który wydaje mi się, że właśnie od niedawna, od paru miesięcy
+ zaczął tak bardzo pojawiać się na scenie, słynne już MCP.
+ Tak, magiczny sposób, żeby dorzucić do modelu własne dane,
+ jak to sami twórcy opisywali taki à la port USB, że możesz tam wsadzić cokolwiek
+ no i AI sobie z tymi danymi będzie robiło to, co chce.
+ W zamyśle fajna opcja, natomiast na razie ten standard właściwie na bardzo wczesnych etapach młodości,
+ jakby to nie jest jeszcze, powiedziałbym, że niedojrzały. Nawet sam Anthropic w swoim clodzie
+ w ogóle nie stosuje w pełni tego specyfikacji. Tam korzysta z niektórych rzeczy,
+ natomiast nie wszystko tam jest w pełni wykorzystywane, tak jakby mogło.
+ Natomiast sama specyfikacja wygląda fajnie.
+ Wygląda fajnie i coraz więcej firm wydaje mi się, że zaczyna widzieć, gdzie to ma sens wykorzystywania.
+ Widziałem use case, w szczególności te firmy, które posiadają dane.
+ Na przykład my mieliśmy ciekawy taki use case, mamy pewien soft, który jest wykorzystywany u nas do estymacji.
+ No i stwierdziliśmy, że gdybyśmy mieli mcpk do tego softu, czyli opakować API, które tam jest po prostu mcpkiem
+ po to, żeby podpiąć sobie fajnie do czata gpt czy cloda, no to dostalibyśmy ciekawą informację o tym,
+ jakiego typu projekty mamy, ile one kosztują, tak żeby już na tym etapie dostawać bardziej efektywne estymacje.
+ To też jest ciekawy temat w ogóle, kwestia budowania takiego mcpka, bo samo opakowanie API,
+ czasami nawet są na githubie, można znaleźć narzędzia do tego, żeby dokumentację API automatycznie przyrzucić na tule,
+ to nie jest tak fajnie wydajnie, że trzeba troszeczkę inaczej podejść do tworzenia takich narzędzi dla AI-a,
+ bo AI też ma zupełnie inne możliwości. Szybki przykład na przykład podawanie informacji, że niepoprawna data
+ w kontekście AI jest zupełnie bezużyteczna, jeżeli dodamy na przykład niepoprawna data, podaj taki format,
+ to AI będzie już na przykład w stanie sobie sam zupełnie poprawić ten request.
+ No i tutaj właśnie dochodzi, że budowanie serwerów mcp, a budowanie dobrych serwerów mcp,
+ jeszcze jesteśmy na tym etapie, że nie wiemy tak naprawdę, jak są te dobre praktyki w przypadku tych serwerów,
+ tak żeby też nie spalało za dużo tokenów i tak dalej. Tu jest znowu kresa optymalizacji w inną stronę.
+ Natomiast co by nie mówić, jest to taki kierunek, który raczej wiele wskazuje na to, że się utrzyma.
+ Tak, ja też bym tego tak nie demonizował, bo to co Adam mówi, że fajnie było mieć na przykład tego mcp-ka do systemu
+ estimacji, ale są systemy mcp, które nam na przykład pokazały, że jesteśmy w stanie bardzo przyśpieszyć niektóre prace,
+ na przykład mcp od figmy, który jest zrobiony porządnie i dzięki temu możemy sobie łatwiej generować jakieś tam widoki
+ już na bazie figmy. Bez tego mcp działa to mocno średnio, a jak dostajemy już to mcp, który jest zrobiony po prostu
+ nie sprawdzałem jak to jest zrobione pod spodem, ale obstawiam, że po prostu jest zrobione dobrze,
+ no to już ten cloud, chat, gpt i tak dalej radzić sobie z tym świetlnie.
+ Na pewno ma to przyszłość, na pewno w przypadku tych wszystkich takich klientów właśnie, chat, gpt, cloud,
+ wszystkich asystenci. Na razie jestem jeszcze troszeczkę ostrożny w kontekście takich budowania aplikacji.
+ Czy tam faktycznie ten mcp by nam pomagał? Czy czasami jest prościej zrobić własne narzędzia, które są faktycznie skrojone
+ pod nasze potrzeby?
+ Tu akurat się zgadzam. Wiesz, ja bardziej patrzę właśnie, że mcp będą fajnymi narzędziami, jeżeli twoim nowym kanałem
+ wykorzystywania twojej aplikacji ma być właśnie taki interface.
+ Taki nowy API First. Zamiast API First właściwie AI First mamy podejście.
+ Dokładnie o to miałem na myśli. Przyszłość generalnie trochę rysuje nam się w kolorach takich, że interfejsy mogą zacząć
+ stopniowo zanikać.
+ No i już trochę się przyzwyczailiśmy do czatów, więc dokładanie narzędzi tak naprawdę nie widzę powodu, dla którego nie dałoby się
+ na przykład kupować jakichś rzeczy po prostu przez czata. Takie wyszukaj mi, nie wiem, nowego iPhone'a, porównaj ceny, okej,
+ chcę kupić w tym sklepie.
+ Dokładnie. I wiesz, wtedy tak naprawdę każdy sklep, który ma mcp'ka jest powiązany na niższym poziomie, tak że po prostu tutaj
+ czat sam rozkminia, wie jakie ma produkty, wie co jest możliwe, jakie są oferty, jak to jeszcze łączyć, co więcej, może nawet czat...
+ Beefchart priceless.
+ Są ciekawe use-cases, które widzę, że mogą zacząć się coraz częściej pojawiać, które mogą w przyszłości zrewolucjonizować trochę naszą pracę.
+ No ale żeby do tego dojść, to trzeba jakoś ten systemy zbudować. I okazuje się, że to wcale nie jest takie usłane różami, jak wszyscy
+ myślą, bo mam wrażenie, że trochę patrzymy właśnie na systemy budowania aplikacji, które będą wykorzystywać dokładnie w taki sam sposób,
+ jak typowe budowanie, wiecie, webówki, że sky is the limit, wszystko jest możliwe zawsze, nie ważne co się podzieje.
+ Nawet nie sky is the limit, bad. Wiemy dokładnie jak to zrobić.
+ Okej, dokładnie.
+ Bo tu jest różnica. Bo fajają w sumie też jakby, możliwości są nieograniczone i z każdym kolejnym modelem wzrastają, natomiast
+ kwestia jest tego, że musimy najpierw wiedzieć, jak to zrobić dobrze.
+ Myślę, że właśnie to stwierdzenie, jak to zrobić dobrze, jest tutaj mocno istotne. Mieliśmy kilka ciekawych projektów, gdzie próbowaliśmy
+ już na starcie rzucić się na głęboką wodę i okazuje się, że bardzo łatwo jest utonąć.
+ No mistrzami pływania to nie byliśmy wtedy.
+ Wiecie, zawsze diabeł tkwi w szczegółach. Mówimy, klient się pyta, czy można zrobić to i to. Oczywiście bierzemy najwyższy model,
+ jaki mamy aktualnie dostępny, wrzucimy sobie jakieś dane, które sobie przygotowaliśmy. Oczywiście działa.
+ Po czym okazuje się, że to nie jest takie proste.
+ No nie jest, bo jest kilka aspektów, które tutaj oczywiście mają na to wpływ. Tak powiedziałaś między innymi, wrzucimy sobie dane.
+ I to jest największa przeszkoda, za którą często kończymy i jakby jest OK, to wrócimy do tematu za rok.
+ Tak, dokładnie. Znaczy tutaj dla naszych słuchaczy, tak żeby połączyć sobie to w głowach.
+ Żeby system działał efektywnie najlepiej, jak bazuje na jakimś zestawie danych, który jest pewny, sprawdzony,
+ tak żeby móc osiągnąć pewien poziom, wiedzieć po prostu, że działa.
+ Są dwie grupy klientów, powiedziałbym. Zawęź mnie to tylko do dwóch grup.
+ OK, bo inaczej byśmy siedzieli do wieczora.
+ Tak. Ci, którzy mają dane, mają data warehouse, jakiś data lake, mają chociażby dokumenty pozbierane na jakimś drive'ie.
+ I na nasze takie pytanie, macie dane, moglibyście nam dać udostępnić jakieś tutaj przykłady, tak żebyśmy,
+ i to więcej przykładów niż dwa dokumenty, żebyśmy mogli po prostu na tym konkretnym zestawie informacji zweryfikować,
+ czy nasz model działa, czy nasza wizja w ogóle jest realistyczna.
+ Kontra druga grupa klientów, która powie, że albo ma jeden dokument, albo nie ma w ogóle.
+ W ogóle wygenerujcie sobie sami, znajdźcie sobie sami.
+ I jeszcze do tej grupy bym dołożył klientów, którzy mówią, mamy jakieś dokumenty.
+ Ale nie chcemy używać.
+ Chyba są nieaktualne, część jest w sumie, ludzie mają jakieś swoje dokumenty. Tak w sumie to nie wiemy.
+ Dokładnie.
+ Ale zróbcie nam ten model.
+ Zróbcie nam czata, który będzie odpowiadał na wszystkie te pytania.
+ Myślę, że to, co ja często nazywam AI readiness, tak naprawdę w dużej mierze bazuje na tym, że musisz mieć dane.
+ Nawet jeżeli żyjemy w świecie LLM-ów, które są w genericznym AI wytrenowanym, nawet jeżeli mamy przeróżne sposoby,
+ żeby te dane wygenerować, bo możemy generować dane syntetyczne na bazie jakichś innych dokumentów,
+ albo totalnie tak naprawdę losowe. Widziałem ciekawy use case, gdzie ktoś generował dane do uczenia modelu
+ poprzez wykorzystanie czata GPT, bo jest tak kreatywny, że...
+ Ten zespół DeepSea, co nie?
+ A to taki mały off-top tutaj, nie wiem czy wiecie, ale GPT ostatnio wprowadziło taki nowy myk,
+ że od teraz jak chcesz wykorzystywać streaming API, to musisz mieć zweryfikowaną organizację.
+ Właśnie to jest przeciw temu. Wszyscy o tym wiedzą, że to jest przez to.
+ Dawniej tego nie było, więc pozmieniało się.
+ Jedno to jest generowanie tych danych syntetycznych, ale można też...
+ Są gotowe serwisy. Jest Kaggle, który posiada różne data sety przygotowane przez użytkowników,
+ które można wykorzystywać. Lepsze, gorsze, ale ma.
+ Natomiast ostatecznie aplikacja ma działać na takich danych, jakie będą wykorzystywane realistycznie w systemie.
+ I teraz jeżeli nie mamy tych realistycznych danych, to stawianie takich realistycznych oczekiwań,
+ że to naprawdę będzie działać w każdym wypadku, zaczyna być problemem.
+ Właśnie te realistyczne dane, bo jakieś dane zawsze można wrzucić, ale potem, czy to będzie działało, czy nie, to ciężko powiedzieć.
+ Chociażby kwestia, nie wiem, języka. W naszym przypadku dużym ogranicznikiem w kontekście modeli tego jakości i odpowiedzi
+ na przykład jest język arabski, który, no umówmy się, wszystkie modele, większości są trenowane na języku angielskim,
+ bo to jest najwięcej materiałów. Oczywiście potem są te jakieś modele wielojęzyczne, ale ciągle to są te wszystkie najpopularniejsze języki
+ i czasami ciężko znaleźć taki, który się specjalizuje na przykład wyłącznie w arabskim.
+ I to, że na przykład dokumenty będą arabskie, już ma znaczący wpływ na to, czy coś wyjdzie, czy nie wyjdzie,
+ z takim modelem, a testowanie tego na angielskim, no, to jest zupełnie inne wyniki.
+ No, dokładnie tak jest. Kiedyś, jak pamiętam, budowaliśmy asystenta takiego koncierża podróżnego.
+ To na początku testowaliśmy go po angielsku, a okazało się, że ta naprawdę główna baza klientów będzie z Holandii.
+ I wierzcie mi, że holenderski działa trochę inaczej niż angielski.
+ Nagle okazało się, że jak użytkownicy piszą po holendersku, to nasze odpowiedzi są trochę dziwne.
+ No tak, jednak tam zawsze zachodzi jakaś translacja i tak dalej. I to nawet ostatnio testowałem tego Google Banana,
+ coś tam do generowania obrazów.
+ Nano banana.
+ I jest przepaść, jak napiszesz prompta po polsku, a napiszesz prompta po angielsku. To są totalnie inne wyniki.
+ Ale widzisz, właśnie to, co teraz mówisz, to, co teraz robisz, to jest właśnie takie testowanie czegoś.
+ I to, co my w którymś momencie odkryliśmy, że realnie to nie możemy się rzucać na żaden projekt AI-owy,
+ chyba, że to jest coś z takiej grupy problemów, które, powiedziałbym, są już dla nas znane, sprawdzone,
+ że jak ja to czytam i widzę, że ok, język angielski...
+ Dokumenty.
+ Dokumenty i tak to mówię, no dobra, to dokładnie wiem, jak to robić. To już mamy opanowane.
+ To praktycznie wszystko inne, co się pojawia, na co wpływa zarówno branża, jak i kraj, jak i tak dalej,
+ to stwierdzamy, że nie, nie, nie, zanim się rzucimy, robimy prototyp, robimy POC, bo nie ma opcji.
+ Musimy to przetestować, czy to w ogóle ma ręce i nogi, czy to będzie działać z tymi modelami.
+ Dokładnie.
+ Możemy w ogóle najpierw zebrać, co klien może zrobić tak naprawdę, jakie mamy ograniczenia, bo to jest najważniejsze.
+ Dokładnie, bo wiesz, tutaj ograniczenie model, język, to jest jedno z ograniczeń.
+ My często działamy wśród klientów, którzy mają tak zwane data residency.
+ I wiesz, wiecie mi, to jest ciekawe, jak ktoś wam powie, że chce wykorzystywać AI,
+ ale wszystkie dane nie mogą wychodzić poza jego kraj i teraz albo A, znajdziecie usługę,
+ która rzeczywiście ma data center w tym kraju, co jest bardzo często trudne,
+ albo zaczynacie myśleć o tym, OK, to kto załatwi serwerownię, bo...
+ No i to nie mało.
+ I to nie mało, bo bardzo często właśnie wydaje mi się, że drugim właśnie takim najczęściej popularnym blokerem to jest infrastruktura.
+ Tak, infrastruktura najczęściej jest powiązana z jakimiś kwestiami właśnie prawnymi, tak jak wspomniałeś, data residency,
+ albo, nie wiem, klien nie ma zaufania do czata GPT, chce korzystać tylko z czegoś,
+ albo dla nas idealnym tak naprawdę przykładem jest, jak klient ma wszystkie już dane na AWS,
+ no to możemy używać bedrocka, no wtedy mamy fajną dużą ilość na przykład modeli do wyboru.
+ Natomiast czasami te kwestie prawne przetwarzania tych danych, gdzie je trzymamy właśnie, gdzie są te modele serwerowe,
+ to jest czasami właśnie bloker, że klient przychodzi, techniczny i pierwsze pytanie jakie dostaję,
+ to dostaję pytanie, czy jakby mają uregulowane na przykład te wszystkie kwestie prawne.
+ Wiecie, my mieliśmy super case, gdzie budowaliśmy system do przetwarzania floorplanów, tak zwanych, planów budynków.
+ I to w ogóle jest piękna opowieść moim zdaniem, to jest opowieść o tym, jak po pierwsze ważne, istotne są dane.
+ [śmiech]
+ Wiecie, jakość danych jest bardzo istotna, w szczególności jak przetwarzacie obrazki i nagle się okazuje, że...
+ Tak, były udane święta, bym powiedział nawet.
+ [śmiech]
+ Moje święta były wtedy super, dokładnie. Tak bardzo... dawno nie bawiłem się tak bardzo gimpem, jak przez święta.
+ [śmiech]
+ Ale to generalnie było ciekawe, wiecie, dostajecie różne rodzaje planów, jedne lepsze, jednej gorszej jakości,
+ a chcecie, żeby system działał jednak jakoś sensownie, ale potem kolejny cios, który dostaliśmy,
+ bo wiesz, to, że same dane były śmieszne, to jest jedno, ale potem przyszedł drugi cios.
+ Po pierwsze, to musi być w serwerowni, czyli zapomnijcie właśnie o jakichś AWS-ach, setupowaniu instancji na GPU itd.
+ Po czym przyszedł kolejny cios, że przez to, że to jest serwerownia, to nie wiem, czy zdajecie sobie sprawę,
+ że żeby do serwerowni wrzucić GPU, to trzeba je kupić. Żeby je kupić, to trzeba pierw je kupić.
+ [śmiech]
+ To nie jest takie, że idziesz sobie do sklepu, kupujesz CPU, bo CPU są dostępne tak po prostu na zawołanie następnego dnia,
+ Amazon ci dowozi, nie?
+ I to też nie są te RTX-y itd., 5080 czy coś tam.
+ Nie, nie, nie.
+ [śmiech]
+ Dostaliśmy info, że oni nam z chęcią załatwią GPU za rok.
+ [śmiech]
+ Ups.
+ Ups.
+ Niestety AWS, Azure jakby wzięli sobie na początek tonę GPUsów i reszta nich zapomni.
+ Dokładnie tak jest. I nagle się okazuje, że teraz jak słyszymy, że klient chce mieć swoją serwerownię,
+ to pierwsze co się pytamy, a macie już GPU?
+ I ile?
+ I ile ich macie?
+ I czy przetestowali co mogą uruchomić?
+ [śmiech]
+ Bo nic nie psuje tak dnia i właśnie proof of concept, gdy informacja na pytanie,
+ jaki maksymalnie model może cię uruchomić, jest 8B.
+ Wykład.
+ A ty masz na laptopie odpalone 12B i dalej nie działa.
+ [śmiech]
+ Nie, właśnie to jest, wiecie, dużo jest takich aspektów, które wyszły nam,
+ że na mega wczesnym etapie w ogóle trzeba sprawdzić możliwość wykonania tego projektu techniczną,
+ bo okazuje się, że infra może być nieodpowiednia, może problemy z konkretnym modelem,
+ może się okazać nawet, że jakieś inne modele, wielkość tego modelu ma ogromne znaczenie.
+ Jak połączę wszystkie te trzy punkty, to nagle ci wyjdzie, że pomimo, że da się to zrobić,
+ w teorii da się to zrobić, nawet jesteśmy w stanie w praktyce udowodnić, że da się to zrobić,
+ to w tym konkretnym przypadku, w tej konkretnej kombinacji,
+ o ile nie zmieni się któryś z czynników, to nie.
+ To tego się nie zrobi, po prostu.
+ Dlatego bardzo często podczas takich rozmów, w ogóle zaczynamy od pytania,
+ a w ogóle potrzebujecie AI?
+ To w ogóle też jest ciekawy myk.
+ Bardzo często wielu klientów myli, AI jest automatyzacją.
+ Na jakimś etapie zaczynamy słuchać use cases, co potrzebują.
+ I tam np. jak pojawi się nowe zamówienie, to żeby mail wyszedł i żeby to AI zrobiło.
+ I tak siedzisz i zastanawiasz się, co ty robiłeś przez ostatnie 20 lat?
+ Trzeba było przejść dwa lata temu, od razu byśmy ci zrobili.
+ Kurde, 20 lat temu to znaczy, że AI wykorzystywałem, to ciągle mam w tytule AI Inżynier.
+ Ja się z tym zgodzę, że ta automatyzacja jest bardzo często mylona z AI.
+ Czy w drugą stronę nawet jakieś tagowanie maili, sprawdzanie jakie maile przyszły,
+ czy mają załączniki itd., odpowiednie akcje potem na odpowiednie jakieś tam działania,
+ to jest wszystko automatyzacja, którą można sobie wyklikać w jakimś
+ Enosie, Menza, Pierze, Mejku czy czymkolwiek innym nawet.
+ Wiesz, bo mam wrażenie, że teraz wszyscy myślą, że teraz to jest łatwiejsze.
+ Podczas gdy właśnie tagowanie bardzo często bazowało po prostu na jakichś konkretnych słówkach, składni.
+ To były tak naprawdę paterny, regeksy, które ci wyłapywały "Hej, to jest mail taki i taki, to jest coś takiego".
+ I że to działało szybciej i taniej i bardziej powiedziałbym deterministycznie,
+ niż dowolny model AI, który obecnie wykorzystujemy.
+ No właśnie, bo tutaj mamy dwie rzeczy, a ta deterministyczność, no umówmy się,
+ pod względem właśnie przewidywalności wyników, no to nie możemy nic zagwarantować,
+ bo możemy powiedzieć, że prawdopodobnie będzie okej.
+ No i te koszty, fajnie to wszyscy się przyzwyczaili, że mają charge GPT,
+ tam stała kwota 20 dolarów miesięcznie i tam mogą tak naparzać klawiaturę,
+ które się da, wiadomo teraz limitu już postawili, no ale ciągle dla pojedynczego użytkownika
+ prawdopodobnie nie zauważy. Natomiast jak zaczniemy to sobie tak liczyć koszty właśnie w aplikacji,
+ nagle się okazuje, że tu mamy troszeczkę, tu mamy troszeczkę, a potem przemnożymy
+ przez 10 tysięcy maili miesięcznie i nagle się okazuje, że no taniej by było, nie wiem,
+ zatrudnić czasami może jakiegoś studenta, który by to robił ręcznie.
+ Dokładnie, dam ci ciekawą liczbę, nie? Jak używasz czata GPT, to bardzo często,
+ jak ma załączony ten tool do websearcha, to wiesz, on przechodzi przez tonę różnych stron,
+ robi ci analizy wszystko, nie? 10 dolarów za 1000 searchów, tyle kosztuje to API,
+ jeżeli chcesz go używać tak po prostu plus on top of that input i output tokeny liczą się dodatkowo,
+ nie? Czyli potem jak robisz rezoning, nie? Bawiłem się przez weekend tym,
+ doładowałem sobie konto GPT OpenAI na jakieś tam 20-30 dolców, w tym momencie mam 4,97.
+ No, szybko poszło.
+ Na testach.
+ Więc no nie, to ta część właśnie, ta część powiedziałbym wykorzystywania tego,
+ ta część nie, zrobienie tego samego, co ma czat GPT obok, na pewno jest niemożliwe w tej cenie,
+ ile teraz kosztuje, 19, 20?
+ 20 dolarów.
+ Jest nierealny, żeby na tym zarabiać tak naprawdę. Musiałbyś bardzo mocno ograniczyć tokeny
+ i przenieść koszty na użytkownika, żeby to było naprawdę opłacalne.
+ Są oczywiście use cases, które są opłacalne, nie mówię, że nie.
+ Ale trzeba to bardzo dobrze wtedy optymalizować.
+ Ja pamiętam, pierwszy case, o którym chyba gadaliśmy parę lat temu,
+ chyba w zeszłym nawet roku albo dwa lata temu, asystent turystyczny.
+ Zaczynaliśmy na modelu, który wiedzieliśmy, że jest totalnie nieopłacalny.
+ Po pół roku dopiero zeszliśmy do momentu, kiedy wszyscy wiedzieli, że to już jest opłacalne.
+ Po tonie optymalizacji i po dwóch zmianach modeli, które wprowadziły lepsze cenniki.
+ I teraz z każdym kolejną optymalizacją, wiem, że schodzą coraz niżej,
+ bo wchodzi teraz, bodajże, siedzą już na GPT-5 nano.
+ Koszty znowu poszły w dół. Zaczyna to być coraz bardziej opłacalne.
+ Ale wiecie, mówimy o projekcie. Dwa lata po rozpoczęciu projektu
+ zaczynamy mieć opłacalność taką, że to jest sensowne.
+ Różnica jest taka, że teraz bardzo często startujemy z workloadami albo z POSIC-ami,
+ które w porównaniu do tego, co tam mieliśmy robić, są o wiele bardziej skomplikowane.
+ Bo też ten apetyt ludzi, którzy teraz przychodzą, jest na o wiele wyższym poziomie niż był kiedykolwiek.
+ I teraz ten aspekt zrozumienia, co można jednak zrobić automatyzacją, a co AI-em,
+ to jest po pierwsze oszczędność kosztów. Ta ewaluacja modeli, o której tutaj często mówimy,
+ to też jest właśnie aspekt optymalizacji tej wartości.
+ Zdecydowanie. Mamy tyle różnych modeli dostępnych, że czasem można znaleźć taki model,
+ który będzie działał dokładnie tak samo w konkretnych przypadkach, a będzie tańszy.
+ Ja znalazłem ostatnio w projekcie, dla konkretnego przypadku oczywiście, model,
+ który działał dokładnie z taką samą precyzją jak Clot 3,5, ale był 100 razy tańszy.
+ W momencie, kiedy mamy do czynienia ze skalą, a tu mówiliśmy 8, co będzie odpalane dla każdej wiadomości,
+ robią się, jednak oszczędność robi spora.
+ Dokładnie. Fajnie wtedy zainwestować w takie rzeczy, bo tutaj wszyscy teraz myślą ewaluacja.
+ Jak ja słyszę ewaluacja modeli, to wiele osób myśli, no dobra, to trzeba zbudować jakieś tam rozwiązania.
+ Można je zbudować, nie mówię. Można sobie je zrobić tak, żeby były pod was zrobione,
+ nie będę ukrywać, no ale na rynku też są fajne rozwiązania gotowe. Jest prompt fu.
+ Dużo w ogóle, ostatnio zauważyłem, że nawet OpenAI ma od razu wbudowany u siebie w dashboard,
+ o ile zamkniecie się vendor log na AWS, FU, vendor log na OpenAI, a wtedy pamiętajcie.
+ Ale jeżeli to zrobicie, jesteście na to gotowi, to oni sami u siebie mają tak naprawdę
+ dashboard i mają narzędzie do ewaluacji swoich własnych modeli w obrębie całego, wszystkiego co posiadają.
+ Łącznie z magiczną rzeczą, która pozwala ci optymalizować prompty, takiego prompt optymalizera.
+ Jest to jednak mega istotne i widać, że właśnie teraz narzędzia wokół tego AI właśnie
+ idą w stronę tej optymalizacji właśnie testów, bo obstawiam, żebyśmy już przeszli troszeczkę
+ tą górkę hajpu, przynajmniej jeśli chodzi o wbudowanie AI w aplikacjach.
+ I widać, wszyscy, którzy zaczęli to robić te dwa lat temu, jak wyszedł Charge GPT i te pierwsze modele,
+ to mają pewnie dokładnie te same problemy, czyli właśnie kwestie tego, że zmieniają się modele,
+ są tańsze, trzeba przepiąć się na nowy model, trzeba zobaczyć, czy to w ogóle działa na nowym modelu.
+ Dużo ludzi przecież w momencie, jak przeszli z czwórki do piątki, no to na reeditie było pełno informacji,
+ że aplikacja przestała działać, że prompty inaczej troszeczkę działają,
+ że trzeba inaczej skonstruować te prompty.
+ I fajnie, co z tego, że można mieć na przykład niższą cenę, skoro nie wiesz,
+ przepniesz system, nie wiesz, działa, nie działa, mogę rzucić monetą.
+ Nie ma kompatybilności wstecz gwarantowany.
+ On nawet nie ma kompatybilności na teraz.
+ Wiecie, to jest, akurat właśnie ta podmiana modeli, to jest jedna wielka loteria.
+ I teraz, żeby w tej loterii wygrać, to po prostu musisz wiedzieć, jakie będą wyniki.
+ [śmiech]
+ Musisz po prostu sterować tą loterią.
+ Dokładnie.
+ Ty musisz być tym, który ostatecznie odczytuje numerki.
+ I nieważne, jaki tam numer jak jest, to będą twoje.
+ No, ale właściwie cały ten proces to jest coś, co powiedziałbym zaczęło ewoluować
+ właśnie od momentu, kiedy AI zaczęło być coraz bardziej popularne.
+ I ja widzę, że na przykład teraz jesteśmy na takim etapie, gdzie coraz więcej wiemy,
+ ta edukacja klientów też zaczyna mieć ogromne znaczenie.
+ Bo bardzo często, jak wchodzimy w projekt, to wiecie, my na przykład mamy
+ swego rodzaju taki pattern, trochę coś jakby workshop, który przechodzi
+ przez konkretne rzeczy z każdym klientem, który będzie robić AI.
+ Jednym z punktów dosłownie jest wyedukowanie, do czego jest AI.
+ Chyba, że to jest klient, który wiemy, że już wie.
+ Tak, no bo to jest... Klienci się powiedzmy doedukowali w kontekście AI,
+ ale się doedukowali w czacie GPT, w cloudzie, nie wiem, w Gemini.
+ Wiedzą, jakie tam są możliwości.
+ Najczęściej je stosują, po czym chcą to mieć w aplikacji.
+ Więc przechodzimy na zupełnie inny sposób użycia.
+ Jakby przechodzimy z tego 20 dolarów miesięcznie,
+ które prawdopodobnie przynosi straty wszystkim providerom,
+ do modelu API, które jeżeli źle zrobimy, przynosi straty klientowi.
+ No ale provider ma w końcu kasyną.
+ Bo najważniejsze to być kasynem.
+ Kasyną zawsze wygrywa, tak jest.
+ To dokładnie o to chodzi.
+ No ale prawda jest taka, że właśnie ta edukacja,
+ żeby pokazać, jakie use cases nadają się do AI, jakie nie, jest dość istotna.
+ W szczególności właśnie ten...
+ Wiecie, my tu tak będziemy cisnąć ten przykład z tagowaniem,
+ ale to jest dokładny przykład, który...
+ No ja nie ukrywam.
+ To jest bardzo proste i szybkie do zrobienia z pomocą AI.
+ Nie będę ukrywać.
+ Wierzesz model jakiś GPT-5 nano albo cokolwiek i mówisz mu tutaj będziesz miał dane,
+ chcę, żeby się otakował w taki sposób pyk.
+ Czy to jest opłacalne? To jest inna kwestia.
+ Jest szybko do zrobienia, okej?
+ A czy dlatego na przykład ja jestem fanem, żeby takie rzeczy wykorzystywać
+ na etapie takiego szybkiego podsa MVP, żeby mieć szybki time to market jak najbardziej.
+ I to widać, że na przykład jak vibe kodujecie,
+ to najczęściej te rozwiązania, które mogą być automatyzowane,
+ są zrobione AI-em, żeby po prostu strzela na prawo i lewo,
+ czy to do GPT, czy do czegoś, bo po prostu wiesz,
+ że to jest najszybsza możliwa droga do tego, żeby zrobić glist.
+ Ale czy to jest opłacalne?
+ Polecam uważać z kartą, którą macie podpiętą na Open AI-a.
+ Dedykowana wirtualna karta na Open AI, dla pewności.
+ Tak, z ustawionymi budżetami ze wszystkim.
+ To jest taki jeden z tipów.
+ Myślę, że trochę już tutaj ciekawych rzeczy powiedzieliśmy,
+ więc powoli myślę, że dobrze by było, żebyśmy zmierzali do brzegu.
+ Czyli do takiego podsumowania.
+ Czyli gdybyście mieli wskazać takie trzy najbardziej przydatne rzeczy,
+ na których warto zwrócić uwagę, jeżeli tworzy się aplikacje wykorzystujące AI,
+ to co by to było?
+ Chyba bym zaczął od tego automatyzacja versus AI.
+ Czy ja na pewno potrzebuję AI tutaj?
+ Potem możemy przejść w te dane. Czy ja w ogóle mam te dane?
+ Czy jesteśmy w stanie to w jakiś sensowy sposób obrobić?
+ No i wiadomo, że zacząłbym od POC, jeśli mam coś wdrażać.
+ Ja bym na pewno dodał te kwestie prawne.
+ Z czego możemy korzystać? W jaki sposób możemy korzystać?
+ Czy mamy pełną dowolność co do modeli? Czy są jakieś ograniczenia?
+ Czy dział prawny w ogóle wie, że coś takiego jest?
+ To jest taka bomba, którą lubię. Czasami wrzuci na spotkanie.
+ Macie ugadane z legalem, że wszystko jest ok.
+ A to trzeba?
+ I zapada niezręczna cisza.
+ Wiecie jakie jest pięć literek, dwa słowa, które tak naprawdę rozwalają wiele projektów AI europejskich?
+ Dokładnie.
+ To jest bomba, którą rzuca się bardzo wcześnie. Mówi się "Ok, AI Act, a co to?"
+ To takie "Idźcie do działu prawnego, wrócimy za tydzień".
+ To nie robię tego spotkania dzisiaj, bo może nie być potrzebne na chwilę.
+ Myślę, że ważne jest, chyba nie wspomnieliśmy, żeby pod i ten AI był...
+ Nie, że my wrzucamy na przykład całą funkcjonalność w AI'a i niech AI sobie radzi,
+ tylko jak najbardziej zminimalizować ten wpływ tego AI'a.
+ Czyli faktycznie to była jakaś jedna wyspecjalizowane miejsce, gdzie te AI coś robi,
+ a to co się da zrobić tymi tradycyjnymi metodami, gdzie mamy kontrolę nad tym co się dzieje,
+ jaki jest przepływ danych. Tak naprawdę najczęściej to polega na tym,
+ że dostajemy nieustrukturyzowane dane, AI, mamy dane ustrukturyzowane
+ i następnie już wszystko leci normalnym procesem, który jest testowalny,
+ wiemy co tam się dzieje, potrafimy w jakiś sposób zapobiegać błędom itd.
+ Dokładnie tak jest, bo pamiętajcie o jednej rzeczy, development AI z AI albo bardziej development rzeczy,
+ które wykorzystują AI jest inny niż development typowej webówki.
+ Jeżeli myślicie, że zrobicie sobie unit testy i będziecie je odpalać za każdym komitem na CI/CD,
+ to móc możecie, ale jestem pewien, że jeżeli macie jakikolwiek dział finansów,
+ to stawiam, że tydzień dwa.
+ [śmiech]
+ Powiem, że nie macie działu finansów.
+ [śmiech]
+ Powiem więcej. Jak myślicie o testach AI-a, to pomyślcie o dowolnym systemie,
+ w którym testowaliście, gdzie były jakieś daty, operacje na datach.
+ Pomyślcie o tych wszystkich błędach, chociażby gdzie zdeployowaliście coś na serwer
+ i nagle się okazało, że są zupełnie inna data, strefa czasowa.
+ Testowanie AI-a jest 100 razy gorsze.
+ Psujecie po prostu zabawę ludziom.
+ Nie testujcie AI-a po prostu, problem sądzi.
+ Andrzej, ale ja dokładnie próbuję trochę to powiedzieć, że po prostu ja nie mam
+ ani jednego unit testa na kod związany z AI-em, bo wiem, że go nie puszczę.
+ Dla odmiany testuję te modele poza, że mam właśnie ten element ewaluacyjny,
+ o którym mówiłem, promptu albo jakieś inne narzędzia.
+ To jest moje środowisko deweloperskie.
+ Ja to testuję tam, a dopiero potem, jak już robię komita, to wiem po prostu, że to działa.
+ Więc testuję to w izolacji. Tak, to jest trochę testowanie ręcznie.
+ Można to tam zautomatyzować w taki sposób, że wrzucacie nową wersję prompta,
+ macie historię poprzednich, odpala wam to na 50 modelach jednocześnie i voila.
+ Widzisz po prostu ceferokowo, to jest lepsze, to jest gorsze.
+ Tutaj działa lepiej, tu gorzej. Tu wydajność taka, tu cena taka.
+ Patrzycie po konkretnych parametrach i decydujecie, wchodzi, nie wchodzi.
+ Kontra, odpalać takie coś na każdym komicie.
+ No to bierzcie mi, to będzie najdroższy pipeline, jaki kiedykolwiek w życiu widzieliście.
+ W to Boga temu zabroni.
+ To w sumie drogi przez dwa czynniki. Jeden koszt AI, drugi czas trwania pipeline'u.
+ Dokładnie, dokładnie.
+ Jak wy dostajecie po łapkach dwa razy.
+ Dlatego my jesteśmy wielkimi fanami odseparować tą część związaną z AI'em.
+ Ewentualnie jeżeli macie puszczać jakieś testy, to na czerst testów mokujecie AI'a
+ i tak naprawdę zakładacie, że on działa poprawnie, a macie go testowanego
+ kompletnie w innym środowisku.
+ Bo jeżeli inaczej do tego podejdziecie, to kompletnie ta wizja testowania nie ma sensu.
+ No więc reasumując, właśnie patrzenie na to z takiej perspektywy
+ trochę innego procesu developmentu jest mega istotne.
+ Nie porównujcie sobie tego sami do webówki, albo do budowania nawet aplikacji desktopowych.
+ To jest taki bardziej R&D.
+ Sprawdzamy w ogóle czy jest możliwe, w jaki sposób to zrobić, żeby było możliwe i optymalne.
+ Natomiast, żeby nie było, jest to bardzo fajna praca.
+ Takie bardzo ciekawe rzeczy można robić. Czasami jak się tak zaczynasz bawić tym,
+ to odkrywasz, że...
+ O, zaskakujący wynik.
+ To akurat mam za każdym razem. Jeżeli kiedykolwiek Andrzej miałeś taką sytuację,
+ dlaczego to nagle zaczęło działać, to ja tak ostatnio mam bardzo często.
+ A nie powinno.
+ Dokładnie tak jest.
+ Jeszcze tydzień temu nie działało, jak szedłem na urlę. Coś się zmieniło.
+ A tu cyk cyk, jakaś podmianka VAC w modelach, bez informowania klientów.
+ Wiesz, pierw się zastanawiasz, czemu on tak ładnie, wiesz, kwieciście się wypowiadał,
+ a tu nagle potem mówi tak do ciebie, tak, nie, może.
+ Domysz się.
+ Temat walkowany wiele okrotnie, użyj funkcji, szukam.
+ Zamykam wątek.
+ I myślę, że tym wątkiem możemy zamknąć wątek.
+ Więc co? Dzięki wszystkim za wsłuchanie tego odcinka.
+ Mam nadzieję, że właśnie przyda wam się to do tworzenia aplikacji wykorzystujących AI.
+ Gdybyście mieli jakieś pytania, to śmiało uderzać do mnie, Andrzeja, Olka, na naszych LinkedInach,
+ wrzucać komentarze pod odcinkiem. Staramy się na bieżąco odpisywać, czasami wolniej, czasami szybciej.
+ Jeszcze wolniej. Wszystko zależy, jak są obciążone serwery OpenAI.
+ Tego miałeś mi mówić, że tak naprawdę to nie my.
+ Ale zakładam, że wiesz, po naszej, po drugiej stronie też mogą być osoby,
+ które wrzucają komentarze z OpenAI, a dlatego te komentarze tak wolno się pojawiają.
+ Dokładnie.
+ Od dzisiaj tak naprawdę OpenAI już będzie się uczył na naszym odcinku, jak się robi proof of concept.
+ Jest nadzieja. Więc co? Dzięki wielkie i do usłyszenia.
+ Cześć. Na razie. Hej.

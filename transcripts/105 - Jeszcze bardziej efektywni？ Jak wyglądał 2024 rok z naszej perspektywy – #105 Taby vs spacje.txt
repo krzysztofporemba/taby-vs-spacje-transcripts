@@ -1,0 +1,311 @@
+ [muzyka]
+ Witam wszystkich w kolejnym odcinku Taby vs Spacie. Adam Polak, Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie budujemy fajne aplikacje,
+ a po godzinach staramy się tutaj podzielić całą naszą wiedzą, którą zdobyliśmy przy różnych projektach.
+ No, skończył się rok, 2.24 już za nami.
+ O, co to był za rok?
+ Oj, był interesujący, dużo się podziało i myślę, że to jest właśnie świetny moment jako na sam początek roku
+ zrobić pewne podsumowanie, ale też wskazać wszystkim, co my tutaj osobiście czujemy,
+ że będzie miało taki prawdziwy wpływ na rok nadchodzący, czyli na 2.25.
+ Robiliśmy coś takiego też w zeszłym roku.
+ Robiliśmy.
+ Kurczę, mogliśmy sobie sprawdzić ten odcinek i sprawdzić, jak nam poszły te przewidywania.
+ Ja pamiętam, mówiłem, że blockchain dalej nie będzie sławny.
+ Ale to jest, wiesz…
+ Poza tym, że…
+ Możemy na 2.25 powiedzieć to samo.
+ Poza tym, że Bitcoin miał swoje ATH, to wszystko się sprawdziło.
+ Dalej blockchain nie jest popularny aż tak.
+ No właśnie.
+ Natomiast pamiętam, że mówiliśmy dużo o AI.
+ No, to też było easy do przewidzenia.
+ Tak. Proste, nieproste, przewidziane, przewidziane, wróżbita Adam.
+ No, będziemy musieli to nadrobić i sprawdzić tak naprawdę, co myśmy tam gadali w zeszłym roku
+ i ile nam się rzeczy sprawdziło.
+ Zrobimy sobie statystyki po prostu.
+ Tak, będziemy potem mogli się chwalić, że nasz prediction rate jest na poziomie 80%.
+ Ale wydaje mi się, że dużo, żeśmy dobrze strzelili.
+ To nie były strzały, to było wszystko poparte wiedzą.
+ I doświadczenie.
+ I doświadczenie, dokładnie.
+ No ale właśnie, gdybyś miał wskazać taką jedną, twoim zdaniem,
+ najbardziej istotną rzecz, która dla ciebie wydarzyła się w 2024.
+ Co by to było?
+ Miałbym dwie.
+ Ale to powiem jedną, a ty pewnie powiesz tą drugą.
+ Ja polecę tak bardzo oczywiście, no powiem o tym AI-u.
+ I zabrałeś mój pomysł.
+ No to jak chcesz to powiesz o tym AI-u.
+ Nie, nie, spokojnie, spokojnie, mam jeszcze drugi.
+ No ten AI, powiedzmy sobie szczerze, to przewróciło stoliki wszędzie.
+ To już począwszy od czata GPT, który gdzieś tam pozwolił nam też bardzo mocno
+ na wdrażanie AI w wielu, wielu miejscach i wykorzystywanie tego modelu
+ w taki sposób, że mogliśmy olać te wszystkie ML-owe rzeczy,
+ uczenie się tego typu robienie jakichś agentów, nie agentów, chatbotów w aplikacjach.
+ Więc to było mega, mega przełomowe, jak dla mnie.
+ Kolejna rzecz, która gdzieś tam się pojawiała, no to wszystkie copiloty, kursory,
+ te wszystkie rzeczy, to też bardzo mocno się tam wpłynęło nam.
+ Ja jestem generalnie pod wrażeniem tego, jaką to drogę zrobiło.
+ Bo my mamy pewną ciekawą historię, bym powiedział, jako firma.
+ Bo można powiedzieć, że byliśmy w sumie early adopterem GPT, API GPT.
+ Praktycznie chwilę po tym, jak to weszło na rynek, zaczęliśmy budować
+ dla jednego z naszych klientów AI-asystenta.
+ Dokładnie.
+ I do teraz pamiętam, jak szybko to ewoluowało.
+ To nie chodzi tylko o to, że wychodziły nowe wersje.
+ Tylko te wersje tak naprawdę z każdym kolejnym releasem stawały się coraz tańsze, coraz to lepsze.
+ I czasami powodowały nawet nam problemy z kompatybilnością.
+ Pamiętam, że zaczynaliśmy w styczniu, w lutym wersją 3,5, by ostatecznie skończyć na 4 o mini.
+ Pamiętam, że jak w styczniu zaczynaliśmy, to wszyscy wiedzieliśmy, że pomimo,
+ że to będzie tańsze niż człowiek, niż zatrudnienie osoby, to będzie drogie w takim rozumieniu.
+ Wiesz, jak sobie to policzyliśmy po prostu hajsem, to wyszło nam, że w sumie ten pricing na ilość operacji,
+ które musimy robić i też jak wychodził cena za tokeny, to było w sumie drogie.
+ Po czym, jak kończyliśmy ten projekt, w sensie dochodziliśmy do takiej wersji produkcyjnej, naprawdę releaseowej,
+ jakoś w okolicach czerwca, to wydaje mi się, że nam ceny spadły 50 albo 70-krotnie.
+ I w tym momencie to już wiedzieliśmy, że to będzie hit.
+ Tak, to było spoko. W ogóle tam mi się podobały też motywy takie, gdzie była optymalizacja tych zapytań
+ i jakaś jedna optymalizacja potrafiła obniżyć koszty o kilkanaście, kilkadziesiąt procent.
+ U nas tak naprawdę wprowadzenie każdego kolejnego modelu powodowało, że pewne elementy,
+ gdzie do tej pory musieliśmy używać model drogi, mogły być zastąpione modelem tańszym.
+ I pojawienie się, szybkość tej ewolucji, pojawienie się...
+ Pamiętam, na początku walczyliśmy w ogóle z tym, żeby GPT naprawdę zwracało nam dobrze sformatowanego JSONa, non stop.
+ Czasami jednak z jakiegoś powodu odwalało mu i stwierdzało, że zwrócę tekst. Super.
+ Jak zaczęły pojawiać się tematy typu structured outputs, coraz to, tak naprawdę, nowe rozwiązania w API,
+ to ta praca stawała się coraz bardziej przyjemna. Ty rzuciłeś w końcu w momencie agenci, nie?
+ W czasach, kiedy my zaczynaliśmy, to się robiło prompty. I to jest ta jedna rzecz, którą pamiętam, że prawdopodobnie przestrzeliliśmy.
+ I myślę, że cały rynek przestrzelił. Wszyscy mówili, że prompt engineer to będzie nowy standard.
+ O, faktycznie. Guess what? Dalej nie jest.
+ Pamiętam, że wszyscy mówiliśmy, że ten prompt engineering, prompt engineer to będzie nowa osoba.
+ Okazuje się, że tak szybko jak się pojawiło, tak szybko zniknęło, bo AI zaczęło samo tworzyć narzędzia,
+ albo zostały stworzone narzędzia, które z pomocą AI budują o wiele bardziej zoptymalizowane prompty niż człowiek jest w stanie to zrobić.
+ Za mnie, może w dalszej części, ale to powinno właśnie ewoluować do czegoś takiego, że to nie my powinniśmy się uczyć tego AI'a i jak pisać prompty,
+ tylko ten AI powinien ewoluować do takiej formy, żeby jak najbardziej rozumieć, co my chcemy zrobić.
+ I moim zdaniem coraz bardziej w tym kierunku idzie, właśnie jak widzimy, jakie zmiany tutaj się pojawiły, jakie podejścia teraz tak naprawdę są robione.
+ Wiesz, kiedyś pamiętam, że jak pisaliśmy prompta, to trzeba było tak ładnie wypunktować tutaj system, tutaj coś.
+ Teraz są różnego typu wiadomości, które się wysyła, taguje innymi rolami, struktura tych wiadomości stała się inna.
+ Nie wiem, czy w przyszłym roku dalej to będzie tak samo wyglądać, czy w tym roku dalej to będzie tak samo wyglądać,
+ bo obecnym standardem to jest wręcz pisanie tagów rodem z HTML'a i że to działa lepiej i to rzeczywiście działa lepiej.
+ Już teraz nie będziesz musiał wiesz, w jednym czacie pisać, napisz mi prompta dla tamtego prompta, a tu masz instrukcję, jaką przyjmuje te prompty, żeby to działało jak najlepiej.
+ Pamiętam na początku, jak się robiło z mid-journey, z czatem GPT.
+ Moment, kiedy pojawili się agenci, to uważam, że to był prawdziwy hit i to widać po prostu, jak nagle zmienił się sposób procesowania architektura,
+ budowania takich aplikacji opartych o AI, gdzie na początku zaczynaliśmy prostą kombinacją promptów.
+ Potem, pamiętam, popularne było takie podejście, że piszesz prompta, który opowiada historię, że zebrałeś grupę naukowców, każdy wyspecjalizowany w jakimś tam obszarze,
+ która ma przegadać temat, tutaj jest ten temat, który masz rozwiązać, przekaż mi wyniki, bla, bla, bla.
+ Potem było jakieś tam chain of thoughts, łączenie ze sobą iluś różnych źródeł informacji.
+ Potem weszły te function callers, obecnie zwane toolami i tak naprawdę skończyliśmy przynajmniej w tym momencie na agentach.
+ Powoli wchodzimy w temat multi agentów, czyli agentów, którzy wykorzystują agentów, więc jest to ciekawy kierunek.
+ Natomiast wiesz, to jest tylko właśnie ten jeden obszar takiego wykorzystania AI, wspomniałeś też właśnie o tym drugim, Copilot i Cursor.
+ To jest dla mnie jedna wielka, powiedziałbym, niewiadoma.
+ Natomiast pamiętam, jak byłem zafascynowany Copilotem, w którymś momencie mi przeszło, ale dalej używałem, tak teraz znowu jestem zafascynowany.
+ No, ale ten Copilot też się mocno rozwija cały czas, to nie jest tak, że to wiesz, zrobili to, stoi w miejscu, więc widać cały czas ten ten progres.
+ Widać właśnie ten progres taki, tak jak powiedziałeś, nie, że to jest ciekawa zmiana.
+ Natomiast uważam, że jednym z powodów, dla których to rozrosło się albo wyewoluowało w taki sposób, to pojawienie się konkurencji.
+ Uważam, że gdyby Cursor się nie pojawił na rynku, to Copilot dalej wyglądałby tak, jak wyglądał wcześniej.
+ Dokładnie, zgadzam się w stu procentach, nie, i tak naprawdę ta konkurencja buduje nam rynek, nie.
+ Oni, ten Cursor, pojawienie się tego Cursora naprawdę wymusiło na Copilocie, na GitHubie, Microsoftie rozwijanie się szybciej.
+ Ja obstawiam, że oni sobie planowali ten rozwój, to nie jest tak, że pewnie stali w miejscu i taki mieli plan, że będziemy stać w miejscu, bla, bla, bla, bla, bla.
+ Tylko raczej musieli przyspieszyć, nie.
+ Tutaj wydaje mi się też, że Copilot, że Cursor tak naprawdę wskazał pewne obszary, które nagle dla Copilota stały się interesujące.
+ Bo zobaczyli po prostu, czego tak naprawdę realnie użytkownicy chcą, nie.
+ Bo wiesz, to, że będę dostawać podpowiedzi, jakieś tam suggestions, spoko, nie.
+ Tylko, że ja od samego początku, na przykład, chciałem móc zrobić coś takiego, że wskażę pięć plików i powiem, dodaj mi taki, taki, taki, taki.
+ Tak, no to jest.
+ Nie, a cross pomiędzy wszystkimi plikami tak naprawdę, nie.
+ A pierwsze wersje Copilota tego rzeczywiście nie potrafiły.
+ Była wersja, która, albo były zapowiedzi, że coś takiego będzie potrzebne, będzie wspierane, no ale to wiesz, ile to zajmie, nie.
+ Po czym nagle wchodzi Cursor, pokazuje, że to się da zrobić bez problemu, może, może nie do końca bez problemu, ale się da, nie.
+ I chwilę później dostajemy Copilot edits, nie.
+ I nagle się da.
+ Da się, no tak.
+ Ja myślę, że oni tam już mają przygotowane, wiesz, kolejne pięć wersji, ale też nie mogą tego wypuścić od razu, będą sobie to, wiesz, dawkować po kolei.
+ No ale tak, no bądź co bądź, no to był przełom w tym roku. To była mega, mega, mega duża zmiana w jakości pracy tak naprawdę.
+ Ja nie mówię, czy to przyspiesza pracę, czy nie przyspiesza, bo te statystyki są różne.
+ Jednym to przyspieszy, innym nie przyspieszy, bo umiejętność korzystania z tego też jest jakimś tam skillem.
+ Ale na pewno poprawia to taki developer experience, poprawia to jakość tej pracy i tej powtarzalnej roboty jest coraz mniej po prostu, nie.
+ Zgadzam się, dokładnie tak jest.
+ To jest kompletnie, znaczy kompletnie znacząco zmieniające tak naprawdę paradygmat programowania podejście w tym momencie.
+ I rzeczywiście zgadzam się z tym, że żeby efektywnie wykorzystywać te narzędzia, to jednak trzeba trochę czasu poświęcić na to, żeby się nauczyć jak je wykorzystywać.
+ To nie jest takie, że wgrasz sobie Copilot'a i że magicznie da ci wszystko, co potrzebujesz.
+ Tu trzeba się nauczyć korzystać efektywnie z Copilot Chata, efektywnie z Copilot Editsa.
+ Nawet jeżeli sobie wgrasz kursora, to też trzeba wiedzieć, które feature i kiedy wykorzystywać w jakiś sposób.
+ Bo tak naprawdę to narzędzie, to jest bardziej takie narzędzie interakcyjne, a nie narzędzie, które robi coś za ciebie przewidując pewną przyszłość, co będziesz potrzebować.
+ No tak.
+ Technicznie tak działają te podpowiedzi, ale one jednak działają tylko w obrębie jednego pliku, a nie, że nie wiem, są w stanie rozkminić, że oj, teraz będziesz robić endpoint.
+ Natomiast ciekaw jestem, gdzie ja i nas zabierze w przyszłym roku tak naprawdę, bo ostatnia zmiana, która się pojawiła to jest model O3, którego ceny jeszcze nie zobaczyliśmy, ale już widziałem przewidywania.
+ Tanie nie będzie.
+ Tanie to już było.
+ Teraz będzie tylko droższej.
+ Ja jestem ciekawy, jak to się jeszcze odbije na tej zwykłej wersji czata GPT, że tak powiem, tej tekstowej.
+ Czy to się zmieni, nie? Bo pokusa umieszczania tam reklam jest moim zdaniem ogromna, nie?
+ Im więcej ludzi zacznie z tego korzystać, im więcej ludzi będzie wyszukiwać tam swoje informacje codzienne, że tak powiem.
+ Tym pokusa zarabiania na tym pieniędzy dodatkowo od firm, które by się chciały tam reklamować i dostosowywaniu odpowiedzi razem z reklamami.
+ To jest dla mnie ryzykowna gra, ale ilość pieniędzy, która tam leży do zgarnięcia jest olbrzymia.
+ To jest ogromna i tu nie ma co ukrywać.
+ Plexity pokazało, że Google może za niedługo mieć problem.
+ Fakt, że GPT też wchodzi w rynek wyszukiwarek, też to pokazuje.
+ Tutaj czekamy na odpowiedź Google'a, bo to może być bardzo interesująca wojna i podejrzewam, że ta wojna będzie miała miejsce właśnie w 2.25.
+ Ale wiesz, zobacz teraz na samego Google'a, ja już mam dość tego.
+ Jak czegoś szukasz i nie jest to coś specjalistycznego, ale coś normalnego, że tak powiem, no to tych wyników reklamowych to tam już jest czasami pierwsze 10 pozycji, nie?
+ Stary, to jest masakra.
+ Znaczy jest tak, dlatego jestem ciekaw w jaki sposób, czy w ogóle to wykorzystają.
+ Bo na razie widać po prostu, że chat GPT, albo generalnie OpenAI trochę robi takim "shotgun approach", tak bym to nazwał, że strzela po prostu we wszystkie możliwe obszary i gdzieś trafią.
+ Tutaj wyszukiwarki, ostatnio chat GPT też dostał feature, że może być wykorzystywany na desktopie połącząc się z niektórymi aplikacjami.
+ Tak naprawdę ma feature, że technicznie miałby zastąpić Github Copilot'a.
+ Tam różne takie rzeczy są dodawane, więc zobaczymy, gdzie to się zatrzyma.
+ Natomiast ewidentnie widać, że szukają jakiejś zmiany, nie? I widać, że takim, nazwijmy to nadrzędnym celem, ewidentnie jest usprawnienie efektywności, wydajności pracy.
+ Co jednocześnie bym powiedział, że jestem drugim najważniejszym tematem w 2.24.
+ To, co się wydarzyło, nazwałbym prawdziwym szokiem dla całego rynku.
+ Myślę, że dawno nie było takiej sytuacji, kiedy całe IT dosłownie trochę się zatrzymało.
+ I to nie tak, że się zatrzymało, że zostało tak, jak ma być, tylko że nagle wszyscy się skapli, że chyba mamy wszystko przesadzone.
+ I trzeba jednak to uprościć, spojrzeć na to z innej strony i może nawet trochę zmodernizować.
+ No tak. Ja bym się zastanawiał, gdzie był moment zapalny.
+ I nie wiem, czy czasami pan Elon się do tego nie przyczynił. W pewnym stopniu nie jestem jego fanem, ale jednak tutaj pokazał wszystkim trochę, w momencie jak kupił Twittera i zwolnił z niego masę ludzi
+ i się okazało, że platforma dalej działa. Może trochę gorzej. Może trochę gorzej, ale dalej działa.
+ I pamiętam, że wszyscy zakładali, że Twitter, obecnie zwany XM, padnie, a jednak dalej działa.
+ Ale wydaje mi się, że to też był sygnał, na który wiele film czekało. Bo chwilę potem zaczął się prawdziwy rollercoaster.
+ Nagle wszyscy zaczęli się przyglądać liczbą. I wydaje mi się, że te dwa tematy, ja i nagłe przyglądanie się liczbą, są bardzo ze sobą powiązane.
+ Bo chwilę później pojawiło się szereg wysoce wyspecjalizowanych narzędzi, które istniały już wcześniej.
+ Właśnie takie systemy, trochę analityczne, badające wydajność pracy, ale do tej pory to wyświetlały ci tylko dane.
+ Nic więcej, wyświetlały ci dane. Sam musiałeś je przeanalizować. Kiedy nagle teraz większość tych systemów jest podpięta też do narzędzi AI-owych,
+ po to, żeby samemu ci dawać pewne insajty. I nie musisz już myśleć, dalej musisz myśleć. Przepraszam, dalej trzeba myśleć. Ale przynajmniej dostajesz jakiś taki punkt wejścia do rozkminy.
+ Zawsze masz ten core, masz dostarczony i tak samo możesz, jak korzystasz z czata GPT, core ci zrobi, resztę sobie już dorób sam. No ale tak, dochodzimy do tej produktywności, do tego efektywnego dostarczania tak naprawdę rozwiązań.
+ To była bardzo duża zmiana w zeszłym roku, gdzie nacisk na to był niesamowity. Skoro zmniejszamy liczbę ludzi, a w dalszym ciągu musimy dostarczać,
+ to popatrzmy, gdzie możemy nad tym popracować, żeby to było efektywne, żeby to było jakościowo wystarczające i nie przekombinowane.
+ No wiesz, generalnie podejście, zmiana tego podejścia do, czy to architektury, czy nawet narzędzi, które wykorzystujemy, to jest pewien znak czasów 2.24.
+ Nagle taki wzrost popularności gotowych rozwiązań zamiast takich off the shelf i integracji ich ze sobą, stał się o wiele bardziej znaczący niż budowanie wszystkiego custom, custom, custom.
+ Nawet po ilości zapytań widać, że coraz rzadziej pojawiają się firmy, które naprawdę chcą coś zbudować po raz kolejny, dokładnie to samo samemu, od zera.
+ Z jakimś tam małą zmianą. Raczej obecnie większość zapytań to są powiązane właśnie, zbudujmy coś.
+ Wykorzystajmy to, to, to i to. Ten narzędzie znamy, z tym chcemy pracować, zróbcie nam nasz produkt. Ale wiesz, dla mnie to jest taki krok na przód, jeśli chodzi o cały taki software.
+ W hardware'ze to się dzieje cały czas. Żadna firma nie robi tak, że nie wiem, Apple nie buduje swoich jakichś tam rzeczy, tylko część tych wszystkich rzeczy zlecają. Ktoś inny im zrobi wyświetlacz, ktoś inny im zrobi jakieś moduły do komunikacji, ktoś inny im zrobi coś takiego.
+ Czy jakby mieli robić wszystko sami, za każdym razem customowe. To by była masakra. I to samo moim zdaniem zauważamy teraz w software'ze. Ten software już jest tak rozbudowany, on już jest na tyle wyspecjalizowany, a z drugiej strony też ustandaryzowany, że możemy korzystać z rozwiązań i nie wymyślać koła na nowo za każdym razem.
+ Wiesz, to też jest pewna rzecz, która w końcu zaczęła być na tyle dojrzała, żeby naprawdę z niej korzystać. Pamiętam za czasów 10 lat temu, jak pojawiał się temat CMS, to albo budowałeś własnego, albo wykorzystywałeś WordPress'a i z WordPress'em nie dało się integrować, więc powodzenia.
+ Jedyny sposób integracji z WordPress'em to było integruj się po bazie danych. Have fun. Po czym w którymś momencie zaczął się wysyp headless CMS'ów. Na początku one były strasznie toporne.
+ Pamiętam jak pojawił się Strapi. Niby spoko, ale wszyscy narzekali, że ostatnio się ta integracja była toporna. Obecnie nie wyobrażam sobie kogokolwiek, kto nie wiem, będzie budować całego CMS'a od zera.
+ Nie ma sensu stary, koszt zbudowania tego utrzymania jest nieporównywalnie większy niż zakupienie licencji czegoś gotowego.
+ Kiedyś jak trzeba było budować nie wiem, czat jakiś taki nie wiem, supportowy, no to musiałeś to budować od zera. Obecnie albo wykorzystujesz gotowe narzędzie, albo jeżeli dalej musisz coś zbudować samemu, to wykorzystujesz narzędzie, które pozwala ci budować czaty customowe.
+ Jakichś tam nie wiem, stream, coś w tym stylu. I już ten core masz cały zrobiony. Obudowujesz to swoimi jakimiś tam wymaganiami i to samo jest przy headless CMS'ach. Cały core masz zrobiony, one są też kastomizowalne, a cały frontend już robisz po swojemu, w czym chcesz, jak chcesz.
+ Tam masz dane, które dostajesz po API i tyle.
+ To dla mnie na przykład mocno zmienia też podejście do developmentu, do tego, czego warto się uczyć. Bo obecnie o wiele większą wartością jest potrafienie też, znanie pewnych tych rozwiązań właśnie po to, żeby nie wiem, zaproponować, potrafić się z nimi integrować, niż byciem jakimś super wyspecjalizowanym w wąskiej dziedzinie kimś.
+ Szczerze to dalej jest ok, żeby nie było. Są firmy, nie wiem, jeżeli bym poszedł do OpenAI, to bycie wyspecjalizowanym w robieniu AI 100% ma dużą wartość.
+ W firmie produktowej, która buduje narzędzia, które ktoś inny będzie wykorzystował. Tak samo. Ale jeżeli robisz jakiś custom software, to lepiej znać te narzędzia.
+ To lepiej znać te narzędzia, a co więcej lepiej znać cały przekrój procesu, cały przekrój technologii, które będą wykorzystywane. Nie musisz być ekspertem.
+ Ale wiesz, ta zmiana, która miała miejsce, którą wydaje mi się coraz częściej widać, rekrutacji nie tyle osób z wąskiej dziedziny, co właśnie bardziej takich software inżynierów po prostu.
+ Tak jak fullstacków, jak tam chcemy. Zwał jak zwał. Ale generalnie osób, które jednak potrafią robić coś więcej niż tylko, nie wiem, pisać back-end, pisać front-end, robić testy. Tylko w całości procesu są w stanie być zaangażowane jakoś z pomoc.
+ To był prawdziwy szok dla, myślę, że i dla nas, ale też generalnie dla całej branży. Bardzo się to zmieniło. W którymś momencie myślę, że właśnie firmy typu takie typowo bodleasingowe najbardziej na tym dostały, bo nagle okazało się, że mają dobrych ludzi, ale ich ludzie nie pasują do tego nowego schematu.
+ No tak, dokładnie. No i przychodzi klient i on by chciał kompleksowe rozwiązanie, a nie dostarczenie mu ludzi do tej warstwy. Także to widać na rynku cały czas.
+ To patrząc po tym, jak do nas klienci przychodzą, mało, mało kto chce tak naprawdę, wiesz, o trzech frontów. No dokładnie, znaczy tak jest. Natomiast o wiele, tak jak mówimy, o wiele większą wartością jest, jeżeli się okaże, że te osoby są w stanie zrobić jakiś prosty back-end, połączyć to z, nie wiem, z make'iem, połączyć to z jakimś headless CMS-em.
+ Mają doświadczenie ze Stripe'em. To jest ciekawy przykład, że Stripe obecnie to jest praktycznie cała platforma. Jeżeli potraficie zrobić marketplace w oparciu o Stripe'a, taki prawdziwy marketplace, to to jest bardzo fajna kompetencja.
+ No, ale wiesz co, to trochę pokazuje właśnie taki, ja wiem, że już wiele razy to mówiliśmy, ale taki trochę powrót do tego web developmentu. Tego mnie zaskoczyło, jak powiedziałeś, że to jest, wiesz, wszystko idzie do przodu, a ja tak sobie myślę, no przecież to idzie do tyłu, wracamy do przeszłości.
+ Dokładnie, ale wiesz co, dla dużej ludzi, dużej liczby ludzi to będzie nowość. Całe, że tak powiem, to młode pokolenie programistów nie pamięta tych czasów, gdzie tak naprawdę ty musiałeś dostarczyć coś, co będzie działać.
+ I ok, mogłeś być super, nie wiem, tam z PHP'a, trochę gorszy z tych CSS'ów, ale byłeś w stanie dostarczyć pełne działające rozwiązanie. Potem się to bardzo mocno podzieliło na specjalizację w danym, w danym segmencie.
+ No a teraz jednak w dalszym ciągu chcemy tego, żeby ktoś dostarczył coś, co będzie działać, a nie, że to będzie działać, jak ktoś inny dorobi tamtą, inną część.
+ No to jest generalnie ten temat efektywności, to jest coś, co myślę, że z nami zostanie na dłużej. I właśnie, jeżeli miałbym przewidywać trendy na 2.25, to to będzie jedna z tych rzeczy, która na pewno z nami zostanie i to będzie jeszcze bardziej uwypuklona.
+ Uważam, że te granice będą się zacierać. Popularność takich podejść, jak wiesz, kiedyś mega popularne było stwierdzenie, że masz samo organizujący się zespół, ale ten samo organizujący się zespół, multidyscyplinarny zespół, tak naprawdę właśnie przez to, że był multidyscyplinarny, to powodował, że tutaj masz silos frontend, tu masz silos backend, tu masz silos DevOps.
+ I jak składałeś pewne feature'y, to musiałeś rozplanować, co kiedy będzie robione, żeby to ostatecznie działało. I okazuje się, że pewne rzeczy, pomimo, że w sumie, ja nawet pamiętam, jak pewne rzeczy stymowane były, że technicznie, gdyby to robiła jedna osoba, to zrobi to w dwa, trzy dni, ale przez to, że to musi zrobić kilka osób i trzeba to poukładać, to to nie będzie dwa, trzy dni.
+ Do tego dołożysz jeszcze wszystkie procesy, spotkania i tak dalej i zaraz wychodzi z projektu, na tydzień robi się miesiąc.
+ - Temu mówię, że w 2.25 nie zdziwię się, jak coraz więcej firm będzie przechodziło na te tak zwane Teams Topologies, czyli wiesz, podział, nie tyle na, że tu masz zespół jeden, zespół dwa, zespół trzy, które wszystkie robią nowe feature'y, jakieś tam maintenance czy coś w tym stylu, tylko że masz wręcz, tu jest zespół, który głównym celem jest wdrażanie na brudno,
+ jak najszybciej nowych rzeczy, tu jest zespół, który ma przejąć to, co tamten zrobił, ulepszyć, wyskalować tak, żeby to potrafiło obsługiwać tonę userów, a tu jest zespół, który na samym końcu dba o to, żeby to po prostu funkcjonowało i nie zatapiało się co jakiś czas.
+ - Tak, zgadzam się, jak najbardziej. - I wtedy tak naprawdę bieżeć do tych zespołów, wiesz, ten, który ma wdrażać na szybko, to są ci, którzy będą znali wszystkie rozwiązania typu SAS, no-cody, low-cody.
+ - Może to będzie nowy podział. - Moim zdaniem tak będzie.
+ - W sensie wiesz, nie będziesz szukać tam front-end developera, tylko implementation developer.
+ - Ale nie zdziwię się, jeżeli w którymś momencie tak będzie. Wraz ze wzrostem właśnie tego podziału, tej popularności, tego podejścia prawdopodobnie będziesz szukać ludzi, którzy...
+ Szukamy ludzi, którzy na przykład znają rzeczy typu Versel, HeadlessCMS, narzędzia no-code, low-code, takie, takie, takie, potrafią robić, nie wiem, rzeczy w retoolu, a przy okazji potrafią kodzić w JS, znają Terraforma, coś w tym stylu.
+ I to jest ten zespół, nazwijmy to Growth, albo Start. Potem wyżej będziemy szukać ludzi, którzy znają mikroserwisy, architekturę rozproszoną, event sourcing, wszystkie jakieś wzorce projektowe rozbudowane.
+ Nie wiem, strangler paterny, żeby modernizować, żeby potrafić pewne legacy obsługiwać, nie? I to będzie ten drugi zespół i potem na końcu będzie ten zespół na samym końcu, który szukamy ludzi, którzy będą utrzymywać od strony infrastrukturalnej itd.
+ Potrafić pewnego poziomu maintenance, dodawania jakichś prostych feature'ów, wyrobienia backfixów. I okazuje się, że na każdym z tych poziomów masz jakiś baseline kompetencji, które musisz mieć. Musisz być dość szeroko rozeznany, ale jednak wąsko, bo nie musisz rozumieć na przykład osoby, które będą w teamie rozwijającym skalę.
+ To wcale nie muszą znać wszystkich tych SAS-ów w większości przypadków. I mówię, to może być bardzo ciekawy rok, jeżeli to rzeczywiście się wydarzy w takim kierunku.
+ Tyk! Sprawdzimy za rok. No ale tak, ja się z tym jak najbardziej zgadzam, bo to już widać, że to się powoli dzieje. To już się powoli dzieje i jak to się sprawdzi, a na razie wszystko wskazuje na to, że to się będzie sprawdzać, to pewnie większość film będzie chciała iść w tym kierunku.
+ W zależności też od modelu firmy, w sensie takiej usługowej, to też będziesz zatrudniany w innym momencie działania projektu. Na przykład my możemy być zawsze blani gdzieś do tej pierwszej, drugiej fazy, a na przykład zespół maintenance już jest po stronie klienta itd.
+ To też jest całkiem spoko podejście. No dobra, to co Adam, mamy coś jeszcze takiego, co się wydarzyło ciekawego w 2024? Oprócz wyborów w Stanach Zjednoczonych.
+ Wydaje mi się, że te dwie, trzy rzeczy były na pewno najbardziej znaczące. Było oczywiście więcej, jakiś tam pomniejszych, ale myślę, że te wywołały największy szok jednak na rynku z takiej naszej perspektywy.
+ Trochę też powiedzieliśmy o tym już, co się będzie działo w tym 2025. Tak w kilku słowach jeszcze możemy gdzieś tam to podsumować tak naprawdę, bo to, o czym przed chwilą mówiłeś, ten podział się trochę zmieni.
+ Ta zwałek znał full stackowość czy dowożenie po prostu pełnej wartości, a nie tylko jednej warstwy. To na pewno będzie ciśnienie na to w przyszłym roku.
+ Jestem pewien, że to i uważam, że przyszły rok właśnie ze względu na tą optymalizację efektywności to będzie też rok low-code i no-code, ale trochę innego niż do tej pory moim zdaniem mówiliśmy.
+ Bo najczęściej w rozmowach pojawiają się low-code, no-code typu bubble, webflow. Nie uważam, że to będzie ten kierunek. Uważam, że prawdziwym hitem w tym roku będą wszelkiego rodzaju platformy pozwalające automatyzować procesy typu make, typu n8n.
+ Wszystkie platformy, które w łatwy sposób pozwolą przeprowadzić pewne, zautomatyzować pewne integracje po to, żebyście nie musieli pisać tego kodu samemu, a tylko zintegrować się na końcu z tymi platformami.
+ To tak naprawdę będzie wyglądać najczęściej w taki sposób, że tam mamy jakąś taką logikę typu jak pojawi się nowy user to zrób to, ewentualnie jak pojawi się nowy user to dodaj nowego usera w innej aplikacji, zrób to, to, to i to, a na końcu wyślij do mojej aplikacji request, że to zrobiłeś.
+ I to będzie jedyny poziom integracji, który będziemy chcieli robić. Że u nas tak naprawdę są, nazwijmy to takie króluczowe procesy i pilnowanie stanu, gdzie wszystkie te rzeczy, które mogą być łatwo, szybko wdrażalne z zewnątrz będą robione tam.
+ Tak samo zakładam, że za niedługo możemy dojść do momentu, kiedy w końcu robienie paneli admina to będzie tak naprawdę jakieś takie zewnętrzne narzędzie do administracji tym.
+ Coraz częściej widzę, że te rzeczy długo zajmują, a jednocześnie prawdopodobnie da się je zautomatyzować.
+ To są tool, bo powtarzalne. To jest po prostu zawsze jest tabelka z danymi i parę jakichś przełączników.
+ Dlatego nie zdziwię się, jak narzędzia takie bardziej wyspecjalizowane, coś jakby, coś jak retool, ale w troszkę innej formie, albo nawet którejś z headless CMS w ogóle weźmie na siebie taki feature admin panelu.
+ Kiedyś to chciał robić z trappi, nieźle im to wychodziło, obecnie może to będzie payload, ale generalnie widać taki kierunek, że headless CMSy coraz częściej przestają być tylko CMSami, zaczynają też być admin panelami w wielu aplikacjach.
+ Zgadzam się. Ja też bym dodał właśnie do tego, że te headless CMSy w przyszłym roku na bank będą rosnąć i będą się rozbudowywać.
+ Już zaprzęgają tam AI do różnych rzeczy i myślę, że będą zaprzęgali jeszcze bardziej i automatyzacja będzie jeszcze większa.
+ Właśnie, jeżeli chodzi o AI, to wiesz, o tych agentach to mówimy teraz, natomiast bądźmy szczerzy, to jest twór, który jest dość świeży w tym rynku AI-owym. I fakt, pod koniec roku było widać, że bardzo wiele startupów amerykańskich właśnie dostaje finansowanie w dużej mierze przez to, że ma wyspecjalizowanych agentów.
+ I pamiętam, że rok temu przy okazji właśnie rozmów o OpenAI gadaliśmy dużo, że w którymś momencie może się okazać, że OpenAI zacznie budować swoje własne wyspecjalizowane wersje chatbotów.
+ To są właśnie agenci. Nie zdziwię się, jeżeli w przyszłym roku to nastąpi. Gdzieś słyszałem takie przecieki, że w którymś momencie chat GPT może się zainteresować tym, żeby mieć swoje wyspecjalizowane boty na przykład do uczenia języków.
+ To jest bardzo ciekawy rynek, który momentalnie zabija Memrise, Duolingo i tak dalej. Jeżeli w czacie GPT, który już teraz ma bardzo dobre możliwości real time, odkąd to zostało tak naprawdę wprowadzone,
+ dodadzą feature, który może w pewnym stopniu robić za nauczyciela dowolnego języka na świecie, to jest bardzo istotna zmiana. To będzie najtańszy sposób uczenia się języka ever.
+ - No i brzmi ciekawie. - Brzmi bardzo ciekawie. To, co moim zdaniem wydarzy się w przyszłym roku, to będzie jeszcze większa popularyzacja tych agentów, ale nie takich agentów, jak ich teraz znamy.
+ To, co ty powiedziałaś wcześniej, że co się stanie z czatem w formie tekstowej. On zostanie, ale zniknie. - No tak. - Bo dam sobie rękę. Nie, nie, nie dam. - Prawie się nagrało. Dobra, zmontujemy także.
+ Mam dużą pewność, że w przyszłym roku praktycznie wszystkie te AI czaty, które teraz były robione w formie pisemnej, zostaną zastąpione wersją real time, wersją mówioną.
+ Będziemy szli coraz bardziej w kierunku ironmanowego Jarvisa, a nie w kierunku pisania na klawiaturce. - I przecież to też zrobiło trochę Apple, gdzieś tam wdrażając swoje AI w...
+ - Apple Intelligence. - Apple Intelligence. - AI w telefony, no ale wspomogli się przecież też OpenAI z czatem GPT. - Więc to jest trochę wiesz, oszukanie. - Więc wcale się nie zdziwię, jak nowa Siri będzie po prostu tak naprawdę pod spodem czatem GPT.
+ - Też się nie zdziwię, jeżeli tak będzie, bo narzędzia, które wystawiają obecnie albo przyszykują to na razie te rozwiązanie real time jest bardzo drogie. Natomiast wiem, że niedawno te ceny zostały obniżone, więc to już zaczyna dawać pewne możliwości, żeby jednak tak naprawdę móc to efektywnie wykorzystywać.
+ I to moim zdaniem, jeżeli to ceny tego rozwiązania będą spadać, to jednocześnie będziemy widzieli coraz więcej real time'owych czatów, a to moim zdaniem będzie rewolucja, bo kolejnym krokiem jest połączenie tego rozwiązania na przykład z tym, co obecnie robi Meta.
+ Meta pokazała prototyp swoich okularów, które naprawdę mają wyświetlacze w końcu, że to nie jest jakaś tam ściemka, że jest kamera i na telefonie sobie patrzysz, tylko że naprawdę nosisz sobie ładne rejbany i jednocześnie oglądasz wszystko, co się dzieje.
+ W końcu ktoś zrobił Google Glasses, które naprawdę działają. Oczywiście to uruchomi cały problem.
+ Apple Vision, coś tam, coś tam raczej się nie udało.
+ Nie, to się nie sprzeda. To już coś padło. To jest dalej VR, to jest dalej VR. Natomiast widać wielkie zafascynowanie na rynku tym, co robi Meta tymi okularami.
+ Oczywiście będzie największy shitstorm od strony prywatności. Natomiast fakt, że już teraz nie mają ludzie z tym aż takiego problemu, pomimo że te okulary już teraz mają kamerę, wskazuje, że nastąpiła duża zmiana pokoleniowa.
+ Że jednak nasze pokolenie było bardzo cięte na Google Glasses, gdzie obecne pokolenie to w sumie okulary. O, jakie fajne. Możesz od razu nagrywać TikToki, Instagrama, ale super.
+ Nawet jak mi się telefon rozładuje. Wow. Więc to moim zdaniem będzie taka ciekawa przyszłość, w szczególności jeżeli na te urządzenia będziemy robić aplikacje, bo to będą kompletnie inne aplikacje niż te, do których jesteśmy przyzwyczajeni.
+ Bo nasze wszystkie apliki, które robimy, to pomimo, że mogą mieć jakieś tam interfejs dotykowe, bla, bla, bla, to dalej bazują na tekście i na klikaniu myszką albo klikaniu palcem.
+ Gdzie interfejs związane z okularami albo z AI-em to jest kompletnie inny punkt. I moim zdaniem przyszły rok to właśnie będzie rewolucja od strony takiej, co to tak naprawdę znaczy, robienie dobrego interfejsu wspierającego AI.
+ O, to będzie ciekawe. No jestem ciekaw, czy to się uda już w przyszłym roku z tymi okularami. Ja jestem stary i ja jestem trochę sceptyczny do tych okularów. Mówię, że spoko, ale nie wiem, czy to się już w przyszłym roku przyjmie.
+ Moim zdaniem przyszły rok będzie testem tego, czy to w ogóle się przyjmie, czy nie. Jeżeli w przyszłym roku zakładając, że meta naprawdę wyda tą wersję z kranikami, jeżeli to się okaże dobre, okaże się, że to nie kosztuje 10 tysięcy dolców.
+ No, to tak. To jednocześnie pokaże, że mając te okulary, możesz wręcz zapomnieć o telefonie. To bardzo szybko się przyjmie. Nie wiem, jaki jest próg cenowy, ile to by musiało kosztować.
+ Moim zdaniem to nie może mieć ceny topowych telefonów obecnie. Najlepiej, gdyby to było trochę tańsze. Musi być między 2 a 5 tysięcy złotych, bo to będzie za drogie później.
+ Ale jeżeli cena by była mniej więcej w tym zakresie, to moim zdaniem to będzie miało dużą szansę bycia. Dla odmiany uważam, że te telefony, foldy tabletowe w tym momencie są stanowczo za drogie, żeby się stały takie popularne, ale to też jest fajna rzecz.
+ To jest fajne, to jest fajne. Ok, dobra, bo przeszliśmy trochę w hardware. Pytanie co w tym jeszcze, co w twerze, no to na pewno gdzieś tam ten kursor, ten copilot, to się będzie pewnie rozwijać.
+ Pewnie pojawią się nowi gracze. Powiem, czekam na to i mam nadzieję, że to się wydarzy w przyszłym roku i mam nadzieję, że to jest taki mój strzał, żeby copilot albo kursor albo coś innego mogło być wpinane bezpośrednio w dowolne repozytorium jako asystent code review.
+ Na tyle mądry, żeby móc naprawdę robić code review na bazie, wiesz coś w stylu takiego agenta, który uczy się twojego kodu pierw, całego swoich podejść, praktyk musisz go skonfigurować, podpinasz go do repo i tak naprawdę całe code review jest robione od tej chwili poprzez tego agenta.
+ Z jednej strony chciałbym, żeby to zrobił Atlazjan i od razu połączył to z Jiro i wiesz, i od razu przesuwał te taski na bordzie, ale wiem, że jak oni to zrobią, to zrobią to źle.
+ Spokojnie, dlatego ja liczę, że to narzędzie to będzie jakiś osobny soft, który będzie miał integrację np. przez Mejka z Atlazjanem, że będzie można po prostu połączyć go, żeby też działał np. nie tylko z Jiro, ale też np. z jakimś tam monday.com albo z inną platformą.
+ Ale naprawdę liczę na to, że takie narzędzie powstanie właśnie w przyszłym roku.
+ - Ale w ogóle Atlazjan wprowadził jakieś rozwiązania AI? - Tak, mają w Gisze i w Konfluensie są. Są naprawdę już gene AIowe rozwiązania, AIowe rozwiązania i działa to nawet spoko.
+ O dziwo, jest po prostu taki asystent, wiesz, u nich akurat to może mieć sens, bo to jest tak naprawdę budujesz sobie asystenta, która zna całą wiedzę, którą masz u siebie.
+ Nie korzystałem z tego jakoś bardzo, natomiast widzę, że też zaczęli działać w tym temacie.
+ No dobra.
+ Wiesz, to widać, że wszystkie firmy to robią, bo Bitbucket też zaczął wprowadzać już swoje narzędzia AIowe w oparciu bezpośrednio w Bitbucket.
+ Więc te rozwiązania Code Review wydaje mi się, że to jest właśnie kolejny krok.
+ Tak i to jest kwestia czasu, też mi się tak wydaje. Też mi się tak wydaje, wiesz, sprawdzanie tego, wiesz, potem pójdziemy w deploymenty z AIem i tak dalej.
+ No to jest na pewno przyszłość. Fajnie jakby było w przyszłym roku. Czy będzie?
+ No więc wiele przed nami. To będzie ciekawy rok.
+ W ciekawych czasach zaczęliśmy znowu żyć. Skończył się moment stagnacji, coś musiało się zadziać.
+ Trochę, trochę tąpnęło tą rewolucją i jakimś kryzysem w tym świecie IT przez pewien czas, ale myślę, że teraz wchodzimy na zupełnie nowe, na zupełnie nowe tory i budujemy to.
+ Znaczy dlatego osobom, które zastanawiają się, co tak naprawdę, w jakiej obszary teraz, w jakiej obszarach się skupić, to ja naprawdę bym zalecał zacząć interesować się tym, jak budować aplikacje oparte bądź wsparte AIem.
+ No i przede wszystkim pytanie, które my często teraz zadajemy na rozmowach rekrutacyjnych. Czy korzystasz z Copilot'a, czy korzystasz z jakichś narzędzi wspierających twoje programowanie?
+ Dobrze mieć swoją opinię tutaj. Jeżeli uważacie, że te narzędzia nie działają, to powiedzcie dlaczego, ale jeżeli nawet nie spróbowaliście, to to jest problem.
+ No, no wiesz, świat IT jest taki, że on się rozwija cały czas i tutaj trzeba sprawdzać, testować wszystkie nowe podejścia.
+ Coś ci się spodoba, coś ci się nie spodoba, ale daj wszystkie mu szanse i przetestuj to na własnej skórze tak naprawdę.
+ Tutaj kryptoreklama, nie, ChatGPT wypuścił, przepraszam nie ChatGPT, GitHub Copilot wypuścił wersję free, można teraz za darmo się pobawić.
+ Jest, jest, jest, no i pod koniec roku.
+ Polecam potestować.
+ No, o, to jest, to jest dobre, na pewno złowią w tym dużo klientów.
+ No, jak ktoś się już przyzwyczai i to, to zapłaci.
+ W moim zdaniem to może być właśnie taki mocny ruch po to, żeby przekonać wszystkich, nie.
+ Myślę, że co, na tym chyba możemy zamknąć rok 2024.
+ Dobiliśmy, tak.
+ Tutaj wszystkim dziękujemy za bycie z nami przez kolejny rok.
+ Właśnie nie nagrywaliśmy jakiegoś takiego podziękowalnego odcinka, więc dziękujemy teraz.
+ Specjalnie mówimy to na samym końcu, zobaczymy kto nas słucha.
+ Dla tych, co zostali do końca.
+ To dla Was najbardziej wytrwali słuchacze.
+ Dziękujemy i to Wy, dzięki, dzięki Wam my budujemy tak naprawdę ten, ten cały podcast.
+ Dokładnie, ilość osób, które do nas się odezwało w zeszłym roku na LinkedInie, w różnych tematach związanych z podcastem, to był naprawdę ogrom.
+ Dlatego jeszcze raz wszystkim, którzy albo napisali do nas maila, albo odezwali się na YouTube, albo odezwali się na LinkedInie, albo w ogóle, nie wiem, złapali nas na jakiejś konferencji.
+ Wszystkim Wam dziękujemy.
+ To zawsze jest miło posłuchać, dostać jakiś feedback, pogadać, spotkać kogoś na żywo.
+ W tym roku podcast dalej będzie trwać ku zaskoczeniu wszystkich.
+ Forma się nie zmienia, będzie Adam, będę ja, czasem może jakiś gość, a może coś się zmieni, może wciągniemy kogoś jeszcze, zobaczymy.
+ No ale co? Chyba mamy to.
+ Widzisz, fajnie by było mieć tutaj trzecią osobę, żeby tak zniszczyć ten balans pomiędzy nami.
+ A to by było spoko. Musimy się nad tym zastanowić.
+ Teraz zrobimy tych trzech muszkieterów.
+ To by było gitar.
+ Andrzej już tu rozmyśla, dlatego nie pozwolę Andrzejowi rozmyślać i myślę, że na tym możemy zakończyć dzisiejszy odcinek.
+ Jeszcze raz dzięki wielkie i zobaczymy jak tak naprawdę będzie układał się nasz 2025 rok.
+ Dzięki wielkie i do usłyszenia.
+ Cześć.

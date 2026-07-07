@@ -1,0 +1,616 @@
+ Jak działają chatboty głosowe? Między innymi o tym opowiemy w dzisiejszym odcinku.
+ Będzie o tym, jak działa przetwarzanie języka naturalnego.
+ Będzie również o tym, czym różni się praca typowego zespołu deweloperskiego
+ od zespołu projektującego rozwiązania AI.
+ [muzyka]
+ Witam wszystkich w kolejnym odcinku Taby vs. Spacie. Adam Polak.
+ Andrzej Wysoczański.
+ Na co dzień pracujemy w The Software House, gdzie pomagamy naszym klientom budować
+ wysoce skalowalne, zgodne z najlepszymi praktykami aplikacje Cloud Native.
+ To doświadczenie przelewamy potem na ten podcast właśnie po to, żeby wszyscy
+ mogli również zdobyć wiedzę, którą posiadamy i my.
+ Dzisiaj będziemy rozmawiać o chatbotach, o chatbotach specjalnych, bo nie takich tekstowych,
+ a właśnie bardziej bazujących na naszej mowie, na przetwarzających nasz głos.
+ Andrzej, kiedy ostatni raz rozmawiałeś z AI?
+ Wiesz co, z tekstowym to rozmawiałem dzisiaj w pociągu jadąc do Warszawy,
+ ale głosowy chyba przedłużając umowę na jakąś platformę telewizji czy coś takiego.
+ No widzisz, moje doświadczenie kończy się na Alexie i tak naprawdę na, w sumie na Eko
+ i puszczaniu sobie piosenek na Spotify'u.
+ Okej.
+ Natomiast, jak widać, nie jesteśmy ekspertami w tym temacie.
+ W ogóle.
+ Z tego powodu zaprosiliśmy dzisiaj gościa społecjalnego, jest z nami Wojtek Przechodzeń.
+ Wojtek, który jest współzałożycielem i CTO w firmie Toki AI, która między innymi tym się zajmuje,
+ czyli właśnie chatbotami głosowymi. Wojtku, bardzo miło nam Cię gościć.
+ Cześć, dzięki. Cześć Wojtek.
+ Wojtek, tak na początek trochę tak opisać naszym słuchaczom, czym się zajmujecie,
+ trochę o Tobie. Skąd w ogóle pomysł na budowanie takiego, a nie innego chatbota?
+ Cześć, dzięki za zaproszenie, jest mi bardzo miło, że mogę tutaj z Wami być i opowiedzieć o tym,
+ czym się zajmujemy. Szczególnie, że żyjemy w ekstremalnie ciekawych czasach i ta sztuczna inteligencja
+ jest obecna w coraz większym, w coraz większej liczbie miejsc. Kiedyś można było żartować,
+ że niedługo AI będzie w lodówce, teraz pewnie w niektórych już jest.
+ My w Toki zajmujemy się faktycznie tak, jak wspomniałeś, budowaniem botów głosowych, voicebotów.
+ Skupiamy się przede wszystkim na branży medycznej i skupiamy się przede wszystkim na kanale
+ telefonicznym, czy jakby tak zawężając bardzo mocno to ten obszar ogólnie botów głosowych.
+ Mówiąc już tak bardzo prosto, budujemy narzędzia dzięki temu, dzięki którym pacjent w momencie,
+ w którym dzwoni do placówki nie musi czekać godzinę czy dwie godziny na linii, tylko może
+ porozmawiać z naszym botem głosowym, który jest w stanie załatwić wszystkie jego sprawy.
+ Czyli w praktyce rozwiązujecie problem odłożonej słuchawki na stałe, że się w ogóle nie da odzwonić na przechodnie.
+ To bardziej skomplikowane niż odłożona słuchawka. Zdecydowanie już tak głęboko wchodząc i lepiej rozumiejąc
+ specyfikę pracy placówek, to na pewno nie osądziłbym, że ta słuchawka najczęściej jest odłożona.
+ To jest jednak trudny problem do rozwiązania, bo placówka jest w sytuacji, w której 100 osób dzwoni
+ o siódmej rano w poniedziałek, bo tyle wróciło z weekendu chorych, a są trzy osoby, które normalnie wystarczają,
+ żeby te telefony odebrać.
+ Dobra, ale rozumiem, że ratujecie tę sytuację, że ja już jestem tak zdesperowany, że faktycznie czekam
+ te dwie godziny na tej słuchawce, słyszę, że jestem pierwszy w kolejce i nie wiem, czy leci jakiś timeout,
+ czy coś mnie rozłącza i moja kolejka przepada.
+ Dokładnie tak. Dzięki botom głosowym tego problemu skalowalności nie ma, wszystkie połączenia są odebrane,
+ bo to rozmawia w taki naturalny sposób z człowiekiem, za pomocą tego najbardziej naturalnego kanału,
+ którym sami się porozumiewamy, czyli mowy, więc nie mówimy tutaj o żadnym wciskaniu przycisków,
+ też my akurat skupiamy się na głosie, więc nie mówimy o zapisywaniu tekstu, tylko pacjent może
+ powiedzieć dowolną frazę i wszystko jest zrozumiane.
+ A ten głos jest generowany automatycznie, a zawsze tak było?
+ Nie, zdecydowanie nie, no bo bot musi mieć swój głos i tutaj kiedyś historycznie, kiedy zaczynaliśmy 5 lat temu,
+ jakość syntezatorów, które były dostępne na rynku, no pozostawiała wiele doszyczenia, tutaj wiele się zmieniło
+ od tamtego momentu, tak naprawdę wtedy, nie wiem czy nasi słuchacze mogą kojarzyć, ale był taki flagowy produkt Iwona.
+ Czekałem aż to pali.
+ Tak jest.
+ Andrzej, gratulacje, że to wywończyłeś.
+ No, który swoją drogą zrobił potem bardzo dużą karierę, bo został kupiony przez Amazona i teraz jest częścią
+ AWS-owej platformy i dzięki temu też brzmi już zupełnie inaczej, chociaż użytkownicy nadal mają dostęp
+ do tego męskiego i kobiecego głosu, który wiele filmów na YouTube z nim powstało, więc te syntezatory pozostawiały
+ wiele doszyczenia, my musieliśmy dać jakiś głos naszym botom i w niektórych zastosowaniach to było wystarczające,
+ dlatego że człowiek spodziewał się, że będzie rozmawiał z maszyną, ale w niektórych przypadkach, w szczególności robiliśmy
+ na samym początku badania opinii publicznej, czyli bot dzwoni i pyta na kogo będziesz głosował w wyborach prezydenckich
+ no i ta osoba nie spodziewa się, że będzie rozmawiała z maszyną, więc staraliśmy się nadać temu jak najbardziej naturalny wydźwięk,
+ więc po prostu nagrywaliśmy te wypowiedzi bota. Jest to nieco ograniczające, bo jest zamknięta pula wypowiedzi,
+ z których bot może korzystać, więc nie może powiedzieć nic innego niż zostało to nagrane. Teraz czasy się nieco zmieniły
+ i za pomocą, nie wiem, 20 sekund nagrania możemy sklonować ten głos i powiedzieć cokolwiek, ale faktycznie takie były początki.
+ No okej, a jak to wygląda teraz, właśnie to generowanie tego głosu?
+ No ten problem w ogóle jakby generowanie wypowiedzi bota składa się z kilku elementów, bo myślę, że musimy zacząć od początku,
+ bo głos jest już tym, powiedzmy, ostatnim etapem, na którym bot werbalizuje to, co chce powiedzieć.
+ Wcześniej musi po pierwsze zrozumieć to, co zostało wypowiedziane, poznać jakiś kontekst, następnie podjąć decyzję,
+ co trzeba powiedzieć, o co zapytać, o co dopytać, co zaprezentować, jeżeli na przykład chce zaoperować dostępne terminy
+ i na koniec zwerbalizować, więc składa się to z kilku etapów, na każdym etapie mamy różne narzędzia,
+ które korzystają z tej sztucznej inteligencji, od momentu, w którym zamieniamy głos na tekst,
+ następnie przez interpretację i rozkładanie tych wypowiedzi człowieka na czynniki pierwsze,
+ następnie przez generowanie tej wypowiedzi i właśnie przez werbalizację, choć znowu w dzisiejszych czasach,
+ w momencie, kiedy mamy narzędzia z modelami generatywnymi, na przykład jak chat GPT,
+ o którym pewnie jeszcze będziemy dzisiaj rozmawiać, bo trudno go ominąć w dyskusji o sztucznej inteligencji,
+ to wiele tych problemów sprowadza się już tylko i wyłącznie do jednego narzędzia,
+ który jest w stanie rozumieć kontekst, interpretować wypowiedź i generować odpowiedź,
+ więc od początku czasy też się dużo zmieniły.
+ Ok. Czyli tak podsumowując, ja dzwonię, wasz bot nagrywa sobie mój głos, przetwarza go na jakiś tam tekst,
+ który leci sobie do jakiegoś algorytmu, potem leci odpowiedź, która jest przetwarzana na generowany głos
+ przez waszego bota. Tak, najprościej jak się da.
+ Dokładnie tak, dokładnie tak. Każdy z tych elementów pewnie dałoby się jeszcze tam szerzej opisać,
+ w szczególności jakby najbardziej złożony jest ten element podejmowania decyzji o kolejnej wypowiedzi,
+ bo tutaj tych informacji, na bazie których trzeba podjąć decyzję, co powiedzieć, jest bardzo dużo.
+ Osoba, która mówi, po pierwsze najczęściej wyraża swoją chęć, czyli na przykład chce umówić wizyty albo chce ją odwołać,
+ podaje pewne szczegółowe informacje, które wskazują na już bardzo konkretne, konkretny cel tego telefonu,
+ na przykład chce umówić się do kardiologa, na jutro o 15, w placówce na Alejach Jerozolimskich,
+ więc dysponujemy nie tylko tą intencją, już tak w technicznej nomenklaturze mówiąc,
+ ale również tymi pojedynczymi informacjami. Następnie analizujemy to, co wiemy o pacjencie, który dzwoni,
+ jego historię przebytych wizyt, dzięki temu wiemy, że on leczył się do tej pory w innej placówce,
+ tutaj nie ma deklaracji, więc trzeba zadać więcej pytań. Wiemy, u jakiego lekarza się leczył,
+ bo leczył się na przykład u doktora Nowaka, więc szukamy mu przede wszystkim doktora Nowaka,
+ żeby kontynuował to leczenie u tego lekarza, u którego do tej pory był.
+ No więc tych informacji, które trzeba przeanalizować, jest bardzo dużo i czym więcej informacji mamy,
+ tym bardziej precyzyjną i jeszcze bardziej spersonalizowaną informację jesteśmy w stanie temu pacjentowi podać.
+ Także tak, jest tutaj dużo wątków.
+ - Powiem, że to jest fascynujące. - Ja mam 100 kolejnych pytań już.
+ Bo właśnie zacząłeś tak, no to jest takie proste, w sumie tutaj pacjent coś powie,
+ rozbijamy to na tekst, potem analizujemy, składamy i tutaj coś odpowiada.
+ Tylko dla mnie ten wycinek, ilość rzeczy, które musi się wydarzyć, a jednocześnie jak szybko ta odpowiedź
+ tak naprawdę musi się pojawić, to to jest ogromny problem jakiejś optymalizacji,
+ wydajności i tego jak tak naprawdę, tym bardziej jak jeszcze powiedziałaś właśnie te różne aspekty, nie?
+ Że tu analizujemy, z jakiej placówki jest, na co się leczył, u kogo się leczył.
+ Ja wiem, jak to działa w normalnych systemach, takich typowo API REST-owe,
+ a w takim typowym czacie, nawet tekstowym, no to jednak ten czas, powiedziałbym,
+ nie jest aż tak istotny, wystarczy, że ktoś mi tam zapali, że właśnie odpisuję, to spoko,
+ to działa jak loading, no ale u was tego loadingu nie może być, bo to jest normalna rozmowa.
+ Tam jest wtedy muzyczka.
+ No nie, jakby znowu tutaj odpowiedzi jest kilka jako ciekawostka.
+ Ten problem właśnie taki czysto technologiczny, bo ja osobiście mam background właśnie techniczny,
+ kiedyś na samym początku pracowałem jako programista i w momencie,
+ w którym rozpoczynaliśmy pracę właśnie nad botami głosowymi, z mojej perspektywy
+ najciekawsze było to wyzwanie, jak tak dużo elementów można skomponować i skondensować
+ w tak szybko działające narzędzie, które będzie w stanie w ciągu tej pół sekundy czy sekundy
+ przygotować odpowiedź, żeby, no bo jesteśmy w sytuacji, w której ta osoba czeka na słuchawce
+ i nie jest tak, że możemy, nie wiem, puścić spinner albo wpuścić tę muzykę, no bo biorąc pod uwagę,
+ że no bo ty posiadajemy jakąś swoją taką stereotypową...
+ Ale wiesz, to tak jak ta fotowoltaika, zawsze zrobił "proszę chwilę zaczekać, proszę chwilę zaczekać".
+ Dokładnie tak, aczkolwiek jest też tak, że pewnych rzeczy nie da się przeskoczyć,
+ bo na przykład system medyczny po prostu działa wolno i niezależnie od tego,
+ czy przyjdziemy do okienka fizycznie, do placówki, czy zadzwonimy się do konsultanta,
+ jak ten konsultant czy konsultantka kliknie "szukaj dostępny termin", to mija 10 sekund
+ i tak po prostu jest. Ale do momentu, kiedy powstały boty głosowe, te osoby na infolinii
+ też musiały sobie jakoś z tym radzić i one mówiły "w chwileczkę już sprawdzam,
+ słuchać dźwięk klawiatury". Następnie jeszcze coś tutaj mi się generuje, ale cały czas jestem,
+ więc w przypadku botów tak naprawdę możemy korzystać z dokładnie tych samych narzędzi,
+ z których korzystali ludzie. Sama...
+ - Czyli wprowadzacie sztuczną naturalność. - Czy sztuczną?
+ - Teraz się czuję oszukany. Zawsze będę teraz, wiesz, jak będę podnosić słuchawkę,
+ to będę się zastanawiać, czy to jest bot, czy to nie jest bot.
+ - Zawsze mówisz "jak masz na imię?".
+ - No tutaj sposobów dla wprawnego ucha bardzo, bardzo łatwo jest znaleźć takie cechy
+ charakterystyczne, chociaż no ja znajdowałem się wielokrotnie w sytuacjach,
+ w których ktoś odbierał telefon, dzwoniła FotoVoltaika, było śmiesznie, żartowaliśmy,
+ że "skąd ten konsultant ma numer i dlaczego dzwoni akurat do mnie?", ale to wcale nie był
+ konsultant, był bardzo dobrze nagrany i to był bot i można było to dosyć łatwo
+ zweryfikować, ale w momencie, kiedy znowu trochę porównamy, znaczy porównamy,
+ spojrzymy na bota głosowego jako produkt, który, dla którego kanałem komunikacji jest
+ głos, a nie interfejs graficzny, jak w przypadku strony internetowej, no to znowu
+ na pewne zabiegi typu chwileczkę i tak dalej, patrzymy tak samo jak na User Experience
+ na stronie internetowej, więc mamy osoby, które zajmują się właśnie badaniem
+ i poszukiwaniem najlepszego i najbardziej takiego komfortowego sposobu rozmawiania,
+ tak jak kiedyś albo nadal staraliśmy się zrozumieć, gdzie ten przycisk powinien być,
+ żeby to było najbardziej ergonomiczne, tutaj mamy dokładnie te same wyzwania,
+ tylko poruszamy się tylko i wyłącznie w głosie, a nie w interfejsie.
+ - Czyli chcesz mi powiedzieć, że jest stanowisko, które zajmuje się tym,
+ żeby tak projektować jak taka rozmowa powinna troszkę wyglądać?
+ - Zdecydowanie tak, chociaż i w naszej firmie pracują specjalistki i specjaliści,
+ którzy zajmują się tak zwanym Conversation Design, projektowaniem konwersacji
+ zarówno, to jest jakby takie multidiscyplinarne stanowisko, które zajmuje się zarówno
+ wykorzystywaniem narzędzi, które tworzymy w zespołach AI-owych,
+ deweloperskich do tego, żeby ten bot był w stanie to zrozumieć, więc wyzwaniem jest
+ zadanie pytania w taki sposób, żeby optymalnie wykorzystać narzędzia,
+ które posiadamy, a z drugiej strony badać i zastanawiać się w jaki sposób te pytania
+ powinny być zadane, żeby jak najszersze grono odbiorców było w stanie z tego skorzystać,
+ bo inaczej zadamy, no tak jeszcze bardziej komplikując ten świat, inaczej pytanie zadamy
+ i takie rzeczy też realizujemy, czyli szczególnie w placówkach medycznych,
+ inaczej pytanie zadamy osoby, która ma 30 lat, a wiemy to zarówno z jej, jego karty
+ pacjenta lub specialu, który przed chwilą ktoś nam podał, więc wiemy z kim rozmawiamy,
+ wiemy w jakiej sprawie, wiemy bardzo dużo i kwestia jest tylko tego, żeby tylko skorzystać,
+ aczkolwiek żeby też to nie brzmiało jakoś tak szokująco, że jest nowe stanowisko
+ i się tym zajmujemy, historycznie w działach call center również były osoby,
+ które starały się zoptymalizować skrypt pod wieloma względami, były i nadal są
+ w dużych call center, działy, które zajmowały się badaniem jakości.
+ Tutaj robimy dokładnie to samo, tylko szkolimy i dostrajemy maszynę, a nie człowieka,
+ co znowu ma pewne konsekwencje, dlatego że w momencie kiedy mamy duże call center,
+ na przykład 300-osobowe, to kontrolujemy tę jakość, aczkolwiek rozrzut tych osób
+ i to w jaki sposób one performują jest bardzo duży, więc liczymy zawsze średnią
+ jakiejś takiej skuteczności. Tutaj mamy jedno narzędzie, więc każda poprawa
+ lub każdy błąd wprowadzony w takim narzędziu jest mnożony przez wszystkie osoby,
+ które będą rozmawiały z tym rozwiązaniem, więc jest to szansa, bo możemy wypracować
+ rozwiązanie, które będzie mówiło i rozmawiało w najlepszy możliwy sposób,
+ ale pomyłka jest znowu kosztowna, dlatego że wszystkie osoby porozmawiają z tą jedną
+ maszyną, a nie z różnymi ludźmi.
+ - Dobrze, ja od razu mam pytanie, bo w przypadku takiego standardowego designu
+ często prowadzi się właśnie jakieś testy AB, bierzemy to samo rozwiązanie,
+ troszkę inaczej zaprojektowane, testujemy na pewnej grupie, testujemy na pewnej grupie,
+ czy w przypadku chat botów, takich głosowych voice botów też jest możliwe
+ robienie tego rodzaju testów, że na przykład, nie wiem, ja zadzwonię i akurat zostanie mi
+ wybrana konwersacja w wersji A, a ktoś inny konwersacja w wersji B.
+ - No, to jest bardzo dobre pytanie, jak najbardziej. Tak naprawdę w każdym tygodniu
+ robimy takie eksperymenty. I okazuje się, że znowu wchodząc jeszcze głębiej w to,
+ co ma znaczenie i jakie ma znaczenie w rozmowie, jest ekstremalnie wiele aspektów,
+ bardzo drobnych, które mogą mieć wpływ na to, jak ta rozmowa będzie się dalej toczyła.
+ I tutaj kilka takich przykładów. Pracowaliśmy kilka lat temu, zresztą to jest
+ nadal nasz klient, z firmą ubezpieczeniową, która właśnie historycznie nie zawsze
+ zajmowaliśmy się branżą medyczną, więc stąd ta historia o tej firmie ubezpieczeniowej,
+ która oddelegowała BOTa do kontaktu z klientami, żeby zweryfikować, czy taka osoba
+ chce przedłużyć ubezpieczenie na samochód. I to była jakaś taka baza też klientów,
+ która była trochę starsza i najistotniejsze było to, ilu klientów finalnie zdecyduje się
+ na rozmowę i będzie chciało, żeby przedstawić im ofertę. I BOT zaczął działać,
+ witał się w najbardziej spersonalizowany sposób, jaki się dało, czyli tam witaliśmy się
+ dzień dobry Tomasz Nowak, chcę porozmawiać o twoim ubezpieczeniu na samochód Opel Corsa
+ i czy może jesteś otwarty na taką rozmowę. No ale ten performans nie był tak wysoki,
+ jak byśmy tego chcieli i padła propozycja. Trochę tak w ciemno mieliśmy jakieś hipotezy,
+ żeby jedyną zmianą, którą zrobić było usunięcie nazwy marki i modelu samochodu
+ do tego powitania. Wtedy jeszcze nie do końca rozumieliśmy, jaki może być konkretnie powód
+ tego, że to może pomóc, ale robiliśmy różne eksperymenty i okazało się, że wyskasowanie
+ tych dwóch słów pomnożyło te konwersje razy trzy. Tylko i wyłącznie dlatego,
+ że okazało się, że ta baza nie zawsze miała aktualne informacje i chcąc spersonalizować
+ te rozmowy, podawaliśmy informacje, dla których ktoś nie był przywiązany, miał wrażenie,
+ że to pomyłka i się rozłączał i taka bardzo drobna rzecz, zmiana dosłownie dwóch słów
+ spowodowała, że wielokrotnie więcej osób chciało z tym botem rozmawiać, a znowu też
+ z innego obszaru, bo jedna rzecz i to jest obszar, w którym robimy bardzo dużo
+ eksperymentów, to w jaki sposób zadawać pytanie, podejdź swój PESEL, odczytaj go w taki
+ sposób, ostatnio wielokrotnie wałkowany przez nas problem, jak odczytywać PESEL,
+ żeby był najprostszy do zrozumienia, czy 94.02, czy 94.02, czy jeszcze inaczej go grupować,
+ w jakich grupach myślą o tym ludzie, żeby podążać za ich tokiem myślenia, żeby to było
+ po prostu jak najprostsze dla nich do zrozumienia, więc tutaj...
+ - To jest ten moment, kiedy w głowie sobie odczytuję mój PESEL i zastanawiam się,
+ jak byście musieli odczytać mój, żebym go zrozumiał.
+ - Ja dokładnie to sam, bo wiesz co, pierwsze te cztery cyfry, sześć, pierwszy sześć cyfr,
+ to jest data i to czytam grupami po dwa, ale końcówkę, ten numer kontrolny,
+ czytam już pojedynczo, nie?
+ - I robiliśmy w tym zakresie badania i okazuje się, że jest bardzo wiele różnych sposobów,
+ staraliśmy się do tego podejść jak najlepiej, finalnie wszystko czytamy dwójkami,
+ ostatnią grupę jako trzycyfrowa grupa pojedynczymi cyframi, ale tych możliwości
+ na takiej bardzo prostej informacji jest bardzo dużo. I też, żeby jeszcze tylko dokończyć,
+ więc jedna rzecz to jest tekst i tutaj możemy zmieniać bardzo wiele rzeczy.
+ Druga rzecz to jest głos, o którym już przed chwilą też rozmawialiśmy.
+ Mamy do wyboru albo syntezę, albo ten głos nagrany. W dzisiejszych czasach mamy do dyspozycji
+ jeszcze sklonowany głos, który jest taką hybrydą, że trochę mamy nagranego głosu,
+ informacje dynamiczne, które pojawiają się w trakcie rozmowy, syntezujemy głosem,
+ który jest identyczny jak głos osoby, która była nagrana, bo takie technologie
+ też już są na porządku dziennym. I też historycznie robiliśmy taki eksperyment,
+ w którym stwierdziliśmy, że nagramy głos człowieka, dlatego że człowiek,
+ co do zasady zawsze brzmi lepiej, bo to jest jednak naturalne, ma swoje ograniczenia,
+ bo nie możemy dowolnie dynamicznie tej rozmowy stosować, ale to był jakiś prosty scenariusz,
+ że to nie miało aż tak dużego znaczenia. No ale znowu ten bod z tym głosem
+ tego naszego pracownika, bo wtedy sami nagrywaliśmy te głosy, średnio performował,
+ więc stwierdziliśmy, dobra, a co, jakby nic nas nie kosztuje sprawdzenie,
+ jak ten pracownik będzie konwertował w porównaniu ze syntezą, zwykłą syntezą,
+ taką niepodrasowaną, niesklonowaną, zwykłą syntezą. I okazało się,
+ że tutaj znowu konwersja podskoczyła kilkukrotnie, dlatego że okazało się,
+ że ten głos tej osoby był taki dosyć monotony, taki bardziej podobny do audiobooka,
+ niż do prawdziwego konsultanta, bo nagranie głosu w takich laboratoryjnych warunkach
+ osoby, która ma prowadzić rozmowę, ale jej nie prowadzi, żeby to brzmiło naturalnie
+ w trakcie rozmowy jest dużym wyzwaniem. No i tutaj syntezator okazał się być dużo
+ skuteczniejszy niż głos ludzki, więc tak nie zawsze to są oczywiste wnioski.
+ - To musicie wiesz, do jakiegoś call center iść, kto jest w tym miesiącu pracownikiem miesiąca
+ i chodź, nagrasz z nami.
+ - Z jednej strony tak, aczkolwiek no też liczy się to, w jaki sposób to nagrywamy.
+ No bo wyobraźcie sobie sytuację, bierzecie najlepszego konsultanta albo konsultantkę,
+ sadzacie go tutaj w salce, ta osoba nigdy nie nagrywała swojego głosu i jest bardzo
+ skuteczna w takich warunkach, że ma słuchawkę, prowadzi taki dialog i nagle ma skrypt
+ z wypowiedziami dokładnie tymi samymi, które sama mówi, ale to jest tak naprawdę zadanie
+ aktorskie, a nie zadanie jak na call center. Więc my finalnie robiliśmy to w ten sposób,
+ że po prostu prowadziliśmy dialog i z tego dialogu wycinaliśmy fragmenty po to,
+ żeby była ta interakcja, były te, ta intonacja, która jest zupełnie inna jak rozmawiasz,
+ a zupełnie inna jak odczytujesz zapisane zdanie.
+ - Dobra, a ja tu mam takie pytanie jeszcze Wojtek, trochę wcześniej, z wcześniejszego etapu
+ naszej rozmowy, jeśli chodzi o te dane, które ten bot tak naprawdę potrzebuje,
+ czyli integracje z przeróżnymi systemami tak naprawdę, w jaki sposób to się odbywa?
+ Czy wy zasilacie tego bota, czy on się integruje z tym systemem medycznym?
+ W tą stronę jak to jest robione?
+ - Tak, to znaczy źródłem wiedzy dla bota jest oczywiście system medyczny,
+ który przechowuje dane na temat pacjentów, historię chorób oraz kalendarz, no i to są dane,
+ które są zawsze aktualne i w trakcie rozmowy z tych informacji możemy korzystać właśnie,
+ żeby personalizować rozmowę, też w szczególności, że te informacje mogą się zmieniać,
+ tylko że może zmienić adres, może zacząć chodzić do innego specjalisty,
+ więc tak naprawdę te informacje musimy za każdym razem sobie pobrać na początku rozmowy,
+ żeby mieć je aktualne. - Okej.
+ - Aczkolwiek bot do treningu samych rozwiązań wykorzystujemy też masę informacji,
+ tylko po to, żeby bot jakby rozumiał ten kontekst medyczny, żeby rozumiał słownictwo,
+ żeby rozumiał jakie mogą być tematy rozmów i to wtedy nie są informacje,
+ które tak w czasie rzeczywistym są pobierane z tego systemu, staramy się zgromać
+ jak największą bazę tego typu danych, już na przestrzeni lat udało nam się naprawdę
+ tutaj dużo takich unikalnych i bezcennych zbiorów pozyskać i to służy wyłącznie
+ do treningu tych modeli AI-owych i w momencie, w którym uda nam się zebrać więcej takich danych,
+ więcej zaanotować, to po prostu dotrenowujemy bota, czyli są informacje takie statyczne,
+ jak i te, które dynamicznie pobieramy w trakcie każdej rozmowy.
+ - Okej, a powiedz mi jeszcze teraz, bo takie dane pewnie też masz,
+ jak wygląda skuteczność takich botów? W sensie wiesz, 10% się udaje,
+ czy jednak 100% się udaje?
+ - Biorąc pod uwagę, że mam ten background programistyczny, to pozwolę sobie określić,
+ to zależy.
+ - Andrzej, widzę, że dzisiaj masz dużą skuteczność.
+ Musimy sobie zdjąć kiedyś takie taby vs. spacje bingo.
+ - Więc to zależy, jest tutaj bardzo, bardzo dużo czynników, które warunkują,
+ czy ta skuteczność będzie wysoka czy niska.
+ W przypadku botów w branży medycznej jednak mówimy o sytuacji, w szczególności,
+ kiedy bot działa w momencie, w którym pacjent dzwoni, chce załatwić swoją sprawę,
+ to jesteśmy w sytuacji, w której pacjent faktycznie ma sprawę do załatwienia,
+ więc mu zależy na tym, żeby rozmawiać, rozmawiać, niezależnie od tego,
+ czy z konsultantem, czy z botem i oczywiście nie zrobi tego za wszelką cenę.
+ Między placówkami medycznymi, czy komercyjnymi, czy publicznymi jest też konkurencja,
+ więc jeżeli tam będzie bardzo źle, to on pójdzie po prostu do innej placówki.
+ Niemniej, ta jego intencja i chęć załatwienia swojej sprawy jest,
+ więc ta skuteczność jest duża, jeżeli tylko ten bot jest w stanie rozumieć to, co pacjent chce załatwić.
+ No ale w samej branży medycznej są też procesy, które są takie około marketingowo-sprzedażowe.
+ Wyobraźmy sobie, że placówka prowadzi akcję profilaktyczną i chce zaprosić pacjentów
+ na bezpłatne badanie, nie wiem, mamograficzne, bo na to też jest budżet.
+ No i bot dzwoni do pacjenta, w tym przypadku pacjentki, która nie spodziewa się,
+ że ten bot zadzwoni, niekoniecznie musi chcieć, ma dużo różnych obiekcji co do tego
+ i wtedy ta skuteczność będzie zupełnie inna.
+ I też nie związana stricte z tym, jak skutecznie działa bot, tylko jak skutecznie jest w stanie
+ adresować jakieś obiekcje i przekonywać tę osobę, więc tutaj jest to problem wielowymiarowy.
+ My najczęściej, starając się zrozumieć, no bo na koniec trzeba sobie odpowiedzieć na pytanie,
+ jak skuteczny jest nasz produkt, jak dobrze działa ten produkt, tak jak wiecie,
+ w e-commerce bierzemy skuteczność osób, która dochodzi do koszyka, do płatności,
+ kupuje finalnie ten produkt, no to tutaj możemy też szukając analogii, spojrzeć na to podobnie,
+ możemy zobaczyć jak dużo osób dochodzi do pewnego momentu i to są nasze podstawowe wskaźniki,
+ które jakby cały czas sobie monitorujemy, więc nasze boty są skuteczne na poziomie,
+ nie wiem, 80-90%. W momencie, kiedy mamy taką skuteczność, spoglądamy głębiej
+ i sprawdzamy na przykład, jak skuteczny jest w rozumieniu jakiejś jednej konkretnej informacji,
+ która może paść, bo taka ogólna skuteczność jest tylko taką ogólną informacją do tego,
+ żeby móc zacząć się zastanawiać, co możemy poprawić, następnie wkądzimy w głąb,
+ szukamy tego, co zawodzi, czy trzeba dotrenować model, czy właśnie te treść wypowiedzi bota
+ jest myląca i pacjenci po prostu, tutaj też, żeby podać przykład, mamy bota,
+ który w bardzo dużej sieci umawia wizyty do internisty i zupełnie z jakiegoś tam przeoczenia,
+ w momencie, kiedy proponowaliśmy terminy, odczytywaliśmy nazwę placówki, czy tam adres placówki,
+ z której lekarz zadzwoni w ramach teleporady i jakby miała być to nic nieznacząca informacja,
+ po prostu nią dysponowaliśmy, więc czytaliśmy, mogę ci zaproponować termin o 15 z Alei Jerozolimskich,
+ o 14, skądś tam i nawet zaznaczaliśmy, że to będzie teleporada, to na pewno będzie teleporada,
+ ale to, że to była zmianka o stacjonarnym, o pielacówce stacjonarnym, o adresie, budziła tak dużo
+ jakiejś takiej konsternacji wśród pacjentów, no i widzieliśmy, że tam dzieje się jakieś zamieszanie,
+ z jakiegoś powodu ludzie nie przechodzą dalej, mimo, że to bardzo proste pytanie, po prostu podaj godzinę.
+ No i okazało się, że to nie chodziło zupełnie o dotrenowanie tych mechanizmów, że technologia była za słaba,
+ tylko ta informacja budziła wątpliwości, jak spojrzeliśmy na to, co ludzie mówią, to oni mówią,
+ "Ale ja chciałem teleporadę". W ogóle nie interesowali się tymi terminami, tylko starali się wytłumaczyć,
+ że nie chodziło im o to i niekiedy takie drobne rzeczy również wpływają na tę skuteczność.
+ Mieliście takie sytuacje, że ktoś tam nagle zaczął mówić "A, chcę rozmawiać z kimś żywym, weźcie te roboty".
+ No, oczywiście. Jak najbardziej. No, ale wiecie, znowu...
+ Ale i co wtedy bot robi?
+ To zależy. To zależy od polityki...
+ I... SMSa do pani Krysii. "Krysia, przejmij połączenie".
+ Nie, znaczy bot w każdej chwili może przekierować połączenie do konsultanta. Zawsze ma możliwość.
+ Często to też są jakieś takie priorytetowe przekierowania, że skoro już ktoś się zaangażował w rozmowę,
+ to żeby szybciej trafił do tego konsultanta, chociaż nie zawsze, też żeby... Wycofuję się z tego, co powiedziałem.
+ Nie mówcie tego, żeby szybciej się przekierować do konsultantów.
+ Są pewnie jakieś hasła magiczne. Wypowiem umowę, jak mnie zaraz nie przekierujesz do konsultanta.
+ Debug, debug, 1, 2, 3 i wtedy...
+ Ale to musi być ciekawe, wiesz. Debugowania takiego bota i nagle też magiczne komendy. Alohomora.
+ Dokładnie tak. Więc jeżeli chodzi o te przekierowania, to tutaj zawsze istnieje możliwość przekierowania
+ do konsultanta, bo są sytuacje, które są tak skomplikowane i tak zawiłe, że to po prostu nie ma sensu.
+ A kto o tym decyduje? Bot czy osoba, która dzwoni?
+ No to zależy, no bo jeżeli ta osoba nie mówi wprost, chce się przekierować do konsultanta,
+ ale widzi ten bot, jakby ma już informacje, które wskazują, że ta sprawa jest nierozwiązywalna przez niego,
+ on po prostu się tym nie zajmuje, no to przekierowuje do konsultanta, ale w sytuacji, w której osoba mówi,
+ poproszę o połączenie z konsultantem świadomie, będę czekał lub czekała na infolinii dalej, no to bot może
+ przekierować. Niekiedy też bot mówi w ramach takiej trochę edukacji, powiedz jednak na czym ci zależy,
+ sprawdźmy, czy ja czasem nie mogę załatwić tej sprawy od ręki, bo istnieje bardzo duże prawdopodobieństwo,
+ że tak jest, dlatego że część próśb o przekierowanie do konsultanta nie wynika z właśnie tej skomplikowanej sprawy,
+ tylko tak jak powiedziałeś, z takiego uprzedzenia, ze stereotypowego korzystania, stereotypowego patrzenia
+ na boty głosowe, gdzie niestety, no nie tylko w Polsce, ale na wielu różnych rynkach, ale w Polsce,
+ jakby również takie boty jak fotowoltaika czy coś tam zrobiły dużo złego dla renomy. - Myślę, że właśnie ta kwestia,
+ taka powiedzmy to reklamy trochę, to jednak tutaj jest widoczne, jednak te fotowoltaniki, nie fotowoltaniki
+ jakiejś słabej jakości boty bardzo mocno powiedzmy trochę podburzyły ten sposób, jak patrzymy na wszelkiego
+ rodzaju boty. Ale właśnie powiedziałaś, weszliśmy troszkę już w taki temat developmentu i mnie od razu ciekawi
+ jedna rzecz, bo bardzo dużo rzeczy, które tutaj poruszyliśmy, to oczywiście właśnie jest powiązane z AI, nie?
+ I my z Andrzejem na co dzień jednak pracujemy z zespołami stricte deweloperskimi, nie? Budujemy appki,
+ raczej nie mamy doświadczenia z pracą w takim typowym zespole AI i mam wrażenie, że ty możesz mieć
+ tą takim powiedzmy to łącznikiem, bo pracowałeś w jednym i w drugim świecie i czym się różni taki zespół,
+ praca takiego zespołu zajmującego się rozwiązaniami AI od takiego typowego zespołu deweloperskiego
+ twoim zdaniem? - To jeszcze tylko, żeby znowu rozbudować ten świat. W ramach procesu powstawania produktu,
+ jakim jest bot głosowy, mamy tak naprawdę trzy zespoły. Jest zespół deweloperski, który tworzy jakieś
+ takie rzeczy platformowe, też całą motoczkę dotyczącą telekomunikacji i tak dalej. Jest zespół AI-owy,
+ który dostarcza narzędzia, które pozwalają rozumieć, generować jakieś odpowiedzi, rozkładać te wypowiedzi
+ pacjenta na czynniki pierwsze i rozumieć kontekst. No i jest jeszcze trzeci obszar, czyli właśnie to
+ Conversation Design, które z naszej perspektywy patrzymy na ten zespół w dokładnie taki sam sposób,
+ jak na zespół deweloperski czy AI-owy. Jest to zespół, który tworzy całe szkielety, całe konwersacje,
+ więc jest to jeszcze bardziej multidiscyplinarne produkt, gdzie tym językiem programowania,
+ tymi ifami i warunkami są po prostu słowa i jest jakiś zbiór reguł, zbiór zdań trenujących,
+ które budujemy, więc jest to na pewno bardziej złożone, każdy zespół ma swoją specyfikę.
+ Już skupiając się stricte na zespole AI-owym, takie podstawowe różnice, jak miałbym się nad tym
+ zastanowić, są przede wszystkim takie, że w zespole deweloperskim bardzo często albo prawie zawsze,
+ no nie zawsze, bo też robimy jakiś rekonesans czy research, ale jednak posługujemy się narzędziami,
+ które doskonale wiemy do czego służą, jakiego efektu możemy się spodziewać, wystarczy przeczytać
+ te dokumentacje. W przypadku działań AI-owych dużą część tego procesu zajmuje research,
+ który już tak mówiąc wprost polega na tym, że czytamy po prostu publikacje naukowe,
+ weryfikujemy, jakie są nowe osiągnięcia nauki, w szczególności w dzisiejszych czasach.
+ Co tydzień niekiedy zmienia się coś w obszarze właśnie przetwarzanie języka naturalnego
+ i w ogóle w obszarze AI, więc mamy tę część czasu przeznaczoną na research,
+ następnie implementujemy te modele, analizujemy ich skuteczność, więc jest to z jednej strony
+ bardziej rozciągnięty w czasie proces, który ma nieprzewidywalny efekt często,
+ no ale z drugiej strony to też nie jest tak, że jakby wchodzimy w jakiś research,
+ który ma trwać pół roku i nie wiemy, czy za pół roku nie dowiemy się, że to wszystko było bez sensu,
+ no bo to by było szalone, więc staramy się też ze względu na to, że jakby mój background
+ jest z tych zespołów takich zarówno takich tradycyjnie developerskich, czy teraz też produktowych,
+ no to jednak ta zwinność i staranie się znalezienia takich checkpointów, żeby zweryfikować,
+ na jaką skuteczność możemy się liczyć, czy to w ogóle ma sens kontynuowanie tych badań
+ i też dostarczanie takich wyników cząstkowych, żeby ten model nie zawsze musiał być idealny,
+ nie zawsze musi trenować się rok, może trenować się tydzień i zweryfikujemy,
+ czy już dostarczymy go do produktów, mimo że wiemy, że da się stworzyć lepszy,
+ to staramy się to robić dużo częściej.
+ Tutaj jeszcze różnica też jest taka, że w momencie, w którym w przypadku zespołów
+ tradycyjnie developerskich, jak już takich nazwaliśmy, utrzymanie polega na tym,
+ że weryfikujemy, czy nie ma jakichś błędów i jeżeli są, to musimy zaimplementować jakąś,
+ czy funkcjonalność, przetestować i zweryfikować.
+ W przypadku obszaru EA-owego bardzo często jest tak, że faktycznie też nasłuchujemy
+ na pojawiające się błędy, że np. źle zrozumieliśmy jakieś pytania
+ albo zignorowaliśmy jakąś informację, która się pojawiła, ale znowu sposobem naprawienia tego
+ nie jest po prostu napisanie testu i zaimplementowanie, tylko próba wzbogacenia
+ naszych zdań trenujących w taki sposób, żeby ten model znowu wytrenowany był skuteczniejszy.
+ I znowu jest to w pewien sposób nieprzewidywalne, nie wiadomo ile iteracji zajmie nam
+ udoskonalenie tego modelu, tutaj też wszystko jest dużo bardziej płynne,
+ to znaczy wprowadzenie jednej zmiany prawie na pewno powoduje zmiany w innym obszarze,
+ czyli jeżeli mamy np. 100 różnych tematów rozmów, które ten model może przewidywać,
+ że ktoś chce umówić, odwołać, ale może też dużo bardziej szczegółowe może zadać pytanie,
+ czy trzeba być naczczo na badanie krwi, no to w momencie kiedy staramy się wzbogacić to pytanie,
+ czy muszę być naczczo, to może się okazać, że dużo słabiej zacznie się rozpoznawać umawianie wizyt,
+ no i teraz to jest jakiś trade-off, pytanie co jest ważniejsze,
+ na pewno tutaj wszystko jest bardziej takie płynne i dużo bardziej czasochłonne.
+ - Właśnie tak to dla mnie brzmiało, bo dla mnie, użyłeś takiego fajnego słowa, badania,
+ dla mnie dosłownie, jak zaczęłeś opisywać tą pracę tego zespołu AI, to miałem wrażenie,
+ jak bym okej, no to pamiętam, jak wyglądało przeprowadzenie różnych badań,
+ czy to na mojej uczelni, czy gdziekolwiek indziej, i że to właśnie było coś w stylu,
+ okej, mamy jakąś hipotezę, próbujemy ją udowodnić, co jakiś czas jakiś checkpoint,
+ gdzie jesteśmy, czy to się spina, czy nie. Dla mnie to jest trochę taki też, w ogóle,
+ to budowanie tych checkpointów, taki mindset trochę MVP, żeby od razu być nastawionym,
+ że to nie musi tak rozdzielać, nie musi być perfect, ale żebyśmy chociaż zobaczyli,
+ czy idziemy w dobrym kierunku, czy to będzie coś, co ostatecznie będziemy w stanie wykorzystać,
+ jak nie, to takie trochę fail, fast, nie, okej, to był pivot i szukamy innego rozwiązania, nie.
+ - Tak, tutaj też jako ciekawostkę, które jakby tutaj jeszcze przyszło mi do głowy,
+ jak zastanawiałem się nad tymi różnicami, no to ze względu na to, że taki narzędzie
+ jejowe składa się zawsze z implementacji modelu i ze zbioru zdań trenujących,
+ które wykorzystujemy, to decyzja o tym, co zmienić i w co bardziej zainwestować,
+ zawsze sprowadza się do tego właśnie, czy mamy istniejący model i inwestujemy w zdania
+ trenujące, czy trzeba coś zrobić z tym modelem i ostatnio mieliśmy taką sytuację,
+ w której właśnie mieliśmy model do rozpoznawania tematu rozmowy,
+ nie zmieniliśmy nic w naszym zbiorze trenującym, jakby dysponowaliśmy dokładnie tymi samymi
+ danymi, którymi wcześniej zaimplementowaliśmy zupełnie nową architekturę,
+ taką jakby w oparciu o znowu nowe publikacje naukowe i okazało się, że skuteczność
+ podskoczyła o 10 punktów procentowych, gdzie w przypadku narzędzia jejowych,
+ no to jest ogromny przeskok, więc tak jak ja mam wrażenie kiedyś mówiło się,
+ że ten ekosystem np. nie wiem, javascriptowy, tak galopuje, jest co tydzień nowa biblioteka,
+ jest bardzo duże, duże taka, takie wymaganie, że osoby, które pracują z kodem,
+ muszą na bieżąco to śledzić, ale nie na bieżąco w rozumieniu raz na kwartał,
+ tylko tak naprawdę raz na miesiąc, teraz z mojej perspektywy trochę się to uspokoiło,
+ ustabilizowało, to w tej dziedzinie jejowej jesteśmy dokładnie w tym punkcie,
+ to znaczy w każdym tygodniu pojawiają się, pojawiają się nowe narzędzia, nowe modele,
+ a biorąc pod uwagę znowu modele typu GPT, no to tak naprawdę możemy się spodziewać,
+ że będzie to jeszcze bardziej przyspieszało, bo może już niedługo modele sztuczno inteligentne
+ będą same wskazywały nam, jak możemy je same poprawić i wtedy to będzie samo napędzające się koło.
+ No właśnie, bo tutaj się chciałem zapytać, a korzystacie z GPT u siebie?
+ To znaczy tylko do jakby, te modele generatywne i jakby konkretnie modele typu GPT są jakby bardzo
+ specyficzne, jeżeli chodzi o zastosowania, bo z jednej strony faktycznie posiadają bardzo dużą wiedzę,
+ którą wyciągnęły z bliżej nieokreślanego źródła danych, więc no ta wiarygodność jest,
+ nie wiem czy jeszcze, bo pytanie czy kiedykolwiek będzie ustalona, ale wiarygodność jest ograniczona,
+ ale do takich zastosowań typowo pracowych, typu tworzenia jakiegoś kontentu czy parafrazowanie jakiejś wypowiedzi,
+ te modele są bardzo skuteczne, ale do zastosowań w branży medycznej na ten moment trudno mi sobie wyobrazić,
+ żeby na tym etapie dało się to sensownie wykorzystać, gdzie podanie nieprawdziwej informacji może,
+ może mieć po prostu duże konsekwencje, no nie mniej uważam, że to jest tylko kwestia czasu, jesteśmy, wiecie.
+ Już widzę te nagłówki, pierwsze ofiara czatu GPT.
+ Myślę, że jakby poszukać też takie były.
+ Obstawiam, obstawiam, żeby już coś takiego było. Zresztą, wiesz, jadąc parę dni temu pociągiem,
+ właśnie miałem sytuację, gdzie, dobra, czat GPT nikogo nie zabił od razu, uspokajam wszystkich,
+ natomiast zauważyłem po prostu, jak ludzie, jak popularne to się stało, że nawet w pociągu
+ widzimy osoby, po prostu otwierają laptopa, tutaj, nie wiem, pisze jakiś kod albo potrzebuje jakąś tam wiedzę.
+ Można powiedzieć, że czat GPT nam trochę zastąpił Googla, że to jest takie łatwiejsze wyszukiwanie.
+ Nie zawsze ta wiedza jest tam poprawna, to na swoim przypadku miałem okazję sprawdzić,
+ chciałem zrobić jakąś bardziej zaawansowaną SQL-kę, niestety nie dał rady, natomiast jeżeli rozbiłem
+ to na milion kroków, to już w sumarum, jak to poskładałem w całość, to naprawdę to działało, nie?
+ No, jak mu dasz kontekst i go nauczysz i mu wytłumaczysz, co ma zrobić, to to zrobi.
+ Tak, musiałem się trochę rozpisać kilka razy, ale w końcu doszliśmy, natomiast sam fakt,
+ że do tego doszliśmy dla mnie był fascynujący i sam fakt, wiesz, że jak popularne wykorzystanie
+ właśnie tych modeli GPT obecnie jest, jak bardzo tak naprawdę, tak naprawdę to wzięło się z niczego
+ w którymś momencie, przynajmniej tak z perspektywy, wiesz, mojej i Andrzeja to jest tak, że wczoraj nie było,
+ dzisiaj jest.
+ No, dokładnie. I przewróciło trochę wszystko do góry nogami, nie?
+ No tak, jakby modele generatywne istnieły już od dłuższego czasu, tylko nikt nie podejmował się
+ treningu na aż tak dużych zbiorach danych, no bo jest to jakiś zakład z rzeczywistością,
+ czy to okaże się skuteczne, czy nie, na jaką skuteczność możemy liczyć, no ale teraz jesteśmy w punkcie,
+ w którym no mamy już kilka co najmniej modeli, bo te od OpenA są tylko jakby jednym przykładem,
+ ale Meta też wydała już swoje.
+ Z Meta jest googlowski bard, bodajże.
+ Dokładnie, więc tak naprawdę w momencie, w którym ktoś już udowodnił, że tak, to może być skuteczne
+ i może być ekstremalnie skuteczne do bardzo, bardzo wielu zastosowań, bo to co jest tak naprawdę
+ najbardziej imponujące, to taka wszechstronność tematyczna, bo w zasadzie o czym nie porozmawiamy,
+ to tam jest, te modele mają coś do powiedzenia, tak jak wspomniałeś, nie zawsze jest to wiarygodne,
+ ale myślę, że to jest kwestia czasu, no jakby to jest naprawdę dopiero początek
+ i teraz kwestia dostosowania tylko tego do konkretnych potrzeb.
+ A myślisz, że właśnie takim kolejnym kokokiem, albo czy możemy się spodziewać czegoś takiego,
+ że powstaną modele, które są bardzo mocno wyspecjalizowane na konkretne zastosowanie,
+ właśnie, że nie są takie wszechwiedzące, wiedzą o wszystkim, ale technicznie też o niczym,
+ tylko że dosłownie, na przykład, nie wiem, powstanie model, którego wy potem będziecie mogli stosować
+ na przykład w medycynie, albo powstanie model, który ja i Andrzej będziemy mogli stosować,
+ nie wiem, w software development'cie, a ktoś inny będzie miał jeszcze model dla branży prawniczej, nie?
+ I tak nie, to znaczy z jednej strony myślę, że te modele będą się może nie tyle specjalizować,
+ co musimy dążyć i myślę, że wszystkie firmy będą dążyły do tego, żeby po prostu te modele
+ były trenowane na jak najbardziej wiarygodnych danych, więc one będą stawały się specjalistami
+ w różnych dziedzinach. Nie wydaje mi się, że to muszą być takie wąskie modele, bo jakby ich możliwości
+ są gigantyczne, no ale na ten moment największym wyzwaniem jest to, że potrzebujemy bardzo dużo danych.
+ Jeżeli zbierzemy dane z całego internetu, no to trudno powiedzieć jakby jaką odpowiedź,
+ jakie różne przykłady odpowiedzi da się w internecie znaleźć na pytanie, czy jak mam katar, to mam raka.
+ - No myślę, że... - Tak, to wchodzi też w bingo.
+ Dokładnie tak, no i teraz opieramy odpowiedź tego modelu na tej wiedzy, którą mieliśmy w internecie,
+ ale myślę, że kolejnym krokiem jest i zresztą ostatnio właśnie w jednej z wypowiedzi CEO OpenAI
+ oni podkreślali, jak dużo czasu poświęcili nie na stricte training czy przygotowywanie modelu,
+ ale na filtrowanie danych, które powinny zostać wykorzystane do treningu, bo w obecnych czasach
+ nie mamy problemu z pozyskiwaniem danych, mamy problem z określeniem, które są najbardziej wartościowe.
+ No i teraz w momencie, w którym będziemy mieć pewność, że ten model został wytrenowany wyłącznie
+ na wiarygodnych danych np. medycznych i jakby bazuje na podręcznikach, na badaniach naukowych itd.
+ No właśnie chciałem przez chwilę powiedzieć na takich pełnych wywiadach,
+ w których ktoś prowadzi wywiad medyczny i stawia diagnozę, no tylko że ludzie też nie są nieomylni.
+ - Dokładnie tak. - I powielamy błąd, który został być może popełniony,
+ ale jeżeli odfiltrujemy te dane, no to będziemy mieć ich za mało, więc wyobrażam sobie,
+ że tutaj kolejne kroki to zbudowanie większych baz danych, wiarygodnych danych,
+ jeżeli to będzie celem dłuższych, komercyjnych firm, bo to nie zawsze, to niekoniecznie,
+ tutaj niekoniecznie musi być na to prosta odpowiedź i wtedy jak najbardziej możemy sobie wyobrazić
+ superlekarza albo superarchitekta albo superosobę z Urzędu Skarbowego.
+ - No dobra, Wojtek, bo ty jeszcze rozmawialiśmy o bezpieczeństwie, a jestem ciekawy,
+ czy waszej branży, czyli tej obsłudze tak naprawdę branży medycznej,
+ czy was obowiązują jakieś tam dodatkowe przepisy albo coś musicie spełniać, jakieś wymagania,
+ żeby w ogóle takie boty głosowe integrować z systemami w przychodniach?
+ - Tak, no w momencie, w którym mówimy o jakimkolwiek przetwarzaniu danych medycznych,
+ to mówimy po prostu o przetwarzaniu danych wrażliwych. Każda informacja o tym,
+ nawet taka najprostsza, do jakiego lekarza ta osoba jest, zapisana jest już daną wrażliwą,
+ ponieważ jakby wskazuje na to, gdzie ktoś się leczy i w ramach jakich schorzeń,
+ więc tych aspektów bezpieczeństwa, o które dbamy, jest bardzo dużo.
+ No i co mogę powiedzieć, dokładamy wszelkich starań, żeby to było bezpieczne,
+ ale jak najbardziej jest sporo regulacji. W Polsce nie ma takiego standardu,
+ który miałby jakąś nazwę. W Stanach, w których działamy, jest po prostu dedykowany zbiór,
+ który nazywa się HIPA, który trzeba spełniać. On jest jakby zawężeniem tego,
+ znaczy może zawężeniem, to złe słowo, ale czymś więcej niż jest GDPR w Europie,
+ ponieważ dotyczy dużo bardziej restrykcyjnie kontrolowanych danych, więc tutaj weryfikowanie
+ relacji między podprocesorami, weryfikowanie przepływu tych informacji, weryfikowanie tego,
+ czy osoby i system ma dostęp wyłącznie do danych, które są faktycznie konieczne,
+ no jakby jest na porządku dzienny.
+ To w sumie takie pytanie, orientuje się może, czy właśnie HIPA, czy ogólnie te obostrzenia medyczne
+ patrzą też coś w kierunku właśnie takiego szeroko pojętych modeli, właśnie GPT i tak dalej,
+ bo technicznie takie mam wrażenie, że jednak nie można wysyłać tych, tak kładam,
+ że tak jest, że nie można wysyłać danych pacjentów do tego typu modeli, bo prawdopodobnie
+ jest to niezgodne z bezpieczeństwem, natomiast ciekawi mnie, czy w ogóle są jakieś,
+ wiesz, prace w tym temacie.
+ No to zależy, dlatego że, jak zawsze, ale same dane medyczne, które są pozbawione jakiegokolwiek
+ połączenia z danymi osobowymi, nie są wrażliwe, więc w przeciwym razie nie bylibyśmy w stanie
+ niczego wykorzystywać do treningu czy do trenowania modeli, bo tak naprawdę daną właśnie
+ osobową albo wrażliwą staje się sytuacja, w której możemy coś powiedzieć o konkretnej osobie.
+ W momencie, kiedy pozbawimy te dane imienia i nazwiska, numeru PESEL, numeru telefonu,
+ no to mówimy już o tak naprawdę danych, które są zupełnie pozbawione kontekstu konkretnych osób,
+ więc zdecydowanie jest tutaj bardzo duża przestrzeń do tego, żeby prowadzić te czy rozmowy,
+ czy wykorzystywać różne technologie w sposób taki zanonimizowany, bo na dobrą sprawę,
+ no chyba, że jeszcze jakby nauka obali to, co teraz powiem, ale może to imię i nazwisko
+ ma minimalny wpływ na diagnozę, no chyba, że to, czy nazywam się Marek czy Tomek,
+ jednak rzutuje na ryzyko wystąpienia pewnych chorób, ale na dzień dzisiejszy nie ma żadnych
+ na to dowodów, więc... - Wszystkie Marki i Tomki mogą spać spokojnie.
+ - Dokładnie, tak. - Imię i nazwisko nie rzutuje na choroby,
+ które można mieć. - Więc to, że każdego nazwiemy Jan Nowak albo Jan Kowalski,
+ nie zmieni tych predykcji, które mamy. - Generalnie dane osobowe i ich przetwarzanie,
+ to jest bardzo skomplikowany temat. Musimy kiedyś zaprosić tutaj kogoś od...
+ - Tak. - Właśnie od RODO. My z Andrzejem jesteśmy niedawno po szkoleniu.
+ Musieliśmy przebić takowe i teraz już wiemy, że to nawet może być kombinacja różnych,
+ różnych danych, które pozwalają jedno... jednoznacznie kogoś zidentyfikować,
+ że dane, które nawet myśleliśmy, że mogą nie być wrażliwe, nagle się okazuje,
+ że w sumie są, jeżeli odpowiednio je połączymy. - No zdecydowanie tak, jakby...
+ Stawiając się w pozycji osoby, której te dane są przetwarzane, no to nie chcielibyśmy,
+ żeby jakakolwiek z nich zostało ujawnione w jakichkolwiek okolicznościach i powiązana
+ i publicznie dostępna. - Dobra, Wojtek, tak. Na zakończenie mamy jeszcze jedno
+ bardzo trudne pytanie. - OK. - Prawdopodobnie najtrudniejsze pytanie Andrzej dzisiaj.
+ - Trudniejszego nie będzie. Już na pewno. - Wszystkie inne to, wiesz, 6-0 jak nic.
+ - Najwyżej zapytamy chat GPT. - Dokładnie. To by było dobre. To by było dobre,
+ żeby to zrobić. Nasz podkaz nazywa się "Tag a nie inaczej. Taby vs. Spacie".
+ To znaczy, że każdą osobę tutaj musimy podpytać, czy jest jednak za teamem Taby
+ czy teamem Spacie. - Ja jestem, pewnie team, nie ma dla mnie to żadnego znaczenia,
+ ale... - Oj, to w złej pozycji się stawiasz, bo to znaczy, że masz dwóch wrogów.
+ - To postawię na Taby, ale mogę przydać się taką jedną, no teraz już śmieszną,
+ ale moim zdaniem tragiczną historię. Gdzieś na początku swojej pracy zawodowej,
+ pamiętam, właśnie miałem okazję pracować z takim senior developerem,
+ który był totalnie zafiksowany na, na właśnie konflikt czy Taby, czy Spacie.
+ On był totalnym orędownikiem Spacie, że to jedyny możliwy dopuszczalny wybór.
+ I w projekcie, w którym, w którym pracowaliśmy, no nie było to ustandaryzowane,
+ więc jeszcze wtedy w czasach studenckich po prostu mówił "Bierz każdy plik,
+ bierz tego Eklipsa", bo akurat wtedy pisaliśmy w Javie, "Zmieniaj te Taby na Spacie
+ i tak rób to rób", no co było totalnie szalone z perspektywy czasu.
+ - Ja teraz się cieszę, że wiesz, w każdej aplikacji w technologii,
+ o której my pracujemy, wrzucasz ten magiczny plik pretier i w sumie ci wszystko jedno.
+ - Ja tak wiesz odetchnąłem z ulgą, bo gość, który siedzi w branży medycznej i mówi,
+ że zaraz przytoczy tragiczną historię.
+ - Mówisz, że idziemy w kierunku Taby, zabiły kogoś, tak?
+ - Tak. Ja ci, jeden tabulatur i wtedy ten bot im kazał ten "Nie iść na trzczo,
+ tylko się najeść pączków przed tym pobraniem krzpi, a nie mieć cukrzycę".
+ - Tym aspektem nie zakończyłem, spokojnie, mamy jeszcze więcej.
+ Dobrze, że tutaj musimy jeszcze z Andrzejem całą serię różnych rzeczy powiedzieć,
+ natomiast co, Wojtek, ja bardzo dziękuję ci za to, że dzisiaj z nami byłeś.
+ Kawał wiedzy udało się tak naprawdę tutaj przekazać.
+ Nie wiedziałem, nie miałem pojęcia, że ile tak naprawdę tematów wiąże się z botami,
+ chociażby z całym tym budowaniem scenariusza, z całą tą rozmową.
+ Coś, co myślę, że i dla mnie, i dla Andrzeja to jest kompletna nowość.
+ - Dokładnie.
+ - Bardzo fajnie było nam cię gościć, mam też nadzieję, że wszyscy teraz będą wiedzieli,
+ czym zajmuje się Toki.ai.
+ - Tak, i będą dużo, dużo milsi dla tych chatbotów.
+ Foto voltaikę możecie olać, nie, ale jak już dzwonicie do przychodni,
+ to wiedzcie, że po prostu drużyna Wojtka stoi za tym ciężka praca i naprawdę to nie jest
+ łatwe, żeby obsłużyć tyle ludzi automatycznie, nie?
+ - Już niedługo w każdej i każdego z was placówce w waszym mieście botbossowy Toki.ai,
+ co oznacza brak oczekiwania na linii, dzwoniąc do placówki.
+ - Idealnie.
+ - Najlepsza reklama.
+ - Jeszcze musi być twoim głosem nagrane też.
+ - Dzięki wielkie.
+ Standardowo wszystkim naszym słuchaczom przypominamy, zostawiajcie komentarze,
+ bardzo lubimy je czytać, z Andrzejem przechodzimy praktycznie przez wszystkie.
+ Jeżeli macie jakieś pytania, śmiało możecie uderzać na nasz Discord,
+ TSH.io/programowanko, możecie też pisać do nas na maila podcast@tsh.io.
+ - No i oczywiście...
+ - Bezpośrednio jesteśmy na LinkedInie, także jak ktoś będzie chciał prywatnie albo może bardziej
+ personalnie do nas napisać, podpytać coś albo podzielić się uwagami dotyczących odcinka,
+ to zapraszamy na LinkedIn.
+ - Dokładnie. No i oczywiście, jeżeli możecie, lajki, suby.
+ - Suby, wszystko, co tam chcecie.
+ - Wszystko, co się da, tak. Tu Wojtek się śmieje, ale tak jest, trzeba się reklamować.
+ - Jeszcze dzwoneczek.
+ - Oooo.
+ - Profesjonalista.
+ - Profesjonalista, tak. Dzwoneczek, co tam się wydaje? Dzwoneczek, coś jeszcze? Nie, już zauważyłem.
+ - Musimy zrobić analizę, spokojnie, ale tak, jeszcze dzwoneczek, bo jesteśmy też na YouTubie.
+ Tym miłym akcentem kończymy. Do usłyszenia w następnym odcinku.
+ - Cześć.
+ - Cześć.
+ [muzyka]
