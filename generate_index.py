@@ -24,7 +24,7 @@ from urllib.parse import quote
 
 # ── KONFIGURACJA ─────────────────────────────────────────────
 TRANSCRIPTS_DIR = Path.home() / "Downloads" / "TVS" / "transcripts"
-GITHUB_USER = "TWOJ_LOGIN"                     # <-- zmień
+GITHUB_USER = "krzysztofporemba"
 GITHUB_REPO = "taby-vs-spacje-transcripts"
 GITHUB_BRANCH = "main"
 TRANSCRIPTS_SUBDIR = "transcripts"             # podfolder w repo
@@ -98,9 +98,6 @@ def teaser(text: str) -> str:
 
 
 def main():
-    if GITHUB_USER == "TWOJ_LOGIN":
-        raise SystemExit("Ustaw GITHUB_USER w konfiguracji na górze pliku.")
-
     files = sorted(TRANSCRIPTS_DIR.glob("*.txt"), key=lambda p: episode_sort_key(p.name))
     if not files:
         raise SystemExit(f"Brak plików .txt w {TRANSCRIPTS_DIR}")
