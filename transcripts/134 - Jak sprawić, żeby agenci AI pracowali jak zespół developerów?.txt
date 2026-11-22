@@ -1,0 +1,202 @@
+TRANSKRYPCJA ODCINKA: Jak sprawić, żeby agenci AI pracowali jak zespół developerów? - Taby vs Spacje #134
+URL: https://www.youtube.com/watch?v=9rMdb-NW_2s
+Kanał: The Software House
+Prowadzący: Adam Polak
+Gość: Igor Wnęk (Senior Agentic Product Engineer w The Software House)
+
+============================================================
+[Wstęp / Zwiastun]
+============================================================
+
+Igor Wnęk:
+Jeżeli masz dobrze skonfigurowany harness i wiesz, co robisz, to nie dość, że to będzie dużo szybciej, to jeszcze się okaże, że i kod jest lepszy, i ogólnie jakość rozwiązania jest dużo lepsza. Ja na przykład agentic engineeringu nie rozpatruję w kontekście vibe codingu – dla mnie to są dwa kompletnie różne światy. Te dwie rzeczy odróżnia oczywiście profesjonalizm.
+
+Adam Polak:
+Nagle po prostu widzisz, że nie wiem, implementacja jakiejś części kosztuje 3 centy i tylko się śmiejesz.
+
+Głos lektorski (reklama / intro):
+W Tab versus Spacje regularnie mówimy o sztucznej inteligencji i nowinkach technologicznych. A skoro już przy nowinkach jesteśmy: cześć, tu Iwona, też jestem produktem AI, więc wiem, co mówię. Agentic payments to nie science fiction – wyobraź sobie, że twój bank rozumie po ludzku. Piszesz: „Wyślij 20$ do Johna” i John dostaje 20$, a nie 19,50$ po tym, jak przeklikałeś siedem ekranów i wypełniłeś dwa formularze. The Software House wdrożyło płatności przez czat z tarczą antyhalucynacyjną. Halucynacje, choć normalnie śmieszne, to w fintechach oznaczają przelewy pieniędzy do nie tych Johnów, co trzeba. Pięć miesięcy developmentu i nasz agentic payment system wysyła pieniądze do 40 krajów. Jesteś ciekawy, jak działają nasze płatności agentowe? Kliknij link w opisie.
+
+Słuchasz podcastu Tab versus Spacje od The Software House – miejsca, gdzie rozmawiamy o tym, co dzieje się w świecie developmentu i IT. Usiądź wygodnie, zapnij pasy i bądź na bieżąco z tym, co napędza dzisiejszą technologię.
+
+============================================================
+[Wprowadzenie i definicja Agentic Engineeringu]
+============================================================
+
+Adam Polak:
+Witam wszystkich w kolejnym odcinku Tab versus Spacje. Adam Polak, tym razem wyjątkowo bez Andrzeja Wysoczańskiego, natomiast mam innego gościa. Jest z nami Igor Wnęk. Igor, z którym razem pracujemy w The Software House, ale myślę, że chyba lepiej, jak sam się przedstawisz.
+
+Igor Wnęk:
+Dzięki Adam, witam wszystkich! Tak, ja nazywam się Igor, w branży pracuję już 10 lat, zajmuję się dowożeniem produktów. Od kilku miesięcy jestem Senior Agentic Product Engineerem i razem z Adamem działamy nad całym Agentic Workflow w The Software House i rozwijamy też Copilot Collections, czyli nasz flagowy framework do pracy właśnie w ten sposób.
+
+Adam Polak:
+Myślę, że to przedstawienie od razu nastawia wszystkich, o czym dzisiaj będziemy rozmawiać. Nie bez powodu ściągnęliśmy jednego z naszych najlepszych senior agentic product engineerów, bo dokładnie będziemy gadać o agentic engineeringu oraz o generalnie budowaniu produktów z pomocą AI. Myślę, że w ogóle ta fraza – możemy zacząć od tego, że agentic engineering / agentic product engineering to jest raczej taka fraza, która w przeciwieństwie do software engineeringu no raczej nie jest znana wszystkim, jest to raczej świeży temat, co nie?
+
+Igor Wnęk:
+To jeszcze szerzej nie jest znane. I też zawiera to w sobie jakby dwie części: mamy product engineering i agentic engineering. I teraz, jak pozwolisz, to przedstawiłbym krótko ten temat, bo one były też w odpowiedniej kolejności. Najpierw powstało pojęcie product engineering i to wprowadziły firmy typu Linear, Vercel i inne podobne. To jest naturalna ewolucja tego, czym zajmuje się software engineer – czyli jak mamy web developerów, software inżynierów frontend/backend, to jest migracja z tego, że odpowiedzialność jest za sam kod i jego jakość w stronę tego, że taki specjalista odpowiada teraz za cały produkt i bierze za to odpowiedzialność. Wie o tym, że jest za to odpowiedzialny, więc jeżeli coś dowozi, to wie, że jeżeli to podpisuje, to to wszystko działa, jest przetestowane. Powiedzmy przekazanie tego do działu QA – jeżeli mamy takiego specjalistę w zespole – to czysta formalność. Więc to jest ta jedna część.
+
+A druga część: Agentic Engineering. Tutaj jest ważne, żeby rozróżnić dwie rzeczy. Bo to pojęcie funkcjonuje też już od jakiegoś czasu w kontekście budowy produktów, które są oparte o agentów pod spodem. A my rozmawiamy o drugim kontekście, który polega na sposobie pracy osoby, która zajmuje się w tym momencie orkiestracją agentami – w naszym przypadku kodującymi albo wspierającymi cały zespół w SDLC. I tutaj ważnymi pojęciami, które taka osoba powinna znać, jest na przykład prompt engineering, context engineering, no i też harness engineering.
+
+Adam Polak:
+Ostatnio jeszcze doszło nam nowe – mamy teraz loop engineering.
+
+Igor Wnęk:
+Tak, mamy jeszcze loop engineering, więc spokojnie, na pewno to się rozwinie. Jesteśmy dopiero na samym początku, AI z nami jest dopiero parę lat, a już zaczyna budować nowe pojęcia. Bardzo fajny, ekscytujący moment.
+
+============================================================
+[Zmiana roli programisty: specyfikacje i zarządzanie zespołem agentów]
+============================================================
+
+Adam Polak:
+No ale właśnie, wiesz, wydaje mi się, że generalnie cały agentic engineering jest na tyle świeży, że tutaj są pewne bardzo znaczące różnice i myślę, że pewne trudności dla osób, żeby w ogóle w to wskoczyć. Bo wiesz, ja na przykład przez lata pamiętam, jak budowałem aplikację, nazwijmy to, klasycznym sposobem: masz jakąś specyfikację, rozbijasz ją sobie, robisz pełną dekompozycję zadań, odpowiadasz za jakiś bardzo mały, wąski element tego systemu. Zazwyczaj masz bardzo duży zespół – to nie jest zespół 1, 2, 3 osoby, tylko 10, 15, 20 osób – i każdy ma jakiś mikrowycinek, który w danym momencie implementuje, wystawia PR-kę z tego wąskiego elementu, ktoś to recenzuje, dowozi. Znasz tak naprawdę bardzo mocno ten kod, który wytworzyłeś. Natomiast jak to wygląda w sytuacji takiego agentic engineeringu?
+
+Igor Wnęk:
+Sytuacja agentic engineeringu jest tutaj mocno inna. Dużo ludzi, którzy w ogóle przychodzą z takiego standardowego procesu i zaczynają się wdrażać właśnie w ten nowy sposób SDLC w oparciu o agentów, ich orkiestrację i tak dalej, czuje się często przytłoczonych. Bo nagle się okazuje, że dużo częściej dowozimy rzeczy. Przede wszystkim trzeba też bardzo dużo czytać, no bo pojawia się dużo... Nie dość, że ty tworzysz specyfikacje, więc musisz wiedzieć, co tworzysz, co chcesz w ogóle stworzyć. Ważna jest intencja. Coś, co się ostatnio pojawiło oprócz Spec-Driven Development, które też jest tutaj w Agentic Workflow bardzo popularnym tematem, to Intention-Driven Development. I tutaj to się dobrze łączy. Masz jakąś intencję i coś chcesz zbudować. No i teraz musisz wiedzieć co i być w stanie to przekazać tak, jakbyś to przekazywał generalnie koledze z zespołu.
+
+Adam Polak:
+No tak, tutaj traktujemy teraz agentów jak kolegów z zespołu, ale bardzo dosłownie traktują to, co ty byś chciał zrobić. I trzeba umieć to przekazać i zweryfikować, co ty chcesz przekazać.
+
+Igor Wnęk:
+Bardzo dosłownie, i czasami też dodają coś od siebie. Bo jeżeli zrobią dosłownie to, co ty chcesz – w sensie ty im mówisz, żeby coś zrobić – i jeżeli nie narzucisz żadnych ograniczeń, no to tutaj ich bardzo poniesie inwencja twórcza.
+
+Adam Polak:
+Nie no, agenci to fantazję mają bardzo fajną, żeby nie było. Wszystkie modele tak potrafią. Myślę, że gdybyśmy ich wysłali na maturę z języka polskiego, to poziom wodolejstwa: pierwsza klasa.
+
+Igor Wnęk:
+Tak, tylko jeszcze jakbyśmy mieli tutaj możliwość kontrolowania temperatury modelu w tym momencie, to już w ogóle można odpłynąć daleko.
+
+Adam Polak:
+No ale właśnie, ja też to zauważyłem, że takim ciężkim miejscem, żeby przejść z tego klasycznego sposobu developmentu na bardziej agentowy, to z jednej strony jest to, że po pierwsze musisz zarządzać zespołem – bo tak to nazwijmy. Dostajesz swój zespół, który możesz sobie porozkładać, jak chcesz, poukładać jak chcesz i ten zespół ma dowozić. Więc tak naprawdę bardziej zaczynasz skupiać się nie na tym, jak to jest zrobione, tylko bardziej na tym, czy to jest zrobione dobrze. Zaczynasz tak naprawdę oceniać efekty, a nie narzucać tak bardzo szczegółowo. Tracisz trochę kontrolę – i to zauważam, taką dużą obawę wśród programistów, że tracisz tak naprawdę kontrolę nad tym, jak to dosłownie jest zrobione, bo już nie piszesz każdej linijki, każdego znaku w swoim kodzie, tylko na jakimś etapie dostajesz kod i będzie go dużo.
+
+Igor Wnęk:
+Tak, i tu właśnie przydatna jest zmiana mindsetu. Bo wcześniej każdego programistę interesowało to, że chcesz sobie popisać kod i tak dalej, i to było fajne. Teraz przechodzisz poziom albo kilka poziomów wyżej. I przynajmniej dla mnie to jest bardzo fajne, że ja mogę narzucić, w czym chciałbym mieć coś napisane, jakich bibliotek chcę użyć, konkretne wersje, bardzo konkretne technologie na przykład, czy architekturę. Skupiasz się – mi się wydaje, jak ktoś idzie ze swoją karierą coraz dalej i przechodzi wyżej – na ciekawszych rzeczach w tym momencie niż wcześniej tylko pisanie kodu.
+
+============================================================
+[Vibe Coding vs Agentic Engineering]
+============================================================
+
+Adam Polak:
+Wiesz, ja się stuprocentowo z tobą zgadzam. Nad czym to... Bo to nie jest tak, że tracisz pełną kontrolę. Mamy takie piękne pojęcie jak vibe coding. I dla mnie na przykład, jak ja słyszę takie stwierdzenie: „No ale to jest vibe coding”, to właśnie mówię: „No nie, właśnie różnica między vibe codingiem a takim agentic engineeringiem jest taka, że ja jednak mam pełną kontrolę nad tym, jak to architektonicznie będzie zrobione, jakie będą patern-y wykorzystane. Rozumiem, co chcę uzyskać, rozumiem też, jak chciałbym, żeby to było zbudowane. Przekazuję tę intencję i tak nakierowuję agentów i modele, żeby mi dostarczyły to, co ostatecznie chcę. Jeżeli nie dostanę tego, co chcę (a wiem, co chcę dostać), to mówię, żeby to poprawili”. Bardziej czuję się w takiej roli trochę architekta, może takiego product managera, który przekazuje, co chciałbym dostać i weryfikuje, czy to dostanie, zamiast być osobą, która musi bardzo konkretnie wszystko samemu sobie napisać od samego początku. To jest pewne oddanie odpowiedzialności.
+
+Natomiast w porównaniu do typowego vibe codingu, gdzie tak naprawdę jedyne, co mówisz, to: „Chcę mieć Facebooka”, i to jak on będzie zbudowany – nie masz pojęcia, nie interesuje cię to, nie dajesz żadnych ram, po których chciałbyś się poruszać, tylko po prostu mówisz: „Tu jest intent, daj mi ten outcome, który chciałbym mieć”. Więc ja na przykład agentic engineeringu nie rozpatruję w kontekście vibe codingu. Dla mnie to są dwa kompletnie różne światy: jeden fajny do prototypowania, drugi do dostarczania naprawdę produkcyjnych, korporacyjnych aplikacji, które będą po prostu działać latami.
+
+Igor Wnęk:
+Tak jest. Tutaj można to nawet rozpakować: czym jest vibe coding, a czym jest agentic engineering. Te dwie rzeczy odróżnia oczywiście profesjonalizm. W Agentic Workflow jesteś w pełni profesjonalny, masz konkretną osobę, którą wskazujesz: „To ja jestem odpowiedzialny za to, co tutaj zbudowaliśmy. I tak, ja wiem, że za dobre rzeczy jestem odpowiedzialny, ale za te, które są nie do końca dobre, też jestem odpowiedzialny i ja będę się tłumaczył, czemu tak, a nie inaczej zostało to zrobione”. Natomiast podejście w vibe codingu często jest takie: „No ja nie wiem, czemu tak zostało zrobione, model tak zrobił”.
+
+Adam Polak:
+Świetnie, że to tak powiedziałeś, bo właśnie słyszę, że to też jest obawa wielu programistów wchodzących w ten świat agentic: że trochę boimy się puścić te lejce, bo nie będę w stanie odpowiedzieć na pytanie, jak to jest zrobione. Często widzę tę dyskusję: „Jeżeli używamy AI, to ja nie wiem, jak to jest zrobione”. Natomiast ja to zawsze lubię odwracać: ja wiem, jak to jest zrobione, bo powiedziałem architektonicznie, jak to ma być zrobione. To, że nie znam wszystkich detali – czy to jest zaprogramowane w taki sposób, czy tak się nazywa każda zmienna, czy jest użyte programowanie funkcyjne czy obiektowe, czy mam 10 klas czy dwie klasy – tak szczerze dla mnie to są w tym momencie już trochę detale. Tak długo, jak wiem domenowo, jak to ma funkcjonować, wiem architektonicznie i technologicznie, jakie rzeczy powinny zostać wykorzystane, wiem, jak wyglądają przepływy danych, wiem, jak konkretne procesy wyglądają – to jest dla mnie wystarczające, żeby potrafić się odnaleźć w projekcie, którego nie napisałem ja. Bo nawet nie patrzę na to, że to jest projekt napisany przez AI, po prostu mówię: projekt, który nie jest stworzony przeze mnie. To może być projekt stworzony przez kogokolwiek.
+
+Igor Wnęk:
+Tu na każdym etapie masz kod zastany, co chwilę.
+
+Adam Polak:
+No tak, taka jest prawda, że praca z AI to jest, że już od dnia zero tak naprawdę masz kod, którego sam nie napisałeś.
+
+Igor Wnęk:
+Tak jest. Tutaj jeszcze odnośnie vibe codingu i agentic engineeringu: vibe coding podniósł nam mocno poziom podłogi. Wcześniej było tak, że jeżeli ktoś chciał zrobić sobie cokolwiek, nawet jakiś prototyp, no to naprawdę musiał sporo się napocić, jeżeli nie był wcześniej „into web development” czy mobile development. Było to mocno problematyczne i utrudnione, bo czekało cię po prostu dużo pracy. W tym momencie poziom podłogi wzrósł o kilka pięter w zasadzie, bo każdy może siąść i zrobić sobie jakiś prototyp i to będzie działać na potrzeby pokazania komuś: „Patrz, mam taki pomysł, to działa tak i tak, możemy to zrobić w taki sposób”. A teraz załóżmy: wy jako zespół profesjonalnych Agentic Product Engineerów weźcie i to zróbcie. I my przejmujemy taki flow.
+
+Dla nas z kolei poziom sufitu wzrósł bardzo wysoko. Bo jeżeli masz zespół doświadczonych inżynierów, którzy pracują w podejściu Agentic Product Engineering, to możesz wykonać dużo, dużo więcej – w zasadzie to już jest chyba nieporównywalnie więcej niż w poprzednim flow. I co najlepsze (o tym też mówiliście w którymś z odcinków podcastu): spodziewaliście się, że może być degradacja jakości, a wcale tak nie jest. Często jakość jest jeszcze lepsza niż była wcześniej. Ja też to widzę: jeżeli masz dobrze skonfigurowany harness i wiesz, co robisz, to nie dość, że to będzie dużo szybciej, to jeszcze się okaże, że i kod jest lepszy w cudzysłowiu (w sensie lepszej jakości), i ogólnie jakość rozwiązania jest dużo lepsza. Więc same korzyści, tylko ciut więcej zapłacisz.
+
+Adam Polak:
+Korzyści są, natomiast powiedziałbym, że jest pewien próg wejścia. I to jest próg wejścia, myślę, po raz pierwszy nie stricte związany z technologią, tylko bardziej z podejściem, z rozumieniem procesu i przekierowaniem swojej uwagi z jednego miejsca na drugie. Bo same kwestie związane z promptowaniem, prompt engineeringiem, to nie są skomplikowane rzeczy – to jest skończona ilość tematów, które można przeczytać, nauczyć się. Jak w tydzień przećwiczysz, to będziesz już wiedział dużo. Próg wejścia w technologiczne ograniczenia jest bardzo niski. Problemem jest, że trzeba tak naprawdę nauczyć się procesu wytwarzania oprogramowania od zera. Kiedyś była taka ciekawa dyskusja: czasami łatwiej jest wziąć juniora, który jeszcze nie jest ukształtowany i go nauczyć czegoś nowego, niż oduczyć kogoś, kto już ma wyrobiony flow i nauczyć go na nowo czegoś innego. Bo to jest proces, gdzie trzeba oduczyć i nauczyć, a nie tylko iść do przodu.
+
+Igor Wnęk:
+Ciekawe było właśnie, jak na początku wprowadzaliśmy Copilota do firmy i reakcje ludzi na ten sam początek, gdzie jeszcze nie mieliśmy swojej konfiguracji do całego harnessu. Było widać bardzo dużą różnicę: jeżeli ktoś już się znał na prompt engineeringu, wiedział, jak współpracować, wyniki były super. Jeżeli ktoś w ogóle w tym temacie nie siedział i zaczął po prostu współpracować z AI (ale już na poziomie wyżej niż auto-complete na GitHubie, tylko faktycznie pisał z nim na czacie), to stwierdzał szybko: „O nie, to jest do d***, nie podoba mi się”. Bo napisał jedno zdanie, nie dodał żadnego kontekstu i oczekiwał, że tu już powinien być jakiś sensowny wynik.
+
+Adam Polak:
+No tak, bo trochę takie jest oczekiwanie i tak to było sprzedawane na pewnym etapie – ogólnie, że piszesz coś i nagle dostajesz całą apkę. No apkę dostajesz, a to, czy ona będzie wyglądać i będzie napisana tak, jak chcesz, to już jest kwestia wtórna.
+
+============================================================
+[Czym jest Harness Engineering?]
+============================================================
+
+Adam Polak:
+Pojawia nam się to stwierdzenie „harness”, pojawia nam się często temat jakości i myślę, że to jest coś, w co możemy wejść. Bo już na samym początku powiedzieliśmy, że harness to jest jedno z bardziej popularnych słów obecnie. Do niedawna to słówko nie istniało, natomiast ostatnimi czasy praktycznie non-stop się pojawia. Myślę, że możemy zacząć od tego, czym to właściwie jest, o co właściwie chodzi?
+
+Igor Wnęk:
+Rozpakujmy w ogóle, co to jest. Pojęcie harness też ma pewną historię, bo zaczęło się od tego, że był LM Evaluation Harness – to był sposób wprowadzony przez jedną firmę na ewaluację modeli sztucznej inteligencji, stąd początek LM (Language Models). Później powstało pojęcie tego harnessu w kontekście narzędzi związanych z kodowaniem (tak jak my wykorzystujemy), ale nie tylko.
+
+Jest jeszcze trzeci poziom – do drugiego za chwilę wrócimy – w ogóle na totalnie dużym poziomie i on dotyczy całych dużych organizacji, typu korporacja. Masz taki enterprise-level harness, który dotyczy szerszych rzeczy: compliance'u z politykami firmy i tak dalej.
+
+I teraz sam ten harness, o którym my tutaj rozmawiamy: to jest wszystko to, co jest dookoła samego modelu językowego. Tak jak przykładem może być Copilot, Claude Code albo Codex. Sam model jest jakby mózgiem, z którym program dookoła się komunikuje. Program dookoła dostarcza wszystkich narzędzi, pozwala na jakiś sposób konfiguracji samego programu i za tą pomocą wchodzi w interakcję z modelem, który pełni funkcję mózgu. Trochę to działa na zasadzie, że model jest funkcją, którą ten program wywołuje: daje tam jakiś input w postaci całego kontekstu, większego promptu, a potem dostaje wynik. Generalnie tym jest harness.
+
+Adam Polak:
+Brzmi prosto: mamy mózg, któremu trzeba dawać odpowiednie sygnały, odpowiednie możliwości, funkcjonalności po to, żeby dostarczał nam to, co chcemy, i żebyśmy mogli w odpowiedni sposób działać. Natomiast okazuje się, że to wcale nie jest takie proste, bo często sam ten harness bez dodatkowej konfiguracji fajnie dostarcza, ale jednak potrzeba czegoś więcej, żeby tę jakość podbić.
+
+Bo to jest trochę ten case, że rok, półtora roku temu (kwiecień 2025) zaczęliśmy bawić się w TSH Copilotem. Pamiętam, że wtedy najsłynniejszy model Sonnet 3.7 to były te czasy. Najlepszą rzeczą, którą mogliśmy robić, był auto-complete, ale pamiętam też, że zaczęliśmy pisać na czacie (wtedy chyba z GPT-4o). I pomimo że dalej piszemy tak samo, to jednak jakość sposobu działania całego tego harnessu w tamtych czasach była diametralnie inna niż gdybym zadał teraz dokładnie to samo pytanie – podejrzewam, że nawet temu samemu modelowi. Ta różnica byłaby diametralna.
+
+Igor Wnęk:
+Na pewno. Kwestia tego, jak dany harness jest zbudowany, to w dużej mierze też to, jakimi promptami dana firma czy provider go obudowuje – z tymi instrukcjami systemowymi, nazwijmy to. Są te bazowe instrukcje systemowe, które każde z tych narzędzi ma. Tutaj dobrze widać różnicę: jeżeli zainstalujesz sobie powiedzmy Claude Code (który jest najpopularniejszym przypadkiem), a na przykład Copilota, to zobaczysz dużą różnicę – Copilot raczej wypadnie słabiej niż tamte rozwiązania.
+
+Ale jeżeli używasz narzędzi – bo większość tych narzędzi pozwala już na eksport danych przez protokół OpenTelemetry i sobie to podepniesz – możesz zobaczyć, jakie są instrukcje systemowe. One się bardzo często zmieniają w narzędziach typu Claude Code. I to ma diametralne znaczenie, jeżeli ktoś nie robi swojej konfiguracji.
+
+Adam Polak:
+Wydaje mi się, że to może być dla wielu osób zaskakujące albo może być pewien próg nieznajomości tego, jak te narzędzia działają. Padło stwierdzenie „system prompt”. Wiele osób myśli, że prompt, który my wysyłamy, to jest jedyny prompt, który model przetwarza. Prawda jest taka: to, co wysyłacie, jest opakowane szeregiem innych instrukcji dookoła, łącznie z tym, jak ten agent ma się zachowywać, jak pewne rzeczy mają operować, instrukcje dotyczące procesu, dorzucany jest dodatkowy kontekst, narzędzia... To wszystko w tym system prompcie się znajduje. To jest ogromne coś, gdzie w jednym miejscu jest: „A tutaj jest twój prompt”.
+
+Igor Wnęk:
+Teraz jak ja widzę na przykład narzędzie typu Copilot kontra Claude Code: Copilot jest bardziej narzędziem nastawionym dla inżynierów, którzy sami sobie tworzą konfigurację tego harnessu. Natomiast Claude Code jest bardziej nastawiony na ludzi, którzy chcą przyjść i coś zrobić, i tam ta instrukcja systemowa jest naprawdę rozbudowana. W Copilocie ona z reguły (przynajmniej historycznie) była dużo krótsza i bardziej skupiała się na tym, co ty będziesz dostarczał. Główna instrukcja skupiała się na tym, żeby po prostu nie robić czegoś złego: „Jesteś agentem kodzącym, masz się trzymać dobrych praktyk, masz robić to według takiego flow, weryfikować kod, zadawać pytania...”. Tam nie ma żadnych czarów-marów i haków, które powodują, że to działa magicznie. Nie jest to wcale tak rozbudowane, jak by się wydawało.
+
+Adam Polak:
+I rzeczywiście ten copilotowy prompt – widać różnicę. Pomiędzy różnymi narzędziami (Codex, Claude Code, Cursor, Copilot), ten sam prompt wrzucony na tych samych danych da kompletnie inne efekty przy tych samych modelach! Możemy wybrać wszędzie Sonnet 3.5 i będzie kompletnie inny wynik. Na tym etapie jestem nawet w stanie powiedzieć po samym UI-u, który zostanie wygenerowany, z jakiego narzędzia korzystałeś. Widać, że Claude Code ma szereg instrukcji zawartych w celu poprawy wizualnej, żeby to, co dostaniesz, wyglądało ładnie. Popatrzysz i od razu jest: „Wow, jak ty to zrobiłeś? Jedno zdanie wpisałem!”. A jak odpalę Copilota, to dostanę stary HTML.
+
+Igor Wnęk:
+Tak, i jeszcze jeżeli będzie ostylowany Tailwindem, to będzie nieźle! Najczęściej to jest dosłownie stary HTML, jak mu sam nie powiem: „Ej, ale weź to jakoś ładnie ostyluj”, to często nawet tego nie dostanę.
+
+============================================================
+[Dlaczego Copilot? Konfigurowalność i orkiestracja agentów w TSH]
+============================================================
+
+Adam Polak:
+Każde z tych narzędzi można w pewnym stopniu sobie dokonfigurować. W świecie agentic engineeringu dzieje się bardzo dużo – jeszcze pół roku temu nikt o tym nie słyszał, teraz wszyscy o tym mówią.
+
+Igor Wnęk:
+Dzieje się! I właśnie też: czemu wybraliśmy Copilota u nas? Kiedy większość firm szło w Claude Code albo inne narzędzia, my poszliśmy w Copilota. Powód był między innymi taki: po pierwsze cena. Miałeś te premium requests, to była jednostka i to się mega opłacało. Jak ktoś chciał się uczyć pracy z AI, lepszego momentu nie było: płaciłeś w najniższym planie indywidualnym 10$, miałeś 300 requestów. Mój rekordowy request to było pod 50 milionów tokenów zużytych na jeden request, za który zapłaciłem 3 centy!
+
+Adam Polak:
+Ja dopiero pod koniec się dowiedziałem, że jeśli tak zbudujesz prompta, żeby na końcu zatrzymał się i zapytał – nie kończył sesji, tylko zawiesił sesję z pytaniem, czy chcesz kontynuować – to w międzyczasie mogłeś dorzucić kolejnego prompta i to się dalej liczyło pod jeden request!
+
+Igor Wnęk:
+Tak, dalej jako jeden! Taki deal można było robić, to było niesamowite. Ale to tylko jedna z rzeczy. Na co Copilot pozwala i co mi się mega podoba od początku, to jest głębokość tej konfiguracji. Z dostępnych narzędzi możesz zrobić chyba najwięcej.
+
+Adam Polak:
+Na samym dole z tych ogólnych narzędzi jest Q od Amazona, na samej górze – najbardziej konfigurowalny – jest Copilot.
+
+Igor Wnęk:
+Tak. Ktoś może uprzedzić i wyskoczyć na przykład z Cline / Roo Code, który też jest popularny i możesz pluginami dużo dokonfigurować albo dopisać samemu, ale to tak trochę jak z Linuxem: jeżeli masz dużo wolnego czasu, to Linux jest super; jak nie, to lepiej korzystać z Maca. Podobnie jest tutaj: Copilot daje bardzo duże możliwości konfiguracji, a jednocześnie nie muszę aż tyle czasu spędzać na doborze narzędzi po drodze.
+
+I co mi się mega podoba w Copilocie, to to, że możesz konfigurować też tego głównego agenta, który będzie prowadził całą dyskusję. Czego na przykład w Claude Code nie ma – tam masz głównego agenta narzuconego przez Anthropic i możesz robić subagentów, ale to już nie jest to samo. A my możemy dzięki temu stworzyć naprawdę rozbudowane flow, które rewelacyjnie działa.
+
+Adam Polak:
+Obecnie Claude Code już ma subagentów i workflows, ale pamiętam moment, kiedy wyczailiśmy, że my to dawno już mamy w Copilocie! Mogliśmy po prostu takie rzeczy robić na długo przed i mieliśmy to zaimplementowane u nas we flow.
+
+Igor Wnęk:
+W Copilocie możemy mieć tak, że jeżeli jest praca, którą da się zrobić równolegle, to on sobie powoła kilku subagentów, którzy pracują i czeka na ich wynik, a w międzyczasie robi kolejne rzeczy. Co jest też super: subagent może powoływać kolejnych subagentów i ty masz możliwość konfiguracyjnie określić, jak wiele tych zagnieżdżeń może być.
+
+Jak to super działa: na przykład tak jak mamy naszego agenta TSH Architect w naszym Copilot Collections – on sobie tworzy plan rozwiązania. Ten plan jest oceniany: architekt bezpośrednio współpracuje z TSH Plan Reviewerem, który ocenia plan, tworzy dokument, w którym tę ocenę przedstawia i architektowi zwraca informację, czy plan jest zatwierdzony, czy trzeba wprowadzić jakieś zmiany. I tak sobie między sobą iterują.
+
+Adam Polak:
+I to pozwala bardzo fajnie skapsułkować odpowiedzialności. Zauważyłem, że Code Reviewer u nas na przykład też potrafi – jak widzi, że podczas code review coś dziwnego wyskakuje i nie jest pewien, czy powinien to podnieść do implementacji – zawołać architekta! Ostatnio widziałem piękną sytuację: Code Reviewer wyłapał, że coś mu się nie zgadza w specyfikacji kontra implementacji, mówi: „Nie jestem pewien, zawołam architekta, żeby to zweryfikował”. Architekt przychodzi: „Wygląda źle, wołaj inżyniera”. I nagle patrzę niżej – jest inżynier.
+
+============================================================
+[Optymalizacja kosztów i dobór modeli (Model Routing)]
+============================================================
+
+Igor Wnęk:
+Dokładnie. I tutaj super można to poukładać. Wcześniej mieliśmy jednego software inżyniera, który pracował nad wszystkim: i frontend, i backend, proste tematy i trudne tematy. To nas ograniczało, bo musieliśmy wybrać odpowiedni model, który będzie używany zawsze do wszystkiego – i wtedy często po prostu przepłacasz, bo nie potrzebujesz aż tak dobrego modelu.
+
+To jest duży temat: w wielu przypadkach wcale nie potrzebujesz modeli top-tier typu Claude Opus czy modeli najwyższej klasy. Możesz tę pracę wykonać dużo mniejszymi modelami, szczególnie w podejściu Agentic Flow.
+
+I to, co teraz robimy, to rozdzielamy to: mamy kilku inżynierów. Jest UI Engineer, jest Software Engineer, który trudniejszymi tematami się zajmuje. Ale tu też nie używamy modeli top-tier, tylko na przykład Codexa czy Gemini 1.5 Flash (czy nowszych). Przepięliśmy to na mniejsze modele, bo output jest tańszy o półtora dolara czy więcej.
+
+Adam Polak:
+Nasz setup obecny to nie jest jedna rodzina modeli. My tak naprawdę przechodzimy przez wszystkie możliwe rodziny: mamy też Kimi jako opcję, mamy modele Microsoftowe...
+
+Igor Wnęk:
+Tak, do samej implementacji mamy jedną z najtańszych alternatyw – u nas to się nazywa TSH Plan Implementor. To jest inżynier powoływany zawsze wtedy, kiedy pracujemy według planu. Chyba że w planie jest coś naprawdę turbo skomplikowanego, to wtedy powołujemy Software Engineera. Do planu testowałem nawet modele na AWS Bedrock (Qwen) – super tani, super mały – i on w tym planie też daje radę! Miewa problemy tylko wtedy, gdy jest naprawdę duża zmiana dotycząca wielu plików naraz.
+
+Adam Polak:
+Wielu ludzi pomija odpowiednią konfigurację i dlatego ich sufit to jest po prostu „AI-assisted coding”: wprost mówią „Zrób mi test, zrób mi klasę”. Podczas gdy my mówimy: „Okej, budujemy taki feature, ma działać tak i tak”. System puszcza cały proces, przygotowuje plan, reviewujemy go, mówimy co poprawić, a potem mówimy: „Zaimplementuj”.
+
+I najpiękniejsze jest to, że implementacja przez najtańszego agenta (Plan Implementor) kosztuje na przykład 3 centy i trwa chwilę. Sama implementacja to teraz generalnie najkrótszy proces. Najwięcej zajmuje weryfikacja – zarówno twoja, jak i modeli.
+
+I myślę, że to jest ciekawy temat do dyskusji: jak duże rzeczy jesteśmy w stanie dowozić i gdzie jest balans pomiędzy wielkością a prostotą code review. Od tego pytania zaczniemy drugą część tego odcinka już wkrótce!
